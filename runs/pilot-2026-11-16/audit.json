@@ -1,0 +1,49 @@
+{
+  "request_records": 40,
+  "completed_api_responses_including_invalid_outputs": 45,
+  "reported_inference_cost_usd": 0,
+  "cost_missing": false,
+  "forecast_quality_flags": [
+    {
+      "file": "43316_m1_independent.json",
+      "issue": "limitations is not a list"
+    },
+    {
+      "file": "43316_m1_independent.json",
+      "issue": "exact certainty on unresolved event",
+      "probability": 0
+    },
+    {
+      "file": "43316_m1_consensus_only.json",
+      "issue": "exact certainty on unresolved event",
+      "probability": 0
+    },
+    {
+      "file": "43316_m1_research_control.json",
+      "issue": "limitations is not a list"
+    },
+    {
+      "file": "43316_m1_research_control.json",
+      "issue": "exact certainty on unresolved event",
+      "probability": 0
+    },
+    {
+      "file": "43316_m1_two_prong.json",
+      "issue": "limitations is not a list"
+    },
+    {
+      "file": "43316_m1_two_prong.json",
+      "issue": "exact certainty on unresolved event",
+      "probability": 0
+    },
+    {
+      "file": "44364_m1_research_control.json",
+      "issue": "limitations is not a list"
+    },
+    {
+      "file": "44364_m1_two_prong.json",
+      "issue": "limitations is not a list"
+    }
+  ],
+  "note": "Cost excludes initial connectivity probes, whose successful responses also reported zero. HTTP errors are preserved per request. Quality flags do not alter predictions."
+}
