@@ -1,0 +1,109 @@
+{
+  "scope": "Current training_data corpus, not earlier diagnostic forecasting runs.",
+  "inventory_events": 922,
+  "cohort_events": 24,
+  "checkpoint_packets": 305,
+  "reviewed_sources": 66,
+  "training_ready": 0,
+  "event_timing_pending": 305,
+  "source_or_definition_cutoff_errors_detected": [],
+  "expert_consensus_null": 305,
+  "crowd_proxy_missing": 0,
+  "crowd_proxy_over_30_days_old": 8,
+  "oldest_crowd_age_days": 52.0,
+  "unique_source_sets_within_events": 34,
+  "unique_source_and_crowd_states": 75,
+  "distinct_crowd_observations": 65,
+  "events_with_one_unchanged_source_set": 15,
+  "checkpoints_without_facts": 70,
+  "checkpoints_with_fewer_than_two_facts": 175,
+  "checkpoints_without_analysts": 147,
+  "checkpoints_with_fewer_than_two_analyst_groups": 260,
+  "checkpoints_without_public_perspectives": 248,
+  "checkpoints_with_multiple_facts_from_same_group": 15,
+  "sources_without_publication_date": 39,
+  "analyst_tier_counts": {
+    "unclassified_analyst": 12,
+    "institutional_specialist": 7,
+    "verified_relevant_expert": 5
+  },
+  "numerical_analyst_forecasts": [
+    {
+      "source_id": "S3c5e7937f857",
+      "probability": 0.6,
+      "target": "NRSC has a 60% chance of prevailing.",
+      "exact_event_match_verified": false
+    },
+    {
+      "source_id": "S66a06529df49",
+      "probability": 0.57,
+      "target": "Republicans maintain Senate control",
+      "exact_event_match_verified": false
+    }
+  ],
+  "teacher_records": 32,
+  "teacher_events": 2,
+  "teacher_records_by_split": {
+    "train_candidate": 16,
+    "development_exposed": 16
+  },
+  "cohort_events_by_split": {
+    "train_candidate": 18,
+    "validation_locked": 2,
+    "development_exposed": 3,
+    "test_locked": 1
+  },
+  "teacher_inputs": {
+    "initial": {
+      "distinct_source_contents_by_event": {
+        "metaculus:24819": 1,
+        "metaculus:42088": 1
+      },
+      "records_differing_from_current_source_contents": 0,
+      "differing_checkpoint_ids": []
+    },
+    "human": {
+      "distinct_source_contents_by_event": {
+        "metaculus:24819": 1,
+        "metaculus:42088": 1
+      },
+      "records_differing_from_current_source_contents": 16,
+      "differing_checkpoint_ids": [
+        "metaculus:42088@20260511",
+        "metaculus:42088@20260512",
+        "metaculus:42088@20260513",
+        "metaculus:42088@20260514",
+        "metaculus:42088@20260515",
+        "metaculus:42088@20260516",
+        "metaculus:42088@20260517",
+        "metaculus:42088@20260524",
+        "metaculus:42088@20260525",
+        "metaculus:42088@20260531",
+        "metaculus:42088@20260607",
+        "metaculus:42088@20260608",
+        "metaculus:42088@20260614",
+        "metaculus:42088@20260621",
+        "metaculus:42088@20260622",
+        "metaculus:42088@20260628"
+      ]
+    }
+  },
+  "teacher_probability_counts": {
+    "0.5": 24,
+    "0.45": 4,
+    "0.35": 2,
+    "0.3": 2
+  },
+  "cohort_outcome_counts": {
+    "0.0": 14,
+    "1.0": 10
+  },
+  "teacher_outcome_counts": {
+    "0.0": 16,
+    "1.0": 16
+  },
+  "post_consensus_revision_records_in_teacher_dataset": 0,
+  "semantic_review_pending": 32,
+  "generation_eligible_checkpoints": 74,
+  "generation_eligible_events": 6
+}
