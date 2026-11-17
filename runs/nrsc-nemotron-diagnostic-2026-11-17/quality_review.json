@@ -1,0 +1,33 @@
+{
+  "reviewed_at_utc": "2026-11-17",
+  "model_outputs_altered": false,
+  "findings": [
+    {
+      "stage": "analyst_report",
+      "issue": "Equates the quoted 60% chance of NRSC prevailing with striking or weakening limits, although the exact benchmark YES criterion is narrower.",
+      "classification": "event_definition_conflation"
+    },
+    {
+      "stage": "consensus_only",
+      "issue": "Describes analysts as split, despite both reviewed directional views leaning toward limits falling; disagreement concerned confidence, scope and procedural alternatives.",
+      "classification": "source_interpretation_error"
+    },
+    {
+      "stage": "two_prong",
+      "issue": "Attributes a 35\u201360% range to analysts, but 35% was the model independent forecast, not a human analyst estimate.",
+      "classification": "self_forecast_misattributed_as_human_evidence"
+    },
+    {
+      "stage": "extra_evidence_control",
+      "issue": "Treats Colorado II as the only relevant precedent and gives little weight to the changed government position in the supplied CRS context. This is incomplete evidence use, not proof of contamination.",
+      "classification": "evidence_underuse"
+    }
+  ],
+  "followup_coverage_review": {
+    "court_composition_query": "not answered by supplied summary",
+    "doctrinal_arguments_query": "partially addressed by the legal question and government-position change; full briefs and argument transcript not supplied",
+    "overlooked_information_demonstrated": false
+  },
+  "interpretation": "The fixed follow-up did not improve the two-prong probability over consensus-only. One event and these workflow limitations do not validate or refute the general hypothesis.",
+  "local_postprocessing_repair": "After six successful responses, conversion of the upstream baseline string to float fixed summary aggregation. Cached, request-hash-matched responses were reused without additional inference. No prompts or model forecasts changed."
+}

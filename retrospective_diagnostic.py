@@ -20,7 +20,7 @@ def packet():
       'common_factual_context':['The Supreme Court heard argument in NRSC v. FEC on December 9, 2025. The case challenges limits on coordinated spending between parties and their candidates.','The Supreme Court upheld the constitutionality of coordinated party expenditure limits in Colorado II in 2001.'],
       'common_context_provenance':['https://web.archive.org/web/20260417100614/https://www.everycrsreport.com/reports/LSB11419.html'],
       'simulation_limitations':'Use only provided historical facts. No tools or internet available. Do not use later events remembered from training. This instruction cannot guarantee absence of contamination.'}
-    return {'context':context,'analysts':analysts,'followup':followup,'baseline':{'probability':q['freeze_datetime_value'],'timestamp':q['freeze_datetime'],'provenance':versions['source_url']}}
+    return {'context':context,'analysts':analysts,'followup':followup,'baseline':{'probability':float(q['freeze_datetime_value']),'timestamp':q['freeze_datetime'],'provenance':versions['source_url']}}
 
 def run():
     OUT.mkdir(parents=True,exist_ok=True)

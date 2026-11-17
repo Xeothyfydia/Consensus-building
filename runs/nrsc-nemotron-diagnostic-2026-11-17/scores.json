@@ -1,0 +1,38 @@
+{
+  "scored_at": "2026-11-17T03:08:47.506703+00:00",
+  "event_id": "42088",
+  "event_count": 1,
+  "outcome": 1.0,
+  "resolution_record": {
+    "id": "42088",
+    "source": "metaculus",
+    "direction": null,
+    "resolution_date": "2026-06-30",
+    "resolved_to": 1.0,
+    "resolved": true
+  },
+  "resolution_source_file": "data/retrospective-candidates/current_events_shortlist.json",
+  "resolution_source_file_sha256": "157839957f05970823c8f0a84e39d1079d1d8344496d299732cacaef5e566ba8",
+  "forecast_file_sha256": "78d0196c9e3a3b4280c8bfd63740eb3cca6cbec59690b37021ce326624caced5",
+  "brier_scores": {
+    "independent": 0.42250000000000004,
+    "consensus_only": 0.30250000000000005,
+    "extra_evidence_control": 0.48999999999999994,
+    "two_prong": 0.30250000000000005,
+    "archived_crowd": 0.07840000000000001,
+    "simple_average": 0.21622500000000008
+  },
+  "differences": {
+    "two_prong_minus_consensus_only": 0.0,
+    "two_prong_minus_extra_evidence_control": -0.1874999999999999,
+    "two_prong_minus_independent": -0.12
+  },
+  "successful_api_responses": 6,
+  "recorded_attempt_entries": 6,
+  "reported_inference_cost": 0.0,
+  "limitations": [
+    "One coverage-selected event; descriptive scores only.",
+    "Model serving checkpoint not attested; no certified contamination-free claim.",
+    "Fixed precollected follow-up, not autonomous search or an independent equal-budget search arm."
+  ]
+}
