@@ -1,0 +1,11 @@
+# Multiple-checkpoint prediction run
+
+Run fixed before calls on 17 November 2026, using the six snapshot cutoffs with recovered crowd values. Dates are March 30, April 13, May 11, May 25, June 8 and June 22 UTC. The first two predate NVIDIA's April 28 release: execute them only as explicitly flagged exploratory reconstructions, with extra look-ahead risk. No hosted run is certified contamination-free.
+
+Each checkpoint uses a fresh API conversation and only that cutoff's reviewed sources. Initial predictions receive all reviewed analyst reasons and factual context, with explicit human odds and crowd numbers withheld. They are **AI before numerical consensus**, not independent of human analysis. The case definition comes from each original question-set commit preceding its cutoff. Later source captures, later checkpoints' probabilities, prior model predictions and outcome labels are excluded.
+
+Then reveal the dated exact-event crowd estimate and original analyst registry, keeping broad-event odds distinct. Apply the same short system instructions, ten-point research gate and five-point adjustment cap. Large discrepancies trigger at most two queries within the reviewed archive pool where one exists. All those context sources were already supplied initially, so the retriever cannot establish newly discovered documents. Missing/redundant evidence supports zero adjustment; do not pretend to run a broad new archive search. Early checkpoints lack a separate context pool and record that gap.
+
+Code validates probability bounds and provenance. Record raw proposed adjustments, rejected proposals and semantic acceptance separately. After all forecasts finish, report initial AI, crowd, proposed final, accepted final, and naive blend=(initial AI+crowd)/2, with descriptive Brier scores. Snapshot values are stale relative to cutoff and analyst opinions are last-known. Six checkpoints remain one dependent event, not six independent accuracy trials. Do not infer that probability changes were caused by specific news merely because they coincide.
+
+Only the free NVIDIA model is authorized; check zero prices and use no paid fallbacks. Preserve all failures and caches. The runner is checkpoint_forecasts.py; output directory runs/nrsc-checkpoints-2026-11-17. No outcome label is read by that runner.
