@@ -4,8 +4,8 @@ from pathlib import Path
 import pilot
 
 ROOT=Path(__file__).resolve().parent
-OUT=ROOT/'runs/nrsc-diagnostic-2026-11-17'
-MODEL='google/gemma-4-26b-a4b-it:free'
+OUT=ROOT/'runs/nrsc-nemotron-diagnostic-2026-11-17'
+MODEL='nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free'
 
 def packet():
     versions=pilot.read(ROOT/'data/acquisition/original_question_versions.json')[0]

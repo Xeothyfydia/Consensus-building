@@ -27,3 +27,16 @@ This fixed follow-up pool cannot demonstrate autonomous discovery of evidence hu
 ## Scoring
 
 Only after model forecasts finish, load the separately stored binary resolution. Report each arm's Brier score and paired differences; descriptive only, no significance or calibration claims from one event. Missing calls stay missing; do not replace them with 0.5. If the model is unavailable, preserve the failure and stop. Do not switch to a newer or paid model.
+
+## Authorized model substitution before the NVIDIA run
+
+On 17 November 2026, after three failed Gemma requests and before any successful
+diagnostic response, substitute `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`
+for both roles. The user authorized running the test with the verified alternative.
+NVIDIA reports data collection during 2019–2025 and release on April 28, 2026;
+these statements occur in a pre-forecast model-card revision. Exact hosted weights
+remain unattested. See ALTERNATIVE_MODEL.md. The model has about 3B active
+parameters; total weights are approximately 31B. Use a fresh run directory,
+`runs/nrsc-nemotron-diagnostic-2026-11-17`, preserve the Gemma failures, and keep
+evidence, prompts, arms, retry policy and scoring unchanged. No outcome label is
+loaded by the forecasting runner.
