@@ -4,6 +4,8 @@
 
 The inventory covers 922 resolved benchmark questions. A coverage-first seed cohort contains 24 current-event questions and 305 checkpoint packets. These are not 305 independent events or a representative benchmark sample. The checkpoint schedule starts from recovered question publication: daily during the first week, then weekly, plus original benchmark rounds. It is not scheduled backwards from the realized outcome.
 
+The latest source expansion is documented in [PERSPECTIVE_EXPANSION.md](PERSPECTIVE_EXPANSION.md), with current counts in `perspective_expansion_summary.json`. Readable narratives are in `event_narratives/`; all checkpoint versions are in `checkpoint_narratives.jsonl`. Earlier teacher forecasts retain their original evidence version and have not been rerun.
+
 ## Temporal evidence and consensus
 
 `original_rounds.json` records original question-file commits and content hashes. `reviewed_sources.jsonl` contains bounded paraphrases of archived sources, their archive timestamps, payload hashes, limitations and supporting text locations. Only captures strictly earlier than each checkpoint enter `checkpoints.jsonl`; the latest eligible version of each URL is selected. Discovery results, unreviewed captures, empty app shells, error pages and later captures do not enter model prompts. Full article payloads and extracted review text remain under ignored `work/`.
@@ -38,6 +40,7 @@ Run these from the repository root. Supply `OPENROUTER_API_KEY` through the envi
 ```sh
 python build_training_inventory.py
 python prepare_training_checkpoints.py
+python build_checkpoint_narratives.py
 python -m unittest discover -q
 python generate_training_teachers.py
 ```
