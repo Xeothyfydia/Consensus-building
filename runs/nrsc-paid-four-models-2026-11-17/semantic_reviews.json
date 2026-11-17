@@ -1,0 +1,1191 @@
+[
+  {
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_slug": "llama31",
+    "snapshot_id": "2026-03-29",
+    "information_cutoff_utc": "2026-03-30T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.6,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "The analyst's assessment that both sides faced tough questions and the Court did not appear clearly inclined toward either side suggests a possible expansion of permissible campaign-finance activity, but the lack of a clear inclination and the unfavorable litigation record for opposing counsel limit confidence in the forecast."
+    },
+    "proposed_output": {
+      "probability": 0.655,
+      "evidence_ids": [
+        "C1",
+        "M1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "The crowd's prediction is slightly more confident than the analyst's, but the analyst's reasoning about the tough questions and unfavorable litigation record for opposing counsel is a valid counterargument.",
+      "counterargument": "The analyst's assessment that both sides faced tough questions and the Court did not appear clearly inclined toward either side suggests a possible expansion of permissible campaign-finance activity, but the lack of a clear inclination and the unfavorable litigation record for opposing counsel limit confidence in the forecast."
+    },
+    "crowd_probability": 0.667,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.6,
+    "raw_updated_probability": 0.655,
+    "naive_blend": 0.6335,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.667,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_slug": "llama31",
+    "snapshot_id": "2026-04-12",
+    "information_cutoff_utc": "2026-04-13T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "The analyst assesses Francisco as making a strong First Amendment and associational-rights case, and both sides faced tough questions, but the Court did not appear clearly inclined toward either side."
+    },
+    "proposed_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "M1",
+        "C1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "The analyst's assessment of Francisco's strong First Amendment and associational-rights case, combined with both sides facing tough questions, suggests a slight increase in the probability of the U.S. Supreme Court further cutting back campaign finance limitations in National Republican Senatorial Committee v. FEC before January 1, 2027.",
+      "counterargument": "Tough questions for both sides limit confidence."
+    },
+    "crowd_probability": 0.6000000000000001,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.7,
+    "raw_updated_probability": 0.65,
+    "naive_blend": 0.65,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.6000000000000001,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_slug": "llama31",
+    "snapshot_id": "2026-05-10",
+    "information_cutoff_utc": "2026-05-11T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "H1",
+        "H2"
+      ],
+      "reason": "Recent decisions and changed contribution rules weaken the earlier doctrinal basis for the limits. Current justices have previously resolved narrow campaign-finance questions on sweeping grounds."
+    },
+    "proposed_output": {
+      "probability": 0.72,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "Crowd's probability is within five percentage points of own estimate, and disagreement is below ten percentage points. No new evidence has been retrieved.",
+      "counterargument": "Own estimate's reasoning is based on recent decisions and changed contribution rules weakening the earlier doctrinal basis for the limits, while the crowd's probability is based on the community prediction."
+    },
+    "crowd_probability": 0.72,
+    "validation_errors": [],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.7,
+    "raw_updated_probability": 0.72,
+    "naive_blend": 0.71,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.72,
+      "controller_override": false,
+      "original_validation_errors_retained": [],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_slug": "llama31",
+    "snapshot_id": "2026-05-24",
+    "information_cutoff_utc": "2026-05-25T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2"
+      ],
+      "reason": "Recent decisions and changed contribution rules weaken the earlier doctrinal basis for the limits, and current justices have previously resolved narrow campaign-finance questions on sweeping grounds."
+    },
+    "proposed_output": {
+      "probability": 0.72,
+      "evidence_ids": [
+        "C1",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "The crowd's estimate is higher than the human analyst's estimate, and the archived evidence supports a more favorable outcome for the National Republican Senatorial Committee.",
+      "counterargument": "However, the archived evidence also highlights the tough questions faced by both sides and the unfavorable litigation record for opposing counsel, which could limit confidence in the outcome."
+    },
+    "crowd_probability": 0.728,
+    "validation_errors": [
+      "Small disagreement must retain anchor"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.72,
+    "naive_blend": 0.6890000000000001,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.728,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Small disagreement must retain anchor"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_slug": "llama31",
+    "snapshot_id": "2026-06-07",
+    "information_cutoff_utc": "2026-06-08T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2"
+      ],
+      "reason": "The recent decisions and changed contribution rules weaken the earlier doctrinal basis for the limits, and the current justices have previously resolved narrow campaign-finance questions on sweeping grounds. The oral argument focused little on standing and mootness despite arguments for dismissal."
+    },
+    "proposed_output": {
+      "probability": 0.77,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The crowd's prediction is slightly higher than the human analyst's estimate, and the disagreement is below ten percentage points. Therefore, the crowd's prediction is kept as the final answer.",
+      "counterargument": "The human analyst's estimate is based on the recent decisions and changed contribution rules weakening the earlier doctrinal basis for the limits, but the crowd's prediction is slightly higher due to the current justices' previous resolutions of narrow campaign-finance questions on sweeping grounds."
+    },
+    "crowd_probability": 0.72,
+    "validation_errors": [
+      "Small disagreement must retain anchor"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.77,
+    "naive_blend": 0.685,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.72,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Small disagreement must retain anchor"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_slug": "llama31",
+    "snapshot_id": "2026-06-21",
+    "information_cutoff_utc": "2026-06-22T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "Recent decisions and changed contribution rules weaken the earlier doctrinal basis for the limits, and current justices have previously resolved narrow campaign-finance questions on sweeping grounds. The administration is not defending coordinated expenditure limits, and the dispute concerns limits on party spending coordinated with candidates."
+    },
+    "proposed_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The community prediction is unchanged, with a probability of 0.65.",
+      "counterargument": "The recent decisions and changed contribution rules weaken the earlier doctrinal basis for the limits, and current justices have previously resolved narrow campaign-finance questions on sweeping grounds."
+    },
+    "crowd_probability": 0.65,
+    "validation_errors": [
+      "Small disagreement must retain anchor"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.7,
+    "naive_blend": 0.65,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.65,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Small disagreement must retain anchor"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "google/gemma-3-12b-it",
+    "model_slug": "gemma3",
+    "snapshot_id": "2026-03-29",
+    "information_cutoff_utc": "2026-03-30T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.6,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "Analyst forecast suggests a strong First Amendment case, though questions for both sides limit confidence. DNC intervention indicates ongoing support for limits, but the administration's lack of defense is notable."
+    },
+    "proposed_output": {
+      "probability": 0.667,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "Disagreement between M1 (0.6) and C1 (0.667) is less than 10 percentage points, fulfilling the criteria for consensus.",
+      "counterargument": "The analyst's assessment of tough questions for both sides limits confidence, suggesting a potential for a different outcome."
+    },
+    "crowd_probability": 0.667,
+    "validation_errors": [],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.6,
+    "raw_updated_probability": 0.667,
+    "naive_blend": 0.6335,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.667,
+      "controller_override": false,
+      "original_validation_errors_retained": [],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "google/gemma-3-12b-it",
+    "model_slug": "gemma3",
+    "snapshot_id": "2026-04-12",
+    "information_cutoff_utc": "2026-04-13T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.6,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "Analyst assessment suggests a plausible First Amendment argument and a challenging litigation record for opponents, though questions for both sides limit confidence. The DNC's intervention indicates continued support for limits, but the administration's lack of defense is notable."
+    },
+    "proposed_output": {
+      "probability": 0.6,
+      "evidence_ids": [
+        "C1",
+        "H1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The crowd estimate (C1) and the analyst estimate (H1) are identical (0.6). No new evidence warrants a change.",
+      "counterargument": "The analyst notes tough questions for both sides, limiting confidence in either outcome."
+    },
+    "crowd_probability": 0.6000000000000001,
+    "validation_errors": [],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.6,
+    "raw_updated_probability": 0.6,
+    "naive_blend": 0.6000000000000001,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.6000000000000001,
+      "controller_override": false,
+      "original_validation_errors_retained": [],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "google/gemma-3-12b-it",
+    "model_slug": "gemma3",
+    "snapshot_id": "2026-05-10",
+    "information_cutoff_utc": "2026-05-11T00:00:00+00:00",
+    "status": "blocked",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "H1 suggests a high likelihood of weakening campaign finance limits due to recent decisions and justices' approach. H2 indicates a strong First Amendment argument and uncertainty in the Court's leaning. A1 confirms the core constitutional question and government's shift. While Colorado I/II tempered expectations, the current context and the government's position suggest a significant chance of a ruling that cuts back on limitations before the cutoff."
+    },
+    "proposed_output": null,
+    "crowd_probability": 0.72,
+    "validation_errors": [
+      "Request failed: gemma3/2026-05-10/after_consensus"
+    ],
+    "model_release_precedes_cutoff": true,
+    "recovery_error": "Request failed: gemma3/2026-05-10/after_consensus_recovery",
+    "initial_probability": 0.65,
+    "raw_updated_probability": null,
+    "naive_blend": 0.685,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "No model update available; do not substitute a forecast.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": null,
+      "controller_override": false,
+      "original_validation_errors_retained": [
+        "Request failed: gemma3/2026-05-10/after_consensus"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "google/gemma-3-12b-it",
+    "model_slug": "gemma3",
+    "snapshot_id": "2026-05-24",
+    "information_cutoff_utc": "2026-05-25T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "H1 suggests a high likelihood of a ruling weakening campaign finance limits, citing justices' past behavior and focus during oral arguments. H2 presents a mixed assessment, but notes the government's shift in position and an unfavorable litigation record for the opposing counsel. A1 confirms the core constitutional question involves party coordinated expenditures, and the government's change in position is significant. While Colorado I and II provide cautionary notes, the overall trend suggests a move toward further liberalization of campaign finance regulations."
+    },
+    "proposed_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "C1",
+        "H1",
+        "H2",
+        "A1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "The crowd estimate (C1) of 0.728 is within ten percentage points of my initial estimate (M1) of 0.65. However, H1's strong argument for a ruling weakening campaign finance limits, combined with H2's assessment of a 60% chance of NRSC prevailing and the government's shift in position (A1), warrants a slight upward adjustment. The overall trend suggests a move toward further liberalization of campaign finance regulations, making a probability of 0.70 more appropriate.",
+      "counterargument": "Colorado I and Colorado II demonstrate that Supreme Court expectations regarding campaign finance can be confounded. A narrow holding or dismissal on standing/mootness remains possible, limiting the scope of any potential change."
+    },
+    "crowd_probability": 0.728,
+    "validation_errors": [
+      "Small disagreement must retain anchor"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.7,
+    "naive_blend": 0.6890000000000001,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.728,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Small disagreement must retain anchor"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "google/gemma-3-12b-it",
+    "model_slug": "gemma3",
+    "snapshot_id": "2026-06-07",
+    "information_cutoff_utc": "2026-06-08T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "H1 suggests a high likelihood of weakening campaign finance limits due to recent decisions and justices' approach. H2 indicates a strong First Amendment argument but acknowledges uncertainty. A1 confirms the core constitutional question and government's shift. While Colorado I/II tempered expectations, the current legal landscape and the government's position suggest a significant probability of a ruling that cuts back on campaign finance limitations before the cutoff."
+    },
+    "proposed_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "C1",
+        "H1",
+        "H2",
+        "A1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "While H2's 60% probability was considered, the crowd's 0.72 and H1's emphasis on the weakening of prior doctrinal basis and the government's shift (A1) warrant a slight increase. The shift in government position is a significant factor, and the crowd's assessment reflects this. The slight difference between C1 and M1 is within the allowed range.",
+      "counterargument": "Colorado I and II demonstrated that Supreme Court campaign finance rulings can be unpredictable, and a narrow ruling or dismissal on standing/mootness remains possible."
+    },
+    "crowd_probability": 0.72,
+    "validation_errors": [
+      "Small disagreement must retain anchor"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.7,
+    "naive_blend": 0.685,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.72,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Small disagreement must retain anchor"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "google/gemma-3-12b-it",
+    "model_slug": "gemma3",
+    "snapshot_id": "2026-06-21",
+    "information_cutoff_utc": "2026-06-22T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "H1 suggests a high likelihood of weakening campaign finance limits due to recent decisions and justices' approach. H2 indicates a strong First Amendment argument but acknowledges uncertainty. A1 confirms the core constitutional question and government's shift. While Colorado I/II tempered expectations, the current legal landscape and the government's position suggest a significant chance of a ruling that cuts back on limitations before the cutoff."
+    },
+    "proposed_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "M1",
+        "C1",
+        "H1",
+        "H2",
+        "A1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The crowd estimate (C1) and my initial estimate (M1) are identical (0.65). No new evidence warrants a shift, and the existing evidence (H1, H2, A1) supports a moderate probability of the Supreme Court cutting back campaign finance limitations. Colorado I/II tempered expectations, but the government's position and the justices' approach suggest a continued likelihood of a ruling impacting these limits.",
+      "counterargument": "Colorado I and Colorado II previously confounded expectations that limits would fall, and standing or mootness could permit deferral or dismissal."
+    },
+    "crowd_probability": 0.65,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.65,
+    "naive_blend": 0.65,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.65,
+      "controller_override": false,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+    "model_slug": "nemotron3",
+    "snapshot_id": "2026-03-29",
+    "information_cutoff_utc": "2026-03-30T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.35,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "Analyst notes Francisco's strong First Amendment argument but acknowledges tough questions for both sides and lack of clear Court inclination, leading to moderate confidence in a partial weakening rather than full expansion."
+    },
+    "proposed_output": {
+      "probability": 0.667,
+      "evidence_ids": [
+        "H1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "H1's reported probability of 0.6 aligns closely with C1's 0.667; disagreement is below 0.1 threshold, so C1 is retained without adjustment.",
+      "counterargument": "Tough questions for both sides limit confidence."
+    },
+    "crowd_probability": 0.667,
+    "validation_errors": [],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.35,
+    "raw_updated_probability": 0.667,
+    "naive_blend": 0.5085,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.667,
+      "controller_override": false,
+      "original_validation_errors_retained": [],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+    "model_slug": "nemotron3",
+    "snapshot_id": "2026-04-12",
+    "information_cutoff_utc": "2026-04-13T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.35,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "Analyst notes Francisco's strong First Amendment argument but acknowledges tough questions for both sides and lack of clear Court inclination, leading to moderate confidence in a partial weakening rather than full expansion."
+    },
+    "proposed_output": {
+      "probability": 0.55,
+      "evidence_ids": [
+        "H1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "H1's analysis notes Francisco's strong First Amendment argument but emphasizes tough questions for both sides and lack of clear Court inclination, leading to moderate confidence in partial weakening rather than full expansion; this aligns with C1's 60% probability but reflects a more cautious stance, shifting M1's 35% estimate upward toward C1 while remaining below it.",
+      "counterargument": "The analyst's assessment of a strong First Amendment case and the Court's indecisiveness supports a higher likelihood of some weakening, but the absence of clear judicial momentum or precedent for full expansion justifies retaining a probability below 60%, preventing full alignment with C1."
+    },
+    "crowd_probability": 0.6000000000000001,
+    "validation_errors": [],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.35,
+    "raw_updated_probability": 0.55,
+    "naive_blend": 0.47500000000000003,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.6000000000000001,
+      "controller_override": true,
+      "original_validation_errors_retained": [],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+    "model_slug": "nemotron3",
+    "snapshot_id": "2026-05-10",
+    "information_cutoff_utc": "2026-05-11T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "Recent analyst forecasts suggest a strong First Amendment case for expansion, but standing/mootness concerns and narrow precedent limits certainty; thus a moderate probability of a decision expanding coordinated spending limits before 2027."
+    },
+    "proposed_output": {
+      "probability": 0.71,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "H1 and H2 provide overlapping but distinct quantitative and qualitative assessments; combined with A1-A3 context, they shift the estimate upward from 0.65 to 0.71, still below the crowd's 0.72 but within five points of it.",
+      "counterargument": "Standing and mootness concerns remain viable; a narrow holding could limit practical impact, potentially reducing the likelihood of a broad expansion of coordinated spending limits."
+    },
+    "crowd_probability": 0.72,
+    "validation_errors": [
+      "Small disagreement must retain anchor"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.71,
+    "naive_blend": 0.685,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.72,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Small disagreement must retain anchor"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+    "model_slug": "nemotron3",
+    "snapshot_id": "2026-05-24",
+    "information_cutoff_utc": "2026-05-25T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "Recent analyst forecasts and legal context suggest a moderate likelihood of a favorable ruling for expansion, but uncertainty remains due to unresolved procedural issues and mixed judicial questioning."
+    },
+    "proposed_output": {
+      "probability": 0.728,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "C1 (0.728) aligns with H1 and H2 qualitative/quantified forecasts (both supporting expansion) and matches A1 context of government abandoning defense, supporting Yes. No new evidence contradicts.",
+      "counterargument": "Standing or mootness could still block decision before Jan 1 2027."
+    },
+    "crowd_probability": 0.728,
+    "validation_errors": [],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.728,
+    "naive_blend": 0.6890000000000001,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.728,
+      "controller_override": false,
+      "original_validation_errors_retained": [],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+    "model_slug": "nemotron3",
+    "snapshot_id": "2026-06-07",
+    "information_cutoff_utc": "2026-06-08T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.55,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "H1 notes weakening doctrinal basis and oral argument focus; H2 shows divided Court with no clear tilt; A1 confirms constitutional issue and government shift; A2 and A3 provide context but no decisive evidence. Combined, these suggest moderate chance of expansion but uncertainty remains."
+    },
+    "proposed_output": {
+      "probability": 0.62,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "H1 and H2 provide qualitative and semi-quantitative signals of moderate pro-expansion tilt; A1 confirms government shift but offers no decisive probability. Combined weight raises estimate from 0.55 to 0.62 while staying within five-point bound of C1.",
+      "counterargument": "C1's 0.72 remains plausible; disagreement (0.10) is at threshold but not exceeding ten points, so no full reconsensus required."
+    },
+    "crowd_probability": 0.72,
+    "validation_errors": [
+      "Proposed final exceeds adjustment cap"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.55,
+    "raw_updated_probability": 0.62,
+    "naive_blend": 0.635,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": true,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.72,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Proposed final exceeds adjustment cap"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+    "model_slug": "nemotron3",
+    "snapshot_id": "2026-06-21",
+    "information_cutoff_utc": "2026-06-22T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "reason": "Analysts note weakening doctrinal basis and potential for expansion of coordination limits, but standing/mootness risks and narrow holdings temper certainty; historical context shows mixed precedent."
+    },
+    "proposed_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2"
+      ],
+      "update_type": "consensus_only",
+      "reason": "H1 and H2 both support 0.65 probability; disagreement is below ten percentage points, so C1 is retained.",
+      "counterargument": "Standing or mootness could permit deferral or dismissal."
+    },
+    "crowd_probability": 0.65,
+    "validation_errors": [],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.65,
+    "naive_blend": 0.65,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.65,
+      "controller_override": false,
+      "original_validation_errors_retained": [],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "openai/gpt-4.1-mini-2025-04-14",
+    "model_slug": "gpt41mini",
+    "snapshot_id": "2026-03-29",
+    "information_cutoff_utc": "2026-03-30T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.55,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "The Supreme Court heard arguments in National Republican Senatorial Committee v. FEC with strong First Amendment and associational-rights claims presented. Both sides faced tough questions, and the Court showed no clear inclination, but the administration's refusal to defend coordinated expenditure limits and the DNC's intervention indicate a contentious issue. The analyst's view suggests a modestly better than even chance of the Court weakening campaign finance limits before 2027."
+    },
+    "proposed_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "M1",
+        "C1",
+        "H1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "The crowd probability (0.667) and human analyst forecast (0.6) are close to the model estimate (0.55), with less than 10 points disagreement. Given the analyst's detailed reasoning about strong First Amendment claims and the administration's refusal to defend coordinated expenditure limits, the probability is adjusted slightly upward to 0.65 to reflect modestly stronger confidence in a Court decision weakening campaign finance limits before 2027.",
+      "counterargument": "The Supreme Court showed no clear inclination during oral arguments and posed tough questions to both sides, limiting confidence in a definitive outcome favoring weakening limits."
+    },
+    "crowd_probability": 0.667,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.55,
+    "raw_updated_probability": 0.65,
+    "naive_blend": 0.6085,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.667,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "openai/gpt-4.1-mini-2025-04-14",
+    "model_slug": "gpt41mini",
+    "snapshot_id": "2026-04-12",
+    "information_cutoff_utc": "2026-04-13T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.55,
+      "evidence_ids": [
+        "H1"
+      ],
+      "reason": "The Supreme Court heard arguments in late 2025 with strong First Amendment and associational-rights claims presented. Both sides faced tough questions, and the administration is not defending the limits, increasing chances of a ruling weakening campaign finance restrictions. However, uncertainty remains due to the challenging questions and lack of clear Court inclination."
+    },
+    "proposed_output": {
+      "probability": 0.6,
+      "evidence_ids": [
+        "M1",
+        "C1",
+        "H1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The crowd probability (0.60) is within 5 percentage points of the model estimate (0.55) and aligns with the human analyst forecast (0.60). All sources emphasize strong First Amendment claims and the administration's lack of defense, supporting a moderate likelihood of the Court weakening campaign finance limits.",
+      "counterargument": "Tough questions faced by both sides and the Court's lack of clear inclination limit confidence in a definitive ruling expanding permissible coordinated spending."
+    },
+    "crowd_probability": 0.6000000000000001,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.55,
+    "raw_updated_probability": 0.6,
+    "naive_blend": 0.5750000000000001,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.6000000000000001,
+      "controller_override": false,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "openai/gpt-4.1-mini-2025-04-14",
+    "model_slug": "gpt41mini",
+    "snapshot_id": "2026-05-10",
+    "information_cutoff_utc": "2026-05-11T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "reason": "Recent expert analysis (H1) notes weakened doctrinal bases and a Court inclined to broad rulings, suggesting a higher chance of cutting back limits. However, prior cases (Colorado I and II) and procedural risks temper confidence. Another analyst (H2) sees strong First Amendment arguments but notes tough questions for both sides, indicating uncertainty. The government’s shift to opposing the limits (A1) and the framing of the case as a First Amendment challenge (A3) support a meaningful chance of a ruling expanding permissible coordinated spending."
+    },
+    "proposed_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "M1",
+        "C1",
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The crowd estimate (0.72) is close to the model's prior (0.65), within the 10% threshold, so consensus is maintained near 0.70. Both qualitative and quantitative human analyses (H1, H2) support a meaningful chance of the Court cutting back limits, reinforced by the government’s shift opposing the limits (A1) and the framing of the case as a First Amendment challenge (A3). The crowd's slightly higher confidence reflects broader community optimism about a ruling expanding permissible coordinated spending.",
+      "counterargument": "Prior precedent (Colorado I and II) and procedural risks such as standing or mootness could limit or delay a broad ruling, and the Court might issue a narrow decision with modest practical effects, tempering confidence in a major rollback."
+    },
+    "crowd_probability": 0.72,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.7,
+    "naive_blend": 0.685,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.72,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "openai/gpt-4.1-mini-2025-04-14",
+    "model_slug": "gpt41mini",
+    "snapshot_id": "2026-05-24",
+    "information_cutoff_utc": "2026-05-25T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "reason": "Recent expert analysis (H1) highlights weakened doctrinal bases and a Court inclined to broad rulings, supporting a likely cutback. However, tough questions and uncertain Court leanings (H2) moderate confidence. The government’s shift to opposing limits (A1) and the framing of the case as a First Amendment challenge to coordinated spending limits (A3) further support a probable expansion of permissible coordinated spending before 2027."
+    },
+    "proposed_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "M1",
+        "C1",
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "update_type": "consensus_only",
+      "reason": "Crowd probability (0.728) is within 10 points of own estimate (0.65), so consensus retained near crowd estimate. Both qualitative and quantitative analysts (H1, H2) support a likely cutback, with government shifting to opposing limits (A1) and case framed as First Amendment challenge (A3).",
+      "counterargument": "Prior cases (Colorado I and II) showed limits might be upheld; standing or mootness issues could delay or narrow ruling; tough questions at oral argument limit confidence in a broad ruling."
+    },
+    "crowd_probability": 0.728,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.7,
+    "naive_blend": 0.6890000000000001,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.728,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "openai/gpt-4.1-mini-2025-04-14",
+    "model_slug": "gpt41mini",
+    "snapshot_id": "2026-06-07",
+    "information_cutoff_utc": "2026-06-08T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "reason": "Recent expert legal analysis (H1) highlights a weakened doctrinal basis and a Court inclined to broad rulings on campaign finance, supporting a likely cutback. However, some uncertainty remains due to past precedent and possible procedural hurdles. The quantitative analyst (H2) notes tough questions for both sides but acknowledges a strong First Amendment argument. The government has shifted to opposing the limits (A1), and the case centers on whether coordinated spending limits violate the First Amendment (A3). Together, these indicate a better-than-even chance the Court will weaken campaign finance limits in this case before 2027."
+    },
+    "proposed_output": {
+      "probability": 0.7,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The crowd estimate (C1) at 0.72 is close to the own estimate (M1) at 0.65, with less than 10 percentage points difference. Both qualitative and quantitative expert analyses (H1, H2) support a better-than-even chance of the Court weakening campaign finance limits, reinforced by the government’s shift to opposing the limits (A1) and the core First Amendment issue (A3). Given the alignment and no new contradictory evidence, the consensus probability is adjusted slightly upward to 0.70 to reflect the crowd’s confidence while respecting expert caution.",
+      "counterargument": "Prior precedent such as Colorado I and II and potential procedural issues like standing or mootness could limit or delay a broad ruling, and a narrow holding might have modest practical effects, tempering certainty."
+    },
+    "crowd_probability": 0.72,
+    "validation_errors": [
+      "Small disagreement must retain anchor"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.7,
+    "naive_blend": 0.685,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": false,
+      "small_disagreement_rule_violated": true,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Reject unsupported or invalid departure; retain anchor.",
+      "raw_proposal_accepted": false,
+      "accepted_final_probability": 0.72,
+      "controller_override": true,
+      "original_validation_errors_retained": [
+        "Small disagreement must retain anchor"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  },
+  {
+    "model_id": "openai/gpt-4.1-mini-2025-04-14",
+    "model_slug": "gpt41mini",
+    "snapshot_id": "2026-06-21",
+    "information_cutoff_utc": "2026-06-22T00:00:00+00:00",
+    "status": "completed_pending_review",
+    "initial_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "reason": "Legal context (A1, A3) shows the case challenges coordinated spending limits; government no longer defends limits (A1, H2). Analysts note weakened doctrinal basis and justices' willingness to broadly rule (H1), though some uncertainty remains (H2). Overall, evidence supports a moderately high chance the Court will weaken campaign finance limits in NRSC v. FEC before 2027."
+    },
+    "proposed_output": {
+      "probability": 0.65,
+      "evidence_ids": [
+        "M1",
+        "C1",
+        "H1",
+        "H2",
+        "A1",
+        "A3"
+      ],
+      "update_type": "consensus_only",
+      "reason": "The crowd forecast (C1) matches the own estimate (M1) at 0.65, both supported by qualitative and quantitative analyst reasoning (H1, H2) and primary legal context (A1, A3). No significant disagreement exists to warrant adjustment.",
+      "counterargument": "Uncertainty remains due to possible narrow holdings, mootness or standing issues, and prior cases (Colorado I and II) that confounded expectations; the Court might issue a limited ruling with modest practical effects."
+    },
+    "crowd_probability": 0.65,
+    "validation_errors": [
+      "Unknown source attribution"
+    ],
+    "model_release_precedes_cutoff": true,
+    "initial_probability": 0.65,
+    "raw_updated_probability": 0.65,
+    "naive_blend": 0.65,
+    "review": {
+      "unknown_source_ids": [],
+      "M1_cited_as_supplied_model_prior": true,
+      "small_disagreement_rule_violated": false,
+      "five_point_cap_violated": false,
+      "no_update_label_inconsistent_with_own_estimate": false,
+      "new_external_evidence_verified": false,
+      "review_decision": "Keep model proposal; it equals the crowd anchor.",
+      "raw_proposal_accepted": true,
+      "accepted_final_probability": 0.65,
+      "controller_override": false,
+      "original_validation_errors_retained": [
+        "Unknown source attribution"
+      ],
+      "source_role_note": "M1 is a supplied model estimate, not an unknown source or human analyst. Citing it for comparison is not by itself misattribution; it cannot establish new external evidence."
+    }
+  }
+]

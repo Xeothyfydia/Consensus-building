@@ -40,7 +40,7 @@ def reserve(ledger,amount):
     return row
 
 
-def call(folder,name,config,payload):
+def call(folder,name,config,payload,*,max_attempts=2):
     folder.mkdir(parents=True,exist_ok=True)
     path=folder/(name+'.json')
     messages=[{'role':'system','content':SYSTEM},{'role':'user','content':json.dumps(payload,ensure_ascii=False)}]
@@ -54,21 +54,23 @@ def call(folder,name,config,payload):
         raise RuntimeError('Failed request already recorded; no silent reset of retry budget')
     record={'request':body,'request_sha256':fingerprint,'requested_model':config['id'],'started_at':pilot.now(),'attempts':[]}
     ledger_path=OUT/'spending_ledger.json'
-    for attempt in range(2):
+    for attempt in range(max_attempts):
         ledger=pilot.read(ledger_path) if ledger_path.exists() else []
         entry=reserve(ledger,upper_bound(messages,config));entry.update(model=config['id'],checkpoint=folder.name,stage=name,attempt=attempt+1)
         pilot.write(ledger_path,ledger)
         req=urllib.request.Request('https://openrouter.ai/api/v1/chat/completions',data=json.dumps(body).encode(),headers={'Authorization':'Bearer '+os.environ['OPENROUTER_API_KEY'],'Content-Type':'application/json'})
         fatal=False
+        fatal_message=None
         try:
             with urllib.request.urlopen(req,timeout=100) as response:obj=json.load(response)
             usage=obj.get('usage',{});cost=usage.get('cost')
             if type(cost) in (int,float) and math.isfinite(cost) and cost>=0:
                 entry.update(charged_or_reserved_usd=cost,reported_cost_usd=cost,settled=True)
             entry.update(response_id=obj.get('id'),actual_model=obj.get('model'),usage=usage)
-            allowed={config['id'],config.get('allowed_actual_alias')}
+            allowed={config['id']}
+            if config.get('allowed_actual_alias'):allowed.add(config['allowed_actual_alias'])
             if obj.get('model') not in allowed:raise RuntimeError('Unexpected served model; stopped')
-            if cost is not None and cost>entry['reserved_usd']+1e-8:raise RuntimeError('Reported charge exceeded conservative bound; stopped')
+            if type(cost) in (int,float) and cost>entry['reserved_usd']+1e-8:raise RuntimeError('Reported charge exceeded conservative bound; stopped')
             content=obj['choices'][0]['message'].get('content')
             # Keep each completed attempt, including invalid/truncated answers.
             record['attempts'].append({'at':pilot.now(),'response_id':obj.get('id'),'actual_model':obj.get('model'),'usage':usage,'finish_reason':obj['choices'][0].get('finish_reason'),'response_content':content})
@@ -87,12 +89,16 @@ def call(folder,name,config,payload):
             entry.update(http_status=exc.code)
             fatal=exc.code not in (429,500,502,503,504)
         except RuntimeError as exc:
-            record['attempts'].append({'at':pilot.now(),'fatal_error':str(exc)});fatal=True
+            record['attempts'].append({'at':pilot.now(),'fatal_error':str(exc)});fatal=True;fatal_message=str(exc)
         except (ValueError,KeyError,IndexError,TypeError,TimeoutError,urllib.error.URLError) as exc:
             record['attempts'].append({'at':pilot.now(),'error_type':type(exc).__name__})
         pilot.write(ledger_path,ledger);pilot.write(path,record)
-        if fatal:break
-        if attempt==0:time.sleep(3)
+        if fatal:
+            if fatal_message:
+                record.update(status='error',completed_at=pilot.now());pilot.write(path,record)
+                raise RuntimeError(fatal_message)
+            break
+        if attempt+1<max_attempts:time.sleep(3)
     record.update(status='error',completed_at=pilot.now());pilot.write(path,record)
     raise RuntimeError('Request failed: '+config['slug']+'/'+folder.name+'/'+name)
 
