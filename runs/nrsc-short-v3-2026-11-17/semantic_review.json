@@ -1,0 +1,22 @@
+{
+  "status": "review_completed",
+  "proposal_accepted": true,
+  "accepted_final_probability": 0.72,
+  "reason": "The model proposes zero adjustment and reports no new evidence justifying a departure from the crowd anchor. Retention is consistent with the evidence gate. No researcher override of the proposed value was necessary.",
+  "retrieved_sources": [
+    "A1",
+    "A3"
+  ],
+  "quality_findings": [
+    "Human source IDs and the model estimate remained separate in the structured outputs.",
+    "The analyst synthesis gave a qualitative direction and no invented combined probability.",
+    "The archival search used only pre-cutoff reviewed summaries, not full-text autonomous web retrieval.",
+    "The first query correctly names the simulated cutoff; the second misspells the commission name as Committee.",
+    "No new case-specific information absent from the analyst packet was demonstrated."
+  ],
+  "limitations": [
+    "Same-event post-hoc rerun, not held-out evaluation.",
+    "No claim that the crowd actually incorporated all source facts, or that all analysts missed anything.",
+    "A zero adjustment is protocol compliance, not evidence of general forecasting skill."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "stage": "analyst_synthesis",
+  "initial_error": "Numeric narrative filter treated known human source IDs H1/H2 as estimates.",
+  "repair": "Strip host-registered human IDs before checking numerical claims, as already done for archived evidence IDs. No probabilities, prompts or raw outputs changed.",
+  "resume": "Reuse request-hash-matched cached independent and synthesis responses."
+}

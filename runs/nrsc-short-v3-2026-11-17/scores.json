@@ -1,0 +1,42 @@
+{
+  "event_id": "42088",
+  "scored_at": "2026-11-17T03:31:08.343065+00:00",
+  "outcome": 1.0,
+  "resolution_record": {
+    "id": "42088",
+    "source": "metaculus",
+    "direction": null,
+    "resolution_date": "2026-06-30",
+    "resolved_to": 1.0,
+    "resolved": true
+  },
+  "resolution_source_sha256": "157839957f05970823c8f0a84e39d1079d1d8344496d299732cacaef5e566ba8",
+  "result_sha256": "75ad9c58aa5e7cb9d35be852637ebd90aa51dd27185b5fa8ac2b6d07c47a9b0f",
+  "formula": "Brier=(p-y)^2; naive_blend=(independent_ai+archived_crowd_consensus)/2",
+  "categories": {
+    "independent_ai": {
+      "probability": 0.25,
+      "brier_score": 0.5625
+    },
+    "archived_crowd_consensus": {
+      "probability": 0.72,
+      "brier_score": 0.0784
+    },
+    "naive_blend": {
+      "probability": 0.485,
+      "brier_score": 0.265225
+    },
+    "two_prong_model_proposal": {
+      "probability": 0.72,
+      "brier_score": 0.0784
+    },
+    "final_after_semantic_review": {
+      "probability": 0.72,
+      "brier_score": 0.0784
+    }
+  },
+  "successful_api_responses": 4,
+  "reported_inference_cost": 0.0,
+  "post_hoc_single_event": true,
+  "accuracy_claim_supported": false
+}

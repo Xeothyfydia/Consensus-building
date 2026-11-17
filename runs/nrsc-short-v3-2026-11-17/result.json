@@ -1,0 +1,40 @@
+{
+  "status": "completed_pending_semantic_review",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "own_estimate_id": "M1",
+  "own_estimate": 0.25,
+  "anchor_id": "C1",
+  "anchor": 0.72,
+  "research_triggered": true,
+  "validated_adjustment": {
+    "anchor": 0.72,
+    "adjustment": 0.0,
+    "final_probability": 0.72,
+    "evidence_ids": [
+      "A1",
+      "A3"
+    ],
+    "new_information_claimed_by_model": false,
+    "counterargument": "Standing, mootness, or a narrow holding could limit the decision's impact, and prior precedent (Colorado II) suggests limits may survive.",
+    "reason": "No new archival evidence beyond the captured sources changes the crowd's assessment, so the probability remains unchanged.",
+    "semantic_evidence_review_required": true
+  },
+  "analyst_probabilities": [
+    {
+      "source_id": "H1",
+      "origin": "human_analyst",
+      "reported_probability": null,
+      "reported_event": "Upholding coordinated expenditure limits is unlikely",
+      "numerically_comparable_to_target": false
+    },
+    {
+      "source_id": "H2",
+      "origin": "human_analyst",
+      "reported_probability": 0.6,
+      "reported_event": "NRSC prevailing",
+      "numerically_comparable_to_target": false
+    }
+  ],
+  "post_hoc_quality_experiment": true,
+  "accuracy_claim_supported": false
+}

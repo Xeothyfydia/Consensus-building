@@ -26,7 +26,11 @@ def run():
     synthesis=pilot.call(OUT,'analyst_synthesis',MODEL,{**ctx,'task':'Summarize human views only. JSON: {"source_ids": [H IDs in input order], "direction": "leans_toward_weaker_limits" or "mixed" or "insufficient", "cautions": brief text without numbers}. Do not invent consensus odds.','human_sources':humans},'guarded_synthesis')
     if set(synthesis)!={'source_ids','direction','cautions'} or synthesis['source_ids']!=[h['source_id'] for h in humans] or synthesis['direction'] not in ['leans_toward_weaker_limits','mixed','insufficient']:raise ValueError('Invalid analyst synthesis schema')
     import re
-    if not isinstance(synthesis['cautions'],str) or re.search(r'\d|percent',synthesis['cautions'],re.I):raise ValueError('Numerical human claims forbidden in narrative')
+    if not isinstance(synthesis['cautions'],str):raise ValueError('Cautions must be text')
+    caution_text=synthesis['cautions']
+    for human in humans:
+        caution_text=re.sub(r'\b'+re.escape(human['source_id'])+r'\b','SOURCE',caution_text)
+    if re.search(r'\d|percent',caution_text,re.I):raise ValueError('Numerical human claims forbidden in narrative')
     trigger=need_research(independent['probability'],anchor)
     # Query only pre-reviewed archived summaries, never current pages or search snippets.
     pool=[]
