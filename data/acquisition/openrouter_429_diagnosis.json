@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-11-17T02:58:36.336883+00:00",
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "diagnostic_requests": 1,
+  "max_output_tokens": 8,
+  "paid_routes_allowed": false,
+  "http_status": 429,
+  "error_message": "Provider returned error",
+  "limit_source": "upstream_provider_shared_pool",
+  "provider_name": "Google AI Studio",
+  "provider_message": "The free model is temporarily rate-limited upstream.",
+  "retry_after_header": null,
+  "rate_limit_reset_header": null,
+  "conclusion": "The reproduced error is a shared upstream provider limit, not exhaustion of the reported OpenRouter daily quota. Earlier saved 429 codes lack metadata, so identical cause for those requests is likely but cannot be established retrospectively."
+}
