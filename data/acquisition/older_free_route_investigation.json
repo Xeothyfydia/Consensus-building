@@ -1,0 +1,877 @@
+{
+  "checked_at_utc": "2026-11-17T06:25:06.000016+00:00",
+  "catalog_lookup": {
+    "url": "https://openrouter.ai/api/v1/models",
+    "http_status": 200,
+    "response_sha256": "e60dc81220cd8b0ee633e0cd9d52974d2943b6046685ee919795f25b46934dd3"
+  },
+  "catalog_model_count": 470,
+  "old_free_text_catalog_entries": [
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "created": 1777393095,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "created": 1775227989,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "created": 1775148486,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "openrouter/free",
+      "created": 1769917427,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    }
+  ],
+  "user_catalog_lookup": {
+    "url": "https://openrouter.ai/api/v1/models/user",
+    "http_status": 200,
+    "response_sha256": "359eb5a76e66ca760f26b9bd492f6cef74bd4f14a5df4d7df6aa8965e83297cd"
+  },
+  "user_catalog_model_count": 435,
+  "old_free_text_user_entries": [
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "created": 1777393095,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "created": 1775227989,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "created": 1775148486,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "openrouter/free",
+      "created": 1769917427,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    }
+  ],
+  "old_alias_checks": [
+    {
+      "model_id": "meta-llama/llama-3.1-8b-instruct:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/meta-llama/llama-3.1-8b-instruct:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "31c502ec60cf2e61a284562dd544690afdc1fd8a03ac8919b87a77c6076d62bb"
+      },
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "meta-llama/llama-3.2-1b-instruct:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/meta-llama/llama-3.2-1b-instruct:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "c80e3e94f51e00f31fe40e2763de7386b3c24c5f53011c477a3c6b21f9dcdd7c"
+      },
+      "name": "Meta: Llama 3.2 1B Instruct",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "meta-llama/llama-3.2-3b-instruct:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/meta-llama/llama-3.2-3b-instruct:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "7796f817533a4dda0244a8502005575f398a378ed78ad5233681e2506a381949"
+      },
+      "name": "Meta: Llama 3.2 3B Instruct",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "google/gemma-3-4b-it:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/google/gemma-3-4b-it:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "eb1a9a3e6e94213e9933f95e96104687f892263a700c4ff5fb52b9a837be6dda"
+      },
+      "name": "Google: Gemma 3 4B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "google/gemma-3-12b-it:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/google/gemma-3-12b-it:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "1170f9701198a070c404e2c51a22ed9f7b038453097ae6a438f5ab6f9e91fa39"
+      },
+      "name": "Google: Gemma 3 12B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "google/gemma-3n-e4b-it:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/google/gemma-3n-e4b-it:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "6f90382f2599a9304d0380dafde1297378006bfc7158e8243d6e5ce4e770927e"
+      },
+      "name": "Google: Gemma 3n 4B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "qwen/qwen3-4b:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-4b:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "e1ddae52600930cdf672506695b8de3fa63964ae76138e9da634308ca8db8129"
+      },
+      "name": "Qwen: Qwen3 4B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "qwen/qwen3-8b:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-8b:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "ae22c0263431b3312662cb848f0924dd6bbb46909c243fff01847d59078b285b"
+      },
+      "name": "Qwen: Qwen3 8B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "qwen/qwen3-14b:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-14b:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "5d6284fb23efe72071f71b6956a730d0cec3f9e55e77c78abd3f137b8953c622"
+      },
+      "name": "Qwen: Qwen3 14B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "qwen/qwen3-30b-a3b:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-30b-a3b:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "12ae03b37f8a952826f7e3e3b57384a2ac3940445398be2e674f6ceb2ce4e6a7"
+      },
+      "name": "Qwen: Qwen3 30B A3B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "mistralai/mistral-small-3.1-24b-instruct:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-small-3.1-24b-instruct:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "c77fa95504c0e0ef4b810be98678f58cf08f1cd0c007ebc9df4d8bc14cec7298"
+      },
+      "name": "Mistral: Mistral Small 3.1 24B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "nvidia/nemotron-3-nano-30b-a3b:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/nvidia/nemotron-3-nano-30b-a3b:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "28540b9bb242f70ffa5d16d50727e72deca4e93695d73e5df6919b6def4de7b0"
+      },
+      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "openai/gpt-oss-20b:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/openai/gpt-oss-20b:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "d8a63fa70c7b02f61308c411331b3d0ae17ed17cf44d22164bfbcc7594f238b1"
+      },
+      "name": "OpenAI: gpt-oss-20b",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "microsoft/phi-4-reasoning-plus:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/microsoft/phi-4-reasoning-plus:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "eaf4f0c5051efa6408ae0a7c202d844c9f099d08753533cc4899eda6495f5372"
+      },
+      "name": "Microsoft: Phi 4 Reasoning Plus",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "deepseek/deepseek-r1-0528-qwen3-8b:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-r1-0528-qwen3-8b:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "afa04c185ebe3ebbfa4c6ca076f3da4a2bffb95489d21d3f5a8b8b9826174421"
+      },
+      "name": "DeepSeek: DeepSeek R1 0528 Qwen3 8B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "arcee-ai/trinity-mini:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/arcee-ai/trinity-mini:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "88440eb1a2fa92d6dfff0f38a671c48155594b942a7d165cd2766b4c729d4ef8"
+      },
+      "name": "Arcee AI: Trinity Mini",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "liquid/lfm-2.5-1.2b-instruct:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/liquid/lfm-2.5-1.2b-instruct:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "0ae96f55c8658b279d6b778984abdc90eecc60ad1173c5fd03a4d48fe22150e6"
+      },
+      "name": "LiquidAI: LFM2.5-1.2B-Instruct",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "stepfun/step-3.5-flash:free",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/stepfun/step-3.5-flash:free/endpoints",
+        "http_status": 200,
+        "response_sha256": "2a6a1103e5ba43b9c4e31744e70d479156e9c27ce7d13c3f25522a6e271f1a17"
+      },
+      "name": "StepFun: Step 3.5 Flash",
+      "endpoint_count": 0,
+      "endpoints": []
+    }
+  ],
+  "inference_probes": [
+    {
+      "model_id": "meta-llama/llama-3.1-8b-instruct:free",
+      "paid_fallbacks_forbidden": true,
+      "http_status": 404,
+      "message": "This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.1-8b-instruct",
+      "limit_source": null
+    },
+    {
+      "model_id": "qwen/qwen3-4b:free",
+      "paid_fallbacks_forbidden": true,
+      "http_status": 404,
+      "message": "qwen/qwen3-4b:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models",
+      "limit_source": null
+    },
+    {
+      "model_id": "google/gemma-3-4b-it:free",
+      "paid_fallbacks_forbidden": true,
+      "http_status": 404,
+      "message": "This model is unavailable for free. The paid version is available now - use this slug instead: google/gemma-3-4b-it",
+      "limit_source": null
+    }
+  ],
+  "scope": "Bounded check of eighteen plausible historical free aliases, not proof that every possible alias is unavailable. Catalog created dates are route-listing dates, not training cutoffs. openrouter/free is a router, not a fixed historical model.",
+  "base_id_endpoint_checks": [
+    {
+      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/meta-llama/llama-3.1-8b-instruct/endpoints",
+        "http_status": 200,
+        "response_sha256": "c1e3b5e4748e150048a18c818a9875e51ee1d1c7fb5b1a7fe111f17ed1f9fc6d"
+      },
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "endpoint_count": 4,
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000002",
+            "completion": "0.00000004",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "Groq",
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0.00000008",
+            "input_cache_read": "0.000000025",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "Cloudflare",
+          "pricing": {
+            "prompt": "0.000000152",
+            "completion": "0.000000287",
+            "discount": 0
+          },
+          "status": -2
+        },
+        {
+          "provider_name": "CoreWeave",
+          "pricing": {
+            "prompt": "0.00000022",
+            "completion": "0.00000022",
+            "input_cache_read": "0.00000022",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "meta-llama/llama-3.2-1b-instruct",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/meta-llama/llama-3.2-1b-instruct/endpoints",
+        "http_status": 200,
+        "response_sha256": "0383df54ac6075cd46bac4ef926f05ffde620f69b8f865eb7f1da0cbda3fbf38"
+      },
+      "name": "Meta: Llama 3.2 1B Instruct",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Cloudflare",
+          "pricing": {
+            "prompt": "0.000000027",
+            "completion": "0.000000201",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "meta-llama/llama-3.2-3b-instruct",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/meta-llama/llama-3.2-3b-instruct/endpoints",
+        "http_status": 200,
+        "response_sha256": "fc2b390e86c703694188a35b5aa819270f07408f98a4f5aea34ef4c4c9113905"
+      },
+      "name": "Meta: Llama 3.2 3B Instruct",
+      "endpoint_count": 2,
+      "endpoints": [
+        {
+          "provider_name": "Parasail",
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0.00000033",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "Cloudflare",
+          "pricing": {
+            "prompt": "0.0000000509",
+            "completion": "0.000000335",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "google/gemma-3-4b-it",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/google/gemma-3-4b-it/endpoints",
+        "http_status": 200,
+        "response_sha256": "5c7b899b3becf4158ea8a9267bf0fb87761c08fc87c6cbec4dd59802efd7c819"
+      },
+      "name": "Google: Gemma 3 4B",
+      "endpoint_count": 4,
+      "endpoints": [
+        {
+          "provider_name": "Parasail",
+          "pricing": {
+            "prompt": "0.00000004",
+            "completion": "0.00000005",
+            "input_cache_read": "0.00000002",
+            "discount": 0
+          },
+          "status": -5
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000004",
+            "completion": "0.00000008",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0.0000001",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.00000015",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "google/gemma-3-12b-it",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/google/gemma-3-12b-it/endpoints",
+        "http_status": 200,
+        "response_sha256": "3b826d01a55e7dc5f64b7df8447ce2e0dc3dfe08ea8b88302881fea5bd960892"
+      },
+      "name": "Google: Gemma 3 12B",
+      "endpoint_count": 4,
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000004",
+            "completion": "0.00000012",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0.00000015",
+            "discount": 0
+          },
+          "status": -2
+        },
+        {
+          "provider_name": "NextBit",
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.00000015",
+            "input_cache_read": "0.00000005",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.000000225",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "google/gemma-3n-e4b-it",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/google/gemma-3n-e4b-it/endpoints",
+        "http_status": 200,
+        "response_sha256": "98fefdba9c8a1beb7947253e70a12ad04fc120978ecd505ac6b29f82a22cf64b"
+      },
+      "name": "Google: Gemma 3n 4B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "qwen/qwen3-4b",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-4b/endpoints",
+        "http_status": 200,
+        "response_sha256": "a1f14f720a358162c5ad79174c66a7b20526fcdd515f30beaeabc9c29a1fce76"
+      },
+      "name": "Qwen: Qwen3 4B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "qwen/qwen3-8b",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-8b/endpoints",
+        "http_status": 200,
+        "response_sha256": "dd573900d209ac8bdb9038af67d92fcf320d24b800318c9b038508ce71f21d63"
+      },
+      "name": "Qwen: Qwen3 8B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "qwen/qwen3-14b",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-14b/endpoints",
+        "http_status": 200,
+        "response_sha256": "c2184e07bd69e8fbf863e4523778961b6147ac1ff10e12e77d7c4ca2a80a33f4"
+      },
+      "name": "Qwen: Qwen3 14B",
+      "endpoint_count": 4,
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.000000096",
+            "completion": "0.000000192",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "NextBit",
+          "pricing": {
+            "prompt": "0.0000001",
+            "completion": "0.00000022",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000012",
+            "completion": "0.00000024",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000018",
+            "completion": "0.00000036",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "qwen/qwen3-30b-a3b",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-30b-a3b/endpoints",
+        "http_status": 200,
+        "response_sha256": "367986147a51b24b9f038afc48fceabbdde645d23d0aaadc516d986e80b542ee"
+      },
+      "name": "Qwen: Qwen3 30B A3B",
+      "endpoint_count": 3,
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.000000096",
+            "completion": "0.0000004",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000012",
+            "completion": "0.0000005",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000018",
+            "completion": "0.00000075",
+            "discount": 0
+          },
+          "status": -5
+        }
+      ]
+    },
+    {
+      "model_id": "mistralai/mistral-small-3.1-24b-instruct",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-small-3.1-24b-instruct/endpoints",
+        "http_status": 200,
+        "response_sha256": "63c146dc5d1f65124327384b6869105b4b53c6c1cfe9936da5c952048cd8e17b"
+      },
+      "name": "Mistral: Mistral Small 3.1 24B",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Cloudflare",
+          "pricing": {
+            "prompt": "0.000000351",
+            "completion": "0.000000555",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/nvidia/nemotron-3-nano-30b-a3b/endpoints",
+        "http_status": 200,
+        "response_sha256": "2ce7674b16561f0000558c1faa09c1344f92f430d7380c469f7a463de0b69539"
+      },
+      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+      "endpoint_count": 1,
+      "endpoints": [
+        {
+          "provider_name": "Nebius",
+          "pricing": {
+            "prompt": "0.00000006",
+            "completion": "0.00000024",
+            "input_cache_read": "0.000000012",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "openai/gpt-oss-20b",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/openai/gpt-oss-20b/endpoints",
+        "http_status": 200,
+        "response_sha256": "7343882ed7590e09bd105e074679cb280377df54e803294b46fd7d4c5588c4d7"
+      },
+      "name": "OpenAI: gpt-oss-20b",
+      "endpoint_count": 12,
+      "endpoints": [
+        {
+          "provider_name": "Darkbloom",
+          "pricing": {
+            "prompt": "0.000000018",
+            "completion": "0.00000009",
+            "input_cache_read": "0.000000009",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "AkashML",
+          "pricing": {
+            "prompt": "0.000000018",
+            "completion": "0.00000009",
+            "input_cache_read": "0.000000009",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "PrimeIntellect",
+          "pricing": {
+            "prompt": "0.00000002",
+            "completion": "0.00000003",
+            "input_cache_read": "0.000000018",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.000000024",
+            "completion": "0.000000112",
+            "input_cache_read": "0.000000012",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DekaLLM",
+          "pricing": {
+            "prompt": "0.000000029",
+            "completion": "0.00000014",
+            "input_cache_read": "0.000000029",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "CoreWeave",
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.00000013",
+            "input_cache_read": "0.00000003",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "DeepInfra",
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.00000014",
+            "input_cache_read": "0.000000015",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "Parasail",
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.00000015",
+            "input_cache_read": "0.00000002",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "SiliconFlow",
+          "pricing": {
+            "prompt": "0.00000004",
+            "completion": "0.00000018",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "Amazon Bedrock",
+          "pricing": {
+            "prompt": "0.00000007",
+            "completion": "0.00000015",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "Amazon Bedrock",
+          "pricing": {
+            "prompt": "0.00000007",
+            "completion": "0.00000015",
+            "discount": 0
+          },
+          "status": 0
+        },
+        {
+          "provider_name": "Groq",
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000375",
+            "discount": 0
+          },
+          "status": 0
+        }
+      ]
+    },
+    {
+      "model_id": "microsoft/phi-4-reasoning-plus",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/microsoft/phi-4-reasoning-plus/endpoints",
+        "http_status": 200,
+        "response_sha256": "eb2a416b4522b904ca5fc205cd44bea09b643c0aa2718bd5a2cfbf58a5273f5b"
+      },
+      "name": "Microsoft: Phi 4 Reasoning Plus",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "deepseek/deepseek-r1-0528-qwen3-8b",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-r1-0528-qwen3-8b/endpoints",
+        "http_status": 200,
+        "response_sha256": "bae949bb023d069eaf8f208d113509ed90c41b2eb505653df5652ea0296cc6fe"
+      },
+      "name": "DeepSeek: DeepSeek R1 0528 Qwen3 8B",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "arcee-ai/trinity-mini",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/arcee-ai/trinity-mini/endpoints",
+        "http_status": 200,
+        "response_sha256": "e55af02c1f1c221038d5f5d042c2063588ba64e7c45aa62532f72ad03b5681cf"
+      },
+      "name": "Arcee AI: Trinity Mini",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "liquid/lfm-2.5-1.2b-instruct",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/liquid/lfm-2.5-1.2b-instruct/endpoints",
+        "http_status": 200,
+        "response_sha256": "6794c6ccea6a50fd422998b888bac237e47099fb0cf9b1f6e89027b36d24f70e"
+      },
+      "name": "LiquidAI: LFM2.5-1.2B-Instruct",
+      "endpoint_count": 0,
+      "endpoints": []
+    },
+    {
+      "model_id": "stepfun/step-3.5-flash",
+      "lookup": {
+        "url": "https://openrouter.ai/api/v1/models/stepfun/step-3.5-flash/endpoints",
+        "http_status": 200,
+        "response_sha256": "54604af9a4309ca06a27f164df8d1dc40094e0dd926df829ffb188c087fbe011"
+      },
+      "name": "StepFun: Step 3.5 Flash",
+      "endpoint_count": 0,
+      "endpoints": []
+    }
+  ],
+  "zero_price_base_endpoints_found": [],
+  "filtered_catalog_lookup": {
+    "url": "https://openrouter.ai/api/v1/models?max_price=0",
+    "http_status": 200,
+    "response_sha256": "a159d97813ef74c436e4ccf78eb3e43150c2ddc6c90e3f9430fc258bb7587dc2"
+  },
+  "filtered_catalog_zero_price_text_ids": [
+    "inclusionai/ling-3.2-flash:free",
+    "baidu/ernie-5.5-flash-preview:free",
+    "thinkingmachines/inkling-2-small:free",
+    "liquid/lfm-3-1.7b:free",
+    "particle-ai/particle-1:free",
+    "recursive/flint-v1.0:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "dots-studio/dots-3-note-preview:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "cohere/north-mini-code:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "google/gemma-4-26b-a4b-it:free",
+    "google/gemma-4-31b-it:free"
+  ]
+}
