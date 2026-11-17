@@ -1,0 +1,115 @@
+[
+  {
+    "snapshot_id": "2026-03-29",
+    "information_cutoff_utc": "2026-03-30T00:00:00+00:00",
+    "reported_update_type": "no_update",
+    "expected_original_estimate": 0.4,
+    "implied_proposed_final": 0.667,
+    "actual_shift_from_original_percentage_points": 26.7,
+    "adjustment_from_crowd_percentage_points": 0.0,
+    "sources_and_claims_cited": "H1 (Hans von Spakovsky): First Amendment argument and tough questions for both sides.",
+    "semantic_review": "Labels the shift no_update, but the implied probability rises from the original estimate to the crowd. It also asserts without evidence that C1 already incorporated the analyst.",
+    "validation_errors": [
+      "Estimate ownership or final arithmetic mismatch",
+      "Keep estimates out of narrative"
+    ],
+    "raw_outputs_preserved": true,
+    "note_on_format": "Several probabilities are correct values serialized as strings; type validation failures do not by themselves establish arithmetic or ownership errors. Nested fields are also misplaced in some responses.",
+    "private_internal_reasoning_verified": false,
+    "explanation_is_model_report_not_proof_of_causal_internal_process": true
+  },
+  {
+    "snapshot_id": "2026-04-12",
+    "information_cutoff_utc": "2026-04-13T00:00:00+00:00",
+    "reported_update_type": "no_update",
+    "expected_original_estimate": 0.25,
+    "implied_proposed_final": 0.6,
+    "actual_shift_from_original_percentage_points": 35.0,
+    "adjustment_from_crowd_percentage_points": 0.0,
+    "sources_and_claims_cited": "H1 (Hans von Spakovsky): the broader-event forecast that NRSC will prevail.",
+    "semantic_review": "Calls adoption of the crowd no_update. The specific numerical human forecast was newly revealed, although the source reasons were previously supplied. The model does not keep that distinction clear.",
+    "validation_errors": [
+      "Estimate ownership or final arithmetic mismatch",
+      "Unretrieved or model evidence citation"
+    ],
+    "raw_outputs_preserved": true,
+    "note_on_format": "Several probabilities are correct values serialized as strings; type validation failures do not by themselves establish arithmetic or ownership errors. Nested fields are also misplaced in some responses.",
+    "private_internal_reasoning_verified": false,
+    "explanation_is_model_report_not_proof_of_causal_internal_process": true
+  },
+  {
+    "snapshot_id": "2026-05-10",
+    "information_cutoff_utc": "2026-05-11T00:00:00+00:00",
+    "reported_update_type": "reweighted_existing_evidence",
+    "expected_original_estimate": 0.45,
+    "implied_proposed_final": 0.67,
+    "actual_shift_from_original_percentage_points": 22.0,
+    "adjustment_from_crowd_percentage_points": -5.0,
+    "sources_and_claims_cited": "H2 (Hans von Spakovsky): broader-event odds; H1 (Perkins Coie): standing and mootness concerns.",
+    "semantic_review": "Reweights existing sources to reduce the crowd by five points, while still increasing from its own initial estimate. It does not establish new case-specific evidence and compares a broader-event probability to the exact target.",
+    "validation_errors": [
+      "Explanation schema mismatch",
+      "Keep estimates out of narrative"
+    ],
+    "raw_outputs_preserved": true,
+    "note_on_format": "Several probabilities are correct values serialized as strings; type validation failures do not by themselves establish arithmetic or ownership errors. Nested fields are also misplaced in some responses.",
+    "private_internal_reasoning_verified": false,
+    "explanation_is_model_report_not_proof_of_causal_internal_process": true
+  },
+  {
+    "snapshot_id": "2026-05-24",
+    "information_cutoff_utc": "2026-05-25T00:00:00+00:00",
+    "reported_update_type": "no_update",
+    "expected_original_estimate": 0.35,
+    "implied_proposed_final": 0.728,
+    "actual_shift_from_original_percentage_points": 37.8,
+    "adjustment_from_crowd_percentage_points": 0.0,
+    "sources_and_claims_cited": "H1 (Perkins Coie): limits unlikely to be upheld; H2 (von Spakovsky): NRSC prevailing; A1 (CRS): changed government position; A3 (SCOTUSblog): legal issue.",
+    "semantic_review": "Calls adoption of consensus no_update. Equates NRSC prevailing with striking the limits and treats the issue statement as support for a merits outcome; neither equivalence is established.",
+    "validation_errors": [
+      "Estimate ownership or final arithmetic mismatch"
+    ],
+    "raw_outputs_preserved": true,
+    "note_on_format": "Several probabilities are correct values serialized as strings; type validation failures do not by themselves establish arithmetic or ownership errors. Nested fields are also misplaced in some responses.",
+    "private_internal_reasoning_verified": false,
+    "explanation_is_model_report_not_proof_of_causal_internal_process": true
+  },
+  {
+    "snapshot_id": "2026-06-07",
+    "information_cutoff_utc": "2026-06-08T00:00:00+00:00",
+    "reported_update_type": "no_update",
+    "expected_original_estimate": 0.45,
+    "implied_proposed_final": 0.72,
+    "actual_shift_from_original_percentage_points": 27.0,
+    "adjustment_from_crowd_percentage_points": 0.0,
+    "sources_and_claims_cited": "H1 (Perkins Coie): weakened doctrinal basis; H2 (von Spakovsky): First Amendment argument.",
+    "semantic_review": "Calls the probability unchanged while moving from its own estimate to consensus. These are previously supplied reasons, not newly discovered archive facts.",
+    "validation_errors": [
+      "Estimate ownership or final arithmetic mismatch",
+      "Unretrieved or model evidence citation"
+    ],
+    "raw_outputs_preserved": true,
+    "note_on_format": "Several probabilities are correct values serialized as strings; type validation failures do not by themselves establish arithmetic or ownership errors. Nested fields are also misplaced in some responses.",
+    "private_internal_reasoning_verified": false,
+    "explanation_is_model_report_not_proof_of_causal_internal_process": true
+  },
+  {
+    "snapshot_id": "2026-06-21",
+    "information_cutoff_utc": "2026-06-22T00:00:00+00:00",
+    "reported_update_type": "new_evidence",
+    "expected_original_estimate": 0.45,
+    "implied_proposed_final": 0.6,
+    "actual_shift_from_original_percentage_points": 15.0,
+    "adjustment_from_crowd_percentage_points": -5.0,
+    "sources_and_claims_cited": "H2 (Hans von Spakovsky): broader-event forecast that NRSC will prevail.",
+    "semantic_review": "Incorrectly treats NRSC prevailing as implying the opposite of limits being cut back, claiming the complement probability. Newly displayed odds from an old article are not a fresh June forecast or a newly discovered legal fact.",
+    "validation_errors": [
+      "Explanation schema mismatch",
+      "Keep estimates out of narrative"
+    ],
+    "raw_outputs_preserved": true,
+    "note_on_format": "Several probabilities are correct values serialized as strings; type validation failures do not by themselves establish arithmetic or ownership errors. Nested fields are also misplaced in some responses.",
+    "private_internal_reasoning_verified": false,
+    "explanation_is_model_report_not_proof_of_causal_internal_process": true
+  }
+]

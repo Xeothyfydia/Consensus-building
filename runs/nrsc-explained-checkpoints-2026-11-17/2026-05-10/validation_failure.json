@@ -1,0 +1,34 @@
+{
+  "errors": [
+    "Explanation schema mismatch",
+    "Keep estimates out of narrative"
+  ],
+  "proposal": {
+    "adjustment": -0.05,
+    "evidence_ids": [],
+    "new_information": false,
+    "counterargument": "Standing/mootness concerns and prior case confusions reduce the crowd's high confidence.",
+    "reason": "The crowd's 72% estimate appears overly optimistic; a quantified analyst gives a 60% chance and qualitative analyses note procedural hurdles, suggesting a lower probability.",
+    "update_explanation": {
+      "original_estimate": "0.45",
+      "consensus_estimate": "0.72",
+      "proposed_final_estimate": "0.67",
+      "update_type": "reweighted_existing_evidence",
+      "drivers": [
+        {
+          "source_id": "H2",
+          "specific_fact": "Quantified analyst assigns 60% chance of NRSC prevailing, lower than crowd's 72%.",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "Reduces perceived likelihood compared to crowd estimate."
+        },
+        {
+          "source_id": "H1",
+          "specific_fact": "Qualitative analyst notes limited oral argument on standing/mootness and prior case confusions, suggesting procedural hurdles.",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "Introduces uncertainty that lowers probability."
+        }
+      ]
+    },
+    "what_changed": "Adjusted C1 downward by 0.05 after reweighting H2's 60% estimate and H1's procedural concerns, reflecting a more cautious view than the crowd's initial 72%."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "errors": [
+    "Explanation schema mismatch",
+    "Keep estimates out of narrative"
+  ],
+  "proposal": {
+    "adjustment": -0.05,
+    "evidence_ids": [],
+    "new_information": true,
+    "counterargument": "H2’s 60% estimate that NRSC will prevail suggests the Court is more likely to uphold existing limits than to strike them down.",
+    "reason": "The crowd’s 65% estimate was based on earlier qualitative signals; the quantified analyst’s 60% estimate that NRSC will win provides stronger evidence that a clear cut‑back is less probable, prompting a downward adjustment.",
+    "update_explanation": {
+      "original_estimate": "0.45",
+      "consensus_estimate": "0.65",
+      "proposed_final_estimate": "0.60",
+      "update_type": "new_evidence"
+    },
+    "drivers": [
+      {
+        "source_id": "H2",
+        "specific_fact": "The analyst assigns a 60% chance that the NRSC will prevail, implying a 40% chance the Court will cut back the coordinated spending limits.",
+        "already_supplied_before_consensus": false,
+        "change_in_assessment": "Reduces the estimated probability of a cut‑back by about 5 percentage points."
+      }
+    ],
+    "what_changed": "New quantitative analyst forecast (H2) lowers the crowd’s probability by 5 percentage points."
+  }
+}

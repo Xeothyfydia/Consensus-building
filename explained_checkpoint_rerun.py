@@ -25,10 +25,12 @@ def validate_explanation(obj,own,anchor,known_ids):
         if set(d)!={'source_id','specific_fact','already_supplied_before_consensus','change_in_assessment'} or d['source_id'] not in known_ids:raise ValueError('Unknown attribution')
         if type(d['already_supplied_before_consensus']) is not bool:raise ValueError('Invalid prior-exposure flag')
         if not all(isinstance(d[k],str) and d[k].strip() for k in ['specific_fact','change_in_assessment']):raise ValueError('Missing specific fact or effect')
-        expected=d['source_id']!='C1'
-        if d['already_supplied_before_consensus']!=expected:raise ValueError('Source exposure misreported')
+        if d['source_id']=='C1' and d['already_supplied_before_consensus']:raise ValueError('Crowd number was not supplied initially')
+        if d['source_id'].startswith('A') and not d['already_supplied_before_consensus']:raise ValueError('Archived context was already supplied')
+        # H sources mix previously supplied reasoning and newly revealed odds;
+        # a fact-specific human exposure claim requires semantic review.
     if x['update_type']=='no_update' and abs(x['proposed_final_estimate']-own)>1e-8:raise ValueError('Claims no update despite changing probability')
-    if x['update_type']=='new_evidence':raise ValueError('No unseen archive evidence exists in this fixed pool')
+    if x['update_type']=='new_evidence' and x['drivers'] and all(d['already_supplied_before_consensus'] for d in x['drivers']):raise ValueError('Claims new evidence but all cited facts were already supplied')
     return x
 
 def run():

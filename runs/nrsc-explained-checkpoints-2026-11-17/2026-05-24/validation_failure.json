@@ -1,0 +1,48 @@
+{
+  "errors": [
+    "Estimate ownership or final arithmetic mismatch"
+  ],
+  "proposal": {
+    "adjustment": 0.0,
+    "evidence_ids": [
+      "A1",
+      "A3"
+    ],
+    "new_information": false,
+    "counterargument": "Potential standing or mootness issues could delay or dismiss the case, and a narrow ruling might only modestly affect coordination limits.",
+    "reason": "The crowd's high probability reflects strong qualitative analyst consensus that the Court is likely to strike down the limits, with no new evidence indicating a lower likelihood.",
+    "update_explanation": {
+      "original_estimate": "0.35",
+      "consensus_estimate": "0.728",
+      "proposed_final_estimate": "0.728",
+      "update_type": "no_update",
+      "drivers": [
+        {
+          "source_id": "H1",
+          "specific_fact": "Qualitative analyst states that upholding the coordinated expenditure limits seems unlikely, indicating expectation of a decision striking down the limits.",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "Supports high probability of Yes, reinforcing C1."
+        },
+        {
+          "source_id": "H2",
+          "specific_fact": "Quantified analyst assigns 60% chance that NRSC will prevail (i.e., strike down limits).",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "Provides numeric support for Yes, aligning with C1."
+        },
+        {
+          "source_id": "A1",
+          "specific_fact": "Congressional Research Service notes the government changed from defending to arguing the limits are unconstitutional, indicating a likely legal shift.",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "Underscores likelihood of a favorable outcome for the petition."
+        },
+        {
+          "source_id": "A3",
+          "specific_fact": "SCOTUSblog frames the case as whether statutory coordinated expenditure limits violate the First Amendment.",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "Defines the legal question, supporting the expectation of a decision on the merits."
+        }
+      ],
+      "what_changed": "No adjustment; C1 remains unchanged as existing evidence already supports a high probability of the Supreme Court striking down the limits."
+    }
+  }
+}

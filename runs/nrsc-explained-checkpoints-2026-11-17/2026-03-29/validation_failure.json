@@ -1,0 +1,101 @@
+{
+  "errors": [
+    "Estimate ownership or final arithmetic mismatch",
+    "Keep estimates out of narrative"
+  ],
+  "proposal": {
+    "adjustment": 0.0,
+    "evidence_ids": [],
+    "new_information": false,
+    "counterargument": "No new archived evidence changes the outlook; C1 already reflects the human analyst's 60% estimate and the factual context was supplied prior to consensus.",
+    "reason": "C1 aligns with the H1 analysis and no new evidence emerged, so the estimate remains unchanged.",
+    "update_explanation": {
+      "original_estimate": "0.4",
+      "consensus_estimate": "0.667",
+      "proposed_final_estimate": "0.667",
+      "update_type": "no_update",
+      "drivers": [
+        {
+          "source_id": "H1",
+          "specific_fact": "The analyst assesses that the case presents a strong First Amendment claim and the Court may be inclined to weaken coordination limits, but both sides faced tough questions.",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "assessment unchanged"
+        }
+      ],
+      "what_changed": "No change; C1 already reflects the human analyst's 60% estimate and no new evidence emerged."
+    },
+    "own_estimate": {
+      "source_id": "M1",
+      "probability": 0.4,
+      "previous_reason": "A single analyst argues the case presents a strong First Amendment claim and the Court may be inclined to weaken coordination limits, but there is no consensus and procedural uncertainty reduces confidence."
+    },
+    "crowd": {
+      "source_id": "C1",
+      "probability": 0.667,
+      "observed_at_utc": "2026-03-19T00:00:00+00:00",
+      "explanation": "The community prediction.",
+      "age_days_at_cutoff": 11.0,
+      "provenance_class": "ForecastBench-reported_frozen_Metaculus_community_prediction",
+      "native_Metaculus_history_verified": false
+    },
+    "human_registry": [
+      {
+        "source_id": "H1",
+        "archive_url": "https://web.archive.org/web/20260118112005/https://www.dailysignal.com/2025/12/09/vance-2028-buzz-scotus-arguments-during-campaign-spending-limits-case/",
+        "capture_timestamp": "20260118112005",
+        "payload_sha256": "f3a54f9171b4332d0237388099bee817a52da952e98b56666dc1026a05a6682b",
+        "publication_date": "2025-12-09",
+        "author": "Hans von Spakovsky, quoted by Fred Lucas in The Daily Signal",
+        "role": "quantified_analyst_forecast",
+        "published_reasoning": [
+          "The analyst assesses Francisco as making a strong First Amendment and associational-rights case.",
+          "The analyst says both sides faced tough questions and the Court did not appear clearly inclined toward either side.",
+          "The analyst cites an unfavorable litigation record for opposing counsel; this is his evaluative claim, not a verified forecasting statistic."
+        ],
+        "counterarguments": [
+          "Tough questions for both sides limit confidence."
+        ],
+        "assumptions": [],
+        "context": null,
+        "limitations": "Former FEC commissioner and Heritage senior legal fellow, as described in archived article. Politically aligned perspective; one analyst, not consensus. Prevailing is not automatically identical to benchmark YES if jurisdiction or scope differs.",
+        "reported_probability": 0.6,
+        "reported_event": "NRSC has a 60% chance of prevailing.",
+        "exact_event_probability_equivalence_verified": false
+      }
+    ],
+    "all_prior_evidence": {
+      "analyst_reasoning_without_odds": [
+        {
+          "source_id": "H1",
+          "archive_url": "https://web.archive.org/web/20260118112005/https://www.dailysignal.com/2025/12/09/vance-2028-buzz-scotus-arguments-during-campaign-spending-limits-case/",
+          "capture_timestamp": "20260118112005",
+          "payload_sha256": "f3a54f9171b4332d0237388099bee817a52da952e98b56666dc1026a05a6682b",
+          "publication_date": "2025-12-09",
+          "author": "Hans von Spakovsky, quoted by Fred Lucas in The Daily Signal",
+          "role": "quantified_analyst_forecast",
+          "published_reasoning": [
+            "The analyst assesses Francisco as making a strong First Amendment and associational-rights case.",
+            "The analyst says both sides faced tough questions and the Court did not appear clearly inclined toward either side.",
+            "The analyst cites an unfavorable litigation record for opposing counsel; this is his evaluative claim, not a verified forecasting statistic."
+          ],
+          "counterarguments": [
+            "Tough questions for both sides limit confidence."
+          ],
+          "assumptions": [],
+          "context": null,
+          "limitations": "Former FEC commissioner and Heritage senior legal fellow, as described in archived article. Politically aligned perspective; one analyst, not consensus. Prevailing is not automatically identical to benchmark YES if jurisdiction or scope differs."
+        }
+      ],
+      "archived_context": [],
+      "factual_excerpts": [
+        {
+          "source_id": "H1",
+          "fact": "The administration is not defending coordinated expenditure limits; the Democratic National Committee intervened to defend them. The dispute concerns limits on party spending coordinated with candidates."
+        }
+      ],
+      "retrieved": [],
+      "research_triggered": true,
+      "archive_gap": "No unseen archive documents; all H/A content was supplied before numeric consensus. C1 probability and human numerical odds are newly revealed."
+    }
+  }
+}

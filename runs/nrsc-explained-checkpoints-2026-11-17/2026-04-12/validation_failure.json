@@ -1,0 +1,103 @@
+{
+  "errors": [
+    "Estimate ownership or final arithmetic mismatch",
+    "Unretrieved or model evidence citation"
+  ],
+  "proposal": {
+    "adjustment": 0.0,
+    "evidence_ids": [
+      "H1"
+    ],
+    "new_information": false,
+    "counterargument": "No new evidence; crowd consensus remains 60% based on existing analyst assessment.",
+    "reason": "M1 (0.25) differs from C1 (0.60) but there is no new archived evidence to adjust C1, so the estimate stays at 0.60.",
+    "update_explanation": {
+      "original_estimate": "0.25",
+      "consensus_estimate": "0.6000000000000001",
+      "proposed_final_estimate": "0.6000000000000001",
+      "update_type": "no_update",
+      "drivers": [
+        {
+          "source_id": "H1",
+          "specific_fact": "The analyst (Hans von Spakovsky) assesses the case and gives a 60% chance that NRSC will prevail, indicating expectation of a favorable Supreme Court decision on campaign finance limits.",
+          "already_supplied_before_consensus": true,
+          "change_in_assessment": "No change; assessment remains unchanged as no new evidence emerges."
+        }
+      ],
+      "what_changed": "No change; C1 remains at 0.60 based on existing analyst assessment and no new evidence."
+    },
+    "own_estimate": {
+      "source_id": "M1",
+      "probability": 0.25,
+      "previous_reason": "A single analyst notes a strong First Amendment case but uncertain Court inclination, with no clear momentum toward striking down the limits before the deadline."
+    },
+    "crowd": {
+      "source_id": "C1",
+      "probability": 0.6000000000000001,
+      "observed_at_utc": "2026-04-02T00:00:00+00:00",
+      "explanation": "The community prediction.",
+      "age_days_at_cutoff": 11.0,
+      "provenance_class": "ForecastBench-reported_frozen_Metaculus_community_prediction",
+      "native_Metaculus_history_verified": false
+    },
+    "human_registry": [
+      {
+        "source_id": "H1",
+        "archive_url": "https://web.archive.org/web/20260118112005/https://www.dailysignal.com/2025/12/09/vance-2028-buzz-scotus-arguments-during-campaign-spending-limits-case/",
+        "capture_timestamp": "20260118112005",
+        "payload_sha256": "f3a54f9171b4332d0237388099bee817a52da952e98b56666dc1026a05a6682b",
+        "publication_date": "2025-12-09",
+        "author": "Hans von Spakovsky, quoted by Fred Lucas in The Daily Signal",
+        "role": "quantified_analyst_forecast",
+        "published_reasoning": [
+          "The analyst assesses Francisco as making a strong First Amendment and associational-rights case.",
+          "The analyst says both sides faced tough questions and the Court did not appear clearly inclined toward either side.",
+          "The analyst cites an unfavorable litigation record for opposing counsel; this is his evaluative claim, not a verified forecasting statistic."
+        ],
+        "counterarguments": [
+          "Tough questions for both sides limit confidence."
+        ],
+        "assumptions": [],
+        "context": null,
+        "limitations": "Former FEC commissioner and Heritage senior legal fellow, as described in archived article. Politically aligned perspective; one analyst, not consensus. Prevailing is not automatically identical to benchmark YES if jurisdiction or scope differs.",
+        "reported_probability": 0.6,
+        "reported_event": "NRSC has a 60% chance of prevailing.",
+        "exact_event_probability_equivalence_verified": false
+      }
+    ],
+    "all_prior_evidence": {
+      "analyst_reasoning_without_odds": [
+        {
+          "source_id": "H1",
+          "archive_url": "https://web.archive.org/web/20260118112005/https://www.dailysignal.com/2025/12/09/vance-2028-buzz-scotus-arguments-during-campaign-spending-limits-case/",
+          "capture_timestamp": "20260118112005",
+          "payload_sha256": "f3a54f9171b4332d0237388099bee817a52da952e98b56666dc1026a05a6682b",
+          "publication_date": "2025-12-09",
+          "author": "Hans von Spakovsky, quoted by Fred Lucas in The Daily Signal",
+          "role": "quantified_analyst_forecast",
+          "published_reasoning": [
+            "The analyst assesses Francisco as making a strong First Amendment and associational-rights case.",
+            "The analyst says both sides faced tough questions and the Court did not appear clearly inclined toward either side.",
+            "The analyst cites an unfavorable litigation record for opposing counsel; this is his evaluative claim, not a verified forecasting statistic."
+          ],
+          "counterarguments": [
+            "Tough questions for both sides limit confidence."
+          ],
+          "assumptions": [],
+          "context": null,
+          "limitations": "Former FEC commissioner and Heritage senior legal fellow, as described in archived article. Politically aligned perspective; one analyst, not consensus. Prevailing is not automatically identical to benchmark YES if jurisdiction or scope differs."
+        }
+      ],
+      "archived_context": [],
+      "factual_excerpts": [
+        {
+          "source_id": "H1",
+          "fact": "The administration is not defending coordinated expenditure limits; the Democratic National Committee intervened to defend them. The dispute concerns limits on party spending coordinated with candidates."
+        }
+      ],
+      "retrieved": [],
+      "research_triggered": true,
+      "archive_gap": "No unseen archive documents; all H/A content was supplied before numeric consensus. C1 probability and human numerical odds are newly revealed."
+    }
+  }
+}
