@@ -1,0 +1,9 @@
+# Evidence-cited update explanation rerun
+
+Requested by the user after inspecting the previous six-checkpoint results. Reuse the exact packets, initial predictions and query/retrieval records from runs/nrsc-checkpoints-2026-11-17. Make only six new post-consensus calls with the same free NVIDIA model and short system prompt. Do not show previous post-consensus answers to the model. Store results in runs/nrsc-explained-checkpoints-2026-11-17.
+
+The new task asks for a concise evidence-based update explanation, not private deliberation: exact original, consensus and proposed-final probabilities; update type; source IDs; specific facts; whether each fact was already available; counterevidence and what changed. Distinguish new evidence, reweighting of existing evidence, consensus-only updating and no update. The update type refers to movement from the original AI estimate; the bounded delta still refers to the crowd anchor. This distinction matters when the AI adopts consensus without adjusting it.
+
+Keep the original threshold, adjustment cap and conservative evidence acceptance rules. All H/A documents in this fixed pool were already visible initially; the crowd and human numerical odds are newly revealed. Do not claim a genuinely new archive document was found. Validate copied estimates, arithmetic, source IDs and exposure flags. Preserve incorrect explanations and raw proposed forecasts separately from accepted final results. Source IDs cannot guarantee semantic truth; human review remains needed.
+
+Score only after all calls finish. Include naive blend and descriptive Brier scores. Six checkpoints remain one event; two predate the model's release. The protocol is post-hoc, with no certified historical checkpoint or general accuracy claim. Reusing initial responses isolates the changed update prompt, but does not create an outcome-blind experiment. No new initial forecasts, query generation or external research is claimed.

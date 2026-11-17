@@ -8,7 +8,7 @@ import pilot
 ROOT=pilot.ROOT
 OUT=ROOT/'runs/nrsc-checkpoints-2026-11-17'
 
-def main():
+def main(report_path=None):
     packets=pilot.read(OUT/'packets.json');results=pilot.read(OUT/'forecast_results.json')
     if len(results)!=len(packets) or len(results)!=6:raise ValueError('All checkpoints must finish before review/scoring')
     packets={p['snapshot_id']:p for p in packets};reviews=[]
@@ -54,7 +54,7 @@ def main():
     for row in rows:
         lines+=[f"### {row['information_cutoff_utc'][:10]}",'',f"Initial explanation: {row['initial_reason']}",'',f"Model adjustment: {row['raw_proposal'].get('adjustment')}; cited evidence: {row['raw_proposal'].get('evidence_ids')}; new-information flag: {row['raw_proposal'].get('new_information')}.",'',f"Model reason: {row['raw_proposal'].get('reason')}",'',f"Model counterargument: {row['raw_proposal'].get('counterargument')}",'',f"Review: {row['semantic_review']} Structural validation: {'passed' if row['structural_validation_passed'] else row['validation_failure']}.",'']
     lines+=['## Interpretation','',f"Completed {len(responses)} successful API responses; reported inference cost ${scores['reported_inference_cost']:.2f}. All raw outputs, failed validation records, packets and review decisions are retained in runs/nrsc-checkpoints-2026-11-17/.",'','The reviewed archive summaries are sparse: the early packets have one analyst source, and the four later packets have two analyst sources and three context sources. Earlier analyst statements are last-known, not fresh consensus at each cutoff. Because all context was already supplied initially, querying this pool cannot establish a new discovery. Retaining consensus in this setting largely follows the conservative decision rule and does not demonstrate forecasting skill or that analysts missed nothing.','','These six checkpoints are one dependent event. The prompts and sources were developed after observing earlier same-event results. No significance, calibration or general accuracy claim follows from this run. Identical facts at several late cutoffs also make model variability hard to distinguish from genuine updating.']
-    (ROOT/'CHECKPOINT_RESULTS.md').write_text('\n'.join(lines)+'\n')
+    (Path(report_path) if report_path else ROOT/'CHECKPOINT_RESULTS.md').write_text('\n'.join(lines)+'\n')
     print('Scored',len(rows),'checkpoints;',len(responses),'responses; cost',scores['reported_inference_cost'])
 
 if __name__=='__main__':main()
