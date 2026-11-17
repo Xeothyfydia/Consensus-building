@@ -6,7 +6,7 @@ from short_forecast_prompt import SYSTEM
 from three_model_senate_test import make_packet
 
 ROOT=pilot.ROOT
-OUT=ROOT/'runs/senate-three-models-flat-2026-11-17'
+OUT=ROOT/'runs/senate-three-models-corrected-2026-11-17'
 
 
 def validate_flat(obj,allowed,anchor=None,own=None):
@@ -32,12 +32,13 @@ def run():
         model=c['model_id'];folder=OUT/model.split('/')[0];folder.mkdir(exist_ok=True)
         m=next(m for m in catalog if m['id']==model)
         if not model.endswith(':free') or any(float(m['pricing'][k])!=0 for k in ['prompt','completion']):raise RuntimeError('Non-free route refused')
-        pilot.write(folder/'model_metadata.json',{'model':m,'developer_record':c,'request_max_tokens':8192,'reasoning_request':{'enabled':False},'historical_weights_attested':False})
+        reasoning={'enabled':True,'exclude':True} if model.startswith('recursive/') else {'enabled':False}
+        pilot.write(folder/'model_metadata.json',{'model':m,'developer_record':c,'request_max_tokens':8192,'reasoning_request':reasoning,'historical_weights_attested':False})
         base={k:p[k] for k in ['event_id','question','resolution_criteria','information_cutoff_utc','simulated_forecast_utc']}
         try:
-            own=pilot.call(folder,'before_consensus',model,{**base,'task':'Forecast the exact event. Poll shares are not probabilities. Return only JSON with probability (fraction from zero to one), evidence_ids, and a brief reason.','evidence':p['initial_evidence']},'forecast',max_tokens=8192,reasoning={'enabled':False})
+            own=pilot.call(folder,'before_consensus',model,{**base,'task':'Forecast the exact event. Poll shares are not probabilities. Return only JSON with probability (fraction from zero to one), evidence_ids, and a brief reason.','evidence':p['initial_evidence']},'forecast',max_tokens=8192,reasoning=reasoning)
             validate_flat(own,{'H1','A1'})
-            proposed=pilot.call(folder,'after_consensus',model,{**base,'task':'Give a final probability within five percentage points of C1. If M1 differs from C1 by under ten points, keep C1. Otherwise re-examine this evidence; repeated facts are not new. Return JSON: probability, evidence_ids, update_type (new_evidence/reweighted_existing_evidence/consensus_only/no_update), brief reason, counterargument. Explain the shift from M1, citing specific source facts. All probabilities are fractions. No private deliberation.','own_estimate':{'source_id':'M1','probability':own['probability'],'reason':own['reason']},'crowd':p['crowd'],'human_registry':p['human_registry'],'all_prior_evidence':p['initial_evidence'],'research_limits':'Only previously supplied archive material; no unseen documents. C1 and H1 numerical forecasts are newly displayed. H1 predicts Republicans and is not an exact-target Democratic probability.'},'forecast',max_tokens=8192,reasoning={'enabled':False})
+            proposed=pilot.call(folder,'after_consensus',model,{**base,'task':'Give a final probability within five percentage points of C1. If M1 differs from C1 by under ten points, keep C1. Otherwise re-examine this evidence; repeated facts are not new. Return exactly these JSON keys: probability (number), evidence_ids (list), update_type (new_evidence/reweighted_existing_evidence/consensus_only/no_update), reason (brief text), counterargument (brief text). Explain the shift from M1, citing specific source facts. All probabilities are fractions. No private deliberation.','own_estimate':{'source_id':'M1','probability':own['probability'],'reason':own['reason']},'crowd':p['crowd'],'human_registry':p['human_registry'],'all_prior_evidence':p['initial_evidence'],'research_limits':'Only previously supplied archive material; no unseen documents. C1 and H1 numerical forecasts are newly displayed. H1 predicts Republicans and is not an exact-target Democratic probability.'},'forecast',max_tokens=8192,reasoning=reasoning)
             errors=[]
             try:validate_flat(proposed,{'H1','A1','C1'},p['crowd']['probability'],own['probability'])
             except ValueError as exc:errors.append(str(exc))

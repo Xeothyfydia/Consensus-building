@@ -21,6 +21,7 @@ def make_packet():
     initial_h={k:h[k] for k in ['source_id','author','publication_date','archive_url','capture_timestamp','payload_sha256','limitations']}
     # Withhold both the explicit probability and numeric seat projection.
     initial_h['published_reasoning']=[r for r in h['published_reasoning'] if r['type']!='reported_model_projection']
+    initial_h['limitations']=[text.replace('57%', 'the reported probability') for text in initial_h['limitations']]
     initial={'analyst_inputs_without_numeric_forecasts':[initial_h],'polling_context':[a]}
     for s in [h,a]:
         if s['capture_timestamp']>='20261025000000':raise ValueError('Source after cutoff')
