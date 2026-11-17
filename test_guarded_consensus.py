@@ -20,6 +20,11 @@ class GuardedConsensusTests(unittest.TestCase):
             with self.assertRaises(ValueError):validate_adjustment(self.proposal(adjustment=x),.72,{'A1'},True)
     def test_no_numeric_human_claims_in_free_text(self):
         with self.assertRaises(ValueError):validate_adjustment(self.proposal(reason='Analysts predicted 35 percent.'),.72,{'A1'},True)
+    def test_registered_source_id_is_not_a_probability(self):
+        result=validate_adjustment(self.proposal(reason="A1 supplies relevant legal context."),.72,{"A1"},True)
+        self.assertAlmostEqual(result["final_probability"],.74)
+    def test_undated_archive_is_excluded(self):
+        self.assertEqual(retrieve(["government"],[{"source_id":"A1","reviewed":True,"text":"government"}],"20260510000000"),[])
     def test_archive_cutoff(self):
         pool=[{'source_id':'A1','reviewed':True,'capture_timestamp':'20260511000000','text':'government position changed'}]
         self.assertEqual(retrieve(['government position'],pool,'20260510000000'),[])

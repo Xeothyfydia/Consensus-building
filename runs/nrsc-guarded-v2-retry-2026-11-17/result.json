@@ -1,0 +1,60 @@
+{
+  "status": "completed_semantically_reviewed",
+  "own_estimate": 0.2,
+  "own_estimate_id": "M1",
+  "anchor": 0.72,
+  "anchor_id": "C1",
+  "anchor_type": "stale_exact_event_crowd_baseline_not_expert_consensus",
+  "research_triggered": true,
+  "disagreement_absolute": 0.52,
+  "proposed_adjustment": {
+    "anchor": 0.72,
+    "adjustment": -0.02,
+    "final_probability": 0.7,
+    "evidence_ids": [
+      "A2"
+    ],
+    "new_information_claimed_by_model": true,
+    "counterargument": "Prior Supreme Court decisions such as Colorado II upheld coordinated expenditure limits and the case may be dismissed for standing or mootness, which could prevent a definitive cut back.",
+    "reason": "Archival evidence (A2) indicates the Court left corporate contribution prohibitions intact after Citizens United, implying reluctance to further weaken coordinated spending limits, thus a small negative adjustment.",
+    "semantic_evidence_review_required": true
+  },
+  "proposed_final_probability": 0.7,
+  "proposal_accepted": false,
+  "accepted_adjustment": 0,
+  "final_probability": 0.72,
+  "semantic_review": {
+    "retrieved_source_ids": [
+      "A2"
+    ],
+    "query_coverage": "Neither query was adequately answered. One asks about a future resolution relative to the simulated forecast; the other requests composition details absent from the retrieved summary. Archive cutoff filtering prevented future material from entering.",
+    "new_case_specific_evidence_established": false,
+    "new_to_all_human_analysts_established": false,
+    "reason": "The FEC summary distinguishes independent corporate expenditures and corporate contributions. It does not establish that coordinated party-spending limits are likely to survive. Citizens United is also discussed in the full supplied Perkins Coie publication, so its existence is not a human omission.",
+    "decision": "Reject the proposed negative adjustment; explicitly retain the anchor due to insufficient new material evidence."
+  },
+  "format_repair": "The original validator rejected the digit in source ID A2. Revalidation now strips registered source IDs before checking narrative estimates. Raw outputs are unchanged.",
+  "additional_issues": [
+    "Independent rationale contains year digits despite the narrative formatting instruction. This is recorded as an instruction-following defect, not a human-estimate attribution error.",
+    "The model generated a future-resolution query despite the simulated cutoff. Retriever filtering protected inputs, but query quality remains weak."
+  ],
+  "human_probability_registry_preserved": [
+    {
+      "source_id": "H1",
+      "origin": "human_analyst",
+      "reported_probability": null,
+      "reported_event": "Upholding coordinated expenditure limits is unlikely",
+      "numerically_comparable_to_target": false
+    },
+    {
+      "source_id": "H2",
+      "origin": "human_analyst",
+      "reported_probability": 0.6,
+      "reported_event": "NRSC prevailing",
+      "numerically_comparable_to_target": false
+    }
+  ],
+  "post_hoc_quality_experiment": true,
+  "accuracy_claim_supported": false,
+  "comparison_with_prior_run": "Not a controlled comparison: revised system anchors final output to crowd probability and adds bounded adjustment plus semantic review."
+}

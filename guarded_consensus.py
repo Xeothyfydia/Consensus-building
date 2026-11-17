@@ -55,7 +55,11 @@ def validate_adjustment(obj,anchor,retrieved_ids,research_triggered):
     if not isinstance(ids,list) or any(type(i) is not str or i not in retrieved_ids for i in ids):raise ValueError('Unretrieved or model evidence citation')
     if type(obj['new_information']) is not bool:raise ValueError('Novelty flag must be boolean')
     for key in ['counterargument','reason']:
-        if not isinstance(obj[key],str) or re.search(r'\d|percent|probability\s+of',obj[key],re.I):raise ValueError('Keep estimates out of narrative')
+        if not isinstance(obj[key],str):raise ValueError('Narrative must be text')
+        narrative=obj[key]
+        for source_id in retrieved_ids:
+            narrative=re.sub(r'\b'+re.escape(source_id)+r'\b','SOURCE',narrative)
+        if re.search(r'\d|percent|probability\s+of',narrative,re.I):raise ValueError('Keep estimates out of narrative')
     if not research_triggered and delta!=0:raise ValueError('No adjustment below disagreement gate')
     if delta!=0 and (not ids or not obj['new_information'] or not obj['counterargument'].strip()):raise ValueError('Adjustment needs new evidence and counterargument')
     final=anchor+delta
@@ -66,7 +70,8 @@ def retrieve(queries,pool,cutoff,limit=2):
     terms=set(re.findall(r'[a-z]{4,}', ' '.join(queries).lower()))-{'what','with','from','that','would','could','court','case'}
     ranked=[]
     for row in pool:
-        if not row.get('reviewed') or row.get('capture_timestamp','')>=cutoff:continue
+        capture=row.get('capture_timestamp','')
+        if not row.get('reviewed') or not re.fullmatch(r'\d{14}',capture) or capture>=cutoff:continue
         words=set(re.findall(r'[a-z]{4,}',row['text'].lower()))
         score=len(terms&words)
         if score:ranked.append((score,row['source_id'],row))

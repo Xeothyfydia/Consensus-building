@@ -21,3 +21,14 @@ that failed run, restore the fraction convention explicitly in system and task
 instructions, and rerun in `runs/nrsc-guarded-v2-retry-2026-11-17`. Do not silently
 convert rejected percentage-like values into probabilities. No accepted forecast
 was produced by the first guarded attempt. The retry remains post-hoc.
+
+## Review and validation record
+
+The retry produced a two-point downward proposal. The initial narrative validator
+mistook a digit in a registered source ID for an estimate. It now removes known
+retrieved source IDs before checking; a regression test covers this case. The
+proposal then passed structural validation but failed explicit semantic review:
+the retrieved general legal background did not answer the research needs or
+establish a new case-specific reason for changing C1. The review retained C1 and
+records the proposed and accepted values separately. No raw model output changed.
+The retriever additionally rejects missing or malformed capture timestamps.

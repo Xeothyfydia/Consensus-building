@@ -1,0 +1,52 @@
+{
+  "triggered": true,
+  "threshold_absolute_probability": 0.1,
+  "queries": {
+    "queries": [
+      "Has the U.S. Supreme Court issued a final merits decision in National Republican Senatorial Committee v. Federal Election Commission before January 1, 2027?",
+      "What is the current ideological composition of the U.S. Supreme Court, including any recent appointments or retirements, as of the latest date before January 1, 2027?"
+    ]
+  },
+  "pool": [
+    {
+      "source_id": "A1",
+      "reviewed": true,
+      "capture_timestamp": "20260417100614",
+      "archive_url": "https://web.archive.org/web/20260417100614/https://www.everycrsreport.com/reports/LSB11419.html",
+      "payload_sha256": "6facf93b476a7c42716b833097d6edeab39ef431fd993f2dbd0adb4816ea40fb",
+      "text": "The constitutional question concerns party coordinated expenditure limits, facially or as applied. The government changed from defending the limits below to arguing they are unconstitutional. Congressional legislative options depend on the constitutional holding.",
+      "role": "primary_legal_context_not_directional_forecast"
+    },
+    {
+      "source_id": "A2",
+      "reviewed": true,
+      "capture_timestamp": "20260413103304",
+      "archive_url": "https://web.archive.org/web/20260413103304/https://www.fec.gov/legal-resources/court-cases/citizens-united-v-fec/",
+      "payload_sha256": "bb73c62e9d9304b61062fafaeebdb4147ed2b572e602c4264a1320a56bc03f5a",
+      "text": "The FEC explains that Citizens United removed restrictions on independent corporate election spending while leaving corporate contribution prohibitions in place.",
+      "role": "historical_legal_context"
+    },
+    {
+      "source_id": "A3",
+      "reviewed": true,
+      "capture_timestamp": "20260419113630",
+      "archive_url": "https://web.archive.org/web/20260419113630/https://www.scotusblog.com/cases/case-files/national-republican-senatorial-committee-v-federal-election-commission/",
+      "payload_sha256": "f1591e274f914f08dcecd7544accc2960024f1cf7129a0882171750dc2d05815",
+      "text": "The archived SCOTUSblog case page frames the NRSC question as whether statutory limits on coordinated party expenditures violate the First Amendment.",
+      "role": "historical_case_status"
+    }
+  ],
+  "retrieved": [
+    {
+      "source_id": "A2",
+      "reviewed": true,
+      "capture_timestamp": "20260413103304",
+      "archive_url": "https://web.archive.org/web/20260413103304/https://www.fec.gov/legal-resources/court-cases/citizens-united-v-fec/",
+      "payload_sha256": "bb73c62e9d9304b61062fafaeebdb4147ed2b572e602c4264a1320a56bc03f5a",
+      "text": "The FEC explains that Citizens United removed restrictions on independent corporate election spending while leaving corporate contribution prohibitions in place.",
+      "role": "historical_legal_context"
+    }
+  ],
+  "scope": "keyword-ranked reviewed archival summaries; not exhaustive web search",
+  "missing_query_coverage_possible": true
+}
