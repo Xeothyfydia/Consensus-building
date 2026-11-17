@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-11-17T05:49:13.399141+00:00",
+  "health_checks": [
+    {
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "status": 429,
+      "limit_source": "upstream_provider_shared_pool",
+      "provider": "Google AI Studio"
+    },
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "status": 429,
+      "message": "Provider returned error",
+      "limit_source": "upstream_provider_shared_pool",
+      "provider": "Google AI Studio"
+    }
+  ],
+  "no_paid_routes_allowed": true,
+  "request_count": 2
+}
