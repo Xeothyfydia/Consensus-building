@@ -1,0 +1,66 @@
+[
+  {
+    "model_id": "cohere/north-mini-code:free",
+    "status": "completed_pending_semantic_review",
+    "own_estimate": 0.57,
+    "initial_output": {
+      "event_id": "CONTROLS-2026-D",
+      "probability": 0.57,
+      "evidence_ids": [
+        "H1",
+        "A1"
+      ],
+      "reason": "H1 provides a July forecast of 57% for Democrats winning Senate control, incorporating generic ballot and approval data. A1 offers October Senate race polling (TX, OH, KS, MI, NE, NH, FL) showing Democratic leads in several states, supporting the baseline forecast. Combined, they justify a 57% probability."
+    },
+    "crowd_probability": 0.61,
+    "proposed_output": {
+      "probability": 0.61,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "brief_reason": "C1 (0.61) is within 0.04 of M1 (0.57), a difference of 4 percentage points (<10). Keep C1 as consensus.",
+      "counterargument": "M1 (0.57) is close but not within the 10‑point threshold; however, the difference is only 4 points, so the consensus C1 is retained."
+    },
+    "validation_errors": [
+      "Missing reason"
+    ],
+    "model_release_precedes_forecast": true,
+    "fresh_initial_and_update_requests": true
+  },
+  {
+    "model_id": "nvidia/nemotron-3.5-lightning:free",
+    "status": "completed_pending_semantic_review",
+    "own_estimate": 0.55,
+    "initial_output": {
+      "probability": 0.55,
+      "evidence_ids": [
+        "H1",
+        "A1"
+      ],
+      "reason": "Democrats lead the generic congressional ballot by four points (H1) and hold narrow advantages in several key swing states (A1: NH 51-43, NE 48-47, MI 49-48, KS 48-45, OH 49-45, TX 50-44). These state-level leads, combined with a modest national margin, suggest a slight edge toward Democratic control, but the race remains competitive."
+    },
+    "crowd_probability": 0.61,
+    "proposed_output": {
+      "probability": 0.61,
+      "evidence_ids": [
+        "C1",
+        "A1"
+      ],
+      "update_type": "consensus_only",
+      "brief_reason": "C1 remains 0.61. A1 provides new state-level polling (TX 50-44, OH 49-45, KS 48-45, MI 49-48, NE 48-47, NH 51-43) consistent with the crowd's edge. No new evidence shifts C1 beyond its five-percentage-point bound.",
+      "counterargument": "H1 (0.57) projects Republican control; its July vintage and market-input dependence limit weight. A1 state polls lean Democratic but do not guarantee Senate control."
+    },
+    "validation_errors": [
+      "Missing reason"
+    ],
+    "model_release_precedes_forecast": true,
+    "fresh_initial_and_update_requests": true
+  },
+  {
+    "model_id": "recursive/flint-v1.0:free",
+    "status": "blocked",
+    "error": "Request failed: before_consensus; see recorded status codes",
+    "error_type": "RuntimeError"
+  }
+]

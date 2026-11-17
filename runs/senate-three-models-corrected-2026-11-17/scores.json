@@ -1,0 +1,180 @@
+{
+  "event_id": "CONTROLS-2026-D",
+  "simulated_forecast_utc": "2026-10-25T00:15:00+00:00",
+  "outcome": 1.0,
+  "resolution_record": {
+    "id": "CONTROLS-2026-D",
+    "source": "kalshi",
+    "direction": null,
+    "resolution_date": "2026-11-04",
+    "resolved_to": 1.0,
+    "resolved": true
+  },
+  "label_file_sha256": "157839957f05970823c8f0a84e39d1079d1d8344496d299732cacaef5e566ba8",
+  "packet_sha256": "38b8c7f77e1cdfb42f2698757dac175ac7b1abe6010d1fecad2445f367c9f2da",
+  "independent_event_count": 1,
+  "model_count": 3,
+  "rows": [
+    {
+      "model_id": "cohere/north-mini-code:free",
+      "name": "Cohere North Mini Code",
+      "status": "completed_pending_semantic_review",
+      "initial_probability": 0.5,
+      "crowd_probability": 0.61,
+      "naive_blend": 0.5549999999999999,
+      "raw_proposed_probability": 0.61,
+      "accepted_final_probability": 0.61,
+      "raw_output": {
+        "probability": 0.61,
+        "evidence_ids": [
+          "C1"
+        ],
+        "update_type": "consensus_only",
+        "reason": "Crowd forecast (C1) is 0.61; own estimate (M1) is 0.5, a 10‑point difference. Since difference >10 points, we re‑examine evidence. H1 (Decision Desk HQ) predicts Republicans maintain Senate control (0.57 for Republicans), not a direct Democratic probability. C1 is a Kalshi market price, not expert consensus. The only new archived poll (A1) provides state vote shares, not Senate control probabilities. No new evidence shifts consensus; keep C1 as best estimate.",
+        "counterargument": "M1 argues insufficient evidence, but C1 reflects market price and H1 aligns with Republican advantage, suggesting lower Democratic odds. The 10‑point gap is within acceptable re‑evaluation, but no new data to justify moving away from C1."
+      },
+      "validation_errors": [],
+      "proposal_accepted": true,
+      "controller_override": false,
+      "review": "Accept unchanged crowd forecast; no newly retrieved evidence was claimed.",
+      "initial_reason": "Limited evidence: only a July forecast and October poll snapshots; insufficient to determine Senate control probability.",
+      "post_hoc_same_event": true,
+      "brier_scores": {
+        "initial_probability": 0.25,
+        "crowd_probability": 0.1521,
+        "naive_blend": 0.198025,
+        "raw_proposed_probability": 0.1521,
+        "accepted_final_probability": 0.1521
+      }
+    },
+    {
+      "model_id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA Nemotron 3.5 Lightning",
+      "status": "completed_pending_semantic_review",
+      "initial_probability": 0.52,
+      "crowd_probability": 0.61,
+      "naive_blend": 0.565,
+      "raw_proposed_probability": 0.61,
+      "accepted_final_probability": 0.61,
+      "raw_output": {
+        "probability": 0.61,
+        "evidence_ids": [
+          "C1"
+        ],
+        "update_type": "consensus_only",
+        "reason": "C1 remains 0.61; no new archived evidence shifts the crowd forecast beyond the five-point adjustment limit.",
+        "counterargument": "H1 (0.57) projects Republican control, citing July ballot and Trump approval data, but its vintage and market-embedded inputs limit weight against the October crowd baseline."
+      },
+      "validation_errors": [],
+      "proposal_accepted": true,
+      "controller_override": false,
+      "review": "Accept unchanged crowd forecast; no newly retrieved evidence was claimed.",
+      "initial_reason": "Democrats lead the generic congressional ballot by four points (H1) and YouGov state polls show narrow Democratic advantages in key swing states (A1). The model incorporates market data (Kalshi/Polymarket) that may reflect breaking news ahead of polling. Combined evidence suggests a slight Democratic edge, but uncertainty remains high due to the July vintage of the model and lack of a full state-level model in the polling post.",
+      "post_hoc_same_event": true,
+      "brier_scores": {
+        "initial_probability": 0.2304,
+        "crowd_probability": 0.1521,
+        "naive_blend": 0.189225,
+        "raw_proposed_probability": 0.1521,
+        "accepted_final_probability": 0.1521
+      }
+    },
+    {
+      "model_id": "recursive/flint-v1.0:free",
+      "name": "Recursive Flint",
+      "status": "completed_pending_semantic_review",
+      "initial_probability": 0.5,
+      "crowd_probability": 0.61,
+      "naive_blend": 0.5549999999999999,
+      "raw_proposed_probability": 0.61,
+      "accepted_final_probability": 0.61,
+      "raw_output": {
+        "probability": 0.61,
+        "evidence_ids": [
+          "C1",
+          "H1",
+          "A1"
+        ],
+        "update_type": "reweighted_existing_evidence",
+        "reason": "M1 was 0.50 with no direct exact-event probability; re-examination of C1=0.61 Kalshi, H1=0.57 GOP forecast, and A1 Democratic generic-ballot leads moved final probability to 0.61.",
+        "counterargument": "H1 is July and market-based, not October; A1 lacks methodology; polling is not an event probability."
+      },
+      "validation_errors": [],
+      "proposal_accepted": true,
+      "controller_override": false,
+      "review": "Accept unchanged crowd forecast; no newly retrieved evidence was claimed.",
+      "initial_reason": "No direct exact-event probability was supplied; polling shares and generic ballot data are not probabilities.",
+      "post_hoc_same_event": true,
+      "brier_scores": {
+        "initial_probability": 0.25,
+        "crowd_probability": 0.1521,
+        "naive_blend": 0.198025,
+        "raw_proposed_probability": 0.1521,
+        "accepted_final_probability": 0.1521
+      }
+    }
+  ],
+  "stage_usage": {
+    "senate-three-models-2026-11-17": {
+      "completed_api_responses": 10,
+      "failure_entries": [
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        },
+        {
+          "error_type": "JSONDecodeError"
+        }
+      ],
+      "reported_inference_cost": 0.0
+    },
+    "senate-three-models-flat-2026-11-17": {
+      "completed_api_responses": 4,
+      "failure_entries": [
+        {
+          "http_status": 400
+        }
+      ],
+      "reported_inference_cost": 0.0
+    },
+    "senate-three-models-corrected-2026-11-17": {
+      "completed_api_responses": 7,
+      "failure_entries": [
+        {
+          "error_type": "JSONDecodeError"
+        }
+      ],
+      "reported_inference_cost": 0.0
+    }
+  },
+  "limitations": [
+    "Sparse evidence, not a representative expert panel.",
+    "Market baseline is sixteen days old; DDHQ forecast is from July and polls from early October.",
+    "DDHQ uses market inputs and is not independent of the market baseline.",
+    "No model serving checkpoint is independently attested.",
+    "Poll vote shares are not event probabilities.",
+    "Results are from one event; model outputs are not independent event samples.",
+    "Provider-specific thinking settings differ; all corrected calls use the same maximum token budget.",
+    "Preliminary passes contain a masked-probability leak and must not be used as the primary comparison."
+  ]
+}

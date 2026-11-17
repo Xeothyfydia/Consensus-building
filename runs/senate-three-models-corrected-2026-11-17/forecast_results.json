@@ -1,0 +1,82 @@
+[
+  {
+    "model_id": "cohere/north-mini-code:free",
+    "status": "completed_pending_semantic_review",
+    "own_estimate": 0.5,
+    "initial_output": {
+      "probability": 0.5,
+      "evidence_ids": [
+        "H1",
+        "A1"
+      ],
+      "reason": "Limited evidence: only a July forecast and October poll snapshots; insufficient to determine Senate control probability."
+    },
+    "crowd_probability": 0.61,
+    "proposed_output": {
+      "probability": 0.61,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "Crowd forecast (C1) is 0.61; own estimate (M1) is 0.5, a 10‑point difference. Since difference >10 points, we re‑examine evidence. H1 (Decision Desk HQ) predicts Republicans maintain Senate control (0.57 for Republicans), not a direct Democratic probability. C1 is a Kalshi market price, not expert consensus. The only new archived poll (A1) provides state vote shares, not Senate control probabilities. No new evidence shifts consensus; keep C1 as best estimate.",
+      "counterargument": "M1 argues insufficient evidence, but C1 reflects market price and H1 aligns with Republican advantage, suggesting lower Democratic odds. The 10‑point gap is within acceptable re‑evaluation, but no new data to justify moving away from C1."
+    },
+    "validation_errors": [],
+    "model_release_precedes_forecast": true,
+    "fresh_initial_and_update_requests": true
+  },
+  {
+    "model_id": "nvidia/nemotron-3.5-lightning:free",
+    "status": "completed_pending_semantic_review",
+    "own_estimate": 0.52,
+    "initial_output": {
+      "probability": 0.52,
+      "evidence_ids": [
+        "H1",
+        "A1"
+      ],
+      "reason": "Democrats lead the generic congressional ballot by four points (H1) and YouGov state polls show narrow Democratic advantages in key swing states (A1). The model incorporates market data (Kalshi/Polymarket) that may reflect breaking news ahead of polling. Combined evidence suggests a slight Democratic edge, but uncertainty remains high due to the July vintage of the model and lack of a full state-level model in the polling post."
+    },
+    "crowd_probability": 0.61,
+    "proposed_output": {
+      "probability": 0.61,
+      "evidence_ids": [
+        "C1"
+      ],
+      "update_type": "consensus_only",
+      "reason": "C1 remains 0.61; no new archived evidence shifts the crowd forecast beyond the five-point adjustment limit.",
+      "counterargument": "H1 (0.57) projects Republican control, citing July ballot and Trump approval data, but its vintage and market-embedded inputs limit weight against the October crowd baseline."
+    },
+    "validation_errors": [],
+    "model_release_precedes_forecast": true,
+    "fresh_initial_and_update_requests": true
+  },
+  {
+    "model_id": "recursive/flint-v1.0:free",
+    "status": "completed_pending_semantic_review",
+    "own_estimate": 0.5,
+    "initial_output": {
+      "probability": 0.5,
+      "evidence_ids": [
+        "H1",
+        "A1"
+      ],
+      "reason": "No direct exact-event probability was supplied; polling shares and generic ballot data are not probabilities."
+    },
+    "crowd_probability": 0.61,
+    "proposed_output": {
+      "probability": 0.61,
+      "evidence_ids": [
+        "C1",
+        "H1",
+        "A1"
+      ],
+      "update_type": "reweighted_existing_evidence",
+      "reason": "M1 was 0.50 with no direct exact-event probability; re-examination of C1=0.61 Kalshi, H1=0.57 GOP forecast, and A1 Democratic generic-ballot leads moved final probability to 0.61.",
+      "counterargument": "H1 is July and market-based, not October; A1 lacks methodology; polling is not an event probability."
+    },
+    "validation_errors": [],
+    "model_release_precedes_forecast": true,
+    "fresh_initial_and_update_requests": true
+  }
+]

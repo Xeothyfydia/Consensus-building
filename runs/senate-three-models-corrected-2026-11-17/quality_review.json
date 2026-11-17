@@ -1,0 +1,23 @@
+{
+  "stage": "corrected_primary",
+  "raw_outputs_modified": false,
+  "all_three_proposals_equal_market_anchor": true,
+  "controller_override_needed": false,
+  "findings": {
+    "cohere": [
+      "Correctly distinguishes Republican analyst forecast from Democratic target and market price from expert consensus.",
+      "Calls the 0.50-to-0.61 discrepancy ten points instead of eleven.",
+      "Calls A1 a new archived poll even though it was already present initially; it did not claim a resulting adjustment beyond the anchor."
+    ],
+    "nvidia": [
+      "Correctly notes the Republican direction, July vintage and market-input dependence of H1.",
+      "The evidence is insufficient to establish a full Senate-control probability; the model reports uncertainty."
+    ],
+    "recursive": [
+      "Distinguishes H1 GOP forecast from the Democratic target.",
+      "Attributes generic-ballot leads to A1 in the update, but the generic-ballot input is H1; A1 contains state polls.",
+      "Classifies adoption as reweighted_existing_evidence while the numeric endpoint equals C1; this is a reported rationale, not independently established causal evidence."
+    ]
+  },
+  "scope": "One event, different from NRSC, using sparse archived evidence. No model-superiority or calibration claim."
+}
