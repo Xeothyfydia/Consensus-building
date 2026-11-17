@@ -180,7 +180,8 @@ def lookup(candidate):
     text = data[:20000].decode('utf-8','replace').lower()
     if ('text/html' in payload['content_type'] and
         any(x in text for x in ['wayback machine has not archived that url',
-                               'this url has been excluded', 'robot check', 'verify you are human'])):
+                               'this url has been excluded', 'robot check', 'verify you are human',
+                               'please wait for verification'])):
         record['status'] = 'archive_error_or_challenge_page'
         return record
     record.update(status='archived_payload_retrieved_pending_review',

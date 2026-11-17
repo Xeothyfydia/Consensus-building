@@ -43,6 +43,22 @@ class ArchiveTests(unittest.TestCase):
         self.assertFalse(result['eligible_for_model'])
         self.assertEqual(result['status'],'excluded_live_or_post_cutoff_redirect')
 
+    def test_verification_screen_is_not_a_retrieved_post(self):
+        import json
+        capture='20260509140511'
+        index={'http_status':200,'bytes':json.dumps({'archived_snapshots':{'closest':{
+                  'available':True,'status':'200','timestamp':capture,
+                  'url':'https://web.archive.org/web/'+capture+'/https://example.org/a'}}}).encode()}
+        payload={'http_status':200,'final_url':'https://web.archive.org/web/'+capture+'id_/https://example.org/a',
+                 'content_type':'text/html','memento_datetime':None,
+                 'bytes':b'<html>Reddit - Please wait for verification</html>','over_size_limit':False}
+        candidate={'event_id':'example','original_url':'https://example.org/a',
+                   'forecast_cutoff_utc':'2026-05-10T00:00:00+00:00'}
+        with patch.object(history,'request',side_effect=[index,payload]):
+            result=history.lookup(candidate)
+        self.assertFalse(result['eligible_for_model'])
+        self.assertEqual(result['status'],'archive_error_or_challenge_page')
+
 
 if __name__=='__main__':
     unittest.main()

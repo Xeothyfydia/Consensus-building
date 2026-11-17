@@ -1,0 +1,212 @@
+[
+  {
+    "event_id": "CONTROLS-2026-D",
+    "original_url": "https://www.linkedin.com/pulse/decision-desk-hq-releases-2026-congressional-forecast-model-3ejrc",
+    "archive_url": "https://web.archive.org/web/20260911220327/https://www.linkedin.com/pulse/decision-desk-hq-releases-2026-congressional-forecast-model-3ejrc",
+    "capture_timestamp": "20260911220327",
+    "forecast_cutoff_utc": "2026-10-25T00:00:00+00:00",
+    "payload_sha256": "83743145d39eeb48abd9bc9b4f219dd2ba3c7c4b64d70fe87d755cdf78744e01",
+    "reviewed_on": "2026-11-17",
+    "review_status": "approved_archived_forecast_with_published_rationale",
+    "evidence_kind": "quantitative_model_forecast",
+    "view_summary": "Decision Desk HQ\u2019s July 15, 2026 launch release assigns Republicans a 57% chance of maintaining Senate control.",
+    "prediction": {
+      "probability": 0.57,
+      "probability_type": "event_probability",
+      "release_date": "2026-07-15",
+      "platform_publication_date": "2026-07-16",
+      "predicted_event": "Republicans maintain Senate control"
+    },
+    "published_rationale": [
+      {
+        "type": "reported_model_input",
+        "claim": "The release reports Democrats ahead by four points in its generic congressional ballot average.",
+        "locator": "Geoffrey Skelley quotation after the model probabilities"
+      },
+      {
+        "type": "reported_model_input",
+        "claim": "It reports Trump approval at 42% and disapproval at 55%.",
+        "locator": "Same quotation"
+      },
+      {
+        "type": "methodology",
+        "claim": "The model incorporates Kalshi and Polymarket data because the authors believe markets can reflect breaking news before polling does.",
+        "locator": "Scott Tranter quotation"
+      },
+      {
+        "type": "reported_model_projection",
+        "claim": "The release projects Republicans at fifty Senate seats, with the vice president\u2019s tie-breaking vote.",
+        "locator": "Geoffrey Skelley quotation"
+      }
+    ],
+    "explicit_assumptions": [],
+    "explicit_counterarguments": [],
+    "explicit_update_triggers": [],
+    "our_inferences": [],
+    "reasoning_gaps_and_limits": [
+      "This is a July forecast, not an October 24 update.",
+      "The release does not provide feature weights or a full causal derivation of the 57% estimate.",
+      "Market inputs mean it must not be counted as independent of the prediction-market baseline.",
+      "A LinkedIn post and the corresponding publisher release are one underlying forecast.",
+      "External account identity corroboration uses the publisher\u2019s matching live release solely for attribution, not for historical model inputs."
+    ],
+    "ready_for_full_event_test": false,
+    "attribution_corroboration_url": "https://www.decisiondeskhq.com/press/decision-desk-hq-releases-2026-congressional-forecast-model"
+  },
+  {
+    "event_id": "CONTROLS-2026-D",
+    "original_url": "https://bsky.app/profile/today.yougov.com/post/3mxa7khao4k2x",
+    "archive_url": "https://web.archive.org/web/20261006221408/https://bsky.app/profile/today.yougov.com/post/3mxa7khao4k2x",
+    "capture_timestamp": "20261006221408",
+    "forecast_cutoff_utc": "2026-10-25T00:00:00+00:00",
+    "payload_sha256": "577474d9fa66f66339820272ccc51ec61a2c17bab7848718347c4644792072a4",
+    "reviewed_on": "2026-11-17",
+    "review_status": "approved_archived_poll_data_not_probability",
+    "evidence_kind": "polling_data",
+    "view_summary": "A YouGov America post dated October 6 reports vote shares in seven Senate races; it does not state a Senate-control probability.",
+    "prediction": null,
+    "published_rationale": [],
+    "explicit_assumptions": [],
+    "explicit_counterarguments": [],
+    "explicit_update_triggers": [],
+    "our_inferences": [],
+    "reasoning_gaps_and_limits": [
+      "Poll vote shares are not event probabilities.",
+      "The post gives poll numbers and refers to links in replies; sample sizes, fieldwork and full methodology were not verified in this captured post.",
+      "It gives no explicit model for combining state races into control of the Senate."
+    ],
+    "ready_for_full_event_test": false,
+    "poll_vote_shares_percent": {
+      "TX": {
+        "Talarico": 50,
+        "Paxton": 44
+      },
+      "OH": {
+        "Brown": 49,
+        "Husted": 45
+      },
+      "KS": {
+        "Hamilton": 48,
+        "Marshall": 45
+      },
+      "MI": {
+        "El-Sayed": 49,
+        "Rogers": 48
+      },
+      "NE": {
+        "Osborn": 48,
+        "Ricketts": 47
+      },
+      "NH": {
+        "Pappas": 51,
+        "Sununu": 43
+      },
+      "FL": {
+        "Moody": 49,
+        "Nixon": 44
+      }
+    }
+  },
+  {
+    "event_id": "40238",
+    "original_url": "https://www.linkedin.com/posts/dataindex-us_the-department-of-commerce-has-submitted-activity-7480337109019602944-7BiK",
+    "archive_url": "https://web.archive.org/web/20260804002838/https://www.linkedin.com/posts/dataindex-us_the-department-of-commerce-has-submitted-activity-7480337109019602944-7BiK",
+    "capture_timestamp": "20260804002838",
+    "forecast_cutoff_utc": "2026-10-11T00:00:00+00:00",
+    "payload_sha256": "e9db114fe4d7e17c2ffcd22ef11ce217399fa9e29732872dd62fb86b1181570e",
+    "reviewed_on": "2026-11-17",
+    "review_status": "archived_related_context_not_target_forecast",
+    "evidence_kind": "policy_context",
+    "view_summary": "The archived post discusses early-stage proposed changes to census residence criteria and demographic questions and promotes a July 14 briefing.",
+    "prediction": null,
+    "published_rationale": [
+      {
+        "type": "published_basis",
+        "claim": "The post cites a Commerce request for a proposed rule and says public details remain limited and comments have not yet opened.",
+        "locator": "Main post before the briefing invitation"
+      }
+    ],
+    "explicit_assumptions": [],
+    "explicit_counterarguments": [],
+    "explicit_update_triggers": [],
+    "our_inferences": [],
+    "reasoning_gaps_and_limits": [
+      "It does not forecast completion of a new census before the 2026 midterms.",
+      "Its possible changes concern census design and must not be treated as a prediction of the benchmark event."
+    ],
+    "ready_for_full_event_test": false
+  },
+  {
+    "event_id": "40238",
+    "original_url": "https://www.linkedin.com/posts/national-council-of-nonprofits_the-us-department-of-commerce-has-proposed-activity-7503816819015593984-kQqk",
+    "archive_url": "https://web.archive.org/web/20260914014149/https://www.linkedin.com/posts/national-council-of-nonprofits_the-us-department-of-commerce-has-proposed-activity-7503816819015593984-kQqk",
+    "capture_timestamp": "20260914014149",
+    "forecast_cutoff_utc": "2026-10-11T00:00:00+00:00",
+    "payload_sha256": "76cd655e55fe5eec3b2d461aa82d1b7793a268bb183df891aab749abad668955",
+    "reviewed_on": "2026-11-17",
+    "review_status": "archived_related_context_not_target_forecast",
+    "evidence_kind": "advocacy_context",
+    "view_summary": "The National Council of Nonprofits warns about proposed 2030 Census changes and potential effects on representation and resources.",
+    "prediction": null,
+    "published_rationale": [
+      {
+        "type": "published_concern",
+        "claim": "The post links reduced counting and demographic data to possible consequences for representation, federal resources and nonprofit planning.",
+        "locator": "Main post and Diane Yentel quotation"
+      }
+    ],
+    "explicit_assumptions": [],
+    "explicit_counterarguments": [],
+    "explicit_update_triggers": [],
+    "our_inferences": [],
+    "reasoning_gaps_and_limits": [
+      "This concerns the 2030 Census, not a forecast of a new census completed before the 2026 midterms.",
+      "Advocacy analysis should not be counted as an independent event probability."
+    ],
+    "ready_for_full_event_test": false
+  },
+  {
+    "event_id": "CONTROLS-2026-D",
+    "original_url": "https://x.com/NateSilver538/status/2061670901394047276",
+    "archive_url": "https://web.archive.org/web/20260823212912/https://x.com/NateSilver538/status/2061670901394047276",
+    "capture_timestamp": "20260823212912",
+    "forecast_cutoff_utc": "2026-10-25T00:00:00+00:00",
+    "payload_sha256": "a287914af50d856de656476d059f8222fae059788d7dd5116fdd17a67e9060d5",
+    "reviewed_on": "2026-11-17",
+    "review_status": "excluded_not_relevant_to_target_forecast",
+    "evidence_kind": "unrelated_commentary",
+    "view_summary": "The archived post criticizes slow counting in California elections, rather than forecasting 2026 Senate control.",
+    "prediction": null,
+    "published_rationale": [],
+    "explicit_assumptions": [],
+    "explicit_counterarguments": [],
+    "explicit_update_triggers": [],
+    "our_inferences": [],
+    "reasoning_gaps_and_limits": [
+      "A known forecaster\u2019s name does not make an unrelated post evidence for this question."
+    ],
+    "ready_for_full_event_test": false
+  },
+  {
+    "event_id": "40730",
+    "original_url": "https://www.reddit.com/r/ukpolitics/comments/1tb7kv4/andy_burnham_holds_secret_meeting_with_mps_in/",
+    "archive_url": "https://web.archive.org/web/20260512193743/https://www.reddit.com/r/ukpolitics/comments/1tb7kv4/andy_burnham_holds_secret_meeting_with_mps_in/",
+    "capture_timestamp": "20260512193743",
+    "forecast_cutoff_utc": "2026-06-07T00:00:00+00:00",
+    "payload_sha256": "b9007a528fe6ea9649686d20a2b346b00d41787aae062c5a0f19a12874915a28",
+    "reviewed_on": "2026-11-17",
+    "review_status": "excluded_challenge_page_not_post_content",
+    "evidence_kind": "archive_access_failure",
+    "view_summary": "The retrieved payload contains a verification screen, not the Reddit discussion.",
+    "prediction": null,
+    "published_rationale": [],
+    "explicit_assumptions": [],
+    "explicit_counterarguments": [],
+    "explicit_update_triggers": [],
+    "our_inferences": [],
+    "reasoning_gaps_and_limits": [
+      "No post text, author reasoning or expertise was verified."
+    ],
+    "ready_for_full_event_test": false
+  }
+]
