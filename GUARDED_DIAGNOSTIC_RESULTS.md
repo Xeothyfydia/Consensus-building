@@ -33,6 +33,27 @@ The retry's final proposal initially failed an overly strict narrative check bec
 
 ## Interpretation
 
-The revised workflow exercised conditional retrieval, source separation and conservative retention of the anchor when evidence did not justify an adjustment. It did not find a defensible adjustment in this case. This is a post-hoc quality check on a previously examined event, with an unverified hosted checkpoint and incomplete archive retrieval. No new accuracy claim or Brier-score comparison is made: changing the final anchor from the prior AI forecast to the crowd baseline would make that comparison misleading.
+The revised workflow exercised conditional retrieval, source separation and conservative retention of the anchor when evidence did not justify an adjustment. It did not find a defensible adjustment in this case. This is a post-hoc quality check on a previously examined event, with an unverified hosted checkpoint and incomplete archive retrieval. These descriptive same-event Brier scores do not establish an accuracy improvement: changing the final anchor from the prior AI forecast to the crowd baseline prevents a controlled comparison with the earlier experiment.
 
 Artifacts are in `runs/nrsc-guarded-v2-retry-2026-11-17/`, including the source registry, exact requests and outputs, retrieved evidence, rejected candidate and explicit semantic review. The failed first guarded attempt is retained at `runs/nrsc-guarded-v2-2026-11-17/`.
+
+## Brier scores and naive blend
+
+Added at the user’s request after the forecasts and review were complete. The
+recorded outcome is YES (one). Brier score is `(p - 1)^2`; lower is better.
+Naive blend is the equal-weight average of the independent AI estimate and C1.
+
+| Category | YES probability | Brier score |
+|---|---:|---:|
+| Independent AI | 20% | 0.6400 |
+| Archived crowd consensus | 72% | 0.0784 |
+| Naive blend | 46% | 0.2916 |
+| Model proposal, rejected | 70% | 0.0900 |
+| Final after semantic review | 72% | 0.0784 |
+
+The rejected proposal remains a diagnostic output, not an accepted forecast.
+Scores are descriptive on one previously examined event; no new model calls were
+made. Machine-readable provenance is in the retry run’s `scores.json`.
+In future reports use **naive blend** for this equal-weight baseline; the older
+experiment’s **simple average** is the same formula with its own independent
+estimate, yielding 53.5% rather than this run’s 46%.

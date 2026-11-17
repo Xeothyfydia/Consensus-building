@@ -1,0 +1,48 @@
+{
+  "event_id": "42088",
+  "outcome": 1.0,
+  "resolution_record": {
+    "id": "42088",
+    "source": "metaculus",
+    "direction": null,
+    "resolution_date": "2026-06-30",
+    "resolved_to": 1.0,
+    "resolved": true
+  },
+  "formula": "Brier = (probability - outcome)^2; naive_blend = (independent_ai + archived_crowd_consensus) / 2",
+  "forecasts": {
+    "independent_ai": {
+      "probability": 0.2,
+      "brier_score": 0.64,
+      "accepted": true
+    },
+    "archived_crowd_consensus": {
+      "probability": 0.72,
+      "brier_score": 0.0784,
+      "accepted": true
+    },
+    "naive_blend": {
+      "probability": 0.46,
+      "brier_score": 0.2916,
+      "accepted": true
+    },
+    "model_proposal_rejected": {
+      "probability": 0.7,
+      "brier_score": 0.09,
+      "accepted": false
+    },
+    "final_after_semantic_review": {
+      "probability": 0.72,
+      "brier_score": 0.0784,
+      "accepted": true
+    }
+  },
+  "result_sha256": "40debded4c6f645f72469ebf02f6ae32fd43f4a7a706687d825ae09853dad486",
+  "resolution_source_sha256": "157839957f05970823c8f0a84e39d1079d1d8344496d299732cacaef5e566ba8",
+  "limitations": [
+    "Descriptive, single-event, post-hoc scores; not evidence of general accuracy improvement.",
+    "Consensus is a stale crowd forecast, not representative expert consensus.",
+    "Final forecast includes researcher semantic review; rejected model proposal is shown separately."
+  ],
+  "additional_model_calls": 0
+}
