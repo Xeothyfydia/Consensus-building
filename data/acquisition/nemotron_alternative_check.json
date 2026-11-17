@@ -1,0 +1,115 @@
+{
+  "checked_at_utc": "2026-11-17T03:04:44.108367+00:00",
+  "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "historical_model_card_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16/raw/24e67ea000b7c2837fc8f9488aa2008524fac8ba/README.md",
+  "historical_model_card_commit": "24e67ea000b7c2837fc8f9488aa2008524fac8ba",
+  "historical_model_card_commit_date": "2026-05-08T16:38:08.000Z",
+  "historical_model_card_sha256": "61de4a53e585ffd7bbf310b2ccd4dbb89fff670b645fc87b060f8b6826edf848",
+  "developer_reported_training_data_collection_period": "2019\u20132025",
+  "exact_training_completion_date": "not stated",
+  "developer_reported_release_date": "2026-04-28",
+  "simulated_forecast_date": "2026-05-10",
+  "total_parameters_note": "30B-A3B model family; current card lists 31B total including multimodal components, about 3B active.",
+  "endpoint_metadata": {
+    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+    "created": 1777393095,
+    "description": "NVIDIA Nemotron\u2122 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
+    "architecture": {
+      "tokenizer": "Other",
+      "instruct_type": null,
+      "modality": "text+image+audio+video->text",
+      "input_modalities": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "endpoints": [
+      {
+        "name": "Nvidia | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428:free",
+        "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "model_name": "NVIDIA: Nemotron 3 Nano Omni",
+        "context_length": 256000,
+        "pricing": {
+          "prompt": "0",
+          "completion": "0",
+          "discount": 0
+        },
+        "provider_name": "Nvidia",
+        "tag": "nvidia",
+        "service_tier": null,
+        "quantization": "unknown",
+        "max_completion_tokens": 65536,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "temperature",
+          "max_tokens",
+          "seed",
+          "top_p",
+          "tool_choice",
+          "tools"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": false,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 100,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "supports_diarization": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      }
+    ]
+  },
+  "historical_serving_checkpoint_attested": false,
+  "limitations": [
+    "Data-collection years are not an exact date for all pretraining, synthetic-teacher knowledge and post-training.",
+    "Pinning the Hugging Face revision can support a reproducible local run; OpenRouter metadata alone does not attest to that exact revision.",
+    "Do not copy the separate text-only Nemotron 3 Nano cutoff into this Omni model record."
+  ],
+  "health_check": {
+    "http_status": 200,
+    "actual_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 25,
+      "total_tokens": 45,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 21,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "content": "OK",
+    "finish_reason": "stop"
+  }
+}

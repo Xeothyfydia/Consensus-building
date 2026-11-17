@@ -57,3 +57,14 @@ by itself verify what a hosted endpoint currently serves. Model self-reported
 cutoff dates are not evidence.
 
 This research does not alter the completed prospective pilot or its model IDs.
+
+## Follow-up: alternative established on 17 November 2026
+
+The later targeted audit found a suitable additional exploratory candidate:
+`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`. NVIDIA reports training-data
+collection during 2019–2025 and release on 28 April 2026. Both statements appear
+in a model-card revision from before our May 10 forecast. This is not an exact
+all-stages cutoff or an attestation of OpenRouter's current served weights.
+See [ALTERNATIVE_MODEL.md](ALTERNATIVE_MODEL.md) for historical revision links,
+free-route metadata, endpoint health-check provenance and the corrected earlier
+search conclusion. Do not confuse Omni with the separate text-only Nano model.
