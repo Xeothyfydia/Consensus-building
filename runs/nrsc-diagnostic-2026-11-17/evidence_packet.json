@@ -1,0 +1,91 @@
+{
+  "context": {
+    "as_of": "2026-05-10T00:15:00+00:00",
+    "evidence_cutoff": "2026-05-10T00:00:00+00:00",
+    "question": "Will the U.S. Supreme Court further cut back campaign finance limitations in National Republican Senatorial Committee v. FEC before January 1, 2027?",
+    "resolution_criteria": "This question will resolve as Yes if, before January 1, 2027, the U.S. Supreme Court issues a final merits decision in *National Republican Senatorial Committee v. Federal Election Commission* that strikes down, invalidates, or weakens federal limits on coordinated spending between political parties and their candidates, resulting in a clear expansion of permissible campaign-finance activity, such as allowing party committees to raise or spend more money in coordination with candidates than was allowed under prior law.",
+    "common_factual_context": [
+      "The Supreme Court heard argument in NRSC v. FEC on December 9, 2025. The case challenges limits on coordinated spending between parties and their candidates.",
+      "The Supreme Court upheld the constitutionality of coordinated party expenditure limits in Colorado II in 2001."
+    ],
+    "common_context_provenance": [
+      "https://web.archive.org/web/20260417100614/https://www.everycrsreport.com/reports/LSB11419.html"
+    ],
+    "simulation_limitations": "Use only provided historical facts. No tools or internet available. Do not use later events remembered from training. This instruction cannot guarantee absence of contamination."
+  },
+  "analysts": [
+    {
+      "author": "Mikael Floyd and Brian Svoboda, Perkins Coie",
+      "publication_date": "2026-03-12",
+      "role": "qualitative_analyst_forecast",
+      "prediction": "Upholding the coordinated expenditure limits seems unlikely, while narrow, broad and jurisdictional outcomes remain possible.",
+      "probability": null,
+      "published_reasoning": [
+        "Recent decisions and changed contribution rules weaken the earlier doctrinal basis for the limits.",
+        "Current justices have previously resolved narrow campaign-finance questions on sweeping grounds.",
+        "Oral argument focused little on standing and mootness despite arguments for dismissal."
+      ],
+      "explicit_assumptions": [],
+      "counterarguments": [
+        "Colorado I and Colorado II previously confounded expectations that limits would fall.",
+        "Standing or mootness could permit deferral or dismissal.",
+        "A narrow holding could have modest practical effects."
+      ],
+      "revision_triggers": [],
+      "dependency": "Law-firm interpretation; no numerical odds and no demonstrated calibration history. Do not attribute litigants arguments as authors own facts.",
+      "archive_url": "https://web.archive.org/web/20260421234521/https://www.jdsupra.com/legalnews/potential-for-major-changes-in-campaign-9637754/",
+      "capture_timestamp": "20260421234521",
+      "payload_sha256": "d4363d6d22ee015a2b7529913731d5ed940370cce00387dd81b154560a5aa3ac",
+      "locator": "What Might the Court Do? section"
+    },
+    {
+      "author": "Hans von Spakovsky, quoted by Fred Lucas in The Daily Signal",
+      "publication_date": "2025-12-09",
+      "role": "quantified_analyst_forecast",
+      "prediction": "NRSC has a 60% chance of prevailing.",
+      "probability": 0.6,
+      "published_reasoning": [
+        "The analyst assesses Francisco as making a strong First Amendment and associational-rights case.",
+        "The analyst says both sides faced tough questions and the Court did not appear clearly inclined toward either side.",
+        "The analyst cites an unfavorable litigation record for opposing counsel; this is his evaluative claim, not a verified forecasting statistic."
+      ],
+      "explicit_assumptions": [],
+      "counterarguments": [
+        "Tough questions for both sides limit confidence."
+      ],
+      "revision_triggers": [],
+      "dependency": "Former FEC commissioner and Heritage senior legal fellow, as described in archived article. Politically aligned perspective; one analyst, not consensus. Prevailing is not automatically identical to benchmark YES if jurisdiction or scope differs.",
+      "archive_url": "https://web.archive.org/web/20260118112005/https://www.dailysignal.com/2025/12/09/vance-2028-buzz-scotus-arguments-during-campaign-spending-limits-case/",
+      "capture_timestamp": "20260118112005",
+      "payload_sha256": "f3a54f9171b4332d0237388099bee817a52da952e98b56666dc1026a05a6682b",
+      "locator": "Likely Verdict? section"
+    }
+  ],
+  "followup": [
+    {
+      "author": "Congressional Research Service via EveryCRSReport",
+      "publication_date": "2026-04-15",
+      "role": "primary_legal_context_not_directional_forecast",
+      "prediction": "Court expected to issue relevant rulings by late June or early July; no directional probability for NRSC.",
+      "probability": null,
+      "published_reasoning": [
+        "The constitutional question concerns party coordinated expenditure limits, facially or as applied.",
+        "The government changed from defending the limits below to arguing they are unconstitutional.",
+        "Congressional legislative options depend on the constitutional holding."
+      ],
+      "explicit_assumptions": [],
+      "counterarguments": [],
+      "revision_triggers": [],
+      "dependency": "Factual legal context; not a third independent directional forecast.",
+      "archive_url": "https://web.archive.org/web/20260417100614/https://www.everycrsreport.com/reports/LSB11419.html",
+      "capture_timestamp": "20260417100614",
+      "payload_sha256": "6facf93b476a7c42716b833097d6edeab39ef431fd993f2dbd0adb4816ea40fb",
+      "locator": "NRSC v. FEC overview and Considerations for Congress"
+    }
+  ],
+  "baseline": {
+    "probability": "0.72",
+    "timestamp": "2026-04-30T00:00:00+00:00",
+    "provenance": "https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/2ef1a9abea032964788416072a7f476bb969cc4b/datasets/question_sets/2026-05-10-llm.json"
+  }
+}

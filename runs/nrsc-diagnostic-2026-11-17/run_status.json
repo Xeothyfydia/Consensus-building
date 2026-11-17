@@ -1,0 +1,18 @@
+{
+  "status": "blocked_model_rate_limit",
+  "event_id": "42088",
+  "attempted_model": "google/gemma-4-26b-a4b-it:free",
+  "attempted_inference_requests": 3,
+  "http_statuses": [
+    429,
+    429,
+    429
+  ],
+  "completed_model_responses": 0,
+  "forecasts_produced": 0,
+  "scores_computed": false,
+  "outcome_file_loaded_by_runner": false,
+  "paid_routes_invoked": false,
+  "strict_contamination_free_certified": false,
+  "next_action": "Retry this frozen diagnostic when the free route has capacity, with a new attempt record. Do not overwrite or score missing forecasts."
+}

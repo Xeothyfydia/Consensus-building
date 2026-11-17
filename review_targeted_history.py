@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-root=Path('/workspace/work/Consensus-building');data=root/'data/acquisition'
+root=Path(__file__).resolve().parent;data=root/'data/acquisition'
 rows=json.loads((data/'targeted_second_pass.json').read_text());out=[]
 notes={
 '8a7de2ebfe0edcc49a3a':dict(author='Simon Lester',publication_date='2026-04-08',role='qualitative_analyst_forecast',prediction='A decision to extend on July 1 or soon thereafter would be surprising; a later package deal or annual reviews are plausible.',probability=None,published_reasoning=['Canada and Mexico may gain negotiating leverage by waiting for US midterm elections or a later presidential election.','A market decline could deter threatened US withdrawal.','Article 34.7 permits extension between review meetings; July nonextension does not imply termination.','The article quotes Greer expecting unresolved issues on July 1.'],explicit_assumptions=['The electoral outcome may change US bargaining power.','Market costs may constrain withdrawal.'],counterarguments=['A later cross-issue package deal could produce extension.','The author explicitly expresses low confidence.'],revision_triggers=[],dependency='Explicitly cites CSIS scenarios; do not treat the shared scenario table as an independent forecast.',locator='Main article, political strategizing discussion and concluding forecast'),
