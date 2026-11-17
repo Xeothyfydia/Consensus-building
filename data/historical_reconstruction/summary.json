@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-11-17T01:55:57.310436+00:00",
+  "scope_events": 24,
+  "candidate_urls_checked": 197,
+  "pre_cutoff_capture_references": 50,
+  "archived_payloads_retrieved": 30,
+  "events_with_payload": 9,
+  "reviewed_summaries": 14,
+  "events_with_reviewed_summaries": 9,
+  "event_packets_ready": 0,
+  "verified_video_media": 0,
+  "separate_caption_asset_checks": 3,
+  "alternative_archive_events_checked": 15,
+  "status_counts": {
+    "archived_payload_retrieved_pending_review": 30,
+    "excluded_no_pre_cutoff_capture_returned": 20,
+    "no_capture_returned_not_proof_of_absence": 35,
+    "pre_cutoff_indexed_payload_unavailable": 20,
+    "archive_index_unavailable": 92
+  },
+  "verification": [
+    "10 unit tests passed",
+    "14 approved summaries match locally retained archive payload hashes",
+    "24 outcome-free partial packets",
+    "All packets remain ready=false"
+  ],
+  "limitations": [
+    "Index metadata alone is not evidence",
+    "Archive HTTP 503 failures leave coverage gaps",
+    "No complete contemporaneous expert consensus has been reconstructed",
+    "No absolute archive immutability guarantee"
+  ]
+}
