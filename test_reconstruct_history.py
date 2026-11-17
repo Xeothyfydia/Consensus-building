@@ -60,5 +60,27 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(result['status'],'archive_error_or_challenge_page')
 
 
+    def test_repeated_url_versions_retain_both_payloads(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        capture='20260509140511'
+        index={'http_status':200,'bytes':json.dumps({'archived_snapshots':{'closest':{
+            'available':True,'status':'200','timestamp':capture,
+            'url':'https://web.archive.org/web/'+capture+'/https://example.org/a'}}}).encode()}
+        candidate={'event_id':'example','original_url':'https://example.org/a',
+                   'forecast_cutoff_utc':'2026-05-10T00:00:00+00:00'}
+        results=[]
+        with tempfile.TemporaryDirectory() as directory, patch.object(history,'ROOT',Path(directory)):
+            for body in [b'Original archived text',b'A later archived version']:
+                payload={'http_status':200,'final_url':'https://web.archive.org/web/'+capture+'id_/https://example.org/a',
+                         'content_type':'text/plain','memento_datetime':None,'bytes':body,'over_size_limit':False}
+                with patch.object(history,'request',side_effect=[index,payload]):
+                    results.append(history.lookup(candidate))
+            self.assertNotEqual(results[0]['review_payload_file'],results[1]['review_payload_file'])
+            self.assertEqual((Path(directory)/results[0]['review_payload_file']).read_bytes(),b'Original archived text')
+            self.assertEqual((Path(directory)/results[1]['review_payload_file']).read_bytes(),b'A later archived version')
+
+
 if __name__=='__main__':
     unittest.main()

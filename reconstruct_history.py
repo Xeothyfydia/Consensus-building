@@ -191,7 +191,7 @@ def lookup(candidate):
     # Keep intermediate raw payloads outside the model corpus and out of git.
     scratch = ROOT/'work/historical_archive_payloads'
     scratch.mkdir(parents=True,exist_ok=True)
-    key = hashlib.sha256((candidate['event_id']+candidate['original_url']).encode()).hexdigest()[:20]
+    key = hashlib.sha256((candidate['event_id']+candidate['original_url']).encode()).hexdigest()[:20] + '-' + record['payload_sha256'][:16]
     (scratch/(key+'.bin')).write_bytes(data)
     record['review_payload_file'] = 'work/historical_archive_payloads/'+key+'.bin'
     return record

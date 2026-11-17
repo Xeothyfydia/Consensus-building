@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-11-17T08:02:15.607775+00:00",
+  "inventory_events": 922,
+  "cohort_events": 24,
+  "checkpoint_count": 305,
+  "teacher_eligible_checkpoints": 32,
+  "training_ready_checkpoints": 0,
+  "distinct_events_with_two_fact_sources": 6,
+  "selection": "Coverage-first current-event seed cohort, not representative random benchmark sample.",
+  "model_call_budget": "Free routes only, max_price zero, no paid fallbacks.",
+  "source_coverage_exhaustive": false,
+  "cutoff_rule": "Strictly before each checkpoint, and checkpoint strictly before dataset recorded resolution day; actual public event timing still requires audit.",
+  "labels_file": "outcome_labels_DO_NOT_PROMPT.jsonl",
+  "cadence": "Original round cutoffs plus daily first week and weekly thereafter from first recovered publication; no backwards scheduling from resolution."
+}
