@@ -5,7 +5,7 @@ import pilot
 from retrospective_diagnostic import packet,MODEL
 from guarded_consensus import SYSTEM,registry_check,need_research,retrieve,validate_adjustment
 
-OUT=pilot.ROOT/'runs/nrsc-guarded-v2-2026-11-17'
+OUT=pilot.ROOT/'runs/nrsc-guarded-v2-retry-2026-11-17'
 
 def run():
     OUT.mkdir(parents=True,exist_ok=True)
@@ -19,7 +19,7 @@ def run():
         humans.append({'source_id':'H'+str(n),'origin':'human_analyst','author':s['author'],'reported_probability':s['probability'],'reported_event':('NRSC prevailing' if s['probability'] is not None else 'Upholding coordinated expenditure limits is unlikely'),'numerically_comparable_to_target':False,'source':s})
     registry_check(humans)
     pilot.write(OUT/'immutable_source_registry.json',{'human_registry':humans,'crowd_anchor':{'source_id':'C1','origin':'archived_crowd_not_expert_consensus',**p['baseline']},'registry_is_host_owned':True})
-    independent=pilot.call(OUT,'independent',MODEL,{**ctx,'task':'Independently forecast the exact event. Return {"probability": number, "reason": string}. No digits or numerical estimates in reason.'},'forecast')
+    independent=pilot.call(OUT,'independent',MODEL,{**ctx,'task':'Independently forecast the exact event. Return {"probability": a fractional number between zero and one, "reason": string}. Example format: {"probability": 0.35, "reason": "Brief sourced rationale."}. The example value is illustrative, not a suggested estimate. No digits or numerical estimates in reason.'},'forecast')
     pilot.write(OUT/'own_estimate.json',{'source_id':'M1','origin':'model_forecast','probability':independent['probability']})
     # AI 1 never sees M1. All human numbers are host-injected, not model-generated.
     synthesis=pilot.call(OUT,'analyst_synthesis',MODEL,{**ctx,'task':'Summarize the supplied human views. Return only {"source_ids": [human source IDs], "direction": "leans_toward_weaker_limits" or "mixed" or "insufficient", "cautions": string}. Do not produce a consensus number. Preserve the broader-event mismatch and distinguish confidence from direction. No digits or percentages in cautions.','human_sources':humans},'guarded_synthesis')

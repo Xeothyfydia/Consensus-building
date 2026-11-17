@@ -11,3 +11,13 @@ A nonzero proposal requires retrieved archive IDs, a claim of material new infor
 The system prompt is in `guarded_consensus.py`. The new runner is `guarded_diagnostic.py`. The host validates structural provenance and arithmetic, not the truth of arbitrary prose or the strength of causal evidence. Narrative fields prohibit numeric estimates to reduce attribution errors, but semantic review remains required. Instructions and IDs cannot guarantee absence of all hallucinations or historical weight contamination.
 
 The archive search is a transparent, bounded keyword retriever over the already reviewed summaries, not autonomous browsing of all Wayback pages. Unanswered research needs must remain missing. Researcher review of the proposed adjustment occurs before accepting it as a forecast. No outcome labels enter this runner and no same-event score is used to validate prompt improvement.
+
+## Format correction before retry
+
+The first guarded attempt returned a value outside the required zero-to-one
+probability interval and failed validation on all three attempts. The replacement
+system prompt had omitted the original explicit fraction convention. Preserve
+that failed run, restore the fraction convention explicitly in system and task
+instructions, and rerun in `runs/nrsc-guarded-v2-retry-2026-11-17`. Do not silently
+convert rejected percentage-like values into probabilities. No accepted forecast
+was produced by the first guarded attempt. The retry remains post-hoc.

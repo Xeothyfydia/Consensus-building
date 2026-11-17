@@ -25,7 +25,9 @@ ADJUSTMENT: Anchor to C1 only after independently estimating the event. Small
 disagreement means keep C1. Large disagreement triggers research, not a mandatory
 change. Cite genuinely new retrieved evidence before any adjustment; use no more
 than five percentage points either way. No evidence means zero adjustment.
-OUTPUT: Return the requested JSON schema only. Narrative fields contain no digits,
+OUTPUT: Probabilities are fractions in [0,1], never percentages: use 0.35, not 35.
+Adjustments are fractional deltas: use 0.02 for two percentage points, never 2.
+Return the requested JSON schema only. Narrative fields contain no digits,
 probability words such as percent, or numerical estimates; numeric estimates live
 only in explicitly typed fields. Give concise evidence summaries, not hidden reasoning.
 These instructions cannot guarantee absence of knowledge learned after the cutoff.
