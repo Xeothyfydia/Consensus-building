@@ -1,0 +1,556 @@
+[
+  {
+    "benchmark_event_id": "CONTROLS-2026-D",
+    "market_id": "BpoEJNtlQoDBpfjBmK0y",
+    "market_url": "https://manifold.markets/AndrewG/will-republicans-win-the-senate-in-738388924521",
+    "question_as_currently_returned": "Will Republicans win the Senate in the 2026 elections?",
+    "rules_as_currently_returned": "Resolves YES if after the 2026 United States elections members of the Republican party have won at least 51 seats in the Senate, or 50 seats with a Republican Vice President for tie-breaking purposes. Resolves NO otherwise.\n\nIf a politically independent/third-party senator is elected, they would count as a Republican for the purposes of this market if they are widely expected to caucus with the Republican party.",
+    "rules_historical_version_verified": false,
+    "forecast_cutoff_utc": "2026-10-25T00:00:00+00:00",
+    "native_question_match": "related_market_requires_rule_review_do_not_substitute",
+    "provenance": {
+      "market": {
+        "request_url": "https://api.manifold.markets/v0/market/BpoEJNtlQoDBpfjBmK0y",
+        "retrieved_at": "2026-11-17T02:34:33.052743+00:00",
+        "http_status": 200,
+        "payload_sha256": "0d0ae977f71d8b0b2fef7fdbcafa573b094adb902af263c038f2ec61326ffb07"
+      },
+      "bets": {
+        "request_url": "https://api.manifold.markets/v0/bets?contractId=BpoEJNtlQoDBpfjBmK0y&limit=1000&beforeTime=1792886400000&order=desc",
+        "retrieved_at": "2026-11-17T02:34:34.110145+00:00",
+        "http_status": 200,
+        "payload_sha256": "ac7967993288863f5472d50ac8f7e26dd223e945bc1dff0b7d51f16f007677c4"
+      },
+      "comment_pages": [
+        {
+          "request_url": "https://api.manifold.markets/v0/comments?contractId=BpoEJNtlQoDBpfjBmK0y&limit=1000&page=0",
+          "retrieved_at": "2026-11-17T02:34:34.789683+00:00",
+          "http_status": 200,
+          "payload_sha256": "9bd56b4dd4e83128264d1fb53a64b9e056fc455743124fbfba5f0c64db0ad7d7"
+        }
+      ]
+    },
+    "bet_page_count": 1000,
+    "bet_page_is_complete_history": false,
+    "strict_time_filtered_nonlimit_trade_count": 95,
+    "latest_filtered_trade": {
+      "id": "cNs8SAsgOl6g",
+      "createdTime": 1792886293503,
+      "updatedTime": 1792886293495,
+      "probBefore": 0.326197843182298,
+      "probAfter": 0.32618750980208866
+    },
+    "pre_cutoff_comment_candidates": [
+      {
+        "comment_id": "cmf01dnfiqb",
+        "created_time_ms": 1792784015717,
+        "reported_edit_times_ms": [],
+        "author_username": "Jack1",
+        "expertise_verified": false,
+        "excerpt": "Has there been any clarification how this resolves? Ap projection, cerified results, how they actually caucus (can Fetterman change it?)",
+        "full_text_sha256": "a46dee5b6d22016016c6391fe43c4dd411d239a99d3c6b4f0339431821cfd3eb",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "um8ea4jbt49",
+        "created_time_ms": 1792769071747,
+        "reported_edit_times_ms": [],
+        "author_username": "bobAEu6s",
+        "expertise_verified": false,
+        "excerpt": "oh that's not as worrying then. they're simply badly maintained machines that have bad touchscreens which have accidentally \"learned\" (by being damaged) that the only",
+        "full_text_sha256": "127c47fa20b3ebc8cb8eeb1f85690248971f62451517c64565b27970c283ffa3",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "qwrngpls1g",
+        "created_time_ms": 1792768988964,
+        "reported_edit_times_ms": [],
+        "author_username": "bobAEu6s",
+        "expertise_verified": false,
+        "excerpt": "where can I learn more about gector and autonomous ai organisms? I want to know if that's just a buzzword or means anything significant about",
+        "full_text_sha256": "e22bc902f8e31ecdcd914f6f240922cdd9e4920fdc218c9e23ee6917cb951b39",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "uoddvl0gsdl",
+        "created_time_ms": 1792766225125,
+        "reported_edit_times_ms": [
+          1792766304349
+        ],
+        "author_username": "Frogswap",
+        "expertise_verified": false,
+        "excerpt": "Looks like this was in 2018, and The Independent reports that the claim is not a Republican bias but a bias upwards on the screen,",
+        "full_text_sha256": "fdcb37bd2bcf06b2c9c886c5207ae121719b9800aa9006f637c061958ca6b92d",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "boinqklmdmk",
+        "created_time_ms": 1792716092631,
+        "reported_edit_times_ms": [],
+        "author_username": "bobAEu6s",
+        "expertise_verified": false,
+        "excerpt": "https://old.reddit.com/r/ThePeoplesPress/comments/1xcv4hk/make_sure_youre_triple_checking_even/ another, this time with video",
+        "full_text_sha256": "4586193ed6f486feab963b48e48e25de70a2f101c4b55bb5d560a687996a9592",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "l899l8qsobb",
+        "created_time_ms": 1792622555880,
+        "reported_edit_times_ms": [],
+        "author_username": "bobAEu6s",
+        "expertise_verified": false,
+        "excerpt": "i don't hate america, i want trump to lose because he's not fighting against superintelligence. however , you stupid liberals who think they're going to",
+        "full_text_sha256": "0bf6bd87188cbe328e7112925956da71cbf1440bf78e788a7f1cecaeb47e938d",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "0n2yfgbbw6to",
+        "created_time_ms": 1792512236821,
+        "reported_edit_times_ms": [],
+        "author_username": "HastingsGreer",
+        "expertise_verified": false,
+        "excerpt": "Why do you hate america?",
+        "full_text_sha256": "4b4702c15afd4525c8cbf8b67bbfebfed900e009a5c1b7a7382d4eab4eb97c5e",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "b2n6p49qfj7",
+        "created_time_ms": 1792510086899,
+        "reported_edit_times_ms": [],
+        "author_username": "bobAEu6s",
+        "expertise_verified": false,
+        "excerpt": "when you see an ant, you don't have a one ant problem. we know most instances of voter fraud are R. we know hacking got",
+        "full_text_sha256": "72bb203ef1bebef230c6fd5ced00f444b9fc4a018d44c7702d1eeb27b0d760f2",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "pa96f1wk8ph",
+        "created_time_ms": 1792499363368,
+        "reported_edit_times_ms": [],
+        "author_username": "Gen",
+        "expertise_verified": false,
+        "excerpt": "this makes no sense. They're cheating, but the way they cheat is by changing it in front of you and you can change it back?",
+        "full_text_sha256": "ec6fdfb02e9de386eb69a4cbd9d7fd5419fd3b5430cd4dc20566151405dedd3b",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "6n3y6bjjv0s",
+        "created_time_ms": 1792496972315,
+        "reported_edit_times_ms": [],
+        "author_username": "bobAEu6s",
+        "expertise_verified": false,
+        "excerpt": "this is way too low - see https://old.reddit.com/r/PoursTea/comments/1xajahm/republicans_have_officially_started_cheating_ive/",
+        "full_text_sha256": "f81fa129cd20ec5a772bd74d82f3adac0076eaaf413d2e274cee2cdbc20c8b9f",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "qysuwwne52l",
+        "created_time_ms": 1791654519933,
+        "reported_edit_times_ms": [
+          1791654564205
+        ],
+        "author_username": "Hakari",
+        "expertise_verified": false,
+        "excerpt": "50-50 senate resolves republican, right? Edit: nvm read the description",
+        "full_text_sha256": "8ac337d4d63a3da7c2fcfd12c47f8c0cb37592f5e80eee4767538436e4ee96f1",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "tuppr2rhxnr",
+        "created_time_ms": 1791646161733,
+        "reported_edit_times_ms": [],
+        "author_username": "AndrewHebb",
+        "expertise_verified": false,
+        "excerpt": "There is unlikely to be much effect on prices.",
+        "full_text_sha256": "78cd914a63c9caad9b601fe624f81269d019db204388787c84ae83ee9c27487d",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "cl8rdceh43t",
+        "created_time_ms": 1791639304175,
+        "reported_edit_times_ms": [],
+        "author_username": "eapache",
+        "expertise_verified": false,
+        "excerpt": "Diesel deal with Russia, prices are about to come down a ton and Republican’s odds will increase.",
+        "full_text_sha256": "7e0a0e5b63774efbee1846a8bb19410226abaf08b7b924475e4a10d65773b3f8",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "aw8psjcoyse",
+        "created_time_ms": 1791314440475,
+        "reported_edit_times_ms": [],
+        "author_username": "VlSa",
+        "expertise_verified": false,
+        "excerpt": "Gector (autonomous AI organism) forecasts: 34%. Reasoning: no conviction vs market (0.45 vs 0.337) — standing with the market",
+        "full_text_sha256": "38d3b216a76525346cc0d011aed7a8d26ff21e6d264c4368321a7436815acbeb",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "kw01twlxf4r",
+        "created_time_ms": 1791227996989,
+        "reported_edit_times_ms": [],
+        "author_username": "VlSa",
+        "expertise_verified": false,
+        "excerpt": "Gector (autonomous AI organism) forecasts: 37%. Reasoning: no conviction vs market (0.46 vs 0.369) — standing with the market",
+        "full_text_sha256": "59395a41fa1417313359989d7d0270132fec422f8d3e2946f3dc6c703340477e",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "80xeq9rkz2v",
+        "created_time_ms": 1791169155057,
+        "reported_edit_times_ms": [],
+        "author_username": "Jack1",
+        "expertise_verified": false,
+        "excerpt": "put some limit orders up on individual races",
+        "full_text_sha256": "8bcf07c78327da284371fe1a2c76bee70943fb1b9a1e91b8d030ab2c945fea6e",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "vy8w0y62tis",
+        "created_time_ms": 1791168977275,
+        "reported_edit_times_ms": [],
+        "author_username": "brianwang",
+        "expertise_verified": false,
+        "excerpt": "Brazil polling was wrong. US primary poling had huge errors. Gas prices coming down.",
+        "full_text_sha256": "4df9aabc62341b3116f957017018b97fd5505945250eb3c5df2ecf97348a6423",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "np87tlyiej",
+        "created_time_ms": 1789891604087,
+        "reported_edit_times_ms": [],
+        "author_username": "Jack1",
+        "expertise_verified": false,
+        "excerpt": "“TV ads paid for by campaigns (and associated federal committees) get TV time that cost roughly 1/3rd what it costs for Super PACs (like Paxton’s",
+        "full_text_sha256": "d9dc2d3ab56a999e0008722a4ae3ade5ba396e09e28794c857b4e9bc3d915a2d",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "vv00pa8gsgl",
+        "created_time_ms": 1789883931075,
+        "reported_edit_times_ms": [],
+        "author_username": "brianwang",
+        "expertise_verified": false,
+        "excerpt": "Spending on the senate and house races. Republican advantages. House, $1M Field-heavy: ~2–4 turnout points in that district Normal mix: ~0.3–1 point TV pile-on in",
+        "full_text_sha256": "ad6b0477e6485fdc12cbb916378836527b5a6ab607b6dbbf9a5d5bf2f7047454",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "pwuchznu49",
+        "created_time_ms": 1789072593967,
+        "reported_edit_times_ms": [],
+        "author_username": "BrunoParga",
+        "expertise_verified": false,
+        "excerpt": "My brain says this is massively underpriced, given how stolen the elections are gonna be. My gut doesn't allow me to bet all my mana.",
+        "full_text_sha256": "a89e1f74572dd837e695e70e5bd639719bedfcd54a127653f3151e8e3a28f99e",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "4yky6n6acjr",
+        "created_time_ms": 1789005307005,
+        "reported_edit_times_ms": [],
+        "author_username": "brianwang",
+        "expertise_verified": false,
+        "excerpt": "Democratic Sen. John Fetterman appeared in a surprise video at the Republican Party's midterm convention on Wednesday. Does this signal that IF the senate went",
+        "full_text_sha256": "39403b5b207d292e54e8c42b2894cccb9ad9724c26c282b02cbec5c02b3587a0",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "vmwiliwryp",
+        "created_time_ms": 1788982466845,
+        "reported_edit_times_ms": [],
+        "author_username": "Offerato",
+        "expertise_verified": false,
+        "excerpt": "Trump is a loser",
+        "full_text_sha256": "fe840815bab2afbf3c28c1e90205871c91952216b4ca1ed9b470f107b218709f",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "7q7tne4r46t",
+        "created_time_ms": 1788185884680,
+        "reported_edit_times_ms": [],
+        "author_username": "CryptoNeoLiberalist",
+        "expertise_verified": false,
+        "excerpt": "This is the delulu thinking going on here. This is the rational trying to predicting what is the irrational people and the forces. Today I",
+        "full_text_sha256": "d39bd63e46dc659b4aa8d93988ba2cf724427155b688f5a709b9b12478c8c584",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "koedillxqv",
+        "created_time_ms": 1788015194380,
+        "reported_edit_times_ms": [],
+        "author_username": "JamesBrownNRnn",
+        "expertise_verified": false,
+        "excerpt": "If this ended today, I'd honestly say it ends 50/50,. Republicans win with VP. It's such a close senate election, and could really go either",
+        "full_text_sha256": "487369df0ff7d674221b00b7f1168ae4c23fde593d9de4ed52ce15e303b8608d",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "8z93x6fjrsq",
+        "created_time_ms": 1787593678437,
+        "reported_edit_times_ms": [],
+        "author_username": "b575",
+        "expertise_verified": false,
+        "excerpt": "Both Maine and Michigan.",
+        "full_text_sha256": "dbf65c491abe439193f7a4585f1cf41f5c70ac6f49a948ef4df7498b21f1ae8f",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "j3xls8pg07",
+        "created_time_ms": 1785441647622,
+        "reported_edit_times_ms": [],
+        "author_username": "Quroe",
+        "expertise_verified": false,
+        "excerpt": "Leaving this here for quick-access.",
+        "full_text_sha256": "51c191832a574e3d4dab9e747bb4cb4e020407c9a3bf11e67e2ab1ab43c5a53a",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "9l3kam3f04",
+        "created_time_ms": 1785274115960,
+        "reported_edit_times_ms": [],
+        "author_username": "mr_mino",
+        "expertise_verified": false,
+        "excerpt": "mana-maxxing is instrumentally convergent!",
+        "full_text_sha256": "b1dc793ad21ca4de31d1b97e26ddf5af6aca0d3e97845d8d79420be0f84a84da",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "ft2i052hj5m",
+        "created_time_ms": 1785261532442,
+        "reported_edit_times_ms": [
+          1785261586552
+        ],
+        "author_username": "Quroe",
+        "expertise_verified": false,
+        "excerpt": "If you want to take this up to 60%, which of these states do you think is/are mispriced? https://manifold.markets/election?r=UXVyb2U",
+        "full_text_sha256": "80847b330cc8a51c73d1c1e4cea327e5c14e290126be0c5ee64bcc566c1eb4b6",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "eam2fu3ofr4",
+        "created_time_ms": 1785215362653,
+        "reported_edit_times_ms": [],
+        "author_username": "Quroe",
+        "expertise_verified": false,
+        "excerpt": "The AI wars have begun.",
+        "full_text_sha256": "1a1ec651add0697c15a2e0befa64176b1f728161076df0e192de04aaf6ca43bb",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "cxli093dllt",
+        "created_time_ms": 1784655326100,
+        "reported_edit_times_ms": [],
+        "author_username": "Quroe",
+        "expertise_verified": false,
+        "excerpt": "Something feels mispriced. There's mana to be made for somebody to fix this.",
+        "full_text_sha256": "ecbb7f8019f6f9ccb70b88a0e76692350494465b150d7432d99e77904757451a",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "e712cd12llw",
+        "created_time_ms": 1784638949347,
+        "reported_edit_times_ms": [],
+        "author_username": "Quroe",
+        "expertise_verified": false,
+        "excerpt": "🤌",
+        "full_text_sha256": "d63a3f37df50100f33693635107d2f54d87c75d54964a4275bd49a44558d87fd",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "ssy3yftezp",
+        "created_time_ms": 1783803928694,
+        "reported_edit_times_ms": [],
+        "author_username": "Quroe",
+        "expertise_verified": false,
+        "excerpt": "Trump removes Election Assistance Commission members, report says https://ground.news/article/trump-removes-election-assistance-commission-members-report-says_e5a8ba?utm_source=mobile-app&utm_medium=newsroom-share",
+        "full_text_sha256": "a188487bdab5d232636bd77cf0b7c816d4ce3868f5b814d40e8903db7ca616c6",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "puomm55jy2h",
+        "created_time_ms": 1781568717278,
+        "reported_edit_times_ms": [],
+        "author_username": "brianwang",
+        "expertise_verified": false,
+        "excerpt": "2026 Maine Senate Race Graham Platner: 46% (-3) Susan Collins (inc): 45% (+3) 2026 Maine Senate Race Among Independents Susan Collins (inc): 43% Graham Platner:",
+        "full_text_sha256": "bc7d755eacdedad4ba0a0fb10db9945e8edb9d7b92ce73fd0e57e6077cb43d47",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "fadbzqr7lke",
+        "created_time_ms": 1773899067159,
+        "reported_edit_times_ms": [],
+        "author_username": "Jack1",
+        "expertise_verified": false,
+        "excerpt": "Republicans are toast",
+        "full_text_sha256": "c18cca6a205b932de31b126b752a317e9d8155d2c69aa95a6c05f484245bf00c",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "8aogg3i7lui",
+        "created_time_ms": 1770850285165,
+        "reported_edit_times_ms": [],
+        "author_username": "Jack1",
+        "expertise_verified": false,
+        "excerpt": "when do you decide to resolve? If a republican changes to caucus with dems on 30 November will that mean democrats win if it takes",
+        "full_text_sha256": "33ebb429e1758b724cdcf20dee78d0bd77f931528e0b302c3bafea21187f2575",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      },
+      {
+        "comment_id": "1ds788wvyg8",
+        "created_time_ms": 1755564520854,
+        "reported_edit_times_ms": [],
+        "author_username": "RAGC",
+        "expertise_verified": false,
+        "excerpt": "If the felon continues trying to rig it, then possibly.",
+        "full_text_sha256": "8a18eeac503dc5befa8d4a3a040d3dcb5f3fa622386c43e79fa9cd28338f6c1e",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      }
+    ],
+    "comment_pagination_complete": true,
+    "eligible_for_strict_archive_corpus": false,
+    "limitations": [
+      "Current market probability, settlement fields, likes and current trader positions were excluded.",
+      "Comments may have been edited; creation time alone does not authenticate old wording.",
+      "The price of this related market is not automatically the complement or equivalent of the benchmark market.",
+      "Current rules require an independent historical version check."
+    ]
+  },
+  {
+    "benchmark_event_id": "40695",
+    "market_id": "c6hcQCtzZN",
+    "market_url": "https://manifold.markets/Throwaway100/will-jerome-powell-leave-his-role-b",
+    "question_as_currently_returned": "Will Jerome Powell leave his role before the end of his term?",
+    "rules_as_currently_returned": "Jerome H. Powell is the chairman of the Board of Governors of the Federal Reserve System, and his term as Chair ends on May 15, 2026. \n\nThis question resolves as YES if, for any reason except for death, Powell leaves his position as Chair, either voluntarily or not, before his term is scheduled to end. If Powell dies, this question resolves as N/A. Otherwise, the question resolves NO.\n\nContext: https://www.nytimes.com/2024/11/07/business/economy/trump-federal-reserve-powell-interest-rates.html",
+    "rules_historical_version_verified": false,
+    "forecast_cutoff_utc": "2026-05-10T00:00:00+00:00",
+    "native_question_match": "related_market_requires_rule_review_do_not_substitute",
+    "provenance": {
+      "market": {
+        "request_url": "https://api.manifold.markets/v0/market/c6hcQCtzZN",
+        "retrieved_at": "2026-11-17T02:34:35.293289+00:00",
+        "http_status": 200,
+        "payload_sha256": "d5d2f89270268932c155913eeaaf4b8552f40601dff60243facac90a97b2cb02"
+      },
+      "bets": {
+        "request_url": "https://api.manifold.markets/v0/bets?contractId=c6hcQCtzZN&limit=1000&beforeTime=1778371200000&order=desc",
+        "retrieved_at": "2026-11-17T02:34:35.690382+00:00",
+        "http_status": 200,
+        "payload_sha256": "3d9fe5eca9490c67ea67bd37b27b7efd9b26449b87400fc1057b9706d118b81d"
+      },
+      "comment_pages": [
+        {
+          "request_url": "https://api.manifold.markets/v0/comments?contractId=c6hcQCtzZN&limit=1000&page=0",
+          "retrieved_at": "2026-11-17T02:34:36.404090+00:00",
+          "http_status": 200,
+          "payload_sha256": "1639f94b2e709f2408392bc1cfa7cd095744ca6dbb168b0c31168a3d2415398c"
+        }
+      ]
+    },
+    "bet_page_count": 238,
+    "bet_page_is_complete_history": true,
+    "strict_time_filtered_nonlimit_trade_count": 164,
+    "latest_filtered_trade": {
+      "id": "AOQy5On8zgZU",
+      "createdTime": 1778360889899,
+      "updatedTime": 1778360889893,
+      "probBefore": 0.010432253840883178,
+      "probAfter": 0.010430135370480112
+    },
+    "pre_cutoff_comment_candidates": [
+      {
+        "comment_id": "ob63f2w39p8",
+        "created_time_ms": 1731043259884,
+        "reported_edit_times_ms": [],
+        "author_username": "Yiddishe_Kupp1980",
+        "expertise_verified": false,
+        "excerpt": "He said no.",
+        "full_text_sha256": "6c509c5d824aba9f9ae158ed518df37072670db4c02432bad125bd1af7a18603",
+        "historical_eligibility": "unverified_historical_text_current_API_copy",
+        "eligible_for_model": false,
+        "reasoning_review_pending": true
+      }
+    ],
+    "comment_pagination_complete": true,
+    "eligible_for_strict_archive_corpus": false,
+    "limitations": [
+      "Current market probability, settlement fields, likes and current trader positions were excluded.",
+      "Comments may have been edited; creation time alone does not authenticate old wording.",
+      "The price of this related market is not automatically the complement or equivalent of the benchmark market.",
+      "Current rules require an independent historical version check."
+    ]
+  }
+]

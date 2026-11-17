@@ -1,0 +1,43 @@
+{
+  "capture_created_utc": "2026-11-17T02:38:17.784414+00:00",
+  "sources": [
+    {
+      "source": "fed_monetary",
+      "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+      "request_started_utc": "2026-11-17T02:38:17.784814+00:00",
+      "eligible_for_historical_packets": false,
+      "review_required_before_forecasting": true,
+      "http_status": 200,
+      "final_url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+      "response_headers": {
+        "Date": "Tue, 17 Nov 2026 02:38:18 GMT",
+        "Last-Modified": "Thu, 12 Nov 2026 17:45:18 GMT",
+        "ETag": "\"284295cd72dd1:0\"",
+        "Content-Type": "text/xml"
+      },
+      "payload_sha256": "c11f5680803548e827867f643ee584b9503a3b285ffad5bf85fecfd02459d747",
+      "payload_file": "fed_monetary.xml",
+      "request_completed_utc": "2026-11-17T02:38:18.031725+00:00"
+    },
+    {
+      "source": "ecb_exchange_rates",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "request_started_utc": "2026-11-17T02:38:18.031788+00:00",
+      "eligible_for_historical_packets": false,
+      "review_required_before_forecasting": true,
+      "http_status": 200,
+      "final_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "response_headers": {
+        "Date": "Tue, 17 Nov 2026 02:38:18 GMT",
+        "Last-Modified": "Mon, 16 Nov 2026 14:56:20 GMT",
+        "ETag": null,
+        "Content-Type": "text/xml"
+      },
+      "payload_sha256": "cb974a2c0a0427fc8570c8459c472032877f9f3290d1a93b10cfa26fd2c998bd",
+      "payload_file": "ecb_exchange_rates.xml",
+      "request_completed_utc": "2026-11-17T02:38:19.083437+00:00"
+    }
+  ],
+  "timestamp_limitations": "Local clock and publisher headers are not independent timestamp authentication. Hashes detect changed bytes, not when a publisher first published them.",
+  "scope": "Public government monetary-policy feed and numeric exchange-rate data only. No model calls; no scheduler installed."
+}
