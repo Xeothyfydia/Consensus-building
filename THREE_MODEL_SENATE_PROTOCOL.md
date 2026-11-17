@@ -1,0 +1,15 @@
+# Three-model free comparison: Senate control
+
+The user requested at least three other free models. The available small-active candidates cannot form a release-before-forecast comparison on all the NRSC checkpoints. Instead, use the existing ForecastBench Senate-control event at October 25, 2026 00:15 UTC, with archive captures restricted to before midnight. This preserves the historical restriction for one common checkpoint: all three released models existed before this forecast and before the election.
+
+Models: Cohere North Mini Code (about 3B active, June 9 release), NVIDIA Nemotron 3.5 Lightning (about 3B active, August 11 release) and Recursive Flint (about 2.5B active, October 21 release). Lightning reports post-training cutoff May 2026; Flint states knowledge cutoff June 2026. No explicit cutoff was found in the inspected Cohere card; its public release bounds the training of its released checkpoint, not necessarily every currently served alias. OpenRouter serving revisions are unattested for all three. Do not label this certified contamination-free.
+
+The source packet contains the pre-cutoff archived DDHQ July forecast rationale and YouGov October poll shares. The initial estimate sees inputs/reasons but not DDHQ's explicit forecast probability or numerical seat projection, and not the market baseline. Therefore it is not independent of all human analysis. Then reveal H1's Republican-control forecast and C1's exact-target market estimate, preserving event definitions and dates.
+
+C1 is the original ForecastBench-recorded Kalshi price of 0.61 on October 9, sixteen days before the simulated forecast. Do not substitute today's prices or the retrospectively retrieved hourly series. DDHQ's forecast is older and uses market inputs, so sources are not independent. Poll vote shares are not control probabilities. There are too few analyst sources for representative expert consensus.
+
+Run the same short instructions, ten-point search trigger, five-point adjustment cap and evidence-cited update explanation. A bounded query over the already shown poll summary may run; it cannot establish novel documents. Keep raw proposals, structural failures and accepted values separate. Apply the existing conservative rule: retain C1 unless new case-specific evidence supports an adjustment. Never silently repair an invalid output. Fresh conversations isolate models and stages.
+
+After all models finish, load the separate outcome record and report Brier scores and naive blend=(initial AI+C1)/2. No score is available until the dataset confirms a resolved binary outcome. This is one new shared event, not directly comparable with NRSC scores or a general accuracy benchmark. No model is chosen using outcome performance. Health checks precede inference; only explicit free routes with zero price caps and no paid fallbacks may run.
+
+Candidate provenance and health records are in data/acquisition/three_free_candidates.json. Model test code: three_model_senate_test.py. Output: runs/senate-three-models-2026-11-17. Outcomes are never read by the forecasting runner.
