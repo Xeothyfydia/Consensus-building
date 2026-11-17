@@ -13,3 +13,9 @@ Run the same short instructions, ten-point search trigger, five-point adjustment
 After all models finish, load the separate outcome record and report Brier scores and naive blend=(initial AI+C1)/2. No score is available until the dataset confirms a resolved binary outcome. This is one new shared event, not directly comparable with NRSC scores or a general accuracy benchmark. No model is chosen using outcome performance. Health checks precede inference; only explicit free routes with zero price caps and no paid fallbacks may run.
 
 Candidate provenance and health records are in data/acquisition/three_free_candidates.json. Model test code: three_model_senate_test.py. Output: runs/senate-three-models-2026-11-17. Outcomes are never read by the forecasting runner.
+
+## Common flat-format pass before outcome scoring
+
+The detailed pass exhausted the 3,500-token budget without usable JSON for Cohere's update and Lightning's initial forecast. Preserve those attempts and any remaining detailed-pass responses. A common second pass uses fresh initial and update conversations for all three models, the same evidence and system prompt, a flat output schema, an 8,192-token cap, and `reasoning.enabled=false` requested at the API. Providers may not honor the thinking toggle, so report actual usage. This is not a paid fallback or a change of model.
+
+Store the second pass separately in runs/senate-three-models-flat-2026-11-17. The flat schema requests only final probability, evidence IDs, a short update explanation/category and counterargument; the host computes differences, original/crowd values and the naive blend. The five-point cap and ten-point gate are unchanged. No outcome label has been loaded while making this protocol amendment. Treat this as a separately labelled feasibility pass, not evidence that more tokens cause better accuracy.

@@ -71,12 +71,12 @@ def check_free():
             raise RuntimeError('Refusing non-free model')
     return selected
 
-def call(out, name, model, payload, kind):
+def call(out, name, model, payload, kind, *, max_tokens=3500, reasoning=None):
     path = out / (name + '.json')
     messages = [{'role': 'system', 'content': SYSTEM},
                 {'role': 'user', 'content': json.dumps(payload, ensure_ascii=False)}]
     body = {'model': model, 'messages': messages, 'temperature': 0,
-            'max_tokens': 3500, 'reasoning': {'effort': 'low', 'exclude': True},
+            'max_tokens': max_tokens, 'reasoning': reasoning if reasoning is not None else {'effort': 'low', 'exclude': True},
             'provider': {'max_price': {'prompt': 0, 'completion': 0}, 'allow_fallbacks': False}}
     fingerprint = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()
     if path.exists():
