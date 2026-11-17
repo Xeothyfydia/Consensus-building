@@ -1,0 +1,281 @@
+{
+  "checked_at_utc": "2026-11-17T06:34:37.835077+00:00",
+  "catalog_lookup": {
+    "url": "https://openrouter.ai/api/v1/models",
+    "http_status": 200,
+    "payload_sha256": "6a957171d6b46f8480057fc7d5ebb10096994138784796cd603a82c230412259"
+  },
+  "models": [
+    {
+      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "catalog_id": "meta-llama/llama-3.1-8b-instruct",
+      "release_date": "2024-07-23",
+      "documented_cutoff": "December 2023, pretraining",
+      "primary_sources": [
+        "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+      ],
+      "catalog_pricing": {
+        "prompt": "0.00000002",
+        "completion": "0.00000004"
+      },
+      "quoted_usd_per_million_input_tokens": 0.02,
+      "quoted_usd_per_million_output_tokens": 0.04,
+      "endpoint_lookup": {
+        "url": "https://openrouter.ai/api/v1/models/meta-llama/llama-3.1-8b-instruct/endpoints",
+        "http_status": 200,
+        "payload_sha256": "6e283788e897af1fd814ac7369d70c7b50cb36890a5a7e8485146ec052dac9e5"
+      },
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "endpoint_name": "DeepInfra | meta-llama/llama-3.1-8b-instruct",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.00000002",
+            "completion": "0.00000004",
+            "discount": 0
+          },
+          "quantization": "fp8"
+        },
+        {
+          "provider_name": "Groq",
+          "endpoint_name": "Groq | meta-llama/llama-3.1-8b-instruct",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0.00000008",
+            "input_cache_read": "0.000000025",
+            "discount": 0
+          },
+          "quantization": "unknown"
+        },
+        {
+          "provider_name": "Cloudflare",
+          "endpoint_name": "Cloudflare | meta-llama/llama-3.1-8b-instruct",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.000000152",
+            "completion": "0.000000287",
+            "discount": 0
+          },
+          "quantization": "fp8"
+        },
+        {
+          "provider_name": "CoreWeave",
+          "endpoint_name": "CoreWeave | meta-llama/llama-3.1-8b-instruct",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.00000022",
+            "completion": "0.00000022",
+            "input_cache_read": "0.00000022",
+            "discount": 0
+          },
+          "quantization": "bf16"
+        }
+      ],
+      "example_cost_10000_input_2000_billable_output_tokens_per_call": 0.00028,
+      "example_cost_100_events_two_calls_each": 0.056,
+      "example_cost_six_checkpoints_two_calls_each": 0.00336,
+      "inference_tested": false,
+      "hosted_weight_identity_attested": false
+    },
+    {
+      "model_id": "google/gemma-3-12b-it",
+      "catalog_id": "google/gemma-3-12b-it",
+      "release_date": "2025-03-12",
+      "documented_cutoff": "August 2024, training-data knowledge cutoff",
+      "primary_sources": [
+        "https://ai.google.dev/gemma/docs/core/model_card_3",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+      ],
+      "catalog_pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.00000015"
+      },
+      "quoted_usd_per_million_input_tokens": 0.05,
+      "quoted_usd_per_million_output_tokens": 0.15,
+      "endpoint_lookup": {
+        "url": "https://openrouter.ai/api/v1/models/google/gemma-3-12b-it/endpoints",
+        "http_status": 200,
+        "payload_sha256": "7a9320e9310c6a46a87d3c55400df18d9a5c813c0061883d093347d538dc66eb"
+      },
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "endpoint_name": "DeepInfra | google/gemma-3-12b-it",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.00000004",
+            "completion": "0.00000012",
+            "discount": 0
+          },
+          "quantization": "bf16"
+        },
+        {
+          "provider_name": "DeepInfra",
+          "endpoint_name": "DeepInfra | google/gemma-3-12b-it",
+          "status": -2,
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0.00000015",
+            "discount": 0
+          },
+          "quantization": "bf16"
+        },
+        {
+          "provider_name": "NextBit",
+          "endpoint_name": "NextBit | google/gemma-3-12b-it",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.00000015",
+            "input_cache_read": "0.00000005",
+            "discount": 0
+          },
+          "quantization": "int4"
+        },
+        {
+          "provider_name": "DeepInfra",
+          "endpoint_name": "DeepInfra | google/gemma-3-12b-it",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.000000225",
+            "discount": 0
+          },
+          "quantization": "bf16"
+        }
+      ],
+      "example_cost_10000_input_2000_billable_output_tokens_per_call": 0.0008,
+      "example_cost_100_events_two_calls_each": 0.16,
+      "example_cost_six_checkpoints_two_calls_each": 0.0096,
+      "inference_tested": false,
+      "hosted_weight_identity_attested": false
+    },
+    {
+      "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+      "catalog_id": "nvidia/nemotron-3-nano-30b-a3b",
+      "release_date": "2025-12-15",
+      "documented_cutoff": "June 25, 2025 pretraining; November 28, 2025 post-training",
+      "primary_sources": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+      ],
+      "distinct_from_previously_tested_model": "This is text-only Nano, not Nano Omni or 3.5 Lightning.",
+      "catalog_pricing": {
+        "prompt": "0.00000006",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000012"
+      },
+      "quoted_usd_per_million_input_tokens": 0.06,
+      "quoted_usd_per_million_output_tokens": 0.24,
+      "endpoint_lookup": {
+        "url": "https://openrouter.ai/api/v1/models/nvidia/nemotron-3-nano-30b-a3b/endpoints",
+        "http_status": 200,
+        "payload_sha256": "2ce7674b16561f0000558c1faa09c1344f92f430d7380c469f7a463de0b69539"
+      },
+      "endpoints": [
+        {
+          "provider_name": "Nebius",
+          "endpoint_name": "Nebius | nvidia/nemotron-3-nano-30b-a3b",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.00000006",
+            "completion": "0.00000024",
+            "input_cache_read": "0.000000012",
+            "discount": 0
+          },
+          "quantization": "fp8"
+        }
+      ],
+      "example_cost_10000_input_2000_billable_output_tokens_per_call": 0.00108,
+      "example_cost_100_events_two_calls_each": 0.216,
+      "example_cost_six_checkpoints_two_calls_each": 0.01296,
+      "inference_tested": false,
+      "hosted_weight_identity_attested": false
+    },
+    {
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "catalog_id": "openai/gpt-4.1-mini",
+      "release_date": "2025-04-14",
+      "documented_cutoff": "June 1, 2024 knowledge cutoff",
+      "primary_sources": [
+        "https://developers.openai.com/api/docs/models/gpt-4.1-mini"
+      ],
+      "snapshot_note": "Dated ID returns provider endpoint metadata; not inference-tested.",
+      "catalog_pricing": {
+        "prompt": "0.0000004",
+        "completion": "0.0000016",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000001"
+      },
+      "quoted_usd_per_million_input_tokens": 0.4,
+      "quoted_usd_per_million_output_tokens": 1.6,
+      "endpoint_lookup": {
+        "url": "https://openrouter.ai/api/v1/models/openai/gpt-4.1-mini-2025-04-14/endpoints",
+        "http_status": 200,
+        "payload_sha256": "c55d140b0532c149e47af5263e1aa44e2c708a1866e1b0dc01fef7397ae532d8"
+      },
+      "endpoints": [
+        {
+          "provider_name": "Azure",
+          "endpoint_name": "Azure | openai/gpt-4.1-mini-2025-04-14",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.0000004",
+            "completion": "0.0000016",
+            "web_search": "0.01",
+            "input_cache_read": "0.0000001",
+            "discount": 0
+          },
+          "quantization": "unknown"
+        },
+        {
+          "provider_name": "OpenAI",
+          "endpoint_name": "OpenAI | openai/gpt-4.1-mini-2025-04-14",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.0000004",
+            "completion": "0.0000016",
+            "web_search": "0.01",
+            "input_cache_read": "0.0000001",
+            "discount": 0
+          },
+          "quantization": "unknown"
+        },
+        {
+          "provider_name": "Azure",
+          "endpoint_name": "Azure | openai/gpt-4.1-mini-2025-04-14",
+          "status": 0,
+          "pricing": {
+            "prompt": "0.00000044",
+            "completion": "0.00000176",
+            "web_search": "0.01",
+            "input_cache_read": "0.00000011",
+            "discount": 0
+          },
+          "quantization": "unknown"
+        }
+      ],
+      "example_cost_10000_input_2000_billable_output_tokens_per_call": 0.0072,
+      "example_cost_100_events_two_calls_each": 1.44,
+      "example_cost_six_checkpoints_two_calls_each": 0.0864,
+      "inference_tested": false,
+      "hosted_weight_identity_attested": false
+    }
+  ],
+  "cost_assumptions": {
+    "input_tokens_per_call": 10000,
+    "billable_output_tokens_per_call": 2000,
+    "calls_per_event_or_checkpoint": 2,
+    "additional_costs_not_included": [
+      "Extra synthesis/search-plan calls",
+      "Retries",
+      "Higher output/reasoning usage",
+      "Provider/routing price differences",
+      "Taxes or credit-purchase fees"
+    ]
+  },
+  "all_four_six_checkpoint_cost_estimate_usd": 0.11232,
+  "paid_inference_requests_sent": 0,
+  "authorization_note": "Research only. Prior free-only authorization does not authorize paid inference."
+}
