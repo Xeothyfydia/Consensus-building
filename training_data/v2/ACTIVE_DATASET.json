@@ -1,0 +1,17 @@
+{
+  "status": "RESEARCH_CANDIDATES_NOT_APPROVED_FOR_TRAINING",
+  "screened_source_packets": "screened_checkpoints.jsonl",
+  "selected_revision_packets": "revision_episode_packets.jsonl",
+  "active_editor_run_pointer": "latest_reviewed_run.json",
+  "candidate_export": "candidate_revision_sft_DO_NOT_TRAIN.jsonl",
+  "approved_export": "approved_training.jsonl",
+  "generation_forbidden_inputs": [
+    "timing_registry.json",
+    "timing_primary_sources.json",
+    "timing_boundary_reviews.json",
+    "../outcome_labels_DO_NOT_PROMPT.jsonl"
+  ],
+  "legacy_runs_are_not_training_exports": true,
+  "do_not_glob_all_repository_jsonl_files_as_training_data": true,
+  "raw_editor_run_pointer": "latest_editor_run.json"
+}

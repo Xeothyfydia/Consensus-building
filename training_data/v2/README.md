@@ -55,8 +55,19 @@ python prepare_local_gguf_teacher.py
 work/local-teacher-venv/bin/python generate_revision_episodes.py
 python prepare_local_editor.py
 work/local-teacher-venv/bin/python generate_editor_revisions.py
+work/local-teacher-venv/bin/python repair_editor_proposals.py
 python export_revision_candidates.py
+python score_revision_seed.py
+python score_revision_seed.py --reviewed
 python -m unittest discover -q
 ```
 
 No outcome labels are loaded by the episode selector or model generators. Any later diagnostic scoring must happen in a separate process after predictions are frozen. Do not reuse a changed evidence packet under an old request hash or promote an arbitrary reserve to an untouched test without reviewing family overlap.
+
+## Current results and export gates
+
+See [TOP3_PROGRESS.md](TOP3_PROGRESS.md) for the completed pilot and remaining blockers. The source-feedback repair pass produced ten complete episodes (seven holds, three adjustments). It uses source-fidelity feedback without loading outcomes or scores. Raw responses remain preserved. Two declared editorial text corrections remove an unsupported month and distinguish the crowd anchor from the independent initial estimate; neither changes a probability. These are curator edits, not model self-corrections.
+
+The candidate export contains six hold examples across six events/families. The development-exposed episode and three adjustments with unverified material additional evidence are excluded. All six candidates still require independent temporal, target, consensus and source-fidelity approval. There are zero approved training records and no validated positive adjustment targets. Student inputs omit reviewer feedback, prior proposals and unverified exact-target analyst odds. Feedback can repeat numbers from prior proposals, so the repair run does not claim those numbers were fully withheld.
+
+The raw and source-repaired revisions have event-mean Brier scores of 0.0502565 and 0.044719 respectively, versus 0.0410165 for the dated crowd proxy. These are descriptive diagnostics on ten selected train/development events using unadjudicated provider outcomes, not held-out evidence of improvement. Outcomes are loaded only by the separate scoring script after prediction files are frozen. Current generator settings use a compact 2048-token context and batch size 32; historical run manifests record their actual settings. Code and runtime hashes namespace future runs to preserve prior results.

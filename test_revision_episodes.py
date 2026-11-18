@@ -4,10 +4,32 @@ from pathlib import Path
 import unittest
 from generate_revision_episodes import validate,retrieve,response_schema,revision_grid
 from prepare_training_checkpoints import eligible,parse
+from export_revision_candidates import canonical_payload
 ROOT=Path(__file__).resolve().parent
 V2=ROOT/'training_data/v2'
 def rows(name):return [json.loads(s) for s in (V2/name).read_text().splitlines()]
 class RevisionEpisodeTests(unittest.TestCase):
+    def test_exported_candidates_have_no_unverified_adjustments_or_teacher_feedback(self):
+        path=V2/'candidate_revision_sft_DO_NOT_TRAIN.jsonl'
+        self.assertTrue(path.exists())
+        for row in map(json.loads,path.read_text().splitlines()):
+            self.assertEqual(row['partition'],'train_candidate')
+            self.assertFalse(row['training_ready'])
+            payload=json.loads(row['messages'][1]['content']);target=json.loads(row['messages'][2]['content'])
+            self.assertNotIn('source_fidelity_feedback',payload)
+            self.assertNotIn('previous_model_proposal',payload)
+            self.assertNotIn('resolved_to',payload)
+            self.assertEqual(target['decision'],'hold')
+            self.assertAlmostEqual(target['probability'],payload['C'])
+    def test_student_input_does_not_contain_reviewer_feedback_or_unverified_expert_odds(self):
+        source={'source_fidelity_feedback':'Fix this claim','previous_model_proposal':{'probability':.7},'initial_ai_probability':.6,'C':.4,'analyst_arguments':[{'view':'Broad victory odds are 60 percent','reported_probability':.6,'reported_event':'Broad victory','exact_event_match_verified':False,'reasons':['Legal argument']} ]}
+        result=canonical_payload(source)
+        self.assertNotIn('source_fidelity_feedback',result)
+        self.assertNotIn('previous_model_proposal',result)
+        self.assertNotIn('initial_ai_probability',result)
+        self.assertNotIn('reported_probability',result['analyst_arguments'][0])
+        self.assertNotIn('60',result['analyst_arguments'][0]['view'])
+        self.assertEqual(source['analyst_arguments'][0]['reported_probability'],.6)
     def test_decoder_couples_hold_with_exact_crowd_value(self):
         schema=response_schema({'S1'},.3)
         hold,adjust=schema['oneOf']

@@ -27,7 +27,7 @@
     "hold": 9,
     "adjust": 1
   },
-  "local_inference_attempts": 20,
+  "local_inference_attempts": 12,
   "repair_prompts": 0,
   "archive_research_triggered": 7,
   "new_archive_result_found": 2,
@@ -38,5 +38,14 @@
   "runtime_libraries": {
     "llama-cpp-python": "0.3.36",
     "numpy": "2.5.5"
+  },
+  "response_records_in_run": 20,
+  "response_records_reused_from_previous_identical_requests": 8,
+  "new_local_inference_responses": 12,
+  "source_fidelity_correction_prompts": 2,
+  "runtime": {
+    "context": 8192,
+    "batch": 256,
+    "threads": 3
   }
 }

@@ -1,0 +1,214 @@
+{
+  "scope": "Descriptive diagnostics on a source-selected train/development seed, not an untouched test.",
+  "outcomes_are_unadjudicated_provider_labels": true,
+  "episodes": 10,
+  "families": 9,
+  "predictions_frozen_sha256": "2bda197b78772066727203d38d3c9094755043b579a619915a9df9c69e4f56a8",
+  "run_directory": "training_data/v2/editor_runs/b7546ad632ac3701",
+  "event_mean_brier": {
+    "initial_ai": 0.17625000000000002,
+    "dated_crowd_proxy": 0.041016500000000004,
+    "naive_blend": 0.091471625,
+    "revised_ai": 0.0502565
+  },
+  "family_balanced_mean_brier": {
+    "initial_ai": 0.1901388888888889,
+    "dated_crowd_proxy": 0.04270366666666667,
+    "naive_blend": 0.09763286111111111,
+    "revised_ai": 0.05223144444444444
+  },
+  "hypothesis_validated": false,
+  "uncertainty_claim": "Too few selected families and pending label/timing/fidelity checks for a general accuracy claim.",
+  "rows": [
+    {
+      "episode_id": "metaculus:24819@20260511",
+      "event_key": "metaculus:24819",
+      "event_family": "usmca",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.5,
+        "dated_crowd_proxy": 0.25,
+        "naive_blend": 0.375,
+        "revised_ai": 0.3
+      },
+      "brier": {
+        "initial_ai": 0.25,
+        "dated_crowd_proxy": 0.0625,
+        "naive_blend": 0.140625,
+        "revised_ai": 0.09
+      }
+    },
+    {
+      "episode_id": "metaculus:38940@20260511",
+      "event_key": "metaculus:38940",
+      "event_family": "middle-east2026",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.25,
+        "dated_crowd_proxy": 0.108,
+        "naive_blend": 0.179,
+        "revised_ai": 0.158
+      },
+      "brier": {
+        "initial_ai": 0.0625,
+        "dated_crowd_proxy": 0.011663999999999999,
+        "naive_blend": 0.032041,
+        "revised_ai": 0.024964
+      }
+    },
+    {
+      "episode_id": "metaculus:41206@20260511",
+      "event_key": "metaculus:41206",
+      "event_family": "ai-company-ipo-2026",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.9,
+        "dated_crowd_proxy": 0.35000000000000003,
+        "naive_blend": 0.625,
+        "revised_ai": 0.35000000000000003
+      },
+      "brier": {
+        "initial_ai": 0.81,
+        "dated_crowd_proxy": 0.12250000000000003,
+        "naive_blend": 0.390625,
+        "revised_ai": 0.12250000000000003
+      }
+    },
+    {
+      "episode_id": "metaculus:42088@20260511",
+      "event_key": "metaculus:42088",
+      "event_family": "nrsc",
+      "partition": "development_exposed",
+      "provider_outcome": 1.0,
+      "probabilities": {
+        "initial_ai": 0.5,
+        "dated_crowd_proxy": 0.72,
+        "naive_blend": 0.61,
+        "revised_ai": 0.67
+      },
+      "brier": {
+        "initial_ai": 0.25,
+        "dated_crowd_proxy": 0.07840000000000001,
+        "naive_blend": 0.1521,
+        "revised_ai": 0.10889999999999997
+      }
+    },
+    {
+      "episode_id": "metaculus:40730@20260608",
+      "event_key": "metaculus:40730",
+      "event_family": "uk-leadership2026",
+      "partition": "train_candidate",
+      "provider_outcome": 1.0,
+      "probabilities": {
+        "initial_ai": 0.5,
+        "dated_crowd_proxy": 0.9500000000000001,
+        "naive_blend": 0.7250000000000001,
+        "revised_ai": 0.9
+      },
+      "brier": {
+        "initial_ai": 0.25,
+        "dated_crowd_proxy": 0.0024999999999999935,
+        "naive_blend": 0.07562499999999996,
+        "revised_ai": 0.009999999999999995
+      }
+    },
+    {
+      "episode_id": "metaculus:44230@20260720",
+      "event_key": "metaculus:44230",
+      "event_family": "middle-east2026",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.2,
+        "dated_crowd_proxy": 0.2,
+        "naive_blend": 0.2,
+        "revised_ai": 0.2
+      },
+      "brier": {
+        "initial_ai": 0.04000000000000001,
+        "dated_crowd_proxy": 0.04000000000000001,
+        "naive_blend": 0.04000000000000001,
+        "revised_ai": 0.04000000000000001
+      }
+    },
+    {
+      "episode_id": "metaculus:43911@20260726",
+      "event_key": "metaculus:43911",
+      "event_family": "metaculus:43911",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.2,
+        "dated_crowd_proxy": 0.3,
+        "naive_blend": 0.25,
+        "revised_ai": 0.3
+      },
+      "brier": {
+        "initial_ai": 0.04000000000000001,
+        "dated_crowd_proxy": 0.09,
+        "naive_blend": 0.0625,
+        "revised_ai": 0.09
+      }
+    },
+    {
+      "episode_id": "metaculus:43709@20260817",
+      "event_key": "metaculus:43709",
+      "event_family": "metaculus:43709",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.2,
+        "dated_crowd_proxy": 0.05,
+        "naive_blend": 0.125,
+        "revised_ai": 0.1
+      },
+      "brier": {
+        "initial_ai": 0.04000000000000001,
+        "dated_crowd_proxy": 0.0025000000000000005,
+        "naive_blend": 0.015625,
+        "revised_ai": 0.010000000000000002
+      }
+    },
+    {
+      "episode_id": "metaculus:43304@20260928",
+      "event_key": "metaculus:43304",
+      "event_family": "russia-ukraine2026",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.1,
+        "dated_crowd_proxy": 0.01,
+        "naive_blend": 0.055,
+        "revised_ai": 0.06
+      },
+      "brier": {
+        "initial_ai": 0.010000000000000002,
+        "dated_crowd_proxy": 0.0001,
+        "naive_blend": 0.003025,
+        "revised_ai": 0.0036
+      }
+    },
+    {
+      "episode_id": "metaculus:40238@20261012",
+      "event_key": "metaculus:40238",
+      "event_family": "census2026",
+      "partition": "train_candidate",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "initial_ai": 0.1,
+        "dated_crowd_proxy": 0.001,
+        "naive_blend": 0.0505,
+        "revised_ai": 0.051
+      },
+      "brier": {
+        "initial_ai": 0.010000000000000002,
+        "dated_crowd_proxy": 1e-06,
+        "naive_blend": 0.0025502500000000004,
+        "revised_ai": 0.0026009999999999996
+      }
+    }
+  ]
+}

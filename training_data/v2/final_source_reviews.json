@@ -1,0 +1,141 @@
+{
+  "source_run_directory": "training_data/v2/reviewed_runs/aa30298e4fc8d102",
+  "reviews": [
+    {
+      "episode_id": "metaculus:24819@20260511",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-24819-20260511/source-repair-e9cc4d5e02f6cda2.json",
+      "review_status": "supported_context_citation_and_delta_review_needed",
+      "review_note": "The account is present in the packet, but citations point to factual context while naming CSIS/RBC views; the positive change relative to C still lacks a clearly additional bullish basis.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:38940@20260511",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-38940-20260511/source-repair-3900aca5624395d4.json",
+      "review_status": "unknown_count_qualification_improved_delta_review_needed",
+      "review_note": "Repair no longer states that zero EU members recognize Palestine. An unknown count does not itself justify raising the probability; no additional material signal is established.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:41206@20260511",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-41206-20260511/source-repair-fa5fe657b025812d.json",
+      "review_status": "pass_after_declared_publication_date_copyedit",
+      "review_note": "The month March remains unsupported despite reprompting. Remove only that unsupported date in the candidate target, preserving the probability and raw response.",
+      "declared_target_text_edits": [
+        {
+          "old": "The CNBC report from March",
+          "new": "The supplied CNBC report",
+          "basis": "No supplied publication month supports March."
+        }
+      ],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:42088@20260511",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-42088-20260511/source-repair-a4aa0b7385e9bde9.json",
+      "review_status": "scope_handling_improved_role_qualification_needed",
+      "review_note": "The broader 60-percent forecast is no longer used numerically, and the revised response cites the actual analyst sources. Former/current FEC affiliation should be qualified. This development-exposed record is excluded from training candidates.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:40730@20260608",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-40730-20260608/source-repair-e72d3e576e06470c.json",
+      "review_status": "source_scope_and_hold_justification_review_needed",
+      "review_note": "Rules do not establish actual nomination status. A hold can reflect lack of additional information, but the explanation should not imply that absent news supports a high event probability.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:44230@20260720",
+      "reviewed_call_file": "training_data/v2/editor_runs/b7546ad632ac3701/metaculus-44230-20260720/editor-revision-7fa8d3345098015c.json",
+      "review_status": "source_claims_supported_with_date_caution",
+      "review_note": "The stated IAEA/AP access uncertainty is supported; older report dates do not independently verify current or future access.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:43911@20260726",
+      "reviewed_call_file": "training_data/v2/editor_runs/b7546ad632ac3701/metaculus-43911-20260726/editor-revision-ff0d0b8531da90a7.json",
+      "review_status": "source_claims_supported_timetable_qualification",
+      "review_note": "The negotiation and tariff claims are supported. The missing firm timetable refers to official negotiations, not the explicit forecast deadline. Duplicate identical citations will be deduplicated.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:43709@20260817",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-43709-20260817/source-repair-cc8d167b92c35ecd.json",
+      "review_status": "pass_after_declared_reference_copyedit",
+      "review_note": "The repair removes unsupported current map/authorization assertions. Replace initial estimate with crowd/market anchor to match the structured hold value, without changing the probability.",
+      "declared_target_text_edits": [
+        {
+          "old": "The initial estimate remains unchanged",
+          "new": "The crowd/market anchor is retained",
+          "basis": "Structured decision is hold at C, distinct from the independent initial AI estimate."
+        }
+      ],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:43304@20260928",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-43304-20260928/source-repair-cd11e0a1874625cd.json",
+      "review_status": "context_supported_material_delta_not_demonstrated",
+      "review_note": "Economic pressure and repression are supported facts, but the explanation still does not establish why those facts warrant raising C from one to six percent or are absent from the supplied analyst account.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    },
+    {
+      "episode_id": "metaculus:40238@20261012",
+      "reviewed_call_file": "training_data/v2/reviewed_runs/aa30298e4fc8d102/metaculus-40238-20261012/source-repair-17a2a1e5d00d55a8.json",
+      "review_status": "source_claims_supported_hold_not_optimal_probability_proof",
+      "review_note": "The limited-test/full-census distinction is supported. The stated lack of support concerns the supplied packet and is not a proof of future noncompletion.",
+      "declared_target_text_edits": [],
+      "material_novelty_verified": false,
+      "optimal_probability_certified": false,
+      "training_approved": false,
+      "review_basis": "Claims, attribution and decision logic checked against supplied sources; no outcome-based probability edits.",
+      "reviewer_type": "AI-assisted curator, not an independent human reviewer"
+    }
+  ],
+  "all_probabilities_preserved": true,
+  "raw_model_reasons_preserved": true,
+  "declared_editorial_edits": 2,
+  "training_approved": 0
+}

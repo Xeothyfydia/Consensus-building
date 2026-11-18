@@ -1,0 +1,75 @@
+{
+  "run_directory": "training_data/v2/reviewed_runs/aa30298e4fc8d102",
+  "initial_run_directory": "training_data/v2/revision_runs/ed3ade0cdcd04d7b",
+  "model": {
+    "repository": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+    "revision_date": "2024-09-20T06:38:28.000Z",
+    "files": [
+      {
+        "file": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+        "relative_local_path": "work/local-teacher/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+        "bytes": 3993201344,
+        "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db"
+      },
+      {
+        "file": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+        "relative_local_path": "work/local-teacher/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+        "bytes": 689872288,
+        "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+      }
+    ],
+    "relative_local_path": "work/local-teacher/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+    "file_sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+    "model_identity_sha256": "2def93b257430a283f78ee7d1746187a36924188ab529ec646204c3e431751e8",
+    "quantization": "Q4_K_M, official Qwen distribution",
+    "model_identity_verified": true,
+    "pre_event_revision_verified": true,
+    "execution": "Local llama.cpp CPU, no inference API or model network tools",
+    "repository_metadata_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct-GGUF/revision/bb5d59e06d9551d752d08b292a50eb208b07ab1f?blobs=true",
+    "independent_historical_archive_attestation": false,
+    "attestation_limit": "Publisher immutable revision metadata and verified content hashes, not independent forensic attestation.",
+    "inference_api_cost_usd": 0.0
+  },
+  "initial_model": {
+    "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "revision_date": "2024-09-20T06:31:38.000Z",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "file_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "bytes": 1117320736,
+    "relative_local_path": "work/local-teacher/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "quantization": "Q4_K_M, official Qwen distribution",
+    "execution": "llama.cpp on local CPU; no inference API, remote model code or network tools",
+    "model_identity_verified": true,
+    "pre_event_revision_verified": true,
+    "repository_metadata_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct-GGUF/revision/91cad51170dc346986eccefdc2dd33a9da36ead9?blobs=true",
+    "independent_historical_archive_attestation": false,
+    "attestation_limit": "Pinned public repository revision and file hash, using publisher commit history; not an independent forensic audit.",
+    "inference_cost_usd": 0.0
+  },
+  "episodes_attempted": 10,
+  "complete_paired_episodes": 10,
+  "distinct_events": 10,
+  "distinct_event_families": 9,
+  "decisions": {
+    "adjust": 3,
+    "hold": 7
+  },
+  "source_fidelity_review": "pending",
+  "inference_response_records": 10,
+  "network_tools_provided": false,
+  "python_socket_connections_blocked": true,
+  "outcome_labels_read": false,
+  "inference_api_cost_usd": 0.0,
+  "training_ready": 0,
+  "decoder": "Hold probability fixed to C; adjust chooses C +/- 0.025 or 0.05, clamped to [0,1]. Grammar does not validate factual faithfulness or prove understanding.",
+  "original_editor_run_directory": "training_data/v2/editor_runs/b7546ad632ac3701",
+  "source_repair_cases": 8,
+  "repair_scope": "Source fidelity and alignment to C only; no labels or diagnostic scores were loaded.",
+  "initial_numeric_estimate_hidden_from_repair_editor": true,
+  "all_original_proposals_preserved": true,
+  "structured_unverified_scope_probability_fields_removed": true,
+  "unverified_scope_expert_probabilities_fully_withheld_from_repair_editor": false,
+  "previous_proposals_may_repeat_unverified_numbers": true
+}
