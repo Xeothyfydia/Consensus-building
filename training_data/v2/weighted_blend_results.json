@@ -1,0 +1,60 @@
+{
+  "formula": "w * independent_initial_AI + (1-w) * dated_crowd_proxy",
+  "selection": "Exact event-mean Brier minimization on existing development_exposed partition only; w constrained to [0,1].",
+  "input_sha256": "202b0f697af00387904f3f2a7b1fe1eb2d02f30200a5c7eec4a2760b38dbf68e",
+  "development_event_ids": [
+    "metaculus:42088"
+  ],
+  "fit": {
+    "weight": 0.0,
+    "unconstrained_weight": -1.272727272727273,
+    "all_inputs_identical": false
+  },
+  "development": {
+    "events": 1,
+    "families": 1,
+    "brier_polynomial_c_plus_b_w_plus_a_w_squared": {
+      "c": 0.07840000000000001,
+      "b": 0.12319999999999999,
+      "a": 0.04839999999999999
+    },
+    "crowd_brier": 0.07840000000000001,
+    "blend_brier": 0.07840000000000001,
+    "ai_brier": 0.25,
+    "any_positive_convex_weight_beats_crowd_on_this_sample": false
+  },
+  "remaining_seed_fixed_weight": {
+    "events": 9,
+    "families": 8,
+    "brier_polynomial_c_plus_b_w_plus_a_w_squared": {
+      "c": 0.03686277777777778,
+      "b": 0.060296666666666665,
+      "a": 0.07089611111111112
+    },
+    "crowd_brier": 0.03686277777777778,
+    "blend_brier": 0.03686277777777778,
+    "ai_brier": 0.16805555555555557,
+    "any_positive_convex_weight_beats_crowd_on_this_sample": false
+  },
+  "all_seed_fixed_weight_descriptive_only": {
+    "events": 10,
+    "families": 9,
+    "brier_polynomial_c_plus_b_w_plus_a_w_squared": {
+      "c": 0.041016500000000004,
+      "b": 0.06658700000000001,
+      "a": 0.06864650000000001
+    },
+    "crowd_brier": 0.041016500000000004,
+    "blend_brier": 0.041016500000000004,
+    "ai_brier": 0.17625000000000002,
+    "any_positive_convex_weight_beats_crowd_on_this_sample": false
+  },
+  "untouched_test_events_with_predictions": 0,
+  "limitations": [
+    "Only one development event; already exposed in prior research.",
+    "Remaining events are train candidates, not a held-out evaluation.",
+    "Source-selected sample and provider labels await independent review.",
+    "No gain rules out beneficial convex linear pooling only on this sample, not all complementary information or other methods."
+  ],
+  "model_calls": 0
+}
