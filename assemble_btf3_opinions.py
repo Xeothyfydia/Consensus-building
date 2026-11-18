@@ -1,6 +1,7 @@
 """Offline, capture-bound opinion assembly. Never infers human odds from prose."""
 import collections,datetime as dt,hashlib,json,math,re,unicodedata
 from pathlib import Path
+from btf3_payloads import readability_issues
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'training_data/btf3'
 
@@ -12,14 +13,17 @@ def main():
  q=json.loads((OUT/'reading_queue.json').read_text()) if (OUT/'reading_queue.json').exists() else []
  path=OUT/'opinion_review_specs.json';specs=json.loads(path.read_text()) if path.exists() else []
  policy=json.loads((OUT/'opinion_weighting_policy.json').read_text());accepted=[];audit=[]
+ exclusions=json.loads((OUT/'source_exclusions.json').read_text()) if (OUT/'source_exclusions.json').exists() else []
+ excluded={(r['event_key'],r['payload_sha256']) for r in exclusions}
  for spec in specs:
   r=next((r for r in q if r['event_key']==spec['event_key'] and r['payload_sha256']==spec['payload_sha256'] and r['original_url']==spec['url']),None);errors=[]
+  if (spec['event_key'],spec['payload_sha256']) in excluded:errors.append('Source explicitly excluded')
   if not r:errors.append('Exact reviewed version missing')
   else:
    if hashlib.sha256((ROOT/r['payload_file']).read_bytes()).hexdigest()!=spec['payload_sha256']:errors.append('Byte hash mismatch')
    capture=dt.datetime.strptime(r['capture_timestamp'],'%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
    if capture>=time(bykey[spec['event_key']]['information_cutoff_utc']):errors.append('Capture after cutoff')
-   text=norm((ROOT/r['reading_file']).read_text())
+   raw_text=(ROOT/r['reading_file']).read_text();errors.extend(readability_issues(raw_text));text=norm(raw_text)
    if any(norm(x) not in text for x in spec['support_locators']):errors.append('Supporting main-body locator absent')
   base=policy['base_weights'].get(spec['tier'],0)
   for k in ['specificity','evidence_support']:

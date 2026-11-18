@@ -1,0 +1,31 @@
+{
+  "status": "RESEARCH_ONLY_NO_APPROVED_TRAINING_EXPORT",
+  "do_not_glob_repository_jsonl_files": true,
+  "legacy_cohort": {
+    "events": 24,
+    "active_registry": "v2/ACTIVE_DATASET.json",
+    "raw_checkpoint_packets": 305,
+    "screened_research_packets": 229,
+    "approved_training_records": 0
+  },
+  "forecasting_platform_expansion": {
+    "events": 36,
+    "research_checkpoint_packets": 101,
+    "directory": "expansion",
+    "approved_training_records": 0
+  },
+  "btf3": {
+    "events": 100,
+    "correlation_clusters": 82,
+    "research_checkpoint_packets": 300,
+    "input_candidate_file": "btf3/checkpoint_packets_REVIEW_ONLY.jsonl",
+    "approved_export": "btf3/approved_training_export.jsonl",
+    "approved_training_records": 0,
+    "readiness_report": "btf3/TRAINING_READINESS_REVIEW.md"
+  },
+  "selected_inventory_ids_total": 160,
+  "cross_dataset_semantic_deduplication": "pending; ID count does not imply statistical independence",
+  "outcome_and_timing_audits_are_forbidden_model_inputs": true,
+  "qwen_experiment_cap_usd": 5,
+  "qwen_experiment_inference_spend_usd": 0
+}

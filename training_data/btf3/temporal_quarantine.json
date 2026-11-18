@@ -1,0 +1,46 @@
+[
+  {
+    "event_key": "btf3:f7aa0547-d69b-52f2-afba-e395d888d6be",
+    "reason": "The original May 29 checkpoint follows a completed qualifying service interruption; this is outcome recognition rather than an unresolved forecast.",
+    "known_decisive_no_later_than_utc": "2026-05-21T00:08:51+00:00",
+    "source_url": "https://www.amny.com/news/lirr-strike-fallout-mta-defends-deal-service-resumes/",
+    "payload_sha256": "77d35e29bb3e0539f06ad1aa75e5c48b67ebdd582c3177691f921977b04f19fd",
+    "capture_timestamp": "20260521000851",
+    "support_locators": [
+      "The first trains to hit the rails since May 16",
+      "at noon on Tuesday"
+    ],
+    "scope": "Exclude checkpoints at or after the verified public-knowledge bound. Earlier reconstructed checkpoints require independent evidence and timing audit.",
+    "first_public_disclosure_exact_time": "not established; capture gives a conservative latest-known bound"
+  },
+  {
+    "event_key": "btf3:cce974e6-1f2b-5266-b7d7-f77c8a982910",
+    "reason": "Hamm was dismissed as improvidently granted before the original checkpoint; a later forecast of reversal would recognize an already-known disposition.",
+    "known_decisive_no_later_than_utc": "2026-05-21T15:14:21+00:00",
+    "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-872_ec8f.pdf",
+    "payload_sha256": "f04a28694e1f07f2e4f357f3ed8727ce30eed111d4788abe27beea2f41e58964",
+    "capture_timestamp": "20260521151421",
+    "status": "pre_checkpoint_archived_decisive_record",
+    "first_public_disclosure_exact_time": "unknown; capture is a conservative latest-known bound"
+  },
+  {
+    "event_key": "btf3:98ece8d0-8ce0-5abf-b6c8-3998a2032060",
+    "reason": "The Sabarimala reservation occurred before the original May 16 checkpoint; reservation, rather than the final verdict, is the target.",
+    "known_decisive_no_later_than_utc": "2026-05-15T10:29:27+00:00",
+    "source_url": "https://www.newindianexpress.com/india/2026/May/14/supreme-court-reserves-judgement-on-review-pleas-on-sabarimala-reference-case",
+    "payload_sha256": "0cec0739018991d1fc09e5b994304f06c921dc4f7ef71e315271e552f26cdc9d",
+    "capture_timestamp": "20260515102927",
+    "status": "pre_checkpoint_archived_decisive_record",
+    "first_public_disclosure_exact_time": "unknown; capture is a conservative latest-known bound"
+  },
+  {
+    "event_key": "btf3:d22bd1f1-7ea7-54ff-90fc-be0f01aee972",
+    "reason": "The published judicial text dates the Pitchford decision to May 28, before the May 29 forecast reference; no pre-checkpoint capture was returned. Quarantine for further timing review.",
+    "source_url": "https://www.law.cornell.edu/supremecourt/text/24-7351",
+    "status": "provisional_timing_conflict_from_live_dated_judicial_text_not_forecast_evidence",
+    "quarantine_checkpoint_ids": [
+      "btf3:d22bd1f1-7ea7-54ff-90fc-be0f01aee972:tminus0"
+    ],
+    "historical_payload_admitted": false
+  }
+]
