@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Staged consensus-conditioned forecasting episode",
+  "type": "object",
+  "required": ["episode_id", "event_key", "event_family", "partition", "information_cutoff_utc", "initial_estimate", "human_consensus", "research_trace", "post_consensus_revision", "naive_blend_probability", "training_ready"],
+  "properties": {
+    "episode_id": {"type": "string"},
+    "event_key": {"type": "string"},
+    "event_family": {"type": "string"},
+    "partition": {"enum": ["train_candidate", "development_exposed"]},
+    "information_cutoff_utc": {"type": "string", "format": "date-time"},
+    "initial_estimate": {"type": "object"},
+    "human_consensus": {"type": "object", "required": ["crowd_proxy", "expert_consensus_probability"]},
+    "research_trace": {"type": "object", "required": ["triggered", "selected_source_ids", "novel_to_real_human_consensus_verified"]},
+    "post_consensus_revision": {"type": "object"},
+    "naive_blend_probability": {"type": "number", "minimum": 0, "maximum": 1},
+    "training_ready": {"const": false}
+  },
+  "description": "Schema completeness is not a training approval. Target fidelity, timing and partition gates remain separate."
+}
