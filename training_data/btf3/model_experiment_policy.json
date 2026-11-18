@@ -1,0 +1,20 @@
+{
+  "requested_model": "qwen/qwen3.5-9b",
+  "roles": [
+    "independent_prediction",
+    "post_human_consensus_revision"
+  ],
+  "user_authorized_spending_cap_usd": 5.0,
+  "spent_usd": 0.0,
+  "inference_requests_sent": 0,
+  "execution_status": "not_started_evidence_and_consensus_preparation",
+  "additional_authorization_needed_within_cap": false,
+  "requirements": [
+    "Verify model identity and temporal suitability.",
+    "Use eligible pre-cutoff evidence; do not send outcome or SOTA fields.",
+    "Human consensus must be source-based and exact-target matched; BTF proprietary AI baseline is not human consensus.",
+    "Reserve worst-case call cost before each request and include retries in total.",
+    "Stop before spending cap; no fallback paid models or automatic credit purchases."
+  ],
+  "scope": "The $5 authorization is for this Qwen experiment; it does not authorize unrelated paid services."
+}

@@ -1,0 +1,33 @@
+{
+  "status": "Curator policy, not learned or performance-optimized weights",
+  "base_weights": {
+    "verified_relevant_expert": 3.0,
+    "named_specialist_or_attributed_expert_reporting": 2.0,
+    "interested_stakeholder_public_argument": 1.0,
+    "identified_general_public_argument": 0.5,
+    "anonymous_public_argument": 0.25,
+    "unverified_or_unsupported_or_postcutoff": 0.0
+  },
+  "admission_requirements": [
+    "Retrieve archived main-body content strictly before the forecast cutoff.",
+    "Bind the review to the exact payload SHA-256 and capture timestamp.",
+    "Identify who made the argument and their actual relevant expertise or lack of verification.",
+    "Paraphrase the published reasons and distinguish evidence from speculation.",
+    "Preserve counterarguments, conflicts of interest, missing context and scope limitations."
+  ],
+  "quality_factors": {
+    "specificity": "Curator assigns 0 to 1 for matching the exact target and horizon.",
+    "evidence_support": "Curator assigns 0 to 1 for the evidence supporting the published argument, independent of its eventual correctness.",
+    "independence": "Repeated reports, shared interviews and the same polling/model source share one group."
+  },
+  "effective_weight": "base_weight * specificity * evidence_support, with total group contribution capped at 3.0",
+  "important_limits": [
+    "A domain name or URL keyword is a discovery hint, not verified expertise or relevance.",
+    "Reason weights prioritize arguments; they are not probabilities or calibrated ensemble coefficients.",
+    "A poll vote share is not a probability of winning.",
+    "Qualitative arguments are not converted into invented numerical forecasts.",
+    "Only explicitly published, exact-target, dated human probability estimates may enter a numerical consensus.",
+    "BTF-3 SOTA probabilities and rationales are AI outputs and never human consensus.",
+    "The number or popularity of public comments is not a representative opinion poll."
+  ]
+}
