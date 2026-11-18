@@ -1,0 +1,47 @@
+{
+  "run_directory": "training_data/v2/critique_runs/69b9ecce70311491",
+  "source_run": "training_data/v2/editor_runs/b7546ad632ac3701",
+  "model": {
+    "repository": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+    "revision_date": "2024-09-20T06:38:28.000Z",
+    "files": [
+      {
+        "file": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+        "relative_local_path": "work/local-teacher/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+        "bytes": 3993201344,
+        "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db"
+      },
+      {
+        "file": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+        "relative_local_path": "work/local-teacher/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+        "bytes": 689872288,
+        "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+      }
+    ],
+    "relative_local_path": "work/local-teacher/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+    "file_sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+    "model_identity_sha256": "2def93b257430a283f78ee7d1746187a36924188ab529ec646204c3e431751e8",
+    "quantization": "Q4_K_M, official Qwen distribution",
+    "model_identity_verified": true,
+    "pre_event_revision_verified": true,
+    "execution": "Local llama.cpp CPU, no inference API or model network tools",
+    "repository_metadata_url": "https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct-GGUF/revision/bb5d59e06d9551d752d08b292a50eb208b07ab1f?blobs=true",
+    "independent_historical_archive_attestation": false,
+    "attestation_limit": "Publisher immutable revision metadata and verified content hashes, not independent forensic attestation.",
+    "inference_api_cost_usd": 0.0
+  },
+  "script_sha256": "9e9833d2299d6326904a82677027e028b7f97e20a4050f9451b801f9cde30f48",
+  "instruction": "C is the dated crowd/market probability, not a verified expert average. Treat it as a strong starting point. Check supplied arguments for logical gaps or unproved assumptions. Do not invent the crowd's reasoning: analyst arguments are not necessarily its reasons. A possible weakness alone is not evidence for a change. Adjust only if cited, cutoff-valid evidence supports the weakness and its direction; evidence here is not proof humans overlooked it. Otherwise hold C. Missing information is not evidence of absence; an old report is not verified current status. Decide hold, increase or decrease. Choose the size yourself, keeping any change small and proportional to evidence. Return probability (0–1), decision, a reason of at most 60 words identifying the supported weakness or why no change is warranted, and evidence_ids. Distinguish your judgment from published forecasts.",
+  "events": 10,
+  "complete": 10,
+  "outcome_labels_read": false,
+  "prior_model_answers_supplied": false,
+  "initial_numeric_estimate_supplied": false,
+  "hard_adjustment_cap": null,
+  "network_tools_provided": false,
+  "python_socket_connections_blocked": true,
+  "inference_api_cost_usd": 0,
+  "training_ready": false,
+  "scope": "Prompt experiment on previously exposed pilot; not held-out evaluation."
+}

@@ -1,0 +1,275 @@
+{
+  "run_directory": "training_data/v2/critique_runs/69b9ecce70311491",
+  "predictions_frozen_sha256": "981c3ee057c8a9685cb816a49740cdcdcb77cc2db885cbb6a522c394b06bdfd4",
+  "attempted": 10,
+  "scored": 10,
+  "event_mean_brier": {
+    "crowd": 0.041016500000000004,
+    "initial_ai": 0.17625000000000002,
+    "naive_blend": 0.091471625,
+    "previous_grid_revision": 0.0502565,
+    "previous_source_repaired_revision": 0.044719,
+    "logical_gap_critique": 0.0460165
+  },
+  "family_balanced_brier": {
+    "crowd": 0.04270366666666667,
+    "initial_ai": 0.1901388888888889,
+    "naive_blend": 0.09763286111111111,
+    "previous_grid_revision": 0.05223144444444444,
+    "previous_source_repaired_revision": 0.046482833333333334,
+    "logical_gap_critique": 0.04548144444444444
+  },
+  "scope": "Previously exposed selected pilot; not an untouched test. Provider outcomes pending adjudication. No semantic approval or training promotion.",
+  "rows": [
+    {
+      "episode_id": "metaculus:24819@20260511",
+      "partition": "train_candidate",
+      "event_family": "usmca",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.25,
+        "initial_ai": 0.5,
+        "naive_blend": 0.375,
+        "previous_grid_revision": 0.3,
+        "previous_source_repaired_revision": 0.3,
+        "logical_gap_critique": 0.25
+      },
+      "brier": {
+        "crowd": 0.0625,
+        "initial_ai": 0.25,
+        "naive_blend": 0.140625,
+        "previous_grid_revision": 0.09,
+        "previous_source_repaired_revision": 0.09,
+        "logical_gap_critique": 0.0625
+      },
+      "decision": "hold",
+      "delta": 0.0,
+      "reason": "No new evidence supports a change in the crowd's probability; existing arguments and evidence do not provide a clear direction for adjustment."
+    },
+    {
+      "episode_id": "metaculus:38940@20260511",
+      "partition": "train_candidate",
+      "event_family": "middle-east2026",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.108,
+        "initial_ai": 0.25,
+        "naive_blend": 0.179,
+        "previous_grid_revision": 0.158,
+        "previous_source_repaired_revision": 0.133,
+        "logical_gap_critique": 0.108
+      },
+      "brier": {
+        "crowd": 0.011663999999999999,
+        "initial_ai": 0.0625,
+        "naive_blend": 0.032041,
+        "previous_grid_revision": 0.024964,
+        "previous_source_repaired_revision": 0.017689000000000003,
+        "logical_gap_critique": 0.011663999999999999
+      },
+      "decision": "hold",
+      "delta": 0.0,
+      "reason": "No new evidence supports a change in the crowd's probability. The European Commission's statement and the outdated reports do not provide a basis to adjust the forecast."
+    },
+    {
+      "episode_id": "metaculus:41206@20260511",
+      "partition": "train_candidate",
+      "event_family": "ai-company-ipo-2026",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.35000000000000003,
+        "initial_ai": 0.9,
+        "naive_blend": 0.625,
+        "previous_grid_revision": 0.35000000000000003,
+        "previous_source_repaired_revision": 0.35000000000000003,
+        "logical_gap_critique": 0.35
+      },
+      "brier": {
+        "crowd": 0.12250000000000003,
+        "initial_ai": 0.81,
+        "naive_blend": 0.390625,
+        "previous_grid_revision": 0.12250000000000003,
+        "previous_source_repaired_revision": 0.12250000000000003,
+        "logical_gap_critique": 0.12249999999999998
+      },
+      "decision": "hold",
+      "delta": -5.551115123125783e-17,
+      "reason": "No new evidence supports a change in the probability. The existing reports are derivative and do not confirm an S-1 filing before July 1, 2026."
+    },
+    {
+      "episode_id": "metaculus:42088@20260511",
+      "partition": "development_exposed",
+      "event_family": "nrsc",
+      "provider_outcome": 1.0,
+      "probabilities": {
+        "crowd": 0.72,
+        "initial_ai": 0.5,
+        "naive_blend": 0.61,
+        "previous_grid_revision": 0.67,
+        "previous_source_repaired_revision": 0.72,
+        "logical_gap_critique": 0.72
+      },
+      "brier": {
+        "crowd": 0.07840000000000001,
+        "initial_ai": 0.25,
+        "naive_blend": 0.1521,
+        "previous_grid_revision": 0.10889999999999997,
+        "previous_source_repaired_revision": 0.07840000000000001,
+        "logical_gap_critique": 0.07840000000000001
+      },
+      "decision": "hold",
+      "delta": 0.0,
+      "reason": "No new evidence supports a change in the forecasted probability."
+    },
+    {
+      "episode_id": "metaculus:40730@20260608",
+      "partition": "train_candidate",
+      "event_family": "uk-leadership2026",
+      "provider_outcome": 1.0,
+      "probabilities": {
+        "crowd": 0.9500000000000001,
+        "initial_ai": 0.5,
+        "naive_blend": 0.7250000000000001,
+        "previous_grid_revision": 0.9,
+        "previous_source_repaired_revision": 0.9500000000000001,
+        "logical_gap_critique": 0.95
+      },
+      "brier": {
+        "crowd": 0.0024999999999999935,
+        "initial_ai": 0.25,
+        "naive_blend": 0.07562499999999996,
+        "previous_grid_revision": 0.009999999999999995,
+        "previous_source_repaired_revision": 0.0024999999999999935,
+        "logical_gap_critique": 0.0025000000000000044
+      },
+      "decision": "hold",
+      "delta": -1.1102230246251565e-16,
+      "reason": "No new evidence suggests a change in the likelihood of a Labour Party leadership election before 2027."
+    },
+    {
+      "episode_id": "metaculus:44230@20260720",
+      "partition": "train_candidate",
+      "event_family": "middle-east2026",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.2,
+        "initial_ai": 0.2,
+        "naive_blend": 0.2,
+        "previous_grid_revision": 0.2,
+        "previous_source_repaired_revision": 0.2,
+        "logical_gap_critique": 0.3
+      },
+      "brier": {
+        "crowd": 0.04000000000000001,
+        "initial_ai": 0.04000000000000001,
+        "naive_blend": 0.04000000000000001,
+        "previous_grid_revision": 0.04000000000000001,
+        "previous_source_repaired_revision": 0.04000000000000001,
+        "logical_gap_critique": 0.09
+      },
+      "decision": "increase",
+      "delta": 0.09999999999999998,
+      "reason": "Recent reports indicate ongoing disagreements over inspections, suggesting a higher chance of inspections before September 1, 2026."
+    },
+    {
+      "episode_id": "metaculus:43911@20260726",
+      "partition": "train_candidate",
+      "event_family": "metaculus:43911",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.3,
+        "initial_ai": 0.2,
+        "naive_blend": 0.25,
+        "previous_grid_revision": 0.3,
+        "previous_source_repaired_revision": 0.3,
+        "logical_gap_critique": 0.3
+      },
+      "brier": {
+        "crowd": 0.09,
+        "initial_ai": 0.04000000000000001,
+        "naive_blend": 0.0625,
+        "previous_grid_revision": 0.09,
+        "previous_source_repaired_revision": 0.09,
+        "logical_gap_critique": 0.09
+      },
+      "decision": "hold",
+      "delta": 0.0,
+      "reason": "No new evidence suggests a change in the probability. Experts expect negotiations to continue, and an interim announcement does not indicate finalization."
+    },
+    {
+      "episode_id": "metaculus:43709@20260817",
+      "partition": "train_candidate",
+      "event_family": "metaculus:43709",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.05,
+        "initial_ai": 0.2,
+        "naive_blend": 0.125,
+        "previous_grid_revision": 0.1,
+        "previous_source_repaired_revision": 0.05,
+        "logical_gap_critique": 0.05
+      },
+      "brier": {
+        "crowd": 0.0025000000000000005,
+        "initial_ai": 0.04000000000000001,
+        "naive_blend": 0.015625,
+        "previous_grid_revision": 0.010000000000000002,
+        "previous_source_repaired_revision": 0.0025000000000000005,
+        "logical_gap_critique": 0.0025000000000000005
+      },
+      "decision": "hold",
+      "delta": 0.0,
+      "reason": "No new evidence suggests a change in the crowd's probability. Existing reports indicate ongoing regulatory and security processes without a fixed launch date."
+    },
+    {
+      "episode_id": "metaculus:43304@20260928",
+      "partition": "train_candidate",
+      "event_family": "russia-ukraine2026",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.01,
+        "initial_ai": 0.1,
+        "naive_blend": 0.055,
+        "previous_grid_revision": 0.06,
+        "previous_source_repaired_revision": 0.06,
+        "logical_gap_critique": 0.01
+      },
+      "brier": {
+        "crowd": 0.0001,
+        "initial_ai": 0.010000000000000002,
+        "naive_blend": 0.003025,
+        "previous_grid_revision": 0.0036,
+        "previous_source_repaired_revision": 0.0036,
+        "logical_gap_critique": 0.0001
+      },
+      "decision": "hold",
+      "delta": 0.0,
+      "reason": "No new evidence suggests a change from the initial low probability."
+    },
+    {
+      "episode_id": "metaculus:40238@20261012",
+      "partition": "train_candidate",
+      "event_family": "census2026",
+      "provider_outcome": 0.0,
+      "probabilities": {
+        "crowd": 0.001,
+        "initial_ai": 0.1,
+        "naive_blend": 0.0505,
+        "previous_grid_revision": 0.051,
+        "previous_source_repaired_revision": 0.001,
+        "logical_gap_critique": 0.001
+      },
+      "brier": {
+        "crowd": 1e-06,
+        "initial_ai": 0.010000000000000002,
+        "naive_blend": 0.0025502500000000004,
+        "previous_grid_revision": 0.0026009999999999996,
+        "previous_source_repaired_revision": 1e-06,
+        "logical_gap_critique": 1e-06
+      },
+      "decision": "hold",
+      "delta": 0.0,
+      "reason": "No new evidence suggests a change from the initial crowd/market probability; existing reports are either about a test or too old to be relevant."
+    }
+  ]
+}
