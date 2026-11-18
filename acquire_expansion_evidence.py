@@ -51,7 +51,8 @@ def main():
  path=OUT/'archive_acquisition.json';prior=json.loads(path.read_text()) if path.exists() else []
  done={(r['event_id'],r['original_url'],r['forecast_cutoff_utc']) for r in prior}
  todo=[r for r in queue if (r['event_id'],r['original_url'],r['forecast_cutoff_utc']) not in done]
- h.write(OUT/'active_evidence_request_plan.json',queue)
+ if '--extract-only' in sys.argv:todo=[]
+ else:h.write(OUT/'active_evidence_request_plan.json',queue)
  print('queued',len(todo),'previous',len(prior),flush=True)
  with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
   for r in pool.map(h.lookup,todo):

@@ -62,3 +62,29 @@ class EvidenceTests(unittest.TestCase):
   for key in ['kalshi:KXBULGARIAPRES-26NOV15-IYOT','kalshi:KXFLPROPERTYTAX-26NOV03','kalshi:KXBOLOJANOUT-26JUL-OCT01']:
    matches=[r for r in rows if r['event_key']==key];self.assertTrue(matches)
    self.assertTrue(all(r['target_quarantine'] and not r['generation_allowed'] for r in matches))
+
+ def test_late_capture_not_backdated_to_article_publication(self):
+  rows=list(map(json.loads,(OUT/'evidence_packets_REVIEW_ONLY.jsonl').read_text().splitlines()))
+  v=[r for r in rows if 'Ken Sim' in r['question']]
+  self.assertTrue(v)
+  seen_later=False
+  for p in v:
+   ty=[s for s in p['published_analyst_arguments'] if 'thetyee.ca' in s['original_url']]
+   if p['information_cutoff_utc'] < '2026-09-22T08:38:12+00:00':
+    self.assertEqual(ty,[])
+   else:
+    seen_later=seen_later or bool(ty)
+  self.assertTrue(seen_later)
+
+ def test_different_poll_denominators_do_not_become_forecast_odds(self):
+  rows=list(map(json.loads,(OUT/'reviewed_evidence.jsonl').read_text().splitlines()))
+  ty=next(r for r in rows if 'thetyee.ca' in r['original_url'])
+  city=next(r for r in rows if 'vancouver.citynews.ca' in r['original_url'])
+  self.assertEqual(ty['poll_vote_shares_percent']['Sim_decided_percent'],30)
+  self.assertEqual(city['poll_vote_shares_percent']['ResearchCo_reported_Sim_percent'],22)
+  self.assertIsNone(ty['reported_exact_target_probability'])
+  self.assertEqual(ty['independence_group'],city['independence_group'])
+
+ def test_failed_url_identity_normalization(self):
+  from acquire_remaining_evidence_gaps import identity
+  self.assertEqual(identity('https://www.example.com/story/?utm_source=test'),identity('http://example.com/story'))

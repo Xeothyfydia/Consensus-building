@@ -17,6 +17,7 @@ def write(path,data):path.write_text(json.dumps(data,indent=2,ensure_ascii=False
 
 def verify_review(spec,record):
  errors=[];path=ROOT/record['payload_file']
+ if not re.fullmatch(r'\d{14}',record['capture_timestamp']):errors.append('invalid capture timestamp')
  if not path.exists():return ['local payload missing']
  if hashlib.sha256(path.read_bytes()).hexdigest()!=spec['reviewed_payload_sha256']:errors.append('payload hash mismatch')
  if record['capture_timestamp']!=spec['reviewed_capture_timestamp']:errors.append('capture mismatch')
@@ -39,9 +40,21 @@ def main():
   limits=spec['limits'][:]
   if spec.get('numeric_forecast_review'):
    limits=[s.replace('its 4% number','its numerical estimate') for s in limits]
-  reviews.append({'source_id':'E'+spec['reviewed_payload_sha256'][:14],'event_key':record['event_key'],'original_url':record['url'],'archive_url':record['archive_url'],'capture_timestamp':record['capture_timestamp'],'payload_sha256':record['payload_sha256'],'publication_date':spec.get('publication_date'),'source_class':spec['source_class'],'author':spec['author'],'expertise_evidence':spec.get('expertise','Authorship/role supported by cited page; no additional credentials asserted.'),'priority_hint':spec.get('priority_hint',2 if spec['source_class']=='analyst' else None),'independence_group':spec['group'],'summary':spec['summary'],'published_reasons':spec['reasons'],'limitations':limits,'support_locators':spec['locators'],'reported_exact_target_probability':None,'review_status':'capture_bound_paraphrase_reviewed','independent_human_review':False,'training_approved':False})
+  reviews.append({'source_id':'E'+spec['reviewed_payload_sha256'][:14],'event_key':record['event_key'],'original_url':record['url'],'archive_url':'https://web.archive.org/web/'+record['capture_timestamp']+'/'+record['url'],'capture_timestamp':record['capture_timestamp'],'payload_sha256':record['payload_sha256'],'publication_date':spec.get('publication_date'),'source_class':spec['source_class'],'author':spec['author'],'expertise_evidence':spec.get('expertise','Authorship/role supported by cited page; no additional credentials asserted.'),'priority_hint':spec.get('priority_hint',2 if spec['source_class']=='analyst' else None),'independence_group':spec['group'],'summary':spec['summary'],'published_reasons':spec['reasons'],'limitations':limits,'support_locators':spec['locators'],'poll_vote_shares_percent':spec.get('poll_vote_shares'),'reported_exact_target_probability':None,'review_status':'capture_bound_paraphrase_reviewed','independent_human_review':False,'training_approved':False})
  (OUT/'reviewed_evidence.jsonl').write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in reviews))
  write(OUT/'source_review_audit_DO_NOT_PROMPT.json',audit)
+ notes_path=OUT/'unadmitted_payload_notes.json'
+ previous_notes=json.loads(notes_path.read_text()) if notes_path.exists() else []
+ notes_by_key={(r['url'],r['payload_sha256']):r['reason'] for r in previous_notes}
+ admitted={(r['original_url'],r['payload_sha256']) for r in reviews};notes=[]
+ for record in queue:
+  key=(record['url'],record['payload_sha256'])
+  if key in admitted:continue
+  reason=notes_by_key.get(key,'Main-body content, historical version or target relevance not yet reviewed; excluded.')
+  if 'imf.org/en/news/articles/2026/06/09/' in record['url']:reason='Archived page provides a heading and loading placeholders; substantive consultation text was not recovered.'
+  notes.append({'event_key':record['event_key'],'url':record['url'],'payload_sha256':record['payload_sha256'],'reason':reason,'admitted':False})
+ write(notes_path,notes)
+
  events=list(map(json.loads,(OUT/'independent_event_candidates.jsonl').read_text().splitlines()))
  bykey={r['event_key']:r for r in events}
  stubs=list(map(json.loads,(OUT/'checkpoint_research_stubs.jsonl').read_text().splitlines()))

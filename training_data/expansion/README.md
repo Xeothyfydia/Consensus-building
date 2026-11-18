@@ -48,4 +48,4 @@ Validation: 84 automated tests pass, including split preservation, scope exclusi
 
 ## Evidence assembly update
 
-See [EVIDENCE_ASSEMBLY.md](EVIDENCE_ASSEMBLY.md): 53 capture-bound summaries, 101 review-only checkpoint packets, and narratives for all 36 events. Twenty-seven events have some reviewed evidence; twelve have both facts and analyst arguments at a pre-bound checkpoint. Nine remain without an admitted source. No model generation or training is approved. All 90 tests pass.
+See [EVIDENCE_ASSEMBLY.md](EVIDENCE_ASSEMBLY.md): 62 capture-bound summaries, 101 review-only checkpoint packets, and narratives for all 36 events. Thirty events have some reviewed evidence; fourteen have both facts and analyst arguments at a pre-bound checkpoint. Six remain without an admitted source. No model generation or training is approved. All 93 tests pass.
