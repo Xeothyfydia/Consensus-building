@@ -818,5 +818,129 @@
     "specificity": 0.95,
     "evidence_support": 0.9,
     "independence_group": "www.publicsenat.fr"
+  },
+  {
+    "event_key": "btf3:c978742b-ce10-5e6e-a0e7-5d2b86f9cc54",
+    "url": "https://www.scotusblog.com/2026/04/court-considers-whether-trump-administration-properly-ended-temporary-protected-status-for-haiti/",
+    "payload_sha256": "38946e4a1968f3cf4356d821b4fd5d3a77fb1d374a13b517f979a3a790dd99b9",
+    "kind": "expert",
+    "tier": "named_specialist_or_attributed_expert_reporting",
+    "author": "Amy Howe",
+    "expertise_basis": "Named Supreme Court reporter, analyzing the April 29 argument.",
+    "published_argument": "Howe finds the justices divided and does not identify a clear majority on whether the challenges can proceed.",
+    "published_reasons": [
+      "The case presents a threshold reviewability issue separate from whether plaintiffs ultimately win.",
+      "Lower-court protections remained in effect during Supreme Court consideration."
+    ],
+    "limits": [
+      "Qualitative uncertainty; no numerical expert probability.",
+      "Do not interpret uncertainty as exactly fifty percent."
+    ],
+    "support_locators": [
+      "Amy Howe",
+      "not clear whether a majority",
+      "lower courts’ rulings in place"
+    ],
+    "specificity": 0.95,
+    "evidence_support": 0.9,
+    "independence_group": "www.scotusblog.com"
+  },
+  {
+    "event_key": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12",
+    "url": "https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it",
+    "payload_sha256": "00184fddc555ade28d9ccf714ed4ca10793ee7b0dd6a64469c7acff28dd3151b",
+    "kind": "expert",
+    "tier": "verified_relevant_expert",
+    "author": "Michael Kang, quoted by Eunice Alpasan",
+    "expertise_basis": "The report identifies Kang as a Northwestern law professor.",
+    "published_argument": "Kang argues a restrictive ruling would have limited aggregate reach but still exclude some otherwise-countable ballots.",
+    "published_reasons": [
+      "Only some jurisdictions and late-arriving voters are affected.",
+      "A receipt deadline makes voters more dependent on postal processing."
+    ],
+    "limits": [
+      "Impact analysis rather than a prediction of the Court’s ruling."
+    ],
+    "support_locators": [
+      "law professor Michael Kang",
+      "little impact",
+      "post office"
+    ],
+    "specificity": 0.6,
+    "evidence_support": 0.85,
+    "independence_group": "watson-kang-impact-analysis"
+  },
+  {
+    "event_key": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12",
+    "url": "https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it",
+    "payload_sha256": "00184fddc555ade28d9ccf714ed4ca10793ee7b0dd6a64469c7acff28dd3151b",
+    "kind": "public",
+    "tier": "interested_stakeholder_public_argument",
+    "author": "Becky Simon, League of Women Voters of Illinois",
+    "expertise_basis": "Named voting-access advocate; policy interest disclosed.",
+    "published_argument": "Simon argues that postmark-based receipt rules resemble other civic deadlines and that restricting them adds unnecessary barriers.",
+    "published_reasons": [
+      "She invokes tax-filing practice and impacts on older, rural, disabled and overseas voters."
+    ],
+    "limits": [
+      "Advocacy, not representative public consensus or a forecast of the vote."
+    ],
+    "support_locators": [
+      "Becky Simon",
+      "filing taxes",
+      "Voters do not need more barriers"
+    ],
+    "specificity": 0.65,
+    "evidence_support": 0.85,
+    "independence_group": "watson-lwv-position"
+  },
+  {
+    "event_key": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12",
+    "url": "https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it",
+    "payload_sha256": "00184fddc555ade28d9ccf714ed4ca10793ee7b0dd6a64469c7acff28dd3151b",
+    "kind": "public",
+    "tier": "interested_stakeholder_public_argument",
+    "author": "Kevin Coyne, DuPage County GOP chairman",
+    "expertise_basis": "Named party official; claims about fraud are not independently endorsed.",
+    "published_argument": "Coyne favors an election-day receipt deadline because he objects to results changing as late ballots arrive.",
+    "published_reasons": [
+      "He invokes concerns expressed by voters he encounters about mail-ballot security."
+    ],
+    "limits": [
+      "A partisan policy preference, not proof of fraud or an outcome forecast.",
+      "The report itself notes evidence contradicting broad mail-fraud claims."
+    ],
+    "support_locators": [
+      "Kevin Coyne",
+      "Election Day, not election month"
+    ],
+    "specificity": 0.65,
+    "evidence_support": 0.7,
+    "independence_group": "watson-coyne-position"
+  },
+  {
+    "event_key": "btf3:b941b355-2bed-56ba-9d44-cabb3e4eec54",
+    "url": "https://www.shafaq.com/en/Middle-East/Vote-set-for-Kurdish-areas-as-Syria-pushes-delayed-parliamentary-polls",
+    "payload_sha256": "92170f3306558abbf82ad960f2f1faa60d41d0aa4d59d49e0b3fb87055a7d24a",
+    "kind": "public",
+    "tier": "interested_stakeholder_public_argument",
+    "author": "Mohammed Wali, quoted by Shafaq News",
+    "expertise_basis": "Election-committee member describing an official plan.",
+    "published_argument": "Wali expects indirect elections later in May and argues displacement, weak records, infrastructure and security favor that system.",
+    "published_reasons": [
+      "Subcommittees and electoral bodies are to be formed before voting.",
+      "Appeal committees are intended to review complaints."
+    ],
+    "limits": [
+      "An interested official plan is not an independent forecast or a guarantee."
+    ],
+    "support_locators": [
+      "Mohammed Wali",
+      "later in May",
+      "absence of comprehensive voter records"
+    ],
+    "specificity": 0.95,
+    "evidence_support": 0.9,
+    "independence_group": "syrian-election-committee-plan"
   }
 ]

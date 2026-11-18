@@ -1,0 +1,29 @@
+[
+  {
+    "event_key": "btf3:188b4bac-c174-5f53-ac02-2f431f9c72d4",
+    "source_url": "https://polymarket.com/event/bank-of-israel-decision-in-may",
+    "archive_url": "https://web.archive.org/web/20260503122302/https://polymarket.com/event/bank-of-israel-decision-in-may",
+    "payload_sha256": "97160789d5686258ea3e8d555ee9d91e4daf89ea10ebfbeb45a4f89f61014cf6",
+    "capture_timestamp": "20260503122302",
+    "observed_no_later_than_utc": "2026-05-03T12:23:02+00:00",
+    "market_id": "1420730",
+    "condition_id": "0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
+    "market_question": "Will the Bank of Israel decrease the Bank of Israel Interest Rate after the May decision?",
+    "market_description": "This market will resolve according to the change in the Bank of Israel Interest Rate resulting from the Bank of Israel\u2019s May monetary policy decision, relative to the level it was prior to this decision.\n\nThe resolution source for this market is information released by the Bank of Israel after its May 25, 2026 monetary policy decision, as listed on the official Bank of Israel interest rate decision schedule: https://www.boi.org.il/en/economic-roles/monetary-policy/interest-rate-announcement-dates-2025-2026/#\n\nThis market may resolve as soon as the Bank of Israel's announcement of their May 25, 2026 decision with relevant data is issued. If no decision on the Bank of Israel Interest Rate is issued by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "probability": 0.53,
+    "price_field": "outcomePrices[Yes]",
+    "best_bid": 0.5,
+    "best_ask": 0.56,
+    "last_trade_price": 0.58,
+    "price_interpretation": "Displayed YES price, distinct from last trade; bidder/trader composition is unknown.",
+    "match_status": "near_target_market_proxy_only",
+    "exact_target_match": false,
+    "expert_consensus": false,
+    "limits": [
+      "If the May decision is postponed or absent, fallback dates differ from the BTF July 1 fallback.",
+      "This is a May 3 observation, not contemporaneous May 16 consensus.",
+      "Market prices are not a survey of identified human expert analysts.",
+      "Historical API returned HTTP 403; this recovery uses a verified pre-cutoff page capture."
+    ]
+  }
+]

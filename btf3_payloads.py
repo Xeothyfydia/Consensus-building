@@ -18,6 +18,7 @@ def decode_payload(body,encoding=None):
  return decoded
 
 def readability_issues(text):
+ if any(marker in text.casefold() for marker in ['radware page','verifying your browser before proceeding','verify you are human']):return ['browser_verification_page_not_source_content']
  if len(text.strip())<250:return ['short_reading_aid_requires_review']
  if text.count('\ufffd')/max(1,len(text))>.02:return ['unreadable_replacement_character_ratio']
  controls=sum(ord(c)<32 and c not in '\n\r\t\f' for c in text)

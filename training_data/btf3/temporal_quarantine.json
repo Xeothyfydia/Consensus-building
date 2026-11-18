@@ -1,7 +1,7 @@
 [
   {
     "event_key": "btf3:f7aa0547-d69b-52f2-afba-e395d888d6be",
-    "reason": "The original May 29 checkpoint follows a completed qualifying service interruption; this is outcome recognition rather than an unresolved forecast.",
+    "reason": "Qualifying full-day strike interruption was publicly documented before the original checkpoint.",
     "known_decisive_no_later_than_utc": "2026-05-21T00:08:51+00:00",
     "source_url": "https://www.amny.com/news/lirr-strike-fallout-mta-defends-deal-service-resumes/",
     "payload_sha256": "77d35e29bb3e0539f06ad1aa75e5c48b67ebdd582c3177691f921977b04f19fd",
@@ -11,36 +11,103 @@
       "at noon on Tuesday"
     ],
     "scope": "Exclude checkpoints at or after the verified public-knowledge bound. Earlier reconstructed checkpoints require independent evidence and timing audit.",
-    "first_public_disclosure_exact_time": "not established; capture gives a conservative latest-known bound"
+    "first_public_disclosure_exact_time": "not established; capture gives a conservative latest-known bound",
+    "documented_decisive_day": "2026-05-17",
+    "exclude_at_or_after_utc": "2026-05-17T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "status": "excluded_from_forecast_use",
+    "historical_payload_admitted": true,
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true
   },
   {
     "event_key": "btf3:cce974e6-1f2b-5266-b7d7-f77c8a982910",
-    "reason": "Hamm was dismissed as improvidently granted before the original checkpoint; a later forecast of reversal would recognize an already-known disposition.",
+    "reason": "Official DIG order disposed of Hamm.",
     "known_decisive_no_later_than_utc": "2026-05-21T15:14:21+00:00",
     "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-872_ec8f.pdf",
     "payload_sha256": "f04a28694e1f07f2e4f357f3ed8727ce30eed111d4788abe27beea2f41e58964",
     "capture_timestamp": "20260521151421",
-    "status": "pre_checkpoint_archived_decisive_record",
-    "first_public_disclosure_exact_time": "unknown; capture is a conservative latest-known bound"
+    "status": "excluded_from_forecast_use",
+    "first_public_disclosure_exact_time": "unknown; capture is a conservative latest-known bound",
+    "documented_decisive_day": "2026-05-21",
+    "exclude_at_or_after_utc": "2026-05-21T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "historical_payload_admitted": true,
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true
   },
   {
     "event_key": "btf3:98ece8d0-8ce0-5abf-b6c8-3998a2032060",
-    "reason": "The Sabarimala reservation occurred before the original May 16 checkpoint; reservation, rather than the final verdict, is the target.",
+    "reason": "Sabarimala reservation, not the eventual judgment, is the target.",
     "known_decisive_no_later_than_utc": "2026-05-15T10:29:27+00:00",
     "source_url": "https://www.newindianexpress.com/india/2026/May/14/supreme-court-reserves-judgement-on-review-pleas-on-sabarimala-reference-case",
     "payload_sha256": "0cec0739018991d1fc09e5b994304f06c921dc4f7ef71e315271e552f26cdc9d",
     "capture_timestamp": "20260515102927",
-    "status": "pre_checkpoint_archived_decisive_record",
-    "first_public_disclosure_exact_time": "unknown; capture is a conservative latest-known bound"
+    "status": "excluded_from_forecast_use",
+    "first_public_disclosure_exact_time": "unknown; capture is a conservative latest-known bound",
+    "documented_decisive_day": "2026-05-14",
+    "exclude_at_or_after_utc": "2026-05-14T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "historical_payload_admitted": true,
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true
   },
   {
     "event_key": "btf3:d22bd1f1-7ea7-54ff-90fc-be0f01aee972",
-    "reason": "The published judicial text dates the Pitchford decision to May 28, before the May 29 forecast reference; no pre-checkpoint capture was returned. Quarantine for further timing review.",
-    "source_url": "https://www.law.cornell.edu/supremecourt/text/24-7351",
-    "status": "provisional_timing_conflict_from_live_dated_judicial_text_not_forecast_evidence",
-    "quarantine_checkpoint_ids": [
-      "btf3:d22bd1f1-7ea7-54ff-90fc-be0f01aee972:tminus0"
-    ],
-    "historical_payload_admitted": false
+    "reason": "The Pitchford decision was issued May 28; a pre-checkpoint official PDF capture is now recovered.",
+    "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-7351_jiel.pdf",
+    "status": "excluded_from_forecast_use",
+    "historical_payload_admitted": true,
+    "documented_decisive_day": "2026-05-28",
+    "exclude_at_or_after_utc": "2026-05-28T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true,
+    "payload_sha256": "e96f8fbddf7d85ab5a58c81faeffb558b91da0390515c5a5fadf73fd5d68f1cf",
+    "capture_timestamp": "20260529020939",
+    "known_decisive_no_later_than_utc": "2026-05-29T02:09:39+00:00"
+  },
+  {
+    "event_key": "btf3:df373a42-47d0-565a-9fb2-be71b56c185d",
+    "reason": "The consolidated Rutherford/Carter majority was issued May 28.",
+    "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-820_97be.pdf",
+    "documented_decisive_day": "2026-05-28",
+    "exclude_at_or_after_utc": "2026-05-28T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "status": "excluded_from_forecast_use",
+    "historical_payload_admitted": false,
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true
+  },
+  {
+    "event_key": "btf3:e7bc952c-31bb-5b53-ba45-9279b608efb1",
+    "reason": "The Heathrow guilty verdict was reported May 14; even the existing May 15 reconstruction is too late.",
+    "source_url": "https://juststopoil.org/2026/05/14/two-just-stop-oil-supporters-found-guilty-for-heathrow-paint-spraying-following-retrial/",
+    "documented_decisive_day": "2026-05-14",
+    "exclude_at_or_after_utc": "2026-05-14T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "status": "excluded_from_forecast_use",
+    "historical_payload_admitted": true,
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true,
+    "payload_sha256": "9d06bf54f6ba11b48e0421787ef9a7fa53748dd1dfc344118c680ba17684665e",
+    "capture_timestamp": "20260518112905",
+    "known_decisive_no_later_than_utc": "2026-05-18T11:29:05+00:00"
+  },
+  {
+    "event_key": "btf3:b941b355-2bed-56ba-9d44-cabb3e4eec54",
+    "reason": "Dated reports place the Hasakah voting on May 24; exclude the later original checkpoint.",
+    "source_url": "https://sana.sy/en/syria/2318932/",
+    "documented_decisive_day": "2026-05-24",
+    "exclude_at_or_after_utc": "2026-05-24T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "status": "excluded_from_forecast_use",
+    "historical_payload_admitted": false,
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true
+  },
+  {
+    "event_key": "btf3:d8d1e6cc-35f1-5c58-9056-7eaad25ddc20",
+    "reason": "Reports of Junts abstaining on the copayment decree May 28 create a pre-checkpoint timing conflict.",
+    "source_url": "https://diariofarma.com/2026/05/28/una-amplia-abstencion-de-pp-erc-y-junts-facilita-la-convalidacion-del-congreso-a-la-reforma-del-copago",
+    "documented_decisive_day": "2026-05-28",
+    "exclude_at_or_after_utc": "2026-05-28T00:00:00+00:00",
+    "boundary_policy": "Conservative whole-day exclusion; not an assertion of exact publication time.",
+    "status": "excluded_from_forecast_use",
+    "historical_payload_admitted": false,
+    "historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint": true
   }
 ]

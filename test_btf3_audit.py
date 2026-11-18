@@ -36,11 +36,11 @@ class BTF3AuditTests(unittest.TestCase):
     self.assertLess(t,cutoff);self.assertNotIn((p['event_key'],r['payload_sha256']),excluded)
  def test_known_settled_original_checkpoints_quarantined(self):
   ps=list(map(json.loads,(OUT/'checkpoint_packets_REVIEW_ONLY.jsonl').read_text().splitlines()))
-  for prefix in ['f7aa0547','cce974e6','98ece8d0']:
+  for prefix in ['f7aa0547','cce974e6','98ece8d0','d22bd1f1','df373a42','e7bc952c','b941b355','d8d1e6cc']:
    p=next(p for p in ps if p['event_key'].startswith('btf3:'+prefix) and p['days_before_provider_checkpoint']==0)
    self.assertIn('already_decided_by_checkpoint_quarantined',p['blocking_reasons'])
   p=next(p for p in ps if p['event_key'].startswith('btf3:d22bd1f1') and p['days_before_provider_checkpoint']==0)
-  self.assertIn('provisional_pre_checkpoint_decision_conflict',p['blocking_reasons'])
+  self.assertIn('already_decided_by_checkpoint_quarantined',p['blocking_reasons'])
  def test_review_support_and_empty_approved_export(self):
   self.assertFalse((OUT/'approved_training_export.jsonl').read_text().strip())
   self.assertTrue(all(not r['errors'] for r in json.loads((OUT/'fact_review_audit.json').read_text())))
@@ -48,3 +48,28 @@ class BTF3AuditTests(unittest.TestCase):
   rs=json.loads((OUT/'outcome_corroboration_DO_NOT_PROMPT.json').read_text())
   self.assertEqual(len(rs),3)
   self.assertTrue(all(r['forecast_input_forbidden'] and r['agrees_with_provider'] and not r['final_adjudication_complete'] for r in rs))
+
+ def test_clean_export_excludes_known_timing_and_target_failures(self):
+  packets=list(map(json.loads,(OUT/'nonquarantined_research_checkpoints.jsonl').read_text().splitlines()))
+  self.assertEqual(len(packets),285)
+  for p in packets:
+   self.assertFalse(set(p['blocking_reasons']) & {'already_decided_by_checkpoint_quarantined','provisional_pre_checkpoint_decision_conflict','ambiguous_target_excluded'})
+   self.assertFalse(p['training_ready']);self.assertFalse(p['model_test_allowed'])
+ def test_recovered_price_is_dated_proxy_not_exact_consensus(self):
+  proxies=json.loads((OUT/'verified_crowd_proxies.json').read_text());self.assertEqual(len(proxies),1)
+  r=proxies[0];self.assertEqual(r['probability'],.53);self.assertEqual(r['capture_timestamp'],'20260503122302')
+  self.assertFalse(r['exact_target_match']);self.assertFalse(r['expert_consensus'])
+  ps=list(map(json.loads,(OUT/'checkpoint_packets_REVIEW_ONLY.jsonl').read_text().splitlines()))
+  bank=[p for p in ps if p['event_key']==r['event_key']]
+  self.assertEqual(sum(bool(p['dated_crowd_proxies_not_exact_consensus']) for p in bank),2)
+  self.assertFalse(next(p for p in bank if p['days_before_provider_checkpoint']==14)['dated_crowd_proxies_not_exact_consensus'])
+ def test_ten_source_checked_labels_bound_to_exact_criteria(self):
+  import hashlib
+  es={p['event_key']:p for p in map(json.loads,(OUT/'selected_event_packets_REVIEW_ONLY.jsonl').read_text().splitlines())}
+  reviews=json.loads((OUT/'court_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'other_label_adjudications_DO_NOT_PROMPT.json').read_text())
+  self.assertEqual(len(reviews),10)
+  for r in reviews:
+   self.assertTrue(r['forecast_input_forbidden']);self.assertTrue(r['agrees_with_provider'])
+   self.assertEqual(r['criteria_sha256'],hashlib.sha256(es[r['event_key']]['resolution_criteria'].encode()).hexdigest())
+ def test_browser_challenge_is_not_admitted_as_evidence(self):
+  self.assertTrue(readability_issues('Radware Page Verifying your browser before proceeding... '+'x'*400))

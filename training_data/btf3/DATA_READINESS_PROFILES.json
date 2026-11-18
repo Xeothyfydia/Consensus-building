@@ -1,0 +1,23 @@
+{
+  "qualitative_consensus_builder_training": {
+    "description": "Train the first AI to summarize dated human arguments and synthesize its own explicitly labeled probability.",
+    "requires_explicit_published_human_probability": false,
+    "requires_reviewed_pre_cutoff_facts_and_arguments": true,
+    "requires_exact_target_and_timing_review": true,
+    "requires_source_verified_labels_and_reviewed_teacher_targets": true,
+    "status": "NOT_READY_INCOMPLETE_EVIDENCE_LABELS_AND_TARGETS",
+    "synthesized_probabilities_are_observed_human_consensus": false
+  },
+  "numerical_human_consensus_baseline_evaluation": {
+    "description": "Test AI revisions or development-fitted blends against an actual numerical human/crowd baseline.",
+    "requires_explicit_dated_comparable_probability": true,
+    "exact_target_verified_human_consensus_events": 0,
+    "near_target_market_proxy_events": 1,
+    "status": "NOT_READY_NO_EXACT_TARGET_HUMAN_PROBABILITY_BASELINE",
+    "near_target_proxies_and_ai_synthesis_must_be_separate_strata": true
+  },
+  "approved_training_records": 0,
+  "qwen_spend_usd": 0,
+  "qwen_budget_cap_usd": 5,
+  "no_model_experiment_run_under_a_changed_protocol": true
+}

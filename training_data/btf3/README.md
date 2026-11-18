@@ -8,9 +8,9 @@ Source: [FutureSearch BTF-3](https://huggingface.co/datasets/futuresearch-ai/BTF
 
 `EVENT_INDEX.md` lists every selected question. `weighted_opinion_packets_REVIEW_ONLY.jsonl` is the current research packet export. All records remain blocked from approved training and model experiments pending the gates below.
 
-The source URL index supplies discovery metadata, not article text or expert endorsements. There are 967 unverified leads. Archive acquisition retrieved 289 captures across all 100 events. Retrieval does not establish relevance, expertise, or a usable opinion. This does not mean that every event has a relevant, substantive reviewed source.
+The source URL index supplies discovery metadata, not article text or expert endorsements. There are 967 unverified leads. Archive acquisition retrieved 299 captures across all 100 events. Retrieval does not establish relevance, expertise, or a usable opinion. This does not mean that every event has a relevant, substantive reviewed source.
 
-32 reviewed opinion records cover 18 events with expert arguments and eight with public/stakeholder arguments. Some categories overlap. The public category includes corporate and union/government stakeholders and pseudonymous/anonymous reader comments; it is not representative public polling. Summaries preserve reasons, opposing arguments and limits. Curatorial review and weighting were AI-assisted, not independently human-certified. Most events still require substantive opinion review and broader perspectives.
+37 reviewed opinion records cover 19 events with expert arguments and ten with public/stakeholder arguments. Some categories overlap. The public category includes corporate and union/government stakeholders and pseudonymous/anonymous reader comments; it is not representative public polling. Summaries preserve reasons, opposing arguments and limits. Curatorial review and weighting were AI-assisted, not independently human-certified. Most events still require substantive opinion review and broader perspectives.
 
 ## Leakage and target safeguards
 
@@ -53,7 +53,7 @@ Archive services can change or fail; new retrievals are not guaranteed byte-iden
 
 ## Latest readiness audit
 
-See [TRAINING_READINESS_REVIEW.md](TRAINING_READINESS_REVIEW.md) for ranked gaps and the decision **not to train yet**. Three original checkpoint questions were already decided according to pre-cutoff archived evidence; a fourth has a provisional timing conflict. `checkpoint_packets_REVIEW_ONLY.jsonl` contains 300 candidate reconstructions at the original reference and seven/14 days earlier. Later provider overviews are withheld from every checkpoint pending claim review. Earlier question/premise availability is not yet certified. Nine source versions are excluded for inadequate text, conflicting dates or a wrong-year proceeding.
+See [TRAINING_READINESS_REVIEW.md](TRAINING_READINESS_REVIEW.md) for ranked gaps and the decision **not to train yet**. Eight original reference checkpoints are now excluded for timing, with five supported by archived decisive records and additional conservative exclusions from dated records; a ninth is excluded for an ambiguous case number. `checkpoint_packets_REVIEW_ONLY.jsonl` contains 300 candidate reconstructions at the original reference and seven/14 days earlier. Later provider overviews are withheld from every checkpoint pending claim review. Earlier question/premise availability is not yet certified. Nine source versions are excluded for inadequate text, conflicting dates or a wrong-year proceeding.
 
 After acquiring additional evidence, run:
 
@@ -69,3 +69,24 @@ work/btf3-venv/bin/python audit_btf3_readiness.py
 ```
 
 `check_btf3_outcomes_separately.py` reads labels and writes only a separate DO_NOT_PROMPT corroboration file. Never use that output in source discovery, model prompts or teacher explanations. Audit and exclusion registries are not forecasting evidence.
+
+## Current repair status
+
+[ISSUE_RESOLUTION_PROGRESS.md](ISSUE_RESOLUTION_PROGRESS.md) supersedes the earlier review's coverage counts and provisional Pitchford flag. Ten labels have source-based adjudications. The active nonquarantined research export has 285 checkpoints; it remains unapproved for training. The recovered Bank of Israel 53% price is a May 3 near-target market proxy, never expert consensus. `DATA_READINESS_PROFILES.json` distinguishes qualitative consensus synthesis from numerical human-baseline evaluation.
+
+To reproduce the additional review outputs (local caches/archives required):
+
+```sh
+python collect_btf3_primary_outcomes.py
+python adjudicate_btf3_court_labels.py
+python adjudicate_btf3_other_labels.py
+work/btf3-venv/bin/python extract_btf3_reading_aids.py
+python recover_btf3_crowd_proxy.py
+python curate_btf3_verified_context.py
+python resolve_btf3_timing_exclusions.py
+python assemble_btf3_opinions.py
+python build_btf3_checkpoint_audit.py
+work/btf3-venv/bin/python audit_btf3_readiness.py
+```
+
+The first three commands inspect post-event outcome documents; their outputs must never be used as forecast evidence.

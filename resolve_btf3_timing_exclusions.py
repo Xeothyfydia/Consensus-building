@@ -1,0 +1,19 @@
+"""Apply explicit conservative exclusions. Never silently rewrite question IDs or dates."""
+import datetime as dt,json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent;OUT=ROOT/'training_data/btf3'
+def main():
+ es=list(map(json.loads,(OUT/'selected_event_packets_REVIEW_ONLY.jsonl').read_text().splitlines()));q=json.loads((OUT/'reading_queue.json').read_text());old=json.loads((OUT/'temporal_quarantine.json').read_text());by={r['event_key']:r for r in old}
+ # Earliest start of the documented decisive calendar day is conservative:
+ # it may exclude a valid same-day forecast, but cannot admit a later one.
+ specs=[('f7aa0547','2026-05-17','Qualifying full-day strike interruption was publicly documented before the original checkpoint.','https://www.amny.com/news/lirr-strike-fallout-mta-defends-deal-service-resumes/'),('cce974e6','2026-05-21','Official DIG order disposed of Hamm.','https://www.supremecourt.gov/opinions/25pdf/24-872_ec8f.pdf'),('98ece8d0','2026-05-14','Sabarimala reservation, not the eventual judgment, is the target.','https://www.newindianexpress.com/india/2026/May/14/supreme-court-reserves-judgement-on-review-pleas-on-sabarimala-reference-case'),('d22bd1f1','2026-05-28','The Pitchford decision was issued May 28; a pre-checkpoint official PDF capture is now recovered.','https://www.supremecourt.gov/opinions/25pdf/24-7351_jiel.pdf'),('df373a42','2026-05-28','The consolidated Rutherford/Carter majority was issued May 28.','https://www.supremecourt.gov/opinions/25pdf/24-820_97be.pdf'),('e7bc952c','2026-05-14','The Heathrow guilty verdict was reported May 14; even the existing May 15 reconstruction is too late.','https://juststopoil.org/2026/05/14/two-just-stop-oil-supporters-found-guilty-for-heathrow-paint-spraying-following-retrial/'),('b941b355','2026-05-24','Dated reports place the Hasakah voting on May 24; exclude the later original checkpoint.','https://sana.sy/en/syria/2318932/'),('d8d1e6cc','2026-05-28','Reports of Junts abstaining on the copayment decree May 28 create a pre-checkpoint timing conflict.','https://diariofarma.com/2026/05/28/una-amplia-abstencion-de-pp-erc-y-junts-facilita-la-convalidacion-del-congreso-a-la-reforma-del-copago')]
+ for prefix,day,reason,url in specs:
+  e=next(e for e in es if e['question_id'].startswith(prefix));r=next((r for r in q if r['original_url']==url),None);prev=by.get(e['event_key'],{})
+  item=dict(prev,event_key=e['event_key'],reason=reason,source_url=url,documented_decisive_day=day,exclude_at_or_after_utc=day+'T00:00:00+00:00',boundary_policy='Conservative whole-day exclusion; not an assertion of exact publication time.',status='excluded_from_forecast_use',historical_payload_admitted=bool(r),historical_payload_missing_is_not_a_reason_to_admit_a_suspect_checkpoint=True)
+  if r:item.update(payload_sha256=r['payload_sha256'],capture_timestamp=r['capture_timestamp'],known_decisive_no_later_than_utc=dt.datetime.strptime(r['capture_timestamp'],'%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc).isoformat())
+  item.pop('quarantine_checkpoint_ids',None);by[e['event_key']]=item
+ (OUT/'temporal_quarantine.json').write_text(json.dumps(list(by.values()),indent=2)+'\n')
+ e=next(e for e in es if e['question_id'].startswith('c8fd01f6'))
+ target=[dict(event_key=e['event_key'],status='excluded_ambiguous_target',reason='Question names the City of Marktredwitz but fixes case 9 A 1.26. The official city judgment is 9 A 2.26; 9 A 1.26 concerns the farmer. Do not silently substitute a litigant or docket even though both lawsuits were dismissed.',sources=['https://www.bverwg.de/240626U9A1.26.0','https://www.bverwg.de/pm/2026/49'],all_checkpoints_excluded=True,forecast_input_forbidden=True)]
+ (OUT/'event_target_exclusions.json').write_text(json.dumps(target,indent=2)+'\n');print('Temporal event exclusions',len(by),'ambiguous target exclusions',len(target))
+if __name__=='__main__':main()
