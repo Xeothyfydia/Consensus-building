@@ -1,5 +1,5 @@
 {
-  "status": "LIFECYCLE_V3_ACTIVE_RESEARCH_ONLY",
+  "status": "LIFECYCLE_V3_FOCUSED_EVIDENCE_COMPLETION",
   "do_not_glob_repository_jsonl_files": true,
   "legacy_cohort": {
     "events": 24,
@@ -32,15 +32,22 @@
   "qwen_experiment_cap_usd": 5,
   "qwen_experiment_inference_spend_usd": 0,
   "active_dataset": {
-    "directory": "lifecycle_v3",
-    "active_questions": "lifecycle_v3/active_questions_REVIEW_ONLY.jsonl",
-    "input_candidate_file": "lifecycle_v3/checkpoint_packets_REVIEW_ONLY.jsonl",
-    "approved_export": "lifecycle_v3/approved_training_export.jsonl",
-    "status_file": "lifecycle_v3/STATUS.json",
-    "readiness_report": "lifecycle_v3/README.md",
-    "active_events": 139,
-    "checkpoint_candidates": 1243,
+    "directory": "lifecycle_v3/focus_batch",
+    "active_questions": "lifecycle_v3/focus_batch/questions_REVIEW_ONLY.jsonl",
+    "input_candidate_file": "lifecycle_v3/focus_batch/checkpoint_packets_REVIEW_ONLY.jsonl",
+    "evidence_ready_inputs": "lifecycle_v3/focus_batch/evidence_ready_checkpoint_inputs.jsonl",
+    "approved_export": "lifecycle_v3/focus_batch/approved_training_export.jsonl",
+    "status_file": "lifecycle_v3/focus_batch/STATUS.json",
+    "readiness_report": "lifecycle_v3/focus_batch/README.md",
+    "active_events": 2,
+    "checkpoint_candidates": 14,
     "approved_training_records": 0
   },
-  "previous_branches_are_frozen_audit_inputs_not_active_training_exports": true
+  "previous_branches_are_frozen_audit_inputs_not_active_training_exports": true,
+  "research_inventory": {
+    "directory": "lifecycle_v3",
+    "events": 139,
+    "shelved_events": 137,
+    "focus_manifest": "lifecycle_v3/FOCUS_BATCH_DO_NOT_PROMPT.json"
+  }
 }

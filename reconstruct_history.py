@@ -99,7 +99,8 @@ def request(url, timeout=18, max_bytes=MAX_BYTES):
                     'content_encoding':response.headers.get('Content-Encoding'),
                     'bytes':body,'over_size_limit':len(body)>max_bytes}
     except urllib.error.HTTPError as exc:
-        return {'http_status':exc.code,'error':'HTTPError'}
+        return {'http_status':exc.code,'error':'HTTPError',
+                'retry_after':exc.headers.get('Retry-After') if exc.headers else None}
     except Exception as exc:
         return {'http_status':None,'error':type(exc).__name__}
 

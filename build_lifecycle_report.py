@@ -29,7 +29,11 @@ def main():
  (OUT/'coverage_gaps_DO_NOT_PROMPT.json').write_text(json.dumps(gaps,indent=2)+'\n')
  status=json.loads((OUT/'STATUS.json').read_text());acq=json.loads((OUT/'archive_acquisition_DO_NOT_PROMPT.json').read_text());counts=collections.Counter(r.get('status','unknown') for r in acq)
  plan=json.loads((OUT/'archive_collection_plan_DO_NOT_PROMPT.json').read_text());queue=json.loads((OUT/'reading_queue_DO_NOT_PROMPT.json').read_text())
- report=f'''# Active lifecycle corpus — 19 November 2026
+ focus_path=OUT/'FOCUS_BATCH_DO_NOT_PROMPT.json';focus=json.loads(focus_path.read_text()) if focus_path.exists() else None
+ focus_note=f"The [focused batch](focus_batch/README.md) contains {len(focus['selected_event_keys'])} working events; {len(focus['deferred_events'])} other research events are shelved. The inventory below is retained for audit." if focus else 'The inventory below remains research-only.'
+ report=f'''# Lifecycle research inventory — 19 November 2026
+
+{focus_note}
 
 {status['active_events']} active events ({status['active_btf3_events']} BTF-3), drawn from 160 raw records. {status['removed_events']} events are excluded: eleven unsuitable/disputed questions, two unverified early settlements with still-future fallback windows, and eight original forecast dates without a defensible pre-resolution window. No remaining provider-reported resolution date is later than the audit date; a provider label alone is not independent verification. A future market closing date does not invalidate an independently completed underlying event.
 

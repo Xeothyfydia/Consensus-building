@@ -31,6 +31,8 @@ def html_reading(html):
  return full,full
 def main():
  CACHE.mkdir(parents=True,exist_ok=True);records=json.loads((OUT/'archive_acquisition_DO_NOT_PROMPT.json').read_text());queue={}
+ imports=OUT/'focused_archive_imports_DO_NOT_PROMPT.json'
+ if imports.exists():records+=json.loads(imports.read_text())
  for r in records:
   if not r.get('review_payload_file'):continue
   body=(ROOT/r['review_payload_file']).read_bytes();sha=hashlib.sha256(body).hexdigest()

@@ -4,7 +4,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent;DATA=ROOT/'training_data';OUT=DATA/'lifecycle_v3'
 def main():
  histories=[json.loads(s) for s in (OUT/'event_histories_DO_NOT_PROMPT.jsonl').read_text().splitlines()];questions={json.loads(s)['event_key']:json.loads(s) for s in (OUT/'active_questions_REVIEW_ONLY.jsonl').read_text().splitlines()};metadata=[]
- for f in ['btf3/primary_outcome_documents_DO_NOT_PROMPT.json','btf3/remaining_outcome_acquisition_DO_NOT_PROMPT.json','btf3/followup_outcome_acquisition_DO_NOT_PROMPT.json','btf3/round2_outcome_acquisition_DO_NOT_PROMPT.json','lifecycle_v3/outcome_followup_acquisition_DO_NOT_PROMPT.json']:
+ for f in ['btf3/primary_outcome_documents_DO_NOT_PROMPT.json','btf3/remaining_outcome_acquisition_DO_NOT_PROMPT.json','btf3/followup_outcome_acquisition_DO_NOT_PROMPT.json','btf3/round2_outcome_acquisition_DO_NOT_PROMPT.json','lifecycle_v3/outcome_followup_acquisition_DO_NOT_PROMPT.json','lifecycle_v3/focus_outcome_acquisition_DO_NOT_PROMPT.json']:
+  if not (DATA/f).exists():continue
   metadata+=json.loads((DATA/f).read_text())
  checks=[]
  for h in histories:

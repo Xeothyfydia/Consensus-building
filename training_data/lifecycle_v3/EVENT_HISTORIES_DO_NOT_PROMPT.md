@@ -512,8 +512,11 @@ Forecast-period start: 2026-05-29T06:58:15.167596+00:00. Anchor type: earliest_r
 - Available by 2026-04-09T20:10:41+00:00 (public): Simon argues that postmark-based receipt rules resemble other civic deadlines and that restricting them adds unnecessary barriers. Source: https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it
 - Available by 2026-04-09T20:10:41+00:00 (public): Coyne favors an election-day receipt deadline because he objects to results changing as late ballots arrive. Source: https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it
 - Available by 2026-04-30T15:52:21+00:00 (expert): Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law. Source: https://www.scotusblog.com/2026/03/court-appears-ready-to-overturn-state-law-allowing-for-late-arriving-mail-in-ballots/
+- Available by 2026-06-06T19:30:47+00:00 (fact): The archived CRS briefing describes the district court and Fifth Circuit disagreement, Mississippi’s election-day postmark and five-business-day receipt rule, and Supreme Court oral argument on March 23. The dispute concerns statutory preemption, with competing meanings of when an election is completed. Source: https://www.everycrsreport.com/reports/LSB11419.html
+- Available by 2026-06-06T19:30:47+00:00 (public): The challengers argue federal election-day statutes require receipt as well as casting by Election Day. Source: https://www.everycrsreport.com/reports/LSB11419.html
+- Available by 2026-06-06T19:30:47+00:00 (public): Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots. Source: https://www.everycrsreport.com/reports/LSB11419.html
 
-Reviewed capture coverage: earlier background=6, early=0, middle=0, late=0. This measures archived versions, not narrative sufficiency or the absence of intervening developments.
+Reviewed capture coverage: earlier background=6, early=1, middle=0, late=0. This measures archived versions, not narrative sufficiency or the absence of intervening developments.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
@@ -890,12 +893,13 @@ Forecast-period start: 2026-05-16T12:41:09.138366+00:00. Anchor type: earliest_r
 - Available by 2026-04-11T09:13:52+00:00 (fact): The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
 - Available by 2026-04-11T09:13:52+00:00 (public): The union argues the government offer remains inadequate. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
 - Available by 2026-04-15T18:01:12+00:00 (public): The government presents a combined pay, exam-fee and training package as a basis to end the jobs-and-pay dispute. Source: https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version
+- Available by 2026-04-15T18:01:12+00:00 (fact): The government’s archived March offer proposes staged pay-scale reform, reimbursement of exam fees, access to training places and a new industrial-relations committee. Source: https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version
 - Available by 2026-04-15T18:01:12+00:00 (public): The government argues its staged offer improves retention and rewards progression. Source: https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version
 - Available by 2026-05-11T08:05:19+00:00 (public): The union rejects the credibility of the pay offer while saying its door remains open for talks. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
 - Available by 2026-05-11T08:05:19+00:00 (fact): The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
 - Available by 2026-06-11T11:09:57+00:00 (fact): By the June 11 capture the BMA announced June 15–19 strikes and conditional further action in July. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
 
-Reviewed capture coverage: earlier background=6, early=0, middle=1, late=0. This measures archived versions, not narrative sufficiency or the absence of intervening developments.
+Reviewed capture coverage: earlier background=7, early=0, middle=1, late=0. This measures archived versions, not narrative sufficiency or the absence of intervening developments.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 

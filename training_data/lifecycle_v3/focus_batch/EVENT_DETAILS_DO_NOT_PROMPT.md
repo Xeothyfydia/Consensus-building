@@ -1,0 +1,130 @@
+# Focused event details and evidence reviews — DO NOT PROMPT
+
+These notes include outcomes and retrospective coverage checks. Use only the separately exported checkpoint inputs for model generation. Reviews are AI-assisted, not independent human certification.
+
+## Will the U.S. Supreme Court rule in Watson v. Republican National Committee that federal law prohibits states from counting mail-in ballots received after Election Day?
+
+Event ID: `btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12`. Forecasting period begins 2026-05-29T06:58:15.167596+00:00; forecast inputs stop at 2026-06-29T00:00:00+00:00.
+
+### Resolution criteria
+
+This question resolves based on the official opinion of the U.S. Supreme Court in *Watson v. Republican National Committee* (No. 24-1260), as published on the Supreme Court's opinions page at https://www.supremecourt.gov/opinions/opinions.aspx.
+
+The ruling must be issued on or after May 12, 2026 (12:00 UTC).
+
+- **Resolves YES** if the Court issues a majority opinion holding that federal election-day statutes (2 U.S.C. § 7 and/or 3 U.S.C. § 1) preempt state laws that allow the counting of mail-in ballots received after Election Day—i.e., that federal law prohibits states from counting such late-arriving ballots for federal elections.
+
+- **Resolves NO** if the Court issues a majority opinion holding that federal law does not prohibit states from counting mail-in ballots received after Election Day, or if the Court issues a ruling that does not reach the merits of whether federal law imposes such a prohibition (e.g., the case is dismissed for lack of standing, mootness, or other procedural grounds).
+
+- If no opinion is issued by July 1, 2026 (23:59 UTC), the question resolves as **No**.
+
+### Verified outcome — audit only
+
+The holding rejects an election-day receipt requirement; the question asks for the opposite holding.
+
+Source: https://www.supremecourt.gov/opinions/25pdf/609us2r65_g314.pdf
+
+### Evidence and attributed reasoning
+
+- **fact**, available by archived capture `20260430155221`: The Watson report describes Mississippi’s five-business-day receipt rule and the conflict between state discretion and the challengers’ reading of federal election-day statutes. [Source](https://web.archive.org/web/20260430155221/https://www.scotusblog.com/2026/03/court-appears-ready-to-overturn-state-law-allowing-for-late-arriving-mail-in-ballots/)
+  Limits: The apparent direction of questioning is not the final outcome.
+- **fact**, available by archived capture `20260409201041`: WTTW reports Illinois’s postmark-and-late-receipt policy and attributes competing local responses to the Mississippi litigation. [Source](https://web.archive.org/web/20260409201041/https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it)
+  Limits: Illinois impacts are context, not the Mississippi case’s resolution.; The article reports opinions and does not publish calibrated case odds.
+- **expert**, available by archived capture `20260409201041`: Kang argues a restrictive ruling would have limited aggregate reach but still exclude some otherwise-countable ballots. [Source](https://web.archive.org/web/20260409201041/https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it)
+  Reasons: Only some jurisdictions and late-arriving voters are affected.; A receipt deadline makes voters more dependent on postal processing.
+  Limits: Impact analysis rather than a prediction of the Court’s ruling.
+- **public**, available by archived capture `20260409201041`: Simon argues that postmark-based receipt rules resemble other civic deadlines and that restricting them adds unnecessary barriers. [Source](https://web.archive.org/web/20260409201041/https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it)
+  Reasons: She invokes tax-filing practice and impacts on older, rural, disabled and overseas voters.
+  Limits: Advocacy, not representative public consensus or a forecast of the vote.
+- **public**, available by archived capture `20260409201041`: Coyne favors an election-day receipt deadline because he objects to results changing as late ballots arrive. [Source](https://web.archive.org/web/20260409201041/https://news.wttw.com/2026/03/27/supreme-court-weighs-whether-limit-mail-ballot-counts-after-election-day-how-will-it)
+  Reasons: He invokes concerns expressed by voters he encounters about mail-ballot security.
+  Limits: A partisan policy preference, not proof of fraud or an outcome forecast.; The report itself notes evidence contradicting broad mail-fraud claims.
+- **expert**, available by archived capture `20260430155221`: Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law. [Source](https://web.archive.org/web/20260430155221/https://www.scotusblog.com/2026/03/court-appears-ready-to-overturn-state-law-allowing-for-late-arriving-mail-in-ballots/)
+  Reasons: Several justices stressed historical election-day receipt and concerns about revocable ballots.; Jackson and Kagan countered with state discretion, congressional intent and statutory references to a period of voting.
+  Limits: Oral-argument impressions are uncertain and no numerical forecast is published.; A decision expected in late June or early July need not meet a specific deadline.
+- **fact**, available by archived capture `20260606193047`: The archived CRS briefing describes the district court and Fifth Circuit disagreement, Mississippi’s election-day postmark and five-business-day receipt rule, and Supreme Court oral argument on March 23. The dispute concerns statutory preemption, with competing meanings of when an election is completed. [Source](https://web.archive.org/web/20260606193047/https://www.everycrsreport.com/reports/LSB11419.html)
+  Limits: April analysis is available to these packets only after the June 6 archived capture. It supplies no judicial vote count or numerical prediction; the same report also covers unrelated cases, which are not included in this note.
+- **public**, available by archived capture `20260606193047`: The challengers argue federal election-day statutes require receipt as well as casting by Election Day. [Source](https://web.archive.org/web/20260606193047/https://www.everycrsreport.com/reports/LSB11419.html)
+  Reasons: They invoke dictionary definitions, historical receipt practices and Foster v. Love to argue that the election must be completed on the statutory day.
+  Limits: Litigants’ statutory arguments, not judicial findings or an observed probability. Attributed through one CRS report, available only after its June 6 capture.
+- **public**, available by archived capture `20260606193047`: Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots. [Source](https://web.archive.org/web/20260606193047/https://www.everycrsreport.com/reports/LSB11419.html)
+  Reasons: It distinguishes the timing of voters’ choices from administrative receipt.; It argues the statutes addressed states holding elections on different days rather than postal arrival deadlines.
+  Limits: The State’s interpretation remains contested. Both sides are reported in the same CRS document and share one documentary weight cap.
+
+### Checkpoint review
+
+| Cutoff (UTC) | Facts | Expert views | Public/stakeholder views | Evidence approved |
+|---|---:|---:|---:|---|
+| 2026-05-29T06:58:16.167596+00:00 | 2 | 2 | 2 | False |
+| 2026-06-05T06:58:15.167596+00:00 | 2 | 2 | 2 | True |
+| 2026-06-12T06:58:15.167596+00:00 | 3 | 2 | 4 | True |
+| 2026-06-19T06:58:15.167596+00:00 | 3 | 2 | 4 | True |
+| 2026-06-26T06:58:15.167596+00:00 | 3 | 2 | 4 | True |
+| 2026-06-28T00:00:00+00:00 | 3 | 2 | 4 | True |
+
+The recovered forecasting period follows oral argument. The official docket contains no recorded formal entries between March 23 and June 29. This audit supports retaining dated arguments during that interval; it does not prove an absence of all news or private deliberation. That retrospective finding is excluded from the model input. June 5 excludes the June 6 CRS capture; later selected checkpoints include it. The first-day benchmark checkpoint is withheld for timezone uncertainty. Expert commentary includes a directional oral-argument impression and contrary judicial/statutory arguments, without invented numerical odds.
+
+## Will the UK government and the BMA reach a formal agreement to end the resident doctor pay dispute between May 12 and July 1, 2026?
+
+Event ID: `btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e`. Forecasting period begins 2026-05-16T12:41:09.138366+00:00; forecast inputs stop at 2026-06-29T00:00:00+00:00.
+
+### Resolution criteria
+
+This question resolves **Yes** if a formal agreement between the British Medical Association (BMA) and the UK government (Department of Health and Social Care) to end the current resident doctor pay dispute in England is reached on or after May 12, 2026, and on or before July 1, 2026 (by 23:59 UTC on July 1, 2026).
+
+A "formal agreement" requires BOTH of the following:
+1. The BMA leadership/resident doctors' committee and the government must announce a deal (e.g., a joint statement, signed memorandum of understanding, or equivalent); AND
+2. The deal must be put to BMA resident doctor membership for a ballot, and the membership must vote to accept it.
+
+If condition (1) is met but a membership ballot has not concluded by 23:59 UTC on July 1, 2026, or the membership votes to reject the deal, the question resolves **No**.
+
+If no such agreement is announced by the deadline, the question resolves **No**.
+
+**Resolution sources:**
+- GOV.UK newsroom: https://www.gov.uk/government/news
+- BMA press releases: https://www.bma.org.uk/bma-media-centre
+- Credible news reporting from outlets such as BBC News, The Guardian, Reuters, or The BMJ may be used as supplementary sources.
+
+### Verified outcome — audit only
+
+Official DHSC June 29 release says resident doctors voted to accept the deal and end strikes; BBC corroborates accepted membership ballot.
+
+Source: https://www.gov.uk/government/news/resident-doctors-agree-deal-with-government-to-end-strikes
+
+### Evidence and attributed reasoning
+
+- **fact**, available by archived capture `20260411091352`: The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot. [Source](https://web.archive.org/web/20260411091352/https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england)
+  Limits: Ballot support measures union members’ willingness to strike, not a probability of a government pay agreement.
+- **public**, available by archived capture `20260411091352`: The union argues the government offer remains inadequate. [Source](https://web.archive.org/web/20260411091352/https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england)
+  Reasons: The proposed pay changes are spread over three years.; The union regards the 3.5% DDRB recommendation as insufficient.
+  Limits: Interested negotiating party; ballot support and demands are not a neutral forecast of settlement.
+- **public**, available by archived capture `20260415180112`: The government presents a combined pay, exam-fee and training package as a basis to end the jobs-and-pay dispute. [Source](https://web.archive.org/web/20260415180112/https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version)
+  Reasons: Pay progression is spread over three years.; Training capacity and working conditions form additional negotiating dimensions beyond the headline pay award.
+  Limits: An offer is not an accepted agreement.; Government claims about retention and productivity are interested policy claims.
+- **fact**, available by archived capture `20260415180112`: The government’s archived March offer proposes staged pay-scale reform, reimbursement of exam fees, access to training places and a new industrial-relations committee. [Source](https://web.archive.org/web/20260415180112/https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version)
+  Limits: This is the earlier offer, captured April 15. It is not evidence that the BMA accepted it and must not be substituted for the distinct June offer or later membership ballot.
+- **public**, available by archived capture `20260415180112`: The government argues its staged offer improves retention and rewards progression. [Source](https://web.archive.org/web/20260415180112/https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version)
+  Reasons: Additional pay steps link progression to competencies and productivity.; The package also addresses exam fees and training bottlenecks.
+  Limits: Government negotiating rationale, not independent assessment that doctors will accept.
+- **public**, available by archived capture `20260511080519`: The union rejects the credibility of the pay offer while saying its door remains open for talks. [Source](https://web.archive.org/web/20260511080519/https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england)
+  Reasons: It objects to spreading proposed increases over three years alongside a 3.5 percent annual recommendation.; A renewed industrial-action ballot provides a mandate to continue the dispute.
+  Limits: Interested negotiating position, not independent expert forecasting.; Ballot support is not the probability of reaching a settlement.
+- **fact**, available by archived capture `20260511080519`: The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible. [Source](https://web.archive.org/web/20260511080519/https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england)
+  Limits: This is the union’s own account, not independent confirmation of negotiating progress.
+- **fact**, available by archived capture `20260611110957`: By the June 11 capture the BMA announced June 15–19 strikes and conditional further action in July. [Source](https://web.archive.org/web/20260611110957/https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england)
+  Limits: The conditional July threat is not proof of future action or of a final agreement.
+
+### Checkpoint review
+
+| Cutoff (UTC) | Facts | Expert views | Public/stakeholder views | Evidence approved |
+|---|---:|---:|---:|---|
+| 2026-05-16T12:41:10.138366+00:00 | 3 | 0 | 4 | False |
+| 2026-05-23T12:41:09.138366+00:00 | 3 | 0 | 4 | False |
+| 2026-05-30T12:41:09.138366+00:00 | 3 | 0 | 4 | False |
+| 2026-06-06T12:41:09.138366+00:00 | 3 | 0 | 4 | False |
+| 2026-06-13T12:41:09.138366+00:00 | 4 | 0 | 4 | False |
+| 2026-06-20T12:41:09.138366+00:00 | 4 | 0 | 4 | False |
+| 2026-06-27T12:41:09.138366+00:00 | 4 | 0 | 4 | False |
+| 2026-06-28T00:00:00+00:00 | 4 | 0 | 4 | False |
+
+**Coverage incomplete:** June 11 strike threats cannot serve as current information after the June 12–13 revised offer and cancellation. Those developments and the membership ballot need verified pre-checkpoint captures. Independent analyst reasoning is also missing. The June 29 acceptance records verify the label only. New archive attempts returned 503/429 errors, so collection stopped; a UK government archive probe redirected to a November capture, which was rejected for forecasting use.

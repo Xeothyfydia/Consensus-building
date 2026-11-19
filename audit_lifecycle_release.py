@@ -17,7 +17,7 @@ def frozen_input(p):return {k:p[k] for k in ['event_key','question','resolution_
 def initial_input(p):return {k:p[k] for k in ['question','resolution_criteria','information_cutoff_utc','reviewed_factual_notes']}
 def consensus_agent_input(p):return {k:p[k] for k in ['question','resolution_criteria','information_cutoff_utc','reviewed_factual_notes','expert_opinions','public_or_stakeholder_opinions']}
 def event_fingerprint(h,question):
- return digest(dict(question=question['question'],criteria=question['resolution_criteria'],start=h['history_start_proposal_utc'],forecast_anchor=h.get('forecast_start_anchor_sha256'),boundary=h['forecast_exclusion_at_or_after_utc'],sources=sorted({r['payload_sha256'] for r in h['reviewed_evidence_timeline']}),terminal_audit=h['terminal_resolution_audit'],onset_proof=h.get('onset_proof_sha256')))
+ return digest(dict(question=question['question'],criteria=question['resolution_criteria'],start=h['history_start_proposal_utc'],forecast_anchor=h.get('forecast_start_anchor_sha256'),boundary=h['forecast_exclusion_at_or_after_utc'],sources=sorted({r['payload_sha256'] for r in h['reviewed_evidence_timeline']}),terminal_audit=h['terminal_resolution_audit'],onset_proof=h.get('onset_proof_sha256'),coverage_audits=h.get('coverage_audit_documents',[])))
 def verify_review(review,fingerprint,known_ids):
  if not isinstance(review,dict) or review.get('event_fingerprint')!=fingerprint:return False
  if not review.get('reviewer') or len(review.get('rationale','').strip())<30:return False
@@ -76,13 +76,19 @@ def main():
  consensus={r['checkpoint_id']:r for r in load('consensus_verification_DO_NOT_PROMPT.json',[])}
  constructed={r['checkpoint_id']:r for r in load('constructed_baseline_reviews_DO_NOT_PROMPT.json',[])}
  teachers={r['checkpoint_id']:r for r in load('lifecycle_teacher_reviews_DO_NOT_PROMPT.json',[])}
+ focus=load('FOCUS_BATCH_DO_NOT_PROMPT.json',None);focus_keys=set(focus['selected_event_keys']) if focus else None
  from lifecycle_source_integrity import inspect_source,verify_consensus
  event_reports=[];checkpoint_reports=[];approved=[];eligible=[];full_duration=0;source_checks={}
  for key,h in histories.items():
   question=questions[key];fingerprint=event_fingerprint(h,question);review=reviews.get(key,{});ids={r['source_id'] for r in h['reviewed_evidence_timeline'] if r.get('source_id')};event_errors=[]
+  if focus_keys is not None and key not in focus_keys:event_errors.append('event_shelved_outside_focus_batch')
   if h['terminal_resolution_audit'].get('payload_sha256'):ids.add('outcome:'+h['terminal_resolution_audit']['payload_sha256'])
   if h.get('onset_proof_sha256'):ids.add('onset:'+h['onset_proof_sha256'])
   if h.get('forecast_start_anchor_sha256'):ids.add('forecast-anchor:'+h['forecast_start_anchor_sha256'])
+  from focused_coverage_audit import verify_coverage_audit
+  for doc in h.get('coverage_audit_documents',[]):
+   ids.add('coverage-audit:'+doc['payload_sha256'])
+   event_errors+=verify_coverage_audit(doc)
   for source in h['reviewed_evidence_timeline']:
    check=inspect_source(source);source_checks[(key,source['source_id'],source['payload_sha256'])]=dict(event_key=key,**check)
   if question['resolution_criteria'].strip().lower() in ['', 'n/a', 'none', 'unknown'] or len(question['resolution_criteria'].strip())<20:event_errors.append('resolution_criteria_missing_or_not_usable')
@@ -158,6 +164,13 @@ def main():
   (OUT/name).write_text(''.join(json.dumps(q,ensure_ascii=False)+'\n' for q in events))
  status=load('STATUS.json',{});status.update(training_ready=summary['release_ready'],approved_training_records=len(approved),training_ready_events=event_count,research_ready_checkpoints=len(eligible),events_with_certified_full_duration_coverage=full_duration)
  (OUT/'STATUS.json').write_text(json.dumps(status,indent=2)+'\n')
+ for h in histories.values():
+  h['full_event_duration_covered']=event_audits[h['event_key']]['full_duration_review_approved']
+  h['coverage_certification_scope']='Substantive AI-assisted review of the recovered forecasting period and earlier background; not a claim of exhaustive sources.'
+ (OUT/'event_histories_DO_NOT_PROMPT.jsonl').write_text(''.join(json.dumps(h,ensure_ascii=False)+'\n' for h in histories.values()))
  registry_path=ROOT/'training_data/ACTIVE_CORPUS.json';registry=json.loads(registry_path.read_text());registry['active_dataset']['approved_training_records']=len(approved);registry_path.write_text(json.dumps(registry,indent=2)+'\n')
+ if focus:
+  from build_focus_batch import main as build_focus
+  build_focus()
  print(json.dumps(summary,indent=2));return summary
 if __name__=='__main__':main()

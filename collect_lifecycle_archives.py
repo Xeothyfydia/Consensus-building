@@ -2,15 +2,33 @@
 Only URLs from outcome records may serve as leads; values/reasons never enter prompts.
 All retrieved versions remain in the audit queue until body-level review.
 """
-import argparse,concurrent.futures,datetime as dt,json,re,shutil,urllib.parse
+import argparse,datetime as dt,email.utils,json,re,shutil,urllib.parse
 from pathlib import Path
 import reconstruct_history as h
 from build_lifecycle_dataset import time
 ROOT=Path(__file__).resolve().parent;DATA=ROOT/'training_data';OUT=DATA/'lifecycle_v3'
 def read(p,default=[]):return json.loads((DATA/p).read_text()) if (DATA/p).exists() else default
 def rows(p):return [json.loads(s) for s in (DATA/p).read_text().splitlines()]
+def focused_plan(plan,focus,include_shelved=False):
+ if include_shelved or not focus:return plan
+ allowed=set(focus['selected_event_keys']);return [r for r in plan if r['event_id'] in allowed]
+def transient_failure(r):
+ return any(a.get('http_status') in [429,500,502,503,504,None] for a in r.get('attempts',[])) and not r.get('review_payload_file')
+def rate_limit_cooldown(records):
+ limits=[]
+ for r in records:
+  for a in r.get('attempts',[]):
+   if a.get('http_status')!=429:continue
+   checked=time(r['checked_at']);until=checked+dt.timedelta(hours=1);header=a.get('retry_after')
+   if header:
+    try:
+     proposed=checked+dt.timedelta(seconds=int(header)) if str(header).isdigit() else email.utils.parsedate_to_datetime(header).astimezone(dt.timezone.utc)
+     until=max(until,proposed)
+    except (ValueError,TypeError,OverflowError):pass
+   limits.append(until)
+ return max(limits) if limits else None
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=180);ap.add_argument('--event-prefix',help='Restrict new requests to this event ID prefix');ap.add_argument('--max-urls-per-event',type=int,default=3);args=ap.parse_args();controls=read('lifecycle_v3/event_window_controls_DO_NOT_PROMPT.json');core={r['event_key'] for r in rows('lifecycle_v3/verified_label_core_REVIEW_ONLY.jsonl')};facts=rows('btf3/reviewed_factual_notes.jsonl');opinions=rows('btf3/reviewed_opinions.jsonl');leads=[]
+ ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=180);ap.add_argument('--event-prefix',help='Restrict new requests to this event ID prefix');ap.add_argument('--include-shelved',action='store_true',help='Explicitly expand collection beyond the focused batch');ap.add_argument('--retry-transient',action='store_true',help='Retry transient failures after the archive cooldown; preserve original attempts');ap.add_argument('--max-urls-per-event',type=int,default=3);args=ap.parse_args();controls=read('lifecycle_v3/event_window_controls_DO_NOT_PROMPT.json');core={r['event_key'] for r in rows('lifecycle_v3/verified_label_core_REVIEW_ONLY.jsonl')};facts=rows('btf3/reviewed_factual_notes.jsonl');opinions=rows('btf3/reviewed_opinions.jsonl');leads=[]
  for filename in ['remaining_outcome_acquisition_DO_NOT_PROMPT.json','followup_outcome_acquisition_DO_NOT_PROMPT.json','round2_outcome_acquisition_DO_NOT_PROMPT.json']:
   leads += [{k:r[k] for k in ['event_key','url']} for r in read('btf3/'+filename) if r.get('url')]
  for filename in ['court_label_adjudications_DO_NOT_PROMPT.json','other_label_adjudications_DO_NOT_PROMPT.json','extended_label_adjudications_DO_NOT_PROMPT.json','round2_label_adjudications_DO_NOT_PROMPT.json']:
@@ -71,13 +89,18 @@ def main():
    if time(cutoff)>=time(c['forecast_exclusion_at_or_after_utc']):continue
    plan.append(dict(event_id=lead['event_id'],original_url=lead['original_url'],forecast_cutoff_utc=cutoff,phase='targeted_gap',discovery_origin=lead['discovery_origin']))
  # Existing reviewed sources from every branch receive temporal-version checks. New independent sources still require discovery and review.
- plan=list({(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']):r for r in plan}.values());h.write(OUT/'archive_collection_plan_DO_NOT_PROMPT.json',plan)
- path=OUT/'archive_acquisition_DO_NOT_PROMPT.json';old=json.loads(path.read_text()) if path.exists() else [];done={(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) for r in old};todo=[r for r in plan if (r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) not in done and (not args.event_prefix or r['event_id'].startswith(args.event_prefix))][:args.limit]
+ plan=list({(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']):r for r in plan}.values());plan=focused_plan(plan,read('lifecycle_v3/FOCUS_BATCH_DO_NOT_PROMPT.json',None),args.include_shelved);h.write(OUT/'archive_collection_plan_DO_NOT_PROMPT.json',plan)
+ path=OUT/'archive_acquisition_DO_NOT_PROMPT.json';old=json.loads(path.read_text()) if path.exists() else [];done={(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) for r in old if not args.retry_transient or not transient_failure(r)};todo=[r for r in plan if (r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) not in done and (not args.event_prefix or r['event_id'].startswith(args.event_prefix))][:args.limit]
+ until=rate_limit_cooldown(old)
+ if until and dt.datetime.now(dt.timezone.utc)<until:print('Archive rate-limit cooldown; no network requests until',until.isoformat(),flush=True);return
  print('Planned',len(plan),'already attempted',len(done),'this batch',len(todo),flush=True)
  def get(r):
   if shutil.disk_usage(ROOT).free<80*1024*1024:return dict(r,status='deferred_disk_reserve_not_an_archive_failure')
   return h.lookup(r)
- with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-  for r in pool.map(get,todo):old.append(r);h.write(path,old);print(r['event_id'],r['phase'],r['status'],flush=True)
+ # Submit one request at a time so a 429 stops the batch without queued retries.
+ for candidate in todo:
+  r=get(candidate);old.append(r);h.write(path,old);print(r['event_id'],r['phase'],r['status'],flush=True)
+  if any(a.get('http_status')==429 for a in r.get('attempts',[])):
+   print('Archive rate limit reached; stopping collection with a minimum one-hour cooldown.',flush=True);break
  print('Recorded',len(old),'retrieved',sum(bool(r.get('review_payload_file')) for r in old),flush=True)
 if __name__=='__main__':main()

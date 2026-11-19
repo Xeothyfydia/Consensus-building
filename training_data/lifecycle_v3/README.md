@@ -1,4 +1,6 @@
-# Active lifecycle corpus — 19 November 2026
+# Lifecycle research inventory — 19 November 2026
+
+The [focused batch](focus_batch/README.md) contains 2 working events; 137 other research events are shelved. The inventory below is retained for audit.
 
 139 active events (86 BTF-3), drawn from 160 raw records. 21 events are excluded: eleven unsuitable/disputed questions, two unverified early settlements with still-future fallback windows, and eight original forecast dates without a defensible pre-resolution window. No remaining provider-reported resolution date is later than the audit date; a provider label alone is not independent verification. A future market closing date does not invalidate an independently completed underlying event.
 
@@ -6,7 +8,7 @@ There are 42 active source-adjudicated labels and 1243 proposed weekly checkpoin
 
 ## Evidence collection and checkpoint rules
 
-Archive acquisition currently records 1040 requests, including 587 retrieved payloads. The current collection plan contains 864 requests; the review queue contains 360 distinct event/source versions. This is a targeted collection plan, not an exhaustive search of every source. Records include obsolete requests from revised window proposals; these are audit history, not additional evidence. Retrieval never admits a source automatically. 35 lifecycle-specific factual paraphrases and 19 attributed arguments carry byte hashes and exact text locators. These supplement the frozen prior editions. Copyrighted article bodies stay in ignored local caches.
+Archive acquisition currently records 1076 requests, including 587 retrieved payloads. The current collection plan contains 40 requests; the review queue contains 361 distinct event/source versions. This is a targeted collection plan, not an exhaustive search of every source. Records include obsolete requests from revised window proposals; these are audit history, not additional evidence. Retrieval never admits a source automatically. 37 lifecycle-specific factual paraphrases and 21 attributed arguments carry byte hashes and exact text locators. These supplement the frozen prior editions. Copyrighted article bodies stay in ignored local caches.
 
 Collection targets early, middle and late periods, with weekly checkpoint candidates and a final pre-boundary checkpoint. Mutable pages are represented only by dated archived bytes. Every prompt-visible source capture must precede its checkpoint. Historical events mentioned in a later article do not make that article available earlier. Chronologies and terminal labels remain in DO_NOT_PROMPT artifacts. A single version of a page does not establish continuous coverage.
 
@@ -16,7 +18,7 @@ See [the latest readiness pass](TRAINING_READINESS_PASS_2026-11-19.md) for measu
 
 ## Readiness
 
-Dataset release ready: **False**. Certified full-duration reviews: 0; research-ready checkpoints: 0; approved training events: 0; approved records: 0. Release requires at least 100 approved events with correlation families kept together in train/development/test partitions. No amount of source presence substitutes for scope, coverage, cutoff-safety and target reviews. See `RELEASE_READINESS.json` and `RELEASE_CRITERIA.md`.
+Dataset release ready: **False**. Certified full-duration reviews: 1; research-ready checkpoints: 5; approved training events: 0; approved records: 0. Release requires at least 100 approved events with correlation families kept together in train/development/test partitions. No amount of source presence substitutes for scope, coverage, cutoff-safety and target reviews. See `RELEASE_READINESS.json` and `RELEASE_CRITERIA.md`.
 
 The first-agent baseline may be explicitly AI-synthesized from published reasoning, with expert and public attribution retained. It must never be described as an observed human probability. Direct crowd/market controls require separately verified exact-target dated observations. Seven markets currently lack usable historical settlement rules; recovered current rules remain audit-only until their pre-checkpoint versions are verified.
 
