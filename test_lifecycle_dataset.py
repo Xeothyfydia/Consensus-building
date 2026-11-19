@@ -52,6 +52,35 @@ class LifecycleTests(unittest.TestCase):
   notes=json.loads((OUT/'reviewed_fact_specs.json').read_text())
   self.assertGreaterEqual(len(notes),5)
   for r in notes:validate(r)
+ def test_italian_forecasts_stop_before_committee_decision(self):
+  packets=[p for p in rows('checkpoint_packets_REVIEW_ONLY.jsonl') if p['event_key'].startswith('btf3:8a03f5c1')]
+  self.assertTrue(packets)
+  for p in packets:self.assertLess(time(p['information_cutoff_utc']),time('2026-06-24'))
+ def test_conversion_order_does_not_resolve_court_injunction_question(self):
+  control=next(c for c in json.loads((OUT/'event_window_controls_DO_NOT_PROMPT.json').read_text()) if c['event_key'].startswith('btf3:92c5747b'))
+  self.assertEqual(time(control['forecast_exclusion_at_or_after_utc']),time('2026-07-01'))
+ def test_excluded_versions_and_outcomes_never_enter_forecast_sources(self):
+  excluded={r['payload_sha256'] for r in json.loads((OUT/'source_review_decisions_DO_NOT_PROMPT.json').read_text())}
+  excluded.update(r['payload_sha256'] for r in json.loads((OUT/'label_adjudications_DO_NOT_PROMPT.json').read_text()))
+  for p in rows('checkpoint_packets_REVIEW_ONLY.jsonl'):
+   for r in p['reviewed_factual_notes']+p['expert_opinions']+p['public_or_stakeholder_opinions']:self.assertNotIn(r['payload_sha256'],excluded)
+ def test_misattributed_capture_is_rejected(self):
+  from curate_lifecycle_facts import validate
+  r=json.loads((OUT/'reviewed_fact_specs.json').read_text())[0].copy();r['capture_timestamp']='20200101000000';r['archive_url']='https://web.archive.org/web/'+r['capture_timestamp']+'/'+r['url']
+  with self.assertRaisesRegex(ValueError,'not bound'):validate(r)
+ def test_attributed_arguments_are_not_invented_probabilities(self):
+  from curate_lifecycle_facts import validate
+  for r in json.loads((OUT/'reviewed_opinion_specs.json').read_text()):
+   validate(r);self.assertTrue(r['author']);self.assertTrue(r['published_reasons']);self.assertIsNone(r['probability']);self.assertTrue(r['probability_not_stated'])
+ def test_outcome_support_is_checked_against_exact_question(self):
+  from curate_lifecycle_labels import validate_label
+  for r in json.loads((OUT/'label_adjudications_DO_NOT_PROMPT.json').read_text()):
+   validate_label(r);bad=dict(r,criteria_sha256='incorrect')
+   with self.assertRaisesRegex(ValueError,'criteria mismatch'):validate_label(bad)
+ def test_html_reading_preserves_declared_legacy_encoding(self):
+  from extract_lifecycle_reading_aids import decode_html
+  body=b'<meta charset="windows-1252"><p>Non \xe8 prevista</p>'
+  self.assertIn('Non è prevista',decode_html(body))
  def test_reason_weights_recomputed_at_each_checkpoint(self):
   for r in rows('checkpoint_packets_REVIEW_ONLY.jsonl'):
    totals=collections.Counter()

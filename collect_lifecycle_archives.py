@@ -51,6 +51,14 @@ def main():
    else:continue
    candidates.append((score,u))
   for _,u in sorted(set(candidates),reverse=True)[:1]:plan.append(dict(event_id=key,original_url=u,forecast_cutoff_utc=cp[-1]['information_cutoff_utc'],phase='late_new_source',discovery_origin='URL_only_discovery_from_adjudication_lead_NOT_source_content_or_label'))
+ # Curator-discovered URLs receive explicit dated archive checks. Search text is never evidence.
+ active_controls={c['event_key']:c for c in controls}
+ for lead in read('lifecycle_v3/targeted_source_leads_DO_NOT_PROMPT.json'):
+  c=active_controls.get(lead['event_id'])
+  if not c:continue
+  for cutoff in lead['requested_cutoffs']:
+   if time(cutoff)>=time(c['forecast_exclusion_at_or_after_utc']):continue
+   plan.append(dict(event_id=lead['event_id'],original_url=lead['original_url'],forecast_cutoff_utc=cutoff,phase='targeted_gap',discovery_origin=lead['discovery_origin']))
  # Existing reviewed sources from every branch receive temporal-version checks. New independent sources still require discovery and review.
  plan=list({(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']):r for r in plan}.values());h.write(OUT/'archive_collection_plan_DO_NOT_PROMPT.json',plan)
  path=OUT/'archive_acquisition_DO_NOT_PROMPT.json';old=json.loads(path.read_text()) if path.exists() else [];done={(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) for r in old};todo=[r for r in plan if (r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) not in done][:args.limit]

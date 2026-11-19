@@ -32,7 +32,7 @@ EXCLUDE={
 # These are *possible first-decisive-day* safety bounds, not certified first-public hours.
 # An endpoint-day midnight excludes the whole day from forecasts, conservatively.
 EARLY={
-'b941b355':'2026-05-24','c8c21aa2':'2026-06-11','c8f11f21':'2026-06-03',
+'8a03f5c1':'2026-06-24','b941b355':'2026-05-24','c8c21aa2':'2026-06-11','c8f11f21':'2026-06-03',
 'e7bc952c':'2026-05-14','ecc8dec8':'2026-06-15','f7aa0547':'2026-05-17',
 '188b4bac':'2026-05-25','98ece8d0':'2026-05-14','0b7e0ac1':'2026-06-11',
 '4e8b4e0d':'2026-06-06','82f810af':'2026-05-30','8d2bc0c7':'2026-06-29',
@@ -55,25 +55,28 @@ def btf_deadline_end(e):
 def build():
  OUT.mkdir(exist_ok=True)
  from curate_lifecycle_facts import validate
- for note in read('lifecycle_v3/reviewed_fact_specs.json',[]):validate(note)
+ for note in read('lifecycle_v3/reviewed_fact_specs.json',[])+read('lifecycle_v3/reviewed_opinion_specs.json',[]):validate(note)
  btf=rows('btf3/selected_event_packets_REVIEW_ONLY.jsonl');co=rows('cohort.jsonl');exp=rows('expansion/independent_event_candidates.jsonl');direct=read('expansion/direct_platform_candidates_DO_NOT_PROMPT.json')['candidates'];legacy_packets=rows('v2/screened_checkpoints.jsonl');legacy_raw=rows('checkpoints.jsonl');old_defs={r['event_key']:r for r in legacy_raw};stubs=rows('expansion/checkpoint_research_stubs.jsonl');stub_by=collections.defaultdict(list)
  for r in stubs:stub_by[r['event_key']].append(r)
  provider={r['event_key']:r for r in rows('outcome_labels_DO_NOT_PROMPT.jsonl')}
  audits=[]
  for name in ['court_label_adjudications_DO_NOT_PROMPT.json','other_label_adjudications_DO_NOT_PROMPT.json','extended_label_adjudications_DO_NOT_PROMPT.json','round2_label_adjudications_DO_NOT_PROMPT.json']:audits+=read('btf3/'+name,[])
+ from curate_lifecycle_labels import validate_label
+ for r in read('lifecycle_v3/label_adjudications_DO_NOT_PROMPT.json',[]):validate_label(r);audits.append(r)
  verified={r['event_key']:r for r in audits};court_days={r['event_key']:r['decision_date'] for r in read('btf3/court_label_adjudications_DO_NOT_PROMPT.json',[])}
  old_bounds={r['event_key']:r['generation_before_utc'] for r in read('v2/timing_registry.json',[])}
  old_bounds.update({r['event_key']:r['conservative_exclusion_from_utc'] for r in read('expansion/timing_screen_AUDIT_ONLY.json',[])})
  sources=collections.defaultdict(list)
- for r in rows('btf3/reviewed_factual_notes.jsonl')+rows('btf3/reviewed_opinions.jsonl')+read('lifecycle_v3/reviewed_fact_specs.json',[]):
+ for r in rows('btf3/reviewed_factual_notes.jsonl')+rows('btf3/reviewed_opinions.jsonl')+read('lifecycle_v3/reviewed_fact_specs.json',[])+read('lifecycle_v3/reviewed_opinion_specs.json',[]):
   sources[r['event_key']].append(dict(r,kind='fact' if 'summary' in r else r['kind']))
  for r in rows('expansion/reviewed_evidence.jsonl'):
   sources[r['event_key']].append(dict(r,url=r['original_url'],kind='fact' if r['source_class'] in ['fact','factual','factual_context'] else 'expert' if r['source_class']=='analyst' else 'public'))
  for p in legacy_packets:
   for field,kind in [('factual_sources','fact'),('analyst_sources','expert'),('public_sources','public')]:
    for r in p.get(field,[]):sources[p['event_key']].append(dict(r,kind=kind,event_key=p['event_key']))
+ excluded_versions={(r['event_key'],r['payload_sha256']) for r in read('lifecycle_v3/source_review_decisions_DO_NOT_PROMPT.json',[])}
  for key,ss in sources.items():
-  sources[key]=list({(r['payload_sha256'],r['kind'],r.get('author')):r for r in ss if r.get('capture_timestamp') and r.get('payload_sha256')}.values())
+  sources[key]=list({(r['payload_sha256'],r['kind'],r.get('author')):r for r in ss if r.get('capture_timestamp') and r.get('payload_sha256') and (key,r['payload_sha256']) not in excluded_versions}.values())
  inventory=[]
  for e in btf:inventory.append(dict(event_key=e['event_key'],question=e['question'],criteria=e['resolution_criteria'],branch='btf3',first_question_reference=e['information_cutoff_utc'],provider_end=e['expected_resolution_date'],family=e['correlation_cluster'],raw=e))
  for e in co:
@@ -148,9 +151,9 @@ def build():
    if not publics:blockers.append('no_reviewed_public_or_stakeholder_argument_at_checkpoint')
    packets.append(dict(checkpoint_id=cp,**public,information_cutoff_utc=cut.isoformat(),reason_weights_are_not_probability_estimates=True,observed_expert_consensus_probability=None,dated_crowd_proxies_not_exact_consensus=[dict(r,age_days=(cut-time(r['observed_at_utc'])).total_seconds()/86400) for r in proxies[key] if time(r['available_no_later_than_utc'])<cut],reviewed_factual_notes=[prompt_source(r) for r in facts],expert_opinions=[prompt_source(r) for r in experts],public_or_stakeholder_opinions=[prompt_source(r) for r in publics],blocking_reasons=blockers))
    plans.append(dict(checkpoint_id=cp,event_key=key,information_cutoff_utc=cut.isoformat(),sequence=i,source_versions_available=len({r['payload_sha256'] for r in sf}),reviewed_facts=len(facts),expert_arguments=len(experts),public_arguments=len(publics),collection_complete=False,forecast_input_forbidden=True))
-  histories.append(dict(**control,question=e['question'],dated_crowd_proxy_history=proxies[key],reviewed_evidence_timeline=sorted(ss,key=lambda r:(r.get('publication_date_claim') or r.get('publication_date') or '9999',r['capture_timestamp'])),checkpoint_count=len(ordered),full_event_duration_covered=False,terminal_resolution_audit=(verified[key] if key in verified else dict(provider_reported_label=provider[key]['resolved_to'],provider_resolution_date=provider[key]['resolution_date'],source_verified=False) if key in provider else dict(provider_reported_status='finalized',source_verified=False)),terminal_outcome_artifact_reference='../btf3/*label_adjudications_DO_NOT_PROMPT.json' if e['branch']=='btf3' else '../outcome_labels_DO_NOT_PROMPT.jsonl'))
+  histories.append(dict(**control,question=e['question'],dated_crowd_proxy_history=proxies[key],reviewed_evidence_timeline=sorted(ss,key=lambda r:(r.get('publication_date_claim') or r.get('publication_date') or '9999',r['capture_timestamp'])),checkpoint_count=len(ordered),full_event_duration_covered=False,terminal_resolution_audit=(verified[key] if key in verified else dict(provider_reported_label=provider[key]['resolved_to'],provider_resolution_date=provider[key]['resolution_date'],source_verified=False) if key in provider else dict(provider_reported_status='finalized',source_verified=False)),terminal_outcome_artifact_reference='label_adjudications_DO_NOT_PROMPT.json' if any(r['event_key']==key for r in read('lifecycle_v3/label_adjudications_DO_NOT_PROMPT.json',[])) else '../btf3/*label_adjudications_DO_NOT_PROMPT.json' if e['branch']=='btf3' else '../outcome_labels_DO_NOT_PROMPT.jsonl'))
  jsonl('active_questions_REVIEW_ONLY.jsonl',active);jsonl('verified_label_core_REVIEW_ONLY.jsonl',core);write('removed_events_DO_NOT_PROMPT.json',excluded);write('event_window_controls_DO_NOT_PROMPT.json',controls);jsonl('event_histories_DO_NOT_PROMPT.jsonl',histories);jsonl('checkpoint_plan_DO_NOT_PROMPT.jsonl',plans);jsonl('checkpoint_packets_REVIEW_ONLY.jsonl',packets);(OUT/'approved_training_export.jsonl').write_text('')
- status=dict(as_of_singapore='2026-11-19',source_inventory_events=len(inventory),active_events=len(active),active_btf3_events=sum(r['branch']=='btf3' for r in active),removed_events=len(excluded),removal_categories=dict(collections.Counter(r['removal_category'] for r in excluded)),source_verified_label_core_events=len(core),lifecycle_checkpoint_candidates=len(packets),checkpoints_with_reviewed_facts=sum(bool(r['reviewed_factual_notes']) for r in packets),checkpoints_with_expert_arguments=sum(bool(r['expert_opinions']) for r in packets),events_with_verified_onset=sum(c['event_onset_verified'] for c in controls),events_with_certified_full_duration_coverage=0,approved_training_records=0,model_calls=0,inference_spend_usd=0,training_ready=False)
+ status=dict(as_of_singapore='2026-11-19',source_inventory_events=len(inventory),active_events=len(active),active_btf3_events=sum(r['branch']=='btf3' for r in active),removed_events=len(excluded),removal_categories=dict(collections.Counter(r['removal_category'] for r in excluded)),source_verified_label_core_events=len(core),new_lifecycle_reviewed_factual_notes=len(read('lifecycle_v3/reviewed_fact_specs.json',[])),new_lifecycle_reviewed_arguments=len(read('lifecycle_v3/reviewed_opinion_specs.json',[])),lifecycle_checkpoint_candidates=len(packets),checkpoints_with_reviewed_facts=sum(bool(r['reviewed_factual_notes']) for r in packets),checkpoints_with_expert_arguments=sum(bool(r['expert_opinions']) for r in packets),events_with_verified_onset=sum(c['event_onset_verified'] for c in controls),events_with_certified_full_duration_coverage=0,approved_training_records=0,model_calls=0,inference_spend_usd=0,training_ready=False)
  write('STATUS.json',status)
  registry=read('ACTIVE_CORPUS.json');registry['status']='LIFECYCLE_V3_ACTIVE_RESEARCH_ONLY';registry['active_dataset']=dict(directory='lifecycle_v3',active_questions='lifecycle_v3/active_questions_REVIEW_ONLY.jsonl',input_candidate_file='lifecycle_v3/checkpoint_packets_REVIEW_ONLY.jsonl',approved_export='lifecycle_v3/approved_training_export.jsonl',status_file='lifecycle_v3/STATUS.json',readiness_report='lifecycle_v3/README.md',active_events=len(active),checkpoint_candidates=len(packets),approved_training_records=0);registry['previous_branches_are_frozen_audit_inputs_not_active_training_exports']=True;(DATA/'ACTIVE_CORPUS.json').write_text(json.dumps(registry,indent=2)+'\n')
  print(json.dumps(status,indent=2))

@@ -49,6 +49,9 @@ Proposed episode start: 2026-05-01T00:00:00+00:00. Collection end (exclusive): 2
 - Available by 2026-05-08T12:15:33+00:00 (fact): The report records House passage on April 30 and attributes a late-May/early-June Senate markup goal to Boozman. Source: https://hpj.com/2026/05/08/with-house-farm-bill-passage-whats-the-outlook-in-the-senate/
 - Available by 2026-05-08T12:15:33+00:00 (expert): Wyant reports a targeted May/June markup but describes disagreements over SNAP costs and pesticide liability as headwinds for the Senate process. Source: https://hpj.com/2026/05/08/with-house-farm-bill-passage-whats-the-outlook-in-the-senate/
 - Available by 2026-05-08T12:15:33+00:00 (public): Bayer objects to removal of federal pesticide-label preemption, arguing that divergent rules create regulatory ambiguity. Source: https://hpj.com/2026/05/08/with-house-farm-bill-passage-whats-the-outlook-in-the-senate/
+- Available by 2026-05-08T12:15:33+00:00 (expert): Senate farm-bill progress faces bipartisan bargaining hurdles despite House passage. Source: https://hpj.com/2026/05/08/with-house-farm-bill-passage-whats-the-outlook-in-the-senate/
+- Available by 2026-05-08T12:15:33+00:00 (public): The committee chair opposes reopening SNAP cost-sharing changes. Source: https://hpj.com/2026/05/08/with-house-farm-bill-passage-whats-the-outlook-in-the-senate/
+- Available by 2026-05-08T12:15:33+00:00 (public): Booker plans to resist pesticide-liability protections in the Senate. Source: https://hpj.com/2026/05/08/with-house-farm-bill-passage-whats-the-outlook-in-the-senate/
 
 Reviewed capture coverage: early=1, middle=0, late=0. This measures available versions, not narrative sufficiency.
 
@@ -353,11 +356,13 @@ Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isol
 
 Will the Brazilian Senate pass (approve) the critical minerals bill (PL 2780/2024) by July 1, 2026?
 
-Proposed episode start: 2026-05-01T00:00:00+00:00. Collection end (exclusive): 2026-07-02T00:00:00+00:00. Start independently anchored: False.
+Proposed episode start: 2026-05-08T00:00:00+00:00. Collection end (exclusive): 2026-07-02T00:00:00+00:00. Start independently anchored: True.
 
-No curator-reviewed event evidence has yet been admitted.
+- Available by 2026-05-08T19:52:51+00:00 (fact): The May 8 archived Senate tracker records receipt and registration of PL 2780/2024 from the Chamber; Senate referral was still pending. Source: https://www25.senado.leg.br/web/atividade/materias/-/materia/174060
+- Available by 2026-05-09T06:38:19+00:00 (fact): Folha reported lower-house approval of the critical-minerals framework and its transfer to the Senate, with tax incentives and authority to review foreign partnerships. Source: https://www1.folha.uol.com.br/internacional/en/business/2026/05/brazilian-lawmakers-approve-1-billion-critical-minerals-bill-with-veto-power-over-foreign-partnerships.shtml
+- Available by 2026-06-08T11:45:04+00:00 (fact): The June 8 Senate tracker records a May 11 request to consider PL 2780/2024 jointly with PL 2210/2021, while the last displayed status remains awaiting referral. Source: https://www25.senado.leg.br/web/atividade/materias/-/materia/174060
 
-Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=2, middle=1, late=0. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
@@ -456,8 +461,9 @@ Will any of the four Democratic U.S. House incumbents targeted by Florida's 2026
 Proposed episode start: 2026-05-01T00:00:00+00:00. Collection end (exclusive): 2026-07-02T00:00:00+00:00. Start independently anchored: False.
 
 - Available by 2026-05-01T12:47:56+00:00 (fact): AP describes the redistricting effects and quotes incumbents’ responses, including Castor’s intention to continue fighting. Source: https://www.wusf.org/politics-issues/2026-05-01/florida-redistricting-how-new-congressional-map-could-cost-democrats-seats
+- Available by 2026-06-18T01:24:31+00:00 (fact): The June 17 Florida race overview reports Wasserman Schultz changing districts and Moskowitz seeking re-election, while identifying Soto and Castor as incumbents in newly competitive districts. Source: https://www.tallahassee.com/story/news/politics/2026/06/17/five-key-us-house-representatives-races-florida-ones-to-watch/90488235007/
 
-Reviewed capture coverage: early=1, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=1, middle=0, late=1. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudication pending.
 
@@ -880,9 +886,9 @@ Will the Courts and Tribunals Bill receive its Third Reading in the House of Com
 
 Proposed episode start: 2026-02-25T00:00:00+00:00. Collection end (exclusive): 2026-07-01T23:00:00+00:00. Start independently anchored: True.
 
-No curator-reviewed event evidence has yet been admitted.
+- Available by 2026-03-24T17:11:58+00:00 (fact): The Courts and Tribunals Bill stages page records first reading on February 25 and second reading on March 10. Committee stage is scheduled from March 25. Source: https://bills.parliament.uk/bills/4083/stages
 
-Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=1, middle=0, late=0. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
@@ -890,11 +896,13 @@ Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isol
 
 Will the Bangladesh High Court issue a final verdict on the legality of the 'July Charter (Constitution Reform) Implementation Order, 2025' by July 1, 2026?
 
-Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2026-07-02T00:00:00+00:00. Start independently anchored: False.
+Proposed episode start: 2026-02-23T00:00:00+00:00. Collection end (exclusive): 2026-07-02T00:00:00+00:00. Start independently anchored: True.
 
-- Available by 2026-04-15T16:52:12+00:00 (expert): Siddiq argues ruling-party resistance is diverting the July Charter toward legally fragile ordinary amendments. Source: http://constitutionnet.org/news/voices/mandate-deferred-ruling-partys-obstruction-constitutional-reform-bangladesh
+- Available by 2026-03-03T09:23:28+00:00 (fact): Dhaka Tribune reported a preliminary High Court rule on March 3 concerning the implementation order, citing a February 23 petition and a separate related petition. Source: https://www.dhakatribune.com/bangladesh/court/404585/hc-issues-rule-over-legality-of-july-national
+- Available by 2026-04-15T16:52:12+00:00 (expert): The author argues that ordinary amendment procedures risk frustrating the charter’s reforms. Source: http://constitutionnet.org/news/voices/mandate-deferred-ruling-partys-obstruction-constitutional-reform-bangladesh
+- Available by 2026-05-18T13:38:32+00:00 (fact): TBS reported on May 18 that the High Court scheduled June 17 to hear the rule concerning the implementation order, referendum ordinance and reform-council oaths. Source: https://www.tbsnews.net/bangladesh/hc-hear-rule-referendum-ordinance-july-charter-legality-17-june-1442631
 
-Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=1, middle=2, late=0. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudication pending.
 
@@ -919,9 +927,10 @@ Will the European Parliament hold a plenary vote to formally approve any legisla
 Proposed episode start: 2025-06-17T00:00:00+00:00. Collection end (exclusive): 2026-07-01T00:00:00+00:00. Start independently anchored: True.
 
 - Available by 2026-05-08T08:22:09+00:00 (fact): The European Parliament April legislative-train version describes proposed EDF, procurement and intra-EU transfer simplifications within the Defence Readiness Omnibus. Source: https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-defence-omnibus
+- Available by 2025-10-16T23:44:22+00:00 (fact): The October 2025 procedure record lists the defence-industry proposal as awaiting committee decision, after June publication and October rapporteur appointments. Source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0176(COD)
 - Available by 2025-11-29T10:24:12+00:00 (fact): The Council announced its negotiating position on the defence Omnibus V simplification package on November 26, 2025. Source: https://www.consilium.europa.eu/en/press/press-releases/2025/11/26/defence-industry-council-agrees-position-on-simplification-package-to-boost-europe-s-defence-industry-and-readiness/
 
-Reviewed capture coverage: early=0, middle=1, late=1. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=1, middle=1, late=1. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
@@ -929,13 +938,14 @@ Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isol
 
 Will the text of A.C. 2822 approved by the Constitutional Affairs Committee include provisions for 'voto di preferenza' (preference voting) by July 1, 2026?
 
-Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2026-07-02T00:00:00+00:00. Start independently anchored: False.
+Proposed episode start: 2026-02-26T00:00:00+00:00. Collection end (exclusive): 2026-06-25T00:00:00+00:00. Start independently anchored: True.
 
-No curator-reviewed event evidence has yet been admitted.
+- Available by 2026-03-05T14:02:40+00:00 (fact): The March 5 parliamentary tracker records A.C. 2822 being introduced February 26 and referred to the Constitutional Affairs Committee March 3. Source: https://www.camera.it/leg19/126?leg=19&idDocumento=2822
+- Available by 2026-04-04T09:31:14+00:00 (fact): The April 2 parliamentary dossier describes the original proposal as using a 40% threshold for its majority bonus and no preference voting within domestic party lists. Source: https://documenti.camera.it/leg19/dossier/testi/AC0469_vol1.htm
 
-Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=2, middle=0, late=0. This measures available versions, not narrative sufficiency.
 
-Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudication pending.
+Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
 ## btf3:8a81bd50-596c-5dc3-9ddf-7e63498a6061
 
@@ -955,10 +965,15 @@ Will the UK government and the BMA reach a formal agreement to end the resident 
 
 Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2026-06-30T00:00:00+00:00. Start independently anchored: False.
 
+- Available by 2026-04-11T09:13:52+00:00 (fact): The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
+- Available by 2026-04-11T09:13:52+00:00 (public): The union argues the government offer remains inadequate. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
 - Available by 2026-04-15T18:01:12+00:00 (public): The government presents a combined pay, exam-fee and training package as a basis to end the jobs-and-pay dispute. Source: https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version
+- Available by 2026-04-15T18:01:12+00:00 (public): The government argues its staged offer improves retention and rewards progression. Source: https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version
 - Available by 2026-05-11T08:05:19+00:00 (public): The union rejects the credibility of the pay offer while saying its door remains open for talks. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
+- Available by 2026-05-11T08:05:19+00:00 (fact): The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
+- Available by 2026-06-11T11:09:57+00:00 (fact): By the June 11 capture the BMA announced June 15–19 strikes and conditional further action in July. Source: https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england
 
-Reviewed capture coverage: early=1, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=1, middle=0, late=1. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
@@ -1009,11 +1024,12 @@ Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudi
 
 Will a federal court issue a preliminary injunction or temporary restraining order blocking implementation of Schedule Policy/Career between May 12, 2026 and July 1, 2026?
 
-Proposed episode start: 2026-03-06T00:00:00+00:00. Collection end (exclusive): 2026-07-01T00:00:00+00:00. Start independently anchored: False.
+Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2026-07-01T00:00:00+00:00. Start independently anchored: False.
 
-- Available by 2026-03-30T20:50:33+00:00 (fact): The report describes an amended challenge to Schedule Policy/Career and a March 13 deadline to answer a government dismissal motion. Source: https://www.govexec.com/workforce/2026/03/employee-groups-revive-lawsuit-block-schedule-f/411962/
+- Available by 2026-03-30T20:50:33+00:00 (fact): GovExec reported unions renewing their Schedule Policy/Career lawsuit in March, ahead of regulatory implementation and an expected additional conversion order. Source: https://www.govexec.com/workforce/2026/03/employee-groups-revive-lawsuit-block-schedule-f/411962/
+- Available by 2026-03-30T20:50:33+00:00 (public): The plaintiffs argue the Schedule Policy/Career definition unlawfully reaches career employees. Source: https://www.govexec.com/workforce/2026/03/employee-groups-revive-lawsuit-block-schedule-f/411962/
 
-Reviewed capture coverage: early=1, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudication pending.
 
@@ -1026,8 +1042,9 @@ Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2
 - Available by 2026-05-15T23:06:24+00:00 (fact): The report distinguishes preliminary signature totals from final approval and describes upcoming redistricting litigation. Source: https://www.kbia.org/missouri-news-network/2026-05-08/missouri-supreme-court-to-hear-three-cases-over-states-new-congressional-map-next-week
 - Available by 2026-05-13T06:09:24+00:00 (fact): The referendum sponsor calls for Missouri certification and asserts that verified signatures already exceed thresholds, while acknowledging certification is still pending. Source: https://peoplenotpoliticiansmo.org/breaking-missouri-supreme-court-issues-ruling-in-fair-map-case-as-secretary-of-states-own-data-shows-referendum-is-sufficient/
 - Available by 2026-05-13T06:09:24+00:00 (public): The sponsor says official signature data exceed thresholds and calls on the secretary to certify promptly. Source: https://peoplenotpoliticiansmo.org/breaking-missouri-supreme-court-issues-ruling-in-fair-map-case-as-secretary-of-states-own-data-shows-referendum-is-sufficient/
+- Available by 2026-06-01T23:56:17+00:00 (expert): Lennon warns that delayed referendum certification creates uncertainty for a valid primary. Source: https://www.votebeat.org/national/2026/06/01/missouri-congressional-map-2026-election-secretary-of-state-denny-hoskins/
 
-Reviewed capture coverage: early=0, middle=2, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=0, middle=3, late=0. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
@@ -1048,11 +1065,12 @@ Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudi
 
 Will Brazil's Senate CCJ approve PEC 14/2021 by July 1, 2026?
 
-Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2026-06-11T00:00:00+00:00. Start independently anchored: False.
+Proposed episode start: 2025-10-09T00:00:00+00:00. Collection end (exclusive): 2026-06-11T00:00:00+00:00. Start independently anchored: True.
 
-No curator-reviewed event evidence has yet been admitted.
+- Available by 2026-03-10T21:08:24+00:00 (fact): The March 10 archived Senate record shows PEC 14/2021 still awaiting referral, following its October 9, 2025 Senate registration. Source: https://www25.senado.leg.br/web/atividade/materias/-/materia/170850
+- Available by 2026-05-17T15:37:13+00:00 (fact): By the May 17 archive, PEC 14/2021 was with rapporteur Irajá in the CCJ; the history records his assignment on March 17 and amendments in March and April. Source: https://www25.senado.leg.br/web/atividade/materias/-/materia/170850
 
-Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=0, middle=1, late=1. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): independently source-adjudicated; see isolated adjudication records.
 
@@ -1062,9 +1080,9 @@ Will a Nigerian court issue an injunction preventing or halting any ADC primary 
 
 Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2026-07-01T23:00:00+00:00. Start independently anchored: False.
 
-No curator-reviewed event evidence has yet been admitted.
+- Available by 2026-06-21T11:14:49+00:00 (fact): Channels reported Atiku and Amaechi participating in the May 25 ADC primary, alongside an internal leadership dispute. Source: https://www.channelstv.com/2026/05/25/2027-polls-atiku-amaechi-vote-in-adc-presidential-primary/
 
-Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
+Reviewed capture coverage: early=0, middle=0, late=1. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudication pending.
 
@@ -1074,7 +1092,7 @@ Will Prime Minister Edi Rama testify before the GJKKO court in the Sali Berisha 
 
 Proposed episode start: 2026-04-18T00:00:00+00:00. Collection end (exclusive): 2026-07-01T22:00:00+00:00. Start independently anchored: False.
 
-No curator-reviewed event evidence has yet been admitted.
+- Available by 2026-03-07T06:39:50+00:00 (fact): A January 26 trial report says Berisha’s defence requested Rama as a witness in his former mayoral capacity and the court was expected to decide that request. Source: https://www.hashtag.al/en/index.php/2026/01/26/mbahet-ne-gjkko-seanca-per-ish-kryeministrin-berisha-dhe-dhendrin-e-tij/
 
 Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
 
@@ -1087,7 +1105,7 @@ Will the Italian Constitutional Court declare any provision of Law 74/2025 uncon
 Proposed episode start: 2026-04-10T00:00:00+00:00. Collection end (exclusive): 2026-07-01T22:00:00+00:00. Start independently anchored: False.
 
 - Available by 2026-05-13T07:05:59+00:00 (fact): The legal team reports joinder of the Campobasso and Mantua citizenship proceedings for a June 9 hearing. Source: https://www.mazzeschi.it/italian-citizenship-constitutional-court-joins-campobasso-and-mantua-cases-hearing-set-for-june-9-2026/
-- Available by 2026-05-13T07:05:59+00:00 (expert): The team describes broader constitutional challenges in the joined proceedings than in the earlier Turin matter. Source: https://www.mazzeschi.it/italian-citizenship-constitutional-court-joins-campobasso-and-mantua-cases-hearing-set-for-june-9-2026/
+- Available by 2026-05-13T07:05:59+00:00 (expert): The citizenship-law commentary argues that the joined June cases raise broader constitutional questions than the earlier Turin referral. Source: https://www.mazzeschi.it/italian-citizenship-constitutional-court-joins-campobasso-and-mantua-cases-hearing-set-for-june-9-2026/
 
 Reviewed capture coverage: early=0, middle=1, late=0. This measures available versions, not narrative sufficiency.
 

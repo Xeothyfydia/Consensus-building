@@ -12,9 +12,15 @@ SPECS=[
 def validate(r):
  body=(ROOT/r['payload_file']).read_bytes()
  if hashlib.sha256(body).hexdigest()!=r['payload_sha256']:raise ValueError('Payload hash mismatch')
+ restrictions=OUT/'source_review_decisions_DO_NOT_PROMPT.json'
+ if restrictions.exists() and any(x['event_key']==r['event_key'] and x['payload_sha256']==r['payload_sha256'] for x in json.loads(restrictions.read_text())):raise ValueError('Source excluded from forecast evidence')
  text=(ROOT/r['reading_file']).read_text()
  if not all(c in text for c in r['supporting_text_locators']):raise ValueError('Text locator missing')
- if r['capture_timestamp'] not in r['archive_url']:raise ValueError('Archive locator mismatch')
+ expected='https://web.archive.org/web/'+r['capture_timestamp']+'/'+r['url']
+ if r['archive_url']!=expected:raise ValueError('Archive locator mismatch')
+ queue=json.loads((OUT/'reading_queue_DO_NOT_PROMPT.json').read_text())
+ fields=['event_key','url','capture_timestamp','payload_sha256','payload_file','reading_file']
+ if not any(all(q[k]==r[k] for k in fields) for q in queue):raise ValueError('Source not bound to retrieved archive record')
 def main():
  queue=json.loads((OUT/'reading_queue_DO_NOT_PROMPT.json').read_text());notes=[]
  for prefix,url,locator,summary,limits in SPECS:
@@ -23,5 +29,8 @@ def main():
   r=min(matches,key=lambda r:r['capture_timestamp']);note={k:r[k] for k in ['event_key','url','capture_timestamp','payload_sha256','payload_file','reading_file']}
   note.update(source_id='lifecycle-reviewed-'+prefix,archive_url='https://web.archive.org/web/'+r['capture_timestamp']+'/'+r['url'],summary=summary,limits=limits,supporting_text_locators=[locator],publication_date_claim=None,dating_basis='Availability established by this archived capture; earlier dates mentioned in the summary describe events, not proof of earlier source availability.',review_status='curator_reviewed_factual_paraphrase')
   validate(note);notes.append(note)
+ from lifecycle_additional_reviews import reviewed_additions
+ facts,opinions=reviewed_additions(queue,validate,ROOT);notes+=facts
+ (OUT/'reviewed_opinion_specs.json').write_text(json.dumps(opinions,indent=2,ensure_ascii=False)+'\n')
  (OUT/'reviewed_fact_specs.json').write_text(json.dumps(notes,indent=2,ensure_ascii=False)+'\n');print('Validated factual additions:',len(notes))
 if __name__=='__main__':main()
