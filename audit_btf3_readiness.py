@@ -34,12 +34,14 @@ def main():
  byid={e['event_key']:e for e in events};sources=[inspect_source(r,timestamp(byid[r['event_key']]['information_cutoff_utc'])) for r in queue]
  label_status={r['event_key']:r for r in json.loads((OUT/'label_adjudication_status.json').read_text())} if (OUT/'label_adjudication_status.json').exists() else {}
  target_excluded={r['event_key'] for r in json.loads((OUT/'event_target_exclusions.json').read_text())} if (OUT/'event_target_exclusions.json').exists() else set()
+ review_excluded={r['event_key'] for r in json.loads((OUT/'outcome_review_exclusions.json').read_text())} if (OUT/'outcome_review_exclusions.json').exists() else set()
  report=[]
  for e in events:
   key=e['event_key'];ss=[s for s in sources if s['event_key']==key];oo=[s for s in opinions if s['event_key']==key];reasons=['first_decisive_signal_audit_incomplete','provider_overview_claim_audit_incomplete','checkpoint_timezone_assumed_utc','exact_target_numeric_human_consensus_missing','only_one_original_checkpoint','teacher_forecast_and_cited_revision_targets_missing']
   label=label_status.get(key,{})
   if label.get('adjudication_status')!='source_verified_by_curator' or label.get('criteria_sha256')!=hashlib.sha256(e['resolution_criteria'].encode()).hexdigest():reasons.append('independent_outcome_adjudication_missing')
   if key in target_excluded:reasons.append('ambiguous_event_target_excluded')
+  if key in review_excluded:reasons.append('outcome_or_target_review_excluded')
   if not ss:reasons.append('no_retrieved_source_capture')
   if any(s['issues'] for s in ss):reasons.append('source_integrity_or_content_review_issue')
   if not any(s['kind']=='expert' for s in oo):reasons.append('expert_arguments_not_reviewed')

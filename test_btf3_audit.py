@@ -51,9 +51,9 @@ class BTF3AuditTests(unittest.TestCase):
 
  def test_clean_export_excludes_known_timing_and_target_failures(self):
   packets=list(map(json.loads,(OUT/'nonquarantined_research_checkpoints.jsonl').read_text().splitlines()))
-  self.assertEqual(len(packets),285)
+  self.assertEqual(len(packets),273)
   for p in packets:
-   self.assertFalse(set(p['blocking_reasons']) & {'already_decided_by_checkpoint_quarantined','provisional_pre_checkpoint_decision_conflict','ambiguous_target_excluded'})
+   self.assertFalse(set(p['blocking_reasons']) & {'already_decided_by_checkpoint_quarantined','provisional_pre_checkpoint_decision_conflict','ambiguous_target_excluded','outcome_or_target_review_excluded'})
    self.assertFalse(p['training_ready']);self.assertFalse(p['model_test_allowed'])
  def test_recovered_price_is_dated_proxy_not_exact_consensus(self):
   proxies=json.loads((OUT/'verified_crowd_proxies.json').read_text());self.assertEqual(len(proxies),1)
@@ -63,13 +63,35 @@ class BTF3AuditTests(unittest.TestCase):
   bank=[p for p in ps if p['event_key']==r['event_key']]
   self.assertEqual(sum(bool(p['dated_crowd_proxies_not_exact_consensus']) for p in bank),2)
   self.assertFalse(next(p for p in bank if p['days_before_provider_checkpoint']==14)['dated_crowd_proxies_not_exact_consensus'])
- def test_ten_source_checked_labels_bound_to_exact_criteria(self):
+ def test_source_checked_labels_bound_to_exact_criteria(self):
   import hashlib
   es={p['event_key']:p for p in map(json.loads,(OUT/'selected_event_packets_REVIEW_ONLY.jsonl').read_text().splitlines())}
-  reviews=json.loads((OUT/'court_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'other_label_adjudications_DO_NOT_PROMPT.json').read_text())
-  self.assertEqual(len(reviews),10)
+  reviews=json.loads((OUT/'court_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'other_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'extended_label_adjudications_DO_NOT_PROMPT.json').read_text())
+  self.assertEqual(len(reviews),31)
   for r in reviews:
    self.assertTrue(r['forecast_input_forbidden']);self.assertTrue(r['agrees_with_provider'])
    self.assertEqual(r['criteria_sha256'],hashlib.sha256(es[r['event_key']]['resolution_criteria'].encode()).hexdigest())
  def test_browser_challenge_is_not_admitted_as_evidence(self):
   self.assertTrue(readability_issues('Radware Page Verifying your browser before proceeding... '+'x'*400))
+
+ def test_disputed_and_unclear_targets_excluded_from_all_checkpoints(self):
+  exclusions=json.loads((OUT/'outcome_review_exclusions.json').read_text())
+  keys={r['event_key'] for r in exclusions}
+  self.assertEqual(len(keys),4)
+  packets=list(map(json.loads,(OUT/'checkpoint_packets_REVIEW_ONLY.jsonl').read_text().splitlines()))
+  for p in packets:
+   if p['event_key'] in keys:self.assertIn('outcome_or_target_review_excluded',p['blocking_reasons'])
+  clean=list(map(json.loads,(OUT/'nonquarantined_research_checkpoints.jsonl').read_text().splitlines()))
+  self.assertFalse(keys & {r['event_key'] for r in clean})
+ def test_new_label_reviews_have_exact_cached_support(self):
+  import hashlib
+  sources=json.loads((OUT/'remaining_outcome_acquisition_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'followup_outcome_acquisition_DO_NOT_PROMPT.json').read_text())
+  for r in json.loads((OUT/'extended_label_adjudications_DO_NOT_PROMPT.json').read_text()):
+   source=next(s for s in sources if s.get('payload_sha256')==r['payload_sha256'] and s['event_key']==r['event_key'])
+   self.assertEqual(hashlib.sha256((ROOT/r['payload_file']).read_bytes()).hexdigest(),r['payload_sha256'])
+   body=' '.join((ROOT/source['reading_file']).read_text().split()).casefold()
+   self.assertTrue(all(' '.join(x.split()).casefold() in body for x in r['support_locators']))
+  reviews=json.loads((OUT/'outcome_source_reviews_DO_NOT_PROMPT.json').read_text())
+  self.assertEqual(len(reviews),100)
+  disputed=next(r for r in reviews if r['event_key'].startswith('btf3:9df9e8a6'))
+  self.assertEqual(disputed['review_status'],'provider_label_disputed_pending_designated_source')
