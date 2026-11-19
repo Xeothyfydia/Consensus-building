@@ -1,0 +1,64 @@
+"""Retrieve archived versions across each event episode. No live body becomes evidence.
+Only URLs from outcome records may serve as leads; values/reasons never enter prompts.
+All retrieved versions remain in the audit queue until body-level review.
+"""
+import argparse,concurrent.futures,datetime as dt,json,re,shutil
+from pathlib import Path
+import reconstruct_history as h
+from build_lifecycle_dataset import time
+ROOT=Path(__file__).resolve().parent;DATA=ROOT/'training_data';OUT=DATA/'lifecycle_v3'
+def read(p,default=[]):return json.loads((DATA/p).read_text()) if (DATA/p).exists() else default
+def rows(p):return [json.loads(s) for s in (DATA/p).read_text().splitlines()]
+def main():
+ ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=180);args=ap.parse_args();controls=read('lifecycle_v3/event_window_controls_DO_NOT_PROMPT.json');core={r['event_key'] for r in rows('lifecycle_v3/verified_label_core_REVIEW_ONLY.jsonl')};facts=rows('btf3/reviewed_factual_notes.jsonl');opinions=rows('btf3/reviewed_opinions.jsonl');leads=[]
+ for filename in ['remaining_outcome_acquisition_DO_NOT_PROMPT.json','followup_outcome_acquisition_DO_NOT_PROMPT.json','round2_outcome_acquisition_DO_NOT_PROMPT.json']:
+  leads += [{k:r[k] for k in ['event_key','url']} for r in read('btf3/'+filename) if r.get('url')]
+ for filename in ['court_label_adjudications_DO_NOT_PROMPT.json','other_label_adjudications_DO_NOT_PROMPT.json','extended_label_adjudications_DO_NOT_PROMPT.json','round2_label_adjudications_DO_NOT_PROMPT.json']:
+  leads += [dict(event_key=r['event_key'],url=r['source_url']) for r in read('btf3/'+filename)]
+ raw=read('btf3/reading_queue.json');excluded={(r['event_key'],r['payload_sha256']) for r in read('btf3/source_exclusions.json')};questions={r['event_key']:r['question'] for r in rows('lifecycle_v3/active_questions_REVIEW_ONLY.jsonl')};history_sources={r['event_key']:r['reviewed_evidence_timeline'] for r in rows('lifecycle_v3/event_histories_DO_NOT_PROMPT.jsonl')};checkpoint_rows=rows('lifecycle_v3/checkpoint_plan_DO_NOT_PROMPT.jsonl');plan=[]
+ for c in sorted(controls,key=lambda c:(c['event_key'] not in core,c['event_key'])):
+  key=c['event_key'];cp=[r for r in checkpoint_rows if r['event_key']==key]
+  if not cp:continue
+  known=history_sources.get(key,[]);url=next((r['url'] for r in known if r['kind']=='fact'),None) or (known[0]['url'] if known else None)
+  if not url and key.startswith('btf3:'):
+   terms=set(re.findall(r'[a-z]{4,}',questions[key].lower()))-{'will','before','after','between','july','june','with','that','their','this','from','state','court','supreme','government','issue','least','have'}
+   options=[]
+   for r in raw:
+    if r['event_key']!=key or (key,r['payload_sha256']) in excluded:continue
+    score=len(terms & set(re.findall(r'[a-z]{4,}',r['original_url'].lower())))
+    if score>=1:options.append((score,r['original_url']))
+   if options:url=max(options)[1]
+  # Initial/middle/final forecasts, not only the old provider checkpoint.
+  selected=[cp[0],cp[len(cp)//2],cp[-1]]
+  if url:
+   for p in selected:plan.append(dict(event_id=key,original_url=url,forecast_cutoff_utc=p['information_cutoff_utc'],phase='early' if p==cp[0] else 'late' if p==cp[-1] else 'middle',discovery_origin='previously_reviewed_url_new_historical_version_NOT_reviewed'))
+  late=time(cp[-1]['information_cutoff_utc']);candidates=[]
+  for r in leads:
+   if r['event_key']!=key:continue
+   u=r['url'];m=re.search(r'/(202[56])[-/](\d{2})[-/](\d{2})',u)
+   if m:
+    try:day=time('-'.join(m.groups()))
+    except ValueError:continue
+    if day>=late:continue
+    score=(day-time(c['history_start_proposal_utc'])).days
+    if score<0:continue
+   elif (m:=re.search(r'/(202[56])[-/](0[1-9]|1[0-2])/',u)):
+    day=time('-'.join(m.groups())+'-01')
+    if day>=late:continue
+    score=(day-time(c['history_start_proposal_utc'])).days
+    if score<0:continue
+   elif any(x in u for x in ['bills.parliament.uk','materia/','procedure-file','dossier-legislatif']):score=1
+   else:continue
+   candidates.append((score,u))
+  for _,u in sorted(set(candidates),reverse=True)[:1]:plan.append(dict(event_id=key,original_url=u,forecast_cutoff_utc=cp[-1]['information_cutoff_utc'],phase='late_new_source',discovery_origin='URL_only_discovery_from_adjudication_lead_NOT_source_content_or_label'))
+ # Existing reviewed sources from every branch receive temporal-version checks. New independent sources still require discovery and review.
+ plan=list({(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']):r for r in plan}.values());h.write(OUT/'archive_collection_plan_DO_NOT_PROMPT.json',plan)
+ path=OUT/'archive_acquisition_DO_NOT_PROMPT.json';old=json.loads(path.read_text()) if path.exists() else [];done={(r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) for r in old};todo=[r for r in plan if (r['event_id'],h.canonical(r['original_url']),r['forecast_cutoff_utc']) not in done][:args.limit]
+ print('Planned',len(plan),'already attempted',len(done),'this batch',len(todo),flush=True)
+ def get(r):
+  if shutil.disk_usage(ROOT).free<80*1024*1024:return dict(r,status='deferred_disk_reserve_not_an_archive_failure')
+  return h.lookup(r)
+ with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+  for r in pool.map(get,todo):old.append(r);h.write(path,old);print(r['event_id'],r['phase'],r['status'],flush=True)
+ print('Recorded',len(old),'retrieved',sum(bool(r.get('review_payload_file')) for r in old),flush=True)
+if __name__=='__main__':main()

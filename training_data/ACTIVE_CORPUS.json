@@ -1,5 +1,5 @@
 {
-  "status": "RESEARCH_ONLY_NO_APPROVED_TRAINING_EXPORT",
+  "status": "LIFECYCLE_V3_ACTIVE_RESEARCH_ONLY",
   "do_not_glob_repository_jsonl_files": true,
   "legacy_cohort": {
     "events": 24,
@@ -30,5 +30,17 @@
   "cross_dataset_semantic_deduplication": "pending; ID count does not imply statistical independence",
   "outcome_and_timing_audits_are_forbidden_model_inputs": true,
   "qwen_experiment_cap_usd": 5,
-  "qwen_experiment_inference_spend_usd": 0
+  "qwen_experiment_inference_spend_usd": 0,
+  "active_dataset": {
+    "directory": "lifecycle_v3",
+    "active_questions": "lifecycle_v3/active_questions_REVIEW_ONLY.jsonl",
+    "input_candidate_file": "lifecycle_v3/checkpoint_packets_REVIEW_ONLY.jsonl",
+    "approved_export": "lifecycle_v3/approved_training_export.jsonl",
+    "status_file": "lifecycle_v3/STATUS.json",
+    "readiness_report": "lifecycle_v3/README.md",
+    "active_events": 147,
+    "checkpoint_candidates": 2324,
+    "approved_training_records": 0
+  },
+  "previous_branches_are_frozen_audit_inputs_not_active_training_exports": true
 }
