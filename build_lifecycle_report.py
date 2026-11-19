@@ -20,7 +20,7 @@ def main():
   if not h['reviewed_evidence_timeline']:lines+=['No curator-reviewed event evidence has yet been admitted.']
   missing=[p for p in ['early','middle','late'] if not counts[p]];gap=dict(event_key=h['event_key'],verified_onset=h['event_onset_verified'],reviewed_capture_versions_by_phase=dict(counts),missing_phases=missing,coverage_certified=False,first_public_resolution_time_verified=False,independent_label_verified=h['source_verified_label']);gaps.append(gap)
   lines+=['',f"Reviewed capture coverage: early={counts['early']}, middle={counts['middle']}, late={counts['late']}. This measures available versions, not narrative sufficiency.",'', 'Terminal label audit (DO NOT PROMPT): '+('independently source-adjudicated; see isolated adjudication records.' if h['source_verified_label'] else 'provider-reported only; independent adjudication pending.'),'']
- (OUT/'EVENT_HISTORIES_DO_NOT_PROMPT.md').write_text('\n'.join(lines)+'\n')
+ (OUT/'EVENT_HISTORIES_DO_NOT_PROMPT.md').write_text('\n'.join(lines).rstrip()+'\n')
  (OUT/'coverage_gaps_DO_NOT_PROMPT.json').write_text(json.dumps(gaps,indent=2)+'\n')
  status=json.loads((OUT/'STATUS.json').read_text());acq=json.loads((OUT/'archive_acquisition_DO_NOT_PROMPT.json').read_text());counts=collections.Counter(r.get('status','unknown') for r in acq)
  plan=json.loads((OUT/'archive_collection_plan_DO_NOT_PROMPT.json').read_text());queue=json.loads((OUT/'reading_queue_DO_NOT_PROMPT.json').read_text())

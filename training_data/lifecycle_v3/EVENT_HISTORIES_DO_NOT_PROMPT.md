@@ -1896,4 +1896,3 @@ No curator-reviewed event evidence has yet been admitted.
 Reviewed capture coverage: early=0, middle=0, late=0. This measures available versions, not narrative sufficiency.
 
 Terminal label audit (DO NOT PROMPT): provider-reported only; independent adjudication pending.
-
