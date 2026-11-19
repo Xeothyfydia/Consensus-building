@@ -33,16 +33,18 @@ OPINIONS=[
 ('92c5747b','411962',['four different sections of the U.S. Code','political appointees'], 'Plaintiff unions and employee groups','public','The plaintiffs argue the Schedule Policy/Career definition unlawfully reaches career employees.', ['They cite statutory uses of the same policy-related terminology for political appointees.','They allege the agency failed to consider those statutory conflicts.'], 'Litigants’ published legal allegations, not adjudicated findings or an independent forecast of an injunction.', 'Interested plaintiffs; stakeholder classification.',None),
 ]
 
+from lifecycle_readiness_source_reviews import EXTRA_FACTS,EXTRA_OPINIONS,PUBLICATION_DATES
+
 def reviewed_additions(queue,validate,root):
  facts=[];opinions=[]
  def source(prefix,url,locators,minimum):
-  matches=[r for r in queue if r['event_key'].startswith('btf3:'+prefix) and url in r['url'] and (not minimum or r['capture_timestamp']>=minimum) and all(x in (root/r['reading_file']).read_text() for x in locators)]
+  matches=[r for r in queue if r['event_key'].startswith(prefix if ':' in prefix else 'btf3:'+prefix) and url in r['url'] and (not minimum or r['capture_timestamp']>=minimum) and all(x in (root/r['reading_file']).read_text() for x in locators)]
   if not matches:raise ValueError('Missing curator-selected body '+prefix+' '+url)
   return min(matches,key=lambda r:r['capture_timestamp'])
  def common(r,locators,suffix):
   n={k:r[k] for k in ['event_key','url','capture_timestamp','payload_sha256','payload_file','reading_file']};n.update(source_id='lifecycle-'+suffix,archive_url='https://web.archive.org/web/'+r['capture_timestamp']+'/'+r['url'],supporting_text_locators=locators,publication_date_claim=None,dating_basis='Archive capture establishes availability. Earlier event dates are not earlier publication proof.',review_status='curator_reviewed_paraphrase');return n
- for i,(prefix,url,locators,summary,limits,minimum) in enumerate(FACTS):
-  n=common(source(prefix,url,locators,minimum),locators,'fact-'+prefix+'-'+str(i));n.update(summary=summary,limits=limits);validate(n);facts.append(n)
- for i,(prefix,url,locators,author,kind,argument,reasons,limits,expertise,minimum) in enumerate(OPINIONS):
+ for i,(prefix,url,locators,summary,limits,minimum) in enumerate(FACTS+EXTRA_FACTS):
+  n=common(source(prefix,url,locators,minimum),locators,'fact-'+prefix+'-'+str(i));n.update(summary=summary,limits=limits,publication_date_claim=PUBLICATION_DATES.get((prefix,url)));validate(n);facts.append(n)
+ for i,(prefix,url,locators,author,kind,argument,reasons,limits,expertise,minimum) in enumerate(OPINIONS+EXTRA_OPINIONS):
   r=source(prefix,url,locators,minimum);n=common(r,locators,'argument-'+prefix+'-'+str(i));n.update(kind=kind,author=author,published_argument=argument,published_reasons=reasons,limits=limits,expertise_basis=expertise,independence_group=r['url'],uncapped_weight=3.0 if kind=='expert' else 1.0,probability=None,probability_not_stated=True);validate(n);opinions.append(n)
  return facts,opinions

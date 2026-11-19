@@ -4,9 +4,22 @@ from build_lifecycle_dataset import AS_OF,time
 OUT=Path(__file__).resolve().parent/'training_data/lifecycle_v3'
 def rows(name):return list(map(json.loads,(OUT/name).read_text().splitlines()))
 class LifecycleTests(unittest.TestCase):
+ def test_forecast_windows_start_at_source_bound_forecasting_anchors(self):
+  from build_lifecycle_episode_anchors import validate_anchor
+  anchors={r['event_key']:r for r in json.loads((OUT/'forecast_episode_anchors_DO_NOT_PROMPT.json').read_text())}
+  for c in json.loads((OUT/'event_window_controls_DO_NOT_PROMPT.json').read_text()):
+   anchor=anchors[c['event_key']];validate_anchor(anchor)
+   self.assertEqual(time(c['history_start_proposal_utc']),time(anchor['forecast_start_utc']))
+   self.assertLessEqual(time(c['earlier_background_start_proposal_utc']),time(c['history_start_proposal_utc']))
+ def test_original_forecasts_without_defensible_pre_resolution_windows_are_quarantined(self):
+  removed=json.loads((OUT/'removed_events_DO_NOT_PROMPT.json').read_text())
+  quarantined=[r for r in removed if r['removal_category']=='forecast_date_not_verifiably_before_resolution']
+  self.assertEqual(len(quarantined),8)
+  checkpoints={r['event_key'] for r in rows('checkpoint_packets_REVIEW_ONLY.jsonl')}
+  self.assertFalse(checkpoints&{r['event_key'] for r in quarantined})
  def test_removed_events_cannot_enter_active_or_checkpoint_exports(self):
   active={r['event_key'] for r in rows('active_questions_REVIEW_ONLY.jsonl')};removed={r['event_key'] for r in json.loads((OUT/'removed_events_DO_NOT_PROMPT.json').read_text())}
-  self.assertEqual(len(active),147);self.assertEqual(len(removed),13);self.assertFalse(active&removed)
+  self.assertEqual(len(active),139);self.assertEqual(len(removed),21);self.assertFalse(active&removed)
   self.assertEqual({r['event_key'] for r in rows('checkpoint_packets_REVIEW_ONLY.jsonl')}-active,set())
   for prefix in ['btf3:c8fd01f6','btf3:9aa90ddb','btf3:f3d67bd2','metaculus:44553','kalshi:CONTROLS-2026-D']:
    self.assertTrue(any(k.startswith(prefix) for k in removed))

@@ -10,6 +10,8 @@ SPECS=[
 ('c28c7171','bills/4080/stages','12 February 2026','The archived Representation of the People Bill stages page records first reading on February 12, second reading on March 2, and reintroduction on May 14. Report stage still has no announced date in this capture.','Future stage dates on the page are explicitly provisional; no eventual passage is inferred.'),
 ]
 def validate(r):
+ from build_lifecycle_dataset import capture,time
+ if r.get('publication_date_claim') and time(r['publication_date_claim'])>capture(r):raise ValueError('Publication claim is after archived capture')
  body=(ROOT/r['payload_file']).read_bytes()
  if hashlib.sha256(body).hexdigest()!=r['payload_sha256']:raise ValueError('Payload hash mismatch')
  restrictions=OUT/'source_review_decisions_DO_NOT_PROMPT.json'

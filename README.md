@@ -2,7 +2,7 @@
 
 Research into whether dated human commentary and consensus-informed revisions improve AI event forecasts. The current work builds a retrospective politics/current-events training corpus from BTF-3, alongside earlier ForecastBench pilots.
 
-**Current status (19 November 2026):** The active lifecycle edition contains 147 research events (94 BTF-3), with 13 unsuitable or disputed events excluded and 2,358 proposed checkpoints. Forty-one active events have source-supported labels; zero events have certified full-duration coverage and the approved training export is empty. See the [lifecycle coverage report](training_data/lifecycle_v3/README.md) and [active corpus registry](training_data/ACTIVE_CORPUS.json). Earlier editions remain frozen audit inputs. This data pass made no model calls and spent $0.
+**Current status (19 November 2026):** The active lifecycle edition contains 139 research events (86 BTF-3), with 21 events excluded or quarantined and 1,243 proposed checkpoints. Forty-two active labels passed source-document checks; coverage reviews and model targets remain incomplete, so the approved training export is empty. Coverage follows the forecasting period, with earlier history retained as background. See the [lifecycle coverage report](training_data/lifecycle_v3/README.md), [release criteria](training_data/lifecycle_v3/RELEASE_CRITERIA.md), and [active corpus registry](training_data/ACTIVE_CORPUS.json). Earlier editions remain frozen audit inputs. This data pass made no model calls and spent $0.
 
 The original four-question pilot, its free-only runner, and its [protocol](PROTOCOL.md) are retained below as historical experiment documentation. Their model restrictions do not describe the current Qwen authorization.
 

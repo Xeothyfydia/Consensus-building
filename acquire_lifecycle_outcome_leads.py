@@ -38,6 +38,10 @@ def get(url):
  return r
 if __name__=='__main__':
  CACHE.mkdir(exist_ok=True,parents=True)
- with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:records=list(pool.map(get,URLS))
+ path=OUT/'outcome_followup_acquisition_DO_NOT_PROMPT.json'
+ records=json.loads(path.read_text()) if path.exists() else []
+ extra=OUT/'outcome_gap_source_urls_DO_NOT_PROMPT.json'
+ urls=URLS+(json.loads(extra.read_text()) if extra.exists() else []);done={r['source_url'] for r in records}
+ with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:records+=list(pool.map(get,[u for u in urls if u not in done]))
  (OUT/'outcome_followup_acquisition_DO_NOT_PROMPT.json').write_text(json.dumps(records,indent=2)+'\n')
  for r in records:print(r['status'],r['source_url'],r.get('reading_file'))

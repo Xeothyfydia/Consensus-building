@@ -14,6 +14,18 @@ def jsonl(name,data):(OUT/name).write_text(''.join(json.dumps(r,ensure_ascii=Fal
 def time(s):
  t=dt.datetime.fromisoformat(str(s).replace('Z','+00:00'));return t.replace(tzinfo=dt.timezone.utc) if t.tzinfo is None else t.astimezone(dt.timezone.utc)
 def capture(r):return dt.datetime.strptime(r['capture_timestamp'],'%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
+def bind_document_groups(sources):
+ """Merge document aliases without splitting previously established dependencies."""
+ parent={}
+ def find(x):
+  parent.setdefault(x,x)
+  if parent[x]!=x:parent[x]=find(parent[x])
+  return parent[x]
+ for r in sources:
+  url=r.get('url','unknown-source').rstrip('/');group=r.get('independence_group',url)
+  a,b=find('url:'+url),find('group:'+group)
+  if a!=b:parent[max(a,b)]=min(a,b)
+ for r in sources:r['independence_group']=find('url:'+r.get('url','unknown-source').rstrip('/'))
 # Conservative removal from the active edition, without silently rewriting targets.
 EXCLUDE={
 'btf3:c8fd01f6':'City of Marktredwitz named with farmer docket 9 A 1.26; city docket is 9 A 2.26.',
@@ -29,6 +41,9 @@ EXCLUDE={
 'kalshi:KXFLPROPERTYTAX-26NOV03':'Pinned amendment title and live legislative identifier conflict; exact target remains unverified.',
 'kalshi:KXBULGARIAPRES-26NOV15-IYOT':'Provider settlement precedes the reported election; target/date pairing remains disputed.',
 'metaculus:44553':'2026 annual window remains open; claimed early positive inflation resolution lacks independent support.'}
+# No defensible pre-resolution window at the supplied BTF-3 reference date.
+TIMING_EXCLUDE=['b941b355','cce974e6','d22bd1f1','d8d1e6cc','df373a42','e7bc952c','f7aa0547','98ece8d0']
+EXCLUDE.update({'btf3:'+key:'Supplied benchmark reference is at or after the source-supported conservative resolution bound. Earlier hypothetical forecasts are not substitutes for a verifiable original forecasting window; timezone/timing clarification is required for reinstatement.' for key in TIMING_EXCLUDE})
 # These are *possible first-decisive-day* safety bounds, not certified first-public hours.
 # An endpoint-day midnight excludes the whole day from forecasts, conservatively.
 EARLY={
@@ -74,9 +89,25 @@ def build():
  for p in legacy_packets:
   for field,kind in [('factual_sources','fact'),('analyst_sources','expert'),('public_sources','public')]:
    for r in p.get(field,[]):sources[p['event_key']].append(dict(r,kind=kind,event_key=p['event_key']))
+ # Restore attribution stripped by older packet schemas, using exact archived identity.
+ reviewed_identity={(r['source_id'],r['payload_sha256'],r['capture_timestamp'],r['url']):r for r in rows('reviewed_sources.jsonl')}
+ classifications=[]
+ for key,ss in sources.items():
+  for source in ss:
+   original=reviewed_identity.get((source['source_id'],source['payload_sha256'],source['capture_timestamp'],source['url']),{})
+   for field in ['author','publication_date','reported_probability','reported_event','exact_event_match_verified','commentator_tier','expertise_evidence','limitations','counterarguments','independence_group']:
+    if original.get(field) is not None:source.setdefault(field,original[field])
+   if source.get('reported_probability') is not None:
+    source['probability_owner']=source.get('author') or 'Source-attributed analyst; identity review pending';source['reported_probability_is_consensus']=False
+   if 'whitehouse.senate.gov' in source['url'] and source['kind']=='expert':
+    classifications.append(dict(event_key=key,source_id=source['source_id'],old_kind='expert',new_kind='public',reason='Senator’s advocacy press release is an interested stakeholder view.',forecast_input_forbidden=True));source.update(kind='public',author='Senator Sheldon Whitehouse / Senate office',uncapped_weight=1.0)
+   if 'mi5.gov.uk/threats-and-advice/terrorism-threat-levels' in source['url'] and source['kind']=='expert':
+    classifications.append(dict(event_key=key,source_id=source['source_id'],old_kind='expert',new_kind='fact',reason='Official current threat-level reporting is a state-of-the-world fact, not an independent probability forecast.',forecast_input_forbidden=True));source['kind']='fact'
+ write('source_classification_corrections_DO_NOT_PROMPT.json',classifications)
  excluded_versions={(r['event_key'],r['payload_sha256']) for r in read('lifecycle_v3/source_review_decisions_DO_NOT_PROMPT.json',[])}
  for key,ss in sources.items():
   sources[key]=list({(r['payload_sha256'],r['kind'],r.get('author')):r for r in ss if r.get('capture_timestamp') and r.get('payload_sha256') and (key,r['payload_sha256']) not in excluded_versions}.values())
+  bind_document_groups(sources[key])
  inventory=[]
  for e in btf:inventory.append(dict(event_key=e['event_key'],question=e['question'],criteria=e['resolution_criteria'],branch='btf3',first_question_reference=e['information_cutoff_utc'],provider_end=e['expected_resolution_date'],family=e['correlation_cluster'],raw=e))
  for e in co:
@@ -95,6 +126,9 @@ def build():
  for p in stubs:
   proxies[p['event_key']].append(dict(value_as_recorded=p['dated_market_value'],observed_at_utc=p['market_value_observed_at'],available_no_later_than_utc=max(time(p['market_value_observed_at']),time(p['information_cutoff_utc'])).isoformat(),type='benchmark_reported_crowd_or_market_proxy',exact_target_match=None,expert_consensus=False,human_only_participation_verified=False,availability_basis='Conservative original pinned-snapshot checkpoint; exact market/human participation audit pending.'))
  for key,pr in proxies.items():proxies[key]=list({json.dumps(r,sort_keys=True):r for r in pr}.values())
+ from build_lifecycle_episode_anchors import validate_anchor
+ anchors={r['event_key']:r for r in read('lifecycle_v3/forecast_episode_anchors_DO_NOT_PROMPT.json',[])}
+ for r in anchors.values():validate_anchor(r)
  onsets={r['event_key']:r for r in read('lifecycle_v3/onset_reviews_DO_NOT_PROMPT.json',[])}
  active=[];excluded=[];controls=[];plans=[];histories=[];packets=[];core=[]
  for e in inventory:
@@ -102,7 +136,7 @@ def build():
   # Actual event resolution is distinct from a market's possibly later close.
   future=end>AS_OF
   if reason or future:
-   excluded.append(dict(event_key=key,question=e['question'],branch=e['branch'],reason=reason or 'Reported resolution is in the future as of the Singapore-date audit.',removal_category='unverified_early_resolution_with_future_contingency' if key in ['metaculus:44553','kalshi:CONTROLS-2026-D'] else 'future_resolution' if future else 'unsuitable_or_disputed_question_event',raw_record_retained_for_audit=True,forecast_input_forbidden=True));continue
+   excluded.append(dict(event_key=key,question=e['question'],branch=e['branch'],reason=reason or 'Reported resolution is in the future as of the Singapore-date audit.',removal_category='forecast_date_not_verifiably_before_resolution' if any(key.startswith('btf3:'+p) for p in TIMING_EXCLUDE) else 'unverified_early_resolution_with_future_contingency' if key in ['metaculus:44553','kalshi:CONTROLS-2026-D'] else 'future_resolution' if future else 'unsuitable_or_disputed_question_event',raw_record_retained_for_audit=True,forecast_input_forbidden=True));continue
   first=time(e['first_question_reference']);ss=sources[key];dates=[]
   for r in ss:
    day=r.get('publication_date_claim') or r.get('publication_date')
@@ -114,10 +148,17 @@ def build():
     except ValueError:pass
   start=min([first]+dates+([time(e['raw']['dataset_date_cutoff_start'])] if e['branch']=='btf3' else []))
   if key in onsets:start=time(onsets[key]['episode_start_date'])
+  background_start=start
+  start=time(anchors[key]['forecast_start_utc']) if key in anchors else first
+  background_start=min(background_start,start)
   # BTF-3 has naive expected dates, not verified end-of-day timestamps.
   scope_end=btf_deadline_end(e) if e['branch']=='btf3' else end
+  if key in verified and verified[key].get('actual_resolution_date'):scope_end=time(verified[key]['actual_resolution_date'])+dt.timedelta(days=1)
+  if key in verified and verified[key].get('outcome_verified_by_date'):scope_end=time(verified[key]['outcome_verified_by_date'])+dt.timedelta(days=1)
   boundary=scope_end;basis='provider_deadline_or_resolution_day_requires_temporal_review'
-  if key in old_bounds:boundary=min(boundary,time(old_bounds[key]));basis='existing_conservative_timing_review'
+  if key in verified and verified[key].get('actual_resolution_date'):boundary=min(boundary,time(verified[key]['actual_resolution_date']));basis='source_adjudicated_decision_day_conservative_midnight'
+  if key in verified and verified[key].get('conservative_forecast_exclusion_utc'):boundary=min(boundary,time(verified[key]['conservative_forecast_exclusion_utc']));basis='source_adjudicated_conservative_bound'
+  if key in old_bounds and not (verified.get(key,{}).get('supersedes_provider_resolution_date') or verified.get(key,{}).get('supersedes_conservative_timing_bound')):boundary=min(boundary,time(old_bounds[key]));basis='existing_conservative_timing_review'
   if key in court_days:boundary=min(boundary,time(court_days[key]));basis='official_court_decision_day_conservative_midnight'
   for prefix,day in EARLY.items():
    if key.startswith('btf3:'+prefix):boundary=min(boundary,time(day));basis='documented_possible_decisive_day_conservative_midnight'
@@ -125,7 +166,7 @@ def build():
   public=dict(event_key=key,question=e['question'],resolution_criteria=e['criteria'],branch=e['branch'],correlation_family=e['family'],training_ready=False,model_test_allowed=False)
   active.append(public)
   if key in verified:core.append(public)
-  control=dict(event_key=key,history_start_proposal_utc=start.isoformat(),start_basis='source_supported_operational_episode_start' if key in onsets else 'provider_research_window_or_earliest_reviewed_relevant_document_or_first_question_reference_NOT_verified_onset',event_onset_verified=key in onsets,operational_start_definition=onsets[key]['episode_start_definition'] if key in onsets else None,original_question_reference_utc=first.isoformat(),provider_resolution_or_deadline_utc=end.isoformat(),history_collection_end_exclusive_utc=scope_end.isoformat(),forecast_exclusion_at_or_after_utc=boundary.isoformat(),forecast_boundary_basis=basis,source_verified_label=key in verified,exact_first_public_resolution_time_verified=False,forecast_input_forbidden=True)
+  control=dict(event_key=key,history_start_proposal_utc=start.isoformat(),forecast_episode_scope='first_dated_forecasting_reference_or_verified_platform_publication_through_resolution',forecast_start_anchor_verified=key in anchors,forecast_start_anchor_sha256=anchors[key]['source_payload_sha256'] if key in anchors else None,forecast_anchor_type=anchors[key]['anchor_type'] if key in anchors else None,earlier_background_start_proposal_utc=background_start.isoformat(),start_basis='source_bound_forecasting_episode_anchor' if key in anchors else 'first_recovered_question_reference_needs_provenance_review',event_onset_verified=key in onsets,onset_proof_sha256=onsets[key]['payload_sha256'] if key in onsets else None,operational_start_definition=onsets[key]['episode_start_definition'] if key in onsets else None,original_question_reference_utc=first.isoformat(),provider_resolution_or_deadline_utc=end.isoformat(),history_collection_end_exclusive_utc=scope_end.isoformat(),forecast_exclusion_at_or_after_utc=boundary.isoformat(),forecast_boundary_basis=basis,source_verified_label=key in verified,exact_first_public_resolution_time_verified=False,forecast_input_forbidden=True)
   controls.append(control)
   # Weekly cadence covers early/middle/late history; add final pre-boundary day and original reference if safe.
   cuts={start+dt.timedelta(seconds=1),max(start+dt.timedelta(seconds=1),boundary-dt.timedelta(days=1))}
@@ -133,7 +174,7 @@ def build():
   while t<boundary:cuts.add(t);t+=dt.timedelta(days=7)
   if start<first<boundary:cuts.add(first)
   ordered=sorted(t for t in cuts if start<t<boundary)
-  if not ordered:control['history_start_proposal_utc']=None;control['start_basis']='No supported pre-resolution start yet; explicit onset/source research required.'
+  if not ordered:control['no_supported_pre_resolution_window']=True;control['start_basis']='Source-bound forecasting reference retained, but it provides no usable pre-resolution checkpoint; recover earlier question publication or clarify timing.'
   gaps=[]
   for i,cut in enumerate(ordered):
    sf=[r for r in ss if capture(r)<cut];facts=[r for r in sf if r['kind']=='fact'];experts=[r for r in sf if r['kind']=='expert'];publics=[r for r in sf if r['kind']=='public'];cp=key+'@life-'+cut.strftime('%Y%m%dT%H%M%S')
@@ -143,7 +184,7 @@ def build():
    for r in experts+publics:r['argument_priority_weight']=r['uncapped_weight']*min(1.0,3.0/totals[r['independence_group']]) if totals[r['independence_group']] else 0.0
    def prompt_source(r):
     # Explicit whitelist: no label metadata, original overviews, histories or endpoint controls.
-    return {k:r[k] for k in ['source_id','url','archive_url','capture_timestamp','payload_sha256','author','summary','published_argument','published_reasons','limits','limitations','counterarguments_and_limits','expertise_basis','kind','independence_group','uncapped_weight','argument_priority_weight'] if k in r}
+    return {k:r[k] for k in ['source_id','url','archive_url','capture_timestamp','payload_sha256','author','summary','published_argument','published_reasons','limits','limitations','counterarguments_and_limits','expertise_basis','kind','independence_group','uncapped_weight','argument_priority_weight','reported_probability','reported_event','exact_event_match_verified','probability_owner','reported_probability_is_consensus'] if k in r}
    blockers=['event_onset_and_target_availability_review_pending','first_decisive_signal_and_timezone_review_pending','narrative_coverage_not_certified','teacher_targets_missing','teacher_knowledge_cutoff_alignment_pending']
    if key not in verified:blockers.append('independent_label_adjudication_pending')
    if not facts:blockers.append('no_reviewed_facts_at_checkpoint')
@@ -156,5 +197,6 @@ def build():
  status=dict(as_of_singapore='2026-11-19',source_inventory_events=len(inventory),active_events=len(active),active_btf3_events=sum(r['branch']=='btf3' for r in active),removed_events=len(excluded),removal_categories=dict(collections.Counter(r['removal_category'] for r in excluded)),source_verified_label_core_events=len(core),new_lifecycle_reviewed_factual_notes=len(read('lifecycle_v3/reviewed_fact_specs.json',[])),new_lifecycle_reviewed_arguments=len(read('lifecycle_v3/reviewed_opinion_specs.json',[])),lifecycle_checkpoint_candidates=len(packets),checkpoints_with_reviewed_facts=sum(bool(r['reviewed_factual_notes']) for r in packets),checkpoints_with_expert_arguments=sum(bool(r['expert_opinions']) for r in packets),events_with_verified_onset=sum(c['event_onset_verified'] for c in controls),events_with_certified_full_duration_coverage=0,approved_training_records=0,model_calls=0,inference_spend_usd=0,training_ready=False)
  write('STATUS.json',status)
  registry=read('ACTIVE_CORPUS.json');registry['status']='LIFECYCLE_V3_ACTIVE_RESEARCH_ONLY';registry['active_dataset']=dict(directory='lifecycle_v3',active_questions='lifecycle_v3/active_questions_REVIEW_ONLY.jsonl',input_candidate_file='lifecycle_v3/checkpoint_packets_REVIEW_ONLY.jsonl',approved_export='lifecycle_v3/approved_training_export.jsonl',status_file='lifecycle_v3/STATUS.json',readiness_report='lifecycle_v3/README.md',active_events=len(active),checkpoint_candidates=len(packets),approved_training_records=0);registry['previous_branches_are_frozen_audit_inputs_not_active_training_exports']=True;(DATA/'ACTIVE_CORPUS.json').write_text(json.dumps(registry,indent=2)+'\n')
- print(json.dumps(status,indent=2))
+ from audit_lifecycle_release import main as audit_release
+ audit_release()
 if __name__=='__main__':build()
