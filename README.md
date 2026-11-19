@@ -2,7 +2,7 @@
 
 Research into whether dated human commentary and consensus-informed revisions improve AI event forecasts. The current work builds a retrospective politics/current-events training corpus from BTF-3, alongside earlier ForecastBench pilots.
 
-**Current status (19 November 2026):** 100 BTF-3 events inventoried, 31 source-supported outcome labels, and zero approved training records. See the [latest verification report](training_data/btf3/VERIFICATION_PROGRESS_2026-11-19.md) and [active corpus registry](training_data/ACTIVE_CORPUS.json). Historical evidence and outcomes are kept separate. Qwen3.5-9B has a user-authorized $5 experiment cap; this data-verification pass spent $0.
+**Current status (19 November 2026):** 100 BTF-3 events inventoried, 40 source-supported outcome labels, and zero approved training records. See the [latest verification report](training_data/btf3/VERIFICATION_CONTINUATION_2026-11-19.md) and [active corpus registry](training_data/ACTIVE_CORPUS.json). Historical evidence and outcomes are kept separate. Qwen3.5-9B has a user-authorized $5 experiment cap; this data-verification pass spent $0.
 
 The original four-question pilot, its free-only runner, and its [protocol](PROTOCOL.md) are retained below as historical experiment documentation. Their model restrictions do not describe the current Qwen authorization.
 

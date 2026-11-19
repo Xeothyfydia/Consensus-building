@@ -124,7 +124,10 @@ CONFIRMED.update({
 def read(name):return json.loads((OUT/name).read_text())
 def write(name,value):(OUT/name).write_text(json.dumps(value,indent=2,ensure_ascii=False)+'\n')
 def main():
- es=list(map(json.loads,(OUT/'selected_event_packets_REVIEW_ONLY.jsonl').read_text().splitlines()));labels={r['event_key']:r for r in map(json.loads,(OUT/'outcomes_DO_NOT_PROMPT.jsonl').read_text().splitlines())};sources=read('remaining_outcome_acquisition_DO_NOT_PROMPT.json')+read('followup_outcome_acquisition_DO_NOT_PROMPT.json');existing=read('court_label_adjudications_DO_NOT_PROMPT.json')+read('other_label_adjudications_DO_NOT_PROMPT.json');prior={r['event_key']:r for r in existing};new=[];reviews=[]
+ es=list(map(json.loads,(OUT/'selected_event_packets_REVIEW_ONLY.jsonl').read_text().splitlines()));labels={r['event_key']:r for r in map(json.loads,(OUT/'outcomes_DO_NOT_PROMPT.jsonl').read_text().splitlines())};sources=read('remaining_outcome_acquisition_DO_NOT_PROMPT.json')+read('followup_outcome_acquisition_DO_NOT_PROMPT.json');existing=read('court_label_adjudications_DO_NOT_PROMPT.json')+read('other_label_adjudications_DO_NOT_PROMPT.json');
+ if (OUT/'round2_outcome_acquisition_DO_NOT_PROMPT.json').exists():sources+=read('round2_outcome_acquisition_DO_NOT_PROMPT.json')
+ if (OUT/'round2_label_adjudications_DO_NOT_PROMPT.json').exists():existing+=read('round2_label_adjudications_DO_NOT_PROMPT.json')
+ prior={r['event_key']:r for r in existing};new=[];reviews=[]
  for i,e in enumerate(es):
   key=e['event_key'];sha=hashlib.sha256(e['resolution_criteria'].encode()).hexdigest();ss=[s for s in sources if s['event_key']==key]
   if key in prior:status='previously_source_verified_by_curator';reason=prior[key]['reason']
@@ -144,6 +147,6 @@ def main():
  status=[{k:r[k] for k in ['event_key','criteria_sha256','adjudication_status']} for r in existing+new];write('label_adjudication_status.json',status)
  # Value-free exclusion registry used only by packet gates. No outcome prose enters inputs.
  write('outcome_review_exclusions.json',[dict(event_key=es[i]['event_key'],status='excluded_pending_outcome_or_target_review',all_checkpoints_excluded=True) for i in [46,73,91,96]])
- write('OUTCOME_REVIEW_STATUS.json',dict(review_date='2026-11-19',reviewer='AI-assisted curator; no independent human certification',model_spend_scope='This verification pass; no inference requests',events_triaged=len(reviews),source_verified_labels=len(status),new_source_verified_labels=len(new),review_status_counts=dict(collections.Counter(r['review_status'] for r in reviews)),outcome_sources_are_for_adjudication_only=True,training_ready=False,model_requests=0,model_spend_usd=0))
+ write('OUTCOME_REVIEW_STATUS.json',dict(review_date='2026-11-19',reviewer='AI-assisted curator; no independent human certification',model_spend_scope='This verification pass; no inference requests',events_triaged=len(reviews),source_verified_labels=len(status),first_extended_pass_labels=len(new),continuation_labels=len(read('round2_label_adjudications_DO_NOT_PROMPT.json')) if (OUT/'round2_label_adjudications_DO_NOT_PROMPT.json').exists() else 0,review_status_counts=dict(collections.Counter(r['review_status'] for r in reviews)),outcome_sources_are_for_adjudication_only=True,training_ready=False,model_requests=0,model_spend_usd=0))
  print(json.dumps(read('OUTCOME_REVIEW_STATUS.json'),indent=2))
 if __name__=='__main__':main()

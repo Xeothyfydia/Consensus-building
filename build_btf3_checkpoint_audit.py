@@ -38,7 +38,7 @@ def main():
    for o in oo:o['argument_priority_weight']=o['uncapped_weight']*min(1,3/totals[o['independence_group']]) if totals[o['independence_group']] else 0
    settled=any(x['event_key']==key and x.get('exclude_at_or_after_utc',x.get('known_decisive_no_later_than_utc')) and cutoff>=time(x.get('exclude_at_or_after_utc',x.get('known_decisive_no_later_than_utc'))) for x in quarantine)
    provisional=any(key+':tminus'+str(offset) in x.get('quarantine_checkpoint_ids',[]) for x in quarantine)
-   blockers=['first_decisive_signal_review_incomplete','timezone_review_pending','exact_numeric_human_consensus_missing','teacher_targets_missing']
+   blockers=['curator_narrative_coverage_review_incomplete','first_decisive_signal_review_incomplete','timezone_review_pending','exact_numeric_human_consensus_missing','teacher_targets_missing']
    verified_label=labels.get(key,{})
    if verified_label.get('adjudication_status')!='source_verified_by_curator' or verified_label.get('criteria_sha256')!=hashlib.sha256(e['resolution_criteria'].encode()).hexdigest():blockers.append('independent_label_adjudication_pending')
    if key in target_exclusions:blockers.append('ambiguous_target_excluded')

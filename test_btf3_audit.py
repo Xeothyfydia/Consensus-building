@@ -23,7 +23,7 @@ class BTF3AuditTests(unittest.TestCase):
   excluded={(r['event_key'],r['payload_sha256']) for r in json.loads((OUT/'source_exclusions.json').read_text())}
   def visit(value):
    if isinstance(value,dict):
-    self.assertFalse({'resolution','resolution_explanation','sota_forecast_probability','dataset_overview'}&value.keys())
+    self.assertFalse({'resolution','resolution_explanation','sota_forecast_probability','dataset_overview','adjudicated_label','provider_label','supporting_sources'}&value.keys())
     for v in value.values():visit(v)
    elif isinstance(value,list):
     for v in value:visit(v)
@@ -66,8 +66,8 @@ class BTF3AuditTests(unittest.TestCase):
  def test_source_checked_labels_bound_to_exact_criteria(self):
   import hashlib
   es={p['event_key']:p for p in map(json.loads,(OUT/'selected_event_packets_REVIEW_ONLY.jsonl').read_text().splitlines())}
-  reviews=json.loads((OUT/'court_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'other_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'extended_label_adjudications_DO_NOT_PROMPT.json').read_text())
-  self.assertEqual(len(reviews),31)
+  reviews=json.loads((OUT/'court_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'other_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'extended_label_adjudications_DO_NOT_PROMPT.json').read_text())+json.loads((OUT/'round2_label_adjudications_DO_NOT_PROMPT.json').read_text())
+  self.assertEqual(len(reviews),40)
   for r in reviews:
    self.assertTrue(r['forecast_input_forbidden']);self.assertTrue(r['agrees_with_provider'])
    self.assertEqual(r['criteria_sha256'],hashlib.sha256(es[r['event_key']]['resolution_criteria'].encode()).hexdigest())
@@ -95,3 +95,31 @@ class BTF3AuditTests(unittest.TestCase):
   self.assertEqual(len(reviews),100)
   disputed=next(r for r in reviews if r['event_key'].startswith('btf3:9df9e8a6'))
   self.assertEqual(disputed['review_status'],'provider_label_disputed_pending_designated_source')
+
+ def test_round2_adjudications_validate_each_supporting_source(self):
+  import hashlib
+  for r in json.loads((OUT/'round2_label_adjudications_DO_NOT_PROMPT.json').read_text()):
+   self.assertTrue(r['forecast_input_forbidden'])
+   for source in r['supporting_sources']:
+    payload=(ROOT/source['payload_file']).read_bytes()
+    self.assertEqual(hashlib.sha256(payload).hexdigest(),source['payload_sha256'])
+    body=json.dumps(json.loads(payload),ensure_ascii=False) if source['support_format']=='decoded_json' else (ROOT/source['reading_file']).read_text()
+    body=' '.join(body.split()).casefold()
+    self.assertTrue(all(' '.join(x.split()).casefold() in body for x in source['support_locators']))
+ def test_source_removals_have_event_specific_reviewed_replacements(self):
+  ledger=json.loads((OUT/'evidence_coverage_by_event.json').read_text())
+  affected=[r for r in ledger if r['excluded_source_versions_this_pass']]
+  self.assertEqual(len(affected),16)
+  for r in affected:
+   self.assertTrue(r['new_reviewed_source_versions'])
+   self.assertFalse(r['previously_reviewed_sources_no_longer_admitted'])
+   self.assertFalse(r['training_ready'])
+   for checkpoint in r['checkpoint_coverage']:
+    self.assertFalse(checkpoint['curator_narrative_adequacy_certified'])
+ def test_shared_report_arguments_are_dependence_capped(self):
+  packets=list(map(json.loads,(OUT/'checkpoint_packets_REVIEW_ONLY.jsonl').read_text().splitlines()))
+  for p in packets:
+   totals={}
+   for r in p['expert_opinions']+p['public_or_stakeholder_opinions']:
+    totals[r['independence_group']]=totals.get(r['independence_group'],0)+r['argument_priority_weight']
+   self.assertTrue(all(t<=3+1e-9 for t in totals.values()))

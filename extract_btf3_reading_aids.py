@@ -11,7 +11,7 @@ def main():
  rows=json.loads((OUT/'opinion_archive_acquisition.json').read_text())
  extra=OUT/'overview_citation_acquisition.json'
  if extra.exists():rows+=json.loads(extra.read_text())
- for filename in ['audit_source_acquisition.json','supplemental_source_acquisition.json']:
+ for filename in ['audit_source_acquisition.json','supplemental_source_acquisition.json','replacement_source_acquisition.json']:
   extra=OUT/filename
   if extra.exists():rows+=json.loads(extra.read_text())
  folder=ROOT/'work/btf3/reading';folder.mkdir(exist_ok=True);queue=[]
