@@ -1,0 +1,667 @@
+[
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260605T065815",
+    "status": "approved",
+    "input_sha256": "cf67163573894b26aa3b62ae80b63d90aa3ba487d7b42838277b00c8d4b97f1c",
+    "raw_model_outputs_sha256": "e8ec3e42f2486d080f89876b51a29d476ff0b2333969f4859a6301ae97bd55aa",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.95,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "The Watson report describes Mississippi’s five-business-day receipt rule and the conflict between state discretion and the challengers’ reading of federal election-day statutes.",
+          "effect": "Defines the disputed statutory question; it does not establish the Supreme Court’s final holding."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "WTTW reports Illinois’s postmark-and-late-receipt policy and attributes competing local responses to the Mississippi litigation.",
+          "effect": "Supplies state-policy context, not a national vote forecast or a guarantee of preemption."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "Kang argues a restrictive ruling would have limited aggregate reach but still exclude some otherwise-countable ballots.",
+          "effect": "This is analysis of possible voter impact, not a prediction of how the justices will rule."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "corrected": {
+      "probability": 0.62,
+      "consensus_probability_used": 0.62,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "This uncertain impression is already represented in the baseline; repeating it is not new evidence for an adjustment."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "WTTW reports Illinois’s postmark-and-late-receipt policy and attributes competing local responses to the Mississippi litigation.",
+          "effect": "The countervailing context also remains in the baseline. The independent AI probability alone is not sufficient evidence of a missed fact, so retain the baseline."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260612T065815",
+    "status": "approved",
+    "input_sha256": "f071e85222a3471b81ba6466a5facb1a7696b0281c0046372014836b8d185145",
+    "raw_model_outputs_sha256": "4c57da88eedea49e78bec00da08fc3a4f192adcc59284a21344654cb21ad6486",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.35,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "The Watson report describes Mississippi’s five-business-day receipt rule and the conflict between state discretion and the challengers’ reading of federal election-day statutes.",
+          "effect": "Defines the disputed statutory question; it does not establish the Supreme Court’s final holding."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "WTTW reports Illinois’s postmark-and-late-receipt policy and attributes competing local responses to the Mississippi litigation.",
+          "effect": "Supplies state-policy context, not a national vote forecast or a guarantee of preemption."
+        },
+        {
+          "source_id": "lifecycle-fact-f4e752d2-30",
+          "evidence": "The archived CRS briefing describes the district court and Fifth Circuit disagreement, Mississippi’s election-day postmark and five-business-day receipt rule, and Supreme Court oral argument on March 23. The dispute concerns statutory preemption, with competing meanings of when an election is completed.",
+          "effect": "A district-court/appellate disagreement is not a circuit split. The merits remain disputed; a procedural disposition is still possible."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "corrected": {
+      "probability": 0.55,
+      "consensus_probability_used": 0.55,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "This uncertain impression is already represented in the baseline; repeating it is not new evidence for an adjustment."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "The countervailing context also remains in the baseline. The independent AI probability alone is not sufficient evidence of a missed fact, so retain the baseline."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260619T065815",
+    "status": "approved",
+    "input_sha256": "0cd964265f3dd98b96389d314b249a90d5d636e37e02223bd582ecb7f13c9e98",
+    "raw_model_outputs_sha256": "ceaa68b05bbd45f821aca56ee78028ef33b30d36b38f6b329f7ad8915b805add",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.35,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "The Watson report describes Mississippi’s five-business-day receipt rule and the conflict between state discretion and the challengers’ reading of federal election-day statutes.",
+          "effect": "Defines the disputed statutory question; it does not establish the Supreme Court’s final holding."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "WTTW reports Illinois’s postmark-and-late-receipt policy and attributes competing local responses to the Mississippi litigation.",
+          "effect": "Supplies state-policy context, not a national vote forecast or a guarantee of preemption."
+        },
+        {
+          "source_id": "lifecycle-fact-f4e752d2-30",
+          "evidence": "The archived CRS briefing describes the district court and Fifth Circuit disagreement, Mississippi’s election-day postmark and five-business-day receipt rule, and Supreme Court oral argument on March 23. The dispute concerns statutory preemption, with competing meanings of when an election is completed.",
+          "effect": "A district-court/appellate disagreement is not a circuit split. The merits remain disputed; a procedural disposition is still possible."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.58,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "corrected": {
+      "probability": 0.58,
+      "consensus_probability_used": 0.58,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "This uncertain impression is already represented in the baseline; repeating it is not new evidence for an adjustment."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "The countervailing context also remains in the baseline. The independent AI probability alone is not sufficient evidence of a missed fact, so retain the baseline."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260626T065815",
+    "status": "approved",
+    "input_sha256": "942ec357c36913cfdffa554b0db42aa1eea1325e86e07ececbca84b94783d36d",
+    "raw_model_outputs_sha256": "fdb3900e763b4977e6719504c18d91cc8d95b1cd10b2aefecc58cd636f6f06d7",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.15,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "The Watson report describes Mississippi’s five-business-day receipt rule and the conflict between state discretion and the challengers’ reading of federal election-day statutes.",
+          "effect": "Defines the disputed statutory question; it does not establish the Supreme Court’s final holding."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "WTTW reports Illinois’s postmark-and-late-receipt policy and attributes competing local responses to the Mississippi litigation.",
+          "effect": "Supplies state-policy context, not a national vote forecast or a guarantee of preemption."
+        },
+        {
+          "source_id": "lifecycle-fact-f4e752d2-30",
+          "evidence": "The archived CRS briefing describes the district court and Fifth Circuit disagreement, Mississippi’s election-day postmark and five-business-day receipt rule, and Supreme Court oral argument on March 23. The dispute concerns statutory preemption, with competing meanings of when an election is completed.",
+          "effect": "A district-court/appellate disagreement is not a circuit split. The merits remain disputed; a procedural disposition is still possible."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "corrected": {
+      "probability": 0.55,
+      "consensus_probability_used": 0.55,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "This uncertain impression is already represented in the baseline; repeating it is not new evidence for an adjustment."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "The countervailing context also remains in the baseline. The independent AI probability alone is not sufficient evidence of a missed fact, so retain the baseline."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260628T000000",
+    "status": "approved",
+    "input_sha256": "24a09ab50c434179fe7df4a7108f19bb87555afb0bed47a15de85c292d33bb04",
+    "raw_model_outputs_sha256": "b3880db8e84f72f4e2bfba8e57cab0664a0a646c2632c58766d2894190f99320",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.35,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "The Watson report describes Mississippi’s five-business-day receipt rule and the conflict between state discretion and the challengers’ reading of federal election-day statutes.",
+          "effect": "Defines the disputed statutory question; it does not establish the Supreme Court’s final holding."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "WTTW reports Illinois’s postmark-and-late-receipt policy and attributes competing local responses to the Mississippi litigation.",
+          "effect": "Supplies state-policy context, not a national vote forecast or a guarantee of preemption."
+        },
+        {
+          "source_id": "lifecycle-fact-f4e752d2-30",
+          "evidence": "The archived CRS briefing describes the district court and Fifth Circuit disagreement, Mississippi’s election-day postmark and five-business-day receipt rule, and Supreme Court oral argument on March 23. The dispute concerns statutory preemption, with competing meanings of when an election is completed.",
+          "effect": "A district-court/appellate disagreement is not a circuit split. The merits remain disputed; a procedural disposition is still possible."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "corrected": {
+      "probability": 0.55,
+      "consensus_probability_used": 0.55,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "This uncertain impression is already represented in the baseline; repeating it is not new evidence for an adjustment."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "The countervailing context also remains in the baseline. The independent AI probability alone is not sufficient evidence of a missed fact, so retain the baseline."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260523T124109",
+    "status": "approved",
+    "input_sha256": "f45574ff6aee256eb0c95b3c9539f7e07a0e2e352c5775573fc6f2261ecee3c3",
+    "raw_model_outputs_sha256": "525c88991ae7aae0a409e069166d64747aef9ef012d728751a9c14ab0dd000b1",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.15,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible.",
+          "effect": "Negotiation remains possible, but this packet does not establish an accepted deal or an accepting membership ballot."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-31",
+          "evidence": "The government’s archived March offer proposes staged pay-scale reform, reimbursement of exam fees, access to training places and a new industrial-relations committee.",
+          "effect": "Documents a proposed package; proposal terms alone do not establish acceptance."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-15",
+          "evidence": "The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot.",
+          "effect": "This is a January industrial-action mandate reported on an April page, not actual strike participation or a vote against an unspecified future offer."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Bbaeaa449e2826e",
+          "evidence": "The union rejects the credibility of the pay offer while saying its door remains open for talks.",
+          "effect": "The union’s stated objection concerns the earlier offer. Its willingness to talk leaves a possible path to negotiation, without quantified acceptance odds."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "Earlier workforce concerns supply context, not a forecast of an as-yet-unspecified later proposal or vote."
+        }
+      ],
+      "limitations": [
+        "This probability is AI synthesis, not measured human consensus.",
+        "No representative membership polling or numerical settlement forecast is supplied in these sources.",
+        "The dated packet does not establish later developments; absence from this packet is not proof that no negotiations or offers exist elsewhere."
+      ]
+    },
+    "corrected": {
+      "probability": 0.15,
+      "consensus_probability_used": 0.15,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible.",
+          "effect": "This possibility and the absence of demonstrated acceptance are already represented in the baseline; neither supplies a new supported gap."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-15",
+          "evidence": "The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot.",
+          "effect": "The strike mandate is not an accepting-deal ballot. Avoid treating it as proof of future rejection and retain the baseline absent additional evidence."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260530T124109",
+    "status": "approved",
+    "input_sha256": "24c60bab167159e9b0a90dc98d47ef9aef0642d4d927f56ce077098c5abe2ed9",
+    "raw_model_outputs_sha256": "904cb01f655f1cb7896cdd39f9ae489278bdef0c60c7d322e4285e3dd3687cb4",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.15,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible.",
+          "effect": "Negotiation remains possible, but this packet does not establish an accepted deal or an accepting membership ballot."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-31",
+          "evidence": "The government’s archived March offer proposes staged pay-scale reform, reimbursement of exam fees, access to training places and a new industrial-relations committee.",
+          "effect": "Documents a proposed package; proposal terms alone do not establish acceptance."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-15",
+          "evidence": "The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot.",
+          "effect": "This is a January industrial-action mandate reported on an April page, not actual strike participation or a vote against an unspecified future offer."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Bbaeaa449e2826e",
+          "evidence": "The union rejects the credibility of the pay offer while saying its door remains open for talks.",
+          "effect": "The union’s stated objection concerns the earlier offer. Its willingness to talk leaves a possible path to negotiation, without quantified acceptance odds."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "Earlier workforce concerns supply context, not a forecast of an as-yet-unspecified later proposal or vote."
+        }
+      ],
+      "limitations": [
+        "This probability is AI synthesis, not measured human consensus.",
+        "No representative membership polling or numerical settlement forecast is supplied in these sources.",
+        "The dated packet does not establish later developments; absence from this packet is not proof that no negotiations or offers exist elsewhere."
+      ]
+    },
+    "corrected": {
+      "probability": 0.15,
+      "consensus_probability_used": 0.15,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible.",
+          "effect": "This possibility and the absence of demonstrated acceptance are already represented in the baseline; neither supplies a new supported gap."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-15",
+          "evidence": "The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot.",
+          "effect": "The strike mandate is not an accepting-deal ballot. Avoid treating it as proof of future rejection and retain the baseline absent additional evidence."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260606T124109",
+    "status": "approved",
+    "input_sha256": "99de83fcd7386d0e95f9a3c0ea6ad7e1a9e84db7fe8ced198a2b1db503d3d445",
+    "raw_model_outputs_sha256": "9f8d668c575226c9f972c0b2f03b341d936c19a0491b7e8ea27ec5f87bfbf7ed",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.15,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible.",
+          "effect": "Negotiation remains possible, but this packet does not establish an accepted deal or an accepting membership ballot."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-31",
+          "evidence": "The government’s archived March offer proposes staged pay-scale reform, reimbursement of exam fees, access to training places and a new industrial-relations committee.",
+          "effect": "Documents a proposed package; proposal terms alone do not establish acceptance."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-15",
+          "evidence": "The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot.",
+          "effect": "This is a January industrial-action mandate reported on an April page, not actual strike participation or a vote against an unspecified future offer."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Bbaeaa449e2826e",
+          "evidence": "The union rejects the credibility of the pay offer while saying its door remains open for talks.",
+          "effect": "The union’s stated objection concerns the earlier offer. Its willingness to talk leaves a possible path to negotiation, without quantified acceptance odds."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "Earlier workforce concerns supply context, not a forecast of an as-yet-unspecified later proposal or vote."
+        }
+      ],
+      "limitations": [
+        "This probability is AI synthesis, not measured human consensus.",
+        "No representative membership polling or numerical settlement forecast is supplied in these sources.",
+        "The dated packet does not establish later developments; absence from this packet is not proof that no negotiations or offers exist elsewhere."
+      ]
+    },
+    "corrected": {
+      "probability": 0.15,
+      "consensus_probability_used": 0.15,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible.",
+          "effect": "This possibility and the absence of demonstrated acceptance are already represented in the baseline; neither supplies a new supported gap."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-15",
+          "evidence": "The April BMA page announced April 7–13 strike action and recorded 93.4% support among valid votes in its January industrial-action ballot.",
+          "effect": "The strike mandate is not an accepting-deal ballot. Avoid treating it as proof of future rejection and retain the baseline absent additional evidence."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260620T124109",
+    "status": "approved",
+    "input_sha256": "65396f4ccbd57f7692036e8bb861dc0132e9c35eb5f5338c455ba9e71535cebb",
+    "raw_model_outputs_sha256": "e49e903c80107f4d99297eda571aa301fe396a26fb91bfe3c33d82b57e10e5b4",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.85,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The proposed deal and scheduled ballot provide a timely path to acceptance. A strike pause does not establish voting intentions or the eventual majority."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-33",
+          "evidence": "The January 27 Nuffield statement identifies the Medical Training (Prioritisation) Bill as due for Commons debate and describes a proposal to prioritise UK medical graduates for training. This is earlier policy-process context, not any later negotiating offer or acceptance vote.",
+          "effect": "This is earlier policy context, not evidence that the later offer has been accepted."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The proposal addresses pay, fees and training and puts acceptance to members before the deadline, but the vote result is unknown."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-22",
+          "evidence": "The health secretary advocates accepting the revised offer and says it will not improve further.",
+          "effect": "The government favours acceptance; its bargaining advocacy is not representative membership polling."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "This earlier workforce analysis identifies background issues. It predates the revised offer and is not criticism of that offer or a forecast of the ballot."
+        }
+      ],
+      "limitations": [
+        "The probability is AI-synthesized, not an observed expert/crowd estimate.",
+        "The supplied current statements are government/NHS advocacy; direct current union reasoning, representative membership sentiment and numerical analyst odds are missing.",
+        "The ballot is scheduled to close before the deadline. There is no additional mandatory waiting period in the supplied criteria, but schedules do not eliminate all uncertainty."
+      ]
+    },
+    "corrected": {
+      "probability": 0.62,
+      "consensus_probability_used": 0.62,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The baseline already includes the strike pause, revised terms and ballot schedule. Double-counting those facts does not justify an upward adjustment, and a pause is not a vote for acceptance."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "The older expert commentary is not a verdict on the revised offer. Correct that attribution while retaining the probability: no additional source establishes a supported numerical adjustment."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260625T000000",
+    "status": "approved",
+    "input_sha256": "df3522ab14a1a632a9918697b8c2446c7a86bb9fd93c0151c399a702fb63e97b",
+    "raw_model_outputs_sha256": "950c6cf57f466cfdbbc6c706a54c28490c475134177cb3b7fb7b1cf86fdf9784",
+    "model_provenance_sha256": "53c907734db592bd0c72f811fb671741cfaed19f7b28ac6fdd98ab3d1ffce246",
+    "initial": {
+      "probability": 0.85,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The proposed deal and scheduled ballot provide a timely path to acceptance. A strike pause does not establish voting intentions or the eventual majority."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-33",
+          "evidence": "The January 27 Nuffield statement identifies the Medical Training (Prioritisation) Bill as due for Commons debate and describes a proposal to prioritise UK medical graduates for training. This is earlier policy-process context, not any later negotiating offer or acceptance vote.",
+          "effect": "This is earlier policy context, not evidence that the later offer has been accepted."
+        }
+      ]
+    },
+    "baseline": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The proposal addresses pay, fees and training and puts acceptance to members before the deadline, but the vote result is unknown."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-22",
+          "evidence": "The health secretary advocates accepting the revised offer and says it will not improve further.",
+          "effect": "The government favours acceptance; its bargaining advocacy is not representative membership polling."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "This earlier workforce analysis identifies background issues. It predates the revised offer and is not criticism of that offer or a forecast of the ballot."
+        }
+      ],
+      "limitations": [
+        "The probability is AI-synthesized, not an observed expert/crowd estimate.",
+        "The supplied current statements are government/NHS advocacy; direct current union reasoning, representative membership sentiment and numerical analyst odds are missing.",
+        "The ballot is scheduled to close before the deadline. There is no additional mandatory waiting period in the supplied criteria, but schedules do not eliminate all uncertainty."
+      ]
+    },
+    "corrected": {
+      "probability": 0.62,
+      "consensus_probability_used": 0.62,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The baseline already includes the strike pause, revised terms and ballot schedule. Double-counting those facts does not justify an upward adjustment, and a pause is not a vote for acceptance."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "The older expert commentary is not a verdict on the revised offer. Correct that attribution while retaining the probability: no additional source establishes a supported numerical adjustment."
+        }
+      ]
+    },
+    "correction_action": "retain_baseline",
+    "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+    "review_rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+  }
+]

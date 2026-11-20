@@ -1,0 +1,93 @@
+{
+  "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260625T000000",
+  "stage": "initial",
+  "request_sha256": "4ed9399741e9ed5e6511066fe08e97ae95a0221c2c0093f65d497b427aaaa999",
+  "attempts": [
+    {
+      "at": "2026-11-20T01:16:20.928759+00:00",
+      "request_sha256": "4ed9399741e9ed5e6511066fe08e97ae95a0221c2c0093f65d497b427aaaa999",
+      "request": {
+        "model": "qwen/qwen3.5-9b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Forecast only from the dated evidence provided. No browsing or outside outcome knowledge. Return JSON and brief cited evidence summaries, not hidden reasoning. Distinguish your probability from any source opinion. Earlier statements may concern superseded proposals."
+          },
+          {
+            "role": "user",
+            "content": "Estimate the event probability independently, using only these facts. Return probability and 1–3 reasons; each reason has source_id, evidence (short paraphrase), and effect (why it matters).\n{\"question\": \"Will the UK government and the BMA reach a formal agreement to end the resident doctor pay dispute between May 12 and July 1, 2026?\", \"resolution_criteria\": \"This question resolves **Yes** if a formal agreement between the British Medical Association (BMA) and the UK government (Department of Health and Social Care) to end the current resident doctor pay dispute in England is reached on or after May 12, 2026, and on or before July 1, 2026 (by 23:59 UTC on July 1, 2026).\\n\\nA \\\"formal agreement\\\" requires BOTH of the following:\\n1. The BMA leadership/resident doctors' committee and the government must announce a deal (e.g., a joint statement, signed memorandum of understanding, or equivalent); AND\\n2. The deal must be put to BMA resident doctor membership for a ballot, and the membership must vote to accept it.\\n\\nIf condition (1) is met but a membership ballot has not concluded by 23:59 UTC on July 1, 2026, or the membership votes to reject the deal, the question resolves **No**.\\n\\nIf no such agreement is announced by the deadline, the question resolves **No**.\\n\\n**Resolution sources:**\\n- GOV.UK newsroom: https://www.gov.uk/government/news\\n- BMA press releases: https://www.bma.org.uk/bma-media-centre\\n- Credible news reporting from outlets such as BBC News, The Guardian, Reuters, or The BMJ may be used as supplementary sources.\", \"information_cutoff_utc\": \"2026-06-25T00:00:00+00:00\", \"reviewed_factual_notes\": [{\"source_id\": \"lifecycle-fact-8d2bc0c7-32\", \"summary\": \"The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.\", \"capture_timestamp\": \"20260619160103\"}, {\"source_id\": \"lifecycle-fact-8d2bc0c7-33\", \"summary\": \"The January 27 Nuffield statement identifies the Medical Training (Prioritisation) Bill as due for Commons debate and describes a proposal to prioritise UK medical graduates for training. This is earlier policy-process context, not any later negotiating offer or acceptance vote.\", \"capture_timestamp\": \"20260415062507\"}]}\nSource-review clarification: Use the current revised-offer and ballot facts. The scheduled ballot closes before the resolution deadline: the gap after closure is headroom, not a new mandatory waiting period. January expert commentary is background, not an assessment of this revised offer. Do not invent extra ratification requirements."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 1400,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning": {
+          "effort": "none",
+          "exclude": true
+        },
+        "provider": {
+          "only": [
+            "deepinfra/bf16"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.2,
+            "completion": 0.3
+          }
+        }
+      },
+      "response_id": "gen-1795137381-CFk0rVYo8sEw5qVn1iiN",
+      "actual_model": "qwen/qwen3.5-9b",
+      "content": "{\n  \"probability\": 0.85,\n  \"reasons\": [\n    {\n      \"source_id\": \"lifecycle-fact-8d2bc0c7-32\",\n      \"evidence\": \"A revised offer was announced on June 19, 2026, with a membership ballot opened June 18 and scheduled to close June 26, 2026.\",\n      \"effect\": \"The ballot closes well before the July 1, 2026 deadline, providing sufficient time for the BMA to announce results and confirm acceptance, satisfying the 'formal agreement' criteria.\"\n    },\n    {\n      \"source_id\": \"lifecycle-fact-8d2bc0c7-32\",\n      \"evidence\": \"The June 19 announcement explicitly states that planned strikes are cancelled pending the outcome of this specific ballot.\",\n      \"effect\": \"Cancellation of strikes indicates a high likelihood that the membership will accept the deal to restore normal operations, reducing the risk of a rejection vote.\"\n    },\n    {\n      \"source_id\": \"lifecycle-fact-8d2bc0c7-32\",\n      \"evidence\": \"The offer includes significant concessions such as pay-scale reform, fee reimbursement, and 4,500 new training posts.\",\n      \"effect\": \"The comprehensiveness of the revised terms suggests a strong incentive for the BMA membership to vote in favor, increasing the probability of a successful resolution.\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 779,
+        "completion_tokens": 335,
+        "total_tokens": 1114,
+        "cost": 0.00012815,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00012815,
+          "upstream_inference_prompt_cost": 7.79e-05,
+          "upstream_inference_completions_cost": 5.025e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "validation_errors": []
+    }
+  ],
+  "status": "ok",
+  "output": {
+    "probability": 0.85,
+    "reasons": [
+      {
+        "source_id": "lifecycle-fact-8d2bc0c7-32",
+        "evidence": "A revised offer was announced on June 19, 2026, with a membership ballot opened June 18 and scheduled to close June 26, 2026.",
+        "effect": "The ballot closes well before the July 1, 2026 deadline, providing sufficient time for the BMA to announce results and confirm acceptance, satisfying the 'formal agreement' criteria."
+      },
+      {
+        "source_id": "lifecycle-fact-8d2bc0c7-32",
+        "evidence": "The June 19 announcement explicitly states that planned strikes are cancelled pending the outcome of this specific ballot.",
+        "effect": "Cancellation of strikes indicates a high likelihood that the membership will accept the deal to restore normal operations, reducing the risk of a rejection vote."
+      },
+      {
+        "source_id": "lifecycle-fact-8d2bc0c7-32",
+        "evidence": "The offer includes significant concessions such as pay-scale reform, fee reimbursement, and 4,500 new training posts.",
+        "effect": "The comprehensiveness of the revised terms suggests a strong incentive for the BMA membership to vote in favor, increasing the probability of a successful resolution."
+      }
+    ]
+  },
+  "terminal_failure": false
+}

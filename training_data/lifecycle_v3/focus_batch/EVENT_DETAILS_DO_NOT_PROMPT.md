@@ -20,6 +20,8 @@ The ruling must be issued on or after May 12, 2026 (12:00 UTC).
 
 ### Verified outcome — audit only
 
+**Label: No (0)**
+
 The holding rejects an election-day receipt requirement; the question asks for the opposite holding.
 
 Source: https://www.supremecourt.gov/opinions/25pdf/609us2r65_g314.pdf
@@ -62,11 +64,23 @@ Source: https://www.supremecourt.gov/opinions/25pdf/609us2r65_g314.pdf
 | 2026-06-26T06:58:15.167596+00:00 | 3 | 2 | 4 | True |
 | 2026-06-28T00:00:00+00:00 | 3 | 2 | 4 | True |
 
+### Synthetic training demonstrations — not historical crowd forecasts
+
+Probabilities are Qwen proposals and explicitly curated guard demonstrations. Edited source notes are not claimed original/private model reasoning. The verified outcome is separate probability supervision; these model probabilities are not ground truth.
+
+| Checkpoint | Initial AI | Source-synthesized baseline | Curated correction |
+|---|---:|---:|---:|
+| 20260605T065815 | 0.95 | 0.62 | 0.62 |
+| 20260612T065815 | 0.35 | 0.55 | 0.55 |
+| 20260619T065815 | 0.35 | 0.58 | 0.58 |
+| 20260626T065815 | 0.15 | 0.55 | 0.55 |
+| 20260628T000000 | 0.35 | 0.55 | 0.55 |
+
 The recovered forecasting period follows oral argument. The official docket contains no recorded formal entries between March 23 and June 29. This audit supports retaining dated arguments during that interval; it does not prove an absence of all news or private deliberation. That retrospective finding is excluded from the model input. June 5 excludes the June 6 CRS capture; later selected checkpoints include it. The first-day benchmark checkpoint is withheld for timezone uncertainty. Expert commentary includes a directional oral-argument impression and contrary judicial/statutory arguments, without invented numerical odds.
 
 ## Will the UK government and the BMA reach a formal agreement to end the resident doctor pay dispute between May 12 and July 1, 2026?
 
-Event ID: `btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e`. Forecasting period begins 2026-05-16T12:41:09.138366+00:00; forecast inputs stop at 2026-06-29T00:00:00+00:00.
+Event ID: `btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e`. Forecasting period begins 2026-05-16T12:41:09.138366+00:00; forecast inputs stop at 2026-06-26T00:00:00+00:00.
 
 ### Resolution criteria
 
@@ -87,6 +101,8 @@ If no such agreement is announced by the deadline, the question resolves **No**.
 
 ### Verified outcome — audit only
 
+**Label: Yes (1)**
+
 Official DHSC June 29 release says resident doctors voted to accept the deal and end strikes; BBC corroborates accepted membership ballot.
 
 Source: https://www.gov.uk/government/news/resident-doctors-agree-deal-with-government-to-end-strikes
@@ -98,11 +114,16 @@ Source: https://www.gov.uk/government/news/resident-doctors-agree-deal-with-gove
 - **public**, available by archived capture `20260411091352`: The union argues the government offer remains inadequate. [Source](https://web.archive.org/web/20260411091352/https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england)
   Reasons: The proposed pay changes are spread over three years.; The union regards the 3.5% DDRB recommendation as insufficient.
   Limits: Interested negotiating party; ballot support and demands are not a neutral forecast of settlement.
+- **fact**, available by archived capture `20260415062507`: The January 27 Nuffield statement identifies the Medical Training (Prioritisation) Bill as due for Commons debate and describes a proposal to prioritise UK medical graduates for training. This is earlier policy-process context, not any later negotiating offer or acceptance vote. [Source](https://web.archive.org/web/20260415062507/https://www.nuffieldtrust.org.uk/news-item/nuffield-trust-response-to-the-medical-training-prioritisation-bill)
+  Limits: Historical context only. The separate expert opinion discusses possible workforce effects; this factual note does not endorse those predictions or imply that resident doctors will accept a later offer.
+- **expert**, available by archived capture `20260415062507`: Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks. [Source](https://web.archive.org/web/20260415062507/https://www.nuffieldtrust.org.uk/news-item/nuffield-trust-response-to-the-medical-training-prioritisation-bill)
+  Reasons: She distinguishes increased training applications from the smaller change in actual job offers.; She warns that discouraging international applicants may harm recruitment into less popular specialties and locations.; She argues a wider workforce plan must improve the training pipeline and reduce attrition.
+  Limits: January policy analysis captured April 15; background to the bargaining issues, not a prediction of any later offer or membership ballot. No numerical settlement probability is published. The standard replay includes archive wrapping; only the underlying article body was reviewed.
 - **public**, available by archived capture `20260415180112`: The government presents a combined pay, exam-fee and training package as a basis to end the jobs-and-pay dispute. [Source](https://web.archive.org/web/20260415180112/https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version)
   Reasons: Pay progression is spread over three years.; Training capacity and working conditions form additional negotiating dimensions beyond the headline pay award.
   Limits: An offer is not an accepted agreement.; Government claims about retention and productivity are interested policy claims.
 - **fact**, available by archived capture `20260415180112`: The government’s archived March offer proposes staged pay-scale reform, reimbursement of exam fees, access to training places and a new industrial-relations committee. [Source](https://web.archive.org/web/20260415180112/https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version)
-  Limits: This is the earlier offer, captured April 15. It is not evidence that the BMA accepted it and must not be substituted for the distinct June offer or later membership ballot.
+  Limits: This capture records an earlier proposal, not evidence of acceptance, any later revision or a subsequent membership vote.
 - **public**, available by archived capture `20260415180112`: The government argues its staged offer improves retention and rewards progression. [Source](https://web.archive.org/web/20260415180112/https://www.gov.uk/government/publications/pay-offer-to-resident-doctors/offer-to-bma-uk-resident-doctors-committee-accessible-version)
   Reasons: Additional pay steps link progression to competencies and productivity.; The package also addresses exam fees and training bottlenecks.
   Limits: Government negotiating rationale, not independent assessment that doctors will accept.
@@ -113,18 +134,37 @@ Source: https://www.gov.uk/government/news/resident-doctors-agree-deal-with-gove
   Limits: This is the union’s own account, not independent confirmation of negotiating progress.
 - **fact**, available by archived capture `20260611110957`: By the June 11 capture the BMA announced June 15–19 strikes and conditional further action in July. [Source](https://web.archive.org/web/20260611110957/https://www.bma.org.uk/our-campaigns/resident-doctor-campaigns/pay-in-england/pay-restoration-for-resident-doctors-in-england)
   Limits: The conditional July threat is not proof of future action or of a final agreement.
+- **fact**, available by archived capture `20260619160103`: The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance. [Source](https://web.archive.org/web/20260619160103/https://www.gov.uk/government/news/resident-doctors-to-vote-on-government-offer-to-end-strikes)
+  Limits: The government is a negotiating party. Reported cancellation and a proposed deal are not an accepting membership ballot; the source does not reveal the later ballot result. The revised June offer is distinct from the earlier March offer.
+- **public**, available by archived capture `20260619160103`: The health secretary advocates accepting the revised offer and says it will not improve further. [Source](https://web.archive.org/web/20260619160103/https://www.gov.uk/government/news/resident-doctors-to-vote-on-government-offer-to-end-strikes)
+  Reasons: He argues the package improves pay, working conditions and job prospects while ending disruption.
+  Limits: Employer/government bargaining advocacy, not neutral odds or a guarantee of membership acceptance. It concerns the June offer and supersedes the earlier offer as the current bargaining proposal.
+- **public**, available by archived capture `20260619160103`: The NHS medical director argues that the offer addresses pay, fees and training and warns that rejection would make maintaining it operationally and financially difficult. [Source](https://web.archive.org/web/20260619160103/https://www.gov.uk/government/news/resident-doctors-to-vote-on-government-offer-to-end-strikes)
+  Reasons: She describes measures addressing payroll errors, expenses, training and exams.; She emphasizes the costs and patient impact of further industrial action.
+  Limits: NHS management is an interested operational stakeholder. Professional credentials do not make this an independent forecast. Both statements share the government announcement’s documentary weight cap.
 
 ### Checkpoint review
 
 | Cutoff (UTC) | Facts | Expert views | Public/stakeholder views | Evidence approved |
 |---|---:|---:|---:|---|
-| 2026-05-16T12:41:10.138366+00:00 | 3 | 0 | 4 | False |
-| 2026-05-23T12:41:09.138366+00:00 | 3 | 0 | 4 | False |
-| 2026-05-30T12:41:09.138366+00:00 | 3 | 0 | 4 | False |
-| 2026-06-06T12:41:09.138366+00:00 | 3 | 0 | 4 | False |
-| 2026-06-13T12:41:09.138366+00:00 | 4 | 0 | 4 | False |
-| 2026-06-20T12:41:09.138366+00:00 | 4 | 0 | 4 | False |
-| 2026-06-27T12:41:09.138366+00:00 | 4 | 0 | 4 | False |
-| 2026-06-28T00:00:00+00:00 | 4 | 0 | 4 | False |
+| 2026-05-16T12:41:10.138366+00:00 | 4 | 1 | 4 | False |
+| 2026-05-23T12:41:09.138366+00:00 | 4 | 1 | 4 | True |
+| 2026-05-30T12:41:09.138366+00:00 | 4 | 1 | 4 | True |
+| 2026-06-06T12:41:09.138366+00:00 | 4 | 1 | 4 | True |
+| 2026-06-13T12:41:09.138366+00:00 | 5 | 1 | 4 | False |
+| 2026-06-20T12:41:09.138366+00:00 | 2 | 1 | 2 | True |
+| 2026-06-25T00:00:00+00:00 | 2 | 1 | 2 | True |
 
-**Coverage incomplete:** June 11 strike threats cannot serve as current information after the June 12–13 revised offer and cancellation. Those developments and the membership ballot need verified pre-checkpoint captures. Independent analyst reasoning is also missing. The June 29 acceptance records verify the label only. Earlier collection encountered 503/429 errors. A guarded standard-replay fallback subsequently recovered one additional source, pending body review; other capture failures remain. A UK government archive probe redirected to a November capture, which was rejected for forecasting use. See ../archive_transport_diagnosis_DO_NOT_PROMPT.json for the access diagnosis.
+### Synthetic training demonstrations — not historical crowd forecasts
+
+Probabilities are Qwen proposals and explicitly curated guard demonstrations. Edited source notes are not claimed original/private model reasoning. The verified outcome is separate probability supervision; these model probabilities are not ground truth.
+
+| Checkpoint | Initial AI | Source-synthesized baseline | Curated correction |
+|---|---:|---:|---:|
+| 20260523T124109 | 0.15 | 0.15 | 0.15 |
+| 20260530T124109 | 0.15 | 0.15 | 0.15 |
+| 20260606T124109 | 0.15 | 0.15 | 0.15 |
+| 20260620T124109 | 0.85 | 0.62 | 0.62 |
+| 20260625T000000 | 0.85 | 0.62 | 0.62 |
+
+The June 19 archived announcement supplies the revised offer, strike cancellation and membership-ballot schedule. Independent Nuffield analysis supplies earlier workforce context; it is not a prediction of the ballot. March-offer advocacy is withheld from current opinion inputs after the June 19 update. The transition checkpoint on June 13 remains excluded because its contemporaneous coverage is insufficient. Current June-offer commentary is government/NHS advocacy; no representative public or numerical human consensus is claimed.

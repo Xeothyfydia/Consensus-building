@@ -55,7 +55,7 @@ Dataset release ready: **{release['release_ready']}**. Certified full-duration r
 
 The first-agent baseline may be explicitly AI-synthesized from published reasoning, with expert and public attribution retained. It must never be described as an observed human probability. Direct crowd/market controls require separately verified exact-target dated observations. Seven markets currently lack usable historical settlement rules; recovered current rules remain audit-only until their pre-checkpoint versions are verified.
 
-No new model calls were made; inference spending remains $0. Model identity and a defensible knowledge bound preceding each checkpoint are required for teacher generation. Initial estimates receive factual notes only; consensus-informed estimates also receive the separately constructed baseline and attributed reasoning. Outcome labels are isolated as supervision targets and never included in model inputs.
+The generation ledger records {status['model_calls']} model attempts and ${status['inference_spend_usd']:.6f} in reported charges in the current focused run. The durable cap is $5, conservatively including earlier tracked charges/reservations. Model identity and a defensible knowledge bound preceding each checkpoint are required for teacher generation. Initial estimates receive factual notes only; consensus-informed estimates also receive the separately constructed baseline and attributed reasoning. Outcome labels are isolated as supervision targets and never included in model inputs.
 
 ## Rebuild
 

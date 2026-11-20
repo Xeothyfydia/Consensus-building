@@ -1,0 +1,332 @@
+[
+  {
+    "artifact": "lifecycle_teacher_reviews_DO_NOT_PROMPT.json",
+    "record": {
+      "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260620T124109",
+      "input_sha256": "86b1d8412e07a726f86eae4e9ff37cb7a653d1e054b847df473edbcab016a7ff",
+      "initial_input_sha256": "a7b0b083efb601f2c72a8c394807ef8e4c13c08dd8e1b76cc8b46803dcfee89a",
+      "initial_estimate": {
+        "probability": 0.35,
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a membership ballot closing June 26, and strikes were cancelled pending the result.",
+            "effect": "This indicates active negotiation and a specific mechanism (ballot) to resolve the dispute, creating a narrow window for a 'Yes' outcome before the July 1 deadline."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA announced strikes for June 15\u201319 and conditional further action in July, showing the dispute remains unresolved and aggressive.",
+            "effect": "High strike activity and threats of continued action suggest significant resistance to the government's offer, increasing the likelihood of a ballot rejection or a failed deal."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-16",
+            "evidence": "The BMA described the April strike as the fifteenth round of action, indicating a prolonged and entrenched conflict.",
+            "effect": "The history of repeated strikes implies deep disagreement, making a rapid resolution within the remaining weeks of the timeline less probable."
+          }
+        ]
+      },
+      "corrected_estimate": {
+        "probability": 0.35,
+        "consensus_probability_used": 0.35,
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a ballot closing June 26, and strikes were cancelled pending the vote. The deadline for resolution is July 1, 2026.",
+            "effect": "Establishes a narrow window (approx. 5 days) for the ballot to conclude and be accepted before the July 1 deadline, creating a high risk of timing failure even if the deal is accepted."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA announced strikes for June 15\u201319 and threatened conditional further action in July, indicating ongoing industrial momentum and unresolved grievances as of early June.",
+            "effect": "Suggests deep entrenchment in the dispute; high strike participation (93.4% in Jan) and continued action imply the membership may reject the offer or demand more time, reducing the probability of a quick 'Yes' vote."
+          },
+          {
+            "source_id": "lifecycle-argument-8d2bc0c7-21",
+            "evidence": "Lucina Rolewicz (Nuffield Trust) argues the dispute involves training, jobs, and retention, not just pay, and warns that prioritizing UK graduates alone may not fix bottlenecks.",
+            "effect": "Highlights structural complexities beyond the financial offer; if the offer fails to address the broader workforce issues identified by experts, it lowers the probability of membership acceptance."
+          }
+        ]
+      },
+      "consensus_probability": 0.35,
+      "model_provenance": {
+        "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+        "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+        "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+        "served_weights_independently_attested": false,
+        "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+        "provider": "deepinfra/bf16",
+        "model_id": "qwen/qwen3.5-9b",
+        "input_price_ceiling_per_million": 0.2,
+        "output_price_ceiling_per_million": 0.3
+      },
+      "review_status": "awaiting_semantic_review"
+    },
+    "reason": "Prior packet became ineligible or changed during source-scope and ballot-timing review. The old version is retained for audit; current eligible versions were regenerated."
+  },
+  {
+    "artifact": "lifecycle_teacher_reviews_DO_NOT_PROMPT.json",
+    "record": {
+      "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260627T124109",
+      "input_sha256": "1f976fbb909cf1b47136be919d9643fad72e8ed16e46a6ed74ef34fe964778bb",
+      "initial_input_sha256": "0802d422488837731f0c4c88d6c740d4a96cd86aef52e26857b2f776394d3240",
+      "initial_estimate": {
+        "probability": 0.35,
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a membership ballot closing June 26, and strikes were cancelled pending the result.",
+            "effect": "This indicates a deal is imminent and the necessary first step (announcement) is underway, creating a narrow window for a formal agreement before the July 1 deadline."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA had previously announced conditional further strikes in July if no agreement was reached.",
+            "effect": "The cancellation of these planned strikes suggests the union is willing to pause action to allow the ballot to conclude, increasing the likelihood of a resolution within the timeframe."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The resolution criteria explicitly require the membership ballot to conclude with a vote to accept the deal by July 1.",
+            "effect": "Since the ballot closes June 26, the outcome is not guaranteed; the union could still vote to reject the offer or the process could be delayed, leading to a 'No' resolution."
+          }
+        ]
+      },
+      "corrected_estimate": {
+        "probability": 0.35,
+        "consensus_probability_used": 0.35,
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a membership ballot closing June 26, and strikes were cancelled pending the vote. The deadline for resolution is July 1, 2026.",
+            "effect": "Establishes a narrow window (approx. 5 days) for the ballot to conclude and be accepted before the July 1 deadline, creating a high risk of timing failure even if the deal is accepted."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA announced strikes for June 15\u201319 and threatened conditional further action in July, indicating ongoing industrial momentum and unresolved grievances despite the June 19 offer.",
+            "effect": "Suggests deep-seated dissatisfaction; the persistence of strike threats implies the membership may reject the offer or that the dispute is not easily resolved by the current package."
+          },
+          {
+            "source_id": "lifecycle-argument-8d2bc0c7-21",
+            "evidence": "Lucina Rolewicz (Nuffield Trust) argues the dispute involves training, jobs, and retention, warning that prioritizing UK graduates alone may not fix workforce bottlenecks.",
+            "effect": "Provides an independent expert perspective that the core issues extend beyond the specific pay/training offer, suggesting the proposal may be insufficient to secure a 'Yes' vote from the membership."
+          }
+        ]
+      },
+      "consensus_probability": 0.35,
+      "model_provenance": {
+        "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+        "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+        "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+        "served_weights_independently_attested": false,
+        "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+        "provider": "deepinfra/bf16",
+        "model_id": "qwen/qwen3.5-9b",
+        "input_price_ceiling_per_million": 0.2,
+        "output_price_ceiling_per_million": 0.3
+      },
+      "review_status": "awaiting_semantic_review"
+    },
+    "reason": "Prior packet became ineligible or changed during source-scope and ballot-timing review. The old version is retained for audit; current eligible versions were regenerated."
+  },
+  {
+    "artifact": "lifecycle_teacher_reviews_DO_NOT_PROMPT.json",
+    "record": {
+      "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260628T000000",
+      "input_sha256": "8ab487cf2e438da649ba6fed18231caca91ca1368d6f64a03e99a9c2ddb8f599",
+      "initial_input_sha256": "0402b62c3501ce0d32898891e916d90cb12cf8ba310a83927ec68a8e48329de9",
+      "initial_estimate": {
+        "probability": 0.35,
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a membership ballot closing June 26, and strikes were cancelled pending the result.",
+            "effect": "This indicates a deal is imminent and the necessary ballot process has started, creating a narrow window for a 'Yes' resolution before the July 1 deadline."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA announced strikes for June 15\u201319 and conditional further action in July, showing the dispute remains active and unresolved as of early June.",
+            "effect": "The persistence of strike threats and the lack of a confirmed agreement prior to the June 19 announcement suggest significant hurdles remain, lowering the probability of a successful final vote by the deadline."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-16",
+            "evidence": "In May, the BMA described the April strike as the fifteenth round of action, indicating a prolonged and entrenched conflict.",
+            "effect": "The history of repeated industrial action suggests deep disagreement, making it less likely that the membership will accept a deal quickly enough to meet the July 1 cutoff."
+          }
+        ]
+      },
+      "corrected_estimate": {
+        "probability": 0.35,
+        "consensus_probability_used": 0.42,
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a membership ballot closing June 26, and strikes were cancelled pending the result.",
+            "effect": "This confirms a formal agreement exists (Condition 1 met) and the ballot process has started, creating a narrow window for a 'Yes' resolution before the July 1 deadline."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA announced strikes for June 15\u201319 and conditional further action in July, showing the dispute remains active and unresolved as of early June.",
+            "effect": "The persistence of strike threats and the lack of a confirmed agreement prior to the June 19 announcement suggest significant hurdles remain, lowering the probability of a successful final vote by the deadline."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-16",
+            "evidence": "In May, the BMA described the April strike as the fifteenth round of action, indicating a prolonged and entrenched conflict.",
+            "effect": "The history of repeated industrial action suggests deep disagreement, making it less likely that the membership will accept a deal quickly enough to meet the July 1 cutoff."
+          }
+        ]
+      },
+      "consensus_probability": 0.42,
+      "model_provenance": {
+        "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+        "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+        "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+        "served_weights_independently_attested": false,
+        "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+        "provider": "deepinfra/bf16",
+        "model_id": "qwen/qwen3.5-9b",
+        "input_price_ceiling_per_million": 0.2,
+        "output_price_ceiling_per_million": 0.3
+      },
+      "review_status": "awaiting_semantic_review"
+    },
+    "reason": "Prior packet became ineligible or changed during source-scope and ballot-timing review. The old version is retained for audit; current eligible versions were regenerated."
+  },
+  {
+    "artifact": "constructed_baseline_reviews_DO_NOT_PROMPT.json",
+    "record": {
+      "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260620T124109",
+      "input_sha256": "17021d273d83725236380b836b259eaefc44f511f9385a90648981b2b52e2c29",
+      "baseline_type": "ai_synthesized_from_published_analysis",
+      "output": {
+        "probability": 0.35,
+        "is_observed_human_probability": false,
+        "limitations": "No independent polling data or historical strike resolution rates are available in the provided evidence to calibrate the likelihood of a membership ballot accepting a government offer. The evidence only confirms the offer exists and the ballot is open, not the voting outcome. Future events (ballot results) are not yet observed.",
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a ballot closing June 26, and strikes were cancelled pending the vote. The deadline for resolution is July 1, 2026.",
+            "effect": "Establishes the narrowest possible window (approx. 5 days) for the ballot to conclude and be accepted before the July 1 deadline, creating a high risk of timing failure even if the deal is accepted."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA announced strikes for June 15\u201319 and threatened conditional further action in July, indicating ongoing industrial momentum and unresolved grievances as of early June.",
+            "effect": "Suggests deep entrenchment in the dispute; high strike participation (93.4% in Jan) and continued action imply the membership may reject the offer or demand more time, reducing the probability of a quick 'Yes' vote."
+          },
+          {
+            "source_id": "lifecycle-argument-8d2bc0c7-21",
+            "evidence": "Lucina Rolewicz (Nuffield Trust) argues the dispute involves training, jobs, and retention, not just pay, and warns that prioritizing UK graduates alone may not fix bottlenecks.",
+            "effect": "Highlights structural complexities beyond the financial offer; if the offer fails to address the broader workforce issues identified by experts, it lowers the probability of membership acceptance."
+          }
+        ]
+      },
+      "model_provenance": {
+        "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+        "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+        "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+        "served_weights_independently_attested": false,
+        "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+        "provider": "deepinfra/bf16",
+        "model_id": "qwen/qwen3.5-9b",
+        "input_price_ceiling_per_million": 0.2,
+        "output_price_ceiling_per_million": 0.3
+      },
+      "review_status": "awaiting_semantic_review"
+    },
+    "reason": "Prior packet became ineligible or changed during source-scope and ballot-timing review. The old version is retained for audit; current eligible versions were regenerated."
+  },
+  {
+    "artifact": "constructed_baseline_reviews_DO_NOT_PROMPT.json",
+    "record": {
+      "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260627T124109",
+      "input_sha256": "10dbf0b65941cd03f58e0805bfe0b1c2cb206cadea4ce3f69e4a25c825309667",
+      "baseline_type": "ai_synthesized_from_published_analysis",
+      "output": {
+        "probability": 0.35,
+        "is_observed_human_probability": false,
+        "limitations": "No independent polling data or historical strike resolution rates are available in the provided evidence to calibrate the likelihood of a membership ballot accepting a government offer. The evidence only confirms the offer exists and the ballot is open, not the voting outcome. Future events (ballot results) are not yet observed.",
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a ballot closing June 26, and strikes were cancelled pending the vote. The deadline for resolution is July 1, 2026.",
+            "effect": "Establishes the narrowest possible window (approx. 5 days) for the ballot to conclude and be accepted before the July 1 deadline, creating a high risk of timing failure even if the deal is accepted."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "The BMA announced strikes for June 15\u201319 and threatened conditional further action in July, indicating ongoing industrial momentum and unresolved grievances despite the June 19 offer.",
+            "effect": "Suggests deep-seated dissatisfaction; the persistence of strike threats implies the membership may reject the offer or that the dispute is not easily resolved by the current package."
+          },
+          {
+            "source_id": "lifecycle-argument-8d2bc0c7-21",
+            "evidence": "Lucina Rolewicz (Nuffield Trust) argues the dispute involves training, jobs, and retention, warning that prioritizing UK graduates alone may not fix workforce bottlenecks.",
+            "effect": "Provides an independent expert perspective that the core issues extend beyond the specific pay/training offer, suggesting the proposal may be insufficient to secure a 'Yes' vote from the membership."
+          }
+        ]
+      },
+      "model_provenance": {
+        "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+        "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+        "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+        "served_weights_independently_attested": false,
+        "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+        "provider": "deepinfra/bf16",
+        "model_id": "qwen/qwen3.5-9b",
+        "input_price_ceiling_per_million": 0.2,
+        "output_price_ceiling_per_million": 0.3
+      },
+      "review_status": "awaiting_semantic_review"
+    },
+    "reason": "Prior packet became ineligible or changed during source-scope and ballot-timing review. The old version is retained for audit; current eligible versions were regenerated."
+  },
+  {
+    "artifact": "constructed_baseline_reviews_DO_NOT_PROMPT.json",
+    "record": {
+      "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260628T000000",
+      "input_sha256": "37923c219c80b2375424c722518a1ff942f65607c859331c279dc09120ebe6f0",
+      "baseline_type": "ai_synthesized_from_published_analysis",
+      "output": {
+        "probability": 0.42,
+        "is_observed_human_probability": false,
+        "limitations": "No independent polling data or historical strike-resolution rates are available in the provided evidence to calibrate the likelihood of the BMA membership accepting the June 19 offer. The evidence relies solely on the government's advocacy and the union's strike calendar, which indicates continued pressure rather than a confirmed deal.",
+        "reasons": [
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-32",
+            "evidence": "The government announced a revised offer on June 19 with a membership ballot closing June 26, noting that planned strikes for that week were cancelled. The offer includes faster pay-scale reform, exam-fee reimbursement, and 4,500 additional training posts.",
+            "effect": "This indicates a formal agreement has been reached between the BMA leadership and the government (Condition 1 met), and a ballot is underway. However, the source explicitly states the ballot result is unknown, meaning the final resolution depends entirely on the June 26 vote outcome."
+          },
+          {
+            "source_id": "lifecycle-fact-8d2bc0c7-17",
+            "evidence": "As of June 11, the BMA announced strikes for June 15\u201319 and threatened conditional further action in July if no deal was reached.",
+            "effect": "The threat of continued action in July suggests the union leadership is not guaranteed to accept the June 19 offer immediately. The timeline is tight: the ballot closes June 26, but the question deadline is July 1. If the membership rejects the deal or the ballot is inconclusive, the dispute continues, leading to a 'No' resolution."
+          },
+          {
+            "source_id": "lifecycle-argument-8d2bc0c7-21",
+            "evidence": "Lucina Rolewicz (Nuffield Trust) argues the dispute involves training, jobs, and retention, warning that prioritizing UK graduates alone may not fix workforce bottlenecks.",
+            "effect": "This expert opinion highlights the complexity of the underlying issues beyond simple pay. It suggests that even if a deal is announced, the substantive disagreements regarding the training pipeline and recruitment strategy could make the offer unpalatable to the membership, lowering the probability of acceptance."
+          }
+        ]
+      },
+      "model_provenance": {
+        "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+        "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+        "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+        "served_weights_independently_attested": false,
+        "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+        "provider": "deepinfra/bf16",
+        "model_id": "qwen/qwen3.5-9b",
+        "input_price_ceiling_per_million": 0.2,
+        "output_price_ceiling_per_million": 0.3
+      },
+      "review_status": "awaiting_semantic_review"
+    },
+    "reason": "Prior packet became ineligible or changed during source-scope and ballot-timing review. The old version is retained for audit; current eligible versions were regenerated."
+  }
+]

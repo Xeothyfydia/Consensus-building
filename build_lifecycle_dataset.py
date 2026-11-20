@@ -14,6 +14,10 @@ def jsonl(name,data):(OUT/name).write_text(''.join(json.dumps(r,ensure_ascii=Fal
 def time(s):
  t=dt.datetime.fromisoformat(str(s).replace('Z','+00:00'));return t.replace(tzinfo=dt.timezone.utc) if t.tzinfo is None else t.astimezone(dt.timezone.utc)
 def capture(r):return dt.datetime.strptime(r['capture_timestamp'],'%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
+def applicable_sources(sources,cutoff,rules,field='superseded_source_ids'):
+ """Keep superseded material in history; only expose it before the dated update."""
+ hidden={sid for rule in rules if capture(rule)<cutoff for sid in rule.get(field,[])}
+ return [r for r in sources if r['source_id'] not in hidden]
 def bind_document_groups(sources):
  """Merge document aliases without splitting previously established dependencies."""
  parent={}
@@ -131,6 +135,7 @@ def build():
  anchors={r['event_key']:r for r in read('lifecycle_v3/forecast_episode_anchors_DO_NOT_PROMPT.json',[])}
  for r in anchors.values():validate_anchor(r)
  onsets={r['event_key']:r for r in read('lifecycle_v3/onset_reviews_DO_NOT_PROMPT.json',[])}
+ scope_controls=read('lifecycle_v3/opinion_scope_controls_DO_NOT_PROMPT.json',[])
  active=[];excluded=[];controls=[];plans=[];histories=[];packets=[];core=[]
  for e in inventory:
   key=e['event_key'];end=time(e['provider_end']);reason=next((reason for prefix,reason in EXCLUDE.items() if key.startswith(prefix)),None)
@@ -139,6 +144,9 @@ def build():
   if reason or future:
    excluded.append(dict(event_key=key,question=e['question'],branch=e['branch'],reason=reason or 'Reported resolution is in the future as of the Singapore-date audit.',removal_category='forecast_date_not_verifiably_before_resolution' if any(key.startswith('btf3:'+p) for p in TIMING_EXCLUDE) else 'unverified_early_resolution_with_future_contingency' if key in ['metaculus:44553','kalshi:CONTROLS-2026-D'] else 'future_resolution' if future else 'unsuitable_or_disputed_question_event',raw_record_retained_for_audit=True,forecast_input_forbidden=True));continue
   first=time(e['first_question_reference']);ss=sources[key];dates=[]
+  rules=[r for r in scope_controls if r['event_key']==key]
+  for rule in rules:
+   if not any(s['payload_sha256']==rule['update_payload_sha256'] and s['capture_timestamp']==rule['capture_timestamp'] for s in ss):raise ValueError('Opinion supersession update not bound to reviewed evidence')
   for r in ss:
    day=r.get('publication_date_claim') or r.get('publication_date')
    if day:
@@ -179,7 +187,8 @@ def build():
   gaps=[]
   for i,cut in enumerate(ordered):
    sf=[r for r in ss if capture(r)<cut];facts=[r for r in sf if r['kind']=='fact'];experts=[r for r in sf if r['kind']=='expert'];publics=[r for r in sf if r['kind']=='public'];cp=key+'@life-'+cut.strftime('%Y%m%dT%H%M%S')
-   experts=[dict(r) for r in experts];publics=[dict(r) for r in publics];totals=collections.Counter()
+   facts=applicable_sources(facts,cut,rules,'historical_fact_source_ids_to_withhold')
+   experts=[dict(r) for r in applicable_sources(experts,cut,rules)];publics=[dict(r) for r in applicable_sources(publics,cut,rules)];totals=collections.Counter()
    for r in experts+publics:
     r.setdefault('independence_group',r.get('url','unknown-source'));r.setdefault('uncapped_weight',3.0 if r['kind']=='expert' else 1.0);totals[r['independence_group']]+=r['uncapped_weight']
    for r in experts+publics:r['argument_priority_weight']=r['uncapped_weight']*min(1.0,3.0/totals[r['independence_group']]) if totals[r['independence_group']] else 0.0

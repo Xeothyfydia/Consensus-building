@@ -34,6 +34,11 @@ class ReleaseGateTests(unittest.TestCase):
   self.packet['reviewed_factual_notes'][0]['summary']='A revised source summary';issues=verify_teacher(self.teacher,self.packet);self.assertIn('teacher_input_changed_or_unbound',issues);self.assertIn('initial_blinded_input_unbound',issues)
  def test_initial_payload_omits_experts_and_consensus(self):
   self.assertNotIn('expert_opinions',initial_input(self.packet));self.assertNotIn('public_or_stakeholder_opinions',initial_input(self.packet))
+ def test_article_url_cannot_leak_analyst_prediction_to_blinded_initial_arm(self):
+  self.packet['reviewed_factual_notes'][0]['url']='https://example.org/court-appears-ready-to-overturn-law'
+  self.packet['reviewed_factual_notes'][0]['archive_url']='https://archive.example/court-appears-ready-to-overturn-law'
+  payload=initial_input(self.packet)
+  self.assertNotIn('appears-ready',json.dumps(payload));self.assertIn('A filed proposal',json.dumps(payload))
  def test_consensus_baseline_cannot_be_silently_substituted(self):
   self.teacher['corrected_estimate']['consensus_probability_used']=0.9;self.assertIn('teacher_consensus_baseline_mismatch',verify_teacher(self.teacher,self.packet))
  def test_unknown_source_and_stale_review_cannot_approve_event(self):

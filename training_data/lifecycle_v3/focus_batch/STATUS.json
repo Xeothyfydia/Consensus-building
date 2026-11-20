@@ -2,11 +2,11 @@
   "selected_events": 2,
   "shelved_events": 137,
   "verified_labels": 2,
-  "evidence_review_complete_events": 1,
-  "evidence_ready_checkpoints": 5,
-  "training_ready_events": 0,
-  "approved_training_records": 0,
-  "status": "evidence_review_in_progress",
+  "evidence_review_complete_events": 2,
+  "evidence_ready_checkpoints": 10,
+  "training_ready_events": 2,
+  "approved_training_records": 10,
+  "status": "training_ready_pilot",
   "events": [
     {
       "event_key": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12",
@@ -14,16 +14,37 @@
       "label_verified": true,
       "evidence_review_complete": true,
       "evidence_ready_checkpoints": 5,
-      "training_ready": false
+      "training_ready": true
     },
     {
       "event_key": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e",
       "question": "Will the UK government and the BMA reach a formal agreement to end the resident doctor pay dispute between May 12 and July 1, 2026?",
       "label_verified": true,
-      "evidence_review_complete": false,
-      "evidence_ready_checkpoints": 0,
-      "training_ready": false
+      "evidence_review_complete": true,
+      "evidence_ready_checkpoints": 5,
+      "training_ready": true
     }
   ],
-  "no_model_calls_in_this_pass": true
+  "teacher_model_calls": 63,
+  "inference_spend_usd": 0.02137205,
+  "total_budget_committed_usd": 0.03875398,
+  "spending_cap_usd": 5.0,
+  "observed_crowd_control_available": false,
+  "serving_weights_independently_attested": false,
+  "training_ready": true,
+  "last_review_singapore": "2026-11-20",
+  "baseline_retention_examples": 10,
+  "residual_adjustment_examples": 0,
+  "initial_to_final_changed_examples": 7,
+  "curator_guard_rejected_adjustments": 1,
+  "split_checkpoint_counts": {
+    "train": 5,
+    "development": 5,
+    "test": 0
+  },
+  "split_event_counts": {
+    "train": 1,
+    "development": 1,
+    "test": 0
+  }
 }

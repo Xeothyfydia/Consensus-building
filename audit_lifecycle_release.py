@@ -14,18 +14,37 @@ def load(name,default):
  p=OUT/name;return json.loads(p.read_text()) if p.exists() else default
 def rows(name):return [json.loads(s) for s in (OUT/name).read_text().splitlines() if s.strip()]
 def frozen_input(p):return {k:p[k] for k in ['event_key','question','resolution_criteria','information_cutoff_utc','reviewed_factual_notes','expert_opinions','public_or_stakeholder_opinions']}
-def initial_input(p):return {k:p[k] for k in ['question','resolution_criteria','information_cutoff_utc','reviewed_factual_notes']}
+def initial_input(p):
+ # Article slugs can reveal analyst predictions even when opinion text is hidden.
+ result={k:p[k] for k in ['question','resolution_criteria','information_cutoff_utc']}
+ result['reviewed_factual_notes']=[{k:s[k] for k in ['source_id','summary','capture_timestamp'] if k in s} for s in p['reviewed_factual_notes']]
+ return result
 def consensus_agent_input(p):return {k:p[k] for k in ['question','resolution_criteria','information_cutoff_utc','reviewed_factual_notes','expert_opinions','public_or_stakeholder_opinions']}
 def event_fingerprint(h,question):
- return digest(dict(question=question['question'],criteria=question['resolution_criteria'],start=h['history_start_proposal_utc'],forecast_anchor=h.get('forecast_start_anchor_sha256'),boundary=h['forecast_exclusion_at_or_after_utc'],sources=sorted({r['payload_sha256'] for r in h['reviewed_evidence_timeline']}),terminal_audit=h['terminal_resolution_audit'],onset_proof=h.get('onset_proof_sha256'),coverage_audits=h.get('coverage_audit_documents',[])))
+ return digest(dict(question=question['question'],criteria=question['resolution_criteria'],start=h['history_start_proposal_utc'],forecast_anchor=h.get('forecast_start_anchor_sha256'),boundary=h['forecast_exclusion_at_or_after_utc'],sources=sorted({r['payload_sha256'] for r in h['reviewed_evidence_timeline']}),reviewed_source_notes_sha256=digest(h['reviewed_evidence_timeline']),terminal_audit=h['terminal_resolution_audit'],onset_proof=h.get('onset_proof_sha256'),coverage_audits=h.get('coverage_audit_documents',[])))
 def verify_review(review,fingerprint,known_ids):
  if not isinstance(review,dict) or review.get('event_fingerprint')!=fingerprint:return False
  if not review.get('reviewer') or len(review.get('rationale','').strip())<30:return False
  if not set(review.get('supporting_source_ids',[])) or not set(review['supporting_source_ids'])<=known_ids:return False
  return review.get('status')=='approved'
 def probability(value):return not isinstance(value,bool) and isinstance(value,(int,float)) and math.isfinite(value) and 0<=value<=1
+def generation_accounting():
+ path=ROOT/'runs/focused-qwen-2026-11-20/spending_ledger.json'
+ ledger=json.loads(path.read_text()) if path.exists() else [];attempts=[r for r in ledger if r.get('kind')=='model_attempt']
+ return dict(model_calls=len(attempts),inference_spend_usd=sum(r.get('reported_cost_usd',0) for r in attempts),inference_charged_or_reserved_usd=sum(r['charged_or_reserved_usd'] for r in attempts),total_budget_committed_usd=sum(r['charged_or_reserved_usd'] for r in ledger),spending_cap_usd=5.0)
 def verify_teacher(t,packet):
  errors=[];initial=t.get('initial_estimate',{});corrected=t.get('corrected_estimate',{})
+ if t.get('raw_model_outputs'):
+  raw=t['raw_model_outputs'];curation=t.get('curation',{})
+  if curation.get('raw_model_outputs_sha256')!=digest(raw):errors.append('raw_model_proposals_changed')
+  if initial.get('probability')!=raw['initial'].get('probability') or t.get('consensus_probability')!=raw['baseline'].get('probability'):errors.append('curator_changed_initial_or_baseline_probability')
+  actual=t.get('correction_input',{})
+  if t.get('correction_input_sha256')!=digest(actual) or actual!=dict(evidence=frozen_input(packet),independent_ai_estimate=raw['initial'],source_based_baseline=raw['baseline']):errors.append('actual_correction_input_changed_or_unbound')
+  if curation.get('correction_action')=='retain_baseline' and corrected.get('probability')!=raw['baseline'].get('probability'):errors.append('baseline_retention_guard_mismatch')
+  try:
+   from curate_focused_targets import verify_generation_trace
+   verify_generation_trace(t,raw)
+  except (OSError,ValueError,KeyError,TypeError):errors.append('model_generation_trace_changed_or_missing')
  if t.get('initial_input_sha256')!=digest(initial_input(packet)):errors.append('initial_blinded_input_unbound')
  if t.get('input_sha256')!=digest(frozen_input(packet)):errors.append('teacher_input_changed_or_unbound')
  provenance=t.get('model_provenance',{})
@@ -143,7 +162,9 @@ def main():
    blockers=sorted(set(errors+([] if baseline_ready else ['source_based_or_observed_baseline_missing'])+teacher_errors))
    checkpoint_reports.append(dict(event_key=key,checkpoint_id=cp,input_sha256=input_hash,research_ready=evidence_ready,baseline_ready=baseline_ready,observed_baseline_control_ready=observed_ready,training_ready=ready,blocking_reasons=blockers,observed_control_blockers=observed_errors))
    if evidence_ready:eligible.append(dict(checkpoint_id=cp,event_key=key,input_sha256=input_hash,information_cutoff_utc=p['information_cutoff_utc'],baseline_generation_eligible=True,observed_baseline_control_ready=observed_ready))
-   if ready:candidates.append(dict(event_key=key,checkpoint_id=cp,correlation_family=question['correlation_family'],input=frozen_input(p),target_outcome=h['terminal_resolution_audit']['adjudicated_label'],baseline=baseline,initial_target=teacher['initial_estimate'],corrected_target=teacher['corrected_estimate'],model_provenance=teacher['model_provenance']))
+   if ready:
+    baseline_output=generated['output'] if not constructed_errors else dict(probability=baseline['probability'],is_observed_human_probability=True,source_url=baseline['source_url'])
+    candidates.append(dict(event_key=key,checkpoint_id=cp,correlation_family=question['correlation_family'],input=frozen_input(p),initial_input=initial_input(p),baseline_input=consensus_agent_input(p),correction_input=teacher.get('correction_input',dict(evidence=frozen_input(p),independent_ai_estimate=teacher['initial_estimate'],source_based_baseline=baseline_output)),target_outcome=h['terminal_resolution_audit']['adjudicated_label'],baseline=baseline,baseline_target=baseline_output,initial_target=teacher['initial_estimate'],corrected_target=teacher['corrected_estimate'],raw_model_outputs=teacher.get('raw_model_outputs'),curation=teacher.get('curation'),target_origin=teacher.get('target_origin','Unedited model generation'),rationale_origin=teacher.get('rationale_origin','Model-generated explanation'),generation_records=teacher.get('generation_records'),supervision_policy='Verified target_outcome is probability supervision. Synthetic probabilities are diagnostic/model features, not probability ground truth. Curated text is an editorial evidence-summary/guard demonstration, not original private model reasoning.',model_provenance=teacher['model_provenance']))
   event_ready=not event_errors and len(candidates)>=3 and len(candidates)==len(selected)
   if event_ready:approved+=candidates
   event_reports.append(dict(event_key=key,event_fingerprint=fingerprint,source_label_verified=h['source_verified_label'],onset_anchored=h['event_onset_verified'],full_duration_review_approved=duration_approved,training_ready=event_ready,approved_checkpoint_candidates=len(candidates),blocking_reasons=sorted(set(event_errors+([] if event_ready else ['event_training_targets_incomplete'])))))
@@ -151,7 +172,7 @@ def main():
  for r in approved:
   bucket=int(hashlib.sha256(r['correlation_family'].encode()).hexdigest()[:8],16)%10;r['split']='train' if bucket<7 else 'development' if bucket<9 else 'test'
  event_count=sum(r['training_ready'] for r in event_reports)
- summary=dict(active_events=len(histories),required_release_events=MIN_RELEASE_EVENTS,primary_experiment='two_agent_with_explicitly_AI_synthesized_source_based_baseline_or_verified_observed_baseline',observed_baseline_control_checkpoints=sum(r['observed_baseline_control_ready'] for r in checkpoint_reports),source_verified_label_events=sum(h['source_verified_label'] for h in histories.values()),onset_anchored_events=sum(h['event_onset_verified'] for h in histories.values()),full_duration_reviews_approved=full_duration,research_ready_checkpoints=len(eligible),training_ready_events=event_count,training_ready_checkpoints=len(approved),release_ready=event_count>=MIN_RELEASE_EVENTS and all(any(r['split']==s for r in approved) for s in ['train','development','test']),no_model_calls=True,blocker_checkpoint_counts=dict(collections.Counter(x for r in checkpoint_reports for x in r['blocking_reasons'])))
+ summary=dict(active_events=len(histories),required_release_events=MIN_RELEASE_EVENTS,primary_experiment='two_agent_with_explicitly_AI_synthesized_source_based_baseline_or_verified_observed_baseline',observed_baseline_control_checkpoints=sum(r['observed_baseline_control_ready'] for r in checkpoint_reports),source_verified_label_events=sum(h['source_verified_label'] for h in histories.values()),onset_anchored_events=sum(h['event_onset_verified'] for h in histories.values()),full_duration_reviews_approved=full_duration,research_ready_checkpoints=len(eligible),training_ready_events=event_count,training_ready_checkpoints=len(approved),release_ready=event_count>=MIN_RELEASE_EVENTS and all(any(r['split']==s for r in approved) for s in ['train','development','test']),auditor_performs_no_model_calls=True,teacher_generation_model_calls=generation_accounting()["model_calls"],blocker_checkpoint_counts=dict(collections.Counter(x for r in checkpoint_reports for x in r['blocking_reasons'])))
  for name,value in [('RELEASE_READINESS.json',summary),('release_source_integrity_DO_NOT_PROMPT.json',list(source_checks.values())),('release_event_audit_DO_NOT_PROMPT.json',event_reports),('release_checkpoint_audit_DO_NOT_PROMPT.json',checkpoint_reports),('teacher_eligible_checkpoints_DO_NOT_PROMPT.json',eligible)]: (OUT/name).write_text(json.dumps(value,indent=2)+'\n')
  (OUT/'approved_training_export.jsonl').write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in approved))
  cp_audits={r['checkpoint_id']:r for r in checkpoint_reports};event_audits={r['event_key']:r for r in event_reports}
@@ -163,6 +184,9 @@ def main():
   for q in events:q['training_ready']=event_audits[q['event_key']]['training_ready']
   (OUT/name).write_text(''.join(json.dumps(q,ensure_ascii=False)+'\n' for q in events))
  status=load('STATUS.json',{});status.update(training_ready=summary['release_ready'],approved_training_records=len(approved),training_ready_events=event_count,research_ready_checkpoints=len(eligible),events_with_certified_full_duration_coverage=full_duration)
+ status.update(generation_accounting())
+ status['pilot_training_ready']=bool(focus and event_count==len(focus_keys))
+ status['training_ready_scope']='The training_ready flag governs the 100-event benchmark release; focused-pilot readiness is reported separately.'
  (OUT/'STATUS.json').write_text(json.dumps(status,indent=2)+'\n')
  for h in histories.values():
   h['full_event_duration_covered']=event_audits[h['event_key']]['full_duration_review_approved']

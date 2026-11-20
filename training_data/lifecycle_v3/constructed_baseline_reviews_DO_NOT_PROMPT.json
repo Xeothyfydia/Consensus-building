@@ -1,0 +1,762 @@
+[
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260605T065815",
+    "input_sha256": "afcd480c8afd6379d1ab750aae2d683c55354992d70437314a7699e53b755bcf",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "Kang argues a restrictive ruling would have limited aggregate reach but still exclude some otherwise-countable ballots.",
+          "effect": "This is analysis of possible voter impact, not a prediction of how the justices will rule."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/039632ba34b6a4d6/baseline.8ce718b735aa.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No numerical odds or calibrated forecasts were published by any source; all probabilities are synthesized from qualitative expert commentary.",
+        "The provided evidence consists of oral argument impressions and policy advocacy rather than final judicial opinions or statistical models.",
+        "The resolution deadline (July 1, 2026) is approaching, introducing uncertainty regarding whether a majority opinion will be issued on the merits."
+      ],
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Amy Howe reports that a majority of justices appeared ready to overturn the late-arriving mail-ballot law, citing concerns about historical election-day receipt and revocable ballots, though some justices countered with state discretion arguments.",
+          "effect": "Increases probability of a YES outcome (federal preemption) based on the apparent lean of the majority during oral arguments, despite noted counter-arguments."
+        },
+        {
+          "source_id": "B00184fddc555ad",
+          "evidence": "Expert Michael Kang notes that a restrictive ruling would have limited aggregate reach but still exclude some ballots, while public advocates like Becky Simon argue against such restrictions based on civic deadlines and voter access impacts.",
+          "effect": "Suggests a complex outcome where a ruling might exist but its scope is debated; the presence of strong counter-arguments from legal scholars and advocacy groups slightly dampens the certainty of a broad preemption ruling."
+        },
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "The source explicitly states that oral-argument impressions are uncertain and that a decision need not meet a specific deadline, highlighting the gap between argument tone and final judgment.",
+          "effect": "Reduces confidence in the forecast by emphasizing that the 'apparent direction' of questioning is not the final outcome, necessitating a probability below 70%."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "50ce27661697b000c7a8c6ef39be99cf2ad9cb3b37679948bfeefc5ee512720a",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260612T065815",
+    "input_sha256": "6c39149c9c6059f536138973abb29a86c2ceba727bbaf1948353fb583a4dc8a1",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/c40c27f31c6a9d13/baseline.9ce66a227760.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No explicit numerical odds or calibrated forecasts were published by any source regarding the final vote count.",
+        "Oral argument impressions (Amy Howe) are noted as uncertain and non-predictive of the final written opinion.",
+        "The outcome depends on a future ruling (post-May 12, 2026) not yet issued, making this a synthesis of current signals rather than a consensus."
+      ],
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Amy Howe reports that a majority of justices appeared ready to overturn the late-arriving mail-ballot law, citing concerns about historical election-day receipt and revocable ballots, though Jackson and Kagan offered counter-arguments regarding state discretion.",
+          "effect": "Increases probability of a 'YES' ruling (federal preemption) based on the apparent lean of the majority during oral arguments, despite noted dissenting views."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-19",
+          "evidence": "Republican challengers argue that federal election-day statutes require both casting and receipt by Election Day, invoking dictionary definitions and historical practices to support preemption.",
+          "effect": "Provides the statutory foundation for a 'YES' outcome; the strength of this textual argument supports the likelihood of the Court accepting the challengers' interpretation."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "The State of Mississippi argues that an election is completed when voters cast ballots, distinguishing the act of voting from administrative receipt, thereby preserving state authority over post-Election Day counting.",
+          "effect": "Provides the statutory foundation for a 'NO' outcome; the existence of a coherent state defense based on statutory interpretation prevents a definitive 'YES' probability from reaching certainty."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "d938a987e180a5d01a2235c49559cbb464b51254db0a3352abcee787ac533e45",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260619T065815",
+    "input_sha256": "173440d834dc556d49505af0399cc679e402502ba975b3e33307da179fb5d839",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.58,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/43d2bd27736327fb/baseline.5b035f51a146.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.58,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No explicit numerical odds or calibrated forecasts were published by any source; all probabilities are synthesized from qualitative expert commentary and stakeholder arguments.",
+        "The synthesis relies on oral argument impressions (March 2026) and pre-decisional briefing summaries (CRS), which do not account for potential shifts in the Court's reasoning prior to the June/July 2026 decision.",
+        "The resolution criteria include a 'No' outcome for procedural dismissals (standing/mootness), but the provided evidence focuses heavily on the merits of the statutory preemption question, making the probability of a merits-based ruling higher than the probability of a specific 'YES' outcome."
+      ],
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Amy Howe (SCOTUSblog) reports that a majority of justices appeared ready to overturn the late-arriving mail-ballot law, citing concerns about historical election-day receipt and revocable ballots, though Justice Jackson and Kagan countered with state discretion arguments.",
+          "effect": "Increases probability of a 'YES' ruling (federal preemption) based on the apparent lean of the majority during oral arguments, despite noted counter-arguments."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-19",
+          "evidence": "Republican challengers argue that federal election-day statutes (citing *Foster v. Love*) require both casting and receipt of ballots by Election Day, relying on dictionary definitions and historical practices.",
+          "effect": "Strengthens the legal basis for a 'YES' ruling by providing a specific statutory interpretation that aligns with the challengers' request for federal preemption of state receipt deadlines."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "The State of Mississippi argues that an election is completed when voters cast their ballots, distinguishing the timing of the vote from the administrative receipt of the ballot, and notes that statutes addressed differing election dates rather than postal deadlines.",
+          "effect": "Provides a strong counter-argument for a 'NO' ruling (state authority), suggesting the Court may reject the preemption claim, thereby balancing the probability against the challengers' position."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "b319ced969d20436ca6452cb4e1d727576c6145522e210c01314f4a0754eed67",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260626T065815",
+    "input_sha256": "0f9399be0378626ae1ee9b59f1159c6180610bbb4986f984d6811f0ed331e8e8",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/f0cfe9e06a91ac90/baseline.2e9dc77ed345.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No observed judicial vote counts or calibrated odds exist in the provided evidence; the probability is a synthesis of oral argument impressions and statutory interpretations.",
+        "The evidence relies on pre-decision oral argument reports (March 2026) and CRS summaries, lacking the final written opinion or dissenting views that would clarify the majority's final stance.",
+        "The resolution deadline is July 1, 2026, but the provided data cuts off June 26, 2026, leaving the final outcome unobserved."
+      ],
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Amy Howe reports that a majority of justices appeared ready to overturn the late-arriving mail-ballot law, with several stressing historical election-day receipt and concerns about revocable ballots, though Jackson and Kagan countered with state discretion arguments.",
+          "effect": "Increases probability of a YES ruling (federal preemption) based on the apparent lean of the majority during oral arguments, despite noted counter-arguments."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-19",
+          "evidence": "Republican challengers argue that federal election-day statutes (citing *Foster v. Love*) require both casting and receipt of ballots to occur by Election Day, interpreting the statutes as prohibiting post-Election Day counting.",
+          "effect": "Strengthens the legal basis for a YES ruling by providing a specific statutory interpretation that aligns with the challengers' request for federal preemption."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "The State of Mississippi argues that an election is completed when voters cast their ballots, distinguishing the timing of the vote from the administrative receipt of the ballot, thereby asserting state authority to count late-arriving mail-in ballots.",
+          "effect": "Provides a strong counter-interpretation supporting a NO ruling (or dismissal), suggesting that federal statutes do not preempt state rules regarding receipt deadlines."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "d938a987e180a5d01a2235c49559cbb464b51254db0a3352abcee787ac533e45",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:f4e752d2-cbc1-5cc4-b1ed-306106fa8b12@life-20260628T000000",
+    "input_sha256": "695aa7a79074fe11cd1224274b15839e03d6dc0c6415b42f2a04ba7e4f4e4bad",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Howe reports that a majority appeared ready to overturn the late-arriving mail-ballot law.",
+          "effect": "The reported impression is evidence for considering a prohibition, with uncertainty; it is not a confirmed coalition or numerical analyst forecast."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "Mississippi argues that an election is completed when voters cast their ballots, allowing later receipt of timely-cast ballots.",
+          "effect": "Provides a contrary statutory interpretation supporting a possible No outcome, not an adjudicated result."
+        }
+      ],
+      "limitations": [
+        "This probability is an AI synthesis; no observed human numerical consensus is supplied.",
+        "Oral-argument impressions, litigants’ submissions and voter-impact analysis do not establish final votes or a guaranteed merits decision.",
+        "Only the provided dated sources are represented; probabilities are not independently calibrated."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/6623b983ad6e2cba/baseline.ffdc82888b8a.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.55,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No explicit numerical odds or calibrated forecasts were published by any source; all probabilities are synthesized from qualitative expert commentary and stakeholder arguments.",
+        "The analysis relies on oral argument impressions (March 2026) and pre-decision briefings (CRS) rather than the final majority opinion, which is not yet available.",
+        "Source weights reflect reported influence and expertise but do not account for potential shifts in judicial reasoning between oral arguments and the final written opinion."
+      ],
+      "reasons": [
+        {
+          "source_id": "Babaab4f08bd88a",
+          "evidence": "Amy Howe (SCOTUSblog) reports that a majority of justices appeared ready to overturn the late-arriving mail-ballot law, citing concerns about historical election-day receipt and revocable ballots, though some justices (Jackson, Kagan) countered with state discretion arguments.",
+          "effect": "Increases probability of a 'YES' ruling (federal preemption) based on the apparent lean of the majority during oral arguments, despite noted counter-arguments."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-19",
+          "evidence": "Republican challengers argue that federal election-day statutes (citing *Foster v. Love* and dictionary definitions) require both casting and receipt of ballots by Election Day, asserting that the election is not complete until ballots are received.",
+          "effect": "Strengthens the legal basis for a 'YES' ruling by providing a specific statutory interpretation that federal law prohibits counting ballots received after the election day."
+        },
+        {
+          "source_id": "lifecycle-argument-f4e752d2-20",
+          "evidence": "The State of Mississippi argues that an election is completed when voters cast their ballots, distinguishing the timing of the voter's choice from the administrative receipt of the ballot, thereby allowing a 'NO' ruling.",
+          "effect": "Provides a strong counter-argument for a 'NO' ruling, suggesting that federal statutes do not preempt state rules allowing a grace period for receipt, balancing the probability downward."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "d938a987e180a5d01a2235c49559cbb464b51254db0a3352abcee787ac533e45",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260523T124109",
+    "input_sha256": "0579ece788ac317f8a98c606c8c90c933bb4fd56d4a5e715cb500eed160d3371",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Bbaeaa449e2826e",
+          "evidence": "The union rejects the credibility of the pay offer while saying its door remains open for talks.",
+          "effect": "The union’s stated objection concerns the earlier offer. Its willingness to talk leaves a possible path to negotiation, without quantified acceptance odds."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "Earlier workforce concerns supply context, not a forecast of an as-yet-unspecified later proposal or vote."
+        }
+      ],
+      "limitations": [
+        "This probability is AI synthesis, not measured human consensus.",
+        "No representative membership polling or numerical settlement forecast is supplied in these sources.",
+        "The dated packet does not establish later developments; absence from this packet is not proof that no negotiations or offers exist elsewhere."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/3ee99e4d5f524d3f/baseline.6dd0c30ff88e.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No independent third-party polling or analyst forecasts exist in the provided evidence regarding the likelihood of a settlement within the specific May–July 2026 window.",
+        "The provided data contains only historical strike mandates (January ballot) and past negotiation offers (March/April), with no evidence of recent breakthroughs, new government proposals, or BMA membership sentiment shifts post-April 2026.",
+        "The resolution criteria require a formal agreement AND a successful membership ballot; the absence of any mention of a new offer being put to a ballot in the provided text suggests the process is stalled or not imminent."
+      ],
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May 11, 2026 BMA page describes the April strike as the fifteenth round of action and explicitly states that 'talks remain possible' while rejecting the credibility of previous pay offers.",
+          "effect": "Indicates the dispute is ongoing and unresolved as of May 2026, with no indication that a mutually acceptable deal has been reached or that a new ballot is scheduled before the July 1 deadline."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-31",
+          "evidence": "The archived government publication from April 15, 2026, details a specific offer involving staged pay-scale reform and training access, but the capture notes explicitly state this records an 'earlier proposal, not evidence of acceptance, any later revision or a subsequent membership vote.'",
+          "effect": "Confirms that as of the information cutoff, the government's last known offer has not been accepted by the BMA leadership, nor has it been put to a membership vote, failing the first two conditions for a 'Yes' resolution."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-5",
+          "evidence": "The BMA's published argument (captured April 11, 2026) asserts that the government offer remains inadequate due to pay progression spread over three years and insufficient alignment with the 3.5% DDRB recommendation.",
+          "effect": "Demonstrates a fundamental disagreement on the core terms of the dispute, suggesting that without a significant revision to the offer (which is not evidenced in the text), a formal agreement is unlikely to be reached quickly enough to meet the July 1 deadline."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "81edb227815a6fa2805e190bee6e92a5617689670fa1aaad2ac52133a98028f4",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260530T124109",
+    "input_sha256": "6ec36a3e6796903eda7462f77c4920f8faca533717d0306fd51f7009a19fe390",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Bbaeaa449e2826e",
+          "evidence": "The union rejects the credibility of the pay offer while saying its door remains open for talks.",
+          "effect": "The union’s stated objection concerns the earlier offer. Its willingness to talk leaves a possible path to negotiation, without quantified acceptance odds."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "Earlier workforce concerns supply context, not a forecast of an as-yet-unspecified later proposal or vote."
+        }
+      ],
+      "limitations": [
+        "This probability is AI synthesis, not measured human consensus.",
+        "No representative membership polling or numerical settlement forecast is supplied in these sources.",
+        "The dated packet does not establish later developments; absence from this packet is not proof that no negotiations or offers exist elsewhere."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/c1592cfebbd9aa59/baseline.fc4f9c2ad4bf.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No independent third-party polling or analyst forecasts exist in the provided evidence regarding the likelihood of a settlement within the specific May–July 2026 window.",
+        "The provided data contains only historical strike mandates (January ballot) and past negotiation offers (March/April), with no evidence of recent breakthroughs, new government proposals, or BMA membership sentiment shifts post-April 2026.",
+        "The resolution criteria require a formal agreement AND a successful membership ballot; the absence of any mention of a new offer being put to a ballot in the provided text suggests the process is stalled or not imminent."
+      ],
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May 11, 2026 BMA page describes the April strike as the fifteenth round of action and explicitly states that 'talks remain possible' while rejecting the credibility of previous pay offers.",
+          "effect": "Indicates the dispute is ongoing and unresolved as of May 2026, with no indication that a mutually acceptable deal has been reached or that a new ballot is imminent within the target window."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-31",
+          "evidence": "The archived government publication from April 15, 2026, details a specific offer involving staged pay-scale reform and training access, but the summary explicitly notes this records an 'earlier proposal, not evidence of acceptance, any later revision or a subsequent membership vote.'",
+          "effect": "Suggests that the last known offer was rejected or pending, and without evidence of a revised, acceptable offer being presented and voted on between April and July 2026, the conditions for a 'Yes' resolution are not met."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Lucina Rolewicz (Nuffield Trust) argues that the dispute concerns training, jobs, and retention as well as pay, warning that prioritizing UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "Highlights the complexity of the underlying issues beyond simple pay, suggesting that a comprehensive agreement requiring a membership ballot is structurally difficult to achieve quickly, lowering the probability of a resolution by July 2026."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "81edb227815a6fa2805e190bee6e92a5617689670fa1aaad2ac52133a98028f4",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260606T124109",
+    "input_sha256": "475ca6336df40dabf77710d10cf24aebce11412d44309c0a6dabf85caf26490c",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "Bbaeaa449e2826e",
+          "evidence": "The union rejects the credibility of the pay offer while saying its door remains open for talks.",
+          "effect": "The union’s stated objection concerns the earlier offer. Its willingness to talk leaves a possible path to negotiation, without quantified acceptance odds."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "Earlier workforce concerns supply context, not a forecast of an as-yet-unspecified later proposal or vote."
+        }
+      ],
+      "limitations": [
+        "This probability is AI synthesis, not measured human consensus.",
+        "No representative membership polling or numerical settlement forecast is supplied in these sources.",
+        "The dated packet does not establish later developments; absence from this packet is not proof that no negotiations or offers exist elsewhere."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/9b632e8777b9bfb5/baseline.7e96b97d2cdd.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.15,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No independent third-party polling or expert forecasts exist in the provided evidence regarding the likelihood of a settlement within the specific May–July 2026 window.",
+        "The provided data contains only historical strike mandates (January ballot) and past negotiation offers (March/April), with no evidence of recent breakthroughs, new government proposals, or BMA membership sentiment regarding a specific future deal.",
+        "The resolution criteria require a formal agreement AND a successful membership ballot; the absence of any mention of a new offer being put to a ballot in the provided text suggests the process is stalled or undefined for this period."
+      ],
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-16",
+          "evidence": "The May BMA page describes the April strike as the fifteenth round of action and states that talks remain possible, but provides no indication of a new offer or imminent agreement.",
+          "effect": "Indicates the dispute is ongoing with no resolution in sight, lowering the probability of a deal occurring in the narrow 2026 window."
+        },
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-31",
+          "evidence": "The government's archived March offer proposes staged pay-scale reform and other measures, but the capture explicitly notes this records an earlier proposal, not evidence of acceptance or a subsequent vote.",
+          "effect": "Suggests that previous offers were rejected or insufficient, implying a high bar for any future agreement to be accepted by the membership."
+        },
+        {
+          "source_id": "Bbaeaa449e2826e",
+          "evidence": "The BMA rejects the credibility of the pay offer while saying its door remains open for talks, noting a renewed industrial-action ballot provides a mandate to continue the dispute.",
+          "effect": "Demonstrates a hardline stance from the union with a mandate to strike rather than settle, reducing the likelihood of a quick formal agreement."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "81edb227815a6fa2805e190bee6e92a5617689670fa1aaad2ac52133a98028f4",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260620T124109",
+    "input_sha256": "781819f847d4e2f70dca36978311198c67539b5f0e9eab737522b005c6844636",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The proposal addresses pay, fees and training and puts acceptance to members before the deadline, but the vote result is unknown."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-22",
+          "evidence": "The health secretary advocates accepting the revised offer and says it will not improve further.",
+          "effect": "The government favours acceptance; its bargaining advocacy is not representative membership polling."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "This earlier workforce analysis identifies background issues. It predates the revised offer and is not criticism of that offer or a forecast of the ballot."
+        }
+      ],
+      "limitations": [
+        "The probability is AI-synthesized, not an observed expert/crowd estimate.",
+        "The supplied current statements are government/NHS advocacy; direct current union reasoning, representative membership sentiment and numerical analyst odds are missing.",
+        "The ballot is scheduled to close before the deadline. There is no additional mandatory waiting period in the supplied criteria, but schedules do not eliminate all uncertainty."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/2aa8a1451679e322/baseline.4b8ed544722c.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No published polling data or historical ballot results for this specific revised offer are available in the provided evidence to calibrate acceptance rates.",
+        "The evidence confirms the ballot closes June 26, 2026, but contains no information regarding the voting turnout, split, or final outcome by the July 1 deadline.",
+        "Expert opinions provided focus on policy design flaws (Nuffield) or operational necessity (NHS England) rather than predicting the specific vote outcome of the resident doctors' committee."
+      ],
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The government announced a revised offer on June 19, 2026, which includes pay-scale reform, fee reimbursement, and 4,500 new posts. Crucially, the announcement states that planned strikes are cancelled and a ballot has been opened (June 18) to close June 26.",
+          "effect": "This indicates a formal agreement has been reached between the BMA leadership and the government (Condition 1 met), and the procedural mechanism for membership ratification is active and scheduled to conclude before the July 1 deadline, creating a high probability of a 'Yes' resolution unless the vote fails."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-22",
+          "evidence": "James Murray (Department of Health and Social Care) advocates accepting the revised offer, stating it improves pay, working conditions, and job prospects while ending disruption, and claims the package will not improve further.",
+          "effect": "As the primary negotiating party, the government's assertion that the offer is the final and improved version suggests strong pressure to conclude the dispute, increasing the likelihood that the deal will be put forward and potentially accepted to restore stability."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-23",
+          "evidence": "Professor Francesca Swords (NHS England) argues the offer addresses key grievances (pay, fees, training) and warns that rejection would make maintaining the service operationally and financially difficult.",
+          "effect": "This operational stakeholder's warning highlights the severe consequences of a 'No' vote, which may incentivize the membership to accept the deal to avoid further financial strain and service disruption, supporting a higher probability of agreement."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "904e88fd56d0733240c99e8a283c824b49a8b82444eb42cded9c8b314dea53cb",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  },
+  {
+    "checkpoint_id": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e@life-20260625T000000",
+    "input_sha256": "07fb821302d1f99ead251317a2e4e89d544f602e2624d20158ce812526626c9f",
+    "baseline_type": "ai_synthesized_from_published_analysis",
+    "output": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The June 19 government announcement reports a revised pay/training/fees offer, cancellation of planned strikes, and a ballot opened June 18 and due to close June 26. Proposed terms bring forward pay-scale reform, reimburse exam/portfolio fees and add up to 4,500 training posts over three years. These are conditional proposals, not implemented benefits or membership acceptance.",
+          "effect": "The proposal addresses pay, fees and training and puts acceptance to members before the deadline, but the vote result is unknown."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-22",
+          "evidence": "The health secretary advocates accepting the revised offer and says it will not improve further.",
+          "effect": "The government favours acceptance; its bargaining advocacy is not representative membership polling."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Rolewicz argues that the resident-doctor dispute concerns training, jobs and retention as well as pay, and that prioritising UK graduates alone may not fix workforce bottlenecks.",
+          "effect": "This earlier workforce analysis identifies background issues. It predates the revised offer and is not criticism of that offer or a forecast of the ballot."
+        }
+      ],
+      "limitations": [
+        "The probability is AI-synthesized, not an observed expert/crowd estimate.",
+        "The supplied current statements are government/NHS advocacy; direct current union reasoning, representative membership sentiment and numerical analyst odds are missing.",
+        "The ballot is scheduled to close before the deadline. There is no additional mandatory waiting period in the supplied criteria, but schedules do not eliminate all uncertainty."
+      ]
+    },
+    "model_provenance": {
+      "model_version": "qwen/qwen3.5-9b; DeepInfra bf16; public HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "supporting_url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "verified_knowledge_no_later_than_utc": "2026-03-10T14:19:56+00:00",
+      "public_checkpoint_last_modified_utc": "2026-03-02T00:51:43.000Z",
+      "openrouter_catalog_created_utc": "2026-03-10T14:19:56+00:00",
+      "served_weights_independently_attested": false,
+      "knowledge_bound_limitation": "Release-bound retrospective pilot conditional on routed weights matching the named public checkpoint. Public release is not a vendor-certified training-data cutoff or attestation of served weight bytes.",
+      "provider": "deepinfra/bf16",
+      "model_id": "qwen/qwen3.5-9b",
+      "input_price_ceiling_per_million": 0.2,
+      "output_price_ceiling_per_million": 0.3
+    },
+    "generation_record": "runs/focused-qwen-2026-11-20/records-v2-blinded/ffd0e9c0f2271dcb/baseline.8129006d7334.json",
+    "review_status": "semantically_reviewed",
+    "raw_model_output": {
+      "probability": 0.62,
+      "is_observed_human_probability": false,
+      "limitations": [
+        "No published polling data or historical ballot results for this specific revised offer are available in the provided evidence to calibrate acceptance rates.",
+        "The evidence confirms the ballot closes June 26, 2026, but contains no information regarding the voting turnout or the specific margin of victory/rejection.",
+        "Expert opinions provided focus on policy design flaws (e.g., international recruitment) rather than predicting the outcome of the upcoming membership vote."
+      ],
+      "reasons": [
+        {
+          "source_id": "lifecycle-fact-8d2bc0c7-32",
+          "evidence": "The government announced a revised offer on June 19, 2026, which includes pay-scale reform, fee reimbursement, and 4,500 new posts. Crucially, the announcement states that planned strikes are cancelled and a ballot has been opened (June 18) to close June 26, indicating a formal agreement has been reached and is pending ratification.",
+          "effect": "This satisfies the first condition of the resolution criteria (formal agreement announced) and establishes a tight timeline (closing June 26) that leaves only 5 days before the July 1 deadline, creating a high probability that the vote will conclude within the window if the deal is accepted."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-22",
+          "evidence": "James Murray (Department of Health and Social Care) advocates accepting the revised offer, arguing it improves pay, working conditions, and job prospects while ending disruption, and explicitly states the package 'will not improve further'.",
+          "effect": "This government stance suggests the offer is likely the maximum achievable settlement, which historically increases the likelihood of acceptance compared to earlier, less comprehensive offers, though it does not guarantee membership approval."
+        },
+        {
+          "source_id": "lifecycle-argument-8d2bc0c7-21",
+          "evidence": "Lucina Rolewicz (Nuffield Trust) argues that the dispute involves training, jobs, and retention, and warns that prioritizing UK graduates alone may not fix workforce bottlenecks or harm recruitment in less popular specialties.",
+          "effect": "This independent expert opinion introduces a significant risk factor: if the revised offer is perceived as insufficient regarding the 'jobs and retention' aspects mentioned by the expert, resident doctors may reject it, lowering the probability of a 'Yes' resolution."
+        }
+      ]
+    },
+    "target_origin": "Qwen probability with AI-curated source evidence notes",
+    "rationale_origin": "AI-assisted editorial evidence summary, not original/private model reasoning",
+    "semantic_review": {
+      "status": "approved",
+      "output_sha256": "904e88fd56d0733240c99e8a283c824b49a8b82444eb42cded9c8b314dea53cb",
+      "reviewer": "AI-assisted documentary curator, 20 November 2026; no independent human certification",
+      "rationale": "Reviewed supplied factual summaries and published arguments against the dated source packet. Initial and baseline probabilities are preserved as Qwen outputs, not probability truth. Edited explanations are explicitly curator-authored source notes, not claimed original/private model reasoning. A correction unsupported by additional evidence is rejected in favour of the baseline under the declared guard. This decision is based on source fidelity, attribution and applicability, not the realized outcome."
+    }
+  }
+]

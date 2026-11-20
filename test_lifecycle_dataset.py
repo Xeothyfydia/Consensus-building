@@ -41,9 +41,12 @@ class LifecycleTests(unittest.TestCase):
     for x in v.values():visit(x)
    elif isinstance(v,list):
     for x in v:visit(x)
+  approved={r['checkpoint_id'] for r in rows('approved_training_export.jsonl')}
   for r in rows('checkpoint_packets_REVIEW_ONLY.jsonl'):
-   visit(r);self.assertFalse(r['training_ready']);self.assertFalse(r['model_test_allowed'])
-  self.assertFalse((OUT/'approved_training_export.jsonl').read_text().strip())
+   visit(r);self.assertEqual(r['training_ready'],r['checkpoint_id'] in approved);self.assertFalse(r['model_test_allowed'])
+  for r in rows('approved_training_export.jsonl'):
+   visit(r['initial_input']);visit(r['baseline_input']);visit(r['correction_input'])
+   self.assertIn(r['target_outcome'],[0,1])
  def test_weekly_schedule_includes_early_middle_and_late_proposals(self):
   controls={r['event_key']:r for r in json.loads((OUT/'event_window_controls_DO_NOT_PROMPT.json').read_text())};by=collections.defaultdict(list)
   for r in rows('checkpoint_plan_DO_NOT_PROMPT.jsonl'):by[r['event_key']].append(time(r['information_cutoff_utc']))
