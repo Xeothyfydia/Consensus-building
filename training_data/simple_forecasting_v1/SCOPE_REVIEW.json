@@ -1,0 +1,17 @@
+{
+  "reviewed_at": "2026-11-20",
+  "reviewer": "AI-curator; not independent human certification",
+  "roster_sha256": "f2a39d374539312b6d1687e8b21572b15e0de2b48197dd5c08ef04017ea01026",
+  "review_scope": [
+    "Read candidate question titles for politics/current-events scope.",
+    "Excluded esports, cryptocurrency identity trivia, ambiguous old by-election and conditional/compound targets.",
+    "Grouped related US elections/primaries, country elections, monetary decisions, conflicts and legal questions across platforms in shared folds.",
+    "Retained prior unsuitable-question and timing exclusions."
+  ],
+  "limitations": [
+    "Related questions are not independent events.",
+    "Public-dataset labels are trusted under the simplified protocol, not independently re-adjudicated.",
+    "Semantic grouping is conservative and may group distinct events together."
+  ],
+  "binding": "SHA-256 of exact inputs, family assignments and question-source file hashes"
+}

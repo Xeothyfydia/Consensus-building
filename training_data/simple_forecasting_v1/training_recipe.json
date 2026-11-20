@@ -1,0 +1,20 @@
+{
+  "task": "probabilistic outcome forecasting conditional on crowd baseline",
+  "base_model": "Llama (exact checkpoint to be chosen)",
+  "adapter": "LoRA",
+  "objective": "binary cross entropy or Brier loss against label; output p_yes",
+  "recommended_parameterization": "sigmoid(logit(clipped crowd_probability) + learned residual)",
+  "not_sft_targets": "Do not train the model to emit outcome 0/1 as if it were a well-calibrated probability or fabricate an ideal adjustment.",
+  "optimization_file": "train.jsonl",
+  "tuning_file": "validation.jsonl",
+  "final_evaluation_file": "test.jsonl",
+  "metrics": [
+    "Brier",
+    "log loss",
+    "improvement over crowd alone",
+    "learned blend tuned only on validation"
+  ],
+  "analyst_reasoning_required": false,
+  "checkpoint_series_required": false,
+  "training_started": false
+}

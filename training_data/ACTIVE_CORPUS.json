@@ -1,5 +1,5 @@
 {
-  "status": "NUMERIC_BASELINE_ELIGIBLE_RESEARCH_ONLY",
+  "status": "SIMPLIFIED_SUPERVISED_TRAINING_DATA_READY",
   "do_not_glob_repository_jsonl_files": true,
   "legacy_cohort": {
     "events": 24,
@@ -32,16 +32,18 @@
   "qwen_experiment_cap_usd": 5,
   "qwen_experiment_inference_spend_usd": 0.02137205,
   "active_dataset": {
-    "directory": "numeric_baseline_v1",
-    "active_questions": "numeric_baseline_v1/questions_REVIEW_ONLY.jsonl",
-    "input_candidate_file": "numeric_baseline_v1/numerical_baselines_REVIEW_ONLY.jsonl",
-    "approved_export": "numeric_baseline_v1/approved_training_export.jsonl",
-    "status_file": "numeric_baseline_v1/STATUS.json",
-    "readiness_report": "numeric_baseline_v1/README.md",
-    "active_events": 43,
+    "directory": "simple_forecasting_v1",
+    "active_questions": "simple_forecasting_v1/event_inputs.jsonl",
+    "input_candidate_file": "simple_forecasting_v1/event_inputs.jsonl",
+    "approved_export": "simple_forecasting_v1/approved_training_export.jsonl",
+    "status_file": "simple_forecasting_v1/STATUS.json",
+    "readiness_report": "simple_forecasting_v1/README.md",
+    "active_events": 373,
+    "event_families": 65,
     "checkpoint_candidates": 0,
-    "numerical_baseline_observations": 132,
-    "approved_training_records": 0
+    "approved_training_records": 255,
+    "validation_file": "simple_forecasting_v1/validation.jsonl",
+    "test_file": "simple_forecasting_v1/test.jsonl"
   },
   "previous_branches_are_frozen_audit_inputs_not_active_training_exports": true,
   "research_inventory": {
@@ -52,5 +54,6 @@
   },
   "numeric_baseline_policy": "NUMERIC_BASELINE_POLICY.json",
   "qwen_experiment_total_charged_or_reserved_usd": 0.03875398,
-  "qwen_spending_ledger": "../runs/focused-qwen-2026-11-20/spending_ledger.json"
+  "qwen_spending_ledger": "../runs/focused-qwen-2026-11-20/spending_ledger.json",
+  "active_protocol": "SIMPLE_FORECASTING_POLICY.json"
 }

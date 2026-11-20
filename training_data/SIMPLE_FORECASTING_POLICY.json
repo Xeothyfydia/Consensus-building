@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "source_selection": "Public crowd probabilities first; exact source+ID join to public dataset metadata and labels. Cross-dataset overlap is optional.",
+  "preferred_platforms": ["metaculus", "kalshi"],
+  "additional_platforms": ["polymarket", "manifold"],
+  "primary_dataset": "ForecastBench",
+  "btf3_role": "Optional supplemental source; no mandatory semantic join to synthetic BTF-3 questions",
+  "one_record_per_question": true,
+  "checkpoint_series_required": false,
+  "expert_analysis_required": false,
+  "teacher_reasoning_required": false,
+  "outcome_basis": "Trust explicitly resolved binary public dataset labels; retain provenance and previous unsuitable/timing exclusions",
+  "forecasts": "Use dated historical probabilities, never current settlement prices or inferred consensus",
+  "supervision": "Binary outcome via a proper probability loss; crowd probability is a model input, not the training target",
+  "minimum_starter_questions": 100,
+  "legacy_checkpoint_exports": "superseded audit only",
+  "training_started": false
+}

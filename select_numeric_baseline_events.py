@@ -56,6 +56,10 @@ def validate_observation(question, event, control, published_at):
 
 
 def main():
+    simplified=DATA/'SIMPLE_FORECASTING_POLICY.json'
+    if simplified.exists() and read(simplified).get('active'):
+        from build_simple_forecasting_dataset import main as build_simple
+        return build_simple()
     OUT.mkdir(exist_ok=True)
     events = {q['event_key']: q for q in rows(DATA / 'lifecycle_v3/active_questions_REVIEW_ONLY.jsonl')}
     controls = {r['event_key']: r for r in read(DATA / 'lifecycle_v3/event_window_controls_DO_NOT_PROMPT.json')}
