@@ -2,7 +2,7 @@
 
 **Candidate inventory only.** The current user request requires individual background and outcome verification. Use [the verified subset](verification/README.md) for current approved records; provider-labelled exports here are historical preparation artifacts, not the active training release.
 
-373 forecasting questions in 65 conservative families; one dated crowd forecast each. Splits: {'test': 7, 'validation': 111, 'train': 255}.
+373 forecasting questions in 58 conservative families; one dated crowd forecast each. Splits: {'test': 7, 'validation': 109, 'train': 257}.
 
 The public ForecastBench dataset supplies event wording, descriptions, settlement criteria and explicitly resolved binary labels. Its platform source+ID joins forecasts directly to outcomes. Metaculus then Kalshi receive priority; Polymarket and Manifold add coverage. This broader source policy follows the user request to use public datasets and start with events that already have crowd probabilities. BTF-3 is retained as a supplemental source, not a mandatory cross-dataset join.
 
@@ -81,9 +81,9 @@ Rebuild with `python acquire_simple_forecastbench.py` to cache pinned current re
 | train | kalshi:KXLOSEPRIMARYSENATED-26NOV03-1 | Will exactly 1 Senate Democratic members lose their primary in 2026? |
 | train | kalshi:KXMAYORLA-26-NRAM | Who will win Los Angeles Mayoral Election? [Yes: Nithya Raman] |
 | validation | kalshi:KXQUEBECASSEMBLY-26OCT05-PQ | Will PQ win the 2026 Quebec National Assembly election? |
-| validation | kalshi:GOVPARTYAZ-26-D | Will the Democratic party win the governorship in Arizona |
+| train | kalshi:GOVPARTYAZ-26-D | Will the Democratic party win the governorship in Arizona |
 | train | kalshi:GOVPARTYCT-26-D | Will the Democratic party win the governorship in Connecticut |
-| validation | kalshi:KXCAELECTION-2604-MTHO | Who will win the 2026 CA-04 House election? [Yes: Mike Thompson] |
+| train | kalshi:KXCAELECTION-2604-MTHO | Who will win the 2026 CA-04 House election? [Yes: Mike Thompson] |
 | train | kalshi:KXHOUSERACE-CO05-26-R | Will Republican win the House race for CO-05? |
 | validation | kalshi:KXMINASGOV-26OCT04-CAZE | Will Cleitinho Azevedo win the 2026 Minas Gerais gubernatorial election? |
 | validation | kalshi:KXTORONTOMAYOR-26OCT26-OCHO | Will Olivia Chow win the 2026 Toronto mayoral election? |

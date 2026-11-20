@@ -76,7 +76,7 @@ def event_family(q):
         ('usmca-2026',['usmca']),('us-cabinet-2026',['trump cabinet'])]
     for group,terms in groups:
         if any(x in t for x in terms):return group
-    if re.search(r'(house.*(?:seat|race|majority|control|midterm)|senate.*(?:seat|race|election|control|midterm)|governor.*(?:race|election)|2026.*midterm|democrats.*(?:house|senate)|republicans.*(?:house|senate)|primary|nominee|attorney general.*race|railroad commissioner)',t):return 'us-midterms-2026'
+    if re.search(r'(house.*(?:seat|race|election|majority|control|midterm)|senate.*(?:seat|race|election|control|midterm)|governor.*(?:race|election)|governorship|gubernatorial|2026.*midterm|democrats.*(?:house|senate)|republicans.*(?:house|senate)|primary|nominee|attorney general.*race|railroad commissioner)',t):return 'us-midterms-2026'
     bank=re.search(r'(bank of [a-z ]+?)(?: (?:hike|cut|raise|maintain|decision)|\?)',t)
     if bank:return 'monetary-policy-2026:'+bank.group(1).strip()
     return 'target:'+hashlib.sha256(normalized_title(t).encode()).hexdigest()[:16]

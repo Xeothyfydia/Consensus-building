@@ -15,3 +15,13 @@ The uploaded suggestions are discovery leads, not verified data. This edition us
 A question does not need to appear in every dataset. Historical probabilities and event details must describe the same source question; shared topics alone are insufficient. Do not mix a party's general-election odds with a candidate's primary-election outcome.
 
 This is a provider-labelled retrospective training corpus. It reduces collection work by trusting public-dataset metadata and labels. It does not certify independent resolution accuracy, exhaustive narrative context, model provenance, or representative benchmark performance.
+
+## Individually verified subset
+
+The active subset in `verification/` adds separately reviewed background and outcome sources. Crowd probabilities still come from the original historical ForecastBench records.
+
+Background additions include the `unitedstates/congress-legislators` repository pinned to April/August 2026 commits, raw Wikipedia governor revision `1348124294` dated April 10, 2026, prior-year official California election documents, and source-specific historical captures. Names, parties and dates are taken from frozen content, not live template rendering. Source attribution, timestamps, hashes and content pointers are retained per review.
+
+Native Kalshi finalized outcomes and Polymarket explicit UMA-resolved outcomes are used to verify contract labels. These current resolution responses are never forecast background. Primary-document checks are distinguished from native-platform contract settlement in the subset status report; neither market prices alone nor dataset labels alone count as the new verification.
+
+The frozen candidate criteria remain available. Verified inputs explicitly record limited calendar corrections and reviewed rule-version equivalences. Family wording repairs keep related platforms/targets in a common split. See `verification/REVIEW_NOTES_2026-11-20.md` for scope and limitations.

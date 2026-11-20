@@ -65,6 +65,11 @@ class IndividualEventVerificationTests(unittest.TestCase):
   r=copy.deepcopy(next(r for r in self.reviews if r.get('criteria_erratum')));key=r['event_key']
   r['criteria_erratum']['corrected_resolution_criteria']+=' The opposite party also counts.'
   with self.assertRaisesRegex(ValueError,'exceeds the reviewed date typo'):validate_review(r,self.inputs[key],self.audits[key])
+ def test_historical_wiki_revision_is_pinned_and_predates_forecast(self):
+  source=next(s for r in self.reviews for s in r['background_sources'] if s['availability_kind']=='pinned_wiki_revision')
+  with self.assertRaisesRegex(ValueError,'not before forecast'):check_source(source,'2026-04-01T00:00:00Z')
+  bad=copy.deepcopy(source);bad['wiki_revision_id']+=1
+  with self.assertRaisesRegex(ValueError,'identity mismatch'):check_source(bad,'2026-05-01T00:00:00Z')
  def test_candidate_exports_are_not_active_training(self):
   registry=json.loads((ROOT/'training_data/ACTIVE_CORPUS.json').read_text())
   self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1/verification')

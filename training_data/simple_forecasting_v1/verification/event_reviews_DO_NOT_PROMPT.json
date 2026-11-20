@@ -5579,5 +5579,2038 @@
       "Native-platform resolution confirmed; this is not an independent official vote-count audit.",
       "Background is limited to dated institutional/structural facts; no constituency polling or complete campaign narrative is included."
     ]
+  },
+  {
+    "event_key": "polymarket:0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1295ede5d1551c2059375762ceaa1589565251dc0b4ee9db2e57b62d441fd1b6",
+    "criteria_sha256": "bba2de593230264e33d775df590271917ff29c388fa210f9781d15a4c849193a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The dated roster supplies minimal state/seat/officeholder/party context, while the full frozen criteria define the party nomination and resolution conditions. This is a limited crowd-conditioned calibration example, not a full campaign dossier.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "bioguide: C001035",
+          "official_full: Susan M. Collins",
+          "start: '2021-01-03'\n    end: '2027-01-03'\n    state: ME"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists Susan M. Collins as a Republican U.S. senator for Maine, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3c3e8ea25932",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/3c3e8ea259325968b4c437e81d1759b3ec0172c94e1e551d3b1e4c22d9af1d82.bin",
+        "payload_sha256": "3c3e8ea259325968b4c437e81d1759b3ec0172c94e1e551d3b1e4c22d9af1d82",
+        "retrieved_at_utc": "2026-11-20T06:07:58.281468+00:00",
+        "support_quotes": [
+          "0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists Susan M. Collins as a Republican U.S. senator for Maine, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term. [fetched-ae51feb1343d]\n\nThe question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Minimal historical incumbency context; no polling or full candidate narrative."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x94521176f57d2ce81dde01e0b7699ca4279423042d37ed53908f0c8bfefe7e14",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b19cde5cc53f729ea99234ed8ede407e8f9fb067b798ea2beedc16687beb82b4",
+    "criteria_sha256": "fb9e835ab4302e971c78854c998dfd55045ff2ef33c92e9a821ec5d8c4c2ae4a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying No as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The dated roster supplies minimal state/seat/officeholder/party context, while the full frozen criteria define the party nomination and resolution conditions. This is a limited crowd-conditioned calibration example, not a full campaign dossier.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "bioguide: C001056",
+          "official_full: John Cornyn",
+          "start: '2021-01-03'\n    end: '2027-01-03'\n    state: TX"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists John Cornyn as a Republican U.S. senator for Texas, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e342c6d17968",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x94521176f57d2ce81dde01e0b7699ca4279423042d37ed53908f0c8bfefe7e14&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/e342c6d1796885f2fcf238a5c57fa19001f55b84e2d247b36aebff764969b345.bin",
+        "payload_sha256": "e342c6d1796885f2fcf238a5c57fa19001f55b84e2d247b36aebff764969b345",
+        "retrieved_at_utc": "2026-11-20T06:08:03.945559+00:00",
+        "support_quotes": [
+          "0x94521176f57d2ce81dde01e0b7699ca4279423042d37ed53908f0c8bfefe7e14",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists John Cornyn as a Republican U.S. senator for Texas, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term. [fetched-ae51feb1343d]\n\nThe question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Minimal historical incumbency context; no polling or full candidate narrative."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xd50c016598c499fceea10a1a714e48d9b4953487fe215daeaf916068fae722f1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f0355649db308ba078c35e82e4bc250175995402e0b7366d6af9abea3946f0b8",
+    "criteria_sha256": "41347443f9b87fa74f93a0cb04a83b61f47d35c9c465dbc3d4d9a077366474f6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The dated roster supplies minimal state/seat/officeholder/party context, while the full frozen criteria define the party nomination and resolution conditions. This is a limited crowd-conditioned calibration example, not a full campaign dossier.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "bioguide: E000295",
+          "official_full: Joni Ernst",
+          "start: '2021-01-03'\n    end: '2027-01-03'\n    state: IA"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists Joni Ernst as a Republican U.S. senator for Iowa, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7da376163da8",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd50c016598c499fceea10a1a714e48d9b4953487fe215daeaf916068fae722f1&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/7da376163da8ee2e7983eeec86a1de764cebdae7755d71d2e4c5a73bed777374.bin",
+        "payload_sha256": "7da376163da8ee2e7983eeec86a1de764cebdae7755d71d2e4c5a73bed777374",
+        "retrieved_at_utc": "2026-11-20T06:08:07.016104+00:00",
+        "support_quotes": [
+          "0xd50c016598c499fceea10a1a714e48d9b4953487fe215daeaf916068fae722f1",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists Joni Ernst as a Republican U.S. senator for Iowa, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term. [fetched-ae51feb1343d]\n\nThe question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Minimal historical incumbency context; no polling or full candidate narrative."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x34918035a590555ba1fb1d6a019d766ab6e557d63e7f3140b63b4550eee7f417",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7682cb5ee768ee69c84e138584446945b3ab0b9a869db5f09af408d14b8049c8",
+    "criteria_sha256": "fb9e835ab4302e971c78854c998dfd55045ff2ef33c92e9a821ec5d8c4c2ae4a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The dated roster supplies minimal state/seat/officeholder/party context, while the full frozen criteria define the party nomination and resolution conditions. This is a limited crowd-conditioned calibration example, not a full campaign dossier.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "bioguide: C001056",
+          "official_full: John Cornyn",
+          "start: '2021-01-03'\n    end: '2027-01-03'\n    state: TX"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists John Cornyn as a Republican U.S. senator for Texas, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f1aeee4bec28",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x34918035a590555ba1fb1d6a019d766ab6e557d63e7f3140b63b4550eee7f417&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/f1aeee4bec2810cff043d006e4dbefa32f2323ce369225300d9b9d0f7ffd4607.bin",
+        "payload_sha256": "f1aeee4bec2810cff043d006e4dbefa32f2323ce369225300d9b9d0f7ffd4607",
+        "retrieved_at_utc": "2026-11-20T06:08:10.341115+00:00",
+        "support_quotes": [
+          "0x34918035a590555ba1fb1d6a019d766ab6e557d63e7f3140b63b4550eee7f417",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists John Cornyn as a Republican U.S. senator for Texas, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term. [fetched-ae51feb1343d]\n\nThe question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Minimal historical incumbency context; no polling or full candidate narrative."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xffc0030fa887b259b313f7a695e34ce8776fdf1b674d1d7812f0e31782c3aca0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cf849ba72df0b9b3e287d068b6668cb4c48b01ad3b3aab20bdc71b90059350f1",
+    "criteria_sha256": "c05968e32df30cef0fdf41a4e6a71f98cad3790b1dfede662603b3f938b62c82",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying No as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The dated roster supplies minimal state/seat/officeholder/party context, while the full frozen criteria define the party nomination and resolution conditions. This is a limited crowd-conditioned calibration example, not a full campaign dossier.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "bioguide: T000278",
+          "official_full: Tommy Tuberville",
+          "start: '2021-01-03'\n    end: '2027-01-03'\n    state: AL"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists Tommy Tuberville as a Republican U.S. senator for Alabama, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4e4fb057fbd5",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xffc0030fa887b259b313f7a695e34ce8776fdf1b674d1d7812f0e31782c3aca0&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4e4fb057fbd5f8172243d3cb3b83e526e2c9a18ddf159482bab1a59f0a98296a.bin",
+        "payload_sha256": "4e4fb057fbd5f8172243d3cb3b83e526e2c9a18ddf159482bab1a59f0a98296a",
+        "retrieved_at_utc": "2026-11-20T06:08:13.921664+00:00",
+        "support_quotes": [
+          "0xffc0030fa887b259b313f7a695e34ce8776fdf1b674d1d7812f0e31782c3aca0",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists Tommy Tuberville as a Republican U.S. senator for Alabama, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term. [fetched-ae51feb1343d]\n\nThe question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Minimal historical incumbency context; no polling or full candidate narrative."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x968a1a79e001d49fa3ee1429e3b95eb01797587740f86d4e6becf3ab1b275bfb",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "69d1601bd5b77ddc0fd2ff1b0bbce069d01264935081b73dbb3cb45bcee3cfc1",
+    "criteria_sha256": "ca6e7d79665e2d10ae18a277bbb4f92e92c59f8e612616a0221b17ad3ef08790",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The dated roster supplies minimal state/seat/officeholder/party context, while the full frozen criteria define the party nomination and resolution conditions. This is a limited crowd-conditioned calibration example, not a full campaign dossier.",
+    "context_coverage_level": "appointment_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "bioguide: H001104",
+          "official_full: Jon Husted",
+          "start: '2025-01-21'\n    end: '2026-11-03'",
+          "state: OH",
+          "how: appointment"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists Jon Husted as a Republican U.S. senator for Ohio, with the recorded service period 2025-01-21 to 2026-11-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The roster explicitly marks this Senate service as an appointment and records an end date of November 3, 2026. Appointment to the seat is not a prior electoral victory in this contest; the pending election outcome remains the forecast target.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d7bbdead1d0a",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x968a1a79e001d49fa3ee1429e3b95eb01797587740f86d4e6becf3ab1b275bfb&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d7bbdead1d0aade11f1392030c452d516622f21e96363191964d71f5fe883d7b.bin",
+        "payload_sha256": "d7bbdead1d0aade11f1392030c452d516622f21e96363191964d71f5fe883d7b",
+        "retrieved_at_utc": "2026-11-20T06:10:23.643228+00:00",
+        "support_quotes": [
+          "0x968a1a79e001d49fa3ee1429e3b95eb01797587740f86d4e6becf3ab1b275bfb",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists Jon Husted as a Republican U.S. senator for Ohio, with the recorded service period 2025-01-21 to 2026-11-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term. [fetched-ae51feb1343d]\n\nThe question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster. [fetched-ae51feb1343d]\n\nThe roster explicitly marks this Senate service as an appointment and records an end date of November 3, 2026. Appointment to the seat is not a prior electoral victory in this contest; the pending election outcome remains the forecast target. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Minimal historical incumbency context; no polling or full candidate narrative."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x38a1025bfc56539ed1ff8fdd468283d55cf9002412decd61aa8d6c578c7d01a2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d40e552c9f591dcd3d9f99e46afa7be0a99ef5177acce086596c5e8c4014dedc",
+    "criteria_sha256": "58f62beb03999f98d3f056b12e6586ee5b82454aec960a937df5c4d4728e0d59",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. Exact frozen and native settlement descriptions match.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying No as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The dated roster supplies minimal state/seat/officeholder/party context, while the full frozen criteria define the party nomination and resolution conditions. This is a limited crowd-conditioned calibration example, not a full campaign dossier.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "bioguide: E000295",
+          "official_full: Joni Ernst",
+          "start: '2021-01-03'\n    end: '2027-01-03'",
+          "state: IA"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists Joni Ernst as a Republican U.S. senator for Iowa, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d660ef987e98",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x38a1025bfc56539ed1ff8fdd468283d55cf9002412decd61aa8d6c578c7d01a2&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d660ef987e98e534d690ecba809b0ee53fc3a13e3533049a4bbe7e67010460e8.bin",
+        "payload_sha256": "d660ef987e98e534d690ecba809b0ee53fc3a13e3533049a4bbe7e67010460e8",
+        "retrieved_at_utc": "2026-11-20T06:10:29.889827+00:00",
+        "support_quotes": [
+          "0x38a1025bfc56539ed1ff8fdd468283d55cf9002412decd61aa8d6c578c7d01a2",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists Joni Ernst as a Republican U.S. senator for Iowa, with the recorded service period 2021-01-03 to 2027-01-03. This identifies the seat’s prior officeholder and party before the forecast. It does not establish that the officeholder was running for another term. [fetched-ae51feb1343d]\n\nThe question predicts the party winning the 2026 Senate election, including any runoff, rather than the incumbent’s future tenure. The original settlement rules distinguish a party nominee from an independent candidate. Prior party control is context, not a win probability. No candidate replacement, primary result, state polling or later campaign development is inferred from the roster. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Minimal historical incumbency context; no polling or full candidate narrative."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x3babe91f8d2fac44027f9ba7f0f1a59e61b72419828e6e517f96bbcf4e132498",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6398d7b5faa8cbaef1f0bb2d3428d96f12fb4e705775fc0088bce0d6e20858a3",
+    "criteria_sha256": "fbbc91aab968299a3283de9ec33d31b02120199e217b471e0851d3e90b3770d1",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-ohio",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Ohio|Ohio]]",
+          "{{sortname|Mike|DeWine",
+          "[[Ohio Republican Party|Republican]]",
+          "{{dts|2019|1|14}}",
+          "2027 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Mike DeWine as the Republican governor of Ohio, in office since 2019-01-14. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-ohio"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-ohio"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5dab3b56b162",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x3babe91f8d2fac44027f9ba7f0f1a59e61b72419828e6e517f96bbcf4e132498&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/5dab3b56b1621b1b5043b5a030474cfb81ec2f76487c182267c982f0c4393bde.bin",
+        "payload_sha256": "5dab3b56b1621b1b5043b5a030474cfb81ec2f76487c182267c982f0c4393bde",
+        "retrieved_at_utc": "2026-11-20T06:15:17.543688+00:00",
+        "support_quotes": [
+          "0x3babe91f8d2fac44027f9ba7f0f1a59e61b72419828e6e517f96bbcf4e132498",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Mike DeWine as the Republican governor of Ohio, in office since 2019-01-14. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-ohio]\n\nThe same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-ohio]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x9654f26388e982fb566059486d3af4ded2f80564ea32ec0af4b51e04f1c02a07",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "198df7ca2719c7b39d9e85b4b8f6bc336fc03e5e0e81c76b085258eea7a7d69e",
+    "criteria_sha256": "d4d4eae1dc8c174d0a3ceb4fd46e468f9f6334790277027a7efac45fc8656ad6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying No as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-maine",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Maine|Maine]]",
+          "{{sortname|Janet|Mills",
+          "[[Maine Democratic Party|Democratic]]",
+          "{{dts|2019|1|2}}",
+          "2027 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Janet Mills as the Democratic governor of Maine, in office since 2019-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-maine"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-maine"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2d51c188a0af",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x9654f26388e982fb566059486d3af4ded2f80564ea32ec0af4b51e04f1c02a07&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/2d51c188a0afb47c42a6e384ea5416880d552d48c72a48ee0389e9e38ffff276.bin",
+        "payload_sha256": "2d51c188a0afb47c42a6e384ea5416880d552d48c72a48ee0389e9e38ffff276",
+        "retrieved_at_utc": "2026-11-20T06:16:58.621704+00:00",
+        "support_quotes": [
+          "0x9654f26388e982fb566059486d3af4ded2f80564ea32ec0af4b51e04f1c02a07",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Janet Mills as the Democratic governor of Maine, in office since 2019-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-maine]\n\nThe same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-maine]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xaf874c80349379303164629c3962b1456f667ca1d44edf95e0474dd13483a4b3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f69366c5eefcb2a1c3436a5b60c59c9a50d037bf956aa998f2ad3c0036abef5a",
+    "criteria_sha256": "7fc793881f480d047a5412e1a4bd3b8ddc2b533d9046b53d52cbb5c1fa3de169",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-arizona",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Arizona|Arizona]]",
+          "{{sortname|Katie|Hobbs",
+          "[[Arizona Democratic Party|Democratic]]",
+          "{{dts|2023|1|2}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Katie Hobbs as the Democratic governor of Arizona, in office since 2023-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-arizona"
+        ]
+      },
+      {
+        "text": "The roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts.",
+        "source_ids": [
+          "wiki-governors-1348124294-arizona"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-918948cbe4c7",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xaf874c80349379303164629c3962b1456f667ca1d44edf95e0474dd13483a4b3&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/918948cbe4c7f88adfab865eb955d2e1366c4df14a695cf9c46b43d3e5ca59cf.bin",
+        "payload_sha256": "918948cbe4c7f88adfab865eb955d2e1366c4df14a695cf9c46b43d3e5ca59cf",
+        "retrieved_at_utc": "2026-11-20T06:17:02.723207+00:00",
+        "support_quotes": [
+          "0xaf874c80349379303164629c3962b1456f667ca1d44edf95e0474dd13483a4b3",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Katie Hobbs as the Democratic governor of Arizona, in office since 2023-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-arizona]\n\nThe roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts. [wiki-governors-1348124294-arizona]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xcceae66d81c60f90c9679ab531b865bd7e9f95cc54f7b0634a24095519b10d65",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2844c66d4e25432ec791db26c2d1bdc872f31b555f551318508e2caa6c694d1a",
+    "criteria_sha256": "1c496ba6663d11c0422737da549ba24eaf75332e23f34011de25da9fdd9a74f8",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-florida",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Florida|Florida]]",
+          "{{sortname|Ron|DeSantis",
+          "[[Republican Party of Florida|Republican]]",
+          "{{dts|2019|1|8}}",
+          "2027 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Ron DeSantis as the Republican governor of Florida, in office since 2019-01-08. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-florida"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-florida"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b02e2f5da56d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xcceae66d81c60f90c9679ab531b865bd7e9f95cc54f7b0634a24095519b10d65&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b02e2f5da56deedd3dee7be40f4f8200a59893dc11300f38d0e0c98d0d948f7d.bin",
+        "payload_sha256": "b02e2f5da56deedd3dee7be40f4f8200a59893dc11300f38d0e0c98d0d948f7d",
+        "retrieved_at_utc": "2026-11-20T06:17:06.109684+00:00",
+        "support_quotes": [
+          "0xcceae66d81c60f90c9679ab531b865bd7e9f95cc54f7b0634a24095519b10d65",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Ron DeSantis as the Republican governor of Florida, in office since 2019-01-08. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-florida]\n\nThe same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-florida]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xd73a3ca0e0544f2b5bd4f32fca4a7d4fb691a260b431f5afa58f52a41c13d896",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "44b52756b638991a1d8e59523cefcdca8f7ed7b670de28ba1e3179a5870bcdf7",
+    "criteria_sha256": "9a5e73bd7877803e906e5c83f14ce2708755acabe193bc5c1374dfdce2f96743",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-iowa",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Iowa|Iowa]]",
+          "{{sortname|Kim|Reynolds",
+          "[[Republican Party of Iowa|Republican]]",
+          "{{dts|2017|5|24}}",
+          "2027 (retiring)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Kim Reynolds as the Republican governor of Iowa, in office since 2017-05-24. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-iowa"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-iowa"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d7c14c1623eb",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd73a3ca0e0544f2b5bd4f32fca4a7d4fb691a260b431f5afa58f52a41c13d896&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d7c14c1623eb8263391b64d3e17dbe558d802bafc458664458c8ed0c82fa548d.bin",
+        "payload_sha256": "d7c14c1623eb8263391b64d3e17dbe558d802bafc458664458c8ed0c82fa548d",
+        "retrieved_at_utc": "2026-11-20T06:17:09.684496+00:00",
+        "support_quotes": [
+          "0xd73a3ca0e0544f2b5bd4f32fca4a7d4fb691a260b431f5afa58f52a41c13d896",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Kim Reynolds as the Republican governor of Iowa, in office since 2017-05-24. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-iowa]\n\nThe same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-iowa]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x71c05b735300b6087ff5588bcc7e83fecf009293d794f613c63c92ea8a16fb2b",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7eb211ca346be20442f005089031b5fd099cda4180d3a8eed47fc89c72bd6001",
+    "criteria_sha256": "26bc3fe402a4eab3bc9730231cc6b1b07100abce3f98b6fbf75d66b6bab37035",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying No as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-georgia",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Georgia|Georgia]]",
+          "{{sortname|Brian|Kemp",
+          "[[Georgia Republican Party|Republican]]",
+          "{{dts|2019|1|14}}",
+          "2027 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Brian Kemp as the Republican governor of Georgia, in office since 2019-01-14. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-georgia"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-georgia"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4d5054677487",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x71c05b735300b6087ff5588bcc7e83fecf009293d794f613c63c92ea8a16fb2b&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4d5054677487c0a85bc710b7a8975626537a6f15ad88fa25069fe7c276535fab.bin",
+        "payload_sha256": "4d5054677487c0a85bc710b7a8975626537a6f15ad88fa25069fe7c276535fab",
+        "retrieved_at_utc": "2026-11-20T06:17:13.251897+00:00",
+        "support_quotes": [
+          "0x71c05b735300b6087ff5588bcc7e83fecf009293d794f613c63c92ea8a16fb2b",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Brian Kemp as the Republican governor of Georgia, in office since 2019-01-14. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-georgia]\n\nThe same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-georgia]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "32e74ef63c51bce57dcc52feffbe37fd26116ff39d8846b7231d025125a20121",
+    "criteria_sha256": "dd94a86f3e1825360f5c997a9412a0da85e8f30b4b10b2cbffa584179113f1fe",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-michigan",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Michigan|Michigan]]",
+          "{{sortname|Gretchen|Whitmer",
+          "[[Michigan Democratic Party|Democratic]]",
+          "{{dts|2019|1|1}}",
+          "2027 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Gretchen Whitmer as the Democratic governor of Michigan, in office since 2019-01-01. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-michigan"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-michigan"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dfe6f27d489d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/dfe6f27d489dda14fefd4ec6727153f3a261d006ed4cfe5d5885f37a0153fd65.bin",
+        "payload_sha256": "dfe6f27d489dda14fefd4ec6727153f3a261d006ed4cfe5d5885f37a0153fd65",
+        "retrieved_at_utc": "2026-11-20T06:17:16.759897+00:00",
+        "support_quotes": [
+          "0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Gretchen Whitmer as the Democratic governor of Michigan, in office since 2019-01-01. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-michigan]\n\nThe same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-michigan]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x086445ea07954a360aeeddc96c292160832662b0227bdc8f07bc353dd511966f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d6cd70f087a28a8c80c3613c50072e76fb84249407d84d3e5c714248b1018ff9",
+    "criteria_sha256": "a01d89415b07330d5ef508911ae8fc1cde8ec62cbe8eaf082806b86fa995f52d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID and party-outcome question match. The native version adds an explicit replacement-nominee clarification. The frozen question is a generic party-outcome question and already defines party representation through the nominee, not a named candidate. Independent-candidate exclusion and the three-media-source/certification rule are unchanged. No input rule has been silently rewritten.",
+    "outcome_explanation": "The exact native market is closed, UMA-resolved and has a terminal binary settlement vector identifying Yes as the winning outcome. The validator separately compares that value with the dataset label.",
+    "background_sufficiency_explanation": "The raw historical revision supplies governor identity, party, start date and any explicit term-limit/retirement flag before the forecast. It is secondary-source institutional context, not a complete campaign dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-minnesota",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Minnesota|Minnesota]]",
+          "{{sortname|Tim|Walz",
+          "[[Minnesota Democratic–Farmer–Labor Party|Democratic–Farmer–Labor]]",
+          "{{dts|2019|1|7}}",
+          "2027 (retiring)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Tim Walz as the Democratic–Farmer–Labor governor of Minnesota, in office since 2019-01-07. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-minnesota"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-minnesota"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f3360a73f6db",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x086445ea07954a360aeeddc96c292160832662b0227bdc8f07bc353dd511966f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/f3360a73f6db9328db76c99ddabaa2333bf0e69e0c9b4f6c5dadf755e35c2da8.bin",
+        "payload_sha256": "f3360a73f6db9328db76c99ddabaa2333bf0e69e0c9b4f6c5dadf755e35c2da8",
+        "retrieved_at_utc": "2026-11-20T06:17:20.236420+00:00",
+        "support_quotes": [
+          "0x086445ea07954a360aeeddc96c292160832662b0227bdc8f07bc353dd511966f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Tim Walz as the Democratic–Farmer–Labor governor of Minnesota, in office since 2019-01-07. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-minnesota]\n\nThe same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-minnesota]",
+    "limitations": [
+      "Native-platform settlement verification, not an independent certification audit.",
+      "Background comes from a dated historical Wikipedia roster, not an independently audited primary biography; no polling or full candidate narrative is claimed."
+    ]
+  },
+  {
+    "event_key": "kalshi:GOVPARTYAZ-26-D",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ecaa9c2322b1c93f4091b63aa9e26387358352337af90550ddfdd9660dbc43a1",
+    "criteria_sha256": "e8b4acfcb5fa5c94c4b597436058f41513aa1a7f3c91d17a8bebdfdaf09a7c87",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact native ticker matches the frozen public-dataset source ID. Primary and secondary native rules are present in the frozen criteria. Party versus any named-candidate annotation is determined by those rules.",
+    "outcome_explanation": "The exact native contract is finalized YES, settled 2026-11-04T08:05:05.675786Z, with expiration value Katie Hobbs. The validator independently compares the native binary result with the provider label.",
+    "background_sufficiency_explanation": "The fixed April 2026 raw wiki revision supplies officeholder, party, start date and applicable term/retirement context before the forecast. This is limited institutional context, not a full campaign account.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-arizona",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Arizona|Arizona]]",
+          "{{sortname|Katie|Hobbs",
+          "[[Arizona Democratic Party|Democratic]]",
+          "{{dts|2023|1|2}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Katie Hobbs as the Democratic governor of Arizona, in office since 2023-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-arizona"
+        ]
+      },
+      {
+        "text": "The roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts.",
+        "source_ids": [
+          "wiki-governors-1348124294-arizona"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-aed2592dc55a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/GOVPARTYAZ-26-D",
+        "payload_file": "work/simple_forecasting/verification_sources/aed2592dc55ae2d3a12499b8c155644d515fb9d422f1c5d9d9105b93e09bfe76.bin",
+        "payload_sha256": "aed2592dc55ae2d3a12499b8c155644d515fb9d422f1c5d9d9105b93e09bfe76",
+        "retrieved_at_utc": "2026-11-20T06:18:28.552919+00:00",
+        "support_quotes": [
+          "\"ticker\":\"GOVPARTYAZ-26-D\"",
+          "\"status\":\"finalized\"",
+          "\"result\":\"yes\"",
+          "\"settlement_ts\":\"2026-11-04T08:05:05.675786Z\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Katie Hobbs as the Democratic governor of Arizona, in office since 2023-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-arizona]\n\nThe roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts. [wiki-governors-1348124294-arizona]",
+    "limitations": [
+      "Historical Wikipedia roster is secondary-source background, not a primary-biography audit.",
+      "Native market settlement is confirmed; no separate certification of vote counts is claimed."
+    ]
+  },
+  {
+    "event_key": "kalshi:GOVPARTYCT-26-D",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ab8dbca3f5110bd9ed34f43883bf2e977fd78600ed07a6e4254e68e9fdba6f38",
+    "criteria_sha256": "4408a8f6df086ccba81e5a9e49bd5c1e42f57c13f336f02ee9dad8bd0f48de88",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact native ticker matches the frozen public-dataset source ID. Primary and secondary native rules are present in the frozen criteria. Party versus any named-candidate annotation is determined by those rules.",
+    "outcome_explanation": "The exact native contract is finalized YES, settled 2026-11-04T02:55:55.720402Z, with expiration value Ned Lamont. The validator independently compares the native binary result with the provider label.",
+    "background_sufficiency_explanation": "The fixed April 2026 raw wiki revision supplies officeholder, party, start date and applicable term/retirement context before the forecast. This is limited institutional context, not a full campaign account.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-connecticut",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Connecticut|Connecticut]]",
+          "{{sortname|Ned|Lamont",
+          "[[Democratic Party of Connecticut|Democratic]]",
+          "{{dts|2019|1|9}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Ned Lamont as the Democratic governor of Connecticut, in office since 2019-01-09. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-connecticut"
+        ]
+      },
+      {
+        "text": "The roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts.",
+        "source_ids": [
+          "wiki-governors-1348124294-connecticut"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d9a9ad1c4cfd",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/GOVPARTYCT-26-D",
+        "payload_file": "work/simple_forecasting/verification_sources/d9a9ad1c4cfd798294841321dc51f1bca5507f71a14a7196ab209e738a7301a3.bin",
+        "payload_sha256": "d9a9ad1c4cfd798294841321dc51f1bca5507f71a14a7196ab209e738a7301a3",
+        "retrieved_at_utc": "2026-11-20T06:18:32.717282+00:00",
+        "support_quotes": [
+          "\"ticker\":\"GOVPARTYCT-26-D\"",
+          "\"status\":\"finalized\"",
+          "\"result\":\"yes\"",
+          "\"settlement_ts\":\"2026-11-04T02:55:55.720402Z\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Ned Lamont as the Democratic governor of Connecticut, in office since 2019-01-09. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-connecticut]\n\nThe roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts. [wiki-governors-1348124294-connecticut]",
+    "limitations": [
+      "Historical Wikipedia roster is secondary-source background, not a primary-biography audit.",
+      "Native market settlement is confirmed; no separate certification of vote counts is claimed."
+    ]
+  },
+  {
+    "event_key": "kalshi:GOVPARTYIA-26-D",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "dad83188b300fd62ff3e3301ba47a475263d5243cb129099ff0890b9a9cb5ee8",
+    "criteria_sha256": "4b717f26be13e7a71373c1a1c3d314641f357e064212a66b90784a34b3353962",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact native ticker matches the frozen public-dataset source ID. Primary and secondary native rules are present in the frozen criteria. Party versus any named-candidate annotation is determined by those rules.",
+    "outcome_explanation": "The exact native contract is finalized YES, settled 2026-11-04T04:16:40.681708Z, with expiration value Rob Sand. The validator independently compares the native binary result with the provider label.",
+    "background_sufficiency_explanation": "The fixed April 2026 raw wiki revision supplies officeholder, party, start date and applicable term/retirement context before the forecast. This is limited institutional context, not a full campaign account.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-iowa",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Iowa|Iowa]]",
+          "{{sortname|Kim|Reynolds",
+          "[[Republican Party of Iowa|Republican]]",
+          "{{dts|2017|5|24}}",
+          "2027 (retiring)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Kim Reynolds as the Republican governor of Iowa, in office since 2017-05-24. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-iowa"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-iowa"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5fb701ace848",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/GOVPARTYIA-26-D",
+        "payload_file": "work/simple_forecasting/verification_sources/5fb701ace8480b2ff1893fdfcf910c968855011e989de947f284bc9750a69dcf.bin",
+        "payload_sha256": "5fb701ace8480b2ff1893fdfcf910c968855011e989de947f284bc9750a69dcf",
+        "retrieved_at_utc": "2026-11-20T06:18:36.364559+00:00",
+        "support_quotes": [
+          "\"ticker\":\"GOVPARTYIA-26-D\"",
+          "\"status\":\"finalized\"",
+          "\"result\":\"yes\"",
+          "\"settlement_ts\":\"2026-11-04T04:16:40.681708Z\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Kim Reynolds as the Republican governor of Iowa, in office since 2017-05-24. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-iowa]\n\nThe same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-iowa]",
+    "limitations": [
+      "Historical Wikipedia roster is secondary-source background, not a primary-biography audit.",
+      "Native market settlement is confirmed; no separate certification of vote counts is claimed."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCAELECTION-2604-MTHO",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "44524ec6458f889b30adba4d479b186246bf4ac6b0ee4abb8f73d18382c6a071",
+    "criteria_sha256": "b09f8e36261c16e2fff593527052b264eaed5cdc030257ecae40e3d36a0b5d94",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native ticker and rule name Mike Thompson winning CA-04 in 2026, not merely a Democratic party victory. The native primary/secondary rules were compared with the frozen record.",
+    "outcome_explanation": "The native contract is finalized No, with November 14 settlement. This confirms the dataset label without inferring a candidate-specific result from a generic party outcome.",
+    "background_sufficiency_explanation": "The dated roster supplies the named candidate’s prior office and party; the prior-year California official documents establish redistricting context. No transfer of old district geography, current polling or eventual election result enters the background.",
+    "context_coverage_level": "candidate_and_redistricting_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "official_full: Mike Thompson",
+          "start: '2025-01-03'\n    end: '2027-01-03'\n    state: CA\n    district: 4\n    party: Democrat"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      },
+      {
+        "source_id": "fetched-4920f3732525",
+        "source_url": "https://vig.cdn.sos.ca.gov/2025/special/pdf/complete-vig.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4920f3732525e7540420cd328a8e3adc492ae56b117471b5178ebe2307939b13.bin",
+        "payload_sha256": "4920f3732525e7540420cd328a8e3adc492ae56b117471b5178ebe2307939b13",
+        "retrieved_at_utc": "2026-11-20T05:56:11.650345+00:00",
+        "support_quotes": [
+          "17th day of September, 2025",
+          "starting in 2026",
+          "2030"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "California 2025 statewide special-election official voter guide",
+        "publication_date_quote": "17th day of September, 2025",
+        "available_at_utc": "2025-11-05T00:00:00Z",
+        "availability_explanation": "Official voter guide certified September 17 for distribution before the November 4, 2025 election; fixed 2025 document edition."
+      },
+      {
+        "source_id": "fetched-e6926bcd91d6",
+        "source_url": "https://elections.cdn.sos.ca.gov/sov/2025-special/sov/complete-sov.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e6926bcd91d6b6ec5ab1afcd3d98cb16f8d55c584d0370ef977e5d0076487d41.bin",
+        "payload_sha256": "e6926bcd91d6b6ec5ab1afcd3d98cb16f8d55c584d0370ef977e5d0076487d41",
+        "retrieved_at_utc": "2026-11-20T05:56:52.003188+00:00",
+        "support_quotes": [
+          "12 day of December, 2025",
+          "The following proposed law was approved by voters",
+          "7,453,339",
+          "64.4%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "California November 4, 2025 statewide special-election certified Statement of Vote",
+        "publication_date_quote": "12 day of December, 2025",
+        "available_at_utc": "2026-01-01T00:00:00Z",
+        "availability_explanation": "Fixed official 2025 election report with December 12, 2025 certification and matching 2025 PDF creation metadata; conservative beginning-of-2026 availability bound, not a claimed exact posting hour."
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster committed April 22, 2026 lists Mike Thompson as a Democratic member of the House, including service for California’s 4th District in the 2025–2027 term. This identifies the named candidate’s prior federal office; it does not establish the outcome of the next election or assume that the district’s old boundaries remain unchanged.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "California’s official 2025 special-election voter guide described Proposition 50 as authorizing temporary congressional district maps starting with the 2026 elections and continuing through the 2030 cycle, after which the independent commission would resume drawing maps. This is structural context for a 2026 district-party forecast: the district number should not automatically be assumed to describe the same geography or incumbent as in the prior election.",
+        "source_ids": [
+          "fetched-4920f3732525"
+        ]
+      },
+      {
+        "text": "The Secretary of State’s certified statement for the November 4, 2025 special election records Proposition 50 as approved with 7,453,339 Yes votes, or 64.4%. This prior-year result was known before the 2026 forecast. It establishes the map-change context, not the winner of any 2026 House race. No old-district incumbent, constituency polling or candidate advantage is inferred for the redrawn district.",
+        "source_ids": [
+          "fetched-e6926bcd91d6"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d79bf11aacb2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCAELECTION-2604-MTHO",
+        "payload_file": "work/simple_forecasting/verification_sources/d79bf11aacb23a75de9307bb68d7bdc10c4bdbb4a974661d24c3a856c22009de.bin",
+        "payload_sha256": "d79bf11aacb23a75de9307bb68d7bdc10c4bdbb4a974661d24c3a856c22009de",
+        "retrieved_at_utc": "2026-11-20T06:20:52.519686+00:00",
+        "support_quotes": [
+          "\"ticker\":\"KXCAELECTION-2604-MTHO\"",
+          "\"result\":\"no\"",
+          "\"status\":\"finalized\"",
+          "\"settlement_ts\":\"2026-11-14T02:36:14.574146Z\""
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster committed April 22, 2026 lists Mike Thompson as a Democratic member of the House, including service for California’s 4th District in the 2025–2027 term. This identifies the named candidate’s prior federal office; it does not establish the outcome of the next election or assume that the district’s old boundaries remain unchanged. [fetched-ae51feb1343d]\n\nCalifornia’s official 2025 special-election voter guide described Proposition 50 as authorizing temporary congressional district maps starting with the 2026 elections and continuing through the 2030 cycle, after which the independent commission would resume drawing maps. This is structural context for a 2026 district-party forecast: the district number should not automatically be assumed to describe the same geography or incumbent as in the prior election. [fetched-4920f3732525]\n\nThe Secretary of State’s certified statement for the November 4, 2025 special election records Proposition 50 as approved with 7,453,339 Yes votes, or 64.4%. This prior-year result was known before the 2026 forecast. It establishes the map-change context, not the winner of any 2026 House race. No old-district incumbent, constituency polling or candidate advantage is inferred for the redrawn district. [fetched-e6926bcd91d6]",
+    "limitations": [
+      "Native contract outcome confirmed, not an independently reconstructed vote count.",
+      "Political-office and map-change context only; no candidate campaign dossier."
+    ]
+  },
+  {
+    "event_key": "kalshi:SENATEIA-26-D",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c8e618cb8d006aef8f2b49a93f1a0d3ad303c72a7b1970c1eec6d2cb3b2fa905",
+    "criteria_sha256": "13eb2b363fd1a1e609b4e95331ddad0ff24525af348168d0ee8c1f0ccd1373f5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native ticker and frozen rule predict a Democratic senator for the 2027 term, with explicit accelerated determination. This is a general-election party target, not Josh Turek’s primary nomination.",
+    "outcome_explanation": "The native contract is finalized Yes with November 4 settlement. This confirms the dataset label and agrees with the separately reviewed Democratic general-election contract on Polymarket.",
+    "background_sufficiency_explanation": "Dated institutional seat/party/term context is sufficient for this limited crowd-conditioned example; the primary versus general-election distinction is kept explicit.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "official_full: Joni Ernst",
+          "start: '2021-01-03'\n    end: '2027-01-03'\n    state: IA"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The public congressional roster committed April 22, 2026 lists Republican Joni Ernst as an Iowa senator for the recorded January 3, 2021 to January 3, 2027 term. This establishes the previous seat-holder and party context, not the next election’s outcome or whether the incumbent sought reelection.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The contract predicts Democratic party representation in the Iowa Senate term beginning in 2027 and permits accelerated determination on media consensus. A named-candidate annotation does not replace the party condition in the full criteria. No current polling, nominee biography or result is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-279dae936f7c",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/SENATEIA-26-D",
+        "payload_file": "work/simple_forecasting/verification_sources/279dae936f7c7f4302ea44a5fec15941143b0d6e78c02f8425eaf13703d32ad5.bin",
+        "payload_sha256": "279dae936f7c7f4302ea44a5fec15941143b0d6e78c02f8425eaf13703d32ad5",
+        "retrieved_at_utc": "2026-11-20T06:22:46.362843+00:00",
+        "support_quotes": [
+          "\"ticker\":\"SENATEIA-26-D\"",
+          "\"result\":\"yes\"",
+          "\"status\":\"finalized\"",
+          "\"settlement_ts\":\"2026-11-04T05:08:45.804373Z\""
+        ]
+      }
+    ],
+    "verified_background": "The public congressional roster committed April 22, 2026 lists Republican Joni Ernst as an Iowa senator for the recorded January 3, 2021 to January 3, 2027 term. This establishes the previous seat-holder and party context, not the next election’s outcome or whether the incumbent sought reelection. [fetched-ae51feb1343d]\n\nThe contract predicts Democratic party representation in the Iowa Senate term beginning in 2027 and permits accelerated determination on media consensus. A named-candidate annotation does not replace the party condition in the full criteria. No current polling, nominee biography or result is inferred from the roster. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Minimal historical incumbency context, not a campaign narrative.",
+      "Native contract settlement is verified; future swearing-in is not falsely described as already observed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xa5d79e71e66c9fe122f8b8b3ca6ab7a0e3048bd8508f130746944e92ed79ddf3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c13e071145ac531ddb8bdeef9a2c4d7e930708d3e8c9f20454d5027eac10fec6",
+    "criteria_sha256": "2ef4f973747ebae47896b5fb059b907027efd1e541560dfcd4ad338416844a7a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID, named-candidate question wording and complete frozen/native settlement descriptions match. Primary and general-election targets are not interchanged.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved, with a terminal Yes/No vector identifying Yes. Native result, provider label and temporal ordering are checked separately.",
+    "background_sufficiency_explanation": "The pre-forecast raw governor revision supplies relevant incumbent/party/term-limit context. Where available, a pinned congressional record adds the named candidate’s prior office. This remains limited institutional context, not a complete campaign or polling dossier.",
+    "context_coverage_level": "candidate_and_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-california",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of California|California]]",
+          "{{sortname|Gavin|Newsom",
+          "[[California Democratic Party|Democratic]]",
+          "{{dts|2019|1|7}}",
+          "2027 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      },
+      {
+        "source_id": "fetched-685a0b0cb4a2",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-historical.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/685a0b0cb4a24f707349aec31364f1357ab345b771567e1995d37580d8f4cc4b.bin",
+        "payload_sha256": "685a0b0cb4a24f707349aec31364f1357ab345b771567e1995d37580d8f4cc4b",
+        "retrieved_at_utc": "2026-11-20T06:00:42.010016+00:00",
+        "support_quotes": [
+          "official_full: Xavier Becerra",
+          "start: '2017-01-03'\n    end: '2017-01-24'\n    state: CA\n    district: 34\n    party: Democrat"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Gavin Newsom as the Democratic governor of California, in office since 2019-01-07. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-california"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-california"
+        ]
+      },
+      {
+        "text": "The historical congressional roster records Xavier Becerra as a Democratic U.S. representative from California, with his final recorded House service ending January 24, 2017. This is prior public-office experience, not evidence of winning the later governor election.",
+        "source_ids": [
+          "fetched-685a0b0cb4a2"
+        ]
+      },
+      {
+        "text": "This question concerns the named candidate winning the general election for governor, not merely winning a nomination or the candidate’s party retaining office. The supplied settlement criteria keep that candidate-specific target explicit.",
+        "source_ids": [
+          "wiki-governors-1348124294-california"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-64d5b1ea7d04",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xa5d79e71e66c9fe122f8b8b3ca6ab7a0e3048bd8508f130746944e92ed79ddf3&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/64d5b1ea7d04fc45718455b7df45e89cbf3a6f6e6af95459f942610233e0c921.bin",
+        "payload_sha256": "64d5b1ea7d04fc45718455b7df45e89cbf3a6f6e6af95459f942610233e0c921",
+        "retrieved_at_utc": "2026-11-20T06:25:41.599991+00:00",
+        "support_quotes": [
+          "0xa5d79e71e66c9fe122f8b8b3ca6ab7a0e3048bd8508f130746944e92ed79ddf3",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Gavin Newsom as the Democratic governor of California, in office since 2019-01-07. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-california]\n\nThe same historical row lists the term end/eligibility as “2027 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-california]\n\nThe historical congressional roster records Xavier Becerra as a Democratic U.S. representative from California, with his final recorded House service ending January 24, 2017. This is prior public-office experience, not evidence of winning the later governor election. [fetched-685a0b0cb4a2]\n\nThis question concerns the named candidate winning the general election for governor, not merely winning a nomination or the candidate’s party retaining office. The supplied settlement criteria keep that candidate-specific target explicit. [wiki-governors-1348124294-california]",
+    "limitations": [
+      "Historical roster background includes a secondary Wikipedia source; no primary-biography audit is claimed.",
+      "Native contract settlement is verified, not a separate official vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xafda84d1726c745016d74267018b34884919eb989a399a46bdd3a4968e4a6f4f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e612916c021afc91a05e77c599d73b94c617416b419c67a984808215ec9d3034",
+    "criteria_sha256": "bca28c64ab0ddc659e00379b60cd1ffda97924277a87ce65bc1321a8997f273e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-11T00:00:00+00:00",
+    "target_match_explanation": "Exact condition ID, named-candidate question wording and complete frozen/native settlement descriptions match. Primary and general-election targets are not interchanged.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved, with a terminal Yes/No vector identifying Yes. Native result, provider label and temporal ordering are checked separately.",
+    "background_sufficiency_explanation": "The pre-forecast raw governor revision supplies relevant incumbent/party/term-limit context. Where available, a pinned congressional record adds the named candidate’s prior office. This remains limited institutional context, not a complete campaign or polling dossier.",
+    "context_coverage_level": "candidate_and_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-minnesota",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Minnesota|Minnesota]]",
+          "{{sortname|Tim|Walz",
+          "[[Minnesota Democratic–Farmer–Labor Party|Democratic–Farmer–Labor]]",
+          "{{dts|2019|1|7}}",
+          "2027 (retiring)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      },
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "official_full: Amy Klobuchar",
+          "start: '2025-01-03'\n    end: '2031-01-03'\n    state: MN"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Tim Walz as the Democratic–Farmer–Labor governor of Minnesota, in office since 2019-01-07. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-minnesota"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-minnesota"
+        ]
+      },
+      {
+        "text": "The public congressional roster records Amy Klobuchar as a Democratic U.S. senator from Minnesota, including a term beginning January 3, 2025 and ending January 3, 2031. Senate service is distinct from winning a governor primary; no later primary result is inferred from the roster.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "This question concerns a party primary nomination, not the November general-election winner. The supplied settlement criteria keep the primary, candidate and party target explicit.",
+        "source_ids": [
+          "wiki-governors-1348124294-minnesota"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ed9854ae9e85",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xafda84d1726c745016d74267018b34884919eb989a399a46bdd3a4968e4a6f4f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/ed9854ae9e855ebaf56cdc9e47c39d075d3489292ad19fc849ce226ba5d54423.bin",
+        "payload_sha256": "ed9854ae9e855ebaf56cdc9e47c39d075d3489292ad19fc849ce226ba5d54423",
+        "retrieved_at_utc": "2026-11-20T06:25:46.786310+00:00",
+        "support_quotes": [
+          "0xafda84d1726c745016d74267018b34884919eb989a399a46bdd3a4968e4a6f4f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Tim Walz as the Democratic–Farmer–Labor governor of Minnesota, in office since 2019-01-07. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-minnesota]\n\nThe same historical row lists the term end/eligibility as “2027 (retiring)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-minnesota]\n\nThe public congressional roster records Amy Klobuchar as a Democratic U.S. senator from Minnesota, including a term beginning January 3, 2025 and ending January 3, 2031. Senate service is distinct from winning a governor primary; no later primary result is inferred from the roster. [fetched-ae51feb1343d]\n\nThis question concerns a party primary nomination, not the November general-election winner. The supplied settlement criteria keep the primary, candidate and party target explicit. [wiki-governors-1348124294-minnesota]",
+    "limitations": [
+      "Historical roster background includes a secondary Wikipedia source; no primary-biography audit is claimed.",
+      "Native contract settlement is verified, not a separate official vote-count audit."
+    ],
+    "resolution_timing_note": "The exclusion bound follows the primary outcome date, not the later November general election."
+  },
+  {
+    "event_key": "polymarket:0xb120cb1c26ad4568844f8e7ee7a91487d5cf4d246fd40410c1f3d4061bfd3587",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "aba4f8016a7101a43bb778d47981cc74de4cd511cb7028baf827ee245a08dc40",
+    "criteria_sha256": "90ebd3028ee49d7684a88ccff99947385c98a8bd1dc8d0fe4d1a3c02cc8b1e16",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID, named-candidate question wording and complete frozen/native settlement descriptions match. Primary and general-election targets are not interchanged.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved, with a terminal Yes/No vector identifying No. Native result, provider label and temporal ordering are checked separately.",
+    "background_sufficiency_explanation": "The pre-forecast raw governor revision supplies relevant incumbent/party/term-limit context. Where available, a pinned congressional record adds the named candidate’s prior office. This remains limited institutional context, not a complete campaign or polling dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-alaska",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Alaska|Alaska]]",
+          "{{sortname|Mike|Dunleavy",
+          "[[Alaska Republican Party|Republican]]",
+          "{{dts|2018|12|3}}",
+          "2026 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Mike Dunleavy as the Republican governor of Alaska, in office since 2018-12-03. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-alaska"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2026 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-alaska"
+        ]
+      },
+      {
+        "text": "This question concerns the named candidate winning the general election for governor, not merely winning a nomination or the candidate’s party retaining office. The supplied settlement criteria keep that candidate-specific target explicit.",
+        "source_ids": [
+          "wiki-governors-1348124294-alaska"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-bacca548f63f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xb120cb1c26ad4568844f8e7ee7a91487d5cf4d246fd40410c1f3d4061bfd3587&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/bacca548f63fbbb19ea2c20e85b2561e46fd0a9a97323480e3661fe45816780a.bin",
+        "payload_sha256": "bacca548f63fbbb19ea2c20e85b2561e46fd0a9a97323480e3661fe45816780a",
+        "retrieved_at_utc": "2026-11-20T06:25:50.638908+00:00",
+        "support_quotes": [
+          "0xb120cb1c26ad4568844f8e7ee7a91487d5cf4d246fd40410c1f3d4061bfd3587",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Mike Dunleavy as the Republican governor of Alaska, in office since 2018-12-03. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-alaska]\n\nThe same historical row lists the term end/eligibility as “2026 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-alaska]\n\nThis question concerns the named candidate winning the general election for governor, not merely winning a nomination or the candidate’s party retaining office. The supplied settlement criteria keep that candidate-specific target explicit. [wiki-governors-1348124294-alaska]",
+    "limitations": [
+      "Historical roster background includes a secondary Wikipedia source; no primary-biography audit is claimed.",
+      "Native contract settlement is verified, not a separate official vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "57acf6921f08fc41817f6be67238ed464e1a7dc204292092acaa19a43be423a3",
+    "criteria_sha256": "90ebd3028ee49d7684a88ccff99947385c98a8bd1dc8d0fe4d1a3c02cc8b1e16",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact condition ID, named-candidate question wording and complete frozen/native settlement descriptions match. Primary and general-election targets are not interchanged.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved, with a terminal Yes/No vector identifying No. Native result, provider label and temporal ordering are checked separately.",
+    "background_sufficiency_explanation": "The pre-forecast raw governor revision supplies relevant incumbent/party/term-limit context. Where available, a pinned congressional record adds the named candidate’s prior office. This remains limited institutional context, not a complete campaign or polling dossier.",
+    "context_coverage_level": "historical_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-alaska",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Alaska|Alaska]]",
+          "{{sortname|Mike|Dunleavy",
+          "[[Alaska Republican Party|Republican]]",
+          "{{dts|2018|12|3}}",
+          "2026 (term limits)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Mike Dunleavy as the Republican governor of Alaska, in office since 2018-12-03. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-alaska"
+        ]
+      },
+      {
+        "text": "The same historical row lists the term end/eligibility as “2026 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster.",
+        "source_ids": [
+          "wiki-governors-1348124294-alaska"
+        ]
+      },
+      {
+        "text": "This question concerns the named candidate winning the general election for governor, not merely winning a nomination or the candidate’s party retaining office. The supplied settlement criteria keep that candidate-specific target explicit.",
+        "source_ids": [
+          "wiki-governors-1348124294-alaska"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-05a469a0f254",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/05a469a0f25431cfbd8ebb0dd5a7ae81d0ab6969e8a0348cc33db6e327825634.bin",
+        "payload_sha256": "05a469a0f25431cfbd8ebb0dd5a7ae81d0ab6969e8a0348cc33db6e327825634",
+        "retrieved_at_utc": "2026-11-20T06:25:54.436595+00:00",
+        "support_quotes": [
+          "0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Mike Dunleavy as the Republican governor of Alaska, in office since 2018-12-03. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-alaska]\n\nThe same historical row lists the term end/eligibility as “2026 (term limits)”. This distinguishes the incumbent officeholder from the candidates for the next term; the incumbent should not automatically be assumed to be seeking reelection. No candidate advantage or win probability is inferred from the roster. [wiki-governors-1348124294-alaska]\n\nThis question concerns the named candidate winning the general election for governor, not merely winning a nomination or the candidate’s party retaining office. The supplied settlement criteria keep that candidate-specific target explicit. [wiki-governors-1348124294-alaska]",
+    "limitations": [
+      "Historical roster background includes a secondary Wikipedia source; no primary-biography audit is claimed.",
+      "Native contract settlement is verified, not a separate official vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x521d35b8e294b0e0560063a9ed113cef947281fc4d3fea796f1bfb517e68b795",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ed29c16b4add5f9c9d60867b82e370ae06b5c6a23eadf211fdaa361262969b0e",
+    "criteria_sha256": "b23e3caf04e289f85df110eb99fffd00b6fb83c0229528a914784de30f9baadd",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-21T00:00:00+00:00",
+    "target_match_explanation": "Exact condition ID, named-candidate question wording and complete frozen/native settlement descriptions match. Primary and general-election targets are not interchanged.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved, with a terminal Yes/No vector identifying Yes. Native result, provider label and temporal ordering are checked separately.",
+    "background_sufficiency_explanation": "The pre-forecast raw governor revision supplies relevant incumbent/party/term-limit context. Where available, a pinned congressional record adds the named candidate’s prior office. This remains limited institutional context, not a complete campaign or polling dossier.",
+    "context_coverage_level": "candidate_and_governor_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-governors-1348124294-arizona",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348124294&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390.bin",
+        "payload_sha256": "f1952409023580aea641a19cd1bfed0cbe629cd4ef5f9ff05b5a267df10d4390",
+        "retrieved_at_utc": "2026-11-20T06:13:26.146746+00:00",
+        "support_quotes": [
+          "[[Governor of Arizona|Arizona]]",
+          "{{sortname|Katie|Hobbs",
+          "[[Arizona Democratic Party|Democratic]]",
+          "{{dts|2023|1|2}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of current United States governors",
+        "wiki_page_id": 653038,
+        "wiki_revision_id": 1348124294,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "653038",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?title=List_of_current_United_States_governors&oldid=1348124294"
+      },
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "official_full: Andy Biggs",
+          "start: '2025-01-03'\n    end: '2027-01-03'\n    state: AZ\n    district: 5\n    party: Republican"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The publicly available April 10, 2026 revision of the governor roster identifies Katie Hobbs as the Democratic governor of Arizona, in office since 2023-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results.",
+        "source_ids": [
+          "wiki-governors-1348124294-arizona"
+        ]
+      },
+      {
+        "text": "The roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts.",
+        "source_ids": [
+          "wiki-governors-1348124294-arizona"
+        ]
+      },
+      {
+        "text": "The dated public congressional roster lists Andy Biggs as a Republican House member for Arizona’s 5th District in the 2025–2027 term. This identifies prior office and party, not a result of a subsequent governor primary.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "This question concerns a party primary nomination, not the November general-election winner. The supplied settlement criteria keep the primary, candidate and party target explicit.",
+        "source_ids": [
+          "wiki-governors-1348124294-arizona"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a9235672753f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x521d35b8e294b0e0560063a9ed113cef947281fc4d3fea796f1bfb517e68b795&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/a9235672753f6af407a30c07ddb62e75abdbdcc9885085d441392ba7cefd399d.bin",
+        "payload_sha256": "a9235672753f6af407a30c07ddb62e75abdbdcc9885085d441392ba7cefd399d",
+        "retrieved_at_utc": "2026-11-20T06:26:56.909390+00:00",
+        "support_quotes": [
+          "0x521d35b8e294b0e0560063a9ed113cef947281fc4d3fea796f1bfb517e68b795",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The publicly available April 10, 2026 revision of the governor roster identifies Katie Hobbs as the Democratic governor of Arizona, in office since 2023-01-02. This is a historical secondary-source snapshot, not a current page consulted for future election results. [wiki-governors-1348124294-arizona]\n\nThe roster establishes prior officeholder and party context, not a prediction of the next governor. It does not establish whether the incumbent sought another term, won a primary, or led current polls. The supplied election settlement criteria remain separate from these historical background facts. [wiki-governors-1348124294-arizona]\n\nThe dated public congressional roster lists Andy Biggs as a Republican House member for Arizona’s 5th District in the 2025–2027 term. This identifies prior office and party, not a result of a subsequent governor primary. [fetched-ae51feb1343d]\n\nThis question concerns a party primary nomination, not the November general-election winner. The supplied settlement criteria keep the primary, candidate and party target explicit. [wiki-governors-1348124294-arizona]",
+    "limitations": [
+      "Historical roster background includes a secondary Wikipedia source; no primary-biography audit is claimed.",
+      "Native contract settlement is verified, not a separate official vote-count audit."
+    ]
   }
 ]

@@ -1,12 +1,13 @@
 {
   "reviewed_at": "2026-11-20",
   "reviewer": "AI-curator; not independent human certification",
-  "roster_sha256": "f2a39d374539312b6d1687e8b21572b15e0de2b48197dd5c08ef04017ea01026",
+  "roster_sha256": "ca823cd0f180040795bcfab0d7200f5374b14b651bcd1bcbe1512b28ec56e89b",
   "review_scope": [
     "Read candidate question titles for politics/current-events scope.",
     "Excluded esports, cryptocurrency identity trivia, ambiguous old by-election and conditional/compound targets.",
     "Grouped related US elections/primaries, country elections, monetary decisions, conflicts and legal questions across platforms in shared folds.",
-    "Retained prior unsuitable-question and timing exclusions."
+    "Retained prior unsuitable-question and timing exclusions.",
+    "Repaired family matching for governorship, gubernatorial and candidate House-election wording, so related platform questions cannot straddle folds. This change is based on target semantics, not model scores."
   ],
   "limitations": [
     "Related questions are not independent events.",

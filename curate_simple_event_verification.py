@@ -141,7 +141,24 @@ def reviewed_house_race(ticker,state,district):
 def colorado_5():
     return reviewed_house_race('KXHOUSERACE-CO05-26-R','CO',5)
 
+def thompson_ca4():
+    from continue_simple_polymarket_verification import california_background, REVISION
+    key='kalshi:KXCAELECTION-2604-MTHO'
+    a=congressional_roster(['official_full: Mike Thompson',"start: '2025-01-03'\n    end: '2027-01-03'\n    state: CA\n    district: 4\n    party: Democrat"],REVISION)
+    backgrounds,claims=california_background()
+    claims.insert(0,dict(text='The congressional roster committed April 22, 2026 lists Mike Thompson as a Democratic member of the House, including service for California’s 4th District in the 2025–2027 term. This identifies the named candidate’s prior federal office; it does not establish the outcome of the next election or assume that the district’s old boundaries remain unchanged.',source_ids=[a['source_id']]))
+    o=acquired('https://api.elections.kalshi.com/trade-api/v2/markets/KXCAELECTION-2604-MTHO',['"ticker":"KXCAELECTION-2604-MTHO"','"result":"no"','"status":"finalized"','"settlement_ts":"2026-11-14T02:36:14.574146Z"'])
+    return admit(key,[a]+backgrounds,claims,[o],'2026-11-03T00:00:00Z','The exact native ticker and rule name Mike Thompson winning CA-04 in 2026, not merely a Democratic party victory. The native primary/secondary rules were compared with the frozen record.','The native contract is finalized No, with November 14 settlement. This confirms the dataset label without inferring a candidate-specific result from a generic party outcome.','The dated roster supplies the named candidate’s prior office and party; the prior-year California official documents establish redistricting context. No transfer of old district geography, current polling or eventual election result enters the background.',limits=['Native contract outcome confirmed, not an independently reconstructed vote count.','Political-office and map-change context only; no candidate campaign dossier.'],context_level='candidate_and_redistricting_context',label_evidence_kind='native_platform_settlement')
+
+def iowa_senate_kalshi():
+    from continue_simple_polymarket_verification import REVISION
+    key='kalshi:SENATEIA-26-D'
+    a=congressional_roster(['official_full: Joni Ernst',"start: '2021-01-03'\n    end: '2027-01-03'\n    state: IA"],REVISION)
+    claims=[dict(text='The public congressional roster committed April 22, 2026 lists Republican Joni Ernst as an Iowa senator for the recorded January 3, 2021 to January 3, 2027 term. This establishes the previous seat-holder and party context, not the next election’s outcome or whether the incumbent sought reelection.',source_ids=[a['source_id']]),dict(text='The contract predicts Democratic party representation in the Iowa Senate term beginning in 2027 and permits accelerated determination on media consensus. A named-candidate annotation does not replace the party condition in the full criteria. No current polling, nominee biography or result is inferred from the roster.',source_ids=[a['source_id']])]
+    o=acquired('https://api.elections.kalshi.com/trade-api/v2/markets/SENATEIA-26-D',['"ticker":"SENATEIA-26-D"','"result":"yes"','"status":"finalized"','"settlement_ts":"2026-11-04T05:08:45.804373Z"'])
+    return admit(key,[a],claims,[o],'2026-11-03T00:00:00Z','The exact native ticker and frozen rule predict a Democratic senator for the 2027 term, with explicit accelerated determination. This is a general-election party target, not Josh Turek’s primary nomination.','The native contract is finalized Yes with November 4 settlement. This confirms the dataset label and agrees with the separately reviewed Democratic general-election contract on Polymarket.','Dated institutional seat/party/term context is sufficient for this limited crowd-conditioned example; the primary versus general-election distinction is kept explicit.',limits=['Minimal historical incumbency context, not a campaign narrative.','Native contract settlement is verified; future swearing-in is not falsely described as already observed.'],context_level='minimal_incumbency_context',label_evidence_kind='native_platform_settlement')
+
 if __name__=='__main__':
     import argparse
-    p=argparse.ArgumentParser();p.add_argument('event',choices=['usmca','nrsc','nobel','starmer','labour','lula','lula_polymarket','makerfield_winner','makerfield_majority','south_carolina_7','colorado_5'],default='usmca',nargs='?');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('event',choices=['usmca','nrsc','nobel','starmer','labour','lula','lula_polymarket','makerfield_winner','makerfield_majority','south_carolina_7','colorado_5','thompson_ca4','iowa_senate_kalshi'],default='usmca',nargs='?');args=p.parse_args()
     globals()[args.event]()

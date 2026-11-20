@@ -1,18 +1,20 @@
 # Individually verified event subset
 
-75 questions verified; 298 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
+100 questions verified; 273 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
 
 Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.
 
+Historical governor context uses a raw Wikipedia revision published April 10, 2026. Names, parties and dates are extracted from literal frozen wikitext, not rendered templates or current Wikidata. Revision identity, timestamp and bytes are checked. This is a secondary historical roster, not an independently audited official biography.
+
 Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.
 
-Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 60, 'structural_election_context': 5, 'recent_vacancy_context': 1}. Resolution evidence: {'primary_document': 9, 'native_platform_settlement': 66}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
+Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 67, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3}. Resolution evidence: {'primary_document': 9, 'native_platform_settlement': 91}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
 
 For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.
 
 AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.
 
-Train only on this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The smaller verified subset is not yet a 100-question training release.
+Train only on this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.
 
 | Event | Result |
 |---|---|
@@ -91,3 +93,28 @@ Train only on this folder’s `train.jsonl`; validation/test family assignments 
 | polymarket:0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801 | verified_training_ready |
 | polymarket:0xdd5b568a1b1066258cd7fa7a7083de550a092157959dc850e49e6384847955ae | verified_training_ready |
 | polymarket:0xe0fbb3e61e61b14f5fef15ffdd0e2a0c6cf4336bb5b15877fe3e3c9fdcc6bc7f | verified_training_ready |
+| polymarket:0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c | verified_training_ready |
+| polymarket:0x94521176f57d2ce81dde01e0b7699ca4279423042d37ed53908f0c8bfefe7e14 | verified_training_ready |
+| polymarket:0xd50c016598c499fceea10a1a714e48d9b4953487fe215daeaf916068fae722f1 | verified_training_ready |
+| polymarket:0x34918035a590555ba1fb1d6a019d766ab6e557d63e7f3140b63b4550eee7f417 | verified_training_ready |
+| polymarket:0xffc0030fa887b259b313f7a695e34ce8776fdf1b674d1d7812f0e31782c3aca0 | verified_training_ready |
+| polymarket:0x968a1a79e001d49fa3ee1429e3b95eb01797587740f86d4e6becf3ab1b275bfb | verified_training_ready |
+| polymarket:0x38a1025bfc56539ed1ff8fdd468283d55cf9002412decd61aa8d6c578c7d01a2 | verified_training_ready |
+| polymarket:0x3babe91f8d2fac44027f9ba7f0f1a59e61b72419828e6e517f96bbcf4e132498 | verified_training_ready |
+| polymarket:0x9654f26388e982fb566059486d3af4ded2f80564ea32ec0af4b51e04f1c02a07 | verified_training_ready |
+| polymarket:0xaf874c80349379303164629c3962b1456f667ca1d44edf95e0474dd13483a4b3 | verified_training_ready |
+| polymarket:0xcceae66d81c60f90c9679ab531b865bd7e9f95cc54f7b0634a24095519b10d65 | verified_training_ready |
+| polymarket:0xd73a3ca0e0544f2b5bd4f32fca4a7d4fb691a260b431f5afa58f52a41c13d896 | verified_training_ready |
+| polymarket:0x71c05b735300b6087ff5588bcc7e83fecf009293d794f613c63c92ea8a16fb2b | verified_training_ready |
+| polymarket:0x76cface9f6df604ff32447bce58656b7a72b6659324d089c73a13a99f06c8aae | verified_training_ready |
+| polymarket:0x086445ea07954a360aeeddc96c292160832662b0227bdc8f07bc353dd511966f | verified_training_ready |
+| kalshi:GOVPARTYAZ-26-D | verified_training_ready |
+| kalshi:GOVPARTYCT-26-D | verified_training_ready |
+| kalshi:GOVPARTYIA-26-D | verified_training_ready |
+| kalshi:KXCAELECTION-2604-MTHO | verified_training_ready |
+| kalshi:SENATEIA-26-D | verified_training_ready |
+| polymarket:0xa5d79e71e66c9fe122f8b8b3ca6ab7a0e3048bd8508f130746944e92ed79ddf3 | verified_training_ready |
+| polymarket:0xafda84d1726c745016d74267018b34884919eb989a399a46bdd3a4968e4a6f4f | verified_training_ready |
+| polymarket:0xb120cb1c26ad4568844f8e7ee7a91487d5cf4d246fd40410c1f3d4061bfd3587 | verified_training_ready |
+| polymarket:0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792 | verified_training_ready |
+| polymarket:0x521d35b8e294b0e0560063a9ed113cef947281fc4d3fea796f1bfb517e68b795 | verified_training_ready |
