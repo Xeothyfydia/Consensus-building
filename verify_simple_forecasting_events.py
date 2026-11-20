@@ -100,6 +100,8 @@ def check_source(proof,cutoff=None):
 def native_outcome(review,forecast_cutoff=None):
  values=[]
  for source in review['outcome_sources']:
+  native_host=source['source_url'].startswith(('https://api.elections.kalshi.com/','https://gamma-api.polymarket.com/'))
+  if not native_host:continue
   body=decode_payload((ROOT/source['payload_file']).read_bytes())
   doc=json.loads(body)
   if review['event_key'].startswith('kalshi:') and source['source_url'].startswith('https://api.elections.kalshi.com/'):
@@ -129,7 +131,7 @@ def validate_review(review,original,audit):
  if not review.get('background_sources') or not review.get('outcome_sources'):raise ValueError('Source evidence missing')
  for source in review['background_sources']:check_source(source,original['forecast_as_of_utc'])
  for source in review['outcome_sources']:check_source(source)
- if review.get('label_evidence_kind')=='native_platform_settlement':native_outcome(review,original['forecast_as_of_utc'])
+ if review.get('label_evidence_kind') in ('native_platform_settlement','primary_document_and_native_settlement'):native_outcome(review,original['forecast_as_of_utc'])
  if not review.get('background_claims'):raise ValueError('Background claims must have source support')
  expected_background='\n\n'.join(c['text']+' ['+', '.join(c['source_ids'])+']' for c in review['background_claims'])
  if review['verified_background']!=expected_background:raise ValueError('Background differs from the reviewed supported claims')

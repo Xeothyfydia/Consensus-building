@@ -1,6 +1,6 @@
 # Individually verified event subset
 
-100 questions verified; 273 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
+102 questions verified; 271 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
 
 Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.
 
@@ -8,7 +8,7 @@ Historical governor context uses a raw Wikipedia revision published April 10, 20
 
 Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.
 
-Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 67, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3}. Resolution evidence: {'primary_document': 9, 'native_platform_settlement': 91}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
+Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 67, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 2}. Resolution evidence: {'primary_document': 9, 'native_platform_settlement': 91, 'primary_document_and_native_settlement': 2}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
 
 For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.
 
@@ -118,3 +118,5 @@ Train only on this folder’s `train.jsonl`; validation/test family assignments 
 | polymarket:0xb120cb1c26ad4568844f8e7ee7a91487d5cf4d246fd40410c1f3d4061bfd3587 | verified_training_ready |
 | polymarket:0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792 | verified_training_ready |
 | polymarket:0x521d35b8e294b0e0560063a9ed113cef947281fc4d3fea796f1bfb517e68b795 | verified_training_ready |
+| kalshi:KXCBDECISIONJAPAN-26SEP17-H25 | verified_training_ready |
+| kalshi:KXCBDECISIONEU-26OCT29-H25 | verified_training_ready |

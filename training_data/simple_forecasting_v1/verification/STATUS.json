@@ -1,7 +1,7 @@
 {
   "split_families": {
-    "train": 4,
-    "validation": 1,
+    "train": 5,
+    "validation": 2,
     "test": 1
   },
   "criteria_errata_applied": 22,
@@ -13,21 +13,23 @@
     "appointment_context": 1,
     "historical_governor_context": 13,
     "candidate_and_redistricting_context": 1,
-    "candidate_and_governor_context": 3
+    "candidate_and_governor_context": 3,
+    "primary_policy_and_macro_context": 2
   },
   "label_evidence_kinds": {
     "primary_document": 9,
-    "native_platform_settlement": 91
+    "native_platform_settlement": 91,
+    "primary_document_and_native_settlement": 2
   },
   "status": "EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS",
   "provider_labelled_candidate_questions": 373,
-  "verified_ready_questions": 100,
-  "pending_questions": 273,
+  "verified_ready_questions": 102,
+  "pending_questions": 271,
   "failed_reviews": 0,
-  "verified_ready_families": 6,
+  "verified_ready_families": 8,
   "split_records": {
-    "train": 97,
-    "validation": 2,
+    "train": 98,
+    "validation": 3,
     "test": 1
   },
   "minimum_starter_size_met": true,

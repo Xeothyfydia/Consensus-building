@@ -25,3 +25,17 @@ California records use prior-year official election documents to explain map cha
 The complete pending queue is `pending_events_REVIEW_ONLY.jsonl`. The existing sequence scripts resume only their explicit, supported contract types and skip completed reviews. They stop when source identity, rules, context or label checks fail; unsupported questions require a new event-specific review rather than automatic approval.
 
 Raw response bodies remain in ignored workspace storage. The repository contains verified training inputs, targets, source URLs/revision IDs, hashes, support locators, audit decisions and acquisition records. Re-running source audits requires those local proof bodies or their exact historical versions.
+
+
+## Diversification continuation: training paused
+
+The user explicitly paused training and requested priority for events unrelated to the 2026 US election. Existing verified records are retained; new selection is based on subject diversity, source availability and clear criteria, without model scores or desired label balance. No model calls or training were run.
+
+Two new independent monetary-policy families passed event-specific review:
+
+- Bank of Japan September meeting, 25bp hike: Yes. July 31 policy statement and the English July Outlook released August 3 provide pre-August-30 background. September 18 policy statement plus exact Kalshi finalized settlement support the label. The meeting-start ticker, announcement and implementation dates are explicitly distinguished.
+- ECB October meeting, 1–25bp hike: No. September 10 policy decision supplies pre-October-11 background; October 29 official unchanged-rate decision plus the exact Kalshi finalized settlement support the label. No-change excludes a hike regardless of which of the three policy rates is treated as primary.
+
+These use `primary_document_and_native_settlement`: primary policy decisions and explicit native settlements are both checked. Outcome material remains outside forecast inputs. Dated version-specific releases are not represented as contemporaneous archive captures. The BOJ English Outlook is dated August 3 for availability, not backdated to its July title.
+
+The verified subset now contains **102 questions in eight conservative families**, with **98 train / 3 validation / 1 test**. The original family splits are preserved. This is still heavily concentrated in US-election questions and is not a sufficiently diverse accuracy benchmark. Training remains paused. Next priorities are other countries’ politics, diplomacy/conflict and public health, subject to the same per-event source and temporal checks; no pending record is approved merely to meet a diversity quota.

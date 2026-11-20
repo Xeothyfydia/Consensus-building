@@ -7612,5 +7612,187 @@
       "Historical roster background includes a secondary Wikipedia source; no primary-biography audit is claimed.",
       "Native contract settlement is verified, not a separate official vote-count audit."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONJAPAN-26SEP17-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0df6a965c61f4dc3e70410f899795f499b540f0894c8a3abe4d3e52a84c3d1a6",
+    "criteria_sha256": "c9b7f22bccd04bf36830f9c6ec7e68f92a7195acab4b3f145738c2e228f740f5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-18T00:00:00Z",
+    "target_match_explanation": "The exact contract predicts a 25bp increase in the primary policy rate at the September monetary-policy meeting. It resolves on the announcement, not merely on a change in the separate basic lending rate. The official policy documents and exact finalized contract are reviewed together.",
+    "outcome_explanation": "The July guideline was 1.0%. The September 18 decision raised the guideline to 1.25%, with implementation from September 24; the exact H25 contract finalized Yes on September 18. The announcement date is distinguished from the ticker’s September 17 meeting-start date and the later effective date.",
+    "background_sufficiency_explanation": "Two dated primary BOJ releases establish the prior rate, vote/dissent and macroeconomic outlook before the forecast. The English outlook’s actual August 3 release is respected rather than backdated to its July title.",
+    "context_coverage_level": "primary_policy_and_macro_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f862844f0b47",
+        "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260731a.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f862844f0b476f44bcd76044475755f2bae5c22fea72fd3425bc946ce32e6470.bin",
+        "payload_sha256": "f862844f0b476f44bcd76044475755f2bae5c22fea72fd3425bc946ce32e6470",
+        "retrieved_at_utc": "2026-11-20T06:39:51.689099+00:00",
+        "support_quotes": [
+          "July 31, 2026",
+          "around 1.0 percent",
+          "by an 8-1 majority vote",
+          "around 1.25 percent",
+          "The proposal was defeated"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "July 31, 2026",
+        "available_at_utc": "2026-08-01T00:00:00Z",
+        "document_identity": "BOJ July 31, 2026 Statement on Monetary Policy, fixed k260731a.pdf"
+      },
+      {
+        "source_id": "fetched-8475c870912e",
+        "source_url": "https://www.boj.or.jp/en/mopo/outlook/gor2607b.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/8475c870912e805c0d52f53ceb59e190f41b80cb323824ca6ef3ca7cacebc48b.bin",
+        "payload_sha256": "8475c870912e805c0d52f53ceb59e190f41b80cb323824ca6ef3ca7cacebc48b",
+        "retrieved_at_utc": "2026-11-20T06:41:29.496706+00:00",
+        "support_quotes": [
+          "Monday, August 3, 2026",
+          "clearly above 2 percent",
+          "rise in crude oil prices",
+          "underlying CPI inflation is expected to increase gradually"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "Monday, August 3, 2026",
+        "available_at_utc": "2026-08-03T05:00:00Z",
+        "document_identity": "BOJ July 2026 Outlook English translation, explicit August 3 release embargo"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Japan’s July 31, 2026 policy statement set its uncollateralized overnight call-rate guideline at around 1.0%, by an 8–1 vote. A proposal for 1.25% was defeated. The dissent was a proposal, not the adopted policy. This establishes the policy-rate baseline before the August 30 forecast.",
+        "source_ids": [
+          "fetched-f862844f0b47"
+        ]
+      },
+      {
+        "text": "The English July Outlook, explicitly released on August 3, projected moderate growth and inflation clearly above 2% from the second half of fiscal 2026, citing factors including oil prices, wages and the yen. These were conditional central-bank economic projections, not crowd win probabilities. The meeting forecast concerns a scheduled September policy decision; it is not a forecast of the basic lending rate or of the implementation date alone.",
+        "source_ids": [
+          "fetched-8475c870912e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-36d7aa63ff28",
+        "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/36d7aa63ff283e25dcc07bc1f6e0caaad8e6764d30cf22433b5c2dd0b6bda391.bin",
+        "payload_sha256": "36d7aa63ff283e25dcc07bc1f6e0caaad8e6764d30cf22433b5c2dd0b6bda391",
+        "retrieved_at_utc": "2026-11-20T06:39:52.273541+00:00",
+        "support_quotes": [
+          "September 18, 2026",
+          "by a 7-2 majority vote",
+          "around 1.25 percent",
+          "effective from September 24, 2026",
+          "raise the policy interest rate"
+        ]
+      },
+      {
+        "source_id": "fetched-6edd414582c7",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONJAPAN-26SEP17-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/6edd414582c748815d57a46151e993b93a70d6a9258c1e8ecfd66ac8957a440b.bin",
+        "payload_sha256": "6edd414582c748815d57a46151e993b93a70d6a9258c1e8ecfd66ac8957a440b",
+        "retrieved_at_utc": "2026-11-20T06:39:52.730978+00:00",
+        "support_quotes": [
+          "\"ticker\":\"KXCBDECISIONJAPAN-26SEP17-H25\"",
+          "\"result\":\"yes\"",
+          "\"status\":\"finalized\"",
+          "\"settlement_ts\":\"2026-09-18T03:46:44.509263Z\""
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Japan’s July 31, 2026 policy statement set its uncollateralized overnight call-rate guideline at around 1.0%, by an 8–1 vote. A proposal for 1.25% was defeated. The dissent was a proposal, not the adopted policy. This establishes the policy-rate baseline before the August 30 forecast. [fetched-f862844f0b47]\n\nThe English July Outlook, explicitly released on August 3, projected moderate growth and inflation clearly above 2% from the second half of fiscal 2026, citing factors including oil prices, wages and the yen. These were conditional central-bank economic projections, not crowd win probabilities. The meeting forecast concerns a scheduled September policy decision; it is not a forecast of the basic lending rate or of the implementation date alone. [fetched-8475c870912e]",
+    "limitations": [
+      "Official economic projections are background, not a numerical analyst probability.",
+      "The conservative exclusion bound is the September 18 announcement day; no exact first-public second is asserted."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONEU-26OCT29-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-20",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d48611e45f9a3c8cbafa1d657466e08d9c4bc0fb012f8f672a15c1326fc34072",
+    "criteria_sha256": "e4ed0a9754595f4f80f4d14674b0a0434cee9a7a8fce2ed920ec31b6aa017e0c",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-29T00:00:00Z",
+    "target_match_explanation": "The exact contract asks for a 1–25 basis-point hike at the scheduled October ECB meeting; no change is outside the inclusive hike range. All three key rates being unchanged removes any ambiguity about which rate is primary.",
+    "outcome_explanation": "The official October 29 decision kept all three rates unchanged at 2.50%, 2.65% and 2.90%. The exact H25 contract finalized No that day, agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The dated September policy release establishes prior rates, macro projections, conflict-related risks and the conditional decision framework before the October 11 forecast.",
+    "context_coverage_level": "primary_policy_and_macro_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-794c710d65e5",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/794c710d65e5ff1d293e1f8e3877f33efe17423f0956fd92d461c7bbc47edfbd.bin",
+        "payload_sha256": "794c710d65e5ff1d293e1f8e3877f33efe17423f0956fd92d461c7bbc47edfbd",
+        "retrieved_at_utc": "2026-11-20T06:47:12.040100+00:00",
+        "support_quotes": [
+          "10 September 2026",
+          "raise the three key ECB interest rates by 25 basis points",
+          "2.50%, 2.65% and 2.90% respectively",
+          "with effect from 16 September 2026",
+          "headline inflation averaging 3.0% in 2026, 2.5% in 2027 and 2.1% in 2028",
+          "not pre-committing to a particular rate path"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "10 September 2026",
+        "available_at_utc": "2026-09-11T00:00:00Z",
+        "document_identity": "ECB dated monetary-policy release September 10, 2026, mp260910~314e508016"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On September 10, 2026 the ECB Governing Council raised its three key interest rates by 25 basis points. With effect from September 16, the deposit-facility, main-refinancing and marginal-lending rates were 2.50%, 2.65% and 2.90% respectively. These are the prior-meeting rates, not the outcome of the October meeting being forecast.",
+        "source_ids": [
+          "fetched-794c710d65e5"
+        ]
+      },
+      {
+        "text": "The September release described Middle East conflict-related inflation pressure. Its staff baseline projected headline inflation of 3.0% in 2026, 2.5% in 2027 and 2.1% in 2028, with upside inflation risks and downside growth risks. The Council explicitly retained a data-dependent, meeting-by-meeting approach without pre-committing to a rate path. These conditional projections provide policy context rather than an analyst probability of the October decision.",
+        "source_ids": [
+          "fetched-794c710d65e5"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b7141bdd168c",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/b7141bdd168cc41bbaa0e1fd07a51b52c31dd3bebcd271bf2dc92934ef7e0950.bin",
+        "payload_sha256": "b7141bdd168cc41bbaa0e1fd07a51b52c31dd3bebcd271bf2dc92934ef7e0950",
+        "retrieved_at_utc": "2026-11-20T06:47:12.490158+00:00",
+        "support_quotes": [
+          "29 October 2026",
+          "keep the three key ECB interest rates unchanged",
+          "remain unchanged at 2.50%, 2.65% and 2.90% respectively"
+        ]
+      },
+      {
+        "source_id": "fetched-31b3a3eb4f23",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONEU-26OCT29-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/31b3a3eb4f23d8916a72152a1554b5e2def16c4a8da1c0e95ef1bc8910e0d2e7.bin",
+        "payload_sha256": "31b3a3eb4f23d8916a72152a1554b5e2def16c4a8da1c0e95ef1bc8910e0d2e7",
+        "retrieved_at_utc": "2026-11-20T06:46:37.467382+00:00",
+        "support_quotes": [
+          "\"ticker\":\"KXCBDECISIONEU-26OCT29-H25\"",
+          "\"result\":\"no\"",
+          "\"status\":\"finalized\"",
+          "\"settlement_ts\":\"2026-10-29T14:06:58.551095Z\""
+        ]
+      }
+    ],
+    "verified_background": "On September 10, 2026 the ECB Governing Council raised its three key interest rates by 25 basis points. With effect from September 16, the deposit-facility, main-refinancing and marginal-lending rates were 2.50%, 2.65% and 2.90% respectively. These are the prior-meeting rates, not the outcome of the October meeting being forecast. [fetched-794c710d65e5]\n\nThe September release described Middle East conflict-related inflation pressure. Its staff baseline projected headline inflation of 3.0% in 2026, 2.5% in 2027 and 2.1% in 2028, with upside inflation risks and downside growth risks. The Council explicitly retained a data-dependent, meeting-by-meeting approach without pre-committing to a rate path. These conditional projections provide policy context rather than an analyst probability of the October decision. [fetched-794c710d65e5]",
+    "limitations": [
+      "A dated release URL and publication line support availability; this is not a contemporaneous archive capture of the entire current HTML page. Only the dated article body is used, not current navigation or related links.",
+      "This verifies a market settlement against the official rate decision; it does not independently reconstruct historical order-book liquidity."
+    ]
   }
 ]

@@ -53,6 +53,18 @@ class IndividualEventVerificationTests(unittest.TestCase):
   r=copy.deepcopy(next(r for r in self.reviews if r.get('label_evidence_kind')=='native_platform_settlement'))
   r['label']=1-r['label']
   with self.assertRaisesRegex(ValueError,'disagrees with dataset'):native_outcome(r)
+ def test_hybrid_primary_and_native_evidence_both_validate(self):
+  hybrid=[r for r in self.reviews if r.get('label_evidence_kind')=='primary_document_and_native_settlement']
+  self.assertGreaterEqual(len(hybrid),2)
+  for review in hybrid:
+   key=review['event_key']
+   self.assertTrue(validate_review(review,self.inputs[key],self.audits[key]))
+   self.assertEqual(native_outcome(review,self.inputs[key]['forecast_as_of_utc']),review['label'])
+   bad=copy.deepcopy(review);bad['label']=1-bad['label']
+   with self.assertRaisesRegex(ValueError,'disagrees with dataset'):native_outcome(bad)
+   bad['outcome_sources']=[x for x in review['outcome_sources'] if not x['source_url'].startswith('https://api.elections.kalshi.com/')]
+   with self.assertRaisesRegex(ValueError,'disagrees with dataset'):native_outcome(bad)
+   with self.assertRaisesRegex(ValueError,'not after forecast'):native_outcome(review,'2026-11-20T00:00:00Z')
  def test_unresolved_market_price_is_not_an_outcome(self):
   from verify_simple_forecasting_events import digest
   r=copy.deepcopy(next(r for r in self.reviews if r['event_key'].startswith('polymarket:') and r.get('label_evidence_kind')=='native_platform_settlement'))

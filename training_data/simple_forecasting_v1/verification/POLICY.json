@@ -2,8 +2,19 @@
   "active": true,
   "request": "Verify events individually; add sufficient dated background and resolution evidence before admitting each event",
   "background_available_before": "single forecast date (also necessarily before resolution)",
-  "required": ["exact criteria review", "source-supported resolution", "source-supported sufficient factual background", "pre-forecast dating", "source-byte checks", "no outcome data in model input"],
+  "required": [
+    "exact criteria review",
+    "source-supported resolution",
+    "source-supported sufficient factual background",
+    "pre-forecast dating",
+    "source-byte checks",
+    "no outcome data in model input"
+  ],
   "no_analyst_reasoning_or_checkpoint_series_required": true,
   "dataset_labels": "candidate labels until individual verification passes",
-  "model_calls_required": false
+  "model_calls_required": false,
+  "training_paused": true,
+  "training_pause_requested_at": "2026-11-20",
+  "verification_priority": "Events unrelated to the 2026 US election; prioritize distinct underlying event families and topics, not question count",
+  "selection_rule": "Choose by subject diversity, source availability and criteria clarity; never by forecasting scores or desired label balance"
 }
