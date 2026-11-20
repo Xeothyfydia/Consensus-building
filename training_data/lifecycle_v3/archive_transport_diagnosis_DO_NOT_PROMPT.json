@@ -1,0 +1,45 @@
+{
+  "as_of_client_date": "2026-11-20",
+  "status": "partial_transport_recovery",
+  "diagnosis": "Previously observed 429 rate limits are distinct from current 503 upstream gateway connection failures. For the same Nuffield capture, identity replay failed but standard replay succeeded with matching Memento-Datetime. The precise infrastructure reason for selective failure remains unknown.",
+  "fix": "After a transport failure only, try standard replay at the same timestamp once. Require a matching pre-cutoff Memento header, preserve redirects/date/size/challenge guards, and keep retrieved bytes pending body review. Never fall back on 429 or 403.",
+  "standard_replay_attempts": 3,
+  "standard_replay_successes": 1,
+  "recovered_sources": [
+    {
+      "event_key": "btf3:8d2bc0c7-2a27-5f67-bbc4-2f462046906e",
+      "url": "https://www.nuffieldtrust.org.uk/news-item/nuffield-trust-response-to-the-medical-training-prioritisation-bill",
+      "capture_timestamp": "20260415062507",
+      "payload_sha256": "c19ab66e260116f74c1df2e6f640441351f026fe109703e8e4dfe7783f58234a",
+      "payload_replay_mode": "standard_with_archive_wrapper"
+    }
+  ],
+  "remaining_failures": [
+    {
+      "url": "https://www.england.nhs.uk/long-read/update-on-planned-bma-resident-doctor-industrial-action-13-june-2026/",
+      "status": "excluded_no_pre_cutoff_capture_returned"
+    },
+    {
+      "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/24-1260.html",
+      "status": "pre_cutoff_indexed_payload_unavailable"
+    },
+    {
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-1260.html",
+      "status": "pre_cutoff_indexed_payload_unavailable"
+    }
+  ],
+  "limitations": [
+    "Some docket captures still fail in both replay formats.",
+    "The NHS letter lookup returned only a post-cutoff capture; it was rejected.",
+    "Successful retrieval does not establish training readiness or promote a source automatically."
+  ],
+  "forecast_input_forbidden": true,
+  "validation": {
+    "tests_run": 164,
+    "tests_passed": 163,
+    "tests_skipped": 1,
+    "forecast_evidence_reviews_approved": 1,
+    "evidence_ready_checkpoints": 5,
+    "new_model_calls": 0
+  }
+}

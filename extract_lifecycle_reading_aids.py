@@ -44,5 +44,9 @@ def main():
    focused,full=html_reading(decode_html(decoded));target.write_text(focused);(CACHE/(sha+'.full.txt')).write_text(full)
   key=(r['event_id'],sha,r['original_url']);item=dict(event_key=r['event_id'],url=r['original_url'],capture_timestamp=r['payload_capture_timestamp'],payload_sha256=sha,payload_file=r['review_payload_file'],reading_file=str(target.relative_to(ROOT)),full_reading_file=str((CACHE/(sha+'.full.txt')).relative_to(ROOT)) if not decoded.startswith(b'%PDF') else str(target.relative_to(ROOT)),phase=r['phase'],reading_issues=readability_issues(target.read_text(errors='replace')),status='not_yet_curator_reviewed')
   if key not in queue or item['capture_timestamp']<queue[key]['capture_timestamp']:queue[key]=item
+  if queue.get(key) is item:
+   item['payload_replay_mode']=r.get('payload_replay_mode','identity')
+   item['article_body_review_required']=True
+   item['archive_wrapper_must_not_be_summarized']=item['payload_replay_mode']=='standard_with_archive_wrapper'
  (OUT/'reading_queue_DO_NOT_PROMPT.json').write_text(json.dumps(list(queue.values()),indent=2)+'\n');print('Unique captured versions:',len(queue))
 if __name__=='__main__':main()

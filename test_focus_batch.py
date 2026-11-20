@@ -14,6 +14,12 @@ class FocusBatchTests(unittest.TestCase):
   r=dict(checked_at='2026-11-19T00:00:00+00:00',attempts=[dict(http_status=429,retry_after='7200')])
   self.assertEqual(rate_limit_cooldown([r]),time('2026-11-19T02:00:00+00:00'))
   r['attempts'][0]['retry_after']='1';self.assertEqual(rate_limit_cooldown([r]),time('2026-11-19T01:00:00+00:00'))
+ def test_successful_probe_clears_only_the_locally_imposed_cooldown(self):
+  from build_lifecycle_dataset import time
+  limited=dict(checked_at='2026-11-19T00:00:00+00:00',attempts=[dict(http_status=429)])
+  recovered=dict(checked_at='2026-11-19T00:10:00+00:00',attempts=[dict(kind='wayback_available',http_status=200,availability_response=dict(archived_snapshots={}))])
+  self.assertIsNone(rate_limit_cooldown([limited,recovered]))
+  limited['attempts'][0]['retry_after']='7200';self.assertEqual(rate_limit_cooldown([limited,recovered]),time('2026-11-19T02:00:00+00:00'))
  def test_shelved_events_do_not_enter_working_exports_or_eligible_generation(self):
   m=load('FOCUS_BATCH_DO_NOT_PROMPT.json');selected=set(m['selected_event_keys']);shelved={r['event_key'] for r in m['deferred_events']}
   self.assertEqual(len(selected),2);self.assertEqual(len(shelved),137);self.assertFalse(selected&shelved)

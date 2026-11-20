@@ -16,10 +16,15 @@ def transient_failure(r):
  return any(a.get('http_status') in [429,500,502,503,504,None] for a in r.get('attempts',[])) and not r.get('review_payload_file')
 def rate_limit_cooldown(records):
  limits=[]
+ recovered=[time(r['checked_at']) for r in records if any(a.get('kind')=='wayback_available' and a.get('http_status')==200 and isinstance(a.get('availability_response'),dict) and 'archived_snapshots' in a['availability_response'] for a in r.get('attempts',[]))]
+ latest_success=max(recovered) if recovered else None
  for r in records:
   for a in r.get('attempts',[]):
    if a.get('http_status')!=429:continue
    checked=time(r['checked_at']);until=checked+dt.timedelta(hours=1);header=a.get('retry_after')
+   # A later successful explicit probe can clear our own precautionary pause.
+   # It never cancels an actual Retry-After instruction from the server.
+   if not header and latest_success and latest_success>checked:continue
    if header:
     try:
      proposed=checked+dt.timedelta(seconds=int(header)) if str(header).isdigit() else email.utils.parsedate_to_datetime(header).astimezone(dt.timezone.utc)

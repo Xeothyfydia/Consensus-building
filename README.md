@@ -4,6 +4,8 @@ Research into whether dated human commentary and consensus-informed revisions im
 
 **Current work (19 November 2026):** [A focused two-event batch](training_data/lifecycle_v3/focus_batch/README.md) now takes priority; the other 137 research events are shelved. Both focused outcome labels are source-supported. The mail-ballot case has five evidence-reviewed checkpoints; the doctor-settlement packets still need archived June offer/ballot evidence and independent analyst reasoning. No model targets are approved, and this is not a finished training set. The larger 139-event inventory remains available for audit. See [event details and analysis](training_data/lifecycle_v3/focus_batch/EVENT_DETAILS_DO_NOT_PROMPT.md) and the [active corpus registry](training_data/ACTIVE_CORPUS.json). This pass made no model calls.
 
+**Archive access update (20 November 2026):** The replay client now tries the same dated standard replay once when raw `id_` replay has a transport failure. This recovered an April 15 Nuffield capture with a matching `Memento-Datetime`; two tested court-docket captures still fail in both modes. Retrieved pages remain pending body review, and post-cutoff captures remain excluded. See [the diagnosis and recovered-source metadata](training_data/lifecycle_v3/archive_transport_diagnosis_DO_NOT_PROMPT.json).
+
 The original four-question pilot, its free-only runner, and its [protocol](PROTOCOL.md) are retained below as historical experiment documentation. Their model restrictions do not describe the current Qwen authorization.
 
 ## Files

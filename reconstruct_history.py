@@ -7,6 +7,7 @@ import concurrent.futures
 import argparse
 import datetime as dt
 import hashlib
+import http.client
 import json
 from pathlib import Path
 import re
@@ -99,8 +100,14 @@ def request(url, timeout=18, max_bytes=MAX_BYTES):
                     'content_encoding':response.headers.get('Content-Encoding'),
                     'bytes':body,'over_size_limit':len(body)>max_bytes}
     except urllib.error.HTTPError as exc:
+        try:
+            excerpt = exc.read(512).lower()
+        except (OSError,http.client.HTTPException):
+            excerpt = b''
         return {'http_status':exc.code,'error':'HTTPError',
-                'retry_after':exc.headers.get('Retry-After') if exc.headers else None}
+                'retry_after':exc.headers.get('Retry-After') if exc.headers else None,
+                'error_response_server':exc.headers.get('Server') if exc.headers else None,
+                'upstream_connection_failure':b'upstream connect error' in excerpt or b'remote connection failure' in excerpt}
     except Exception as exc:
         return {'http_status':None,'error':type(exc).__name__}
 
@@ -156,6 +163,17 @@ def lookup(candidate):
     attempt = {k:v for k,v in payload.items() if k != 'bytes'}
     attempt.update(kind='archive_payload',request_url=payload_url)
     record['attempts'].append(attempt)
+    replay_mode = 'identity'
+    # Some gateways fail identity replay while the same dated standard replay
+    # succeeds. This is one bounded alternate representation, never a live URL.
+    # Do not retry rate limits or access denials through this fallback.
+    if payload.get('http_status') in (None,500,502,503,504):
+        payload_url = 'https://web.archive.org/web/' + capture['timestamp'] + '/' + candidate['original_url']
+        payload = request(payload_url)
+        attempt = {k:v for k,v in payload.items() if k != 'bytes'}
+        attempt.update(kind='archive_payload_standard_fallback',request_url=payload_url)
+        record['attempts'].append(attempt)
+        replay_mode = 'standard_with_archive_wrapper'
     if payload.get('http_status') != 200:
         record['status'] = 'pre_cutoff_indexed_payload_unavailable'
         return record
@@ -174,6 +192,12 @@ def lookup(candidate):
         if memento >= dt.datetime.fromisoformat(cutoff):
             record['status'] = 'excluded_post_cutoff_memento_header'
             return record
+        if replay_mode == 'standard_with_archive_wrapper' and stamp(memento.isoformat()) != match.group(1):
+            record['status'] = 'excluded_standard_replay_memento_mismatch'
+            return record
+    elif replay_mode == 'standard_with_archive_wrapper':
+        record['status'] = 'excluded_standard_replay_missing_memento_header'
+        return record
     if payload['over_size_limit']:
         record['status'] = 'payload_exceeds_size_limit'
         return record
@@ -188,7 +212,8 @@ def lookup(candidate):
     record.update(status='archived_payload_retrieved_pending_review',
                   payload_sha256=hashlib.sha256(data).hexdigest(),payload_bytes=len(data),
                   content_type=payload['content_type'],payload_capture_timestamp=match.group(1),
-                  content_encoding=payload.get('content_encoding'))
+                  content_encoding=payload.get('content_encoding'),payload_replay_mode=replay_mode,
+                  article_body_review_required=True)
     # Keep intermediate raw payloads outside the model corpus and out of git.
     scratch = ROOT/'work/historical_archive_payloads'
     scratch.mkdir(parents=True,exist_ok=True)
