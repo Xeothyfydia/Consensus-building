@@ -1,0 +1,79 @@
+[
+  {
+    "event_id": "kalshi:KXHOUSERACE-SC07-26-R",
+    "original_url": "https://fry.house.gov/about",
+    "forecast_cutoff_utc": "2026-08-30T00:12:30+00:00",
+    "checked_at": "2026-11-20T03:27:04.363452+00:00",
+    "eligible_for_model": false,
+    "analyst_forecast_verified": false,
+    "video_media_verified": false,
+    "transcript_verified": false,
+    "attempts": [
+      {
+        "http_status": 200,
+        "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Ffry.house.gov%2Fabout&timestamp=20260830001229",
+        "content_type": "application/json",
+        "memento_datetime": null,
+        "content_encoding": null,
+        "over_size_limit": false,
+        "kind": "wayback_available",
+        "request_url": "https://archive.org/wayback/available?url=https%3A%2F%2Ffry.house.gov%2Fabout&timestamp=20260830001229",
+        "availability_response": {
+          "url": "https://fry.house.gov/about",
+          "archived_snapshots": {
+            "closest": {
+              "status": "200",
+              "available": true,
+              "url": "http://web.archive.org/web/20261109034233/https://fry.house.gov/about/",
+              "timestamp": "20261109034233"
+            }
+          },
+          "timestamp": "20260830001229"
+        }
+      },
+      {
+        "http_status": 200,
+        "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Ffry.house.gov%2Fabout&timestamp=20260731001229",
+        "content_type": "application/json",
+        "memento_datetime": null,
+        "content_encoding": null,
+        "over_size_limit": false,
+        "kind": "wayback_available",
+        "request_url": "https://archive.org/wayback/available?url=https%3A%2F%2Ffry.house.gov%2Fabout&timestamp=20260731001229",
+        "availability_response": {
+          "url": "https://fry.house.gov/about",
+          "archived_snapshots": {
+            "closest": {
+              "status": "200",
+              "available": true,
+              "url": "http://web.archive.org/web/20260501104730/https://fry.house.gov/about/",
+              "timestamp": "20260501104730"
+            }
+          },
+          "timestamp": "20260731001229"
+        }
+      },
+      {
+        "http_status": 503,
+        "error": "HTTPError",
+        "retry_after": null,
+        "error_response_server": "envoy",
+        "upstream_connection_failure": true,
+        "kind": "archive_payload",
+        "request_url": "https://web.archive.org/web/20260501104730id_/https://fry.house.gov/about"
+      },
+      {
+        "http_status": 503,
+        "error": "HTTPError",
+        "retry_after": null,
+        "error_response_server": "envoy",
+        "upstream_connection_failure": true,
+        "kind": "archive_payload_standard_fallback",
+        "request_url": "https://web.archive.org/web/20260501104730/https://fry.house.gov/about"
+      }
+    ],
+    "capture_timestamp": "20260501104730",
+    "archive_url": "https://web.archive.org/web/20260501104730/https://fry.house.gov/about/",
+    "status": "pre_cutoff_indexed_payload_unavailable"
+  }
+]

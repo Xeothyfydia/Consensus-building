@@ -1,5 +1,7 @@
 # Simplified crowd-first forecasting dataset
 
+**Candidate inventory only.** The current user request requires individual background and outcome verification. Use [the verified subset](verification/README.md) for current approved records; provider-labelled exports here are historical preparation artifacts, not the active training release.
+
 373 forecasting questions in 65 conservative families; one dated crowd forecast each. Splits: {'test': 7, 'validation': 111, 'train': 255}.
 
 The public ForecastBench dataset supplies event wording, descriptions, settlement criteria and explicitly resolved binary labels. Its platform source+ID joins forecasts directly to outcomes. Metaculus then Kalshi receive priority; Polymarket and Manifold add coverage. This broader source policy follows the user request to use public datasets and start with events that already have crowd probabilities. BTF-3 is retained as a supplemental source, not a mandatory cross-dataset join.

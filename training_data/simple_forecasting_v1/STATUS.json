@@ -1,7 +1,7 @@
 {
   "scope_review_passed": true,
   "roster_sha256": "f2a39d374539312b6d1687e8b21572b15e0de2b48197dd5c08ef04017ea01026",
-  "status": "SIMPLIFIED_SUPERVISED_TRAINING_DATA_READY",
+  "status": "PROVIDER_LABELLED_CANDIDATES_REQUIRING_EVENT_VERIFICATION",
   "as_of_utc": "2026-11-20T00:00:00+00:00",
   "scope": "politics and current events; AI-curator title/scope review after domain screening; no sports or weather",
   "selection": "public historical platform probability first, dataset metadata/outcome joined on source+ID; earliest eligible public observation, never selected by Brier score",
@@ -30,7 +30,7 @@
   "teacher_reasoning_required": false,
   "minimum_starter_events": 100,
   "minimum_size_met": true,
-  "training_data_ready": true,
+  "training_data_ready": false,
   "training_started": false,
   "training_launch_remaining": [
     "Choose exact Llama base checkpoint and implement proper probability loss."
@@ -38,5 +38,7 @@
   "evaluation_limits": "Conservative family splits reduce overlap; question counts are not independent-event counts and the sample is not representative of all politics.",
   "label_basis": "Explicitly resolved binary public dataset records, accepted as provider ground truth by simplified protocol. No independent outcome verification claimed.",
   "model_calls": 0,
-  "inference_spend_usd": 0
+  "inference_spend_usd": 0,
+  "provider_labelled_data_prepared": true,
+  "verified_subset_status": "verification/STATUS.json"
 }

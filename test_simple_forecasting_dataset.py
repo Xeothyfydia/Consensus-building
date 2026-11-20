@@ -67,9 +67,9 @@ class SimplifiedForecastingTests(unittest.TestCase):
             with self.assertRaises(ValueError):verified(p,hashlib.sha256(b'{"label":1}').hexdigest())
     def test_active_dataset_is_simplified(self):
         registry=json.loads((ROOT/'training_data/ACTIVE_CORPUS.json').read_text())
-        self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1')
+        self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1/verification')
         status=json.loads((OUT/'STATUS.json').read_text())
-        self.assertTrue(status['training_data_ready']);self.assertFalse(status['training_started'])
+        self.assertTrue(status['provider_labelled_data_prepared']);self.assertFalse(status['training_data_ready']);self.assertFalse(status['training_started'])
         self.assertFalse(status['checkpoints_required']);self.assertFalse(status['expert_analysis_required'])
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,77 @@
+import copy
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from verify_simple_forecasting_events import BASE, OUT, ROOT, check_source, read_source, validate_review, rows, native_outcome
+
+class IndividualEventVerificationTests(unittest.TestCase):
+ @classmethod
+ def setUpClass(cls):
+  cls.reviews=json.loads((OUT/'event_reviews_DO_NOT_PROMPT.json').read_text())
+  cls.inputs={r['event_key']:r for r in rows(BASE/'event_inputs.jsonl')}
+  cls.audits={r['event_key']:r for r in rows(BASE/'provenance_and_labels_DO_NOT_PROMPT.jsonl')}
+ def test_first_event_is_source_verified(self):
+  r=next(r for r in self.reviews if r['event_key']=='metaculus:24819')
+  self.assertTrue(validate_review(r,self.inputs[r['event_key']],self.audits[r['event_key']]))
+ def test_changed_input_or_label_invalidates_review(self):
+  r=copy.deepcopy(self.reviews[0]);key=r['event_key']
+  inp=copy.deepcopy(self.inputs[key]);inp['crowd_probability']=.1234
+  with self.assertRaisesRegex(ValueError,'different input'):validate_review(r,inp,self.audits[key])
+  r['label']=1-r['label']
+  with self.assertRaisesRegex(ValueError,'label disagreement'):validate_review(r,self.inputs[key],self.audits[key])
+ def test_unreviewed_background_cannot_be_injected(self):
+  r=copy.deepcopy(self.reviews[0]);key=r['event_key'];r['verified_background']+=' Future resolution was Yes.'
+  with self.assertRaisesRegex(ValueError,'reviewed supported claims'):validate_review(r,self.inputs[key],self.audits[key])
+ def test_post_forecast_background_is_rejected(self):
+  p=self.reviews[0]['background_sources'][0]
+  with self.assertRaises(ValueError):check_source(p,'2020-01-01T00:00:00Z')
+ def test_source_corruption_and_missing_quotes_rejected(self):
+  p=copy.deepcopy(self.reviews[0]['background_sources'][0]);p['payload_sha256']='0'*64
+  with self.assertRaisesRegex(ValueError,'byte hash'):read_source(p)
+  p=copy.deepcopy(self.reviews[0]['background_sources'][0]);p['support_quotes']=['This statement does not occur in the treaty source.']
+  with self.assertRaisesRegex(ValueError,'quotation missing'):check_source(p)
+ def test_git_source_cannot_be_backdated_or_repointed(self):
+  p=next(s for r in self.reviews for s in r['background_sources'] if s['availability_kind']=='pinned_git_snapshot')
+  bad=copy.deepcopy(p);bad['source_url']=bad['source_url'].replace(bad['commit_sha'],'main')
+  with self.assertRaisesRegex(ValueError,'not pinned'):check_source(bad,'2026-09-01T00:00:00Z')
+  with self.assertRaisesRegex(ValueError,'not before forecast'):check_source(p,'2026-01-01T00:00:00Z')
+ def test_verified_exports_have_no_outcome_input_leakage(self):
+  exports=[];families=[]
+  forbidden={'label','outcome','outcome_sources','outcome_explanation','provider_resolution_date','forecast_stop_exclusive_utc'}
+  for fold in ('train','validation','test'):
+   rs=rows(OUT/(fold+'.jsonl'));exports+=rs;families.append({r['family'] for r in rs})
+   for r in rs:
+    self.assertFalse(forbidden&r['input'].keys())
+    self.assertEqual(r['input']['crowd_probability'],self.inputs[r['event_key']]['crowd_probability'])
+    self.assertFalse(any(s['source_id'].startswith('outcome-') for s in r['input']['background_sources']))
+  self.assertEqual(len(exports),len({r['event_key'] for r in exports}))
+  self.assertEqual({r['event_key'] for r in exports},{r['event_key'] for r in self.reviews})
+  for i,a in enumerate(families):
+   for b in families[i+1:]:self.assertFalse(a&b)
+ def test_native_label_mismatch_is_rejected(self):
+  r=copy.deepcopy(next(r for r in self.reviews if r.get('label_evidence_kind')=='native_platform_settlement'))
+  r['label']=1-r['label']
+  with self.assertRaisesRegex(ValueError,'disagrees with dataset'):native_outcome(r)
+ def test_unresolved_market_price_is_not_an_outcome(self):
+  from verify_simple_forecasting_events import digest
+  r=copy.deepcopy(next(r for r in self.reviews if r['event_key'].startswith('polymarket:') and r.get('label_evidence_kind')=='native_platform_settlement'))
+  source=r['outcome_sources'][0];doc=json.loads((ROOT/source['payload_file']).read_text())
+  doc[0]['umaResolutionStatus']='proposed'
+  with tempfile.TemporaryDirectory(dir=ROOT/'work') as d:
+   p=Path(d)/'unresolved.json';p.write_text(json.dumps(doc));source['payload_file']=str(p.relative_to(ROOT));source['payload_sha256']=digest(p.read_bytes())
+   with self.assertRaisesRegex(ValueError,'not resolved'):native_outcome(r)
+ def test_calendar_erratum_cannot_change_other_conditions(self):
+  r=copy.deepcopy(next(r for r in self.reviews if r.get('criteria_erratum')));key=r['event_key']
+  r['criteria_erratum']['corrected_resolution_criteria']+=' The opposite party also counts.'
+  with self.assertRaisesRegex(ValueError,'exceeds the reviewed date typo'):validate_review(r,self.inputs[key],self.audits[key])
+ def test_candidate_exports_are_not_active_training(self):
+  registry=json.loads((ROOT/'training_data/ACTIVE_CORPUS.json').read_text())
+  self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1/verification')
+  self.assertIn('/verification/',registry['active_dataset']['approved_export'])
+  status=json.loads((OUT/'STATUS.json').read_text())
+  self.assertEqual(status['verified_ready_questions']+status['pending_questions'],373)
+  self.assertFalse(status['training_started']);self.assertEqual(status['failed_reviews'],0)
+  base=json.loads((BASE/'STATUS.json').read_text());self.assertFalse(base['training_data_ready'])
+
+if __name__=='__main__':unittest.main()
