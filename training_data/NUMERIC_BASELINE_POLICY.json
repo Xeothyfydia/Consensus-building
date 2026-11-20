@@ -1,0 +1,9 @@
+{
+  "active": true,
+  "required": "Public numerical crowd or expert forecast for the exact event, available before the checkpoint and resolution boundary",
+  "priority_platforms": ["metaculus", "kalshi"],
+  "forbidden_eligibility_substitutes": ["AI-generated consensus", "curator working probability", "qualitative agreement", "settlement price after outcome", "near-target proxy"],
+  "qwen_role": "correction_only",
+  "prior_pilot": "superseded_audit_only",
+  "selection_command": "python select_numeric_baseline_events.py"
+}

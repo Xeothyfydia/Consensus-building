@@ -1,5 +1,5 @@
 {
-  "status": "LIFECYCLE_V3_TRAINING_READY_PILOT",
+  "status": "NUMERIC_BASELINE_ELIGIBLE_RESEARCH_ONLY",
   "do_not_glob_repository_jsonl_files": true,
   "legacy_cohort": {
     "events": 24,
@@ -30,24 +30,27 @@
   "cross_dataset_semantic_deduplication": "pending; ID count does not imply statistical independence",
   "outcome_and_timing_audits_are_forbidden_model_inputs": true,
   "qwen_experiment_cap_usd": 5,
-  "qwen_experiment_inference_spend_usd": 0,
+  "qwen_experiment_inference_spend_usd": 0.02137205,
   "active_dataset": {
-    "directory": "lifecycle_v3/focus_batch",
-    "active_questions": "lifecycle_v3/focus_batch/questions_REVIEW_ONLY.jsonl",
-    "input_candidate_file": "lifecycle_v3/focus_batch/checkpoint_packets_REVIEW_ONLY.jsonl",
-    "evidence_ready_inputs": "lifecycle_v3/focus_batch/evidence_ready_checkpoint_inputs.jsonl",
-    "approved_export": "lifecycle_v3/focus_batch/approved_training_export.jsonl",
-    "status_file": "lifecycle_v3/focus_batch/STATUS.json",
-    "readiness_report": "lifecycle_v3/focus_batch/README.md",
-    "active_events": 2,
-    "checkpoint_candidates": 13,
-    "approved_training_records": 10
+    "directory": "numeric_baseline_v1",
+    "active_questions": "numeric_baseline_v1/questions_REVIEW_ONLY.jsonl",
+    "input_candidate_file": "numeric_baseline_v1/numerical_baselines_REVIEW_ONLY.jsonl",
+    "approved_export": "numeric_baseline_v1/approved_training_export.jsonl",
+    "status_file": "numeric_baseline_v1/STATUS.json",
+    "readiness_report": "numeric_baseline_v1/README.md",
+    "active_events": 43,
+    "checkpoint_candidates": 0,
+    "numerical_baseline_observations": 132,
+    "approved_training_records": 0
   },
   "previous_branches_are_frozen_audit_inputs_not_active_training_exports": true,
   "research_inventory": {
     "directory": "lifecycle_v3",
     "events": 139,
-    "shelved_events": 137,
+    "shelved_events": 96,
     "focus_manifest": "lifecycle_v3/FOCUS_BATCH_DO_NOT_PROMPT.json"
-  }
+  },
+  "numeric_baseline_policy": "NUMERIC_BASELINE_POLICY.json",
+  "qwen_experiment_total_charged_or_reserved_usd": 0.03875398,
+  "qwen_spending_ledger": "../runs/focused-qwen-2026-11-20/spending_ledger.json"
 }

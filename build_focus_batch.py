@@ -79,6 +79,9 @@ def main():
  registry['active_dataset']=dict(directory='lifecycle_v3/focus_batch',active_questions='lifecycle_v3/focus_batch/questions_REVIEW_ONLY.jsonl',input_candidate_file='lifecycle_v3/focus_batch/checkpoint_packets_REVIEW_ONLY.jsonl',evidence_ready_inputs='lifecycle_v3/focus_batch/evidence_ready_checkpoint_inputs.jsonl',approved_export='lifecycle_v3/focus_batch/approved_training_export.jsonl',status_file='lifecycle_v3/focus_batch/STATUS.json',readiness_report='lifecycle_v3/focus_batch/README.md',active_events=len(keys),checkpoint_candidates=len(packets),approved_training_records=len(approved))
  registry_path.write_text(json.dumps(registry,indent=2)+'\n')
  status=read('STATUS.json');status.update(focus_events=len(keys),shelved_research_events=len(manifest['deferred_events']));(BASE/'STATUS.json').write_text(json.dumps(status,indent=2)+'\n')
+ if (ROOT/'training_data/NUMERIC_BASELINE_POLICY.json').exists():
+  from select_numeric_baseline_events import main as select_numeric_baselines
+  select_numeric_baselines()
  print('Focused evidence batch:',json.dumps(summary));return summary
 
 if __name__=='__main__':main()

@@ -104,6 +104,8 @@ def call(stage,packet,payload,config,baseline=None):
  record['terminal_failure']=True;write(path,record);raise RuntimeError('Bounded output repair attempts exhausted')
 
 def run(max_checkpoints=None):
+ if (ROOT/'training_data/NUMERIC_BASELINE_POLICY.json').exists():
+  raise RuntimeError('Legacy three-stage generator disabled: active policy requires published numerical baselines and correction-only generation.')
  config=read(DATA/'focused_teacher_model_provenance_DO_NOT_PROMPT.json',{})
  if config.get('model_id')!='qwen/qwen3.5-9b':raise RuntimeError('Only the authorized Qwen model is enabled')
  credential();RUN.mkdir(exist_ok=True,parents=True)

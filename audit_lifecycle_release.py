@@ -196,5 +196,8 @@ def main():
  if focus:
   from build_focus_batch import main as build_focus
   build_focus()
+ if (ROOT/'training_data/NUMERIC_BASELINE_POLICY.json').exists():
+  from select_numeric_baseline_events import main as select_numeric_baselines
+  select_numeric_baselines()
  print(json.dumps(summary,indent=2));return summary
 if __name__=='__main__':main()
