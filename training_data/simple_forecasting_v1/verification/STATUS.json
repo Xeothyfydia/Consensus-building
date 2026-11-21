@@ -1,43 +1,51 @@
 {
+  "excluded_questions": 2,
   "training_paused": true,
   "split_families": {
-    "train": 12,
-    "validation": 6,
+    "train": 13,
+    "validation": 8,
     "test": 4
   },
   "criteria_errata_applied": 25,
   "context_coverage_levels": {
     "event_specific_context": 9,
-    "minimal_incumbency_context": 69,
+    "minimal_incumbency_context": 70,
     "structural_election_context": 5,
     "recent_vacancy_context": 1,
     "appointment_context": 1,
     "historical_governor_context": 13,
     "candidate_and_redistricting_context": 1,
     "candidate_and_governor_context": 3,
-    "primary_policy_and_macro_context": 13,
+    "primary_policy_and_macro_context": 14,
     "historical_election_and_government_context": 24,
     "primary_historical_turnout_context": 1,
     "archived_campaign_and_poll_context": 7,
     "archived_public_health_counter_and_primary_context": 1,
     "historical_campaign_and_incumbency_context": 9,
     "primary_prior_election_and_incumbency_context": 1,
-    "historical_referendum_criteria_and_legal_context": 2
+    "historical_referendum_criteria_and_legal_context": 2,
+    "historical_referendum_and_poll_context": 1,
+    "archived_election_and_party_context": 1,
+    "historical_conflict_and_ceasefire_context": 2,
+    "historical_cross_strait_and_conditional_context": 1,
+    "historical_cross_strait_context": 1,
+    "historical_candidate_and_election_context": 7,
+    "historical_nuclear_testing_and_treaty_context": 1
   },
   "label_evidence_kinds": {
     "primary_document": 10,
-    "native_platform_settlement": 136,
-    "primary_document_and_native_settlement": 14
+    "native_platform_settlement": 150,
+    "primary_document_and_native_settlement": 16
   },
   "status": "EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS",
   "provider_labelled_candidate_questions": 373,
-  "verified_ready_questions": 160,
-  "pending_questions": 213,
+  "verified_ready_questions": 176,
+  "pending_questions": 195,
   "failed_reviews": 0,
-  "verified_ready_families": 22,
+  "verified_ready_families": 25,
   "split_records": {
-    "train": 117,
-    "validation": 39,
+    "train": 123,
+    "validation": 49,
     "test": 4
   },
   "minimum_starter_size_met": true,

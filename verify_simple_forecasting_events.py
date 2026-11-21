@@ -115,7 +115,7 @@ def check_source(proof,cutoff=None):
 def native_outcome(review,forecast_cutoff=None):
  values=[]
  for source in review['outcome_sources']:
-  native_host=source['source_url'].startswith(('https://api.elections.kalshi.com/','https://gamma-api.polymarket.com/'))
+  native_host=source['source_url'].startswith(('https://api.elections.kalshi.com/','https://gamma-api.polymarket.com/','https://api.manifold.markets/v0/market/'))
   if not native_host:continue
   body=decode_payload((ROOT/source['payload_file']).read_bytes())
   doc=json.loads(body)
@@ -133,6 +133,15 @@ def native_outcome(review,forecast_cutoff=None):
    outcomes=json.loads(m['outcomes']);prices=list(map(float,json.loads(m['outcomePrices'])))
    if set(outcomes)!={'Yes','No'} or sorted(prices)!=[0.0,1.0]:raise ValueError('Ambiguous native settlement vector')
    values.append(int(outcomes[prices.index(1.0)]=='Yes'))
+  elif review['event_key'].startswith('manifold:') and source['source_url'].startswith('https://api.manifold.markets/v0/market/'):
+   expected=review['event_key'].split(':',1)[1]
+   if doc.get('id')!=expected or source['source_url']!='https://api.manifold.markets/v0/market/'+expected:raise ValueError('Native Manifold identity mismatch')
+   if doc.get('outcomeType')!='BINARY' or doc.get('isResolved') is not True or doc.get('resolution') not in ('YES','NO'):raise ValueError('Native Manifold not a resolved binary settlement')
+   resolved=doc.get('resolutionTime')
+   if type(resolved) not in (int,float) or resolved<=0:raise ValueError('Native Manifold resolution timestamp missing')
+   when=dt.datetime.fromtimestamp(resolved/1000,tz=dt.timezone.utc)
+   if forecast_cutoff and when<=stamp(forecast_cutoff):raise ValueError('Native settlement is not after forecast')
+   values.append(int(doc['resolution']=='YES'))
  if not values or set(values)!={review['label']}:raise ValueError('Native settlement disagrees with dataset label')
  return values[0]
 
@@ -174,11 +183,41 @@ def validate_review(review,original,audit):
  if review.get('status')!='verified_training_ready':raise ValueError('Event not approved')
  return True
 
+def validate_exclusion(record,original):
+ if record.get('input_sha256')!=fingerprint(original) or record.get('criteria_sha256')!=digest(original['resolution_criteria'].encode()):raise ValueError('Exclusion bound to a different input')
+ if not record.get('explanation') or not record.get('evidence_sources'):raise ValueError('Exclusion requires reviewed evidence')
+ if record.get('status')=='excluded_inconsistent_question_and_rules':
+  if original['question']!='Will Renan Santos win the first round of the 2026 Brazilian presidential election?' or 'margin of victory' not in original['resolution_criteria'] or 'higher range bracket' not in original['resolution_criteria']:raise ValueError('Inconsistent-target exclusion not reviewed for this question')
+  for source in record['evidence_sources']:
+   check_source(source)
+   if not source['source_url'].startswith('https://gamma-api.polymarket.com/markets?condition_ids='+original['event_key'].split(':',1)[1]+'&'):raise ValueError('Exclusion native identity mismatch')
+   doc=json.loads(decode_payload((ROOT/source['payload_file']).read_bytes()))
+   matches=[m for m in doc if m.get('conditionId')==original['event_key'].split(':',1)[1]]
+   if len(matches)!=1 or normalize(matches[0]['question'])!=normalize(original['question']) or normalize(matches[0]['description'])!=normalize(original['resolution_criteria']):raise ValueError('Native evidence does not confirm frozen target inconsistency')
+  return True
+ if record.get('status')!='excluded_temporal_leakage':raise ValueError('Unreviewed exclusion reason')
+ for source in record['evidence_sources']:
+  check_source(source,original['forecast_as_of_utc'])
+  if source['availability_kind']!='pinned_wiki_revision':raise ValueError('Exclusion timestamp type not reviewed')
+  doc=json.loads((ROOT/source['payload_file']).read_bytes())
+  revision=doc['query']['pages'][str(source['wiki_page_id'])]['revisions'][0]
+  if stamp(revision['timestamp'])>stamp(record['outcome_publicly_known_by_utc']):raise ValueError('Exclusion evidence postdates claimed public knowledge')
+ if stamp(record['outcome_publicly_known_by_utc'])>=stamp(original['forecast_as_of_utc']):raise ValueError('Outcome not known before forecast')
+ return True
+
 def build():
  OUT.mkdir(exist_ok=True)
  inputs={r['event_key']:r for r in rows(BASE/'event_inputs.jsonl')}
  audits={r['event_key']:r for r in rows(BASE/'provenance_and_labels_DO_NOT_PROMPT.jsonl')}
  reviews=json.loads((OUT/'event_reviews_DO_NOT_PROMPT.json').read_text()) if (OUT/'event_reviews_DO_NOT_PROMPT.json').exists() else []
+ excluded_path=OUT/'excluded_events_DO_NOT_PROMPT.json'
+ exclusions=json.loads(excluded_path.read_text()) if excluded_path.exists() else []
+ excluded=set()
+ for record in exclusions:
+  key=record['event_key']
+  if key in excluded:raise ValueError('Duplicate excluded event')
+  validate_exclusion(record,inputs[key]);excluded.add(key)
+ if excluded & {r['event_key'] for r in reviews}:raise ValueError('Excluded event cannot be approved')
  approved=[];results=[];done=set()
  for review in reviews:
   key=review['event_key']
@@ -198,14 +237,14 @@ def build():
  (OUT/'approved_training_export.jsonl').write_bytes((OUT/'train.jsonl').read_bytes())
  (OUT/'event_inputs.jsonl').write_text(''.join(json.dumps(r['input'],ensure_ascii=False)+'\n' for r in approved))
  (OUT/'verification_results_DO_NOT_PROMPT.json').write_text(json.dumps(results,indent=2)+'\n')
- pending=[dict(event_key=k,question=r['question'],forecast_as_of_utc=r['forecast_as_of_utc'],background_missing=r['event_details'] is None,status='pending_individual_verification') for k,r in inputs.items() if k not in {a['event_key'] for a in approved}]
+ pending=[dict(event_key=k,question=r['question'],forecast_as_of_utc=r['forecast_as_of_utc'],background_missing=r['event_details'] is None,status='pending_individual_verification') for k,r in inputs.items() if k not in {a['event_key'] for a in approved} | excluded]
  (OUT/'pending_events_REVIEW_ONLY.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in pending))
  policy=json.loads((OUT/'POLICY.json').read_text())
- summary=dict(training_paused=policy.get('training_paused',False),split_families={f:len({r['family'] for r in approved if r['split']==f}) for f in ('train','validation','test')},criteria_errata_applied=sum(r.get('criteria_erratum_applied',False) for r in results),context_coverage_levels=dict(collections.Counter(r.get('context_coverage_level') for r in results if r['status']=='verified_training_ready')),label_evidence_kinds=dict(collections.Counter(r.get('label_evidence_kind') for r in results if r['status']=='verified_training_ready')),status='EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS',provider_labelled_candidate_questions=len(inputs),verified_ready_questions=len(approved),pending_questions=len(pending),failed_reviews=sum(r['status']=='verification_failed' for r in results),verified_ready_families=len({r['family'] for r in approved}),split_records={f:sum(r['split']==f for r in approved) for f in ('train','validation','test')},minimum_starter_size_met=len(approved)>=100,training_smoke_test_data_ready=len(approved)>=100,training_launch_ready=False,evaluation_ready=False,evaluation_limitation='Very few held-out families; not sufficient for a credible comparative accuracy claim.',minimum_starter_questions=100,background_cutoff='before the single forecast date, not merely before resolution',checkpoints_required=False,analyst_reasoning_required=False,training_started=False,new_model_calls=0,inference_spend_usd=0)
+ summary=dict(excluded_questions=len(excluded),training_paused=policy.get('training_paused',False),split_families={f:len({r['family'] for r in approved if r['split']==f}) for f in ('train','validation','test')},criteria_errata_applied=sum(r.get('criteria_erratum_applied',False) for r in results),context_coverage_levels=dict(collections.Counter(r.get('context_coverage_level') for r in results if r['status']=='verified_training_ready')),label_evidence_kinds=dict(collections.Counter(r.get('label_evidence_kind') for r in results if r['status']=='verified_training_ready')),status='EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS',provider_labelled_candidate_questions=len(inputs),verified_ready_questions=len(approved),pending_questions=len(pending),failed_reviews=sum(r['status']=='verification_failed' for r in results),verified_ready_families=len({r['family'] for r in approved}),split_records={f:sum(r['split']==f for r in approved) for f in ('train','validation','test')},minimum_starter_size_met=len(approved)>=100,training_smoke_test_data_ready=len(approved)>=100,training_launch_ready=False,evaluation_ready=False,evaluation_limitation='Very few held-out families; not sufficient for a credible comparative accuracy claim.',minimum_starter_questions=100,background_cutoff='before the single forecast date, not merely before resolution',checkpoints_required=False,analyst_reasoning_required=False,training_started=False,new_model_calls=0,inference_spend_usd=0)
  (OUT/'STATUS.json').write_text(json.dumps(summary,indent=2)+'\n')
- lines=['# Individually verified event subset','',f"{len(approved)} questions verified; {len(pending)} still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.",'','Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.','', 'AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.','', 'Training is paused. Any later training should use only this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.','', '| Event | Result |','|---|---|']
+ lines=['# Individually verified event subset','',f"{len(approved)} questions verified; {len(excluded)} excluded after review; {len(pending)} still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.",'','Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.','', 'AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.','', 'Training is paused. Any later training should use only this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.','', '| Event | Result |','|---|---|']
  lines[6:6]=['Historical governor context uses a raw Wikipedia revision published April 10, 2026. Names, parties and dates are extracted from literal frozen wikitext, not rendered templates or current Wikidata. Revision identity, timestamp and bytes are checked. This is a secondary historical roster, not an independently audited official biography.','','Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.','',f"Context coverage: {summary['context_coverage_levels']}. Resolution evidence: {summary['label_evidence_kinds']}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.",'', 'For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.','']
- lines += [f"| {r['event_key']} | {r['status']} |" for r in results]
+ lines += [f"| {r['event_key']} | {r['status']} |" for r in results+exclusions]
  (OUT/'README.md').write_text('\n'.join(lines)+'\n')
  registry_path=ROOT/'training_data/ACTIVE_CORPUS.json';registry=json.loads(registry_path.read_text())
  registry['status']=summary['status'];registry['event_verification_policy']='simple_forecasting_v1/verification/POLICY.json'

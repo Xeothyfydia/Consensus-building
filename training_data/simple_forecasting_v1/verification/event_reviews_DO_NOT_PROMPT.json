@@ -12950,5 +12950,1316 @@
     "limitations": [
       "Official Question 10 counts and exact native settlement are checked; no claim of immediate independence or a later binding referendum is inferred."
     ]
+  },
+  {
+    "event_key": "manifold:UynZghygcA",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5bdbe9aecbd50b733477d8ff3aac4cd18bb6c79be3ba4718e2d204bcd0aadbf7",
+    "criteria_sha256": "622748cb642600bcddc85d96370a73cfe4be297fd15ead3e5fac381d700416b9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-14T00:00:00Z",
+    "target_match_explanation": "The exact native Manifold ID, question and full frozen creator rules match passage of the population initiative, rather than its vote merely being held or the unrelated civilian-service question.",
+    "outcome_explanation": "The exact native binary market is explicitly resolved NO, with a post-forecast resolution timestamp, matching the provider label. No near-terminal probability or fractional MKT resolution is treated as an outcome.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral proposal, sponsor and historical survey context establish the issue while distinguishing support proportions, title polarity and market resolution.",
+    "context_coverage_level": "historical_referendum_and_poll_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81710486-1351717215",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1351717215&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/beaa06ac3e72b3d50001eaccd82b99f09aab0eb2ea193f47f7c07f06d8152fdc.bin",
+        "payload_sha256": "beaa06ac3e72b3d50001eaccd82b99f09aab0eb2ea193f47f7c07f06d8152fdc",
+        "retrieved_at_utc": "2026-11-21T14:21:39.844979+00:00",
+        "support_quotes": [
+          "Two referendums will be held on 14 June.",
+          "seeks to cap the country's permanent resident population at 10 million by 2050",
+          "It was promoted by the [[Swiss People's Party]].",
+          "A December 2025 poll found that 48% of respondents were in favor of the initiative, while 41% said they were against it."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Swiss referendums",
+        "wiki_page_id": 81710486,
+        "wiki_revision_id": 1351717215,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81710486",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1351717215"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-May-10 referendum overview scheduled two national Swiss votes for June 14, 2026. It identified the “No to ten million Switzerland” initiative as promoted by the Swiss People’s Party and seeking a permanent-resident population cap of ten million by 2050. The other June question concerned civilian service and is a separate target.",
+        "source_ids": [
+          "wiki-81710486-1351717215"
+        ]
+      },
+      {
+        "text": "The historical overview cited a December 2025 survey with 48% in favor of the population initiative and 41% against. These are an old survey’s support proportions, not win probabilities or current polling. The contract asks whether the initiative passes the vote, not whether a vote is held, and retains its delay/no-vote and later-disqualification clauses. The word “No” in the initiative’s title is not the market’s No outcome.",
+        "source_ids": [
+          "wiki-81710486-1351717215"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-79cb3cc3ce02",
+        "source_url": "https://api.manifold.markets/v0/market/UynZghygcA",
+        "payload_file": "work/simple_forecasting/verification_sources/79cb3cc3ce02638764674e8c85dd3def8b3335b623712e190af972ba065caaf4.bin",
+        "payload_sha256": "79cb3cc3ce02638764674e8c85dd3def8b3335b623712e190af972ba065caaf4",
+        "retrieved_at_utc": "2026-11-21T14:21:17.273355+00:00",
+        "support_quotes": [
+          "UynZghygcA",
+          "\"isResolved\":true",
+          "\"resolution\":\"NO\"",
+          "1781742029171"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-May-10 referendum overview scheduled two national Swiss votes for June 14, 2026. It identified the “No to ten million Switzerland” initiative as promoted by the Swiss People’s Party and seeking a permanent-resident population cap of ten million by 2050. The other June question concerned civilian service and is a separate target. [wiki-81710486-1351717215]\n\nThe historical overview cited a December 2025 survey with 48% in favor of the population initiative and 41% against. These are an old survey’s support proportions, not win probabilities or current polling. The contract asks whether the initiative passes the vote, not whether a vote is held, and retains its delay/no-vote and later-disqualification clauses. The word “No” in the initiative’s title is not the market’s No outcome. [wiki-81710486-1351717215]",
+    "limitations": [
+      "Historical secondary-source proposal/poll context, not a full campaign dossier.",
+      "Native creator settlement verified; no independent official canton/people-majority recount is claimed."
+    ]
+  },
+  {
+    "event_key": "manifold:cSl98uE2dt",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "001578e0c7c08e3b8a612afc0935f63c1e98ff8bb15a30809f81d66cfe535a5d",
+    "criteria_sha256": "6347951f20563a42d1012d8ba14fc12ace809d1ee2bcb0df8b44b1962a1c1535",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-18T00:00:00Z",
+    "target_match_explanation": "The exact Manifold ID, question and complete frozen rules match the Restore Britain/endorsed-candidate 4.00% valid-vote threshold, not the constituency winner.",
+    "outcome_explanation": "Parliament’s published result identifies Rebecca Lee Shepherd for Restore Britain with 3,111 votes and voteShare 0.06840971061658897 (about 6.84%), exceeding 4.00%. The exact native Manifold market explicitly resolved YES, matching the provider label.",
+    "background_sufficiency_explanation": "Archived pre-forecast by-election reporting supplies timing and political setting; a separately pinned party profile supplies party/leader history. Outcome and vote-share evidence remain outside the inputs.",
+    "context_coverage_level": "archived_election_and_party_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "S758bb89457fe",
+        "source_url": "https://www.instituteforgovernment.org.uk/explainer/labour-party-leadership-contests",
+        "archive_url": "https://web.archive.org/web/20260525074955/https://www.instituteforgovernment.org.uk/explainer/labour-party-leadership-contests",
+        "availability_kind": "archived_capture",
+        "capture_timestamp": "20260525074955",
+        "payload_file": "work/historical_archive_payloads/88b21a79f5cd754cbec4-5d63c9bf9ff09bb8.bin",
+        "payload_sha256": "5d63c9bf9ff09bb8ff823b217b01b214b8ac78528f00c547a8bc1bd381eeecad",
+        "support_quotes": [
+          "On 14 May 2026, Josh Simons stood down as the MP for Makerfield",
+          "a by-election which is due to be held on 18 June",
+          "Burnham has since been confirmed as the Labour Party’s official candidate in the by-election"
+        ]
+      },
+      {
+        "source_id": "wiki-80322064-1358085939",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358085939&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3796ea0f59d063c2504de16d3f4f56ed025fb87036add24888c81c871e19ace9.bin",
+        "payload_sha256": "3796ea0f59d063c2504de16d3f4f56ed025fb87036add24888c81c871e19ace9",
+        "retrieved_at_utc": "2026-11-21T14:25:04.503013+00:00",
+        "support_quotes": [
+          "| leader = [[Rupert Lowe]]",
+          "as a [[political party]] on 13 February 2026",
+          "as a [[List of pressure groups in the United Kingdom|pressure group]] on 30 June 2025"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Restore Britain",
+        "wiki_page_id": 80322064,
+        "wiki_revision_id": 1358085939,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80322064",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358085939"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Institute for Government explainer archived on May 25 described a Makerfield by-election scheduled for June 18 after Josh Simons stepped down on May 14. It identified Andy Burnham as Labour’s confirmed candidate and described the contest’s wider leadership stakes. This establishes the contest and timing before the June 7 forecast; it does not establish the vote share of a minor party.",
+        "source_ids": [
+          "S758bb89457fe"
+        ]
+      },
+      {
+        "text": "A separate pinned pre-forecast party profile identified Rupert Lowe as leader of Restore Britain and dated its launch as a pressure group to June 30, 2025 and as a political party to February 13, 2026. A party’s existence is distinct from fielding or endorsing a candidate in a particular seat. This contract requires the Restore Britain or Restore-endorsed candidate to receive at least 4.00% of valid Makerfield votes; it does not require winning the seat. The no-affiliated-candidate and cancellation clauses remain as frozen.",
+        "source_ids": [
+          "wiki-80322064-1358085939"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-39fec2d9ce9c",
+        "source_url": "https://members-api.parliament.uk/api/Members/1427/LatestElectionResult",
+        "payload_file": "work/simple_forecasting/verification_sources/39fec2d9ce9cbe296919760f12d087a249cc261d3e5271dd52be3fc6422e3e2b.bin",
+        "payload_sha256": "39fec2d9ce9cbe296919760f12d087a249cc261d3e5271dd52be3fc6422e3e2b",
+        "retrieved_at_utc": "2026-11-20T03:24:36.887052+00:00",
+        "support_quotes": [
+          "Restore Britain",
+          "Rebecca Lee Shepherd",
+          "3111",
+          "0.06840971061658897"
+        ]
+      },
+      {
+        "source_id": "fetched-2b680e7704f8",
+        "source_url": "https://api.manifold.markets/v0/market/cSl98uE2dt",
+        "payload_file": "work/simple_forecasting/verification_sources/2b680e7704f87dfebafb3721aa08a0498a1fa056dc3344152345fac7ff685f54.bin",
+        "payload_sha256": "2b680e7704f87dfebafb3721aa08a0498a1fa056dc3344152345fac7ff685f54",
+        "retrieved_at_utc": "2026-11-21T14:24:37.387043+00:00",
+        "support_quotes": [
+          "cSl98uE2dt",
+          "\"isResolved\":true",
+          "\"resolution\":\"YES\"",
+          "1781849097747"
+        ]
+      }
+    ],
+    "verified_background": "The Institute for Government explainer archived on May 25 described a Makerfield by-election scheduled for June 18 after Josh Simons stepped down on May 14. It identified Andy Burnham as Labour’s confirmed candidate and described the contest’s wider leadership stakes. This establishes the contest and timing before the June 7 forecast; it does not establish the vote share of a minor party. [S758bb89457fe]\n\nA separate pinned pre-forecast party profile identified Rupert Lowe as leader of Restore Britain and dated its launch as a pressure group to June 30, 2025 and as a political party to February 13, 2026. A party’s existence is distinct from fielding or endorsing a candidate in a particular seat. This contract requires the Restore Britain or Restore-endorsed candidate to receive at least 4.00% of valid Makerfield votes; it does not require winning the seat. The no-affiliated-candidate and cancellation clauses remain as frozen. [wiki-80322064-1358085939]",
+    "limitations": [
+      "Historical event and party context rather than a full local campaign/polling dossier.",
+      "The pre-forecast party profile alone does not establish a particular candidate’s nomination or endorsement; the official outcome source separately establishes party affiliation for label verification."
+    ]
+  },
+  {
+    "event_key": "manifold:ghI9lZO0CP",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "db2fad1fad91323037d6a97037a32293db6bafa1f4ccf7f3a3ac4caf6a3672bc",
+    "criteria_sha256": "cab27db1dd7ff823ace61b43e805700289b0c4f9976c956259263b6fcc2cfb1a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-01T04:00:00Z",
+    "target_match_explanation": "The exact Manifold ID, full title and frozen linked-Polymarket criteria match permanent US–Iran peace by May 31, preserving formal/bilateral confirmation and the temporary-ceasefire exclusion.",
+    "outcome_explanation": "The exact binary native market explicitly resolved NO, with a resolution timestamp after forecast, agreeing with the provider label. This is creator settlement of the specified linked-market contract.",
+    "background_sufficiency_explanation": "Pinned pre-forecast war/ceasefire/shipping context establishes the parties and temporary-versus-permanent distinction without including later deadline outcomes.",
+    "context_coverage_level": "historical_conflict_and_ceasefire_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82533582-1353385856",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353385856&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7c844389221c09bc198a2f00c19d39f2bdc73f20c8c658994a24c87911882cc3.bin",
+        "payload_sha256": "7c844389221c09bc198a2f00c19d39f2bdc73f20c8c658994a24c87911882cc3",
+        "retrieved_at_utc": "2026-11-21T14:25:56.261727+00:00",
+        "support_quotes": [
+          "Since 28 February 2026",
+          "The conflict began when the US and Israel launched airstrikes on Iran",
+          "Iran, the US and Israel agreed to a [[2026 Iran war ceasefire|two-week ceasefire]] brokered by Pakistan, beginning on 8 April",
+          "closure of the Strait of Hormuz"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Iran war",
+        "wiki_page_id": 82533582,
+        "wiki_revision_id": 1353385856,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82533582",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353385856"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-May-10 war overview describes US and Israeli strikes beginning February 28, 2026, Iranian retaliation and disruption around the Strait of Hormuz. It records a Pakistan-brokered two-week ceasefire beginning April 8. These are historical military/diplomatic developments before the forecast, not an assertion that a later permanent peace deal had been reached.",
+        "source_ids": [
+          "wiki-82533582-1353385856"
+        ]
+      },
+      {
+        "text": "The contract explicitly excludes temporary ceasefires and extensions unless an agreement definitively establishes a lasting end to US–Iran hostilities. It requires a qualifying written agreement formally adopted by both sides, or clear public confirmation by both governments. Negotiations, unilateral claims of progress, reduced fighting, or the separate Lebanon ceasefire do not themselves meet that condition. The linked-market rule and exact deadline remain in the frozen criteria.",
+        "source_ids": [
+          "wiki-82533582-1353385856"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-44b0427d2368",
+        "source_url": "https://api.manifold.markets/v0/market/ghI9lZO0CP",
+        "payload_file": "work/simple_forecasting/verification_sources/44b0427d23684af6c46df6281f4ab30cfaf4fcd00f6a9bab7ef14aed1d9e3151.bin",
+        "payload_sha256": "44b0427d23684af6c46df6281f4ab30cfaf4fcd00f6a9bab7ef14aed1d9e3151",
+        "retrieved_at_utc": "2026-11-21T14:25:47.233375+00:00",
+        "support_quotes": [
+          "ghI9lZO0CP",
+          "\"isResolved\":true",
+          "\"resolution\":\"NO\"",
+          "1780362993919"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-May-10 war overview describes US and Israeli strikes beginning February 28, 2026, Iranian retaliation and disruption around the Strait of Hormuz. It records a Pakistan-brokered two-week ceasefire beginning April 8. These are historical military/diplomatic developments before the forecast, not an assertion that a later permanent peace deal had been reached. [wiki-82533582-1353385856]\n\nThe contract explicitly excludes temporary ceasefires and extensions unless an agreement definitively establishes a lasting end to US–Iran hostilities. It requires a qualifying written agreement formally adopted by both sides, or clear public confirmation by both governments. Negotiations, unilateral claims of progress, reduced fighting, or the separate Lebanon ceasefire do not themselves meet that condition. The linked-market rule and exact deadline remain in the frozen criteria. [wiki-82533582-1353385856]",
+    "limitations": [
+      "The historical overview is background as of early May, not a claim to reconstruct every subsequent diplomatic report.",
+      "Manifold creator settlement is verified; neither a separate Polymarket settlement audit nor exhaustive official proof that no agreement existed is claimed."
+    ]
+  },
+  {
+    "event_key": "manifold:pLOp6I9sCg",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "354c10c29f6bdc0e4ea72c06bbc810eb6945dca1a27d226b72d1d565fd36d4ca",
+    "criteria_sha256": "cab27db1dd7ff823ace61b43e805700289b0c4f9976c956259263b6fcc2cfb1a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-01T04:00:00Z",
+    "target_match_explanation": "The exact Manifold ID, full title and frozen linked-Polymarket criteria match permanent US–Iran peace by June 30, preserving formal/bilateral confirmation and the temporary-ceasefire exclusion.",
+    "outcome_explanation": "The exact binary native market explicitly resolved YES, with a resolution timestamp after forecast, agreeing with the provider label. This is creator settlement of the specified linked-market contract.",
+    "background_sufficiency_explanation": "Pinned pre-forecast war/ceasefire/shipping context establishes the parties and temporary-versus-permanent distinction without including later deadline outcomes.",
+    "context_coverage_level": "historical_conflict_and_ceasefire_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82533582-1353385856",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353385856&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7c844389221c09bc198a2f00c19d39f2bdc73f20c8c658994a24c87911882cc3.bin",
+        "payload_sha256": "7c844389221c09bc198a2f00c19d39f2bdc73f20c8c658994a24c87911882cc3",
+        "retrieved_at_utc": "2026-11-21T14:25:56.261727+00:00",
+        "support_quotes": [
+          "Since 28 February 2026",
+          "The conflict began when the US and Israel launched airstrikes on Iran",
+          "Iran, the US and Israel agreed to a [[2026 Iran war ceasefire|two-week ceasefire]] brokered by Pakistan, beginning on 8 April",
+          "closure of the Strait of Hormuz"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Iran war",
+        "wiki_page_id": 82533582,
+        "wiki_revision_id": 1353385856,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82533582",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353385856"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-May-10 war overview describes US and Israeli strikes beginning February 28, 2026, Iranian retaliation and disruption around the Strait of Hormuz. It records a Pakistan-brokered two-week ceasefire beginning April 8. These are historical military/diplomatic developments before the forecast, not an assertion that a later permanent peace deal had been reached.",
+        "source_ids": [
+          "wiki-82533582-1353385856"
+        ]
+      },
+      {
+        "text": "The contract explicitly excludes temporary ceasefires and extensions unless an agreement definitively establishes a lasting end to US–Iran hostilities. It requires a qualifying written agreement formally adopted by both sides, or clear public confirmation by both governments. Negotiations, unilateral claims of progress, reduced fighting, or the separate Lebanon ceasefire do not themselves meet that condition. The linked-market rule and exact deadline remain in the frozen criteria.",
+        "source_ids": [
+          "wiki-82533582-1353385856"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f49942ca6d85",
+        "source_url": "https://api.manifold.markets/v0/market/pLOp6I9sCg",
+        "payload_file": "work/simple_forecasting/verification_sources/f49942ca6d8544775b34b3d2ff0dcb08b1295b3caac9093ae073fab70dfceea1.bin",
+        "payload_sha256": "f49942ca6d8544775b34b3d2ff0dcb08b1295b3caac9093ae073fab70dfceea1",
+        "retrieved_at_utc": "2026-11-21T14:26:28.250290+00:00",
+        "support_quotes": [
+          "pLOp6I9sCg",
+          "\"isResolved\":true",
+          "\"resolution\":\"YES\"",
+          "1781743374178"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-May-10 war overview describes US and Israeli strikes beginning February 28, 2026, Iranian retaliation and disruption around the Strait of Hormuz. It records a Pakistan-brokered two-week ceasefire beginning April 8. These are historical military/diplomatic developments before the forecast, not an assertion that a later permanent peace deal had been reached. [wiki-82533582-1353385856]\n\nThe contract explicitly excludes temporary ceasefires and extensions unless an agreement definitively establishes a lasting end to US–Iran hostilities. It requires a qualifying written agreement formally adopted by both sides, or clear public confirmation by both governments. Negotiations, unilateral claims of progress, reduced fighting, or the separate Lebanon ceasefire do not themselves meet that condition. The linked-market rule and exact deadline remain in the frozen criteria. [wiki-82533582-1353385856]",
+    "limitations": [
+      "The historical overview is background as of early May, not a claim to reconstruct every subsequent diplomatic report.",
+      "Manifold creator settlement is verified; neither a separate Polymarket settlement audit nor exhaustive official proof that no agreement existed is claimed."
+    ]
+  },
+  {
+    "event_key": "manifold:NcuQEz998g",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "aec0b43124cc94e84104897fe281568cb01d58f2d38e378f9de988e8adf809cd",
+    "criteria_sha256": "d54c9d3f6f7a348afe51bfb4cc41953124d04f132f844722fe099e8acae27d3e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-16T00:00:00Z",
+    "target_match_explanation": "The exact native Manifold ID, question and frozen criteria require any federal-funds target-range increase in 2026; a qualifying September increase suffices without waiting for year-end.",
+    "outcome_explanation": "The official September 16 FOMC statement raised the target range by 25bp to 3.75–4.00%, satisfying the event. The exact Manifold binary market explicitly resolved YES after forecast, matching the provider label.",
+    "background_sufficiency_explanation": "A pre-forecast official policy statement supplies the factual baseline and macro context; creator-generated descriptive commentary is explicitly distinguished from verified evidence.",
+    "context_coverage_level": "primary_policy_and_macro_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-833cfec483b7",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/833cfec483b75960bae1bc1661ebfe72abbbf96e9fb994d12eed2000db8b5a4e.bin",
+        "payload_sha256": "833cfec483b75960bae1bc1661ebfe72abbbf96e9fb994d12eed2000db8b5a4e",
+        "retrieved_at_utc": "2026-11-20T07:55:25.168489+00:00",
+        "support_quotes": [
+          "June 17, 2026",
+          "maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent",
+          "Inflation remains elevated",
+          "unemployment rate has changed little"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "June 17, 2026",
+        "available_at_utc": "2026-06-18T00:00:00Z",
+        "document_identity": "Fixed June 17, 2026 FOMC press release"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The June 17, 2026 official FOMC statement maintained the federal-funds target range at 3.50–3.75%, describing elevated inflation and little change in unemployment. This is a primary-source policy baseline available before the July 5 forecast, not a statement about what happened later in the year.",
+        "source_ids": [
+          "fetched-833cfec483b7"
+        ]
+      },
+      {
+        "text": "The target is any qualifying increase in the target range during 2026. A positive occurrence may settle Yes before December; absence of a hike so far cannot establish a full-year No. The frozen creator description explicitly labels its extended background as AI-generated. Its market-pricing, dot-plot and leadership commentary is not independently verified by the cited policy statement and should not be treated as primary-source evidence. The verified factual baseline here is the dated FOMC release.",
+        "source_ids": [
+          "fetched-833cfec483b7"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-adf057e1c05a",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/adf057e1c05a47e565f4999030e03f4ef6570230ee0400a2a3fb0f8d6eb125f4.bin",
+        "payload_sha256": "adf057e1c05a47e565f4999030e03f4ef6570230ee0400a2a3fb0f8d6eb125f4",
+        "retrieved_at_utc": "2026-11-20T07:57:04.766263+00:00",
+        "support_quotes": [
+          "September 16, 2026",
+          "raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent"
+        ]
+      },
+      {
+        "source_id": "fetched-961baa544ce9",
+        "source_url": "https://api.manifold.markets/v0/market/NcuQEz998g",
+        "payload_file": "work/simple_forecasting/verification_sources/961baa544ce9f6e752bc60d2a0b211edaef04eff3658f0baa1121cd26915127e.bin",
+        "payload_sha256": "961baa544ce9f6e752bc60d2a0b211edaef04eff3658f0baa1121cd26915127e",
+        "retrieved_at_utc": "2026-11-21T14:26:56.914162+00:00",
+        "support_quotes": [
+          "NcuQEz998g",
+          "\"isResolved\":true",
+          "\"resolution\":\"YES\"",
+          "1789589718199"
+        ]
+      }
+    ],
+    "verified_background": "The June 17, 2026 official FOMC statement maintained the federal-funds target range at 3.50–3.75%, describing elevated inflation and little change in unemployment. This is a primary-source policy baseline available before the July 5 forecast, not a statement about what happened later in the year. [fetched-833cfec483b7]\n\nThe target is any qualifying increase in the target range during 2026. A positive occurrence may settle Yes before December; absence of a hike so far cannot establish a full-year No. The frozen creator description explicitly labels its extended background as AI-generated. Its market-pricing, dot-plot and leadership commentary is not independently verified by the cited policy statement and should not be treated as primary-source evidence. The verified factual baseline here is the dated FOMC release. [fetched-833cfec483b7]",
+    "limitations": [
+      "The original full creator description remains in frozen criteria for auditability, including its explicitly AI-generated commentary; that commentary is not newly certified as fact.",
+      "No historical order-book or contemporaneous dot-plot reconstruction is claimed."
+    ]
+  },
+  {
+    "event_key": "manifold:dSaVvMLpLbwaLLUGfGfK",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "00d97c44daa574c33f8350aea9635474ba36b794315d578409f0c5b96973b44c",
+    "criteria_sha256": "5c981f17c0482b225bd7ee53dd2b6c4922a3b318aa7c4470bce91a85806e05fa",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native ID, title and full frozen conditional criteria match invasion before the 2026 midterms, including the blockade exclusion and N/A clauses.",
+    "outcome_explanation": "The exact native binary market explicitly resolved NO after the forecast, agreeing with the provider label. A price or a blockade alone is not used to infer that settlement.",
+    "background_sufficiency_explanation": "Two pre-forecast historical sources establish cross-strait context and the completed 2024 electoral prerequisite, with the military-control criterion kept explicit.",
+    "context_coverage_level": "historical_cross_strait_and_conditional_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-2596399-1358521059",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358521059&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4993a80170a4cc0e51c607a53718e4ccf6688887ab5adbf7be2fd2620e174690.bin",
+        "payload_sha256": "4993a80170a4cc0e51c607a53718e4ccf6688887ab5adbf7be2fd2620e174690",
+        "retrieved_at_utc": "2026-11-21T14:28:16.577375+00:00",
+        "support_quotes": [
+          "the political and economic relations between [[China]] (officially the People's Republic of China, or PRC) and [[Taiwan]] (officially the Republic of China, or ROC) across the [[Taiwan Strait]]",
+          "the split between the PRC and ROC in 1949",
+          "The PRC remains hostile to any formal declaration of independence and maintains its claim over Taiwan"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Cross-strait relations",
+        "wiki_page_id": 2596399,
+        "wiki_revision_id": 1358521059,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "2596399",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358521059"
+      },
+      {
+        "source_id": "wiki-59568546-1360091974",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360091974&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f511b8772527658640b4e3293ceef0dc9b4b765405182ffb9e9e28e5ab6b23cc.bin",
+        "payload_sha256": "f511b8772527658640b4e3293ceef0dc9b4b765405182ffb9e9e28e5ab6b23cc",
+        "retrieved_at_utc": "2026-11-21T14:28:31.769688+00:00",
+        "support_quotes": [
+          "| nominee1 = '''[[Donald Trump]]'''",
+          "| electoral_vote1 = '''312'''",
+          "| needed_votes = 270 electoral"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2024 United States presidential election",
+        "wiki_page_id": 59568546,
+        "wiki_revision_id": 1360091974,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "59568546",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360091974"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast cross-strait overview describes relations between the PRC and the ROC across the Taiwan Strait, tracing their split to 1949 and describing the PRC’s continuing claim over Taiwan. This provides historical political/geographic context, not evidence that any specified military operation has occurred during the forecast window.",
+        "source_ids": [
+          "wiki-2596399-1358521059"
+        ]
+      },
+      {
+        "text": "A separately pinned account of the 2024 US presidential election records Donald Trump receiving 312 electoral votes against the 270-vote winning threshold. That prior resolved election establishes the Trump-win prerequisite in this conditional market; it is background to the distinct still-future 2026 invasion target.",
+        "source_ids": [
+          "wiki-59568546-1360091974"
+        ]
+      },
+      {
+        "text": "The frozen contract defines invasion as a military offensive aimed at establishing control over any portion of Taiwan, and its December 2025 creator clarification explicitly excludes a blockade alone. Military exercises, threats or shipping restrictions are not automatically substituted for an invasion. The original pre-2024-invasion N/A clause remains frozen; the native author’s final binary resolution is checked rather than guessed from a probability.",
+        "source_ids": [
+          "wiki-2596399-1358521059"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4dc626e95a00",
+        "source_url": "https://api.manifold.markets/v0/market/dSaVvMLpLbwaLLUGfGfK",
+        "payload_file": "work/simple_forecasting/verification_sources/4dc626e95a00de29553588c4af6a34417551abfdc295aefb877127c4ee8826a3.bin",
+        "payload_sha256": "4dc626e95a00de29553588c4af6a34417551abfdc295aefb877127c4ee8826a3",
+        "retrieved_at_utc": "2026-11-21T14:27:56.015479+00:00",
+        "support_quotes": [
+          "dSaVvMLpLbwaLLUGfGfK",
+          "\"isResolved\":true",
+          "\"resolution\":\"NO\"",
+          "1793739357918"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast cross-strait overview describes relations between the PRC and the ROC across the Taiwan Strait, tracing their split to 1949 and describing the PRC’s continuing claim over Taiwan. This provides historical political/geographic context, not evidence that any specified military operation has occurred during the forecast window. [wiki-2596399-1358521059]\n\nA separately pinned account of the 2024 US presidential election records Donald Trump receiving 312 electoral votes against the 270-vote winning threshold. That prior resolved election establishes the Trump-win prerequisite in this conditional market; it is background to the distinct still-future 2026 invasion target. [wiki-59568546-1360091974]\n\nThe frozen contract defines invasion as a military offensive aimed at establishing control over any portion of Taiwan, and its December 2025 creator clarification explicitly excludes a blockade alone. Military exercises, threats or shipping restrictions are not automatically substituted for an invasion. The original pre-2024-invasion N/A clause remains frozen; the native author’s final binary resolution is checked rather than guessed from a probability. [wiki-2596399-1358521059]",
+    "limitations": [
+      "Historical institutional/geopolitical context, not a full 2026 military-intelligence or news dossier.",
+      "Native creator settlement verified; no independent exhaustive proof of non-invasion or every N/A prerequisite is claimed."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x5ca616aaa0e1e5df6c38439f8bee4b96bacfe32f8f39cb2f1604c0196548662f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "968a572d6b95c3ff5dc82d424a34e08950349b49065dce38efd160be7d7ce19b",
+    "criteria_sha256": "f4b2065ad9ba199db79fa75594c0de5d53b2de60fbf8277d7a69a003eaa47738",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-01T04:00:00Z",
+    "target_match_explanation": "The exact native condition, question and full frozen criteria match this September deadline and inhabited-island military-control definition. They are not silently replaced with a mainland-Taiwan-only or blockade-only condition.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with final No settlement vector, agreeing with the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast geopolitical context establishes the parties and strait; the supplied contract distinguishes territorial control, relevant islands and deadline.",
+    "context_coverage_level": "historical_cross_strait_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-2596399-1358521059",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358521059&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4993a80170a4cc0e51c607a53718e4ccf6688887ab5adbf7be2fd2620e174690.bin",
+        "payload_sha256": "4993a80170a4cc0e51c607a53718e4ccf6688887ab5adbf7be2fd2620e174690",
+        "retrieved_at_utc": "2026-11-21T14:28:16.577375+00:00",
+        "support_quotes": [
+          "the political and economic relations between [[China]] (officially the People's Republic of China, or PRC) and [[Taiwan]] (officially the Republic of China, or ROC) across the [[Taiwan Strait]]",
+          "the split between the PRC and ROC in 1949",
+          "The PRC remains hostile to any formal declaration of independence and maintains its claim over Taiwan"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Cross-strait relations",
+        "wiki_page_id": 2596399,
+        "wiki_revision_id": 1358521059,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "2596399",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358521059"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast cross-strait overview describes the PRC–ROC relationship across the Taiwan Strait, the 1949 split and the PRC’s continuing claim over Taiwan. This is historical geopolitical context, not a report that a qualifying offensive occurred in the forecast window.",
+        "source_ids": [
+          "wiki-2596399-1358521059"
+        ]
+      },
+      {
+        "text": "The contract requires a military offensive intended to establish control over some ROC-administered territory by September 30, 2026 at 11:59 PM Eastern time. It explicitly includes inhabited islands under ROC administration but excludes uninhabited islands. Threats, military exercises or a disruption of shipping are not automatically equivalent to an offensive intended to establish territorial control. Official-confirmation and credible-reporting resolution clauses remain frozen.",
+        "source_ids": [
+          "wiki-2596399-1358521059"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2124cdadbb36",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x5ca616aaa0e1e5df6c38439f8bee4b96bacfe32f8f39cb2f1604c0196548662f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/2124cdadbb36430ccf129c556361d69e59c013e207cd42af052b236724b76eaa.bin",
+        "payload_sha256": "2124cdadbb36430ccf129c556361d69e59c013e207cd42af052b236724b76eaa",
+        "retrieved_at_utc": "2026-11-21T14:29:45.780420+00:00",
+        "support_quotes": [
+          "0x5ca616aaa0e1e5df6c38439f8bee4b96bacfe32f8f39cb2f1604c0196548662f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast cross-strait overview describes the PRC–ROC relationship across the Taiwan Strait, the 1949 split and the PRC’s continuing claim over Taiwan. This is historical geopolitical context, not a report that a qualifying offensive occurred in the forecast window. [wiki-2596399-1358521059]\n\nThe contract requires a military offensive intended to establish control over some ROC-administered territory by September 30, 2026 at 11:59 PM Eastern time. It explicitly includes inhabited islands under ROC administration but excludes uninhabited islands. Threats, military exercises or a disruption of shipping are not automatically equivalent to an offensive intended to establish territorial control. Official-confirmation and credible-reporting resolution clauses remain frozen. [wiki-2596399-1358521059]",
+    "limitations": [
+      "Historical geopolitical context rather than a complete contemporaneous military/news dossier.",
+      "Native settlement verified, not an independent exhaustive official proof of absence of a qualifying offensive."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xcba20965509d04b5f3ae2c51a221747317aff9387c197ca6d5919e85e5a20ee9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c65e781a49dd069ac2080050ab69dd8b6ce72b22b2f59caba7abbdd6e26906cb",
+    "criteria_sha256": "471418ee38e358c2fc6bde3269c377c488efdb9c6dee33d4a57e5f3e6989a630",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match. The target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with binary settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast candidate/party context and election mechanism support an unambiguous target. A separate inconsistent first-round-win/margin record was excluded rather than generalized into this workflow.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1364424662",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364424662&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6.bin",
+        "payload_sha256": "8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6",
+        "retrieved_at_utc": "2026-11-21T14:30:53.667148+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "| candidate5    = [[Renan Santos]]",
+          "| party5        = Mission Party (Brazil)",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1364424662,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364424662"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Renan Santos with Mission Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      },
+      {
+        "text": "The target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9865575610f0",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xcba20965509d04b5f3ae2c51a221747317aff9387c197ca6d5919e85e5a20ee9&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/9865575610f063d9de9f0a417bf28c2b1845f6b272509710a1f086f29395cc80.bin",
+        "payload_sha256": "9865575610f063d9de9f0a417bf28c2b1845f6b272509710a1f086f29395cc80",
+        "retrieved_at_utc": "2026-11-21T14:33:22.034497+00:00",
+        "support_quotes": [
+          "0xcba20965509d04b5f3ae2c51a221747317aff9387c197ca6d5919e85e5a20ee9",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Renan Santos with Mission Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome. [wiki-72657051-1364424662]\n\nThe target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged. [wiki-72657051-1364424662]",
+    "limitations": [
+      "Historical prospective candidate overview, not final ballot certification or a comprehensive polling/campaign dossier.",
+      "Native contract settlement verified, not an independent official candidate vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x05297f854d3b757d5e51a1a29c7f225a80b14b2a161d6b7f9a61677da7a80ced",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b93ebfb30e8334639950520022787457c4e58c7fba5ec06a9720002d903c5516",
+    "criteria_sha256": "4dec9855e9000d880e5d32b47857e40b8de8ee0acfee306c41fc35bfca1540f3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match. The target is overall presidential victory including a required second round, not first-round vote rank.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with binary settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast candidate/party context and election mechanism support an unambiguous target. A separate inconsistent first-round-win/margin record was excluded rather than generalized into this workflow.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1364424662",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364424662&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6.bin",
+        "payload_sha256": "8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6",
+        "retrieved_at_utc": "2026-11-21T14:30:53.667148+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "| candidate5    = [[Renan Santos]]",
+          "| party5        = Mission Party (Brazil)",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1364424662,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364424662"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Renan Santos with Mission Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      },
+      {
+        "text": "The target is overall presidential victory including a required second round, not first-round vote rank. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9b2b76187188",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x05297f854d3b757d5e51a1a29c7f225a80b14b2a161d6b7f9a61677da7a80ced&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/9b2b7618718841e64a9d07a3105fbbbc36ac94370ab47904d93b2d3078829c81.bin",
+        "payload_sha256": "9b2b7618718841e64a9d07a3105fbbbc36ac94370ab47904d93b2d3078829c81",
+        "retrieved_at_utc": "2026-11-21T14:33:28.411370+00:00",
+        "support_quotes": [
+          "0x05297f854d3b757d5e51a1a29c7f225a80b14b2a161d6b7f9a61677da7a80ced",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Renan Santos with Mission Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome. [wiki-72657051-1364424662]\n\nThe target is overall presidential victory including a required second round, not first-round vote rank. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged. [wiki-72657051-1364424662]",
+    "limitations": [
+      "Historical prospective candidate overview, not final ballot certification or a comprehensive polling/campaign dossier.",
+      "Native contract settlement verified, not an independent official candidate vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x3dbbbe0f8e69b1aee0092e1eca397b24c954c00ecc54995035a8683201ad26aa",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3e30d7647d4178ba9104cb4abec852c7237b10214a4978fefe6360fe22bad600",
+    "criteria_sha256": "471418ee38e358c2fc6bde3269c377c488efdb9c6dee33d4a57e5f3e6989a630",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match. The target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with binary settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast candidate/party context and election mechanism support an unambiguous target. A separate inconsistent first-round-win/margin record was excluded rather than generalized into this workflow.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1364424662",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364424662&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6.bin",
+        "payload_sha256": "8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6",
+        "retrieved_at_utc": "2026-11-21T14:30:53.667148+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "| candidate3    = [[Ronaldo Caiado]]",
+          "| party3        = Social Democratic Party (Brazil, 2011)",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1364424662,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364424662"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Ronaldo Caiado with Social Democratic Party (Brazil, 2011) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      },
+      {
+        "text": "The target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-abc3a353f3b0",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x3dbbbe0f8e69b1aee0092e1eca397b24c954c00ecc54995035a8683201ad26aa&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/abc3a353f3b082740da701ab62a6a5ee9f701fca7cde2fb1f1da9247cc852588.bin",
+        "payload_sha256": "abc3a353f3b082740da701ab62a6a5ee9f701fca7cde2fb1f1da9247cc852588",
+        "retrieved_at_utc": "2026-11-21T14:33:34.300658+00:00",
+        "support_quotes": [
+          "0x3dbbbe0f8e69b1aee0092e1eca397b24c954c00ecc54995035a8683201ad26aa",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Ronaldo Caiado with Social Democratic Party (Brazil, 2011) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome. [wiki-72657051-1364424662]\n\nThe target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged. [wiki-72657051-1364424662]",
+    "limitations": [
+      "Historical prospective candidate overview, not final ballot certification or a comprehensive polling/campaign dossier.",
+      "Native contract settlement verified, not an independent official candidate vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "96848518cb78ef2a288e0727369948cd92bd36df20930093778bce20e0fe26e2",
+    "criteria_sha256": "471418ee38e358c2fc6bde3269c377c488efdb9c6dee33d4a57e5f3e6989a630",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match. The target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with binary settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast candidate/party context and election mechanism support an unambiguous target. A separate inconsistent first-round-win/margin record was excluded rather than generalized into this workflow.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1364424662",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364424662&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6.bin",
+        "payload_sha256": "8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6",
+        "retrieved_at_utc": "2026-11-21T14:30:53.667148+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "| candidate4    = [[Romeu Zema]]",
+          "| party4        = New Party (Brazil)",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1364424662,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364424662"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Romeu Zema with New Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      },
+      {
+        "text": "The target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ff4249005239",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/ff4249005239dac05ee5e2a43c578fac739b6ea488286c040bae50a60c91b4aa.bin",
+        "payload_sha256": "ff4249005239dac05ee5e2a43c578fac739b6ea488286c040bae50a60c91b4aa",
+        "retrieved_at_utc": "2026-11-21T14:33:40.516280+00:00",
+        "support_quotes": [
+          "0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Romeu Zema with New Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome. [wiki-72657051-1364424662]\n\nThe target is exactly third place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged. [wiki-72657051-1364424662]",
+    "limitations": [
+      "Historical prospective candidate overview, not final ballot certification or a comprehensive polling/campaign dossier.",
+      "Native contract settlement verified, not an independent official candidate vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x83030b249525db4c0bcd83a915776442f4ea32d2fba10825fca4abeb51512d8f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d2760281eaaab7c3d6c09ef4758ef337f18846315866a55b1f43c80648624ca9",
+    "criteria_sha256": "fd1330c8354d0ad58156669056f8d9781e77901fd0da6f3f40954be7ea907212",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match. The target is exactly second place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with binary settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast candidate/party context and election mechanism support an unambiguous target. A separate inconsistent first-round-win/margin record was excluded rather than generalized into this workflow.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1364424662",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364424662&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6.bin",
+        "payload_sha256": "8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6",
+        "retrieved_at_utc": "2026-11-21T14:30:53.667148+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "| candidate5    = [[Renan Santos]]",
+          "| party5        = Mission Party (Brazil)",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1364424662,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364424662"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Renan Santos with Mission Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      },
+      {
+        "text": "The target is exactly second place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dedbfd1b5b98",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x83030b249525db4c0bcd83a915776442f4ea32d2fba10825fca4abeb51512d8f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/dedbfd1b5b98dd1de4e80d657631fdb67d6bfa78e506bb16a3c5e94321b778e4.bin",
+        "payload_sha256": "dedbfd1b5b98dd1de4e80d657631fdb67d6bfa78e506bb16a3c5e94321b778e4",
+        "retrieved_at_utc": "2026-11-21T14:33:46.588717+00:00",
+        "support_quotes": [
+          "0x83030b249525db4c0bcd83a915776442f4ea32d2fba10825fca4abeb51512d8f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Renan Santos with Mission Party (Brazil) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome. [wiki-72657051-1364424662]\n\nThe target is exactly second place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged. [wiki-72657051-1364424662]",
+    "limitations": [
+      "Historical prospective candidate overview, not final ballot certification or a comprehensive polling/campaign dossier.",
+      "Native contract settlement verified, not an independent official candidate vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xbca3d70ec52a5a441ccc365a3b1b48b9cd0f08dfff4bc5871e2cd92d0d92caa1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fa30598a48e7f2a7720cdcd0cb9eed1fed3faf9825bf55b51a44fd4f2afe66bc",
+    "criteria_sha256": "4dec9855e9000d880e5d32b47857e40b8de8ee0acfee306c41fc35bfca1540f3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match. The target is overall presidential victory including a required second round, not first-round vote rank.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with binary settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast candidate/party context and election mechanism support an unambiguous target. A separate inconsistent first-round-win/margin record was excluded rather than generalized into this workflow.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1364424662",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364424662&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6.bin",
+        "payload_sha256": "8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6",
+        "retrieved_at_utc": "2026-11-21T14:30:53.667148+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "| candidate3    = [[Ronaldo Caiado]]",
+          "| party3        = Social Democratic Party (Brazil, 2011)",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1364424662,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364424662"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Ronaldo Caiado with Social Democratic Party (Brazil, 2011) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      },
+      {
+        "text": "The target is overall presidential victory including a required second round, not first-round vote rank. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a3e6f21b128f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xbca3d70ec52a5a441ccc365a3b1b48b9cd0f08dfff4bc5871e2cd92d0d92caa1&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/a3e6f21b128f188b56d35b18bde9e08a752a197777578de20265aea93152c1ff.bin",
+        "payload_sha256": "a3e6f21b128f188b56d35b18bde9e08a752a197777578de20265aea93152c1ff",
+        "retrieved_at_utc": "2026-11-21T14:33:52.561189+00:00",
+        "support_quotes": [
+          "0xbca3d70ec52a5a441ccc365a3b1b48b9cd0f08dfff4bc5871e2cd92d0d92caa1",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Ronaldo Caiado with Social Democratic Party (Brazil, 2011) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome. [wiki-72657051-1364424662]\n\nThe target is overall presidential victory including a required second round, not first-round vote rank. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged. [wiki-72657051-1364424662]",
+    "limitations": [
+      "Historical prospective candidate overview, not final ballot certification or a comprehensive polling/campaign dossier.",
+      "Native contract settlement verified, not an independent official candidate vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7b2fbaa6995a068aae8fb08a44f406297f50ce738b34afb3d18fda96ae23643a",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b0280c8de92afe90f2cd981db9ba7a9f95db4d0336579d945c0dea9984691ca0",
+    "criteria_sha256": "fd1330c8354d0ad58156669056f8d9781e77901fd0da6f3f40954be7ea907212",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match. The target is exactly second place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved with binary settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast candidate/party context and election mechanism support an unambiguous target. A separate inconsistent first-round-win/margin record was excluded rather than generalized into this workflow.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1364424662",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364424662&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6.bin",
+        "payload_sha256": "8cd38b1ee63cedd5fd2723eb95285a1106854752487c264b71ee1ce6d56159f6",
+        "retrieved_at_utc": "2026-11-21T14:30:53.667148+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "| candidate6    = [[Augusto Cury]]",
+          "| party6        = Avante (political party)",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1364424662,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364424662"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Augusto Cury with Avante (political party) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      },
+      {
+        "text": "The target is exactly second place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1364424662"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6a9e5caeaf48",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7b2fbaa6995a068aae8fb08a44f406297f50ce738b34afb3d18fda96ae23643a&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/6a9e5caeaf48810b902d16d793edb0c9b257067a29a2772f46de94ec6c6baa2a.bin",
+        "payload_sha256": "6a9e5caeaf48810b902d16d793edb0c9b257067a29a2772f46de94ec6c6baa2a",
+        "retrieved_at_utc": "2026-11-21T14:33:58.688706+00:00",
+        "support_quotes": [
+          "0x7b2fbaa6995a068aae8fb08a44f406297f50ce738b34afb3d18fda96ae23643a",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes. It listed Augusto Cury with Avante (political party) in its prospective candidate overview. This was a historical campaign listing, not final TSE ballot certification or an election outcome. [wiki-72657051-1364424662]\n\nThe target is exactly second place in first-round valid votes. The frozen rule ranks by valid votes and breaks a tie alphabetically by last names. This is not an overall-election winner or a vote-share bracket. Candidate/party identification in a pre-election overview is not a win probability. No current polling, final registration status or later withdrawal is inferred from that listing. The supplied TSE ambiguity and June 2027 fallback provisions remain unchanged. [wiki-72657051-1364424662]",
+    "limitations": [
+      "Historical prospective candidate overview, not final ballot certification or a comprehensive polling/campaign dossier.",
+      "Native contract settlement verified, not an independent official candidate vote-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x6be3d6364e9a88a17f1fd993629de7a1a7f37ee23a9b15bf9af66834497bec0e",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "af403ab5393ee87a6819a47522b71ef9eed0f051da14c870825c2732d7aa1735",
+    "criteria_sha256": "61321d1f3a850cb3703689da44af3afc90f001a5d17d69740106338ec00ca0b6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-01T04:00:00Z",
+    "target_match_explanation": "The exact native condition, question and full frozen definition match the September 30 Eastern-time nuclear-test target, retaining yield, attribution and exclusion clauses.",
+    "outcome_explanation": "The exact native market is closed and UMA-resolved No, agreeing with the provider label. No label is inferred from the mere existence of stockpile-stewardship work.",
+    "background_sufficiency_explanation": "Pinned historical testing/treaty context establishes the baseline and distinct technical categories; full event criteria are preserved.",
+    "context_coverage_level": "historical_nuclear_testing_and_treaty_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-337775-1364746062",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364746062&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/77d6f5f6dce4479076420eae2477427b89cdbe911a502911e3f4b0cfda8847a1.bin",
+        "payload_sha256": "77d6f5f6dce4479076420eae2477427b89cdbe911a502911e3f4b0cfda8847a1",
+        "retrieved_at_utc": "2026-11-21T14:34:11.534080+00:00",
+        "support_quotes": [
+          "the United States until 1992",
+          "the treaty has not yet entered into force",
+          "==Alternatives to full-scale testing==",
+          "[[Computer simulation]] is used extensively",
+          "Subcritical experiment at the [[Nevada National Security Site]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Nuclear weapons testing",
+        "wiki_page_id": 337775,
+        "wiki_revision_id": 1364746062,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "337775",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364746062"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast testing overview records US underground nuclear testing through 1992 and describes the Comprehensive Nuclear-Test-Ban Treaty as not yet in force. It separately describes alternatives to full-scale testing, including computer simulation and subcritical experimentation. This is historical treaty/testing context, not evidence about an event after the August 2 forecast.",
+        "source_ids": [
+          "wiki-337775-1364746062"
+        ]
+      },
+      {
+        "text": "The frozen contract defines the qualifying event as an intentional non-combat US detonation producing a fission or fusion nuclear chain reaction, regardless of yield. It excludes accidents, dirty bombs and third-party actions, and permits credible attribution of an unclaimed US test. A missile launch, simulation, or an experiment’s name alone does not establish that definition. The exact wording is retained rather than replaced by a looser headline interpretation.",
+        "source_ids": [
+          "wiki-337775-1364746062"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d7c6dfb059d2",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x6be3d6364e9a88a17f1fd993629de7a1a7f37ee23a9b15bf9af66834497bec0e&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d7c6dfb059d20f19b0e71f3caca0cfd14be162fe86a1d3a7b220f39d46686259.bin",
+        "payload_sha256": "d7c6dfb059d20f19b0e71f3caca0cfd14be162fe86a1d3a7b220f39d46686259",
+        "retrieved_at_utc": "2026-11-21T14:34:10.822730+00:00",
+        "support_quotes": [
+          "0x6be3d6364e9a88a17f1fd993629de7a1a7f37ee23a9b15bf9af66834497bec0e",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast testing overview records US underground nuclear testing through 1992 and describes the Comprehensive Nuclear-Test-Ban Treaty as not yet in force. It separately describes alternatives to full-scale testing, including computer simulation and subcritical experimentation. This is historical treaty/testing context, not evidence about an event after the August 2 forecast. [wiki-337775-1364746062]\n\nThe frozen contract defines the qualifying event as an intentional non-combat US detonation producing a fission or fusion nuclear chain reaction, regardless of yield. It excludes accidents, dirty bombs and third-party actions, and permits credible attribution of an unclaimed US test. A missile launch, simulation, or an experiment’s name alone does not establish that definition. The exact wording is retained rather than replaced by a looser headline interpretation. [wiki-337775-1364746062]",
+    "limitations": [
+      "Historical policy/technical context, not a complete 2026 test-intelligence dossier.",
+      "Native settlement verified; no independent exhaustive monitoring audit or expanded interpretation of laboratory fusion experiments is claimed."
+    ]
+  },
+  {
+    "event_key": "manifold:SyhgEZC68s",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f29825191d4592a4f4127608fdf31f353c37700418f4799e506cfa765fa7ce0b",
+    "criteria_sha256": "703f91f78c96747df61745ae60cdec506a4bfa75b4f9a6c5b6f1b9397f51b211",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native Manifold ID, question and full frozen rules match Democrats winning the 2026 Texas Senate seat, rather than winning a party primary or a different Texas Senate term.",
+    "outcome_explanation": "The exact binary native market explicitly resolved YES after forecast, agreeing with the provider label. The label is not inferred from incumbent party or prior election results.",
+    "background_sufficiency_explanation": "A dated pinned roster supplies minimal seat/incumbent/party/term context while explicitly limiting what it establishes about the listed primary contenders.",
+    "context_coverage_level": "minimal_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ae51feb1343d",
+        "source_url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/a9ee69e4d2e6a59547e019c78290d3ec07d9ddac/legislators-current.yaml",
+        "payload_file": "work/simple_forecasting/verification_sources/ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e.bin",
+        "payload_sha256": "ae51feb1343ddbdde2626c6711484ffee65eb61801818eae3fe4a2588eb1a66e",
+        "retrieved_at_utc": "2026-11-20T05:51:08.785071+00:00",
+        "support_quotes": [
+          "official_full: John Cornyn",
+          "start: '2021-01-03'\n    end: '2027-01-03'",
+          "state: TX"
+        ],
+        "availability_kind": "pinned_git_snapshot",
+        "repository": "unitedstates/congress-legislators",
+        "commit_sha": "a9ee69e4d2e6a59547e019c78290d3ec07d9ddac",
+        "commit_metadata_file": "work/simple_forecasting/verification_sources/253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b.bin",
+        "commit_metadata_sha256": "253fd6fbada1df42bf16f06ecd95ea47e48758226a3f789d0aafd74fd563a64b"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The congressional roster publicly committed on April 22, 2026 lists John Cornyn as a Republican US senator for Texas, with the recorded term running from 2021-01-03 to 2027-01-03. This identifies the prior officeholder/party for the seat contested in 2026; the roster does not certify a primary nomination or the general-election winner.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      },
+      {
+        "text": "The frozen question asks whether Democrats win the Texas Senate election in 2026. Its creator description names primary contenders, but the dated congressional roster does not independently verify their current candidacies, nominations or polling. Prior Republican incumbency is historical context, not a win probability; the general-election party outcome remains the target.",
+        "source_ids": [
+          "fetched-ae51feb1343d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2fa96bbd349d",
+        "source_url": "https://api.manifold.markets/v0/market/SyhgEZC68s",
+        "payload_file": "work/simple_forecasting/verification_sources/2fa96bbd349d3d3310959ab48d8256a3ef948b6c0b91be98f7963c7645989130.bin",
+        "payload_sha256": "2fa96bbd349d3d3310959ab48d8256a3ef948b6c0b91be98f7963c7645989130",
+        "retrieved_at_utc": "2026-11-21T14:35:35.537398+00:00",
+        "support_quotes": [
+          "SyhgEZC68s",
+          "\"isResolved\":true",
+          "\"resolution\":\"YES\"",
+          "1793764924706"
+        ]
+      }
+    ],
+    "verified_background": "The congressional roster publicly committed on April 22, 2026 lists John Cornyn as a Republican US senator for Texas, with the recorded term running from 2021-01-03 to 2027-01-03. This identifies the prior officeholder/party for the seat contested in 2026; the roster does not certify a primary nomination or the general-election winner. [fetched-ae51feb1343d]\n\nThe frozen question asks whether Democrats win the Texas Senate election in 2026. Its creator description names primary contenders, but the dated congressional roster does not independently verify their current candidacies, nominations or polling. Prior Republican incumbency is historical context, not a win probability; the general-election party outcome remains the target. [fetched-ae51feb1343d]",
+    "limitations": [
+      "Minimal historical incumbent context, not a full candidate/polling dossier.",
+      "Native creator settlement verified, not an independent official state certification audit."
+    ]
   }
 ]

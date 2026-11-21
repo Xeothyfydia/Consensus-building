@@ -110,12 +110,37 @@ class IndividualEventVerificationTests(unittest.TestCase):
    with self.assertRaisesRegex(ValueError,'Question mismatch'):exact_native(bad)
    bad=copy.deepcopy(original);bad['resolution_criteria']+=' An unrelated agreement also counts.'
    with self.assertRaisesRegex(ValueError,'criteria differ'):exact_native(bad)
+ def test_manifold_requires_explicit_resolution_identity_and_later_timestamp(self):
+  from verify_simple_forecasting_events import digest
+  review=next(r for r in self.reviews if r['event_key']=='manifold:UynZghygcA')
+  self.assertEqual(native_outcome(review,self.inputs[review['event_key']]['forecast_as_of_utc']),0)
+  source=review['outcome_sources'][0];original=json.loads((ROOT/source['payload_file']).read_bytes())
+  for patch in [dict(isResolved=False),dict(resolution='MKT'),dict(outcomeType='MULTIPLE_CHOICE'),dict(id='different-market'),dict(resolutionTime=1)]:
+   bad=copy.deepcopy(review);changed=dict(original,**patch)
+   with tempfile.TemporaryDirectory(dir=ROOT/'work') as d:
+    path=Path(d)/'market.json';path.write_text(json.dumps(changed))
+    bad['outcome_sources'][0]['payload_file']=str(path.relative_to(ROOT));bad['outcome_sources'][0]['payload_sha256']=digest(path.read_bytes())
+    with self.assertRaises(ValueError):native_outcome(bad,self.inputs[review['event_key']]['forecast_as_of_utc'])
+ def test_temporal_exclusions_cannot_enter_training_or_be_backdated(self):
+  from verify_simple_forecasting_events import validate_exclusion
+  exclusions=json.loads((OUT/'excluded_events_DO_NOT_PROMPT.json').read_text())
+  self.assertTrue(exclusions)
+  approved={r['event_key'] for r in rows(OUT/'event_inputs.jsonl')}
+  pending={r['event_key'] for r in rows(OUT/'pending_events_REVIEW_ONLY.jsonl')}
+  for record in exclusions:
+   key=record['event_key'];self.assertNotIn(key,approved);self.assertNotIn(key,pending)
+   self.assertTrue(validate_exclusion(record,self.inputs[key]))
+   if record['status']!='excluded_temporal_leakage':continue
+   bad=copy.deepcopy(record);bad['outcome_publicly_known_by_utc']=self.inputs[key]['forecast_as_of_utc']
+   with self.assertRaisesRegex(ValueError,'not known before forecast'):validate_exclusion(bad,self.inputs[key])
+   bad=copy.deepcopy(record);bad['outcome_publicly_known_by_utc']='2020-01-01T00:00:00Z'
+   with self.assertRaisesRegex(ValueError,'postdates claimed'):validate_exclusion(bad,self.inputs[key])
  def test_candidate_exports_are_not_active_training(self):
   registry=json.loads((ROOT/'training_data/ACTIVE_CORPUS.json').read_text())
   self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1/verification')
   self.assertIn('/verification/',registry['active_dataset']['approved_export'])
   status=json.loads((OUT/'STATUS.json').read_text())
-  self.assertEqual(status['verified_ready_questions']+status['pending_questions'],373)
+  self.assertEqual(status['verified_ready_questions']+status['excluded_questions']+status['pending_questions'],373)
   self.assertTrue(status['training_paused']);self.assertFalse(status['training_started']);self.assertEqual(status['failed_reviews'],0)
   base=json.loads((BASE/'STATUS.json').read_text());self.assertFalse(base['training_data_ready'])
 

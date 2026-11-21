@@ -1,0 +1,67 @@
+[
+  {
+    "event_key": "manifold:nPUoIYsNtZKsF3qIzDlk",
+    "status": "excluded_temporal_leakage",
+    "reviewed_at": "2026-11-21",
+    "input_sha256": "7769a5f6164809d09e995eba00c4feca56e9b174ab01bf0fcb36b01cd58e3341",
+    "criteria_sha256": "be21d67f16ace68c9376839b65ddca7a434bd5274977ff5dad2f78f2333e8e7e",
+    "outcome_publicly_known_by_utc": "2026-05-10T00:02:47Z",
+    "evidence_sources": [
+      {
+        "source_id": "wiki-65934215-1353385825",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353385825&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/67369ad724ed2e8513e750f994bd0926ed78215ff427d946d22a6fae7189ca33.bin",
+        "payload_sha256": "67369ad724ed2e8513e750f994bd0926ed78215ff427d946d22a6fae7189ca33",
+        "retrieved_at_utc": "2026-11-21T14:22:51.017641+00:00",
+        "support_quotes": [
+          "| election_date = 7 May 2026",
+          "| majority_seats = 65",
+          "| ongoing = no",
+          "| party1 = Scottish National Party",
+          "| seats1 = '''58'''",
+          "| party4 = Scottish Greens",
+          "| seats4 = 15",
+          "An election for the [[Scottish Parliament]] was held on 7 May 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Scottish Parliament election",
+        "wiki_page_id": 65934215,
+        "wiki_revision_id": 1353385825,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65934215",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353385825"
+      }
+    ],
+    "explanation": "The frozen forecast is May 10, after the May 7 election. A pinned revision publicly available before that forecast already records SNP 58 and Greens 15 seats, exceeding the 65-seat majority threshold. The target outcome was already ascertainable; a later Manifold settlement date does not make this a valid retrospective forecast. Preserve the original inventory and label, exclude from model inputs and all training/evaluation exports rather than silently moving the forecast date."
+  },
+  {
+    "event_key": "polymarket:0x819cc40b88572690508717385d9397af991f8bc929f764fa73c99e5e10c1e55b",
+    "status": "excluded_inconsistent_question_and_rules",
+    "reviewed_at": "2026-11-21",
+    "input_sha256": "2b2e2f468d25c31d35fc5470977ce96d6aa3a852cf254b40bbc7d50a5768225f",
+    "criteria_sha256": "283b82bb4b3d2de26ed52a8df9602b5ad9fd0449adbb2d942469e57f28da574f",
+    "evidence_sources": [
+      {
+        "source_id": "fetched-1da9952db77c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x819cc40b88572690508717385d9397af991f8bc929f764fa73c99e5e10c1e55b&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/1da9952db77c540290244d0e358baada068ead378242a9a752832920cdfa20b0.bin",
+        "payload_sha256": "1da9952db77c540290244d0e358baada068ead378242a9a752832920cdfa20b0",
+        "retrieved_at_utc": "2026-11-21T14:31:57.854424+00:00",
+        "support_quotes": [
+          "0x819cc40b88572690508717385d9397af991f8bc929f764fa73c99e5e10c1e55b",
+          "margin of victory",
+          "higher range bracket"
+        ]
+      }
+    ],
+    "explanation": "The headline asks whether Renan Santos wins the first round, but the full frozen description defines a top-two margin-of-victory bracket, rounding to a higher bracket, with no unambiguous mapping to the candidate-win binary question. The exact native condition repeats the mismatch. A final No settlement does not repair an ambiguous training target. Preserve the original record and exclude it; do not silently rewrite the criteria."
+  }
+]

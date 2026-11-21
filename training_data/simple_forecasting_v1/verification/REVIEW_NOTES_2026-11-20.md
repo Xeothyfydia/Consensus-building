@@ -71,3 +71,23 @@ Alberta’s Question 10 concerns beginning a legal process toward a later bindin
 Metaculus’s public API returned 403. No access bypass or new credential was used; its question was verified against the official referendum result and frozen criteria, without claiming a native Metaculus history/settlement check. The same primary result upgrades the already-reviewed Kalshi referendum evidence to primary-document-plus-native-settlement. Original numerical crowd observations and timestamps remain unchanged.
 
 The release is still a mixture of richer campaign/issue context and limited historical institutional context. Native settlements are explicitly labelled and are not described as independent official recounts. Remaining candidates are pending, not automatically accepted or declared impossible.
+
+
+## Native Manifold checks and unsuitable-record dispositions — November 21
+
+This continuation adds **16 verified questions**, taking the active subset from 160 to **176 verified across 25 families**. **Two questions are excluded after source-supported review and 195 remain pending**, including the blocked Sullivan review. The 373-record frozen candidate inventory is preserved. These counts are separate: an excluded record is not a training-ready example and is not silently moved to a different forecast date. Training remains paused; no model calls or inference spending occurred.
+
+New admissions cover Switzerland’s population referendum, Makerfield’s Restore Britain vote-share threshold, two US–Iran permanent-peace deadlines, a full-year Fed-hike target, two Taiwan invasion definitions, seven clearly specified Brazilian candidate rank/overall-winner targets, the US nuclear-test contract, and the Texas Democratic Senate outcome. Manifold requires the exact ID and API URL, BINARY outcome type, explicit resolved status, YES/NO (not fractional MKT/N/A), and a valid resolution timestamp after the forecast. Curation additionally matches the frozen question and full text description. Existing provider crowd probabilities are retained.
+
+Makerfield is corroborated against Parliament’s published Restore Britain result (3,111 votes, voteShare about 6.84%, above 4%). The Fed target is corroborated against the September 16 FOMC statement. Other admissions clearly distinguish native market settlement from independent official adjudication. Historical geopolitical/party/incumbency context is labelled as such; it is not called a complete contemporary news or polling dossier.
+
+Exclusions:
+
+- Scottish independence-supporting seat majority: the frozen May 10 forecast follows the May 7 election, and a pinned pre-forecast revision already publishes SNP 58 and Greens 15 seats against a 65-seat majority threshold. A later Manifold settlement is insufficient to establish a valid forecasting window. None of that known-result evidence enters model inputs.
+- Renan Santos first-round-win question: both frozen and exact native descriptions instead define a margin-of-victory bracket with no unambiguous mapping to the binary candidate-win headline. The original is preserved, excluded and not repaired by an invented interpretation.
+
+Exclusion decisions are input/criteria-hash-bound and evidence-checked before the exporter accepts the disposition. Approved/excluded overlap is forbidden. Excluded records stay outside every train/validation/test export and outside the pending queue, with a separate audit file.
+
+The Sullivan record remains pending. Its native description added a three-media-call rule and a November 12 early-resolution note after the frozen official-results criterion. The live official Alaska result endpoint returned 403. The latest archive capture recovered for the result page was November 1, before voting, and contained only a JavaScript results shell; the linked script archive query returned no capture. The changed creator settlement alone is not approved as satisfying the original official-result rule. Details and source hashes are retained in blocked_events_DO_NOT_PROMPT.json. No access-control bypass or invented certification was used.
+
+Validation: 211 tests ran successfully, with one skip. Added tests exercise explicit Manifold settlement type/identity/timing and protection of temporal exclusions. Source and export checks report zero failed admitted reviews.
