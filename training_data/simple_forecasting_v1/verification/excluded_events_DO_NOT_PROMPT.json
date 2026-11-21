@@ -63,5 +63,28 @@
       }
     ],
     "explanation": "The headline asks whether Renan Santos wins the first round, but the full frozen description defines a top-two margin-of-victory bracket, rounding to a higher bracket, with no unambiguous mapping to the candidate-win binary question. The exact native condition repeats the mismatch. A final No settlement does not repair an ambiguous training target. Preserve the original record and exclude it; do not silently rewrite the criteria."
+  },
+  {
+    "event_key": "manifold:dUzApqSQdN",
+    "status": "excluded_undefined_resolution_horizon",
+    "reviewed_at": "2026-11-21",
+    "input_sha256": "07becd341cc6155636b5d90221f137168948ef912a998594b2c99e4187ec60df",
+    "criteria_sha256": "945bdb3fc1c28dc11d45f3e52e3086bc7b284f1c4ccb07e2bf071caf02638046",
+    "evidence_sources": [
+      {
+        "source_id": "fetched-df2fb95bd72b",
+        "source_url": "https://api.manifold.markets/v0/market/dUzApqSQdN",
+        "payload_file": "work/simple_forecasting/verification_sources/df2fb95bd72b902b1f77a8a12b870a1dca916d85f96d1eb848db44100e270d3f.bin",
+        "payload_sha256": "df2fb95bd72b902b1f77a8a12b870a1dca916d85f96d1eb848db44100e270d3f",
+        "retrieved_at_utc": "2026-11-21T15:01:17.197990+00:00",
+        "support_quotes": [
+          "dUzApqSQdN",
+          "\"isResolved\":true",
+          "\"resolution\":\"NO\"",
+          "1785501158067"
+        ]
+      }
+    ],
+    "explanation": "The frozen and native descriptions require substantive Hamas disarmament and voluntary relinquishment of control, including succession exceptions, but give no definite event deadline. Waiting 1–2 weeks after an announcement is an assessment lag, not an end horizon. The creator resolved No in July 2026, but a trading close or creator resolution timestamp is not substituted for an explicit event deadline. Exclude this ambiguous finite-time negative target; preserve its original label and wording, and do not invent a 2026 cutoff."
   }
 ]

@@ -1,6 +1,6 @@
 # Individually verified event subset
 
-188 questions verified; 2 excluded after review; 183 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
+197 questions verified; 3 excluded after review; 173 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
 
 Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.
 
@@ -8,7 +8,7 @@ Historical governor context uses a raw Wikipedia revision published April 10, 20
 
 Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.
 
-Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 70, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 14, 'historical_election_and_government_context': 24, 'primary_historical_turnout_context': 1, 'archived_campaign_and_poll_context': 7, 'archived_public_health_counter_and_primary_context': 1, 'historical_campaign_and_incumbency_context': 9, 'primary_prior_election_and_incumbency_context': 1, 'historical_referendum_criteria_and_legal_context': 2, 'historical_referendum_and_poll_context': 1, 'archived_election_and_party_context': 1, 'historical_conflict_and_ceasefire_context': 2, 'historical_cross_strait_and_conditional_context': 1, 'historical_cross_strait_context': 1, 'historical_candidate_and_election_context': 7, 'historical_nuclear_testing_and_treaty_context': 1, 'historical_duma_system_and_seat_context': 10, 'historical_bilateral_diplomatic_context': 1, 'historical_peace_negotiation_context': 1}. Resolution evidence: {'primary_document': 10, 'native_platform_settlement': 162, 'primary_document_and_native_settlement': 16}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
+Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 70, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 14, 'historical_election_and_government_context': 24, 'primary_historical_turnout_context': 1, 'archived_campaign_and_poll_context': 7, 'archived_public_health_counter_and_primary_context': 1, 'historical_campaign_and_incumbency_context': 9, 'primary_prior_election_and_incumbency_context': 1, 'historical_referendum_criteria_and_legal_context': 2, 'historical_referendum_and_poll_context': 1, 'archived_election_and_party_context': 1, 'historical_conflict_and_ceasefire_context': 2, 'historical_cross_strait_and_conditional_context': 1, 'historical_cross_strait_context': 1, 'historical_candidate_and_election_context': 7, 'historical_nuclear_testing_and_treaty_context': 2, 'historical_duma_system_and_seat_context': 10, 'historical_bilateral_diplomatic_context': 1, 'historical_peace_negotiation_context': 1, 'historical_regional_parliament_context': 2, 'historical_federal_party_list_context': 1, 'historical_organization_and_disarmament_context': 1, 'historical_multinational_mission_context': 1, 'historical_official_capacity_context': 1, 'historical_nuclear_diplomacy_context': 1, 'historical_named_leadership_context': 1}. Resolution evidence: {'primary_document': 10, 'native_platform_settlement': 171, 'primary_document_and_native_settlement': 16}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
 
 For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.
 
@@ -206,5 +206,15 @@ Training is paused. Any later training should use only this folder’s `train.js
 | polymarket:0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842 | verified_training_ready |
 | polymarket:0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6 | verified_training_ready |
 | manifold:ZQvUHx5d2tphDz1tJSMM | verified_training_ready |
+| polymarket:0x1ad95f1438bee633474739d466621d9c57dccb6ae971a39fa6d38313c915769b | verified_training_ready |
+| polymarket:0xc2b70578ae7eb69410a2308fe40baa136b070f23ea5bbdcdf68ecf163f543706 | verified_training_ready |
+| polymarket:0x2f112a1cd954debe3438caac411ca4395cc53be0e1580a5802ab42618b94aff7 | verified_training_ready |
+| polymarket:0x24bdb58c26296a162238610b89251b649b8590b7e0ea1fd1d27d652ebb41cded | verified_training_ready |
+| polymarket:0x2cd4df599867b14e835436e67e524cd04bbd67eaa6454c07b294d9dd0470e6b7 | verified_training_ready |
+| polymarket:0x0fe474e15375c731a7daa6647f456a387bfd65bf8284cd29aaddfb5372557585 | verified_training_ready |
+| polymarket:0x654ecf1f582c46cd3d1df3bf0e62b20cfe958244bdbc8446c46683f07df6040a | verified_training_ready |
+| polymarket:0xc11f41372087c4d934ae7adb869ff08272b2bcb3e242d4e628330353c130e480 | verified_training_ready |
+| polymarket:0x0d3ad3afe0e01075d00e6869a09f1982742fba950b4cae8fff452b282b5a80fc | verified_training_ready |
 | manifold:nPUoIYsNtZKsF3qIzDlk | excluded_temporal_leakage |
 | polymarket:0x819cc40b88572690508717385d9397af991f8bc929f764fa73c99e5e10c1e55b | excluded_inconsistent_question_and_rules |
+| manifold:dUzApqSQdN | excluded_undefined_resolution_horizon |

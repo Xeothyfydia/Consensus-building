@@ -1,0 +1,14 @@
+"""A specified official's signature differs from a generic bilateral agreement."""
+from verify_diverse_elections import historical,exact_native
+from verify_simple_forecasting_events import BASE,rows
+from curate_simple_event_verification import admit
+
+def verify():
+ original=next(r for r in rows(BASE/'event_inputs.jsonl') if 'Will Marco Rubio sign' in r['question'])
+ a,text=historical('Marco Rubio',original['forecast_as_of_utc'])
+ a['support_quotes']=['| name = Marco Rubio','| office = United States Secretary of State','| term_start = January 21, 2025','| office1 = Acting [[National Security Advisor (United States)|United States National Security Advisor]]','| term_start1 = May 1, 2025','| term_end4 = January 20, 2025']
+ claims=[dict(text='The pinned pre-forecast biography identifies Marco Rubio as US Secretary of State beginning January 21, 2025 and acting National Security Advisor beginning May 1, 2025. It records his Senate service ending January 20, 2025. These office-history facts identify the named official; they do not show that he signed a later agreement.',source_ids=[a['source_id']]),dict(text='The frozen target requires Rubio, acting in an official capacity, to sign a written agreement to which both the United States and Iran are parties by July 31, 2026 at 11:59 PM Eastern time. The agreement need not be a permanent peace or nuclear treaty. Official electronic signatures count, and Rubio may sign for a party other than the US or Iran. Representatives of both countries need not personally co-sign, but both countries must be parties to the agreement.',source_ids=[a['source_id']]),dict(text='An agreement announcement, Rubio’s participation in talks, another official’s signature, or his holding a relevant office does not by itself establish this named-signatory condition. Conversely, the criteria must not be tightened to require a physical joint signing ceremony by the two states.',source_ids=[a['source_id']])]
+ outcome,m=exact_native(original)
+ return admit(original['event_key'],[a],claims,[outcome],'2026-08-01T04:00:00Z','The exact native condition, named-signatory title and full frozen written-agreement criteria match Rubio, official capacity, US/Iran party status and eligible signature forms.','The exact native market is closed and UMA-resolved No, agreeing with the provider label. Officeholding or a generic deal announcement is not used as signature proof.','Pinned pre-forecast office history establishes identity/capacity context; the exact role/signature/party requirements are preserved.',limits=['Historical officeholder context rather than a full pre-deadline negotiation or signing diary.','Native settlement verified, not independent inspection of all possible agreement instruments.'],context_level='historical_official_capacity_context',label_evidence_kind='native_platform_settlement')
+
+if __name__=='__main__':verify()

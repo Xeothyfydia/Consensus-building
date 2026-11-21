@@ -146,6 +146,10 @@ def native_outcome(review,forecast_cutoff=None):
  return values[0]
 
 def validate_review(review,original,audit):
+ blocked_path=OUT/'blocked_events_DO_NOT_PROMPT.json'
+ if blocked_path.exists():
+  blocked=json.loads(blocked_path.read_text())
+  if any(r['event_key']==review['event_key'] and r.get('status','').startswith('blocked_') for r in blocked):raise ValueError('Unresolved blocked review; reconcile recorded evidence before admission')
  if review['input_sha256']!=fingerprint(original):raise ValueError('Review bound to a different input')
  if review['criteria_sha256']!=digest(original['resolution_criteria'].encode()):raise ValueError('Question criteria changed')
  if review['label']!=audit['label']:raise ValueError('Dataset label disagreement requires separate quarantine')
@@ -194,6 +198,14 @@ def validate_exclusion(record,original):
    doc=json.loads(decode_payload((ROOT/source['payload_file']).read_bytes()))
    matches=[m for m in doc if m.get('conditionId')==original['event_key'].split(':',1)[1]]
    if len(matches)!=1 or normalize(matches[0]['question'])!=normalize(original['question']) or normalize(matches[0]['description'])!=normalize(original['resolution_criteria']):raise ValueError('Native evidence does not confirm frozen target inconsistency')
+  return True
+ if record.get('status')=='excluded_undefined_resolution_horizon':
+  if original['event_key']!='manifold:dUzApqSQdN' or 'Resolution requires a meaningful act of disarmament from Hamas as an organization' not in original['resolution_criteria']:raise ValueError('Undefined-horizon exclusion not reviewed for this question')
+  for source in record['evidence_sources']:
+   check_source(source)
+   if source['source_url']!='https://api.manifold.markets/v0/market/dUzApqSQdN':raise ValueError('Exclusion native identity mismatch')
+   doc=json.loads(decode_payload((ROOT/source['payload_file']).read_bytes()))
+   if doc.get('id')!='dUzApqSQdN' or doc.get('isResolved') is not True or doc.get('resolution')!='NO' or normalize(doc.get('question',''))!=normalize(original['question']) or normalize(doc.get('textDescription',''))!=normalize(original['resolution_criteria']):raise ValueError('Native evidence does not confirm undefined-horizon record')
   return True
  if record.get('status')!='excluded_temporal_leakage':raise ValueError('Unreviewed exclusion reason')
  for source in record['evidence_sources']:

@@ -135,6 +135,19 @@ class IndividualEventVerificationTests(unittest.TestCase):
    with self.assertRaisesRegex(ValueError,'not known before forecast'):validate_exclusion(bad,self.inputs[key])
    bad=copy.deepcopy(record);bad['outcome_publicly_known_by_utc']='2020-01-01T00:00:00Z'
    with self.assertRaisesRegex(ValueError,'postdates claimed'):validate_exclusion(bad,self.inputs[key])
+ def test_known_temporal_conflict_cannot_be_readmitted_from_old_review(self):
+  blocked=json.loads((OUT/'blocked_events_DO_NOT_PROMPT.json').read_text())
+  record=next(r for r in blocked if r.get('withdrawn_review'))
+  key=record['event_key'];self.assertNotIn(key,{r['event_key'] for r in rows(OUT/'event_inputs.jsonl')})
+  with self.assertRaisesRegex(ValueError,'Unresolved blocked review'):validate_review(record['withdrawn_review'],self.inputs[key],self.audits[key])
+ def test_undefined_horizon_exclusion_cannot_apply_to_an_unreviewed_question(self):
+  from verify_simple_forecasting_events import validate_exclusion,fingerprint,digest
+  exclusions=json.loads((OUT/'excluded_events_DO_NOT_PROMPT.json').read_text())
+  record=next(r for r in exclusions if r['status']=='excluded_undefined_resolution_horizon')
+  self.assertTrue(validate_exclusion(record,self.inputs[record['event_key']]))
+  other=self.inputs['manifold:UynZghygcA'];bad=copy.deepcopy(record)
+  bad.update(event_key=other['event_key'],input_sha256=fingerprint(other),criteria_sha256=digest(other['resolution_criteria'].encode()))
+  with self.assertRaisesRegex(ValueError,'not reviewed for this question'):validate_exclusion(bad,other)
  def test_candidate_exports_are_not_active_training(self):
   registry=json.loads((ROOT/'training_data/ACTIVE_CORPUS.json').read_text())
   self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1/verification')

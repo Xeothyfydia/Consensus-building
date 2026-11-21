@@ -70,5 +70,150 @@
         ]
       }
     ]
+  },
+  {
+    "event_key": "manifold:uISNlAqC2E",
+    "status": "blocked_requires_original_rule_outcome_verification",
+    "reviewed_at": "2026-11-21",
+    "input_sha256": "d26fc1e0803f4db86bf21f98ef9c6d9cffb27375c21d89cff74e61221c9aa6a8",
+    "criteria_sha256": "698297a65353ef639b3c774ed6ebd2c0e7d0bab6afa58cdceee787992cf50f2c",
+    "native_evidence": {
+      "source_url": "https://api.manifold.markets/v0/market/uISNlAqC2E",
+      "final_url": "https://api.manifold.markets/v0/market/uISNlAqC2E",
+      "purpose": "outcome",
+      "payload_file": "work/simple_forecasting/verification_sources/a537f51c532ca723f43e5950b22426e3a3708943686f619310749f9996281fcd.bin",
+      "payload_sha256": "a537f51c532ca723f43e5950b22426e3a3708943686f619310749f9996281fcd",
+      "retrieved_at_utc": "2026-11-21T14:58:02.239058+00:00",
+      "content_type": "application/json; charset=utf-8",
+      "last_modified_claim": null,
+      "status": "retrieved_pending_body_review"
+    },
+    "reason": "The native description adds a July 12 update after the May 10 forecast, considering three different settlement timings (decision desks, swearing-in, certification) and saying no final decision is made in that update. The frozen description uses a fixed 218-seat condition, the Clerk as primary source and an assumption of prompt seating. The early native No alone is not approved under the original rule without further outcome/timing review.",
+    "required_next_evidence": "Establish how the original 218-seat condition was met or failed using sufficiently definitive result evidence, and document which settlement rule actually governed. Do not inject post-forecast creator updates into model inputs."
+  },
+  {
+    "event_key": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+    "status": "blocked_temporal_contract_window_conflict",
+    "reviewed_at": "2026-11-21",
+    "input_sha256": "3a2eb21fb0509cc42071797ed006143ac8f75eed38681a08942448912c756326",
+    "criteria_sha256": "91b9a0daae5d6de18d9feb7d793526c9dfc7cb1bc5db3074174e67ee0d7dc3d7",
+    "withdrawn_review": {
+      "event_key": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+      "status": "verified_training_ready",
+      "reviewed_at": "2026-11-21",
+      "reviewer": "AI-curator source/criteria review; not independent human certification",
+      "input_sha256": "3a2eb21fb0509cc42071797ed006143ac8f75eed38681a08942448912c756326",
+      "criteria_sha256": "91b9a0daae5d6de18d9feb7d793526c9dfc7cb1bc5db3074174e67ee0d7dc3d7",
+      "label": 0,
+      "forecast_stop_exclusive_utc": "2026-11-06T00:00:00Z",
+      "target_match_explanation": "The exact native condition, no-one-leaves question and full frozen parent rules match the None-before-2027 outcome. Market metadata records creation May 22; earlier administration departures are not substituted for its next-departure event.",
+      "outcome_explanation": "The exact native market is closed and UMA-resolved No on November 6, agreeing with the provider label. A qualifying departure can falsify None before year-end, so the future end date alone does not make this resolution premature.",
+      "background_sufficiency_explanation": "Pinned pre-forecast Cabinet structure and nomination/confirmation distinctions support interpreting the exact membership, announcement and outcome-polarity clauses.",
+      "context_coverage_level": "historical_cabinet_membership_context",
+      "label_evidence_kind": "native_platform_settlement",
+      "background_sources": [
+        {
+          "source_id": "wiki-78310531-1379467985",
+          "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379467985&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+          "payload_file": "work/simple_forecasting/verification_sources/a902f12af3f90296db86deda3077efc7039d47b117575c8b261fbe152a62d591.bin",
+          "payload_sha256": "a902f12af3f90296db86deda3077efc7039d47b117575c8b261fbe152a62d591",
+          "retrieved_at_utc": "2026-11-21T14:57:03.563501+00:00",
+          "support_quotes": [
+            "| date_formed                = {{Start date|2025|01|20}}",
+            "| deputy_government_head     = [[JD Vance]]",
+            "heads of executive departments require the [[advice and consent]] of the [[United States Senate]]",
+            "The president may also designate heads of other agencies and non-Senate-confirmed members"
+          ],
+          "availability_kind": "pinned_wiki_revision",
+          "wiki_title": "Second cabinet of Donald Trump",
+          "wiki_page_id": 78310531,
+          "wiki_revision_id": 1379467985,
+          "json_content_pointer": [
+            "query",
+            "pages",
+            "78310531",
+            "revisions",
+            0,
+            "slots",
+            "main",
+            "*"
+          ],
+          "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379467985"
+        }
+      ],
+      "background_claims": [
+        {
+          "text": "The pinned pre-forecast overview dates the second Trump Cabinet to January 20, 2025 and identifies JD Vance as vice president. It distinguishes executive-department heads subject to Senate advice and consent from other officials designated Cabinet-level by the president. Literal historical text is used; the live transcluded cabinet roster is not rendered to introduce later personnel changes.",
+          "source_ids": [
+            "wiki-78310531-1379467985"
+          ]
+        },
+        {
+          "text": "This contract defines its own eligible Cabinet roles, excludes acting officials and OSTP, and counts a qualifying resignation/removal announcement even if the effective departure is later. A person moving from one Cabinet-level job to another can still count as leaving the first role. A failed or withdrawn nomination alone does not count. The bespoke role list controls rather than a general media use of “Cabinet”.",
+          "source_ids": [
+            "wiki-78310531-1379467985"
+          ]
+        },
+        {
+          "text": "The named outcome is “None before 2027”: any qualifying next departure in the contract window makes that outcome false before year-end. A parent rule describing Yes for an individual departure must not be confused with Yes for this no-departure outcome. Merely holding a Cabinet job in the pre-forecast overview does not imply remaining through December.",
+          "source_ids": [
+            "wiki-78310531-1379467985"
+          ]
+        }
+      ],
+      "outcome_sources": [
+        {
+          "source_id": "fetched-86879d89c7a7",
+          "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168&closed=true",
+          "payload_file": "work/simple_forecasting/verification_sources/86879d89c7a736fcf27d863c0cdae8e476d01e23d89a0b3c2c8c94ec742a9962.bin",
+          "payload_sha256": "86879d89c7a736fcf27d863c0cdae8e476d01e23d89a0b3c2c8c94ec742a9962",
+          "retrieved_at_utc": "2026-11-21T14:56:11.201003+00:00",
+          "support_quotes": [
+            "0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+            "\"closed\":true",
+            "\"umaResolutionStatus\":\"resolved\"",
+            "\"[\\\"0\\\", \\\"1\\\"]\""
+          ]
+        }
+      ],
+      "verified_background": "The pinned pre-forecast overview dates the second Trump Cabinet to January 20, 2025 and identifies JD Vance as vice president. It distinguishes executive-department heads subject to Senate advice and consent from other officials designated Cabinet-level by the president. Literal historical text is used; the live transcluded cabinet roster is not rendered to introduce later personnel changes. [wiki-78310531-1379467985]\n\nThis contract defines its own eligible Cabinet roles, excludes acting officials and OSTP, and counts a qualifying resignation/removal announcement even if the effective departure is later. A person moving from one Cabinet-level job to another can still count as leaving the first role. A failed or withdrawn nomination alone does not count. The bespoke role list controls rather than a general media use of “Cabinet”. [wiki-78310531-1379467985]\n\nThe named outcome is “None before 2027”: any qualifying next departure in the contract window makes that outcome false before year-end. A parent rule describing Yes for an individual departure must not be confused with Yes for this no-departure outcome. Merely holding a Cabinet job in the pre-forecast overview does not imply remaining through December. [wiki-78310531-1379467985]",
+      "limitations": [
+        "Institutional context rather than a full contemporaneous Cabinet personnel dossier.",
+        "Native settlement verified, not independent identification/verification of the departing official or the exact first announcement second.",
+        "The November 6 bound is the native closing day; no exact first announcement timestamp is asserted."
+      ]
+    },
+    "evidence_sources": [
+      {
+        "source_id": "wiki-78310531-1379467985",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379467985&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a902f12af3f90296db86deda3077efc7039d47b117575c8b261fbe152a62d591.bin",
+        "payload_sha256": "a902f12af3f90296db86deda3077efc7039d47b117575c8b261fbe152a62d591",
+        "retrieved_at_utc": "2026-11-21T14:57:03.563501+00:00",
+        "support_quotes": [
+          "====Tulsi Gabbard (2025–2026)====",
+          "====Jay Clayton (2026–present)====",
+          "Jay Clayton Sworn In as Director of National Intelligence",
+          "August 3, 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Second cabinet of Donald Trump",
+        "wiki_page_id": 78310531,
+        "wiki_revision_id": 1379467985,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78310531",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379467985"
+      }
+    ],
+    "reason": "A deeper pre-forecast cabinet history lists Tulsi Gabbard as a former DNI and a replacement sworn in August 3, before the October 11 forecast and after the native market creation date in May. This potentially already falsifies None before 2027. The later November 6 native settlement is not enough to rule out a delayed settlement or a changed/rolling next-departure window. The initial admission is withdrawn pending reconciliation.",
+    "required_next_evidence": "Verify the earlier DNI departure and the exact effective contract window/history. Exclude as already-known if the departure qualifies; do not silently move the forecast date or infer the first event date from closingTime."
   }
 ]
