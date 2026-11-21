@@ -56,3 +56,18 @@ Three Quebec records retain a narrowly reviewed descriptive chamber-size erratum
 Two other native-description differences are narrowly bound: Trump→Donald Trump for one exact NATO condition, and a tariff deadline template independently bound to the exact December 31 Eastern-time endDate for one exact condition. Other question/rule mismatches continue to fail closed.
 
 Background coverage varies. Some records have primary economic/public-health context or archived campaign reporting; others have only dated institutional, party, incumbent or prior-election context. Those limitations remain in each audit. Native-platform settlement verification does not claim an independent official recount, exhaustive proof of a negative, or reconstruction of the first-public second of every outcome.
+
+
+## Canadian municipal and referendum continuation — November 21
+
+Twelve further questions passed sequential event/background verification, increasing the subset from 148 to **160 verified questions across 22 families**, with **213 pending**. All 16 Canada-election questions and all six German-election questions in the current candidate inventory are now individually reviewed. Related city/country questions retain their original family split; no extra independence is claimed from having more contracts in a family. Training remains paused and no model inference was run.
+
+The new reviews cover four Vancouver contracts, two Toronto contracts, two Ottawa contracts, Hamilton, Osnabrück, and two Alberta referendum contracts. Background is pinned before the single forecast timestamp. The Canadian municipal sources include dated incumbency, prior-election and candidate relationships; Ottawa additionally has dated campaign/issue context, with issue percentages explicitly distinguished from win probabilities. Coupar’s 2022 nomination resignation is not presented as a 2026 withdrawal or proof of the 2026 result. Unattributed judgments in source articles are excluded rather than copied as verified facts.
+
+Osnabrück adds a fixed primary 2021 direct-election winners PDF corroborating the pre-forecast mayoral roster, with the 2026 first-round/runoff distinction retained. The primary prior result establishes historical incumbency, not reelection probability.
+
+Alberta’s Question 10 concerns beginning a legal process toward a later binding referendum. It is distinct from immediate independence, and market outcome labels must not be confused with labels on the ballot. The pre-July-5 historical overview gives this legal/question context. Elections Alberta’s official October 19 results independently show remain (Option 1) receiving 1,556,316 votes / 74.95%, against commence-process (Option 2) receiving 520,233 / 25.05%. Thus the separation-process condition is No. The official outcome document is kept entirely outside forecast inputs. Aggregate ballots across ten questions are not substituted for the Question 10 count.
+
+Metaculus’s public API returned 403. No access bypass or new credential was used; its question was verified against the official referendum result and frozen criteria, without claiming a native Metaculus history/settlement check. The same primary result upgrades the already-reviewed Kalshi referendum evidence to primary-document-plus-native-settlement. Original numerical crowd observations and timestamps remain unchanged.
+
+The release is still a mixture of richer campaign/issue context and limited historical institutional context. Native settlements are explicitly labelled and are not described as independent official recounts. Remaining candidates are pending, not automatically accepted or declared impossible.

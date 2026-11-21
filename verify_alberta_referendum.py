@@ -1,0 +1,32 @@
+"""Alberta's process referendum is distinct from actual independence."""
+import json
+from verify_simple_forecasting_events import ROOT,BASE,rows,normalize
+from verify_diverse_elections import historical
+from curate_simple_event_verification import acquired,admit
+
+def verify():
+ original=next(r for r in rows(BASE/'event_inputs.jsonl') if r['event_key']=='kalshi:KXALBERTASEPREF-26')
+ a,text=historical('2026 Alberta independence referendum','2026-07-05T00:05:50+00:00')
+ a['support_quotes']=['| date                = [[2026 Alberta referendums|October 19, 2026]]','| yes_text            = Remain a province of Canada','Hold an independence referendum','The Government of Alberta is not bound to abide by the most preferred option.','one of ten questions','On May 13, 2026, the [[Court of King\'s Bench of Alberta]] struck down the petition']
+ claims=[dict(text='The pinned pre-forecast Alberta overview scheduled a ten-question referendum for October 19, 2026. Its independence-related question contrasted remaining a Canadian province with commencing the legal process for a later binding separation referendum. It described the October question as non-binding on the provincial government. An October result is not itself recognition of independence or the later binding referendum.',source_ids=[a['source_id']]),dict(text='The historical infobox labels the remain option Yes and the option to hold an independence referendum No. This market’s Yes outcome instead means that the legal-process option passes. Market Yes must therefore not be confused with a ballot’s Yes label or with support for remaining in Canada. The history also records the May 13 court decision striking down the citizen petition; that earlier legal development is background, not the October vote result.',source_ids=[a['source_id']])]
+ url='https://api.elections.kalshi.com/trade-api/v2/markets/KXALBERTASEPREF-26'
+ proof=acquired(url,['"ticker":"KXALBERTASEPREF-26"','"result":"no"','"status":"finalized"','"settlement_ts":"2026-10-20T12:19:36.775439Z"'])
+ m=json.loads((ROOT/proof['payload_file']).read_bytes())['market']
+ if not normalize(original['resolution_criteria']).startswith(normalize(m['rules_primary']+' '+m['rules_secondary'])):raise ValueError('Native substantive rules differ')
+ return admit(original['event_key'],[a],claims,[proof],'2026-10-19T00:00:00Z','The exact native ticker and substantive frozen criteria match passage of the commence-legal-process option in October. This is distinguished from the ballot-label direction, actual separation and a future binding referendum.','The exact native contract finalized No on October 20, matching the provider label. This is not inferred merely from a ballot option called Yes or No.','The pinned pre-forecast overview supplies date, precise question/options, non-binding character and legal background, making outcome direction explicit.',limits=['The historical overview is a secondary source; native settlement is verified rather than an independent official vote-count audit.','No purported petition signature count is treated as verified support or a win probability.'],context_level='historical_referendum_criteria_and_legal_context',label_evidence_kind='native_platform_settlement')
+
+if __name__=='__main__':verify()
+
+def verify_metaculus():
+ from verify_simple_forecasting_events import OUT
+ original=next(r for r in rows(BASE/'event_inputs.jsonl') if r['event_key']=='metaculus:43637')
+ previous=next(r for r in json.loads((OUT/'event_reviews_DO_NOT_PROMPT.json').read_text()) if r['event_key']=='kalshi:KXALBERTASEPREF-26')
+ sources=previous['background_sources'];claims=previous['background_claims']
+ official=acquired('https://www.elections.ab.ca/elections/referendum/referendum-results/',['Alberta Referendum – October 19, 2026','Question 10: Should Alberta remain a province of Canada','Option 1: Alberta should remain a province in Canada.','Option 2: The Government of Alberta should commence the legal process','Option 1: 1,556,316 Option 2: 520,233 74.95% 25.05%'])
+ return admit(original['event_key'],sources,claims,[official],'2026-10-19T00:00:00Z','Frozen Metaculus criteria require an official referendum before October 20 about beginning the separation process, with the process-favoring choice winning. The official October 19 Question 10 concerns exactly that process; it does not ask for immediate independence.','Elections Alberta’s official results list Question 10 Option 1 (remain) with 1,556,316 votes and 74.95%, and Option 2 (commence legal process) with 520,233 votes and 25.05%. The process option lost, so the frozen Metaculus condition is No, agreeing with the provider label.','Pinned pre-forecast background supplies the date, two options, non-binding character and earlier legal process. The forecast outcome direction is made explicit despite differing ballot/market Yes labels.',limits=['Metaculus API returned 403, so no independent native Metaculus settlement/history check is claimed. The event label is independently supported by official referendum results.','Historical crowd probability remains the value from the pinned provider snapshot; no fresh or AI-generated probability is substituted.'],context_level='historical_referendum_criteria_and_legal_context',label_evidence_kind='primary_document')
+
+def upgrade_kalshi_outcome():
+ from verify_simple_forecasting_events import OUT
+ previous=next(r for r in json.loads((OUT/'event_reviews_DO_NOT_PROMPT.json').read_text()) if r['event_key']=='kalshi:KXALBERTASEPREF-26')
+ official=acquired('https://www.elections.ab.ca/elections/referendum/referendum-results/',['Alberta Referendum – October 19, 2026','Option 1: Alberta should remain a province in Canada.','Option 1: 1,556,316 Option 2: 520,233 74.95% 25.05%'])
+ return admit(previous['event_key'],previous['background_sources'],previous['background_claims'],[official]+previous['outcome_sources'],previous['forecast_stop_exclusive_utc'],previous['target_match_explanation'],'Official Question 10 results show the commence-process option lost with 25.05% against remain with 74.95%. The exact Kalshi contract finalized No on October 20, agreeing with both the official result and provider label.',previous['background_sufficiency_explanation'],limits=['Official Question 10 counts and exact native settlement are checked; no claim of immediate independence or a later binding referendum is inferred.'],context_level=previous['context_coverage_level'],label_evidence_kind='primary_document_and_native_settlement')

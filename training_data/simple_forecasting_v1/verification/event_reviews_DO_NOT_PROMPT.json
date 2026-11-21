@@ -11894,5 +11894,1061 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "abadd105b5460a6c45ece96597968f1f366b807de76e2f0a39439e7478592587",
+    "criteria_sha256": "5525cb149420f470284e840017647a1aff7a74cc88341748a4d8a400e33aaa96",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-17T00:00:00Z",
+    "target_match_explanation": "The exact condition, Kareem Allam question and full frozen mayoral criteria match; municipal council and temporary appointments are distinct.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with vector [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast campaign overview provides incumbent/prior-election strength, named candidate affiliations and relevant political relationships, plus election structure.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81177437-1364366540",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364366540&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b.bin",
+        "payload_sha256": "73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b",
+        "retrieved_at_utc": "2026-11-21T14:05:24.276955+00:00",
+        "support_quotes": [
+          "will be held on October 17, 2026",
+          "Sim was elected mayor with 51% of votes cast",
+          "Kareem Allam, [[Vancouver Liberal Electors Association|Vancouver Liberals]], former chief of staff to Mayor [[Ken Sim]]",
+          "[[Pete Fry]], [[Green Party of Vancouver|Green Party]], Vancouver city councillor (2018–present)",
+          "| before_election = Ken Sim",
+          "| before_party = [[ABC Vancouver]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Vancouver municipal election",
+        "wiki_page_id": 81177437,
+        "wiki_revision_id": 1364366540,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81177437",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364366540"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast election overview scheduled Vancouver’s municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      },
+      {
+        "text": "The historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff member and a council challenger. The list is pre-election campaign context, not a certification of the October ballot or result.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      },
+      {
+        "text": "The frozen contract concerns the candidate becoming mayor as a result of this specified election, excluding temporary, interim or placeholder appointments before the election. Prior support, a candidacy announcement, or winning a council seat is not substituted for that condition. The June 2027 fallback remains separate from election day.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0989574555f8",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/0989574555f8337c39e3b7e34896d1d7f34e466bb1b0c342c1448af5613f104b.bin",
+        "payload_sha256": "0989574555f8337c39e3b7e34896d1d7f34e466bb1b0c342c1448af5613f104b",
+        "retrieved_at_utc": "2026-11-21T14:05:24.783619+00:00",
+        "support_quotes": [
+          "0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast election overview scheduled Vancouver’s municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner. [wiki-81177437-1364366540]\n\nThe historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff member and a council challenger. The list is pre-election campaign context, not a certification of the October ballot or result. [wiki-81177437-1364366540]\n\nThe frozen contract concerns the candidate becoming mayor as a result of this specified election, excluding temporary, interim or placeholder appointments before the election. Prior support, a candidacy announcement, or winning a council seat is not substituted for that condition. The June 2027 fallback remains separate from election day. [wiki-81177437-1364366540]",
+    "limitations": [
+      "Historical campaign context, not a complete polling dossier or final candidate certification.",
+      "Prior 51% is 2022 vote share, not a probability of 2026 victory.",
+      "Native contract settlement verified, not independent inspection of the official municipal count."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8db026db13cf65f006f56c8149853ab4120e522485414458a8d6fc8c3df973c7",
+    "criteria_sha256": "5525cb149420f470284e840017647a1aff7a74cc88341748a4d8a400e33aaa96",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-17T00:00:00Z",
+    "target_match_explanation": "The exact condition, Ken Sim question and full frozen mayoral criteria match; municipal council and temporary appointments are distinct.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with vector [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast campaign overview provides incumbent/prior-election strength, named candidate affiliations and relevant political relationships, plus election structure.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81177437-1364366540",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364366540&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b.bin",
+        "payload_sha256": "73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b",
+        "retrieved_at_utc": "2026-11-21T14:05:24.276955+00:00",
+        "support_quotes": [
+          "will be held on October 17, 2026",
+          "Sim was elected mayor with 51% of votes cast",
+          "Kareem Allam, [[Vancouver Liberal Electors Association|Vancouver Liberals]], former chief of staff to Mayor [[Ken Sim]]",
+          "[[Pete Fry]], [[Green Party of Vancouver|Green Party]], Vancouver city councillor (2018–present)",
+          "| before_election = Ken Sim",
+          "| before_party = [[ABC Vancouver]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Vancouver municipal election",
+        "wiki_page_id": 81177437,
+        "wiki_revision_id": 1364366540,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81177437",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364366540"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast election overview scheduled Vancouver’s municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      },
+      {
+        "text": "The historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff member and a council challenger. The list is pre-election campaign context, not a certification of the October ballot or result.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      },
+      {
+        "text": "The frozen contract concerns the candidate becoming mayor as a result of this specified election, excluding temporary, interim or placeholder appointments before the election. Prior support, a candidacy announcement, or winning a council seat is not substituted for that condition. The June 2027 fallback remains separate from election day.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f88c40b48d5e",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/f88c40b48d5eb00e5a021c0d248f4eabc815602b47e529c1962d97970a30762c.bin",
+        "payload_sha256": "f88c40b48d5eb00e5a021c0d248f4eabc815602b47e529c1962d97970a30762c",
+        "retrieved_at_utc": "2026-11-21T14:06:07.294250+00:00",
+        "support_quotes": [
+          "0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast election overview scheduled Vancouver’s municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner. [wiki-81177437-1364366540]\n\nThe historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff member and a council challenger. The list is pre-election campaign context, not a certification of the October ballot or result. [wiki-81177437-1364366540]\n\nThe frozen contract concerns the candidate becoming mayor as a result of this specified election, excluding temporary, interim or placeholder appointments before the election. Prior support, a candidacy announcement, or winning a council seat is not substituted for that condition. The June 2027 fallback remains separate from election day. [wiki-81177437-1364366540]",
+    "limitations": [
+      "Historical campaign context, not a complete polling dossier or final candidate certification.",
+      "Prior 51% is 2022 vote share, not a probability of 2026 victory.",
+      "Native contract settlement verified, not independent inspection of the official municipal count."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b672514677b6b65eca2e3f89046397f777dff18144b738e81c4373ed650d6fce",
+    "criteria_sha256": "5525cb149420f470284e840017647a1aff7a74cc88341748a4d8a400e33aaa96",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-17T00:00:00Z",
+    "target_match_explanation": "The exact condition, Pete Fry question and full frozen mayoral criteria match; municipal council and temporary appointments are distinct.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with vector [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast campaign overview provides incumbent/prior-election strength, named candidate affiliations and relevant political relationships, plus election structure.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81177437-1364366540",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364366540&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b.bin",
+        "payload_sha256": "73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b",
+        "retrieved_at_utc": "2026-11-21T14:05:24.276955+00:00",
+        "support_quotes": [
+          "will be held on October 17, 2026",
+          "Sim was elected mayor with 51% of votes cast",
+          "Kareem Allam, [[Vancouver Liberal Electors Association|Vancouver Liberals]], former chief of staff to Mayor [[Ken Sim]]",
+          "[[Pete Fry]], [[Green Party of Vancouver|Green Party]], Vancouver city councillor (2018–present)",
+          "| before_election = Ken Sim",
+          "| before_party = [[ABC Vancouver]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Vancouver municipal election",
+        "wiki_page_id": 81177437,
+        "wiki_revision_id": 1364366540,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81177437",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364366540"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast election overview scheduled Vancouver’s municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      },
+      {
+        "text": "The historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff member and a council challenger. The list is pre-election campaign context, not a certification of the October ballot or result.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      },
+      {
+        "text": "The frozen contract concerns the candidate becoming mayor as a result of this specified election, excluding temporary, interim or placeholder appointments before the election. Prior support, a candidacy announcement, or winning a council seat is not substituted for that condition. The June 2027 fallback remains separate from election day.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c7e884dae25d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/c7e884dae25dcb4ad5e732b90a9424fc012a0f96d87af61fd2552293a9558ecc.bin",
+        "payload_sha256": "c7e884dae25dcb4ad5e732b90a9424fc012a0f96d87af61fd2552293a9558ecc",
+        "retrieved_at_utc": "2026-11-21T14:06:13.883226+00:00",
+        "support_quotes": [
+          "0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast election overview scheduled Vancouver’s municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner. [wiki-81177437-1364366540]\n\nThe historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff member and a council challenger. The list is pre-election campaign context, not a certification of the October ballot or result. [wiki-81177437-1364366540]\n\nThe frozen contract concerns the candidate becoming mayor as a result of this specified election, excluding temporary, interim or placeholder appointments before the election. Prior support, a candidacy announcement, or winning a council seat is not substituted for that condition. The June 2027 fallback remains separate from election day. [wiki-81177437-1364366540]",
+    "limitations": [
+      "Historical campaign context, not a complete polling dossier or final candidate certification.",
+      "Prior 51% is 2022 vote share, not a probability of 2026 victory.",
+      "Native contract settlement verified, not independent inspection of the official municipal count."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXVANCOUVERMAYOR-26OCT17-JCOU",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ed26a1875a026ddd833e6139d0c65e1c4b8c940440f3f494b73c37f9fc2531dd",
+    "criteria_sha256": "cd596020d34e33bc5b4c01f065d1dd75ef226b29afe7ad969702fefbe4c4054f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-17T00:00:00Z",
+    "target_match_explanation": "The exact Kalshi ticker and substantive frozen rules match Coupar winning the October 2026 Vancouver mayoral election. The 2022 resignation is background only.",
+    "outcome_explanation": "The exact native contract finalized No on October 22, matching the provider label. No result is inferred from his earlier nomination history.",
+    "background_sufficiency_explanation": "Separate pinned sources establish named-person prior political context and the current election/incumbent without inventing a 2026 candidacy.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-69877678-1369748301",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1369748301&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/bb405f1ba19ff027bbdef93bcb94bab92d96ad386b14a705be85dde2faa3f799.bin",
+        "payload_sha256": "bb405f1ba19ff027bbdef93bcb94bab92d96ad386b14a705be85dde2faa3f799",
+        "retrieved_at_utc": "2026-11-21T14:06:33.236546+00:00",
+        "support_quotes": [
+          "John Coupar resigned as NPA candidate on August 5, 2022",
+          "Coupar was replaced by Fred Harding"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2022 Vancouver municipal election",
+        "wiki_page_id": 69877678,
+        "wiki_revision_id": 1369748301,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "69877678",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1369748301"
+      },
+      {
+        "source_id": "wiki-81177437-1364366540",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364366540&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b.bin",
+        "payload_sha256": "73cbd1ea3fd1d65840ed438ade4078e455decd447f8635b46f9505e8332d612b",
+        "retrieved_at_utc": "2026-11-21T14:05:24.276955+00:00",
+        "support_quotes": [
+          "will be held on October 17, 2026",
+          "| before_election = Ken Sim",
+          "| before_party = [[ABC Vancouver]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Vancouver municipal election",
+        "wiki_page_id": 81177437,
+        "wiki_revision_id": 1364366540,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81177437",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364366540"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical account of Vancouver’s 2022 election records that John Coupar resigned as NPA mayoral candidate on August 5, 2022 and was replaced by Fred Harding. This is prior-cycle political history; it does not establish a 2026 nomination or withdrawal, and cannot by itself settle the 2026 contract.",
+        "source_ids": [
+          "wiki-69877678-1369748301"
+        ]
+      },
+      {
+        "text": "A separate pinned pre-forecast 2026 overview scheduled the next municipal election for October 17 and identified Ken Sim of ABC Vancouver as incumbent. The contract concerns Coupar winning that specified mayoral election, not his earlier NPA nomination, council or park-board service, or a temporary appointment. No unsupported current candidacy or polling claim is inferred.",
+        "source_ids": [
+          "wiki-81177437-1364366540"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f26a0f278ef8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXVANCOUVERMAYOR-26OCT17-JCOU",
+        "payload_file": "work/simple_forecasting/verification_sources/f26a0f278ef8cd28bdfe42b91946ba3c4b3256137e4508f9c5e7cf6534b3c950.bin",
+        "payload_sha256": "f26a0f278ef8cd28bdfe42b91946ba3c4b3256137e4508f9c5e7cf6534b3c950",
+        "retrieved_at_utc": "2026-11-21T14:06:41.345705+00:00",
+        "support_quotes": [
+          "\"ticker\":\"KXVANCOUVERMAYOR-26OCT17-JCOU\"",
+          "\"result\":\"no\"",
+          "\"status\":\"finalized\"",
+          "\"settlement_ts\":\"2026-10-22T00:29:57.581343Z\""
+        ]
+      }
+    ],
+    "verified_background": "The historical account of Vancouver’s 2022 election records that John Coupar resigned as NPA mayoral candidate on August 5, 2022 and was replaced by Fred Harding. This is prior-cycle political history; it does not establish a 2026 nomination or withdrawal, and cannot by itself settle the 2026 contract. [wiki-69877678-1369748301]\n\nA separate pinned pre-forecast 2026 overview scheduled the next municipal election for October 17 and identified Ken Sim of ABC Vancouver as incumbent. The contract concerns Coupar winning that specified mayoral election, not his earlier NPA nomination, council or park-board service, or a temporary appointment. No unsupported current candidacy or polling claim is inferred. [wiki-81177437-1364366540]",
+    "limitations": [
+      "The source establishes Coupar’s 2022 history, not whether he filed nomination papers in 2026.",
+      "Native contract settlement verified, not an independent official municipal recount."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0c9b1921b634618f5b9a365e4835c6aa6ae9f4643f4d8666c60166f7495c915b",
+    "criteria_sha256": "0b023b85ecc967a76fb2c1fe2bdc08659d9d708ce2794c6abe187951960c2ede",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-26T00:00:00Z",
+    "target_match_explanation": "The exact native condition/ticker and substantive frozen rules match Brad Bradford winning the 2026 Toronto mayoral election, distinguished from the 2023 by-election and council races.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"0\", \"1\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast election overview establishes dated incumbent/candidate context and election structure. Frozen target distinctions are preserved.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80561555-1374465367",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374465367&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3c582b6d58b1d054efcecf546e46d0ed7e693536095ff29f0bde7090f2f71d8e.bin",
+        "payload_sha256": "3c582b6d58b1d054efcecf546e46d0ed7e693536095ff29f0bde7090f2f71d8e",
+        "retrieved_at_utc": "2026-11-21T14:07:17.857607+00:00",
+        "support_quotes": [
+          "will be held on October 26, 2026",
+          "after winning a [[2023 Toronto mayoral by-election|2023 by-election]] triggered by the resignation of [[John Tory]]",
+          "{{sortname|Brad|Bradford}}",
+          "City councillor for [[Ward 19 Beaches—East York]] (2018–present)",
+          "{{sortname|Olivia|Chow}}",
+          "Incumbent [[mayor of Toronto]] (2023–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Toronto mayoral election",
+        "wiki_page_id": 80561555,
+        "wiki_revision_id": 1374465367,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80561555",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374465367"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast Toronto overview scheduled the mayoral vote for October 26, 2026 alongside separate councillor and school-board contests. It identified Olivia Chow as incumbent after the 2023 by-election triggered by John Tory’s resignation, and recorded her bid for a first full term. A by-election victory and a full-term reelection are different contests.",
+        "source_ids": [
+          "wiki-80561555-1374465367"
+        ]
+      },
+      {
+        "text": "The historical candidate table listed Chow as incumbent and Brad Bradford as councillor for Ward 19 Beaches–East York since 2018 and as a previous 2023 mayoral by-election candidate. These are candidate/office facts known before September 13. Neither a council seat nor a past candidacy establishes winning the 2026 mayoral election; the frozen contract’s actual winner and fallback rules remain controlling.",
+        "source_ids": [
+          "wiki-80561555-1374465367"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b42b3665e3bf",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b42b3665e3bf3ef060ad048b1c4542ed116f538d466f507ea89f8201776e42c9.bin",
+        "payload_sha256": "b42b3665e3bf3ef060ad048b1c4542ed116f538d466f507ea89f8201776e42c9",
+        "retrieved_at_utc": "2026-11-21T14:07:18.198151+00:00",
+        "support_quotes": [
+          "0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast Toronto overview scheduled the mayoral vote for October 26, 2026 alongside separate councillor and school-board contests. It identified Olivia Chow as incumbent after the 2023 by-election triggered by John Tory’s resignation, and recorded her bid for a first full term. A by-election victory and a full-term reelection are different contests. [wiki-80561555-1374465367]\n\nThe historical candidate table listed Chow as incumbent and Brad Bradford as councillor for Ward 19 Beaches–East York since 2018 and as a previous 2023 mayoral by-election candidate. These are candidate/office facts known before September 13. Neither a council seat nor a past candidacy establishes winning the 2026 mayoral election; the frozen contract’s actual winner and fallback rules remain controlling. [wiki-80561555-1374465367]",
+    "limitations": [
+      "Historical election/campaign context, not a complete polling dossier or a fresh crowd probability.",
+      "Native settlement verified, not an independent official municipal recount."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTORONTOMAYOR-26OCT26-OCHO",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "83f2181bd1d5d60a849a73c58afc00e5896ef33c8aa7de4430d314db4db5a1fb",
+    "criteria_sha256": "01c7b4fe64775efb45e77af84b0328d74c389ad8aac997c5a203aea7b0ab7de6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-26T00:00:00Z",
+    "target_match_explanation": "The exact native condition/ticker and substantive frozen rules match Olivia Chow winning the 2026 Toronto mayoral election, distinguished from the 2023 by-election and council races.",
+    "outcome_explanation": "The exact native ticker finalized with result yes at 2026-10-28T15:42:44.986355Z, matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast election overview establishes dated incumbent/candidate context and election structure. Frozen target distinctions are preserved.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80561555-1374465367",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374465367&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3c582b6d58b1d054efcecf546e46d0ed7e693536095ff29f0bde7090f2f71d8e.bin",
+        "payload_sha256": "3c582b6d58b1d054efcecf546e46d0ed7e693536095ff29f0bde7090f2f71d8e",
+        "retrieved_at_utc": "2026-11-21T14:07:17.857607+00:00",
+        "support_quotes": [
+          "will be held on October 26, 2026",
+          "after winning a [[2023 Toronto mayoral by-election|2023 by-election]] triggered by the resignation of [[John Tory]]",
+          "{{sortname|Brad|Bradford}}",
+          "City councillor for [[Ward 19 Beaches—East York]] (2018–present)",
+          "{{sortname|Olivia|Chow}}",
+          "Incumbent [[mayor of Toronto]] (2023–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Toronto mayoral election",
+        "wiki_page_id": 80561555,
+        "wiki_revision_id": 1374465367,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80561555",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374465367"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast Toronto overview scheduled the mayoral vote for October 26, 2026 alongside separate councillor and school-board contests. It identified Olivia Chow as incumbent after the 2023 by-election triggered by John Tory’s resignation, and recorded her bid for a first full term. A by-election victory and a full-term reelection are different contests.",
+        "source_ids": [
+          "wiki-80561555-1374465367"
+        ]
+      },
+      {
+        "text": "The historical candidate table listed Chow as incumbent and Brad Bradford as councillor for Ward 19 Beaches–East York since 2018 and as a previous 2023 mayoral by-election candidate. These are candidate/office facts known before September 13. Neither a council seat nor a past candidacy establishes winning the 2026 mayoral election; the frozen contract’s actual winner and fallback rules remain controlling.",
+        "source_ids": [
+          "wiki-80561555-1374465367"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-59b8d7c5dbfb",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTORONTOMAYOR-26OCT26-OCHO",
+        "payload_file": "work/simple_forecasting/verification_sources/59b8d7c5dbfb5dace0ecadd65c77e9fc85c6d11cbe42a6d1c14c08e87014215e.bin",
+        "payload_sha256": "59b8d7c5dbfb5dace0ecadd65c77e9fc85c6d11cbe42a6d1c14c08e87014215e",
+        "retrieved_at_utc": "2026-11-21T14:07:53.959096+00:00",
+        "support_quotes": [
+          "KXTORONTOMAYOR-26OCT26-OCHO",
+          "\"status\":\"finalized\"",
+          "\"result\":\"yes\"",
+          "2026-10-28T15:42:44.986355Z"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast Toronto overview scheduled the mayoral vote for October 26, 2026 alongside separate councillor and school-board contests. It identified Olivia Chow as incumbent after the 2023 by-election triggered by John Tory’s resignation, and recorded her bid for a first full term. A by-election victory and a full-term reelection are different contests. [wiki-80561555-1374465367]\n\nThe historical candidate table listed Chow as incumbent and Brad Bradford as councillor for Ward 19 Beaches–East York since 2018 and as a previous 2023 mayoral by-election candidate. These are candidate/office facts known before September 13. Neither a council seat nor a past candidacy establishes winning the 2026 mayoral election; the frozen contract’s actual winner and fallback rules remain controlling. [wiki-80561555-1374465367]",
+    "limitations": [
+      "Historical election/campaign context, not a complete polling dossier or a fresh crowd probability.",
+      "Native settlement verified, not an independent official municipal recount."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "77456a987697623cbf668e488e8dada69963059c0bbd349b9e429e8b243ed314",
+    "criteria_sha256": "d711e867695db7cb8149ad45c97f23de458c568e46040cba3dd054f8a203f34c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-26T00:00:00Z",
+    "target_match_explanation": "The exact condition and complete frozen criteria match Mark Sutcliffe in the 2026 Ottawa mayoral election, retaining the temporary-appointment exclusions and fallback.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"1\", \"0\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast election overview establishes dated incumbent/candidate context and election structure. Frozen target distinctions are preserved.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80599794-1367139694",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367139694&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b5c2520f87d6891d33c06f66fee932cb98212fefc1591ba43191a080c3bfe073.bin",
+        "payload_sha256": "b5c2520f87d6891d33c06f66fee932cb98212fefc1591ba43191a080c3bfe073",
+        "retrieved_at_utc": "2026-11-21T14:08:04.191924+00:00",
+        "support_quotes": [
+          "| election_date = October 26, 2026",
+          "| before_election = [[Mark Sutcliffe]]",
+          "Economic advisor to [[Catherine McKenney]] in the 2022 mayoral election.",
+          "January 2026 poll commissioned by the Ottawa Real Estate Board (sample size 1000)",
+          "[[cost of living]] (37%), housing affordability (19%), and public transit reliability (11%)",
+          "Sutcliffe supported Lansdowne 2.0"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Ottawa municipal election",
+        "wiki_page_id": 80599794,
+        "wiki_revision_id": 1367139694,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80599794",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367139694"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast Ottawa overview scheduled the municipal vote for October 26, 2026 and identified Mark Sutcliffe as incumbent mayor. It identified Neil Saravanamuttoo as an economist and a former economic adviser to Catherine McKenney in the 2022 mayoral contest. These are historical incumbent/challenger relationships, not a declaration of the 2026 winner.",
+        "source_ids": [
+          "wiki-80599794-1367139694"
+        ]
+      },
+      {
+        "text": "The overview recorded Sutcliffe’s support for the controversial Lansdowne 2.0 redevelopment. It also described a January 2026 Ottawa Real Estate Board survey of 1,000 respondents listing cost of living (37%), housing affordability (19%) and transit reliability (11%) as leading issues. These percentages measure issue priorities, not candidate vote shares or win probabilities; the old survey is not presented as fresh polling at the forecast date.",
+        "source_ids": [
+          "wiki-80599794-1367139694"
+        ]
+      },
+      {
+        "text": "The contract concerns the candidate becoming mayor through this election. Interim, temporary and placeholder appointments do not count, and the June 2027 unknown-result fallback is distinct from election day. Prior campaign advising or a council seat does not establish the mayoral result.",
+        "source_ids": [
+          "wiki-80599794-1367139694"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-99ea0a720e77",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/99ea0a720e771a61cf96123e61d9efdc1cd40cf90fb3b7273cf87d249b7e08a6.bin",
+        "payload_sha256": "99ea0a720e771a61cf96123e61d9efdc1cd40cf90fb3b7273cf87d249b7e08a6",
+        "retrieved_at_utc": "2026-11-21T14:08:04.535130+00:00",
+        "support_quotes": [
+          "0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast Ottawa overview scheduled the municipal vote for October 26, 2026 and identified Mark Sutcliffe as incumbent mayor. It identified Neil Saravanamuttoo as an economist and a former economic adviser to Catherine McKenney in the 2022 mayoral contest. These are historical incumbent/challenger relationships, not a declaration of the 2026 winner. [wiki-80599794-1367139694]\n\nThe overview recorded Sutcliffe’s support for the controversial Lansdowne 2.0 redevelopment. It also described a January 2026 Ottawa Real Estate Board survey of 1,000 respondents listing cost of living (37%), housing affordability (19%) and transit reliability (11%) as leading issues. These percentages measure issue priorities, not candidate vote shares or win probabilities; the old survey is not presented as fresh polling at the forecast date. [wiki-80599794-1367139694]\n\nThe contract concerns the candidate becoming mayor through this election. Interim, temporary and placeholder appointments do not count, and the June 2027 unknown-result fallback is distinct from election day. Prior campaign advising or a council seat does not establish the mayoral result. [wiki-80599794-1367139694]",
+    "limitations": [
+      "Historical election/campaign context, not a complete polling dossier or a fresh crowd probability.",
+      "Native settlement verified, not an independent official municipal recount."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "643826e2aa59e188f1a6c899ff0e956bc00fb7724f94d2144aa1f6c2d382cc7d",
+    "criteria_sha256": "d711e867695db7cb8149ad45c97f23de458c568e46040cba3dd054f8a203f34c",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-26T00:00:00Z",
+    "target_match_explanation": "The exact condition and complete frozen criteria match Neil Saravanamuttoo in the 2026 Ottawa mayoral election, retaining the temporary-appointment exclusions and fallback.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"0\", \"1\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast election overview establishes dated incumbent/candidate context and election structure. Frozen target distinctions are preserved.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80599794-1367139694",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367139694&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b5c2520f87d6891d33c06f66fee932cb98212fefc1591ba43191a080c3bfe073.bin",
+        "payload_sha256": "b5c2520f87d6891d33c06f66fee932cb98212fefc1591ba43191a080c3bfe073",
+        "retrieved_at_utc": "2026-11-21T14:08:04.191924+00:00",
+        "support_quotes": [
+          "| election_date = October 26, 2026",
+          "| before_election = [[Mark Sutcliffe]]",
+          "Economic advisor to [[Catherine McKenney]] in the 2022 mayoral election.",
+          "January 2026 poll commissioned by the Ottawa Real Estate Board (sample size 1000)",
+          "[[cost of living]] (37%), housing affordability (19%), and public transit reliability (11%)",
+          "Sutcliffe supported Lansdowne 2.0"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Ottawa municipal election",
+        "wiki_page_id": 80599794,
+        "wiki_revision_id": 1367139694,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80599794",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367139694"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast Ottawa overview scheduled the municipal vote for October 26, 2026 and identified Mark Sutcliffe as incumbent mayor. It identified Neil Saravanamuttoo as an economist and a former economic adviser to Catherine McKenney in the 2022 mayoral contest. These are historical incumbent/challenger relationships, not a declaration of the 2026 winner.",
+        "source_ids": [
+          "wiki-80599794-1367139694"
+        ]
+      },
+      {
+        "text": "The overview recorded Sutcliffe’s support for the controversial Lansdowne 2.0 redevelopment. It also described a January 2026 Ottawa Real Estate Board survey of 1,000 respondents listing cost of living (37%), housing affordability (19%) and transit reliability (11%) as leading issues. These percentages measure issue priorities, not candidate vote shares or win probabilities; the old survey is not presented as fresh polling at the forecast date.",
+        "source_ids": [
+          "wiki-80599794-1367139694"
+        ]
+      },
+      {
+        "text": "The contract concerns the candidate becoming mayor through this election. Interim, temporary and placeholder appointments do not count, and the June 2027 unknown-result fallback is distinct from election day. Prior campaign advising or a council seat does not establish the mayoral result.",
+        "source_ids": [
+          "wiki-80599794-1367139694"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b82fb0d0f985",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b82fb0d0f98588c0091811891ce111be53d76d90a1649748c76e81dea01da169.bin",
+        "payload_sha256": "b82fb0d0f98588c0091811891ce111be53d76d90a1649748c76e81dea01da169",
+        "retrieved_at_utc": "2026-11-21T14:08:45.511348+00:00",
+        "support_quotes": [
+          "0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast Ottawa overview scheduled the municipal vote for October 26, 2026 and identified Mark Sutcliffe as incumbent mayor. It identified Neil Saravanamuttoo as an economist and a former economic adviser to Catherine McKenney in the 2022 mayoral contest. These are historical incumbent/challenger relationships, not a declaration of the 2026 winner. [wiki-80599794-1367139694]\n\nThe overview recorded Sutcliffe’s support for the controversial Lansdowne 2.0 redevelopment. It also described a January 2026 Ottawa Real Estate Board survey of 1,000 respondents listing cost of living (37%), housing affordability (19%) and transit reliability (11%) as leading issues. These percentages measure issue priorities, not candidate vote shares or win probabilities; the old survey is not presented as fresh polling at the forecast date. [wiki-80599794-1367139694]\n\nThe contract concerns the candidate becoming mayor through this election. Interim, temporary and placeholder appointments do not count, and the June 2027 unknown-result fallback is distinct from election day. Prior campaign advising or a council seat does not establish the mayoral result. [wiki-80599794-1367139694]",
+    "limitations": [
+      "Historical election/campaign context, not a complete polling dossier or a fresh crowd probability.",
+      "Native settlement verified, not an independent official municipal recount."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4991d499dd86755fdb43b1491328b47d7777ce12bc3dad6c4d763281abbf83cc",
+    "criteria_sha256": "ea08c23ff7f0224f2577e3c07b1a99bddde96efbed888aadbd2c8ab532cfac03",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-26T00:00:00Z",
+    "target_match_explanation": "The exact condition, named candidate and full frozen rules match Loomis becoming mayor through the specified 2026 Hamilton election, not a ward council victory or the previous election.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"1\", \"0\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast election overview establishes dated incumbent/candidate context and election structure. Frozen target distinctions are preserved.",
+    "context_coverage_level": "historical_campaign_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79923305-1379440818",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379440818&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/d547cd2dd372a858260938f8fc5c533fa2104eebe5b56fdcdb65d4e3855b6ce1.bin",
+        "payload_sha256": "d547cd2dd372a858260938f8fc5c533fa2104eebe5b56fdcdb65d4e3855b6ce1",
+        "retrieved_at_utc": "2026-11-21T14:09:09.863019+00:00",
+        "support_quotes": [
+          "| election_date = October 26, 2026",
+          "| seats_for_election = 1 mayor and 15 councillors",
+          "| before_election = [[Andrea Horwath]]",
+          "former Ontario NDP leader [[Andrea Horwath]] won a narrow victory over [[Keanin Loomis]], the past president of the Hamilton Chamber of Commerce",
+          "using a [[first-past-the-post electoral system]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Hamilton, Ontario, municipal election",
+        "wiki_page_id": 79923305,
+        "wiki_revision_id": 1379440818,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79923305",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379440818"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast Hamilton overview scheduled the municipal election for October 26, 2026 for one mayor and 15 councillors, identifying Andrea Horwath as incumbent mayor. It described first-past-the-post voting with councillors elected by wards. The mayoral contract is separate from ward councillor or school-trustee contests.",
+        "source_ids": [
+          "wiki-79923305-1379440818"
+        ]
+      },
+      {
+        "text": "The overview described Horwath, a former Ontario NDP leader, as having narrowly beaten Keanin Loomis in the 2022 mayoral contest, and identified Loomis as a past president of the Hamilton Chamber of Commerce. This establishes prior electoral competition and the candidate’s civic background without predicting the new result. Unattributed judgments about the incumbent’s performance are not adopted as verified facts, and prior vote margins are not used as current win probabilities.",
+        "source_ids": [
+          "wiki-79923305-1379440818"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3cd0bb315361",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/3cd0bb315361c9a8fb9c4815c98241043d135d622dd4153180122b3446732bce.bin",
+        "payload_sha256": "3cd0bb315361c9a8fb9c4815c98241043d135d622dd4153180122b3446732bce",
+        "retrieved_at_utc": "2026-11-21T14:09:10.159007+00:00",
+        "support_quotes": [
+          "0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast Hamilton overview scheduled the municipal election for October 26, 2026 for one mayor and 15 councillors, identifying Andrea Horwath as incumbent mayor. It described first-past-the-post voting with councillors elected by wards. The mayoral contract is separate from ward councillor or school-trustee contests. [wiki-79923305-1379440818]\n\nThe overview described Horwath, a former Ontario NDP leader, as having narrowly beaten Keanin Loomis in the 2022 mayoral contest, and identified Loomis as a past president of the Hamilton Chamber of Commerce. This establishes prior electoral competition and the candidate’s civic background without predicting the new result. Unattributed judgments about the incumbent’s performance are not adopted as verified facts, and prior vote margins are not used as current win probabilities. [wiki-79923305-1379440818]",
+    "limitations": [
+      "Historical election/campaign context, not a complete polling dossier or a fresh crowd probability.",
+      "Native settlement verified, not an independent official municipal recount."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5d3e17363512682582559c1f3ebf02241db3a73e413cae113f22841ccb151ee9",
+    "criteria_sha256": "904aeac9f2ab6bbf17ee4a85ee598cd4d33eeb68397295067a99e42c8940b3dd",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-13T00:00:00Z",
+    "target_match_explanation": "The exact native condition, named candidate and full frozen first-round/runoff criteria match Pötter becoming Osnabrück mayor through the 2026 election.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"1\", \"0\"], agreeing with the provider label. The settled contract covers the runoff where applicable.",
+    "background_sufficiency_explanation": "A prior-cycle primary winners report and pinned pre-forecast incumbent context establish candidate/party/office history and distinguish the two-round target.",
+    "context_coverage_level": "primary_prior_election_and_incumbency_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-73681-1367245788",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367245788&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/6d8961049fc4ae9942d9538f7c19e69a4ab5c9e9698488e5b1ee11210b077662.bin",
+        "payload_sha256": "6d8961049fc4ae9942d9538f7c19e69a4ab5c9e9698488e5b1ee11210b077662",
+        "retrieved_at_utc": "2026-11-21T14:10:01.686638+00:00",
+        "support_quotes": [
+          "|mayor             = Katharina Pötter",
+          "|leader_term       = 2021&ndash;26",
+          "|party             = CDU",
+          "|Bürgermeistertitel = {{langr |de |Oberbürgermeister}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Osnabrück",
+        "wiki_page_id": 73681,
+        "wiki_revision_id": 1367245788,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "73681",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367245788"
+      },
+      {
+        "source_id": "fetched-4340b1d3c371",
+        "source_url": "https://wahlen.statistik.niedersachsen.de/SW2021/reports/DW/DW_Uebersicht.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4340b1d3c371c3e8d44b5824dae24b6d54049561e7e89e33eb6ab0637206316e.bin",
+        "payload_sha256": "4340b1d3c371c3e8d44b5824dae24b6d54049561e7e89e33eb6ab0637206316e",
+        "retrieved_at_utc": "2026-11-21T14:10:23.276808+00:00",
+        "support_quotes": [
+          "Direktwahlen 2021 in Niedersachsen",
+          "Verzeichnis der gewählten Bewerberinnen / Bewerber",
+          "404000 Osnabrück, Stadt Wahlsieg Katharina Pötter CDU",
+          "13.10.2021 10:26"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "13.10.2021 10:26",
+        "available_at_utc": "2022-01-01T00:00:00Z",
+        "document_identity": "Lower Saxony statistical office 2021 direct-election winners report, fixed SW2021 PDF dated October 13, 2021"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Lower Saxony statistical office’s fixed October 2021 direct-election report lists Katharina Pötter of CDU as winner for Osnabrück. A separately pinned pre-forecast city overview identifies her as mayor (Oberbürgermeister) with the recorded 2021–2026 term. The primary report corroborates historical elected status rather than relying only on a current officeholder page.",
+        "source_ids": [
+          "wiki-73681-1367245788",
+          "fetched-4340b1d3c371"
+        ]
+      },
+      {
+        "text": "The frozen 2026 contract schedules first-round mayoral voting for September 13, with a September 27 runoff if no candidate receives more than half the valid first-round votes. It resolves on becoming the next mayor through that election, excluding temporary/interim/placeholder appointments. A 2021 victory or 2026 first-round lead is not substituted for the overall election result.",
+        "source_ids": [
+          "wiki-73681-1367245788"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-654d92c8b1df",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/654d92c8b1df7216ee6529eebe7ff598ae8f487e411ec2731b4b11ee29a2d8ee.bin",
+        "payload_sha256": "654d92c8b1df7216ee6529eebe7ff598ae8f487e411ec2731b4b11ee29a2d8ee",
+        "retrieved_at_utc": "2026-11-21T14:10:02.077281+00:00",
+        "support_quotes": [
+          "0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The Lower Saxony statistical office’s fixed October 2021 direct-election report lists Katharina Pötter of CDU as winner for Osnabrück. A separately pinned pre-forecast city overview identifies her as mayor (Oberbürgermeister) with the recorded 2021–2026 term. The primary report corroborates historical elected status rather than relying only on a current officeholder page. [wiki-73681-1367245788, fetched-4340b1d3c371]\n\nThe frozen 2026 contract schedules first-round mayoral voting for September 13, with a September 27 runoff if no candidate receives more than half the valid first-round votes. It resolves on becoming the next mayor through that election, excluding temporary/interim/placeholder appointments. A 2021 victory or 2026 first-round lead is not substituted for the overall election result. [wiki-73681-1367245788]",
+    "limitations": [
+      "Historical incumbent context rather than a full 2026 campaign/polling dossier.",
+      "A conservative January 2022 availability bound is used for the explicitly October 2021 statistical report.",
+      "Native 2026 settlement verified, not an independent official 2026 count audit."
+    ]
+  },
+  {
+    "event_key": "metaculus:43637",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1419de7b12bd534a1048478e02d9150e97037f4a680225ee83a3da1539de3b3b",
+    "criteria_sha256": "83ec69c122a68b9a5f8897577fe6b4054b8e89781ee65e96dc1cf597b2fe4117",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-19T00:00:00Z",
+    "target_match_explanation": "Frozen Metaculus criteria require an official referendum before October 20 about beginning the separation process, with the process-favoring choice winning. The official October 19 Question 10 concerns exactly that process; it does not ask for immediate independence.",
+    "outcome_explanation": "Elections Alberta’s official results list Question 10 Option 1 (remain) with 1,556,316 votes and 74.95%, and Option 2 (commence legal process) with 520,233 votes and 25.05%. The process option lost, so the frozen Metaculus condition is No, agreeing with the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast background supplies the date, two options, non-binding character and earlier legal process. The forecast outcome direction is made explicit despite differing ballot/market Yes labels.",
+    "context_coverage_level": "historical_referendum_criteria_and_legal_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "wiki-83239775-1362375803",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1362375803&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/852ba58a3a88628b41f0870532879b870012d2ea4d3cc81fae0d6245b1ca8849.bin",
+        "payload_sha256": "852ba58a3a88628b41f0870532879b870012d2ea4d3cc81fae0d6245b1ca8849",
+        "retrieved_at_utc": "2026-11-21T14:11:15.183351+00:00",
+        "support_quotes": [
+          "| date                = [[2026 Alberta referendums|October 19, 2026]]",
+          "| yes_text            = Remain a province of Canada",
+          "Hold an independence referendum",
+          "The Government of Alberta is not bound to abide by the most preferred option.",
+          "one of ten questions",
+          "On May 13, 2026, the [[Court of King's Bench of Alberta]] struck down the petition"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Alberta independence referendum",
+        "wiki_page_id": 83239775,
+        "wiki_revision_id": 1362375803,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "83239775",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1362375803"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast Alberta overview scheduled a ten-question referendum for October 19, 2026. Its independence-related question contrasted remaining a Canadian province with commencing the legal process for a later binding separation referendum. It described the October question as non-binding on the provincial government. An October result is not itself recognition of independence or the later binding referendum.",
+        "source_ids": [
+          "wiki-83239775-1362375803"
+        ]
+      },
+      {
+        "text": "The historical infobox labels the remain option Yes and the option to hold an independence referendum No. This market’s Yes outcome instead means that the legal-process option passes. Market Yes must therefore not be confused with a ballot’s Yes label or with support for remaining in Canada. The history also records the May 13 court decision striking down the citizen petition; that earlier legal development is background, not the October vote result.",
+        "source_ids": [
+          "wiki-83239775-1362375803"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-682bc28bb9e2",
+        "source_url": "https://www.elections.ab.ca/elections/referendum/referendum-results/",
+        "payload_file": "work/simple_forecasting/verification_sources/682bc28bb9e2213eed5d8e676dd82e98ac0f09466118da60b803d355279061ed.bin",
+        "payload_sha256": "682bc28bb9e2213eed5d8e676dd82e98ac0f09466118da60b803d355279061ed",
+        "retrieved_at_utc": "2026-11-21T14:12:45.229663+00:00",
+        "support_quotes": [
+          "Alberta Referendum – October 19, 2026",
+          "Question 10: Should Alberta remain a province of Canada",
+          "Option 1: Alberta should remain a province in Canada.",
+          "Option 2: The Government of Alberta should commence the legal process",
+          "Option 1: 1,556,316 Option 2: 520,233 74.95% 25.05%"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast Alberta overview scheduled a ten-question referendum for October 19, 2026. Its independence-related question contrasted remaining a Canadian province with commencing the legal process for a later binding separation referendum. It described the October question as non-binding on the provincial government. An October result is not itself recognition of independence or the later binding referendum. [wiki-83239775-1362375803]\n\nThe historical infobox labels the remain option Yes and the option to hold an independence referendum No. This market’s Yes outcome instead means that the legal-process option passes. Market Yes must therefore not be confused with a ballot’s Yes label or with support for remaining in Canada. The history also records the May 13 court decision striking down the citizen petition; that earlier legal development is background, not the October vote result. [wiki-83239775-1362375803]",
+    "limitations": [
+      "Metaculus API returned 403, so no independent native Metaculus settlement/history check is claimed. The event label is independently supported by official referendum results.",
+      "Historical crowd probability remains the value from the pinned provider snapshot; no fresh or AI-generated probability is substituted."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXALBERTASEPREF-26",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "eeb682634baf89869cb84a717879cd23860d5ca830228ed0540f299897150772",
+    "criteria_sha256": "838db7a17400d00acc3fde630afb288eb5937d0cb0436fd746e673c5bbc231f4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-19T00:00:00Z",
+    "target_match_explanation": "The exact native ticker and substantive frozen criteria match passage of the commence-legal-process option in October. This is distinguished from the ballot-label direction, actual separation and a future binding referendum.",
+    "outcome_explanation": "Official Question 10 results show the commence-process option lost with 25.05% against remain with 74.95%. The exact Kalshi contract finalized No on October 20, agreeing with both the official result and provider label.",
+    "background_sufficiency_explanation": "The pinned pre-forecast overview supplies date, precise question/options, non-binding character and legal background, making outcome direction explicit.",
+    "context_coverage_level": "historical_referendum_criteria_and_legal_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-83239775-1362375803",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1362375803&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/852ba58a3a88628b41f0870532879b870012d2ea4d3cc81fae0d6245b1ca8849.bin",
+        "payload_sha256": "852ba58a3a88628b41f0870532879b870012d2ea4d3cc81fae0d6245b1ca8849",
+        "retrieved_at_utc": "2026-11-21T14:11:15.183351+00:00",
+        "support_quotes": [
+          "| date                = [[2026 Alberta referendums|October 19, 2026]]",
+          "| yes_text            = Remain a province of Canada",
+          "Hold an independence referendum",
+          "The Government of Alberta is not bound to abide by the most preferred option.",
+          "one of ten questions",
+          "On May 13, 2026, the [[Court of King's Bench of Alberta]] struck down the petition"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Alberta independence referendum",
+        "wiki_page_id": 83239775,
+        "wiki_revision_id": 1362375803,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "83239775",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1362375803"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast Alberta overview scheduled a ten-question referendum for October 19, 2026. Its independence-related question contrasted remaining a Canadian province with commencing the legal process for a later binding separation referendum. It described the October question as non-binding on the provincial government. An October result is not itself recognition of independence or the later binding referendum.",
+        "source_ids": [
+          "wiki-83239775-1362375803"
+        ]
+      },
+      {
+        "text": "The historical infobox labels the remain option Yes and the option to hold an independence referendum No. This market’s Yes outcome instead means that the legal-process option passes. Market Yes must therefore not be confused with a ballot’s Yes label or with support for remaining in Canada. The history also records the May 13 court decision striking down the citizen petition; that earlier legal development is background, not the October vote result.",
+        "source_ids": [
+          "wiki-83239775-1362375803"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-682bc28bb9e2",
+        "source_url": "https://www.elections.ab.ca/elections/referendum/referendum-results/",
+        "payload_file": "work/simple_forecasting/verification_sources/682bc28bb9e2213eed5d8e676dd82e98ac0f09466118da60b803d355279061ed.bin",
+        "payload_sha256": "682bc28bb9e2213eed5d8e676dd82e98ac0f09466118da60b803d355279061ed",
+        "retrieved_at_utc": "2026-11-21T14:12:45.229663+00:00",
+        "support_quotes": [
+          "Alberta Referendum – October 19, 2026",
+          "Option 1: Alberta should remain a province in Canada.",
+          "Option 1: 1,556,316 Option 2: 520,233 74.95% 25.05%"
+        ]
+      },
+      {
+        "source_id": "fetched-3522dcfe547e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXALBERTASEPREF-26",
+        "payload_file": "work/simple_forecasting/verification_sources/3522dcfe547e1b1c6d8b9d1608cfc351afac533bca1e3380537ffe7b3034c7e1.bin",
+        "payload_sha256": "3522dcfe547e1b1c6d8b9d1608cfc351afac533bca1e3380537ffe7b3034c7e1",
+        "retrieved_at_utc": "2026-11-21T14:11:15.453101+00:00",
+        "support_quotes": [
+          "\"ticker\":\"KXALBERTASEPREF-26\"",
+          "\"result\":\"no\"",
+          "\"status\":\"finalized\"",
+          "\"settlement_ts\":\"2026-10-20T12:19:36.775439Z\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast Alberta overview scheduled a ten-question referendum for October 19, 2026. Its independence-related question contrasted remaining a Canadian province with commencing the legal process for a later binding separation referendum. It described the October question as non-binding on the provincial government. An October result is not itself recognition of independence or the later binding referendum. [wiki-83239775-1362375803]\n\nThe historical infobox labels the remain option Yes and the option to hold an independence referendum No. This market’s Yes outcome instead means that the legal-process option passes. Market Yes must therefore not be confused with a ballot’s Yes label or with support for remaining in Canada. The history also records the May 13 court decision striking down the citizen petition; that earlier legal development is background, not the October vote result. [wiki-83239775-1362375803]",
+    "limitations": [
+      "Official Question 10 counts and exact native settlement are checked; no claim of immediate independence or a later binding referendum is inferred."
+    ]
   }
 ]
