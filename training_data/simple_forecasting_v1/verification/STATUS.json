@@ -1,36 +1,41 @@
 {
+  "training_paused": true,
   "split_families": {
-    "train": 5,
-    "validation": 2,
-    "test": 1
+    "train": 12,
+    "validation": 6,
+    "test": 4
   },
-  "criteria_errata_applied": 22,
+  "criteria_errata_applied": 25,
   "context_coverage_levels": {
     "event_specific_context": 9,
-    "minimal_incumbency_context": 67,
+    "minimal_incumbency_context": 69,
     "structural_election_context": 5,
     "recent_vacancy_context": 1,
     "appointment_context": 1,
     "historical_governor_context": 13,
     "candidate_and_redistricting_context": 1,
     "candidate_and_governor_context": 3,
-    "primary_policy_and_macro_context": 2
+    "primary_policy_and_macro_context": 13,
+    "historical_election_and_government_context": 24,
+    "primary_historical_turnout_context": 1,
+    "archived_campaign_and_poll_context": 7,
+    "archived_public_health_counter_and_primary_context": 1
   },
   "label_evidence_kinds": {
     "primary_document": 9,
-    "native_platform_settlement": 91,
-    "primary_document_and_native_settlement": 2
+    "native_platform_settlement": 126,
+    "primary_document_and_native_settlement": 13
   },
   "status": "EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS",
   "provider_labelled_candidate_questions": 373,
-  "verified_ready_questions": 102,
-  "pending_questions": 271,
+  "verified_ready_questions": 148,
+  "pending_questions": 225,
   "failed_reviews": 0,
-  "verified_ready_families": 8,
+  "verified_ready_families": 22,
   "split_records": {
-    "train": 98,
-    "validation": 3,
-    "test": 1
+    "train": 117,
+    "validation": 27,
+    "test": 4
   },
   "minimum_starter_size_met": true,
   "training_smoke_test_data_ready": true,

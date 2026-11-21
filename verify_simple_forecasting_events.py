@@ -5,6 +5,7 @@ are separately stored and may be read now; they can never become model inputs.
 No analyst commentary or checkpoint series is required.
 """
 import copy
+import base64
 import functools
 import collections
 import datetime as dt
@@ -69,6 +70,20 @@ def check_source(proof,cutoff=None):
    checked=inspect_source(original,cutoff)
    if checked['issues']:raise ValueError('Invalid archived background: '+str(checked['issues']))
    if checked['verified_payload_file']!=proof['payload_file']:raise ValueError('Archive file identity differs')
+   available=dt.datetime.strptime(proof['capture_timestamp'],'%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
+  elif proof['availability_kind']=='cdx_bound_capture':
+   metadata=(ROOT/proof['cdx_payload_file']).read_bytes()
+   if digest(metadata)!=proof['cdx_payload_sha256']:raise ValueError('CDX metadata hash mismatch')
+   doc=json.loads(metadata)
+   if not isinstance(doc,list) or len(doc)<2:raise ValueError('Empty CDX evidence')
+   records=[dict(zip(doc[0],r)) for r in doc[1:]]
+   matches=[r for r in records if r.get('timestamp')==proof['capture_timestamp'] and r.get('original')==proof['source_url'] and r.get('statuscode')=='200']
+   if len(matches)!=1:raise ValueError('CDX capture identity mismatch')
+   expected=f"https://web.archive.org/web/{proof['capture_timestamp']}id_/{proof['source_url']}"
+   if proof['archive_url']!=expected or proof['replay_final_url']!=expected:raise ValueError('Archive replay redirected or mismatched')
+   payload=(ROOT/proof['payload_file']).read_bytes()
+   archive_digest=base64.b32encode(hashlib.sha1(payload).digest()).decode().rstrip('=')
+   if archive_digest!=matches[0].get('digest'):raise ValueError('CDX payload digest mismatch')
    available=dt.datetime.strptime(proof['capture_timestamp'],'%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
   elif proof['availability_kind']=='pinned_git_snapshot':
    metadata=(ROOT/proof['commit_metadata_file']).read_bytes()
@@ -140,15 +155,22 @@ def validate_review(review,original,audit):
   if not claim.get('text') or not claim.get('source_ids') or any(s not in indexed for s in claim['source_ids']):raise ValueError('Unbound background claim')
  if review.get('criteria_erratum'):
   erratum=review['criteria_erratum']
-  if erratum['kind']!='us_house_2026_calendar_typo':raise ValueError('Unreviewed criteria modification')
-  old='The midterm elections will take place on November 4, 2026.'
-  new='The midterm elections will take place on November 3, 2026.'
-  if old not in original['resolution_criteria'] or erratum['corrected_resolution_criteria']!=original['resolution_criteria'].replace(old,new):raise ValueError('Criteria correction exceeds the reviewed date typo')
-  # Tuesday after the first Monday in November is independently computable.
-  import calendar
-  first_monday=next(d for d in range(1,8) if dt.date(2026,11,d).weekday()==calendar.MONDAY)
-  if first_monday+1!=3:raise ValueError('Election calendar calculation failed')
-  for source in erratum['supporting_sources']:check_source(source)
+  if erratum['kind']=='us_house_2026_calendar_typo':
+   old='The midterm elections will take place on November 4, 2026.'
+   new='The midterm elections will take place on November 3, 2026.'
+   if old not in original['resolution_criteria'] or erratum['corrected_resolution_criteria']!=original['resolution_criteria'].replace(old,new):raise ValueError('Criteria correction exceeds the reviewed date typo')
+   import calendar
+   first_monday=next(d for d in range(1,8) if dt.date(2026,11,d).weekday()==calendar.MONDAY)
+   if first_monday+1!=3:raise ValueError('Election calendar calculation failed')
+   for source in erratum['supporting_sources']:check_source(source)
+  elif erratum['kind']=='quebec_2026_descriptive_chamber_size':
+   permitted={'Will Parti Québécois win the most seats in the 2026 Quebec general election?','Will Coalition Avenir Québec win the most seats in the 2026 Quebec general election?','Will Parti libéral du Québec win the most seats in the 2026 Quebec general election?'}
+   old='Parliamentary elections to elect all 125 seats of the National Assembly of Quebec'
+   new='Parliamentary elections to elect all 127 seats of the National Assembly of Quebec'
+   if original['question'] not in permitted or original['resolution_criteria'].count(old)!=1 or erratum['corrected_resolution_criteria']!=original['resolution_criteria'].replace(old,new):raise ValueError('Criteria correction exceeds reviewed Quebec descriptive seat count')
+   if len(erratum.get('supporting_sources',[]))<2:raise ValueError('Quebec correction requires primary and pinned historical evidence')
+   for source in erratum['supporting_sources']:check_source(source,original['forecast_as_of_utc'])
+  else:raise ValueError('Unreviewed criteria modification')
  if review.get('status')!='verified_training_ready':raise ValueError('Event not approved')
  return True
 
@@ -178,9 +200,10 @@ def build():
  (OUT/'verification_results_DO_NOT_PROMPT.json').write_text(json.dumps(results,indent=2)+'\n')
  pending=[dict(event_key=k,question=r['question'],forecast_as_of_utc=r['forecast_as_of_utc'],background_missing=r['event_details'] is None,status='pending_individual_verification') for k,r in inputs.items() if k not in {a['event_key'] for a in approved}]
  (OUT/'pending_events_REVIEW_ONLY.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in pending))
- summary=dict(split_families={f:len({r['family'] for r in approved if r['split']==f}) for f in ('train','validation','test')},criteria_errata_applied=sum(r.get('criteria_erratum_applied',False) for r in results),context_coverage_levels=dict(collections.Counter(r.get('context_coverage_level') for r in results if r['status']=='verified_training_ready')),label_evidence_kinds=dict(collections.Counter(r.get('label_evidence_kind') for r in results if r['status']=='verified_training_ready')),status='EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS',provider_labelled_candidate_questions=len(inputs),verified_ready_questions=len(approved),pending_questions=len(pending),failed_reviews=sum(r['status']=='verification_failed' for r in results),verified_ready_families=len({r['family'] for r in approved}),split_records={f:sum(r['split']==f for r in approved) for f in ('train','validation','test')},minimum_starter_size_met=len(approved)>=100,training_smoke_test_data_ready=len(approved)>=100,training_launch_ready=False,evaluation_ready=False,evaluation_limitation='Very few held-out families; not sufficient for a credible comparative accuracy claim.',minimum_starter_questions=100,background_cutoff='before the single forecast date, not merely before resolution',checkpoints_required=False,analyst_reasoning_required=False,training_started=False,new_model_calls=0,inference_spend_usd=0)
+ policy=json.loads((OUT/'POLICY.json').read_text())
+ summary=dict(training_paused=policy.get('training_paused',False),split_families={f:len({r['family'] for r in approved if r['split']==f}) for f in ('train','validation','test')},criteria_errata_applied=sum(r.get('criteria_erratum_applied',False) for r in results),context_coverage_levels=dict(collections.Counter(r.get('context_coverage_level') for r in results if r['status']=='verified_training_ready')),label_evidence_kinds=dict(collections.Counter(r.get('label_evidence_kind') for r in results if r['status']=='verified_training_ready')),status='EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS',provider_labelled_candidate_questions=len(inputs),verified_ready_questions=len(approved),pending_questions=len(pending),failed_reviews=sum(r['status']=='verification_failed' for r in results),verified_ready_families=len({r['family'] for r in approved}),split_records={f:sum(r['split']==f for r in approved) for f in ('train','validation','test')},minimum_starter_size_met=len(approved)>=100,training_smoke_test_data_ready=len(approved)>=100,training_launch_ready=False,evaluation_ready=False,evaluation_limitation='Very few held-out families; not sufficient for a credible comparative accuracy claim.',minimum_starter_questions=100,background_cutoff='before the single forecast date, not merely before resolution',checkpoints_required=False,analyst_reasoning_required=False,training_started=False,new_model_calls=0,inference_spend_usd=0)
  (OUT/'STATUS.json').write_text(json.dumps(summary,indent=2)+'\n')
- lines=['# Individually verified event subset','',f"{len(approved)} questions verified; {len(pending)} still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.",'','Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.','', 'AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.','', 'Train only on this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.','', '| Event | Result |','|---|---|']
+ lines=['# Individually verified event subset','',f"{len(approved)} questions verified; {len(pending)} still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.",'','Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.','', 'AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.','', 'Training is paused. Any later training should use only this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.','', '| Event | Result |','|---|---|']
  lines[6:6]=['Historical governor context uses a raw Wikipedia revision published April 10, 2026. Names, parties and dates are extracted from literal frozen wikitext, not rendered templates or current Wikidata. Revision identity, timestamp and bytes are checked. This is a secondary historical roster, not an independently audited official biography.','','Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.','',f"Context coverage: {summary['context_coverage_levels']}. Resolution evidence: {summary['label_evidence_kinds']}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.",'', 'For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.','']
  lines += [f"| {r['event_key']} | {r['status']} |" for r in results]
  (OUT/'README.md').write_text('\n'.join(lines)+'\n')

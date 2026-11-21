@@ -1,6 +1,6 @@
 # Individually verified event subset
 
-102 questions verified; 271 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
+148 questions verified; 225 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
 
 Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.
 
@@ -8,13 +8,13 @@ Historical governor context uses a raw Wikipedia revision published April 10, 20
 
 Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.
 
-Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 67, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 2}. Resolution evidence: {'primary_document': 9, 'native_platform_settlement': 91, 'primary_document_and_native_settlement': 2}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
+Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 69, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 13, 'historical_election_and_government_context': 24, 'primary_historical_turnout_context': 1, 'archived_campaign_and_poll_context': 7, 'archived_public_health_counter_and_primary_context': 1}. Resolution evidence: {'primary_document': 9, 'native_platform_settlement': 126, 'primary_document_and_native_settlement': 13}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
 
 For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.
 
 AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.
 
-Train only on this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.
+Training is paused. Any later training should use only this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.
 
 | Event | Result |
 |---|---|
@@ -120,3 +120,49 @@ Train only on this folder’s `train.jsonl`; validation/test family assignments 
 | polymarket:0x521d35b8e294b0e0560063a9ed113cef947281fc4d3fea796f1bfb517e68b795 | verified_training_ready |
 | kalshi:KXCBDECISIONJAPAN-26SEP17-H25 | verified_training_ready |
 | kalshi:KXCBDECISIONEU-26OCT29-H25 | verified_training_ready |
+| polymarket:0xe5acfef8707df2e25a99a6e4d9568d033fa063b006022f68375ab3bbcf376818 | verified_training_ready |
+| polymarket:0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031 | verified_training_ready |
+| polymarket:0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02 | verified_training_ready |
+| polymarket:0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53 | verified_training_ready |
+| polymarket:0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0 | verified_training_ready |
+| polymarket:0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4 | verified_training_ready |
+| polymarket:0x8aaaca6ea5c037d3cdfe85272ab9029b7165694dcae8af0de5071f01a1a944f0 | verified_training_ready |
+| polymarket:0xbb333a67a021476c97c9ac368e9d280ca43fe09782042d3ada92e48955c6a90c | verified_training_ready |
+| polymarket:0x2df4a16c84f992f8406eff2e8485ba4ec066e1f28826eeb39854c7f9f2af773c | verified_training_ready |
+| polymarket:0x1b1a75d6305f5edee255b3f368cca945bde401fea4b2a7e34f2fcca3b3e56cf0 | verified_training_ready |
+| polymarket:0xc587bda904f031a973ad3cb57128ca011bfab0f45e6cb3734ed2227c4d4be419 | verified_training_ready |
+| polymarket:0xda4a7d85a3c1abaf52bb4dd561d45c1cb33e7f76f76a21069a0d10d4668aefa6 | verified_training_ready |
+| polymarket:0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5 | verified_training_ready |
+| polymarket:0xa7cb4135c6d9c36da0e343874dd5b455de739c6d1b9f9f5583dd9320aacf5db2 | verified_training_ready |
+| polymarket:0xde04b189b3f19eaccda02529a3ea67abfc46bff5c0c8fc42d8a2d0ed7b8f0d41 | verified_training_ready |
+| polymarket:0x8bf1c1536ecb1c08fe13c6b71e8ab1f58bf3461c4cb79f5f1679f869a06aef86 | verified_training_ready |
+| polymarket:0xb5c0abeecb5502e6e8d83155c27819174d8317af3c425c3afc5a8c45257a3793 | verified_training_ready |
+| polymarket:0x876506d8b2bd7a0d3fa4fe18c024eee6e1dd81ee24c26795dadd6cfe4a7b5d0d | verified_training_ready |
+| polymarket:0xa3b36b2d6104d34af4e6c6215fc818e43352e78a748fbfb0b85e3a35f71dec9a | verified_training_ready |
+| polymarket:0x5e464d85eb49f22d876f3ed6168a7db5e2288e9ae1eb91effd2758e994676f86 | verified_training_ready |
+| polymarket:0x2e4b58fc18dbffd74d5275d89fb076943f21992763c45dcadd81391b83bde13c | verified_training_ready |
+| polymarket:0x80b3af88cb991980e8da1ce86b9794a0957f96ec98c29319dd7ba65e9744d82b | verified_training_ready |
+| polymarket:0x73d8a8208d23a74937d114a713d6a56cd4161a1068056c52ac74c8419c99da7c | verified_training_ready |
+| polymarket:0xdf9bf27ee5757c55b44b8b9826ddc9ec3a8809aa3278634c45edbb7fc8f1a3e3 | verified_training_ready |
+| polymarket:0x023a8c2fd2a78c29c9748a44205e2cbe624d86c11ee41b81d4067ddbbf2a135f | verified_training_ready |
+| polymarket:0x7b22caeed454d3c7dbd07b83d8255c74e1482c4f958b4ba4dd0c27b864cd47a2 | verified_training_ready |
+| polymarket:0x6114306f724135bd1db2f5f3169386decf18f618653c196ef0a6c1afd27f4c73 | verified_training_ready |
+| polymarket:0x8ee27c276a1bee094293751285d8a6697674b023196cb21fdd14bf3ca12f6ec0 | verified_training_ready |
+| polymarket:0x1a01bf78f56a507fcb666d564d8c8b91b0750679163ed6e96746102c9b7d285d | verified_training_ready |
+| polymarket:0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2 | verified_training_ready |
+| polymarket:0xf19d6b617a3c6382448444824b42ba172be2d88b8a1491f7dfc7be6327e510a1 | verified_training_ready |
+| polymarket:0xd15f77a921a1c8f807ce2c53a5c24a60876ed383c429445cd7f380a5ec8fe9ea | verified_training_ready |
+| polymarket:0x30d4a64f70d80faee66508a797b347ef65e63913e4200bca954718fc824ea10e | verified_training_ready |
+| polymarket:0xc7bc5d759ecbd05cfbf3b41ec98f1cd7ab306234bf76fd6c1768d3be1d6b9e76 | verified_training_ready |
+| polymarket:0x9b609d94cd0e303bf36f68a422a93f7dad9f58a2f8e4212eef51eed93480f323 | verified_training_ready |
+| kalshi:KXQUEBECASSEMBLY-26OCT05-PQ | verified_training_ready |
+| polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825 | verified_training_ready |
+| polymarket:0x7441be9aee85e1c6d85961ca75a9439c0c377f721069e0a93db018cd0220fc14 | verified_training_ready |
+| polymarket:0xdeb647fdf84101019b915355e56168e6f629e2399763b2c32f86ce63476d8252 | verified_training_ready |
+| polymarket:0xdade564249db4b9daad8e06c21e06e2760c7c640b2be1c7016baa48bbfef83d9 | verified_training_ready |
+| polymarket:0x2cd24d17f5680dc6e7b7d67c712a223ae85550745597e81bd2d2b8d073443951 | verified_training_ready |
+| polymarket:0x5418339990df624d3dab616d24b999b1b2adc81d5188c3291c4abcba3edd3e52 | verified_training_ready |
+| polymarket:0x6b2696a265decb06d8b9cd4c2316f8d19e20b0faaebdfbf89008d79443e42898 | verified_training_ready |
+| polymarket:0x403a2992ce3adb0df0af7054074191b5dffe20fbd3bdcd4b993224529f6d4e4b | verified_training_ready |
+| polymarket:0x71ee9c148f0e2b386ba959aca5954c5e6c428695bf1a5fca0af9194f40487758 | verified_training_ready |
+| polymarket:0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e | verified_training_ready |

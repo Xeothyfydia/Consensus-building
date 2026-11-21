@@ -1,5 +1,6 @@
 """Event-specific evidence decisions, with reusable source identity helpers."""
 import json
+import datetime as dt
 from pathlib import Path
 from lifecycle_source_integrity import inspect_source
 from verify_simple_forecasting_events import BASE, OUT, ROOT, fingerprint, digest, build, check_source
@@ -36,13 +37,19 @@ def legacy_outcome(key):
 def admit(key,background_sources,claims,outcome_sources,stop,match,outcome,adequacy,limits=None,context_level='event_specific_context',label_evidence_kind='primary_document',criteria_erratum=None):
     original=next(r for r in map(json.loads,(BASE/'event_inputs.jsonl').read_text().splitlines()) if r['event_key']==key)
     audit=next(r for r in map(json.loads,(BASE/'provenance_and_labels_DO_NOT_PROMPT.jsonl').read_text().splitlines()) if r['event_key']==key)
-    review=dict(event_key=key,status='verified_training_ready',reviewed_at='2026-11-20',reviewer='AI-curator source/criteria review; not independent human certification',input_sha256=fingerprint(original),criteria_sha256=digest(original['resolution_criteria'].encode()),label=audit['label'],forecast_stop_exclusive_utc=stop,target_match_explanation=match,outcome_explanation=outcome,background_sufficiency_explanation=adequacy,context_coverage_level=context_level,label_evidence_kind=label_evidence_kind,background_sources=background_sources,background_claims=claims,outcome_sources=outcome_sources,verified_background='\n\n'.join(c['text']+' ['+', '.join(c['source_ids'])+']' for c in claims),limitations=limits or ['Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction.'])
+    review=dict(event_key=key,status='verified_training_ready',reviewed_at=dt.datetime.now(dt.timezone.utc).date().isoformat(),reviewer='AI-curator source/criteria review; not independent human certification',input_sha256=fingerprint(original),criteria_sha256=digest(original['resolution_criteria'].encode()),label=audit['label'],forecast_stop_exclusive_utc=stop,target_match_explanation=match,outcome_explanation=outcome,background_sufficiency_explanation=adequacy,context_coverage_level=context_level,label_evidence_kind=label_evidence_kind,background_sources=background_sources,background_claims=claims,outcome_sources=outcome_sources,verified_background='\n\n'.join(c['text']+' ['+', '.join(c['source_ids'])+']' for c in claims),limitations=limits or ['Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction.'])
     if criteria_erratum:review['criteria_erratum']=criteria_erratum
     from verify_simple_forecasting_events import validate_review
     validate_review(review,original,audit)
     path=OUT/'event_reviews_DO_NOT_PROMPT.json';previous=json.loads(path.read_text()) if path.exists() else []
     previous=[r for r in previous if r['event_key']!=key];previous.append(review);path.write_text(json.dumps(previous,indent=2,ensure_ascii=False)+'\n')
-    build()
+    summary=build()
+    results=json.loads((OUT/'verification_results_DO_NOT_PROMPT.json').read_text())
+    result=next((r for r in results if r['event_key']==key),None)
+    if summary['failed_reviews'] or not result or result['status']!='verified_training_ready':
+        raise ValueError('Export verification failed; finish this event before advancing')
+    if not any(json.loads(line)['event_key']==key for line in (OUT/'event_inputs.jsonl').read_text().splitlines()):
+        raise ValueError('Event missing from verified inputs; do not advance')
     print('Completed individual review:',key)
     return review
 

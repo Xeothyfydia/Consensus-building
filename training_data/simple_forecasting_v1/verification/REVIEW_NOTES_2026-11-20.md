@@ -39,3 +39,20 @@ Two new independent monetary-policy families passed event-specific review:
 These use `primary_document_and_native_settlement`: primary policy decisions and explicit native settlements are both checked. Outcome material remains outside forecast inputs. Dated version-specific releases are not represented as contemporaneous archive captures. The BOJ English Outlook is dated August 3 for availability, not backdated to its July title.
 
 The verified subset now contains **102 questions in eight conservative families**, with **98 train / 3 validation / 1 test**. The original family splits are preserved. This is still heavily concentrated in US-election questions and is not a sufficiently diverse accuracy benchmark. Training remains paused. Next priorities are other countries’ politics, diplomacy/conflict and public health, subject to the same per-event source and temporal checks; no pending record is approved merely to meet a diversity quota.
+
+
+## Sequential continuation through November 21
+
+Training remains explicitly paused. The verified subset is now **148 questions in 22 conservative families**: 117 train / 27 validation / 4 test. **225 of 373 candidates remain pending**; this is not a completed corpus-wide verification. The held-out families remain too few for a credible comparative accuracy claim. No model calls or training were run.
+
+Since the prior committed 102-question subset, 46 additional questions passed individual review. They cover Sweden, Latvia, German state elections, South Korea, Serbia, Brazil, Quebec, Peru, Morocco, Ecuador, Romania, NATO attendance, US–China tariffs, Fed decisions and public health. Related platform questions stay in their original conservative family and split.
+
+Each successful admission validates sources and temporal cutoffs, builds exports, then checks that the event is present in verified inputs with no failed reviews before the sequence advances. Source hashes and support locators are rechecked on rebuild. Review dates for new records now use the actual UTC date rather than a fixed November 20 string.
+
+The CDC measles example includes a September 26 Wayback capture of the September 24 counter: 3,659 confirmed cases, below the 5,000 threshold before the forecast. The body must match both the local SHA256 and the CDX SHA1 digest; exact original URL, capture timestamp, HTTP status, and unredirected raw replay are bound together. An August 27 primary MMWR provides reporting-delay context. Archive availability is source-specific: the CDC requests succeeded while a Quebec Wikipedia CDX request returned 503; pinned revision access subsequently supplied Quebec context. A prior Wikipedia 429 was respected rather than bypassed.
+
+Three Quebec records retain a narrowly reviewed descriptive chamber-size erratum (125→127), supported by a pre-forecast revision and a June 15 election-authority release. No party, seat-plurality target, tie-break or deadline changes. Original frozen criteria remain preserved. A proposed Kalshi label correction was rejected because the original audit label was already Yes: **no label correction was applied**.
+
+Two other native-description differences are narrowly bound: Trump→Donald Trump for one exact NATO condition, and a tariff deadline template independently bound to the exact December 31 Eastern-time endDate for one exact condition. Other question/rule mismatches continue to fail closed.
+
+Background coverage varies. Some records have primary economic/public-health context or archived campaign reporting; others have only dated institutional, party, incumbent or prior-election context. Those limitations remain in each audit. Native-platform settlement verification does not claim an independent official recount, exhaustive proof of a negative, or reconstruction of the first-public second of every outcome.

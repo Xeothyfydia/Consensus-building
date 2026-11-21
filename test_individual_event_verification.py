@@ -82,13 +82,41 @@ class IndividualEventVerificationTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'not before forecast'):check_source(source,'2026-04-01T00:00:00Z')
   bad=copy.deepcopy(source);bad['wiki_revision_id']+=1
   with self.assertRaisesRegex(ValueError,'identity mismatch'):check_source(bad,'2026-05-01T00:00:00Z')
+ def test_cdx_archive_bytes_identity_and_timing_are_bound(self):
+  source=next(s for r in self.reviews for s in r['background_sources'] if s['availability_kind']=='cdx_bound_capture')
+  self.assertTrue(check_source(source,'2026-09-27T00:00:00Z'))
+  bad=copy.deepcopy(source);bad['capture_timestamp']='20260925233602'
+  with self.assertRaisesRegex(ValueError,'CDX capture identity'):check_source(bad,'2026-09-27T00:00:00Z')
+  bad=copy.deepcopy(source);bad['replay_final_url']=source['source_url']
+  with self.assertRaisesRegex(ValueError,'redirected or mismatched'):check_source(bad,'2026-09-27T00:00:00Z')
+  bad=copy.deepcopy(source);bad['cdx_payload_sha256']='0'*64
+  with self.assertRaisesRegex(ValueError,'CDX metadata hash'):check_source(bad,'2026-09-27T00:00:00Z')
+  with self.assertRaisesRegex(ValueError,'not before forecast'):check_source(source,'2026-09-26T00:00:00Z')
+ def test_quebec_erratum_cannot_change_target_or_drop_evidence(self):
+  r=copy.deepcopy(next(r for r in self.reviews if r.get('criteria_erratum',{}).get('kind')=='quebec_2026_descriptive_chamber_size'));key=r['event_key']
+  self.assertTrue(validate_review(r,self.inputs[key],self.audits[key]))
+  bad=copy.deepcopy(r);bad['criteria_erratum']['corrected_resolution_criteria']+=' The largest coalition also counts.'
+  with self.assertRaisesRegex(ValueError,'exceeds reviewed Quebec'):validate_review(bad,self.inputs[key],self.audits[key])
+  bad=copy.deepcopy(r);bad['criteria_erratum']['supporting_sources']=bad['criteria_erratum']['supporting_sources'][:1]
+  with self.assertRaisesRegex(ValueError,'requires primary and pinned'):validate_review(bad,self.inputs[key],self.audits[key])
+ def test_native_name_and_deadline_mappings_remain_narrow(self):
+  from verify_diverse_elections import exact_native
+  keys=['polymarket:0x71ee9c148f0e2b386ba959aca5954c5e6c428695bf1a5fca0af9194f40487758','polymarket:0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e']
+  for key in keys:
+   original=self.inputs[key]
+   source,market=exact_native(original)
+   self.assertEqual(market['conditionId'],key.split(':',1)[1])
+   bad=copy.deepcopy(original);bad['question']+=' or another event?'
+   with self.assertRaisesRegex(ValueError,'Question mismatch'):exact_native(bad)
+   bad=copy.deepcopy(original);bad['resolution_criteria']+=' An unrelated agreement also counts.'
+   with self.assertRaisesRegex(ValueError,'criteria differ'):exact_native(bad)
  def test_candidate_exports_are_not_active_training(self):
   registry=json.loads((ROOT/'training_data/ACTIVE_CORPUS.json').read_text())
   self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1/verification')
   self.assertIn('/verification/',registry['active_dataset']['approved_export'])
   status=json.loads((OUT/'STATUS.json').read_text())
   self.assertEqual(status['verified_ready_questions']+status['pending_questions'],373)
-  self.assertFalse(status['training_started']);self.assertEqual(status['failed_reviews'],0)
+  self.assertTrue(status['training_paused']);self.assertFalse(status['training_started']);self.assertEqual(status['failed_reviews'],0)
   base=json.loads((BASE/'STATUS.json').read_text());self.assertFalse(base['training_data_ready'])
 
 if __name__=='__main__':unittest.main()
