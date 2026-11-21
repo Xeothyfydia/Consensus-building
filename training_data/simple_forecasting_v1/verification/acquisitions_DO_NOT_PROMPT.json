@@ -3801,5 +3801,243 @@
     "content_type": "application/json",
     "last_modified_claim": null,
     "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://www.elections.alaska.gov/results/26GENR/data/results.pdf",
+    "purpose": "outcome",
+    "status": "retrieval_failed",
+    "error": "HTTP Error 404: Not Found",
+    "retrieved_at_utc": "2026-11-21T14:41:28.181621+00:00"
+  },
+  {
+    "source_url": "https://www.elections.alaska.gov/election-results/",
+    "final_url": "https://www.elections.alaska.gov/election-results/",
+    "purpose": "outcome_discovery",
+    "payload_file": "work/simple_forecasting/verification_sources/8dd2c8e79c71d3b184b0e2b51298114d4d5847e260cedbb96ef4d23b2fcbe0cd.bin",
+    "payload_sha256": "8dd2c8e79c71d3b184b0e2b51298114d4d5847e260cedbb96ef4d23b2fcbe0cd",
+    "retrieved_at_utc": "2026-11-21T14:41:38.507456+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "last_modified_claim": "Sat, 21 Nov 2026 05:07:15 GMT",
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
+    "final_url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/6a8315ec13227d1cc8db32181fc2b475c3aa50ba9b88cddc1a8d1834cf5384cc.bin",
+    "payload_sha256": "6a8315ec13227d1cc8db32181fc2b475c3aa50ba9b88cddc1a8d1834cf5384cc",
+    "retrieved_at_utc": "2026-11-21T14:42:09.790320+00:00",
+    "content_type": "application/pdf",
+    "last_modified_claim": "Thu, 19 Nov 2026 02:58:12 GMT",
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=2026+Russian+legislative+election&rvprop=ids%7Ctimestamp&rvstart=2026-06-21T00%3A05%3A23%2B00%3A00&rvlimit=1&format=json",
+    "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=2026+Russian+legislative+election&rvprop=ids%7Ctimestamp&rvstart=2026-06-21T00%3A05%3A23%2B00%3A00&rvlimit=1&format=json",
+    "purpose": "historical_revision_discovery",
+    "payload_file": "work/simple_forecasting/verification_sources/d016f6fd8439afbd26b0d0a35bcdd907bb94f8f56a6067c583a0601a5f9daf12.bin",
+    "payload_sha256": "d016f6fd8439afbd26b0d0a35bcdd907bb94f8f56a6067c583a0601a5f9daf12",
+    "retrieved_at_utc": "2026-11-21T14:43:02.947629+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+    "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+    "purpose": "pre_forecast_background",
+    "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+    "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+    "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x65d9ff5dd4b1cd8974f14335c2bd1fc5f133c1228aeb6e5d83c80f7432a120f0&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x65d9ff5dd4b1cd8974f14335c2bd1fc5f133c1228aeb6e5d83c80f7432a120f0&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/3aaad03a7c090221daa57cdf0ee0ab613131b49f7d4e6eac93155df7586ea6ac.bin",
+    "payload_sha256": "3aaad03a7c090221daa57cdf0ee0ab613131b49f7d4e6eac93155df7586ea6ac",
+    "retrieved_at_utc": "2026-11-21T14:43:03.759731+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/76aaf3064f5eb750074f752721cb31209935cf53c3e884e4bdfa21f6ec8b64be.bin",
+    "payload_sha256": "76aaf3064f5eb750074f752721cb31209935cf53c3e884e4bdfa21f6ec8b64be",
+    "retrieved_at_utc": "2026-11-21T14:44:10.075028+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x94ffc785f73c9d70c0c9550b2412842d025d20d02f9e9e20a18cc4598944cbc5&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x94ffc785f73c9d70c0c9550b2412842d025d20d02f9e9e20a18cc4598944cbc5&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/6213dca6567ffcd6158824597ae11c711769795db853f7a0016d6e549903a91f.bin",
+    "payload_sha256": "6213dca6567ffcd6158824597ae11c711769795db853f7a0016d6e549903a91f",
+    "retrieved_at_utc": "2026-11-21T14:44:16.889750+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x8c48f3acf4177b5ceb012a8a2dc7a9c219eeae4a032d6ddcbc3c2ffab907439a&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x8c48f3acf4177b5ceb012a8a2dc7a9c219eeae4a032d6ddcbc3c2ffab907439a&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/06ca88ee46c6b6c43aa06de99555529b76056417969619b2d8ea23793110c2f4.bin",
+    "payload_sha256": "06ca88ee46c6b6c43aa06de99555529b76056417969619b2d8ea23793110c2f4",
+    "retrieved_at_utc": "2026-11-21T14:44:23.883078+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/932b7b0d4c5890bbb8d077a9e481923e7221d47e60d533f5456d7586978db141.bin",
+    "payload_sha256": "932b7b0d4c5890bbb8d077a9e481923e7221d47e60d533f5456d7586978db141",
+    "retrieved_at_utc": "2026-11-21T14:44:30.799494+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x112fc8452dde2a783a2dc139bae65454a317532858336b61ad6744d63b1bb569&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x112fc8452dde2a783a2dc139bae65454a317532858336b61ad6744d63b1bb569&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/174022d25146e6327aaa52902065e33a6e20ca3a0979a098d4b016424aedb4bf.bin",
+    "payload_sha256": "174022d25146e6327aaa52902065e33a6e20ca3a0979a098d4b016424aedb4bf",
+    "retrieved_at_utc": "2026-11-21T14:44:37.338705+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x5b14589f33d6496a9e235856d2a4d1b82f50cd36006ebcdef44bcbf9915a643a&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x5b14589f33d6496a9e235856d2a4d1b82f50cd36006ebcdef44bcbf9915a643a&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/85ece34e1069567acb5c0b902c6ac67bc790a007cc77508bb0a090df12d377f6.bin",
+    "payload_sha256": "85ece34e1069567acb5c0b902c6ac67bc790a007cc77508bb0a090df12d377f6",
+    "retrieved_at_utc": "2026-11-21T14:45:40.278673+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd78b6917ee08627da7a527ed3b18700b5479da7b241ce1264cf1a8da806caf72&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd78b6917ee08627da7a527ed3b18700b5479da7b241ce1264cf1a8da806caf72&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/992146d7f33381f66459a9d0179852a1c625324ddcdf8bf072961f9bbf597ad4.bin",
+    "payload_sha256": "992146d7f33381f66459a9d0179852a1c625324ddcdf8bf072961f9bbf597ad4",
+    "retrieved_at_utc": "2026-11-21T14:45:47.042151+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7b91997c6c8ca00643ab322f63af50acf1a0e9b86be130b67e5a19005215e252&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7b91997c6c8ca00643ab322f63af50acf1a0e9b86be130b67e5a19005215e252&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/09ce8e05140411836789c9d8be5814a3db49db18ad2785f69d36489e0f6a7142.bin",
+    "payload_sha256": "09ce8e05140411836789c9d8be5814a3db49db18ad2785f69d36489e0f6a7142",
+    "retrieved_at_utc": "2026-11-21T14:45:53.308943+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/0c142150b8e873a384f87dfd793b28cd84ad8ed1dd702fcc7f96b82cecafb2c7.bin",
+    "payload_sha256": "0c142150b8e873a384f87dfd793b28cd84ad8ed1dd702fcc7f96b82cecafb2c7",
+    "retrieved_at_utc": "2026-11-21T14:45:59.361024+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=China%E2%80%93Russia+relations&rvprop=ids%7Ctimestamp&rvstart=2026-05-10T00%3A07%3A31%2B00%3A00&rvlimit=1&format=json",
+    "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=China%E2%80%93Russia+relations&rvprop=ids%7Ctimestamp&rvstart=2026-05-10T00%3A07%3A31%2B00%3A00&rvlimit=1&format=json",
+    "purpose": "historical_revision_discovery",
+    "payload_file": "work/simple_forecasting/verification_sources/708e8294e9f6e9dd616460fef68c7de8cd2554737340d306d54149afb10e2d57.bin",
+    "payload_sha256": "708e8294e9f6e9dd616460fef68c7de8cd2554737340d306d54149afb10e2d57",
+    "retrieved_at_utc": "2026-11-21T14:46:28.286699+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348753189&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+    "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348753189&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+    "purpose": "pre_forecast_background",
+    "payload_file": "work/simple_forecasting/verification_sources/fe40d5219cbfc953c0538d8f1f9472d9c3d9e28e1df0ef8e980c0e3fd2d8af0a.bin",
+    "payload_sha256": "fe40d5219cbfc953c0538d8f1f9472d9c3d9e28e1df0ef8e980c0e3fd2d8af0a",
+    "retrieved_at_utc": "2026-11-21T14:46:28.840562+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6&closed=true",
+    "final_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6&closed=true",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/bd4af90d0cc3062a5cb4e8b34e2b8ff5d8431596a93f0e0cdaa6987d5ef8ff24.bin",
+    "payload_sha256": "bd4af90d0cc3062a5cb4e8b34e2b8ff5d8431596a93f0e0cdaa6987d5ef8ff24",
+    "retrieved_at_utc": "2026-11-21T14:46:29.462440+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.manifold.markets/v0/market/ZQvUHx5d2tphDz1tJSMM",
+    "final_url": "https://api.manifold.markets/v0/market/ZQvUHx5d2tphDz1tJSMM",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/0c676a9dd96ed12831d4dd8735fef0dffb4dbad7b0ebef1494ab10a821038c96.bin",
+    "payload_sha256": "0c676a9dd96ed12831d4dd8735fef0dffb4dbad7b0ebef1494ab10a821038c96",
+    "retrieved_at_utc": "2026-11-21T14:47:43.735161+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Russia+Ukraine+peace+negotiations&srlimit=4&format=json",
+    "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Russia+Ukraine+peace+negotiations&srlimit=4&format=json",
+    "purpose": "title_discovery",
+    "payload_file": "work/simple_forecasting/verification_sources/725938f9cd561edcb4349c9911b3d18b04a7e0ca2000e0f139311774ea0c85ba.bin",
+    "payload_sha256": "725938f9cd561edcb4349c9911b3d18b04a7e0ca2000e0f139311774ea0c85ba",
+    "retrieved_at_utc": "2026-11-21T14:48:06.258416+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Peace+negotiations+in+the+Russo-Ukrainian+war+%282022%E2%80%93present%29&rvprop=ids%7Ctimestamp&rvstart=2026-05-10T00%3A07%3A31%2B00%3A00&rvlimit=1&format=json",
+    "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Peace+negotiations+in+the+Russo-Ukrainian+war+%282022%E2%80%93present%29&rvprop=ids%7Ctimestamp&rvstart=2026-05-10T00%3A07%3A31%2B00%3A00&rvlimit=1&format=json",
+    "purpose": "historical_revision_discovery",
+    "payload_file": "work/simple_forecasting/verification_sources/af6f1782240c0cdb2c4f75c6224e9582dcd8414aec79644976ff8fdd0f8b9dbd.bin",
+    "payload_sha256": "af6f1782240c0cdb2c4f75c6224e9582dcd8414aec79644976ff8fdd0f8b9dbd",
+    "retrieved_at_utc": "2026-11-21T14:48:21.369856+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353302809&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+    "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353302809&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+    "purpose": "pre_forecast_background",
+    "payload_file": "work/simple_forecasting/verification_sources/c2bb66f437a2f99f2de3521c93b588e606645eb27d69a089ed52085489a93d31.bin",
+    "payload_sha256": "c2bb66f437a2f99f2de3521c93b588e606645eb27d69a089ed52085489a93d31",
+    "retrieved_at_utc": "2026-11-21T14:48:21.877277+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
   }
 ]

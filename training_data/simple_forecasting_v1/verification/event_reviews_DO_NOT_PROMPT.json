@@ -14261,5 +14261,1136 @@
       "Minimal historical incumbent context, not a full candidate/polling dossier.",
       "Native creator settlement verified, not an independent official state certification audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x65d9ff5dd4b1cd8974f14335c2bd1fc5f133c1228aeb6e5d83c80f7432a120f0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "347a97b299b6d54f673b0aba01e7f3e41ef1d65c64283633ee9536253ea8e2e6",
+    "criteria_sha256": "2cf4e3f1de9cbd603cabc26b5856b4ec673824f4715e69e901e48cce5ee231a4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3aaad03a7c09",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x65d9ff5dd4b1cd8974f14335c2bd1fc5f133c1228aeb6e5d83c80f7432a120f0&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/3aaad03a7c090221daa57cdf0ee0ab613131b49f7d4e6eac93155df7586ea6ac.bin",
+        "payload_sha256": "3aaad03a7c090221daa57cdf0ee0ab613131b49f7d4e6eac93155df7586ea6ac",
+        "retrieved_at_utc": "2026-11-21T14:43:03.759731+00:00",
+        "support_quotes": [
+          "0x65d9ff5dd4b1cd8974f14335c2bd1fc5f133c1228aeb6e5d83c80f7432a120f0",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0b2d8d9d3299fb1047697b0861d73f4e54a228a782cae15c72685a87c2306078",
+    "criteria_sha256": "609b5829e7184b8a6be3628e89544ec7f03dad633cff987e7015af1dd239f08b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"1\", \"0\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-76aaf3064f5e",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/76aaf3064f5eb750074f752721cb31209935cf53c3e884e4bdfa21f6ec8b64be.bin",
+        "payload_sha256": "76aaf3064f5eb750074f752721cb31209935cf53c3e884e4bdfa21f6ec8b64be",
+        "retrieved_at_utc": "2026-11-21T14:44:10.075028+00:00",
+        "support_quotes": [
+          "0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x94ffc785f73c9d70c0c9550b2412842d025d20d02f9e9e20a18cc4598944cbc5",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5a5fbb82f21a6f2756102a3b5dd99329c439997e57320a7d6518b59251db5d19",
+    "criteria_sha256": "4ddfa0cac3db8774ea00317076b73f96f35493d3b9e707768c09072ad94f4a11",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is the greatest resulting State Duma seat total, not the greatest increase in seats, popular-vote percentage alone, or government participation. The frozen tie and coalition provisions remain controlling.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"1\", \"0\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is the greatest resulting State Duma seat total, not the greatest increase in seats, popular-vote percentage alone, or government participation. The frozen tie and coalition provisions remain controlling.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6213dca6567f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x94ffc785f73c9d70c0c9550b2412842d025d20d02f9e9e20a18cc4598944cbc5&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/6213dca6567ffcd6158824597ae11c711769795db853f7a0016d6e549903a91f.bin",
+        "payload_sha256": "6213dca6567ffcd6158824597ae11c711769795db853f7a0016d6e549903a91f",
+        "retrieved_at_utc": "2026-11-21T14:44:16.889750+00:00",
+        "support_quotes": [
+          "0x94ffc785f73c9d70c0c9550b2412842d025d20d02f9e9e20a18cc4598944cbc5",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is the greatest resulting State Duma seat total, not the greatest increase in seats, popular-vote percentage alone, or government participation. The frozen tie and coalition provisions remain controlling. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x8c48f3acf4177b5ceb012a8a2dc7a9c219eeae4a032d6ddcbc3c2ffab907439a",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d54c7ebe5c9c5ecc592b6715e07f54afa3d10a871a8fde88b2aae43e13b1c050",
+    "criteria_sha256": "609b5829e7184b8a6be3628e89544ec7f03dad633cff987e7015af1dd239f08b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-06ca88ee46c6",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x8c48f3acf4177b5ceb012a8a2dc7a9c219eeae4a032d6ddcbc3c2ffab907439a&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/06ca88ee46c6b6c43aa06de99555529b76056417969619b2d8ea23793110c2f4.bin",
+        "payload_sha256": "06ca88ee46c6b6c43aa06de99555529b76056417969619b2d8ea23793110c2f4",
+        "retrieved_at_utc": "2026-11-21T14:44:23.883078+00:00",
+        "support_quotes": [
+          "0x8c48f3acf4177b5ceb012a8a2dc7a9c219eeae4a032d6ddcbc3c2ffab907439a",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6ba395ac85f7e8922b2ce138e174750c852a6042b171aab200b0b3f8b967b4da",
+    "criteria_sha256": "609b5829e7184b8a6be3628e89544ec7f03dad633cff987e7015af1dd239f08b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-932b7b0d4c58",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/932b7b0d4c5890bbb8d077a9e481923e7221d47e60d533f5456d7586978db141.bin",
+        "payload_sha256": "932b7b0d4c5890bbb8d077a9e481923e7221d47e60d533f5456d7586978db141",
+        "retrieved_at_utc": "2026-11-21T14:44:30.799494+00:00",
+        "support_quotes": [
+          "0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x112fc8452dde2a783a2dc139bae65454a317532858336b61ad6744d63b1bb569",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "db728d17f12cf24c7d305869a27ab936d5b96b46e64bc685cd52239e2e92545f",
+    "criteria_sha256": "2cf4e3f1de9cbd603cabc26b5856b4ec673824f4715e69e901e48cce5ee231a4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-174022d25146",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x112fc8452dde2a783a2dc139bae65454a317532858336b61ad6744d63b1bb569&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/174022d25146e6327aaa52902065e33a6e20ca3a0979a098d4b016424aedb4bf.bin",
+        "payload_sha256": "174022d25146e6327aaa52902065e33a6e20ca3a0979a098d4b016424aedb4bf",
+        "retrieved_at_utc": "2026-11-21T14:44:37.338705+00:00",
+        "support_quotes": [
+          "0x112fc8452dde2a783a2dc139bae65454a317532858336b61ad6744d63b1bb569",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x5b14589f33d6496a9e235856d2a4d1b82f50cd36006ebcdef44bcbf9915a643a",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "df87b806e6b9d79f9d315e870c03981b89a67269832adb439b5bfb2bd9a330cc",
+    "criteria_sha256": "e50b6f127f7290d6b7e1c5e4aeecefed8722779b1961c47fe2c5e7cf4719750a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is exactly third place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is exactly third place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-85ece34e1069",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x5b14589f33d6496a9e235856d2a4d1b82f50cd36006ebcdef44bcbf9915a643a&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/85ece34e1069567acb5c0b902c6ac67bc790a007cc77508bb0a090df12d377f6.bin",
+        "payload_sha256": "85ece34e1069567acb5c0b902c6ac67bc790a007cc77508bb0a090df12d377f6",
+        "retrieved_at_utc": "2026-11-21T14:45:40.278673+00:00",
+        "support_quotes": [
+          "0x5b14589f33d6496a9e235856d2a4d1b82f50cd36006ebcdef44bcbf9915a643a",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is exactly third place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xd78b6917ee08627da7a527ed3b18700b5479da7b241ce1264cf1a8da806caf72",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7ce9fadac9c95c14f370f2440ecf6dfb2bcc87d0f8dfdd58aa2d2b15cffbb54d",
+    "criteria_sha256": "2cf4e3f1de9cbd603cabc26b5856b4ec673824f4715e69e901e48cce5ee231a4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-992146d7f333",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd78b6917ee08627da7a527ed3b18700b5479da7b241ce1264cf1a8da806caf72&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/992146d7f33381f66459a9d0179852a1c625324ddcdf8bf072961f9bbf597ad4.bin",
+        "payload_sha256": "992146d7f33381f66459a9d0179852a1c625324ddcdf8bf072961f9bbf597ad4",
+        "retrieved_at_utc": "2026-11-21T14:45:47.042151+00:00",
+        "support_quotes": [
+          "0xd78b6917ee08627da7a527ed3b18700b5479da7b241ce1264cf1a8da806caf72",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is exactly second place by total State Duma seats won, not seat gains or participation in government. The frozen ranking uses valid votes then listed abbreviations to break a seat tie, and preserves the coalition clauses. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7b91997c6c8ca00643ab322f63af50acf1a0e9b86be130b67e5a19005215e252",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d60b8ad7c8f42c9bfb6671c0d4a61f30adbeca35c4d3d865d22cd6971fbd78a2",
+    "criteria_sha256": "609b5829e7184b8a6be3628e89544ec7f03dad633cff987e7015af1dd239f08b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-09ce8e051404",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7b91997c6c8ca00643ab322f63af50acf1a0e9b86be130b67e5a19005215e252&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/09ce8e05140411836789c9d8be5814a3db49db18ad2785f69d36489e0f6a7142.bin",
+        "payload_sha256": "09ce8e05140411836789c9d8be5814a3db49db18ad2785f69d36489e0f6a7142",
+        "retrieved_at_utc": "2026-11-21T14:45:53.308943+00:00",
+        "support_quotes": [
+          "0x7b91997c6c8ca00643ab322f63af50acf1a0e9b86be130b67e5a19005215e252",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is greatest net seat gain compared with the composition before the election, not the largest resulting seat total. The earlier 2021 result and a June snapshot must not be substituted for the actual pre-election baseline. The frozen valid-vote and abbreviation tie-breakers remain controlling. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9cf82206f258b117d81d771ae21af690c554fedccab5102135c29676ab387667",
+    "criteria_sha256": "4ddfa0cac3db8774ea00317076b73f96f35493d3b9e707768c09072ad94f4a11",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The exact condition, question and full frozen native criteria match. The target is the greatest resulting State Duma seat total, not the greatest increase in seats, popular-vote percentage alone, or government participation. The frozen tie and coalition provisions remain controlling.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with settlement vector [\"0\", \"1\"], matching the provider label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast electoral-system and party/seat history establishes the relevant quantities while separating prior-election totals, historical composition, seat gains and final seat rank.",
+    "context_coverage_level": "historical_duma_system_and_seat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1360274724",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360274724&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0.bin",
+        "payload_sha256": "25573cf0f1718a0e9e60239eb2501b444aa29d41f14219b132dcb3d5e49826a0",
+        "retrieved_at_utc": "2026-11-21T14:43:03.347486+00:00",
+        "support_quotes": [
+          "| election_date = 20 September 2026",
+          "| seats_for_election = All 450 seats to the [[State Duma]]",
+          "| party1 = United Russia",
+          "| last_election1 = 324 seats, 49.82%",
+          "| party2 = Communist Party of the Russian Federation",
+          "| last_election2 = 57 seats, 18.93%",
+          "| party3 = Liberal Democratic Party of Russia",
+          "| last_election3 = 21 seats, 7.55%",
+          "| party4 = A Just Russia",
+          "| last_election4 = 27 seats, 7.46%",
+          "| party5 = New People (political party)",
+          "| last_election5 = 13 seats, 5.32%",
+          "| seats_before1 = 315",
+          "Half of the seats (225) are elected by [[party-list proportional representation]] with a 5% [[electoral threshold]]",
+          "The other half elected in 225 [[Constituencies of Russia|single-member constituencies]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1360274724,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360274724"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      },
+      {
+        "text": "The target is the greatest resulting State Duma seat total, not the greatest increase in seats, popular-vote percentage alone, or government participation. The frozen tie and coalition provisions remain controlling.",
+        "source_ids": [
+          "wiki-68779631-1360274724"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0c142150b8e8",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/0c142150b8e873a384f87dfd793b28cd84ad8ed1dd702fcc7f96b82cecafb2c7.bin",
+        "payload_sha256": "0c142150b8e873a384f87dfd793b28cd84ad8ed1dd702fcc7f96b82cecafb2c7",
+        "retrieved_at_utc": "2026-11-21T14:45:59.361024+00:00",
+        "support_quotes": [
+          "0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast June overview scheduled Russia’s State Duma election for September 20, 2026 for all 450 seats. It described a parallel system: 225 party-list proportional seats with a 5% threshold and 225 single-member constituencies. A national party-list vote share is therefore not itself a total-seat forecast. [wiki-68779631-1360274724]\n\nThe overview recorded 2021 election seat totals of United Russia 324, KPRF 57, LDPR 21, A Just Russia 27 and New People 13. It separately recorded United Russia with 315 seats in its pre-election-composition field. Those are different historical measures: the June page is not a certified September baseline, and no later seat change or defection is inferred from it. [wiki-68779631-1360274724]\n\nThe target is the greatest resulting State Duma seat total, not the greatest increase in seats, popular-vote percentage alone, or government participation. The frozen tie and coalition provisions remain controlling. [wiki-68779631-1360274724]",
+    "limitations": [
+      "Historical institutional/party context rather than a full campaign, polling or election-integrity assessment.",
+      "Native contract settlement verified, not an independent official count or recomputation of seat gains.",
+      "All related Russian national-election contracts remain in their conservative existing family and split."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6a69fe892c931673e8f7631991165b0e2f4482558fbdfac00364cf2820512e2d",
+    "criteria_sha256": "647eac76c18a16812d7ccba292035827c36794a9230b5927d258b097453c12b7",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-20T00:00:00Z",
+    "target_match_explanation": "The exact native condition, question and full frozen criteria match Putin physically entering Chinese land or maritime territory by the May deadline, explicitly excluding airspace-only travel.",
+    "outcome_explanation": "The exact market is closed and UMA-resolved Yes on May 20, matching the provider label. A prior Xi visit or announcement is not used as outcome proof.",
+    "background_sufficiency_explanation": "Pinned pre-forecast bilateral institutions and prior leader-level diplomacy establish the setting, while the exact physical-entry criterion remains explicit.",
+    "context_coverage_level": "historical_bilateral_diplomatic_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-30964882-1348753189",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348753189&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/fe40d5219cbfc953c0538d8f1f9472d9c3d9e28e1df0ef8e980c0e3fd2d8af0a.bin",
+        "payload_sha256": "fe40d5219cbfc953c0538d8f1f9472d9c3d9e28e1df0ef8e980c0e3fd2d8af0a",
+        "retrieved_at_utc": "2026-11-21T14:46:28.840562+00:00",
+        "support_quotes": [
+          "Treaty of Good-Neighborliness and Friendly Cooperation",
+          "in 2001",
+          "The two countries cooperate through multilateral organizations",
+          "[[Shanghai Cooperation Organisation]]",
+          "[[BRICS]]",
+          "state visit]] to [[Moscow]] for the [[2025 Moscow Victory Day Parade|2025 Victory Day Parade]], May 2025"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "China–Russia relations",
+        "wiki_page_id": 30964882,
+        "wiki_revision_id": 1348753189,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "30964882",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348753189"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-May-10 overview describes China and Russia’s 2001 friendship/cooperation treaty and their cooperation through the Shanghai Cooperation Organisation and BRICS. It also records Xi Jinping’s May 2025 state visit to Moscow. That is historical bilateral-diplomatic context, not a claim that Putin has already entered China during this market’s later window.",
+        "source_ids": [
+          "wiki-30964882-1348753189"
+        ]
+      },
+      {
+        "text": "The frozen contract defines a visit as Putin physically entering China’s terrestrial or maritime territory by May 31 at 11:59 PM Eastern time. Overflight of Chinese airspace does not qualify, and a planned itinerary or invitation is not itself physical entry. The historical Xi-to-Moscow visit is not substituted for the opposite-direction Putin-to-China event.",
+        "source_ids": [
+          "wiki-30964882-1348753189"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-bd4af90d0cc3",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/bd4af90d0cc3062a5cb4e8b34e2b8ff5d8431596a93f0e0cdaa6987d5ef8ff24.bin",
+        "payload_sha256": "bd4af90d0cc3062a5cb4e8b34e2b8ff5d8431596a93f0e0cdaa6987d5ef8ff24",
+        "retrieved_at_utc": "2026-11-21T14:46:29.462440+00:00",
+        "support_quotes": [
+          "0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-May-10 overview describes China and Russia’s 2001 friendship/cooperation treaty and their cooperation through the Shanghai Cooperation Organisation and BRICS. It also records Xi Jinping’s May 2025 state visit to Moscow. That is historical bilateral-diplomatic context, not a claim that Putin has already entered China during this market’s later window. [wiki-30964882-1348753189]\n\nThe frozen contract defines a visit as Putin physically entering China’s terrestrial or maritime territory by May 31 at 11:59 PM Eastern time. Overflight of Chinese airspace does not qualify, and a planned itinerary or invitation is not itself physical entry. The historical Xi-to-Moscow visit is not substituted for the opposite-direction Putin-to-China event. [wiki-30964882-1348753189]",
+    "limitations": [
+      "Historical diplomatic context rather than a verified current travel itinerary or full contemporary news dossier.",
+      "Native settlement verified; the May 20 bound is the native closing day, not an independently reconstructed first-entry timestamp."
+    ]
+  },
+  {
+    "event_key": "manifold:ZQvUHx5d2tphDz1tJSMM",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-21",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "be1ddbeb42075dd79febbefdb53154e719d21ddc7fdb41a57439f27ed35b2bb6",
+    "criteria_sha256": "b7f27a050650b9b647c7edf0baf4fd0ef54305b1aa18fc7bd95f131a9c431820",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-13T00:00:00Z",
+    "target_match_explanation": "The exact Manifold ID, question and full frozen description match a both-leaders-present, mutually recognized official-talks condition. The explicit August 13 end date in the full rules is distinguished from the abbreviated headline.",
+    "outcome_explanation": "The exact native binary market explicitly resolved NO after the forecast, agreeing with the provider label. Ordinary delegate negotiations are not treated as proof of leader participation.",
+    "background_sufficiency_explanation": "Pinned pre-forecast history of the negotiations supplies context while separating a peace process, personal leader presence and a specified settlement window.",
+    "context_coverage_level": "historical_peace_negotiation_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-70255183-1353302809",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353302809&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c2bb66f437a2f99f2de3521c93b588e606645eb27d69a089ed52085489a93d31.bin",
+        "payload_sha256": "c2bb66f437a2f99f2de3521c93b588e606645eb27d69a089ed52085489a93d31",
+        "retrieved_at_utc": "2026-11-21T14:48:21.877277+00:00",
+        "support_quotes": [
+          "several rounds of [[Peace process|peace talks]]",
+          "The first meeting between Russian and Ukrainian officials was held four days after the invasion began, on 28 February 2022, in Belarus",
+          "Later rounds of talks took place in March 2022",
+          "Renewed negotiations began in 2025 after [[Donald Trump]] became president of the United States."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Peace negotiations in the Russo-Ukrainian war (2022–present)",
+        "wiki_page_id": 70255183,
+        "wiki_revision_id": 1353302809,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "70255183",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353302809"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-May-10 overview describes Russian–Ukrainian official talks in Belarus beginning February 28, 2022, later March talks including Turkey, and renewed negotiations in 2025 after Donald Trump became US president. It discusses disagreements over territory, military/security arrangements and guarantees. This establishes a diplomatic process; it does not establish that both leaders personally attended any qualifying session.",
+        "source_ids": [
+          "wiki-70255183-1353302809"
+        ]
+      },
+      {
+        "text": "The frozen creator criteria explicitly require both Putin and Zelenskyy to be present, physically or virtually, in official talks recognized by both sides. Delegate-only meetings, unofficial communications and separate phone calls do not suffice. Although the abbreviated headline says “before Aug 2026,” the full frozen criteria specify a window ending August 13, 2026; that explicit date governs this record rather than an inferred August 1 cutoff. No input date is silently changed.",
+        "source_ids": [
+          "wiki-70255183-1353302809"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0c676a9dd96e",
+        "source_url": "https://api.manifold.markets/v0/market/ZQvUHx5d2tphDz1tJSMM",
+        "payload_file": "work/simple_forecasting/verification_sources/0c676a9dd96ed12831d4dd8735fef0dffb4dbad7b0ebef1494ab10a821038c96.bin",
+        "payload_sha256": "0c676a9dd96ed12831d4dd8735fef0dffb4dbad7b0ebef1494ab10a821038c96",
+        "retrieved_at_utc": "2026-11-21T14:47:43.735161+00:00",
+        "support_quotes": [
+          "ZQvUHx5d2tphDz1tJSMM",
+          "\"isResolved\":true",
+          "\"resolution\":\"NO\"",
+          "1786681000523"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-May-10 overview describes Russian–Ukrainian official talks in Belarus beginning February 28, 2022, later March talks including Turkey, and renewed negotiations in 2025 after Donald Trump became US president. It discusses disagreements over territory, military/security arrangements and guarantees. This establishes a diplomatic process; it does not establish that both leaders personally attended any qualifying session. [wiki-70255183-1353302809]\n\nThe frozen creator criteria explicitly require both Putin and Zelenskyy to be present, physically or virtually, in official talks recognized by both sides. Delegate-only meetings, unofficial communications and separate phone calls do not suffice. Although the abbreviated headline says “before Aug 2026,” the full frozen criteria specify a window ending August 13, 2026; that explicit date governs this record rather than an inferred August 1 cutoff. No input date is silently changed. [wiki-70255183-1353302809]",
+    "limitations": [
+      "The short headline is imprecise; this review preserves and explicitly follows the full creator criteria’s August 13 deadline.",
+      "Historical process context rather than a complete contemporary diplomatic diary.",
+      "Native creator settlement verified, not independent proof of the absence of every possible official session."
+    ]
   }
 ]

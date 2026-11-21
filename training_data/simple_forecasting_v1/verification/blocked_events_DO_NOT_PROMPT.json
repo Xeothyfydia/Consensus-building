@@ -16,7 +16,7 @@
       "last_modified_claim": null,
       "status": "retrieved_pending_body_review"
     },
-    "reason": "Native description adds a three-media-call rule and November 12 early-resolution note after the frozen official-results criterion. The creator settlement alone is insufficient to establish the original official-results target.",
+    "reason": "An accessible state agency report now corroborates Peltola leading Sullivan, but it explicitly says UNOFFICIAL RESULTS. The frozen official-results criterion and the post-forecast creator addition permitting an early three-media-call resolution are not treated as equivalent without a sufficiently final official result.",
     "attempts": [
       {
         "url": "https://www.elections.alaska.gov/results/26GENR/",
@@ -29,8 +29,46 @@
       {
         "url": "https://www.elections.alaska.gov/results/26GENR/includes/map.js",
         "result": "No unique archived capture returned before November 20"
+      },
+      {
+        "url": "https://www.elections.alaska.gov/results/26GENR/data/results.pdf",
+        "result": "HTTP 404; obsolete guessed report path is not evidence"
+      },
+      {
+        "url": "https://www.elections.alaska.gov/election-results/",
+        "result": "Accessible; new report path discovered, status expressly Unofficial"
+      },
+      {
+        "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
+        "result": "Accessible primary November 18 report; unofficial counts retained as partial outcome evidence only"
       }
     ],
-    "required_next_evidence": "An accessible official Alaska Senate result establishing the winner under the frozen criterion, or a sufficiently documented official-result publication. Do not substitute the added early-resolution rule."
+    "required_next_evidence": "Confirm the final official/certified result or establish an unambiguous final official-result publication satisfying the original criterion. Preserve the unofficial label of the November 18 report.",
+    "additional_official_evidence": [
+      {
+        "source_id": "fetched-8dd2c8e79c71",
+        "source_url": "https://www.elections.alaska.gov/election-results/",
+        "payload_file": "work/simple_forecasting/verification_sources/8dd2c8e79c71d3b184b0e2b51298114d4d5847e260cedbb96ef4d23b2fcbe0cd.bin",
+        "payload_sha256": "8dd2c8e79c71d3b184b0e2b51298114d4d5847e260cedbb96ef4d23b2fcbe0cd",
+        "retrieved_at_utc": "2026-11-21T14:41:38.507456+00:00",
+        "support_quotes": [
+          "Results Status: Unofficial",
+          "Page last updated November 18, 2026"
+        ]
+      },
+      {
+        "source_id": "fetched-6a8315ec1322",
+        "source_url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/6a8315ec13227d1cc8db32181fc2b475c3aa50ba9b88cddc1a8d1834cf5384cc.bin",
+        "payload_sha256": "6a8315ec13227d1cc8db32181fc2b475c3aa50ba9b88cddc1a8d1834cf5384cc",
+        "retrieved_at_utc": "2026-11-21T14:42:09.790320+00:00",
+        "support_quotes": [
+          "UNOFFICIAL RESULTS",
+          "Peltola, Mary DEM 144,486 50.13%",
+          "Sullivan, Dan S. REP 131,965 45.79%",
+          "11/18/2026 5:25:35 PM"
+        ]
+      }
+    ]
   }
 ]

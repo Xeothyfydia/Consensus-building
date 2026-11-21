@@ -1,6 +1,6 @@
 # Individually verified event subset
 
-176 questions verified; 2 excluded after review; 195 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
+188 questions verified; 2 excluded after review; 183 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
 
 Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.
 
@@ -8,7 +8,7 @@ Historical governor context uses a raw Wikipedia revision published April 10, 20
 
 Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.
 
-Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 70, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 14, 'historical_election_and_government_context': 24, 'primary_historical_turnout_context': 1, 'archived_campaign_and_poll_context': 7, 'archived_public_health_counter_and_primary_context': 1, 'historical_campaign_and_incumbency_context': 9, 'primary_prior_election_and_incumbency_context': 1, 'historical_referendum_criteria_and_legal_context': 2, 'historical_referendum_and_poll_context': 1, 'archived_election_and_party_context': 1, 'historical_conflict_and_ceasefire_context': 2, 'historical_cross_strait_and_conditional_context': 1, 'historical_cross_strait_context': 1, 'historical_candidate_and_election_context': 7, 'historical_nuclear_testing_and_treaty_context': 1}. Resolution evidence: {'primary_document': 10, 'native_platform_settlement': 150, 'primary_document_and_native_settlement': 16}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
+Context coverage: {'event_specific_context': 9, 'minimal_incumbency_context': 70, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 1, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 14, 'historical_election_and_government_context': 24, 'primary_historical_turnout_context': 1, 'archived_campaign_and_poll_context': 7, 'archived_public_health_counter_and_primary_context': 1, 'historical_campaign_and_incumbency_context': 9, 'primary_prior_election_and_incumbency_context': 1, 'historical_referendum_criteria_and_legal_context': 2, 'historical_referendum_and_poll_context': 1, 'archived_election_and_party_context': 1, 'historical_conflict_and_ceasefire_context': 2, 'historical_cross_strait_and_conditional_context': 1, 'historical_cross_strait_context': 1, 'historical_candidate_and_election_context': 7, 'historical_nuclear_testing_and_treaty_context': 1, 'historical_duma_system_and_seat_context': 10, 'historical_bilateral_diplomatic_context': 1, 'historical_peace_negotiation_context': 1}. Resolution evidence: {'primary_document': 10, 'native_platform_settlement': 162, 'primary_document_and_native_settlement': 16}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
 
 For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.
 
@@ -194,5 +194,17 @@ Training is paused. Any later training should use only this folder’s `train.js
 | polymarket:0x7b2fbaa6995a068aae8fb08a44f406297f50ce738b34afb3d18fda96ae23643a | verified_training_ready |
 | polymarket:0x6be3d6364e9a88a17f1fd993629de7a1a7f37ee23a9b15bf9af66834497bec0e | verified_training_ready |
 | manifold:SyhgEZC68s | verified_training_ready |
+| polymarket:0x65d9ff5dd4b1cd8974f14335c2bd1fc5f133c1228aeb6e5d83c80f7432a120f0 | verified_training_ready |
+| polymarket:0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64 | verified_training_ready |
+| polymarket:0x94ffc785f73c9d70c0c9550b2412842d025d20d02f9e9e20a18cc4598944cbc5 | verified_training_ready |
+| polymarket:0x8c48f3acf4177b5ceb012a8a2dc7a9c219eeae4a032d6ddcbc3c2ffab907439a | verified_training_ready |
+| polymarket:0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7 | verified_training_ready |
+| polymarket:0x112fc8452dde2a783a2dc139bae65454a317532858336b61ad6744d63b1bb569 | verified_training_ready |
+| polymarket:0x5b14589f33d6496a9e235856d2a4d1b82f50cd36006ebcdef44bcbf9915a643a | verified_training_ready |
+| polymarket:0xd78b6917ee08627da7a527ed3b18700b5479da7b241ce1264cf1a8da806caf72 | verified_training_ready |
+| polymarket:0x7b91997c6c8ca00643ab322f63af50acf1a0e9b86be130b67e5a19005215e252 | verified_training_ready |
+| polymarket:0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842 | verified_training_ready |
+| polymarket:0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6 | verified_training_ready |
+| manifold:ZQvUHx5d2tphDz1tJSMM | verified_training_ready |
 | manifold:nPUoIYsNtZKsF3qIzDlk | excluded_temporal_leakage |
 | polymarket:0x819cc40b88572690508717385d9397af991f8bc929f764fa73c99e5e10c1e55b | excluded_inconsistent_question_and_rules |

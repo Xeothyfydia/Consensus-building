@@ -1,0 +1,15 @@
+"""Direct leader participation differs from delegate talks or separate calls."""
+from verify_manifold_events import exact_manifold
+from verify_diverse_elections import historical
+from verify_simple_forecasting_events import BASE,rows
+from curate_simple_event_verification import admit
+
+def verify():
+ original=next(r for r in rows(BASE/'event_inputs.jsonl') if r['event_key']=='manifold:ZQvUHx5d2tphDz1tJSMM')
+ a,text=historical('Peace negotiations in the Russo-Ukrainian war (2022–present)',original['forecast_as_of_utc'])
+ a['support_quotes']=['several rounds of [[Peace process|peace talks]]','The first meeting between Russian and Ukrainian officials was held four days after the invasion began, on 28 February 2022, in Belarus','Later rounds of talks took place in March 2022','Renewed negotiations began in 2025 after [[Donald Trump]] became president of the United States.']
+ claims=[dict(text='The pinned pre-May-10 overview describes Russian–Ukrainian official talks in Belarus beginning February 28, 2022, later March talks including Turkey, and renewed negotiations in 2025 after Donald Trump became US president. It discusses disagreements over territory, military/security arrangements and guarantees. This establishes a diplomatic process; it does not establish that both leaders personally attended any qualifying session.',source_ids=[a['source_id']]),dict(text='The frozen creator criteria explicitly require both Putin and Zelenskyy to be present, physically or virtually, in official talks recognized by both sides. Delegate-only meetings, unofficial communications and separate phone calls do not suffice. Although the abbreviated headline says “before Aug 2026,” the full frozen criteria specify a window ending August 13, 2026; that explicit date governs this record rather than an inferred August 1 cutoff. No input date is silently changed.',source_ids=[a['source_id']])]
+ outcome,m=exact_manifold(original)
+ return admit(original['event_key'],[a],claims,[outcome],'2026-08-13T00:00:00Z','The exact Manifold ID, question and full frozen description match a both-leaders-present, mutually recognized official-talks condition. The explicit August 13 end date in the full rules is distinguished from the abbreviated headline.','The exact native binary market explicitly resolved NO after the forecast, agreeing with the provider label. Ordinary delegate negotiations are not treated as proof of leader participation.','Pinned pre-forecast history of the negotiations supplies context while separating a peace process, personal leader presence and a specified settlement window.',limits=['The short headline is imprecise; this review preserves and explicitly follows the full creator criteria’s August 13 deadline.','Historical process context rather than a complete contemporary diplomatic diary.','Native creator settlement verified, not independent proof of the absence of every possible official session.'],context_level='historical_peace_negotiation_context',label_evidence_kind='native_platform_settlement')
+
+if __name__=='__main__':verify()
