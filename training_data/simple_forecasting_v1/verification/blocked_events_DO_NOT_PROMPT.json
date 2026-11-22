@@ -381,5 +381,67 @@
     ],
     "reason": "The exact native contract matches the frozen cancellation rules and is settled Yes, but the October 11 historical article describes the primary as being held, while the later cancellation infobox is explicitly citation-needed. These secondary-source versions do not establish the required organizer announcement or at least three specified party withdrawals, nor their dates. They are retained as an unresolved evidence conflict, not as reliable competing outcome findings. A postponement alone is explicitly insufficient.",
     "required_next_evidence": "Find a dated organizer cancellation announcement or dated official withdrawal announcements from at least three of L’Après, Les Écologistes, Debout! and Génération.s. Confirm the qualifying development was after the August 2 forecast. Do not substitute unrelated Socialist Party/LFI/Place Publique nonparticipation, a postponement, or an uncited infobox for the frozen trigger."
+  },
+  {
+    "event_key": "kalshi:KXMINASGOV-26OCT04-CAZE",
+    "status": "blocked_inauguration_requirement_unverified",
+    "reviewed_at": "2026-11-22",
+    "input_sha256": "7e38bba330aaa0ffa63200bbabe7b74f84c467d08aa8028745d05e040100aca1",
+    "criteria_sha256": "27d9b301e633bcdfc8d3be002c9c1ff834e74e65b1c4f09df78405704a0c72e7",
+    "native_evidence": {
+      "source_id": "fetched-fe2bd219fdd2",
+      "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMINASGOV-26OCT04-CAZE",
+      "payload_file": "work/simple_forecasting/verification_sources/fe2bd219fdd2e19be90a6ef528be41efb59e246f51b9bca2b31c5313ad112377.bin",
+      "payload_sha256": "fe2bd219fdd2e19be90a6ef528be41efb59e246f51b9bca2b31c5313ad112377",
+      "retrieved_at_utc": "2026-11-22T03:19:58.443959+00:00",
+      "support_quotes": [
+        "KXMINASGOV-26OCT04-CAZE",
+        "2026-10-05T15:41:37.117866Z",
+        "is inaugurated/sworn in/takes office",
+        "the scheduled inauguration date passes without a different candidate taking office"
+      ]
+    },
+    "event_metadata_evidence": {
+      "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXMINASGOV-26OCT04",
+      "final_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXMINASGOV-26OCT04",
+      "purpose": "contract_rules_review",
+      "payload_file": "work/simple_forecasting/verification_sources/1d8b4c3e96439aa8081361981d75efac3155635266248b51d4035ebf8b3769da.bin",
+      "payload_sha256": "1d8b4c3e96439aa8081361981d75efac3155635266248b51d4035ebf8b3769da",
+      "retrieved_at_utc": "2026-11-22T03:20:12.464304+00:00",
+      "content_type": "application/json",
+      "last_modified_claim": null,
+      "status": "retrieved_pending_body_review"
+    },
+    "background_sources": [
+      {
+        "source_id": "wiki-pt-7860979-72924914",
+        "source_url": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&revids=72924914&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4313e51d57e20d11d7f42d243af4ef8243a8d5d34a2ade07a05bbaa257f7547c.bin",
+        "payload_sha256": "4313e51d57e20d11d7f42d243af4ef8243a8d5d34a2ade07a05bbaa257f7547c",
+        "retrieved_at_utc": "2026-11-22T03:19:58.911499+00:00",
+        "support_quotes": [
+          "entre 6 de janeiro de 2027 até 6 de janeiro de 2031.",
+          "|'''[[Cleitinho|Cleitinho Azevedo]]'''<br><small>Cleiton Gontijo de Azevedo</small>"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Eleições estaduais em Minas Gerais em 2026",
+        "wiki_page_id": 7860979,
+        "wiki_revision_id": 72924914,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "7860979",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://pt.wikipedia.org/w/index.php?oldid=72924914",
+        "wiki_language": "pt"
+      }
+    ],
+    "reason": "Native settlement is Yes on October 5, but the matching frozen/native direct-election rules require winning plus taking office or the scheduled inauguration date passing without another candidate taking office. The pre-forecast state overview gives January 6, 2027 as the term start, still future at this review. No qualifying early inauguration or historically applicable accelerated-determination exception has been verified; the current native event metadata supplies none. The native settlement alone does not reconcile that additional condition.",
+    "required_next_evidence": "Verify a qualifying taking-office event or historically applicable accelerated-settlement terms; otherwise keep pending until the original inauguration condition can be evaluated. Do not silently simplify this Kalshi contract to the Polymarket election-winner criterion or treat October certification as inauguration."
   }
 ]

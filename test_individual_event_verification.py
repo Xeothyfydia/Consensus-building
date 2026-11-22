@@ -26,6 +26,17 @@ class IndividualEventVerificationTests(unittest.TestCase):
  def test_post_forecast_background_is_rejected(self):
   p=self.reviews[0]['background_sources'][0]
   with self.assertRaises(ValueError):check_source(p,'2020-01-01T00:00:00Z')
+ def test_portuguese_revision_language_and_cutoff_are_bound(self):
+  source=next(s for r in self.reviews for s in r['background_sources'] if s.get('wiki_language')=='pt')
+  self.assertTrue(check_source(source,'2026-09-01T00:00:00Z'))
+  wrong_language=copy.deepcopy(source);wrong_language['wiki_language']='en'
+  with self.assertRaisesRegex(ValueError,'language mismatch'):check_source(wrong_language,'2026-09-01T00:00:00Z')
+  with self.assertRaisesRegex(ValueError,'not before forecast'):check_source(source,'2025-01-01T00:00:00Z')
+ def test_later_haiti_page_title_does_not_enter_forecast(self):
+  row=next(r for r in rows(OUT/'event_inputs.jsonl') if r['event_key']=='metaculus:43496')
+  self.assertNotIn('wiki_title',json.dumps(row))
+  self.assertNotIn('2027 Haitian general election',json.dumps(row))
+  self.assertTrue(all('oldid=' in s['url'] for s in row['background_sources']))
  def test_source_corruption_and_missing_quotes_rejected(self):
   p=copy.deepcopy(self.reviews[0]['background_sources'][0]);p['payload_sha256']='0'*64
   with self.assertRaisesRegex(ValueError,'byte hash'):read_source(p)
@@ -53,6 +64,20 @@ class IndividualEventVerificationTests(unittest.TestCase):
   r=copy.deepcopy(next(r for r in self.reviews if r.get('label_evidence_kind')=='native_platform_settlement'))
   r['label']=1-r['label']
   with self.assertRaisesRegex(ValueError,'disagrees with dataset'):native_outcome(r)
+ def test_unknown_evidence_grade_cannot_skip_native_checks(self):
+  r=copy.deepcopy(next(r for r in self.reviews if r.get('label_evidence_kind')=='native_platform_settlement'))
+  r['label_evidence_kind']='native_platform_settlemant'
+  key=r['event_key']
+  with self.assertRaisesRegex(ValueError,'Unsupported label evidence kind'):validate_review(r,self.inputs[key],self.audits[key])
+ def test_reporting_grade_requires_permitted_sources_and_corroboration(self):
+  r=copy.deepcopy(next(r for r in self.reviews if r.get('label_evidence_kind')=='credible_reporting'))
+  key=r['event_key']
+  self.assertTrue(validate_review(r,self.inputs[key],self.audits[key]))
+  r['outcome_sources']=r['outcome_sources'][:1]
+  with self.assertRaisesRegex(ValueError,'two distinct publisher hosts'):validate_review(r,self.inputs[key],self.audits[key])
+  native=copy.deepcopy(next(r for r in self.reviews if r.get('label_evidence_kind')=='native_platform_settlement' and 'credible sources' not in self.inputs[r['event_key']]['resolution_criteria'].lower()))
+  native['label_evidence_kind']='credible_reporting';key=native['event_key']
+  with self.assertRaisesRegex(ValueError,'do not explicitly permit'):validate_review(native,self.inputs[key],self.audits[key])
  def test_hybrid_primary_and_native_evidence_both_validate(self):
   hybrid=[r for r in self.reviews if r.get('label_evidence_kind')=='primary_document_and_native_settlement']
   self.assertGreaterEqual(len(hybrid),2)

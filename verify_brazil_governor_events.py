@@ -115,6 +115,63 @@ def ciro_gomes():
         'Pinned state/city/federal career and dated party change, combined with the governor election timetable/system, establish limited pre-forecast context.',
         limits=['Historical career and institutional context, not a full 2026 state campaign/polling dossier.', 'No formal 2026 candidate-registration status is inferred from an older career biography.', 'Native market settlement verified, not an independent official state vote-count audit.', 'Original crowd probability and observation timestamp remain unchanged.'], context_level='historical_election_and_career_context', label_evidence_kind='native_platform_settlement')
 
+def mateus_simoes():
+    original = next(r for r in rows(BASE/'event_inputs.jsonl') if 'Mateus Simões win the 2026 Minas' in r['question'])
+    source, _ = historical('Mateus Simões', original['forecast_as_of_utc'])
+    source['support_quotes'] = ['| name             = Mateus Simões', '| term_start2      = 1 January 2023', '| term_end2        = 22 March  2026', '| party            = [[Social Democratic Party (Brazil, 2011)|PSD]] (since 2025)', '| other_party      = [[New Party (Brazil)|NOVO]] (2016–2025)', 'From 2020 to 2022, he served as secretary general of Minas Gerais.', 'On March 22, 2026, he assumed the Governorship of Minas Gerais, replacing Romeu Zema.']
+    check_source(source, original['forecast_as_of_utc'])
+    system = election_context(original)
+    claims = [
+        dict(text='The pinned pre-September-13 biography identifies Mateus Simões as a PSD politician since 2025, previously affiliated with NOVO. It records service as Minas Gerais secretary general in 2020–2022 and vice governor from January 2023 to March 2026, followed by succession to Romeu Zema as governor on March 22, 2026. The older lead still describing him as vice governor is stale and is not used as his current office.', source_ids=[source['source_id']]),
+        dict(text='The pinned election-system overview schedules governor elections for October 4, 2026 and, if no candidate wins a majority of valid votes, an October 25 runoff. The frozen contract asks whether Simões wins that Minas Gerais election, including any runoff. His March succession is not itself an election victory; pre-election temporary/interim appointments are excluded by the contract. No previous ticket vote share is substituted for his probability of winning this contest.', source_ids=[system['source_id']]),
+    ]
+    outcome, market = exact_native(original)
+    return admit(original['event_key'], [source, system], claims, [outcome], '2026-10-04T00:00:00Z',
+        'The exact native condition, question and full frozen rules match Mateus Simões winning the Minas Gerais gubernatorial election. Previous vice-governorship and succession are distinguished from the later elected winner.',
+        f'The exact contract is closed and UMA-resolved with vector {market["outcomePrices"]}, agreeing with the original provider label.',
+        'Pinned party/career/succession context plus election dates and two-round mechanics identify the target before the forecast while omitting stale current-office wording.',
+        limits=['Historical career/institutional context, not a full state campaign or polling dossier.', 'The biography has a stale vice-governor lead; its concordant infobox and dated succession sentence are used instead.', 'Native contract settlement verified, not an independently audited official vote count.', 'Original historical crowd probability and observation time remain unchanged.'], context_level='historical_election_and_career_context', label_evidence_kind='native_platform_settlement')
+
+def gabriel_azevedo():
+    original = next(r for r in rows(BASE/'event_inputs.jsonl') if 'Gabriel Azevedo win the 2026 Minas' in r['question'])
+    source, _ = historical('Eleições estaduais em Minas Gerais em 2026', original['forecast_as_of_utc'], language='pt')
+    source['support_quotes'] = ['|eleição_data=4 de outubro de 2026<br>(Primeiro turno)', "|'''Gabriel Azevedo<br>'''<small>Gabriel Sousa Marques de Azevedo</small>", "|'''[[Movimento Democrático Brasileiro (1980)|MDB]]'''", '* [[Câmara Municipal de Belo Horizonte|Vereador <small>de Belo Horizonte</small>]] <small>(2017–2024);</small>', '* Presidente <small>da Câmara Municipal de Belo Horizonte</small> <small>(2023–2024).</small>', 'MDB lança Gabriel Azevedo como candidato ao governo de Minas Gerais', '|data=2026-08-01']
+    check_source(source, original['forecast_as_of_utc'])
+    system = election_context(original)
+    claims = [
+        dict(text='The pinned Portuguese-language state-election overview, published before the August 30 forecast, identifies Gabriel Azevedo as Gabriel Sousa Marques de Azevedo, an MDB candidate for Minas Gerais governor. Its candidate table records his Belo Horizonte council service in 2017–2024 and council presidency in 2023–2024, and cites an August 1, 2026 report of MDB launching his candidacy. This is the politician, not the actor Gabriel Azevedo de Souza who shares his short name. The English summary translates only the quoted historical source facts.', source_ids=[source['source_id']]),
+        dict(text='The state overview schedules the first round for October 4, 2026. The separately pinned national overview explains the potential October 25 governor runoff if no candidate wins a majority of valid votes. This contract asks whether Gabriel wins the state governorship, including any runoff, rather than winning a city council seat, leading the council or becoming mayor of Belo Horizonte. Its exclusion of temporary appointments and June 2027 fallback remain intact.', source_ids=[source['source_id'], system['source_id']]),
+    ]
+    outcome, market = exact_native(original)
+    return admit(original['event_key'], [source, system], claims, [outcome], '2026-10-04T00:00:00Z',
+        'Exact native condition, question and full frozen criteria match Gabriel Azevedo in the Minas Gerais gubernatorial election. The Portuguese candidate table binds his full name, party and prior office, excluding the actor namesake.',
+        f'The exact contract is closed and explicitly UMA-resolved with vector {market["outcomePrices"]}, agreeing with the original provider label.',
+        'Pinned Portuguese candidate and August nomination context plus a separate election-system overview establish identity, candidacy, date and target before the forecast.',
+        limits=['Translated pinned secondary-source candidate/career and institutional context, not an exhaustive campaign or polling dossier.', 'The actor namesake source was inspected and rejected as irrelevant; it is not included in the input.', 'No present-day template rendering or later state-election result is used for background.', 'Native contract settlement verified, not an independent official vote-count audit.'], context_level='historical_candidate_and_election_context', label_evidence_kind='native_platform_settlement')
+
+def block_cleitinho_inauguration():
+    import json
+    from verify_diverse_elections import cached_fetch
+    from curate_simple_event_verification import acquired
+    from verify_simple_forecasting_events import ROOT, OUT, normalize, fingerprint, digest
+    original = next(r for r in rows(BASE/'event_inputs.jsonl') if r['event_key']=='kalshi:KXMINASGOV-26OCT04-CAZE')
+    url='https://api.elections.kalshi.com/trade-api/v2/markets/KXMINASGOV-26OCT04-CAZE'
+    response=cached_fetch(url,'outcome');market=json.loads((ROOT/response['payload_file']).read_bytes())['market']
+    assert normalize(original['resolution_criteria']).startswith(normalize(market['rules_primary']+' '+market['rules_secondary']))
+    native=acquired(url,['KXMINASGOV-26OCT04-CAZE','2026-10-05T15:41:37.117866Z','is inaugurated/sworn in/takes office','the scheduled inauguration date passes without a different candidate taking office'])
+    check_source(native)
+    event=cached_fetch('https://api.elections.kalshi.com/trade-api/v2/events/KXMINASGOV-26OCT04','contract_rules_review')
+    context,_=historical('Eleições estaduais em Minas Gerais em 2026',original['forecast_as_of_utc'],language='pt')
+    context['support_quotes']=['entre 6 de janeiro de 2027 até 6 de janeiro de 2031.', "|'''[[Cleitinho|Cleitinho Azevedo]]'''<br><small>Cleiton Gontijo de Azevedo</small>"]
+    check_source(context,original['forecast_as_of_utc'])
+    path=OUT/'blocked_events_DO_NOT_PROMPT.json';records=json.loads(path.read_text())
+    record=dict(event_key=original['event_key'],status='blocked_inauguration_requirement_unverified',reviewed_at='2026-11-22',input_sha256=fingerprint(original),criteria_sha256=digest(original['resolution_criteria'].encode()),native_evidence=native,event_metadata_evidence=event,background_sources=[context],
+        reason='Native settlement is Yes on October 5, but the matching frozen/native direct-election rules require winning plus taking office or the scheduled inauguration date passing without another candidate taking office. The pre-forecast state overview gives January 6, 2027 as the term start, still future at this review. No qualifying early inauguration or historically applicable accelerated-determination exception has been verified; the current native event metadata supplies none. The native settlement alone does not reconcile that additional condition.',
+        required_next_evidence='Verify a qualifying taking-office event or historically applicable accelerated-settlement terms; otherwise keep pending until the original inauguration condition can be evaluated. Do not silently simplify this Kalshi contract to the Polymarket election-winner criterion or treat October certification as inauguration.')
+    records=[r for r in records if r['event_key']!=original['event_key']]+[record]
+    path.write_text(json.dumps(records,indent=2,ensure_ascii=False)+'\n')
+    print('Blocked unresolved inauguration condition:',original['event_key'])
+
 if __name__ == '__main__':
     import sys
-    {'goias': daniel_vilela, 'eder': eder_mauro, 'hana': hana_ghassan, 'paes': eduardo_paes, 'ruas': douglas_ruas, 'ciro': ciro_gomes}[sys.argv[1]]()
+    {'goias': daniel_vilela, 'eder': eder_mauro, 'hana': hana_ghassan, 'paes': eduardo_paes, 'ruas': douglas_ruas, 'ciro': ciro_gomes, 'mateus': mateus_simoes, 'gabriel': gabriel_azevedo, 'cleitinho-block': block_cleitinho_inauguration}[sys.argv[1]]()

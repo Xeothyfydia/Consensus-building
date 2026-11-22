@@ -101,7 +101,8 @@ def check_source(proof,cutoff=None):
    pages=doc['query']['pages']
    page=pages[str(proof['wiki_page_id'])];revision=page['revisions'][0]
    if page['title']!=proof['wiki_title'] or revision['revid']!=proof['wiki_revision_id']:raise ValueError('Historical wiki identity mismatch')
-   if not proof['source_url'].startswith('https://en.wikipedia.org/w/api.php?') or f"revids={proof['wiki_revision_id']}" not in proof['source_url']:raise ValueError('Unpinned wiki URL')
+   language=proof.get('wiki_language','en')
+   if language not in ('en','pt') or not proof['source_url'].startswith(f'https://{language}.wikipedia.org/w/api.php?') or f"revids={proof['wiki_revision_id']}" not in proof['source_url']:raise ValueError('Unpinned wiki URL or language mismatch')
    available=stamp(revision['timestamp'])
   elif proof['availability_kind']=='versioned_public_document':
    # Version-specific public documents require explicit document-date text and stable version identity.
@@ -159,7 +160,14 @@ def validate_review(review,original,audit):
  if not review.get('background_sources') or not review.get('outcome_sources'):raise ValueError('Source evidence missing')
  for source in review['background_sources']:check_source(source,original['forecast_as_of_utc'])
  for source in review['outcome_sources']:check_source(source)
- if review.get('label_evidence_kind') in ('native_platform_settlement','primary_document_and_native_settlement'):native_outcome(review,original['forecast_as_of_utc'])
+ evidence_kind=review.get('label_evidence_kind')
+ if evidence_kind not in {'primary_document','native_platform_settlement','primary_document_and_native_settlement','credible_reporting'}:raise ValueError('Unsupported label evidence kind')
+ if evidence_kind=='credible_reporting':
+  from urllib.parse import urlparse
+  if 'credible sources' not in normalize(original['resolution_criteria']).lower():raise ValueError('Frozen criteria do not explicitly permit credible sources')
+  hosts={urlparse(s['source_url']).hostname for s in review['outcome_sources']}
+  if len(hosts)<2:raise ValueError('Credible reporting requires two distinct publisher hosts')
+ if evidence_kind in ('native_platform_settlement','primary_document_and_native_settlement'):native_outcome(review,original['forecast_as_of_utc'])
  if not review.get('background_claims'):raise ValueError('Background claims must have source support')
  expected_background='\n\n'.join(c['text']+' ['+', '.join(c['source_ids'])+']' for c in review['background_claims'])
  if review['verified_background']!=expected_background:raise ValueError('Background differs from the reviewed supported claims')
@@ -257,6 +265,7 @@ def build():
  lines=['# Individually verified event subset','',f"{len(approved)} questions verified; {len(excluded)} excluded after review; {len(pending)} still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.",'','Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.','', 'AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.','', 'Training is paused. Any later training should use only this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.','', '| Event | Result |','|---|---|']
  lines[6:6]=['Historical governor context uses a raw Wikipedia revision published April 10, 2026. Names, parties and dates are extracted from literal frozen wikitext, not rendered templates or current Wikidata. Revision identity, timestamp and bytes are checked. This is a secondary historical roster, not an independently audited official biography.','','Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.','',f"Context coverage: {summary['context_coverage_levels']}. Resolution evidence: {summary['label_evidence_kinds']}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.",'', 'For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.','']
  lines += [f"| {r['event_key']} | {r['status']} |" for r in results+exclusions]
+ lines[6:6]=['Historical Wikipedia revisions may be English or Portuguese; the language/host, revision identity, timestamp and exact raw text are bound together. Only pinned oldid citations enter inputs. Current titles of moved pages and later outcomes stay in the audit.','', 'Resolution evidence grades remain distinct: primary document, native platform settlement, both, or credible reporting. Reporting-only admission requires that the frozen criteria explicitly accept credible sources and at least two publication hosts are reviewed. Different hosts do not establish statistical source independence; exact-count disagreements may support only a robust binary threshold, never an invented precise count.','']
  (OUT/'README.md').write_text('\n'.join(lines)+'\n')
  registry_path=ROOT/'training_data/ACTIVE_CORPUS.json';registry=json.loads(registry_path.read_text())
  registry['status']=summary['status'];registry['event_verification_policy']='simple_forecasting_v1/verification/POLICY.json'

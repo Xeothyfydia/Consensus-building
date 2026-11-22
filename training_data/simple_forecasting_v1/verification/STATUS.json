@@ -2,7 +2,7 @@
   "excluded_questions": 3,
   "training_paused": true,
   "split_families": {
-    "train": 15,
+    "train": 17,
     "validation": 8,
     "test": 4
   },
@@ -29,7 +29,7 @@
     "historical_conflict_and_ceasefire_context": 2,
     "historical_cross_strait_and_conditional_context": 1,
     "historical_cross_strait_context": 1,
-    "historical_candidate_and_election_context": 7,
+    "historical_candidate_and_election_context": 8,
     "historical_nuclear_testing_and_treaty_context": 2,
     "historical_duma_system_and_seat_context": 10,
     "historical_bilateral_diplomatic_context": 1,
@@ -42,22 +42,28 @@
     "historical_nuclear_diplomacy_context": 1,
     "historical_named_leadership_context": 1,
     "historical_referendum_context": 1,
-    "historical_election_and_career_context": 6
+    "historical_election_and_career_context": 7,
+    "historical_election_and_candidate_context": 1,
+    "historical_electoral_transition_and_delay_context": 1,
+    "historical_sanctions_and_military_threat_context": 1,
+    "historical_senior_and_technical_diplomacy_context": 1,
+    "historical_named_diplomatic_participation_context": 2
   },
   "label_evidence_kinds": {
     "primary_document": 11,
-    "native_platform_settlement": 183,
-    "primary_document_and_native_settlement": 16
+    "native_platform_settlement": 188,
+    "primary_document_and_native_settlement": 17,
+    "credible_reporting": 2
   },
   "status": "EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS",
   "provider_labelled_candidate_questions": 373,
-  "verified_ready_questions": 210,
-  "pending_questions": 160,
+  "verified_ready_questions": 218,
+  "pending_questions": 152,
   "failed_reviews": 0,
-  "verified_ready_families": 27,
+  "verified_ready_families": 29,
   "split_records": {
-    "train": 140,
-    "validation": 66,
+    "train": 143,
+    "validation": 71,
     "test": 4
   },
   "minimum_starter_size_met": true,

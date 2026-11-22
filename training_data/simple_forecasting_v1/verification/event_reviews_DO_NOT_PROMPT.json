@@ -17427,5 +17427,791 @@
       "Native market settlement verified, not an independent official state vote-count audit.",
       "Original crowd probability and observation timestamp remain unchanged."
     ]
+  },
+  {
+    "event_key": "metaculus:43844",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2fd3fe95162bd8c4d54b513b8aaec69d7100cf2830c6e6708f0485be33bf8a53",
+    "criteria_sha256": "8abdbd29e489bb728c5b2e6d21cf228d459963e62073ebafe4c26a9d7e532ac3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-13T00:00:00Z",
+    "target_match_explanation": "The original criterion accepts official results or credible sources and concerns at least 65% in the first round. The BBC and AFP/Reuters report carried by Al Jazeera both describe the August 2026 presidential result and put Hichilema below that threshold, despite disagreeing on the exact percentage.",
+    "outcome_explanation": "BBC reports final commission results as 2,965,326 votes out of 4,902,050 valid votes (60.49%); Al Jazeera reports roughly 61.4% of valid votes. Both independently retrieved reports support No at 65%. The numerical disagreement is retained and is not reconciled by inventing a preferred exact count. This review supports the binary threshold label only, not an independently audited precise vote share.",
+    "background_sufficiency_explanation": "A pinned pre-forecast revision supplies the election date, candidate/party/coalition identities, running mate and two-round mechanism. The threshold, win, vote-share and turnout quantities are distinguished explicitly.",
+    "context_coverage_level": "historical_election_and_candidate_context",
+    "label_evidence_kind": "credible_reporting",
+    "background_sources": [
+      {
+        "source_id": "wiki-78707374-1367130119",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367130119&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/49091e43c415cd8e58cd1b12d1fb395e33bac28e8dcbf79a58e4a7efc8affc69.bin",
+        "payload_sha256": "49091e43c415cd8e58cd1b12d1fb395e33bac28e8dcbf79a58e4a7efc8affc69",
+        "retrieved_at_utc": "2026-11-22T03:15:49.767106+00:00",
+        "support_quotes": [
+          "| election_date = 13 August 2026",
+          "| candidate1 = [[Hakainde Hichilema]]",
+          "| party1 = United Party for National Development",
+          "| running_mate1 = [[Mutale Nalumango]]",
+          "| candidate2 = [[Brian Mundubile]]",
+          "| party2 = National Reconciliation Party for Unity and Prosperity",
+          "| alliance2 = [[Tonse Alliance]]",
+          "The [[President of Zambia|president]] is elected via the [[two-round system]]."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Zambian general election",
+        "wiki_page_id": 78707374,
+        "wiki_revision_id": 1367130119,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78707374",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367130119"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-August-2 overview schedules Zambia’s general election for August 13, 2026. It identifies incumbent Hakainde Hichilema of UPND with running mate Mutale Nalumango, and challenger Brian Mundubile of the National Reconciliation Party for Unity and Prosperity within the Tonse Alliance. It describes the presidential contest as using a two-round system. These are pre-vote identities and election mechanics, not results.",
+        "source_ids": [
+          "wiki-78707374-1367130119"
+        ]
+      },
+      {
+        "text": "The frozen question asks whether Hichilema receives at least 65% of the first-round presidential votes. Winning the presidency, avoiding a runoff, parliamentary seat share and turnout are different quantities. A victory below 65% would still resolve this question No. The original stored Metaculus community probability is retained as a probability of crossing that threshold, not a projected vote share.",
+        "source_ids": [
+          "wiki-78707374-1367130119"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-47bf759c005d",
+        "source_url": "https://www.bbc.com/pidgin/articles/czrjzexnl17o",
+        "payload_file": "work/simple_forecasting/verification_sources/47bf759c005ddf1db283a9b07808650b8e69e3349a901f9b4b384dd50a511fd0.bin",
+        "payload_sha256": "47bf759c005ddf1db283a9b07808650b8e69e3349a901f9b4b384dd50a511fd0",
+        "retrieved_at_utc": "2026-11-22T03:15:37.670540+00:00",
+        "support_quotes": [
+          "18 August 2026",
+          "Di Zambia Electoral Commission announce di final results from all di 226 constituencies",
+          "2,965,326 votes",
+          "dat na 60.49 percent of di votes.",
+          "4,902,050"
+        ]
+      },
+      {
+        "source_id": "fetched-f9133021aadf",
+        "source_url": "https://www.aljazeera.com/news/2026/8/18/zambias-hichilema-wins-second-term-as-president",
+        "payload_file": "work/simple_forecasting/verification_sources/f9133021aadfb1c16813ee541376222376686133943feed5d5c66bd9043b5a3b.bin",
+        "payload_sha256": "f9133021aadfb1c16813ee541376222376686133943feed5d5c66bd9043b5a3b",
+        "retrieved_at_utc": "2026-11-22T03:15:28.452726+00:00",
+        "support_quotes": [
+          "Published On 18 Aug 2026",
+          "Hichilema received roughly 61.4 percent of valid votes"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-August-2 overview schedules Zambia’s general election for August 13, 2026. It identifies incumbent Hakainde Hichilema of UPND with running mate Mutale Nalumango, and challenger Brian Mundubile of the National Reconciliation Party for Unity and Prosperity within the Tonse Alliance. It describes the presidential contest as using a two-round system. These are pre-vote identities and election mechanics, not results. [wiki-78707374-1367130119]\n\nThe frozen question asks whether Hichilema receives at least 65% of the first-round presidential votes. Winning the presidency, avoiding a runoff, parliamentary seat share and turnout are different quantities. A victory below 65% would still resolve this question No. The original stored Metaculus community probability is retained as a probability of crossing that threshold, not a projected vote share. [wiki-78707374-1367130119]",
+    "limitations": [
+      "Exact vote shares differ between the reviewed news reports; only their common below-65% implication is admitted.",
+      "The reporting grade is credible_reporting, not primary official count or native Metaculus API verification. The public Metaculus post API returned HTTP 403 and was not bypassed.",
+      "Historical institutional/candidate context, not a full campaign or polling dossier.",
+      "Outcome articles are retrieved now and used only for labels, never as pre-forecast background."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "06b09f6d337ed17278a17cc3549fe13f4e22bdcca25d2f2c4bd62b1cd8a9fc55",
+    "criteria_sha256": "03879628162cc089acf9599700851d3a281cd5d3c9c078935612664c658d3675",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact native condition, question and full frozen rules match Mateus Simões winning the Minas Gerais gubernatorial election. Previous vice-governorship and succession are distinguished from the later elected winner.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"0\", \"1\"], agreeing with the original provider label.",
+    "background_sufficiency_explanation": "Pinned party/career/succession context plus election dates and two-round mechanics identify the target before the forecast while omitting stale current-office wording.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80543407-1366598371",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1366598371&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/2f603d5fa61bdea90fdeb2c82391da67b108b1a49a13222e0e1c90670451a67b.bin",
+        "payload_sha256": "2f603d5fa61bdea90fdeb2c82391da67b108b1a49a13222e0e1c90670451a67b",
+        "retrieved_at_utc": "2026-11-22T03:17:02.693902+00:00",
+        "support_quotes": [
+          "| name             = Mateus Simões",
+          "| term_start2      = 1 January 2023",
+          "| term_end2        = 22 March  2026",
+          "| party            = [[Social Democratic Party (Brazil, 2011)|PSD]] (since 2025)",
+          "| other_party      = [[New Party (Brazil)|NOVO]] (2016–2025)",
+          "From 2020 to 2022, he served as secretary general of Minas Gerais.",
+          "On March 22, 2026, he assumed the Governorship of Minas Gerais, replacing Romeu Zema."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Mateus Simões",
+        "wiki_page_id": 80543407,
+        "wiki_revision_id": 1366598371,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80543407",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1366598371"
+      },
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-September-13 biography identifies Mateus Simões as a PSD politician since 2025, previously affiliated with NOVO. It records service as Minas Gerais secretary general in 2020–2022 and vice governor from January 2023 to March 2026, followed by succession to Romeu Zema as governor on March 22, 2026. The older lead still describing him as vice governor is stale and is not used as his current office.",
+        "source_ids": [
+          "wiki-80543407-1366598371"
+        ]
+      },
+      {
+        "text": "The pinned election-system overview schedules governor elections for October 4, 2026 and, if no candidate wins a majority of valid votes, an October 25 runoff. The frozen contract asks whether Simões wins that Minas Gerais election, including any runoff. His March succession is not itself an election victory; pre-election temporary/interim appointments are excluded by the contract. No previous ticket vote share is substituted for his probability of winning this contest.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b993b1072697",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b993b107269751fda951aca23e65a4a5f82d30bdcae1812079ddb79350150938.bin",
+        "payload_sha256": "b993b107269751fda951aca23e65a4a5f82d30bdcae1812079ddb79350150938",
+        "retrieved_at_utc": "2026-11-22T03:17:01.881011+00:00",
+        "support_quotes": [
+          "0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-September-13 biography identifies Mateus Simões as a PSD politician since 2025, previously affiliated with NOVO. It records service as Minas Gerais secretary general in 2020–2022 and vice governor from January 2023 to March 2026, followed by succession to Romeu Zema as governor on March 22, 2026. The older lead still describing him as vice governor is stale and is not used as his current office. [wiki-80543407-1366598371]\n\nThe pinned election-system overview schedules governor elections for October 4, 2026 and, if no candidate wins a majority of valid votes, an October 25 runoff. The frozen contract asks whether Simões wins that Minas Gerais election, including any runoff. His March succession is not itself an election victory; pre-election temporary/interim appointments are excluded by the contract. No previous ticket vote share is substituted for his probability of winning this contest. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Historical career/institutional context, not a full state campaign or polling dossier.",
+      "The biography has a stale vice-governor lead; its concordant infobox and dated succession sentence are used instead.",
+      "Native contract settlement verified, not an independently audited official vote count.",
+      "Original historical crowd probability and observation time remain unchanged."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x8cf6dcc31f5f65f4fb329fe4d24fcac0ae56e824253937fa4861c450a0c0f1e6",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cc60af71c1a4ee07e3a741a47ee5b06ed1ec388486477a2a7bf7303840f9c6a4",
+    "criteria_sha256": "03879628162cc089acf9599700851d3a281cd5d3c9c078935612664c658d3675",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact native condition, question and full frozen criteria match Gabriel Azevedo in the Minas Gerais gubernatorial election. The Portuguese candidate table binds his full name, party and prior office, excluding the actor namesake.",
+    "outcome_explanation": "The exact contract is closed and explicitly UMA-resolved with vector [\"0\", \"1\"], agreeing with the original provider label.",
+    "background_sufficiency_explanation": "Pinned Portuguese candidate and August nomination context plus a separate election-system overview establish identity, candidacy, date and target before the forecast.",
+    "context_coverage_level": "historical_candidate_and_election_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-pt-7860979-72894658",
+        "source_url": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&revids=72894658&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/bb92f625cee3a6b1dd7730b140736fb4b31de09d634bd5ea54f7f77a94b27d71.bin",
+        "payload_sha256": "bb92f625cee3a6b1dd7730b140736fb4b31de09d634bd5ea54f7f77a94b27d71",
+        "retrieved_at_utc": "2026-11-22T03:19:11.686627+00:00",
+        "support_quotes": [
+          "|eleição_data=4 de outubro de 2026<br>(Primeiro turno)",
+          "|'''Gabriel Azevedo<br>'''<small>Gabriel Sousa Marques de Azevedo</small>",
+          "|'''[[Movimento Democrático Brasileiro (1980)|MDB]]'''",
+          "* [[Câmara Municipal de Belo Horizonte|Vereador <small>de Belo Horizonte</small>]] <small>(2017–2024);</small>",
+          "* Presidente <small>da Câmara Municipal de Belo Horizonte</small> <small>(2023–2024).</small>",
+          "MDB lança Gabriel Azevedo como candidato ao governo de Minas Gerais",
+          "|data=2026-08-01"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Eleições estaduais em Minas Gerais em 2026",
+        "wiki_page_id": 7860979,
+        "wiki_revision_id": 72894658,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "7860979",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://pt.wikipedia.org/w/index.php?oldid=72894658",
+        "wiki_language": "pt"
+      },
+      {
+        "source_id": "wiki-72657051-1371792883",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1371792883&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e.bin",
+        "payload_sha256": "35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e",
+        "retrieved_at_utc": "2026-11-22T02:43:22.539600+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1371792883,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1371792883"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned Portuguese-language state-election overview, published before the August 30 forecast, identifies Gabriel Azevedo as Gabriel Sousa Marques de Azevedo, an MDB candidate for Minas Gerais governor. Its candidate table records his Belo Horizonte council service in 2017–2024 and council presidency in 2023–2024, and cites an August 1, 2026 report of MDB launching his candidacy. This is the politician, not the actor Gabriel Azevedo de Souza who shares his short name. The English summary translates only the quoted historical source facts.",
+        "source_ids": [
+          "wiki-pt-7860979-72894658"
+        ]
+      },
+      {
+        "text": "The state overview schedules the first round for October 4, 2026. The separately pinned national overview explains the potential October 25 governor runoff if no candidate wins a majority of valid votes. This contract asks whether Gabriel wins the state governorship, including any runoff, rather than winning a city council seat, leading the council or becoming mayor of Belo Horizonte. Its exclusion of temporary appointments and June 2027 fallback remain intact.",
+        "source_ids": [
+          "wiki-pt-7860979-72894658",
+          "wiki-72657051-1371792883"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b0347dbb2165",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x8cf6dcc31f5f65f4fb329fe4d24fcac0ae56e824253937fa4861c450a0c0f1e6&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b0347dbb2165adf2b41cbbc6bcef3bcae549c65f8efcabbc45e7c8a4300b4919.bin",
+        "payload_sha256": "b0347dbb2165adf2b41cbbc6bcef3bcae549c65f8efcabbc45e7c8a4300b4919",
+        "retrieved_at_utc": "2026-11-22T03:18:00.398493+00:00",
+        "support_quotes": [
+          "0x8cf6dcc31f5f65f4fb329fe4d24fcac0ae56e824253937fa4861c450a0c0f1e6",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned Portuguese-language state-election overview, published before the August 30 forecast, identifies Gabriel Azevedo as Gabriel Sousa Marques de Azevedo, an MDB candidate for Minas Gerais governor. Its candidate table records his Belo Horizonte council service in 2017–2024 and council presidency in 2023–2024, and cites an August 1, 2026 report of MDB launching his candidacy. This is the politician, not the actor Gabriel Azevedo de Souza who shares his short name. The English summary translates only the quoted historical source facts. [wiki-pt-7860979-72894658]\n\nThe state overview schedules the first round for October 4, 2026. The separately pinned national overview explains the potential October 25 governor runoff if no candidate wins a majority of valid votes. This contract asks whether Gabriel wins the state governorship, including any runoff, rather than winning a city council seat, leading the council or becoming mayor of Belo Horizonte. Its exclusion of temporary appointments and June 2027 fallback remain intact. [wiki-pt-7860979-72894658, wiki-72657051-1371792883]",
+    "limitations": [
+      "Translated pinned secondary-source candidate/career and institutional context, not an exhaustive campaign or polling dossier.",
+      "The actor namesake source was inspected and rejected as irrelevant; it is not included in the input.",
+      "No present-day template rendering or later state-election result is used for background.",
+      "Native contract settlement verified, not an independent official vote-count audit."
+    ]
+  },
+  {
+    "event_key": "metaculus:43496",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0a4503736fe8d9510cbcb8be6195e65342c1f7b9eba555a0d8925318ba420fcc",
+    "criteria_sha256": "4634e394c61ee8e6986a5751efcdf8446d072e047f9d7517f8f7e796cb5428c8",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The frozen criterion accepts credible sources and asks whether official popular presidential voting begins before September 1, 2026. The October retrospective explicitly says the August 30 first-round date was scrapped and that elections had still not been held; the electoral council’s October 28 note corroborates continuing preparations and a revised calendar.",
+    "outcome_explanation": "The Haitian Times October 29 report says first-round voting was postponed to July 18, 2027 after August 30 and December 13 plans were scrapped, explicitly describing no elections for over a decade. The CEP October 28 press note confirms a revised calendar following the October 6 decree and ongoing preparations to organize elections. Together they support the original No label for voting beginning before September 1; a plan or registration activity is not counted as voting.",
+    "background_sufficiency_explanation": "Pinned historical transition and budget-delay context captures both the original August plan and the pre-forecast reason it could slip. The later renamed page title and all later election-calendar facts are confined to the audit/outcome evidence.",
+    "context_coverage_level": "historical_electoral_transition_and_delay_context",
+    "label_evidence_kind": "credible_reporting",
+    "background_sources": [
+      {
+        "source_id": "wiki-59684636-1358101802",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358101802&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/d450fa1a6b8eff28d3c3e6168122779ae13b95c7fd1f7f1919074f24fdc2108c.bin",
+        "payload_sha256": "d450fa1a6b8eff28d3c3e6168122779ae13b95c7fd1f7f1919074f24fdc2108c",
+        "retrieved_at_utc": "2026-11-22T03:24:01.686249+00:00",
+        "support_quotes": [
+          "General elections are scheduled to be held in [[Haiti]] in 2026.",
+          "The most recent Haitian elections were held in 2015 and 2016",
+          "After the mandate of the Transitional Presidential Council expired on 7 February 2026",
+          "support acting prime minister [[Alix Didier Fils-Aimé]] as the sole executive of Haiti until elections are held.",
+          "the first round of voting to be held on 30 August 2026",
+          "However, it was delayed after the government paused the electoral process after rejecting the budget requested by the electoral council.",
+          "the first round may be delayed until December 2026.",
+          "Haiti election decree sparks backlash over 30,000-member rule",
+          "date=12 May 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2027 Haitian general election",
+        "wiki_page_id": 59684636,
+        "wiki_revision_id": 1358101802,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "59684636",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358101802"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-June-7 overview describes Haiti’s last elections as occurring in 2015–2016 and the next general elections as planned for 2026. It records the Transitional Presidential Council’s mandate ending on February 7, 2026 and support for acting prime minister Alix Didier Fils-Aimé to lead the executive until elections are held. These are historical transition facts, not a later election outcome.",
+        "source_ids": [
+          "wiki-59684636-1358101802"
+        ]
+      },
+      {
+        "text": "The same historical revision records an earlier timetable targeting August 30 for first-round voting, but also a May 12 report that the process had been paused after rejection of the electoral council’s requested budget and that the first round might be delayed to December. The earlier August date is therefore a plan with known delays, not a guaranteed polling day. The target requires official popular presidential voting actually to begin before September 1; party registration, candidate registration, a decree or a calendar announcement does not itself qualify.",
+        "source_ids": [
+          "wiki-59684636-1358101802"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-26b75d236ef3",
+        "source_url": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/",
+        "payload_file": "work/simple_forecasting/verification_sources/26b75d236ef3158027c4c3400530f5858bf2a570e805437650f63f6d56b2a081.bin",
+        "payload_sha256": "26b75d236ef3158027c4c3400530f5858bf2a570e805437650f63f6d56b2a081",
+        "retrieved_at_utc": "2026-11-22T03:21:01.570356+00:00",
+        "support_quotes": [
+          "Oct. 29, 2026",
+          "first round of elections to July 18, 2027",
+          "elections that have not been held in more than a decade."
+        ]
+      },
+      {
+        "source_id": "fetched-8b581428feca",
+        "source_url": "https://cephaiti.ht/publication-du-calendrier-electoral-actualise/",
+        "payload_file": "work/simple_forecasting/verification_sources/8b581428fecae64964eaba7d3ac196393dacf2b9e9bdd634e348112dca335f07.bin",
+        "payload_sha256": "8b581428fecae64964eaba7d3ac196393dacf2b9e9bdd634e348112dca335f07",
+        "retrieved_at_utc": "2026-11-22T03:21:21.840263+00:00",
+        "support_quotes": [
+          "PUBLICATION DU CALENDRIER ÉLECTORAL ACTUALISÉ",
+          "Ce calendrier résulte de la promulgation du Décret électoral du 6 octobre 2026",
+          "la poursuite des opérations électorales",
+          "en vue de l’organisation d’élections inclusives, crédibles et transparente",
+          "Pétion-ville, le 28 octobre 2026"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-June-7 overview describes Haiti’s last elections as occurring in 2015–2016 and the next general elections as planned for 2026. It records the Transitional Presidential Council’s mandate ending on February 7, 2026 and support for acting prime minister Alix Didier Fils-Aimé to lead the executive until elections are held. These are historical transition facts, not a later election outcome. [wiki-59684636-1358101802]\n\nThe same historical revision records an earlier timetable targeting August 30 for first-round voting, but also a May 12 report that the process had been paused after rejection of the electoral council’s requested budget and that the first round might be delayed to December. The earlier August date is therefore a plan with known delays, not a guaranteed polling day. The target requires official popular presidential voting actually to begin before September 1; party registration, candidate registration, a decree or a calendar announcement does not itself qualify. [wiki-59684636-1358101802]",
+    "limitations": [
+      "Credible retrospective reporting corroborated by an official process/calendar note; not native Metaculus API verification or an observation of every polling location.",
+      "The current Wikipedia title contains a later year; only pre-forecast revision text and an oldid URL are exported, never that current title.",
+      "The retrieved official calendar PDF is image-only under text extraction and is not claimed as verified numerical/date evidence; the reviewed official HTML note and retrospective article are used.",
+      "No later calendar or outcome source is included in the model input.",
+      "September 1 UTC is a conservative forecast exclusion bound; the June forecast is well before the deadline."
+    ]
+  },
+  {
+    "event_key": "manifold:0N8CI06Shc",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7a14f95c35828f0770753fe8b3cbe4afbb154a2879766c2a80e7f42c804e6ae9",
+    "criteria_sha256": "32a08efddea09b9507bacd58622d63cded7c014d8f3c1cf25d9f7b1a8670cf42",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Exact Manifold ID, full question and entire frozen description including the June 18 clarification match. Overt military attacks are distinguished from economic pressure, threats, covert operations and private/proxy incidents.",
+    "outcome_explanation": "The exact binary Manifold contract is explicitly resolved NO with resolution timestamp November 3, 2026 at 10:37:39.034 UTC, after the forecast. This matches the provider label and is a creator/platform settlement, not an exhaustive independent military-incident audit.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sanctions, fuel exceptions, infrastructure effects and military-threat context provide event-specific background while preserving the exact overt-attack boundary.",
+    "context_coverage_level": "historical_sanctions_and_military_threat_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82348646-1369383246",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1369383246&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f2068cee2c06375afa35f978fdccfb5cb7d448887968003dc7931d50f6894d5b.bin",
+        "payload_sha256": "f2068cee2c06375afa35f978fdccfb5cb7d448887968003dc7931d50f6894d5b",
+        "retrieved_at_utc": "2026-11-22T03:25:57.161363+00:00",
+        "support_quotes": [
+          "Since January 2026, the [[United States]] has been imposing a fuel blockade on [[Cuba]], causing an ongoing fuel shortage and economic crisis in the latter.",
+          "Trump threatened potential military action towards multiple territories like [[Greenland crisis|Greenland]], Colombia, [[2026 United States military buildup in the Middle East|Iran]], and Cuba.",
+          "On 29 January 2026, Executive Order 14380 was signed and entered into force on 30 January",
+          "authorizing the imposition of additional tariffs on imports into the United States from countries that directly or indirectly supply oil to Cuba.",
+          "On 25 February, the United States emitted a license allowing companies to resell Venezuelan oil to Cuba's private sector.",
+          "On 16 March, Cuba's power grid collapsed leaving the country without power."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States fuel blockade on Cuba",
+        "wiki_page_id": 82348646,
+        "wiki_revision_id": 1369383246,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82348646",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1369383246"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-August-16 overview describes US fuel restrictions on Cuba beginning in January 2026 and resulting fuel shortages and economic disruption. It records a January 29 executive order authorizing additional tariffs on imports from countries supplying oil to Cuba, a February 25 license permitting resale of Venezuelan oil to Cuba’s private sector, and a March 16 power-grid collapse. These describe economic pressure, a limited licensing exception and humanitarian/economic effects before the forecast.",
+        "source_ids": [
+          "wiki-82348646-1369383246"
+        ]
+      },
+      {
+        "text": "The same historical overview records Trump threatening possible military action against Cuba after the US intervention in Venezuela. A threat, tariff, fuel restriction or power outage does not itself satisfy this military-attack target. The frozen June 18 clarification counts overt US drone/missile strikes, bombing or invasion, while excluding covert sabotage/assassination/kidnapping and proxy support unless overtly under the US banner or leading to open war. The deadline is before the November 3, 2026 midterm elections; no later outcome is inferred from prior threats.",
+        "source_ids": [
+          "wiki-82348646-1369383246"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-21d0d39a6a65",
+        "source_url": "https://api.manifold.markets/v0/market/0N8CI06Shc",
+        "payload_file": "work/simple_forecasting/verification_sources/21d0d39a6a65f59eddc4a14ef6c8ee930ffca2210606a3a7a940130b544a7ebe.bin",
+        "payload_sha256": "21d0d39a6a65f59eddc4a14ef6c8ee930ffca2210606a3a7a940130b544a7ebe",
+        "retrieved_at_utc": "2026-11-22T03:25:35.468132+00:00",
+        "support_quotes": [
+          "0N8CI06Shc",
+          "\"isResolved\":true",
+          "\"resolution\":\"NO\"",
+          "1793702259034"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-August-16 overview describes US fuel restrictions on Cuba beginning in January 2026 and resulting fuel shortages and economic disruption. It records a January 29 executive order authorizing additional tariffs on imports from countries supplying oil to Cuba, a February 25 license permitting resale of Venezuelan oil to Cuba’s private sector, and a March 16 power-grid collapse. These describe economic pressure, a limited licensing exception and humanitarian/economic effects before the forecast. [wiki-82348646-1369383246]\n\nThe same historical overview records Trump threatening possible military action against Cuba after the US intervention in Venezuela. A threat, tariff, fuel restriction or power outage does not itself satisfy this military-attack target. The frozen June 18 clarification counts overt US drone/missile strikes, bombing or invasion, while excluding covert sabotage/assassination/kidnapping and proxy support unless overtly under the US banner or leading to open war. The deadline is before the November 3, 2026 midterm elections; no later outcome is inferred from prior threats. [wiki-82348646-1369383246]",
+    "limitations": [
+      "Historical crisis/process context, not an exhaustive intelligence or military reporting dossier.",
+      "Native creator settlement is verified; no independent exhaustive proof of the absence of every qualifying attack is claimed.",
+      "November 3 UTC start of day is a conservative forecast exclusion bound, not a newly asserted local poll-opening time.",
+      "Original historical crowd probability and observation date remain unchanged."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e331fa0a84c30bf2bb6f33dd69f35004c7bfdc8534383614f0bf5507b605b801",
+    "criteria_sha256": "9d2d90f0046a11609f512e17b56c1b1649b2714eb182cefee3a35b0bff4a3147",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-22T00:00:00Z",
+    "target_match_explanation": "Exact native condition, question and full frozen criteria match a new senior-level in-person round, including authorized indirect mediation and exclusion of technical follow-up. A final peace deal and presidential face-to-face meeting are not required.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved Yes. Reuters’ September 23 report describes the previous day’s New York indirect talks involving Iran’s foreign minister and US envoys Witkoff and Kushner through mediators, as the first known indirect talks since the July ceasefire collapse. This corroborates a qualifying September 22 round after the September 13 forecast and before the March 2027 deadline. No final agreement is inferred.",
+    "background_sufficiency_explanation": "Pinned pre-forecast negotiating history, named official roles and technical-versus-senior distinction establish process context. The later round’s date and participants remain label-side evidence only.",
+    "context_coverage_level": "historical_senior_and_technical_diplomacy_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79685207-1372384357",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1372384357&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a5f5b9e9d816b85118c2758aad04aefbc8574b47a845208ea595067518899712.bin",
+        "payload_sha256": "a5f5b9e9d816b85118c2758aad04aefbc8574b47a845208ea595067518899712",
+        "retrieved_at_utc": "2026-11-22T03:27:41.531203+00:00",
+        "support_quotes": [
+          "* '''[[Islamabad Talks]]:''' April 11–12, 2026",
+          "* '''[[Islamabad Memorandum]]:''' June 17, 2026",
+          "* '''First Technical Talks:''' June 21, 2026",
+          "* '''Second Technical Talks:''' June 28, 2026",
+          "** Special Envoy [[Steve Witkoff]]",
+          "[[Iranian Minister of Foreign Affairs|Iranian minister of foreign affairs]] [[Abbas Araghchi]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2025–2026 Iran–United States negotiations",
+        "wiki_page_id": 79685207,
+        "wiki_revision_id": 1372384357,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79685207",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1372384357"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-September-13 negotiations overview records the April 11–12 Islamabad talks, a June 17 memorandum and sessions it labels first and second technical talks on June 21 and 28. It identifies Steve Witkoff as a US special envoy and Abbas Araghchi as Iran’s foreign minister. Those earlier rounds provide background; their dates are not evidence that a new round has already happened after the market’s August creation.",
+        "source_ids": [
+          "wiki-79685207-1372384357"
+        ]
+      },
+      {
+        "text": "The frozen target requires a new formal senior-level in-person US–Iran peace-talks round by March 31, 2027 at 11:59 PM Eastern. Authorized indirect diplomacy via mediators can qualify even when the two delegations are not in one room. Follow-on technical/working-level talks alone, calls, remote meetings, incidental encounters and ceremonial appearances do not qualify. Starting a qualifying round is distinct from achieving a final agreement. The older June technical sessions are not automatically counted as this new round.",
+        "source_ids": [
+          "wiki-79685207-1372384357"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7d7e0188da15",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/7d7e0188da15e0058e82d2fe8af69824663283d308276442077b459c25ade9c8.bin",
+        "payload_sha256": "7d7e0188da15e0058e82d2fe8af69824663283d308276442077b459c25ade9c8",
+        "retrieved_at_utc": "2026-11-22T03:27:20.335476+00:00",
+        "support_quotes": [
+          "0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      },
+      {
+        "source_id": "fetched-06f867d69a53",
+        "source_url": "https://www.investing.com/news/commodities-news/hope-for-progress-after-us-iran-hold-first-shuttle-talks-in-months-4912555",
+        "payload_file": "work/simple_forecasting/verification_sources/06f867d69a5351d1a0df5342b415a594ac58d35a2e678eb3a7d33a8d1b3d0964.bin",
+        "payload_sha256": "06f867d69a5351d1a0df5342b415a594ac58d35a2e678eb3a7d33a8d1b3d0964",
+        "retrieved_at_utc": "2026-11-22T03:29:00.346743+00:00",
+        "support_quotes": [
+          "Sept 23 (Reuters)",
+          "first known indirect talks on Tuesday since a ceasefire collapsed in July",
+          "Abbas Araqchi",
+          "Steve Witkoff and Jared Kushner"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-September-13 negotiations overview records the April 11–12 Islamabad talks, a June 17 memorandum and sessions it labels first and second technical talks on June 21 and 28. It identifies Steve Witkoff as a US special envoy and Abbas Araghchi as Iran’s foreign minister. Those earlier rounds provide background; their dates are not evidence that a new round has already happened after the market’s August creation. [wiki-79685207-1372384357]\n\nThe frozen target requires a new formal senior-level in-person US–Iran peace-talks round by March 31, 2027 at 11:59 PM Eastern. Authorized indirect diplomacy via mediators can qualify even when the two delegations are not in one room. Follow-on technical/working-level talks alone, calls, remote meetings, incidental encounters and ceremonial appearances do not qualify. Starting a qualifying round is distinct from achieving a final agreement. The older June technical sessions are not automatically counted as this new round. [wiki-79685207-1372384357]",
+    "limitations": [
+      "Historical diplomatic-process context rather than a complete negotiating dossier.",
+      "The historical overview’s June technical labels are preserved as source descriptions; they are not used to rewrite the frozen reference to a June 22 round.",
+      "Native settlement is corroborated by Reuters reporting, not by inspection of a signed diplomatic record.",
+      "The market metadata endDate is not substituted for the written March 31 Eastern-time deadline.",
+      "A March 2027 deadline does not make the positive outcome future: the reviewed qualifying meeting occurred in September 2026."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7e5228c4aa228752fb75ec1ffcb315a5f2fef812d746ceb6601cee285366d1a8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "943dff0546e86e963a4ada1a413ae6c6e0362812f643531d894ad8b61d6270ba",
+    "criteria_sha256": "ebe8451764388dd397f55ee039d7083c02dc9ec4fceadc5724fd7db349e7518d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-21T00:00:00Z",
+    "target_match_explanation": "Exact native condition, question and full frozen criteria match Vance physically attending and actively participating at the next qualifying in-person diplomatic meeting, including authorized mediation and multi-day attendance.",
+    "outcome_explanation": "The exact market is closed and UMA-resolved Yes. Switzerland’s FDFA June 21–22 event record identifies the US delegation at Bürgenstock as led by Vice-President Vance, describes his on-site diplomatic discussions and confirms the US–Iran talks. This corroborates the June 21 attendance after the June 7 forecast and before the June 30 deadline; the April talks are not used as outcome proof.",
+    "background_sufficiency_explanation": "Pinned April negotiating/attendance and mediation history establishes the named official’s prior role while distinguishing it from future physical participation.",
+    "context_coverage_level": "historical_named_diplomatic_participation_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79685207-1358046758",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358046758&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/49445379fca63019ae1202ef282fec363201aaac7feed10467d6c4c5d36c87b1.bin",
+        "payload_sha256": "49445379fca63019ae1202ef282fec363201aaac7feed10467d6c4c5d36c87b1",
+        "retrieved_at_utc": "2026-11-22T03:30:00.292465+00:00",
+        "support_quotes": [
+          "On April 11, Vance, Witkoff, and Kushner arrived in [[Islamabad]] for [[Islamabad Talks|peace talks]]. The Iranian delegation included Araghchi and Ghalibaf.",
+          "On April 12, Vance left, saying that the negotiations produced no agreement.",
+          "On March 30, the Iranian foreign ministry acknowledged they had been holding indirect talks with the US through Pakistani intermediaries."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2025–2026 Iran–United States negotiations",
+        "wiki_page_id": 79685207,
+        "wiki_revision_id": 1358046758,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79685207",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358046758"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-June-7 negotiations overview records Vance, Witkoff and Kushner arriving in Islamabad for peace talks on April 11, 2026, with Araghchi and Ghalibaf in Iran’s delegation. It records Vance leaving on April 12 saying no agreement had resulted. It also describes earlier indirect diplomacy through Pakistani intermediaries. Those past sessions establish roles and mediation precedents; they are not attendance at the next meeting after this market’s April 14 creation.",
+        "source_ids": [
+          "wiki-79685207-1358046758"
+        ]
+      },
+      {
+        "text": "The frozen contract requires Vance’s physical presence and active participation at the next deliberate official US–Iran diplomatic meeting before June 30 at 11:59 PM Eastern. An authorized indirect in-person meeting can qualify; calls, remote participation, chance encounters and merely being announced as a delegate cannot. Attendance during any part of a multi-day next meeting is sufficient. A final agreement is not required, and attendance at an earlier round is not automatically carried forward.",
+        "source_ids": [
+          "wiki-79685207-1358046758"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9e3fbc259a9f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7e5228c4aa228752fb75ec1ffcb315a5f2fef812d746ceb6601cee285366d1a8&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/9e3fbc259a9f9508e22dbb28e54b0a7c832d20b2758e455cec90d6528696a5a3.bin",
+        "payload_sha256": "9e3fbc259a9f9508e22dbb28e54b0a7c832d20b2758e455cec90d6528696a5a3",
+        "retrieved_at_utc": "2026-11-22T03:29:59.504957+00:00",
+        "support_quotes": [
+          "0x7e5228c4aa228752fb75ec1ffcb315a5f2fef812d746ceb6601cee285366d1a8",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      },
+      {
+        "source_id": "fetched-f4c7ef0137c9",
+        "source_url": "https://www.eda.admin.ch/en/memorandum-of-understanding-between-the-usa-and-iran",
+        "payload_file": "work/simple_forecasting/verification_sources/f4c7ef0137c96b71e5c3a5981db7ef604083b8d39b055dae26ab5d71a149789f.bin",
+        "payload_sha256": "f4c7ef0137c96b71e5c3a5981db7ef604083b8d39b055dae26ab5d71a149789f",
+        "retrieved_at_utc": "2026-11-22T03:30:34.971955+00:00",
+        "support_quotes": [
+          "21.06.2026",
+          "delegations in Switzerland, at the Bürgenstock, led on the US side by Vice-President J.D. Vance",
+          "intensive diplomatic talks"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-June-7 negotiations overview records Vance, Witkoff and Kushner arriving in Islamabad for peace talks on April 11, 2026, with Araghchi and Ghalibaf in Iran’s delegation. It records Vance leaving on April 12 saying no agreement had resulted. It also describes earlier indirect diplomacy through Pakistani intermediaries. Those past sessions establish roles and mediation precedents; they are not attendance at the next meeting after this market’s April 14 creation. [wiki-79685207-1358046758]\n\nThe frozen contract requires Vance’s physical presence and active participation at the next deliberate official US–Iran diplomatic meeting before June 30 at 11:59 PM Eastern. An authorized indirect in-person meeting can qualify; calls, remote participation, chance encounters and merely being announced as a delegate cannot. Attendance during any part of a multi-day next meeting is sufficient. A final agreement is not required, and attendance at an earlier round is not automatically carried forward. [wiki-79685207-1358046758]",
+    "limitations": [
+      "Historical negotiating-role context, not an exhaustive pre-meeting travel or scheduling dossier.",
+      "The live official event record is used only for outcome corroboration, never as pre-forecast background.",
+      "Native settlement and host-government reporting corroborate the result; no private participant log is inspected.",
+      "The stored crowd probability and observation date remain unchanged."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7e591fb31786d46761d906abbffbcec8eba519b649909bfb2d7833609a960782",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ac624c0f29102748ef81bc2c6059ed25e09b56881e939359a61fbe26766904fc",
+    "criteria_sha256": "ebe8451764388dd397f55ee039d7083c02dc9ec4fceadc5724fd7db349e7518d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-21T00:00:00Z",
+    "target_match_explanation": "Exact native condition, full question and complete frozen attendance criteria match Steve Witkoff, with criteria identical to the separately reviewed Vance contract. The named person and original platform probability remain distinct.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved Yes. WBUR’s June 21 report places Witkoff on the ground in Switzerland with the US negotiating team for the Sunday talks. This corroborates presence at the qualifying round; the native adjudication supplies the contract’s active-participation outcome, rather than inferring attendance solely from Vance’s presence or an earlier April role.",
+    "background_sufficiency_explanation": "Pinned named-envoy, earlier negotiating and indirect-mediation context distinguishes prior role, expected presence and the exact future attendance condition.",
+    "context_coverage_level": "historical_named_diplomatic_participation_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79685207-1358046758",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358046758&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/49445379fca63019ae1202ef282fec363201aaac7feed10467d6c4c5d36c87b1.bin",
+        "payload_sha256": "49445379fca63019ae1202ef282fec363201aaac7feed10467d6c4c5d36c87b1",
+        "retrieved_at_utc": "2026-11-22T03:30:00.292465+00:00",
+        "support_quotes": [
+          "** Special Envoy [[Steve Witkoff]]",
+          "On April 11, Vance, Witkoff, and Kushner arrived in [[Islamabad]] for [[Islamabad Talks|peace talks]]. The Iranian delegation included Araghchi and Ghalibaf.",
+          "On April 12, Vance left, saying that the negotiations produced no agreement.",
+          "On March 30, the Iranian foreign ministry acknowledged they had been holding indirect talks with the US through Pakistani intermediaries."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2025–2026 Iran–United States negotiations",
+        "wiki_page_id": 79685207,
+        "wiki_revision_id": 1358046758,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79685207",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358046758"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-June-7 overview identifies Steve Witkoff as a US special envoy and records him joining Vance and Kushner for Islamabad talks on April 11, 2026, with Araghchi and Ghalibaf in Iran’s delegation. It records Vance leaving the next day without an agreement and earlier indirect diplomacy through Pakistani intermediaries. These establish Witkoff’s earlier negotiating role, not his attendance at a future session.",
+        "source_ids": [
+          "wiki-79685207-1358046758"
+        ]
+      },
+      {
+        "text": "The frozen question requires Witkoff to be physically present and actively participating in the next qualifying official US–Iran diplomatic meeting by June 30 at 11:59 PM Eastern, including authorized indirect in-person diplomacy. Prior participation, a prospective delegation list, calls, remote participation or mere greetings do not suffice. Participation at any part of the same multi-day next round counts; the contract is not restricted to a newly convened senior round under the separate later-deadline question.",
+        "source_ids": [
+          "wiki-79685207-1358046758"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-319a69458f74",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7e591fb31786d46761d906abbffbcec8eba519b649909bfb2d7833609a960782&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/319a69458f7442833b0e4da2ea0a6ffbb64c14c3fd7df4cd1450d7789d28a79a.bin",
+        "payload_sha256": "319a69458f7442833b0e4da2ea0a6ffbb64c14c3fd7df4cd1450d7789d28a79a",
+        "retrieved_at_utc": "2026-11-22T03:31:26.842242+00:00",
+        "support_quotes": [
+          "0x7e591fb31786d46761d906abbffbcec8eba519b649909bfb2d7833609a960782",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      },
+      {
+        "source_id": "fetched-3856941aa6e7",
+        "source_url": "https://www.wbur.org/news/2026/06/21/vance-and-iranian-officials-arrive-in-switzerland-to-launch-talks-on-tehrans-nuclear-program",
+        "payload_file": "work/simple_forecasting/verification_sources/3856941aa6e79f5aee4bdded817ab1a6973d20d4573580a1b40f8e6a9c6f188c.bin",
+        "payload_sha256": "3856941aa6e79f5aee4bdded817ab1a6973d20d4573580a1b40f8e6a9c6f188c",
+        "retrieved_at_utc": "2026-11-22T03:31:27.401404+00:00",
+        "support_quotes": [
+          "joined by special envoy Steve Witkoff and Jared Kushner",
+          "for Sunday's talks.",
+          "Witkoff and Kushner were on the ground in Switzerland ahead of Vance"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-June-7 overview identifies Steve Witkoff as a US special envoy and records him joining Vance and Kushner for Islamabad talks on April 11, 2026, with Araghchi and Ghalibaf in Iran’s delegation. It records Vance leaving the next day without an agreement and earlier indirect diplomacy through Pakistani intermediaries. These establish Witkoff’s earlier negotiating role, not his attendance at a future session. [wiki-79685207-1358046758]\n\nThe frozen question requires Witkoff to be physically present and actively participating in the next qualifying official US–Iran diplomatic meeting by June 30 at 11:59 PM Eastern, including authorized indirect in-person diplomacy. Prior participation, a prospective delegation list, calls, remote participation or mere greetings do not suffice. Participation at any part of the same multi-day next round counts; the contract is not restricted to a newly convened senior round under the separate later-deadline question. [wiki-79685207-1358046758]",
+    "limitations": [
+      "Historical negotiating-role context, not a complete pre-meeting itinerary dossier.",
+      "The WBUR report corroborates on-site participation context; native settlement supplies the final active-participation adjudication, not a private participant-log audit.",
+      "The source’s forward-looking planning language is not independently treated as proof of completed negotiations.",
+      "Related attendance questions share the existing family and are not independent events."
+    ]
   }
 ]

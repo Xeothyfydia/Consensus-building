@@ -15,17 +15,21 @@ def cached_fetch(url,purpose):
   if record['source_url']==url and record.get('payload_file') and (ROOT/record['payload_file']).is_file():return record
  return fetch(url,purpose)
 
-def historical(title, cutoff):
- url='https://en.wikipedia.org/w/api.php?'+urlencode(dict(action='query',prop='revisions',titles=title,rvprop='ids|timestamp',rvstart=cutoff,rvlimit=1,format='json'))
+def historical(title, cutoff, language='en'):
+ if language not in ('en','pt'):raise ValueError('Historical wiki language not reviewed')
+ host=f'https://{language}.wikipedia.org'
+ url=host+'/w/api.php?'+urlencode(dict(action='query',prop='revisions',titles=title,rvprop='ids|timestamp',rvstart=cutoff,rvlimit=1,format='json'))
  record=cached_fetch(url,'historical_revision_discovery')
  if not record.get('payload_file'):raise ValueError('Historical revision discovery unavailable')
  doc=json.loads((ROOT/record['payload_file']).read_bytes());page=next(iter(doc['query']['pages'].values()));rev=page['revisions'][0]['revid']
- url=f'https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids={rev}&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json'
+ url=f'{host}/w/api.php?action=query&prop=revisions&revids={rev}&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json'
  record=cached_fetch(url,'pre_forecast_background')
  if not record.get('payload_file'):raise ValueError('Pinned revision unavailable')
  doc=json.loads((ROOT/record['payload_file']).read_bytes());page=next(iter(doc['query']['pages'].values()));revision=page['revisions'][0]
  proof=acquired(url,[])
- proof.update(source_id=f"wiki-{page['pageid']}-{rev}",availability_kind='pinned_wiki_revision',wiki_title=page['title'],wiki_page_id=page['pageid'],wiki_revision_id=rev,json_content_pointer=['query','pages',str(page['pageid']),'revisions',0,'slots','main','*'],archive_url=f'https://en.wikipedia.org/w/index.php?oldid={rev}')
+ prefix='wiki' if language=='en' else f'wiki-{language}'
+ proof.update(source_id=f"{prefix}-{page['pageid']}-{rev}",availability_kind='pinned_wiki_revision',wiki_title=page['title'],wiki_page_id=page['pageid'],wiki_revision_id=rev,json_content_pointer=['query','pages',str(page['pageid']),'revisions',0,'slots','main','*'],archive_url=f'{host}/w/index.php?oldid={rev}')
+ if language!='en':proof['wiki_language']=language
  return proof,revision['slots']['main']['*']
 
 def exact_native(original, reviewed_criteria=None):
