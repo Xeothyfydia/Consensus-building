@@ -215,5 +215,171 @@
     ],
     "reason": "A deeper pre-forecast cabinet history lists Tulsi Gabbard as a former DNI and a replacement sworn in August 3, before the October 11 forecast and after the native market creation date in May. This potentially already falsifies None before 2027. The later November 6 native settlement is not enough to rule out a delayed settlement or a changed/rolling next-departure window. The initial admission is withdrawn pending reconciliation.",
     "required_next_evidence": "Verify the earlier DNI departure and the exact effective contract window/history. Exclude as already-known if the departure qualifies; do not silently move the forecast date or infer the first event date from closingTime."
+  },
+  {
+    "event_key": "kalshi:KXISRAELKNESSET-26-BEN",
+    "status": "blocked_material_successor_party_rules_missing",
+    "reviewed_at": "2026-11-22",
+    "input_sha256": "84099b163695dcd7d3c68a88f7031e6e7711df02adf27c97b82a30557ea0e4a2",
+    "criteria_sha256": "38c5245a8a42a6c5b1b3416244e908920d6b074867eb70a4795aeccb6ec01e7e",
+    "native_evidence": {
+      "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISRAELKNESSET-26-BEN",
+      "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISRAELKNESSET-26-BEN",
+      "purpose": "outcome",
+      "payload_file": "work/simple_forecasting/verification_sources/849ebdb33e6da30bc1d736e8a5d1994406de12ba87c95da508ff62eaca53d725.bin",
+      "payload_sha256": "849ebdb33e6da30bc1d736e8a5d1994406de12ba87c95da508ff62eaca53d725",
+      "retrieved_at_utc": "2026-11-22T02:35:44.552881+00:00",
+      "content_type": "application/json",
+      "last_modified_claim": null,
+      "status": "retrieved_pending_body_review"
+    },
+    "additional_rule_evidence": {
+      "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXISRAELKNESSET-26",
+      "final_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXISRAELKNESSET-26",
+      "purpose": "contract_identity",
+      "payload_file": "work/simple_forecasting/verification_sources/84a1f0e6da986d63a734393198603b7fd6c105f4f5f58983cbb5a7f8b4fcc713.bin",
+      "payload_sha256": "84a1f0e6da986d63a734393198603b7fd6c105f4f5f58983cbb5a7f8b4fcc713",
+      "retrieved_at_utc": "2026-11-22T02:35:54.183796+00:00",
+      "content_type": "application/json",
+      "last_modified_claim": null,
+      "status": "retrieved_pending_body_review"
+    },
+    "background_sources": [
+      {
+        "source_id": "wiki-71244652-1379546975",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379546975&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041.bin",
+        "payload_sha256": "22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041",
+        "retrieved_at_utc": "2026-11-22T02:31:17.423896+00:00",
+        "support_quotes": [
+          "Together is a joint list between [[Bennett 2026]], headed by Bennett, and [[Yesh Atid]], headed by [[Yair Lapid]], with Bennett heading the combined list.",
+          "Later that month, Bennett 2026 and [[Yesh Atid]] announced their intention to contest the election jointly in an alliance named [[Together (Israel)|Together]]."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1379546975,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379546975"
+      }
+    ],
+    "native_important_info": {
+      "id": "KXISRAELKNESSET-26-2026-04-17",
+      "markdown": "**Important information:** If a listed party merges into, is absorbed by, or otherwise ceases to contest the election as a separate party, it resolves to No at Expiration. Only the successor or surviving party that wins seats in the election may resolve to Yes. For the avoidance of doubt, only one listed option will resolve to Yes.",
+      "message": "",
+      "title": ""
+    },
+    "reason": "The frozen text names Bennett 2026, while pre-forecast background identifies its joint Together list with Yesh Atid. Separate native event-level important information says a party ceasing to contest separately resolves No and only its successor/survivor can resolve Yes. This material term is absent from the frozen input. The event metadata is retrieved now; its identifier is not independent proof of historical availability. Native finalized No alone does not establish whether the target was still uncertain at the forecast or how the option mapped to Together.",
+    "required_next_evidence": "Obtain historically bound event-level terms and an unambiguous option/successor mapping as of the forecast; assess whether the standalone option was already ineligible before admitting or excluding. Do not relabel the option as Together or import Polymarket merger rules."
+  },
+  {
+    "event_key": "polymarket:0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74",
+    "status": "blocked_requires_qualifying_cancellation_chronology",
+    "reviewed_at": "2026-11-22",
+    "input_sha256": "2a3722d33dea174dc97af6a3ca256b2bf1b3ce7e572572450c7c64931bc83cd6",
+    "criteria_sha256": "745d47ad55b8dd0c0201ab79fd2e7dbb3e5234b46804313813619fa585476688",
+    "native_evidence": {
+      "source_id": "fetched-5973fd359585",
+      "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74&closed=true",
+      "payload_file": "work/simple_forecasting/verification_sources/5973fd3595852740625703e648113c180dd5ffd279461d5fbab3c64c8731c846.bin",
+      "payload_sha256": "5973fd3595852740625703e648113c180dd5ffd279461d5fbab3c64c8731c846",
+      "retrieved_at_utc": "2026-11-22T02:36:37.291453+00:00",
+      "support_quotes": [
+        "0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74",
+        "\"closed\":true",
+        "\"umaResolutionStatus\":\"resolved\"",
+        "\"[\\\"1\\\", \\\"0\\\"]\""
+      ]
+    },
+    "background_sources": [
+      {
+        "source_id": "wiki-82634633-1363648454",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1363648454&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5607709cc2a243cba1320719fcaa7e906698746f5d5f304674d8279c18784833.bin",
+        "payload_sha256": "5607709cc2a243cba1320719fcaa7e906698746f5d5f304674d8279c18784833",
+        "retrieved_at_utc": "2026-11-22T02:36:49.631148+00:00",
+        "support_quotes": [
+          "The '''2026 United Left primary''' is a proposed [[primary election]] in France scheduled for 11 October 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United Left primary",
+        "wiki_page_id": 82634633,
+        "wiki_revision_id": 1363648454,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82634633",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1363648454"
+      }
+    ],
+    "additional_chronology_evidence": [
+      {
+        "source_id": "wiki-82634633-1379714241",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379714241&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7fd516a5ca3c9cd6e316a0ec3f45958bb91b6e09e971be329f96f34317151a79.bin",
+        "payload_sha256": "7fd516a5ca3c9cd6e316a0ec3f45958bb91b6e09e971be329f96f34317151a79",
+        "retrieved_at_utc": "2026-11-22T02:37:20.311364+00:00",
+        "support_quotes": [
+          "The '''2026 United Left primary''' is a [[primary election]] in France currently being held on 11 October 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United Left primary",
+        "wiki_page_id": 82634633,
+        "wiki_revision_id": 1379714241,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82634633",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379714241"
+      },
+      {
+        "source_id": "wiki-82634633-1382235760",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1382235760&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5b8bfb7e665724afbb583dee2096faa8d6ed38e191ab32b28538e72939cd2fa7.bin",
+        "payload_sha256": "5b8bfb7e665724afbb583dee2096faa8d6ed38e191ab32b28538e72939cd2fa7",
+        "retrieved_at_utc": "2026-11-22T02:36:56.305001+00:00",
+        "support_quotes": [
+          "| election_date = Cancelled{{Citation needed|date=October 2026}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United Left primary",
+        "wiki_page_id": 82634633,
+        "wiki_revision_id": 1382235760,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82634633",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1382235760"
+      }
+    ],
+    "reason": "The exact native contract matches the frozen cancellation rules and is settled Yes, but the October 11 historical article describes the primary as being held, while the later cancellation infobox is explicitly citation-needed. These secondary-source versions do not establish the required organizer announcement or at least three specified party withdrawals, nor their dates. They are retained as an unresolved evidence conflict, not as reliable competing outcome findings. A postponement alone is explicitly insufficient.",
+    "required_next_evidence": "Find a dated organizer cancellation announcement or dated official withdrawal announcements from at least three of L’Après, Les Écologistes, Debout! and Génération.s. Confirm the qualifying development was after the August 2 forecast. Do not substitute unrelated Socialist Party/LFI/Place Publique nonparticipation, a postponement, or an uncited infobox for the frozen trigger."
   }
 ]

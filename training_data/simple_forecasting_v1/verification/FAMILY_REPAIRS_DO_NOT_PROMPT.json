@@ -6,5 +6,14 @@
     "House election phrasings join House seat/race phrasings"
   ],
   "selection_basis": "Question wording and shared electoral targets only; no forecast-model scores or outcome optimization.",
-  "effect": "Related questions formerly assigned separate hash families now share the existing US-election training fold. Historical snapshots and previous commits retain the original assignments."
+  "effect": "Related questions formerly assigned separate hash families now share the existing US-election training fold. Historical snapshots and previous commits retain the original assignments.",
+  "followup_repairs": [
+    {
+      "date": "2026-11-22",
+      "rule_change": "Knesset phrasings join the existing us-iran-israel-2026 conservative family.",
+      "reason": "Seven Israeli parliamentary-cycle questions describe related targets; three Knesset-worded questions had separate hash families, including two in training while related questions were in validation.",
+      "selection_basis": "Shared event identity and question wording only; no model scores or outcome optimization.",
+      "effect": "Only previously unapproved Knesset records change family assignment; existing admitted questions keep their family/split."
+    }
+  ]
 }

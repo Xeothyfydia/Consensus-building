@@ -127,3 +127,45 @@ The Cabinet None-before-2027 question was initially admitted during this work, t
 A second additional blocker is the Republican House-majority Manifold record. After the forecast, the creator added an update considering decision-desk calls, certification and swearing-in, with no final choice in the cited update. The early native No alone is not approved under the original criterion without further review. Sullivan remains separately blocked with unofficial primary Alaska counts retained as partial evidence.
 
 The exporter now rejects any review whose event still has an explicit unresolved blocked status; a stale saved approval cannot silently restore the withdrawn Cabinet input. Final tests: **213 run, one skipped, all passing**, including new checks for the narrowly reviewed horizon exclusion and non-readmission of the known temporal conflict. No failed admitted reviews remain. Background is dated institutional/history/policy context and is not represented as a complete contemporaneous campaign or diplomatic-news dossier.
+
+
+## Israeli elections, Iceland referendum and Brazilian governors — November 22
+
+**13 additional questions** completed individual background/criteria/outcome/export checks, increasing the verified subset from 197 to **210 questions across 27 conservative families**. **3 questions remain excluded and 160 pending**, including five documented blockers. Splits are **140 train / 66 validation / 4 test**. These are question counts, not independent-event counts. Training remains paused, with zero new model calls or inference spending; comparative evaluation and training launch remain unready.
+
+Admissions, with original labels retained:
+
+| Question | Label | Outcome evidence |
+| --- | --- | --- |
+| Likud 25–29 seats | Yes | Exact native resolved settlement |
+| Otzma 8–9 seats | No | Exact native resolved settlement |
+| Ra’am exactly 6 seats | No | Exact native resolved settlement |
+| Reservists–New Economic Party at least one seat | No | Exact native resolved settlement |
+| Yashar most Knesset seats | No | Exact native resolved settlement |
+| Israeli parliament dissolved by June 30 | No | Exact native resolved settlement |
+| Iceland Yes in EU negotiations referendum | No | Signed electoral-commission vote report |
+| Daniel Vilela elected Goiás governor | Yes | Exact native resolved settlement |
+| Éder Mauro elected Pará governor | No | Exact native resolved settlement |
+| Hana Ghassan elected Pará governor | No | Exact native resolved settlement |
+| Eduardo Paes elected Rio de Janeiro state governor | No | Exact native resolved settlement |
+| Douglas Ruas elected Rio de Janeiro state governor | Yes | Exact native resolved settlement |
+| Ciro Gomes elected Ceará governor | No | Exact native resolved settlement |
+
+Each question was admitted and checked in the verified export before the next question advanced. The background comes from raw historical Wikipedia revisions pinned before each forecast, never from current template rendering. Iceland's outcome document is kept separately from its forecast input. All historical crowd values and observation dates remain unchanged and are rechecked against their pinned original question files.
+
+Before admissions, the family matcher was repaired to group Knesset wording with the existing broad Israeli family. Three previously unapproved Knesset questions had separate hash families, including two training assignments while related Israeli-election questions were in validation. All now share the existing us-iran-israel-2026 validation fold. No previously approved question moved, no forecast input changed during the repair, and no model scores informed it. The scope-review roster hash and audit were rebound to the repaired families. A regression assertion covers Knesset/Israeli legislative-election wording. The family remains deliberately broad; no new independent-family count is invented for the six Israeli questions.
+
+Israeli background distinguishes seat brackets, plurality, qualifying joint lists/mergers and government formation. Yashar's surplus-vote agreement is not automatically treated as a joint candidate list. Ra’am's September ban, appeal and October 2 reversal are included together; Otzma's October 4 court outcome is included before its October 11 forecast. The June-dissolution input records the budget/conscription context and bill progress through June 2 without treating a preliminary, committee or first reading as completed dissolution. The historical overview's premature/inconsistent full-term and dissolution wording is omitted. Commented-out party fields and unreliable seat baselines are not used.
+
+For Iceland, the pre-July-5 revision supplies accession history, parliamentary approval, date and ballot polarity. The target concerns reopening negotiations, not actually joining the EU or adopting the euro. The signed September 22 commission report explicitly identifies the August 29 vote and records **Já 105,338 versus Nei 118,047**, totaling 223,385 valid votes; this directly supports No. The PDF was discovered through the referendum overview and retrieved from its public content CDN. The current island.is commission landing page returned 403 and was not bypassed. The vote date, report signature date and an unspecified first-public result time are not conflated.
+
+Brazilian state inputs identify the named politician, state and prior offices and use a separately pinned election-system overview for the October 4 first round and possible October 25 runoff. Daniel Vilela's March succession and Hana Ghassan's April succession are distinguished from winning the upcoming election. Paes's city mayoralty and Ruas's state assembly leadership are distinct from the elected state governorship. Ciro's earlier Ceará term and 2025 PSDB move are historical context. Stale current-office leads and unrelated biographical attribution defects are omitted; no formal current candidacy is inferred when the reviewed biography does not establish it. Background is limited career/institutional context, not a complete contemporaneous state campaign/polling dossier. The twelve native-settlement admissions are not described as independently audited official election counts.
+
+Two additional questions were investigated but remain pending under explicit non-admission blockers:
+
+- **Kalshi Bennett 2026:** the native event has material successor-party terms absent from the frozen input, while pre-forecast background describes the Together joint list. Current event metadata and its identifier do not independently establish the historical terms. Neither relabelling the option as Together nor importing Polymarket merger rules is permitted. Historical terms, option mapping and potential pre-forecast ineligibility need reconciliation.
+- **French United Left primary cancellation:** the exact native contract is settled Yes, but the October 11 historical overview describes voting as being held and the later cancellation infobox is citation-needed. These versions are retained as an unresolved evidence conflict. The required organizer cancellation announcement or at least three specified-party withdrawal announcements, and their dates after the August 2 forecast, have not been established. Socialist Party/LFI/Place Publique nonparticipation or postponement alone does not meet the frozen trigger.
+
+The existing Sullivan official-result, House-rule update and Cabinet temporal-conflict blockers remain unresolved and outside the export. No provider label was changed. Outstanding questions are not certified ready to finish the queue.
+
+Final validation: **213 tests run, one skipped, all passing**; zero failed admitted reviews. The Knesset family regression and pinned-source/crowd/split checks pass. Git whitespace checks pass.

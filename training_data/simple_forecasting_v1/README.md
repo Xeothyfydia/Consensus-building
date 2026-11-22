@@ -2,7 +2,7 @@
 
 **Candidate inventory only.** The current user request requires individual background and outcome verification. Use [the verified subset](verification/README.md) for current approved records; provider-labelled exports here are historical preparation artifacts, not the active training release.
 
-373 forecasting questions in 58 conservative families; one dated crowd forecast each. Splits: {'test': 7, 'validation': 109, 'train': 257}.
+373 forecasting questions in 55 conservative families; one dated crowd forecast each. Splits: {'test': 7, 'validation': 111, 'train': 255}.
 
 The public ForecastBench dataset supplies event wording, descriptions, settlement criteria and explicitly resolved binary labels. Its platform source+ID joins forecasts directly to outcomes. Metaculus then Kalshi receive priority; Polymarket and Manifold add coverage. This broader source policy follows the user request to use public datasets and start with events that already have crowd probabilities. BTF-3 is retained as a supplemental source, not a mandatory cross-dataset join.
 
@@ -366,8 +366,8 @@ Rebuild with `python acquire_simple_forecastbench.py` to cache pinned current re
 | validation | polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168 | Will no one leave the Trump Cabinet before 2027? |
 | validation | polymarket:0x7906968a07f6e8d52400965cda542cbf7eecad2a01491a70163ee5d8def0a2e0 | Will Otzma win 8-9 seats in the 2026 Knesset elections? |
 | train | polymarket:0x7d8ec7081ebac5b628ea2875a02172359e89954e6390a94a306ea8721a4e9940 | Will the Democrats win Denton County in the Texas Senate race in 2026? |
-| train | polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1 | Will Ra'am win exactly 6 seats in the 2026 Knesset elections? |
-| train | polymarket:0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307 | Will Reservists and New Economic Party win a seat in the 2026 Knesset elections? |
+| validation | polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1 | Will Ra'am win exactly 6 seats in the 2026 Knesset elections? |
+| validation | polymarket:0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307 | Will Reservists and New Economic Party win a seat in the 2026 Knesset elections? |
 | train | polymarket:0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792 | Will Bernadette Wilson win the 2026 Alaska governor election? |
 | train | polymarket:0xa89bc5ec9129faa68708cf7cd24f50b6391ee2196547cc495f353915b4bd6680 | Will the Democratic Party win the CA-16 House seat? |
 | train | polymarket:0xb00b60bd8636a38909fe71a19bf89b67a4352981690264091d2091393b8413df | Will the Republican Party win the CO-05 House seat? |

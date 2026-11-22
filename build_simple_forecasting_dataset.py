@@ -60,7 +60,7 @@ def event_family(q):
     """Conservative shared families keep related targets/platforms in one fold."""
     t=q['question'].lower()
     groups=[
-        ('us-iran-israel-2026',['iran','israel','gaza','hezbollah','hamas','houthi']),
+        ('us-iran-israel-2026',['iran','israel','knesset','gaza','hezbollah','hamas','houthi']),
         ('russia-ukraine-2026',['russia','ukraine','putin','zelensky']),
         ('china-taiwan-2026',['china','taiwan']),
         ('uk-politics-2026',['starmer','labour','makerfield','scottish','britain','farage']),

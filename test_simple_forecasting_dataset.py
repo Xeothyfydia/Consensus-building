@@ -27,6 +27,7 @@ class SimplifiedForecastingTests(unittest.TestCase):
         self.assertIsNone(criteria(dict(background='Some general news.'))[0])
     def test_related_targets_share_folds(self):
         pairs=[('Will the Democratic party win the governorship in Arizona','Will the Democrats win the Arizona governor race in 2026?'),('Who will win the 2026 CA-04 House election?','Will the Democratic Party win the CA-04 House seat?'),('Will the Democrats win the Iowa Senate race in 2026?','Will Republicans win the Iowa Senate race in 2026?'),('Will Biden be the nominee for Senate in X?','Will X win the 2026 California Governor primary election?'),('Will Kim Doo-kyum win the 2026 Ulsan mayoral election?','Will Kim Sang-wook win the 2026 Ulsan mayoral election?'),('Will Lula win the first round of the Brazil election?','Will Renan Santos win the Brazilian presidential election?')]
+        pairs.append(('Will Ra\'am win exactly 6 seats in the 2026 Knesset elections?', 'Will Likud win 25-29 seats in the 2026 Israeli legislative election?'))
         for a,b in pairs:self.assertEqual(event_family(dict(question=a)),event_family(dict(question=b)))
     def test_corpus_has_one_record_per_id_and_outcomes_only_as_targets(self):
         inputs=rows('event_inputs.jsonl');audit=rows('provenance_and_labels_DO_NOT_PROMPT.jsonl')

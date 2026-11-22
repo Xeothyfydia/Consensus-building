@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-21",
+  "as_of": "2026-11-22",
   "training_paused": true,
   "all_events_verified": false,
-  "verified": 197,
-  "pending": 173,
+  "verified": 210,
+  "pending": 160,
   "pending_families": {
-    "us-iran-israel-2026": 22,
+    "us-iran-israel-2026": 19,
     "us-scotus-2026": 4,
     "russia-ukraine-2026": 13,
     "us-midterms-2026": 73,
@@ -18,9 +18,8 @@
     "target:eba3414756e28573": 1,
     "target:b9b00f53bd715e55": 1,
     "china-taiwan-2026": 1,
-    "target:bc02dad7d19f8cea": 1,
     "target:c1ab6f5f6c4508ff": 1,
-    "brazil-elections-2026": 25,
+    "brazil-elections-2026": 19,
     "target:84cb6e036a31461e": 1,
     "usmca-2026": 1,
     "target:658ff48997b9350e": 1,
@@ -42,16 +41,13 @@
     "target:b118d704fc8faa1b": 1,
     "target:116d0121102557a0": 1,
     "us-cabinet-2026": 1,
-    "target:0d9cdb080e22c5e0": 1,
-    "target:a02c7f77c8cc7942": 1,
-    "target:e6c02a0b742c852a": 1,
     "target:b06d1f8dded593e1": 1
   },
-  "last_completed_event": "polymarket:0x0d3ad3afe0e01075d00e6869a09f1982742fba950b4cae8fff452b282b5a80fc",
+  "last_completed_event": "polymarket:0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7",
   "sequence_rule": "Finish and export each event before advancing; unsupported records cannot enter training",
-  "remaining_work": "Individual source-supported criteria, resolution and pre-forecast background review for each pending candidate. No blanket approval or generic background auto-fill is permitted.",
+  "remaining_work": "Individual source-supported criteria, resolution and pre-forecast background review for each pending candidate. Five explicitly blocked records require their documented evidence/rule reconciliations. No blanket approval or generic background auto-fill is permitted.",
   "model_calls": 0,
-  "last_revisited_event": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+  "last_revisited_event": "polymarket:0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74",
   "completed_candidate_groups": {
     "canada-elections-2026": {
       "verified": 16,
@@ -63,7 +59,9 @@
     }
   },
   "excluded": 3,
-  "current_blocked_event": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+  "current_blocked_event": "polymarket:0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74",
   "blocked_review_file": "blocked_events_DO_NOT_PROMPT.json",
-  "excluded_review_file": "excluded_events_DO_NOT_PROMPT.json"
+  "excluded_review_file": "excluded_events_DO_NOT_PROMPT.json",
+  "blocked_questions": 5,
+  "last_batch_verified": 13
 }

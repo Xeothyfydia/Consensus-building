@@ -16153,5 +16153,1279 @@
       "Historical office/succession context rather than a full contemporaneous intelligence or medical-status dossier.",
       "Native settlement verified, not an independent exhaustive assessment of de facto command or every removal rumor."
     ]
+  },
+  {
+    "event_key": "polymarket:0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0ec6ca840796214e83ca89c1b5f68fd077ec446ec374279cdd0603e81680071c",
+    "criteria_sha256": "87cd068365a9aca038d7940dcd8fd939f1685f10e6f3c02bf071640fec186ffa",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-27T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and entire frozen criteria match; the inclusive 25–29 seat bracket and joint-list/merger treatment are preserved. Seat count is distinguished from government formation.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with terminal vector [\"1\", \"0\"], matching the original provider label.",
+    "background_sufficiency_explanation": "Dated background covers chamber, electoral system, threshold, scheduled vote, historical Likud strength and merger context, with problematic timing claims omitted.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-71244652-1372021018",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1372021018&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a55ab878bf3ffb6fe9dbf4fd2943f693f958fcb2865db0fd1c42587dae6819d6.bin",
+        "payload_sha256": "a55ab878bf3ffb6fe9dbf4fd2943f693f958fcb2865db0fd1c42587dae6819d6",
+        "retrieved_at_utc": "2026-11-22T02:28:00.705432+00:00",
+        "support_quotes": [
+          "The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%.",
+          "| election_date = {{Start date|2026|10|27|df=y}}",
+          "| party1 = Likud",
+          "| leader1 = [[Benjamin Netanyahu]]",
+          "| last_election1 = 32",
+          "Gideon Sa'ar's New Hope signs agreement to rejoin Likud in next elections",
+          "Ruling Likud party approves merger with Gideon Sa'ar's New Hope"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1372021018,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1372021018"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-August-30 election overview scheduled the Israeli legislative election for October 27, 2026. It describes 120 Knesset seats elected by closed-list proportional representation in one national constituency, with a 3.25% threshold. It identifies Likud with Benjamin Netanyahu and records 32 seats in the prior 2022 election. That historical count is not a 2026 result or forecast.",
+        "source_ids": [
+          "wiki-71244652-1372021018"
+        ]
+      },
+      {
+        "text": "The same historical version cites March and August 2025 reports of New Hope agreeing to rejoin Likud and Likud approving that merger. This makes the supplied joint-list/merged-party rules relevant: the target counts all seats of the qualifying combined list. It asks for 25 through 29 seats inclusive, rather than becoming the largest party, reaching a governing majority or Netanyahu retaining the premiership. No current merged-seat total is inferred from the overview.",
+        "source_ids": [
+          "wiki-71244652-1372021018"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9dd69b5408d1",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/9dd69b5408d1418ed731c5fcff502e878d920e5a90f9e78b62dae7dd53f90d92.bin",
+        "payload_sha256": "9dd69b5408d1418ed731c5fcff502e878d920e5a90f9e78b62dae7dd53f90d92",
+        "retrieved_at_utc": "2026-11-22T02:28:01.106098+00:00",
+        "support_quotes": [
+          "0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-August-30 election overview scheduled the Israeli legislative election for October 27, 2026. It describes 120 Knesset seats elected by closed-list proportional representation in one national constituency, with a 3.25% threshold. It identifies Likud with Benjamin Netanyahu and records 32 seats in the prior 2022 election. That historical count is not a 2026 result or forecast. [wiki-71244652-1372021018]\n\nThe same historical version cites March and August 2025 reports of New Hope agreeing to rejoin Likud and Likud approving that merger. This makes the supplied joint-list/merged-party rules relevant: the target counts all seats of the qualifying combined list. It asks for 25 through 29 seats inclusive, rather than becoming the largest party, reaching a governing majority or Netanyahu retaining the premiership. No current merged-seat total is inferred from the overview. [wiki-71244652-1372021018]",
+    "limitations": [
+      "Historical secondary-source background, not a complete campaign or polling dossier.",
+      "The historical overview has internally inconsistent timing/full-term wording; neither a full-term claim nor its dissolution chronology is copied.",
+      "Native settlement verifies the contract label, not an independent official seat-count audit.",
+      "Historical crowd-observation and forecast timestamps remain distinct; no replacement probability is estimated."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7906968a07f6e8d52400965cda542cbf7eecad2a01491a70163ee5d8def0a2e0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "27e97fcd0e405b849c717cdc48d3b188d2ad9d947580ecad4a308abb098f5695",
+    "criteria_sha256": "c883ed78854adb575ffa240a40432304fb4463355f8d69e2c359d73652153f79",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-27T00:00:00Z",
+    "target_match_explanation": "Exact native question, condition and full frozen criteria match the inclusive 8–9 seat range, including joint-list/merger treatment and fallback. Coalition membership is not substituted for election seats.",
+    "outcome_explanation": "The contract is explicitly closed and UMA-resolved with terminal vector [\"0\", \"1\"], agreeing with the provider label.",
+    "background_sufficiency_explanation": "Dated background supplies election schedule, chamber/system/threshold, party identity and coalition history; unverified numerical seat fields are excluded.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-71244652-1379546975",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379546975&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041.bin",
+        "payload_sha256": "22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041",
+        "retrieved_at_utc": "2026-11-22T02:31:17.423896+00:00",
+        "support_quotes": [
+          "The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%.",
+          "| election_date = {{Start date|2026|10|27|df=y}}",
+          "| party7 = Otzma Yehudit",
+          "| leader7 = [[Itamar Ben-Gvir]]",
+          "Otzma Yehudit exits coalition over Gaza deal",
+          "Ben Gvir reappointed police minister as Knesset okays his party's return to government",
+          "The disqualification petitions against Otzma Yehudit, as well as Ben-Gvir and Gotliv, were rejected by the court on 4 October."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1379546975,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379546975"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-October-11 election overview schedules the Israeli vote for October 27, 2026, for all 120 Knesset seats. It describes closed-list proportional representation in a single nationwide constituency with a 3.25% threshold and identifies Otzma Yehudit with Itamar Ben-Gvir. These are pre-election institutional and party-identity facts.",
+        "source_ids": [
+          "wiki-71244652-1379546975"
+        ]
+      },
+      {
+        "text": "The historical version cites Otzma leaving the governing coalition over the Gaza ceasefire agreement in January 2025 and returning to government in March 2025. Coalition participation is background rather than this question’s target: the frozen contract counts eight or nine seats inclusive for Otzma or a qualifying joint/merged list, regardless of government formation. No historical/current Otzma seat total is asserted from the overview’s differently numbered fields.",
+        "source_ids": [
+          "wiki-71244652-1379546975"
+        ]
+      },
+      {
+        "text": "The same pre-forecast version records the Supreme Court rejecting disqualification petitions against Otzma Yehudit, Ben-Gvir and Gotliv on October 4. This reports a pre-election eligibility development already public before the forecast, not a later vote result or numerical seat forecast.",
+        "source_ids": [
+          "wiki-71244652-1379546975"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5cd11cc146d4",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7906968a07f6e8d52400965cda542cbf7eecad2a01491a70163ee5d8def0a2e0&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/5cd11cc146d44a98d236038e64450acb07243a63d85182f558d67ada21e26a6c.bin",
+        "payload_sha256": "5cd11cc146d44a98d236038e64450acb07243a63d85182f558d67ada21e26a6c",
+        "retrieved_at_utc": "2026-11-22T02:31:18.166532+00:00",
+        "support_quotes": [
+          "0x7906968a07f6e8d52400965cda542cbf7eecad2a01491a70163ee5d8def0a2e0",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-October-11 election overview schedules the Israeli vote for October 27, 2026, for all 120 Knesset seats. It describes closed-list proportional representation in a single nationwide constituency with a 3.25% threshold and identifies Otzma Yehudit with Itamar Ben-Gvir. These are pre-election institutional and party-identity facts. [wiki-71244652-1379546975]\n\nThe historical version cites Otzma leaving the governing coalition over the Gaza ceasefire agreement in January 2025 and returning to government in March 2025. Coalition participation is background rather than this question’s target: the frozen contract counts eight or nine seats inclusive for Otzma or a qualifying joint/merged list, regardless of government formation. No historical/current Otzma seat total is asserted from the overview’s differently numbered fields. [wiki-71244652-1379546975]\n\nThe same pre-forecast version records the Supreme Court rejecting disqualification petitions against Otzma Yehudit, Ben-Gvir and Gotliv on October 4. This reports a pre-election eligibility development already public before the forecast, not a later vote result or numerical seat forecast. [wiki-71244652-1379546975]",
+    "limitations": [
+      "Historical secondary-source background, not a complete campaign or polling dossier.",
+      "The historical overview has internally inconsistent timing/full-term wording; neither a full-term claim nor its dissolution chronology is copied.",
+      "Native settlement verifies the contract label, not an independent official seat-count audit.",
+      "Historical crowd-observation and forecast timestamps remain distinct; no replacement probability is estimated.",
+      "The overview’s historical/current Otzma seat fields are not used as a numerical baseline."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0efbe0f6a3da3a4de36cda52e4241064188081f536a5467427d38f5496f7b3b2",
+    "criteria_sha256": "3a087f390fd05652d6d553bef6c948331b93abb92c3343e51b57e7e55f0b37be",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-27T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and complete frozen criteria match the United Arab List/Ra’am exactly-six-seats target; joint-list/merger rules remain unchanged. Prior disqualification and its reversal are distinguished from the future seat result.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with terminal vector [\"0\", \"1\"], matching the frozen provider label.",
+    "background_sufficiency_explanation": "Dated institutional and party background includes prior strength and the full ban/appeal/reversal sequence known before the forecast.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-71244652-1379546975",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379546975&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041.bin",
+        "payload_sha256": "22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041",
+        "retrieved_at_utc": "2026-11-22T02:31:17.423896+00:00",
+        "support_quotes": [
+          "The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%.",
+          "| election_date = {{Start date|2026|10|27|df=y}}",
+          "| party9 = Ra'am",
+          "| leader9 = [[Mansour Abbas]]",
+          "| last_election9 = 5",
+          "On 23 September, the CEC barred [[Ra'am]] and the [[Joint List]]",
+          "Ra'am and the Joint List appealed their disqualifications to the Supreme Court on 29 September.",
+          "The Supreme Court overturned the disqualifications of Ra'am, the Joint List and Cassif the same day.",
+          "High Court lets Arab parties run in election, reversing Central Election Committee ban",
+          "date=2 October 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1379546975,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379546975"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-October-11 overview schedules the election for October 27, 2026, with 120 Knesset seats, national closed-list proportional representation and a 3.25% threshold. It identifies Ra’am with Mansour Abbas and records five seats in the prior 2022 election. The frozen criteria identify Ra’am as the United Arab List. The target is exactly six seats, with all seats of a qualifying joint or merged list counted under the supplied rules.",
+        "source_ids": [
+          "wiki-71244652-1379546975"
+        ]
+      },
+      {
+        "text": "The historical overview records the Central Elections Committee barring Ra’am and the Joint List on September 23, their Supreme Court appeal on September 29, and the Supreme Court overturning their disqualifications on October 2. The final cited report is dated October 2. Thus the earlier ban must not be treated as still in force at the October 11 forecast. These are pre-election eligibility developments, not the later election outcome or a win probability.",
+        "source_ids": [
+          "wiki-71244652-1379546975"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6f9b44503e17",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/6f9b44503e17b69aa2c2be4f4514f8df82233f746a361cdfefc4f3dbc6477f35.bin",
+        "payload_sha256": "6f9b44503e17b69aa2c2be4f4514f8df82233f746a361cdfefc4f3dbc6477f35",
+        "retrieved_at_utc": "2026-11-22T02:31:53.783574+00:00",
+        "support_quotes": [
+          "0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-October-11 overview schedules the election for October 27, 2026, with 120 Knesset seats, national closed-list proportional representation and a 3.25% threshold. It identifies Ra’am with Mansour Abbas and records five seats in the prior 2022 election. The frozen criteria identify Ra’am as the United Arab List. The target is exactly six seats, with all seats of a qualifying joint or merged list counted under the supplied rules. [wiki-71244652-1379546975]\n\nThe historical overview records the Central Elections Committee barring Ra’am and the Joint List on September 23, their Supreme Court appeal on September 29, and the Supreme Court overturning their disqualifications on October 2. The final cited report is dated October 2. Thus the earlier ban must not be treated as still in force at the October 11 forecast. These are pre-election eligibility developments, not the later election outcome or a win probability. [wiki-71244652-1379546975]",
+    "limitations": [
+      "Historical secondary-source background, not a complete campaign or polling dossier.",
+      "The historical overview has internally inconsistent timing/full-term wording; neither a full-term claim nor its dissolution chronology is copied.",
+      "Native settlement verifies the contract label, not an independent official seat-count audit.",
+      "Historical crowd-observation and forecast timestamps remain distinct; no replacement probability is estimated."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "021c77ae809ab934f38c8350d39410b910d471686c24be15048242d1dbb837ce",
+    "criteria_sha256": "a873ca9fc575be23f29fc5305a2ce666106dd203cb9ea6d234f8dbda43cdbbc7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-27T00:00:00Z",
+    "target_match_explanation": "Exact native condition, question and complete frozen entry/threshold criteria match. The named Reservists–New Economic Party list is distinguished from the earlier Zionist Home alliance. No merger-counting rule is imported from other contracts.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"0\", \"1\"], agreeing with the provider label.",
+    "background_sufficiency_explanation": "Pre-forecast background supplies electoral threshold/system, submitted-list identity and the earlier alliance split. Commented-out infobox fields are not used as evidence.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-71244652-1379546975",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379546975&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041.bin",
+        "payload_sha256": "22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041",
+        "retrieved_at_utc": "2026-11-22T02:31:17.423896+00:00",
+        "support_quotes": [
+          "The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%.",
+          "| election_date = {{Start date|2026|10|27|df=y}}",
+          "=== Submitted parties ===",
+          "*[[The Reservists (political party)|The Reservists]] and the [[New Economic Party|Economic Party]]",
+          "The Zionist Home – The Reservists alliance split on 5 September, with [[Hili Tropper]] joining Yashar, while [[Yoaz Hendel]] allied with the [[New Economic Party]]."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1379546975,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379546975"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-October-11 election overview schedules Israel’s legislative election for October 27, 2026. The Knesset has 120 seats allocated by national closed-list proportional representation, with a 3.25% threshold. Its submitted-party list explicitly includes the Reservists together with the Economic Party, linked there to the New Economic Party. A submitted list is not itself proof of crossing the threshold or winning seats.",
+        "source_ids": [
+          "wiki-71244652-1379546975"
+        ]
+      },
+      {
+        "text": "The same historical overview records the earlier Zionist Home–Reservists alliance splitting on September 5, with Hili Tropper joining Yashar and Yoaz Hendel allying with the New Economic Party. This distinguishes the named election list from an earlier alliance. The frozen target is the listed party winning at least one Knesset seat, rather than joining a cabinet, merely registering a list or the earlier alliance succeeding. No numerical forecast or final result is inferred from registration.",
+        "source_ids": [
+          "wiki-71244652-1379546975"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-473392f5e359",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/473392f5e359aa39510fca184faaadfb081967a6eb7e69659fbe7111cf9925cf.bin",
+        "payload_sha256": "473392f5e359aa39510fca184faaadfb081967a6eb7e69659fbe7111cf9925cf",
+        "retrieved_at_utc": "2026-11-22T02:32:49.910744+00:00",
+        "support_quotes": [
+          "0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-October-11 election overview schedules Israel’s legislative election for October 27, 2026. The Knesset has 120 seats allocated by national closed-list proportional representation, with a 3.25% threshold. Its submitted-party list explicitly includes the Reservists together with the Economic Party, linked there to the New Economic Party. A submitted list is not itself proof of crossing the threshold or winning seats. [wiki-71244652-1379546975]\n\nThe same historical overview records the earlier Zionist Home–Reservists alliance splitting on September 5, with Hili Tropper joining Yashar and Yoaz Hendel allying with the New Economic Party. This distinguishes the named election list from an earlier alliance. The frozen target is the listed party winning at least one Knesset seat, rather than joining a cabinet, merely registering a list or the earlier alliance succeeding. No numerical forecast or final result is inferred from registration. [wiki-71244652-1379546975]",
+    "limitations": [
+      "Historical secondary-source background, not a complete campaign or polling dossier.",
+      "The historical overview has internally inconsistent timing/full-term wording; neither a full-term claim nor its dissolution chronology is copied.",
+      "Native settlement verifies the contract label, not an independent official seat-count audit.",
+      "Historical crowd-observation and forecast timestamps remain distinct; no replacement probability is estimated.",
+      "No prior-seat count is taken from commented-out infobox fields."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5802f88ae92d0145db8795346347960f748149a0192405c4879f78dabac72b40",
+    "criteria_sha256": "2b040ed0d7501d68f16a67d11856d852e7355acaba8d43ec0399bd99bcb931b6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-27T00:00:00Z",
+    "target_match_explanation": "Exact question, condition and full frozen rules match the Yashar seat-plurality target. Special Likud/Together precedence, other merger/split rules and tie-breaks are preserved; a surplus-vote deal is not automatically a merger.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with vector [\"0\", \"1\"], agreeing with the frozen label.",
+    "background_sufficiency_explanation": "Pre-forecast election/system, party formation, campaign and surplus-vote context support the target without later results.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-71244652-1374568239",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374568239&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/9f679c85b74c7c1173ce441221fb2ab02c28cd74418050cad504ce4363d30cef.bin",
+        "payload_sha256": "9f679c85b74c7c1173ce441221fb2ab02c28cd74418050cad504ce4363d30cef",
+        "retrieved_at_utc": "2026-11-22T02:33:35.301098+00:00",
+        "support_quotes": [
+          "The 120 seats in the [[Knesset]] are elected by [[closed list]] [[proportional representation]] in a single nationwide constituency. The [[electoral threshold]] for the election is 3.25%.",
+          "| election_date = {{Start date|2026|10|27|df=y}}",
+          "[[Gadi Eisenkot]] announced on 30 June 2025 that he would leave",
+          "[[Yashar (political party)|Yashar]], which was formed on 16 September 2025.",
+          "Eisenkot officially launched the party's campaign on 30 June 2026, centering his platform on government reform and the establishment of an inquiry commission into the 7 October attacks.",
+          "* [[Yashar (political party)|Yashar]] and [[The Democrats (Israel)|The Democrats]] (10 September)",
+          "Two parties can sign a surplus-vote agreement that allows them to compete for leftover seats as if they were running together on the same list."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1374568239,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374568239"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-September-13 historical overview schedules Israel’s legislative election for October 27, 2026 for 120 Knesset seats under national closed-list proportional representation with a 3.25% threshold. It describes Gadi Eisenkot leaving National Unity in June 2025, Yashar forming in September 2025 and Eisenkot launching its campaign in June 2026 with government reform and an October 7 inquiry commission as themes. These are historical party/campaign facts, not the later election result.",
+        "source_ids": [
+          "wiki-71244652-1374568239"
+        ]
+      },
+      {
+        "text": "The same dated version records Yashar and the Democrats signing a surplus-vote agreement on September 10 and explains that such agreements concern allocation of leftover seats. This is not treated as proof of a merged party or a joint candidate list. The contract asks which named list wins the largest number of Knesset seats, with vote/alphabetical tie-breaks and its explicit special treatment of Likud/Together, mergers and splits. A seat plurality is distinct from majority government or becoming prime minister.",
+        "source_ids": [
+          "wiki-71244652-1374568239"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-076e40c3c13a",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/076e40c3c13aff6b961a7dfc3d3b4fd0d31e919e30c00bf48cd30188f0c4fcc3.bin",
+        "payload_sha256": "076e40c3c13aff6b961a7dfc3d3b4fd0d31e919e30c00bf48cd30188f0c4fcc3",
+        "retrieved_at_utc": "2026-11-22T02:33:35.848150+00:00",
+        "support_quotes": [
+          "0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-September-13 historical overview schedules Israel’s legislative election for October 27, 2026 for 120 Knesset seats under national closed-list proportional representation with a 3.25% threshold. It describes Gadi Eisenkot leaving National Unity in June 2025, Yashar forming in September 2025 and Eisenkot launching its campaign in June 2026 with government reform and an October 7 inquiry commission as themes. These are historical party/campaign facts, not the later election result. [wiki-71244652-1374568239]\n\nThe same dated version records Yashar and the Democrats signing a surplus-vote agreement on September 10 and explains that such agreements concern allocation of leftover seats. This is not treated as proof of a merged party or a joint candidate list. The contract asks which named list wins the largest number of Knesset seats, with vote/alphabetical tie-breaks and its explicit special treatment of Likud/Together, mergers and splits. A seat plurality is distinct from majority government or becoming prime minister. [wiki-71244652-1374568239]",
+    "limitations": [
+      "Historical secondary-source background, not a complete campaign or polling dossier.",
+      "The historical overview has internally inconsistent timing/full-term wording; neither a full-term claim nor its dissolution chronology is copied.",
+      "Native settlement verifies the contract label, not an independent official seat-count audit.",
+      "Historical crowd-observation and forecast timestamps remain distinct; no replacement probability is estimated."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x3f0bc2757babb8bb9971c9f782fe81f9db734c12d84822f1120a90681c991ff8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7a1a43eb3f4f5fa5b8a3f27ccece3407adac590849479dfadfc705a2d484549e",
+    "criteria_sha256": "28d448ae4b1e3c5a9ef462b2f374102297d1122f1fc4bf174ddbce32504237f4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T04:00:00Z",
+    "target_match_explanation": "Exact condition, full question and frozen dissolution criteria match. The June 30 Eastern deadline is preserved and legislative bill stages are distinguished from effective dissolution.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with vector [\"0\", \"1\"], agreeing with the original provider label.",
+    "background_sufficiency_explanation": "Pre-forecast background gives the budget/conscription political context and the bill’s procedural progress through June 2 without treating it as the resolved event.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-71244652-1357961890",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1357961890&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/1656443064bb5a89682eac79e03ac57f5596ecc8f749d4002799f2874b606a1b.bin",
+        "payload_sha256": "1656443064bb5a89682eac79e03ac57f5596ecc8f749d4002799f2874b606a1b",
+        "retrieved_at_utc": "2026-11-22T02:34:38.362313+00:00",
+        "support_quotes": [
+          "| election_date = By 27 October 2026",
+          "| seats_for_election = All 120 seats in the [[Knesset]]",
+          "A new budget was passed on 30 March, avoiding early elections at that time.",
+          "Haredi factions push to dissolve Knesset, increasing likelihood of slightly earlier elections",
+          "date=12 May 2026",
+          "The government-backed dissolution bill passed its [[Reading (legislature)#Preliminary reading|preliminary reading]] on 20 May, by a vote of 110 in favor, with none opposed.",
+          "The government's dissolution bill was passed in the [[House Committee (Israel)|House Committee]] on 1 June by a vote of nine in favor and none opposed.",
+          "Early the next morning, the Knesset passed the [[Reading (legislature)#First reading|first reading]] of the bill, with 106 votes in favor."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1357961890,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1357961890"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-June-7 overview identifies the Knesset as a 120-seat legislature, with the next election scheduled by October 27, 2026. It records the March 30, 2026 budget passing and avoiding early elections at that point, followed by May pressure from Haredi factions for dissolution amid the conscription-law dispute. Those developments concern the sitting legislature before the forecast.",
+        "source_ids": [
+          "wiki-71244652-1357961890"
+        ]
+      },
+      {
+        "text": "The same historical version records the government-backed dissolution bill passing a preliminary reading on May 20 by 110 votes with none opposed, a House Committee stage on June 1 by nine votes with none opposed, and its first reading the next morning by 106 votes. Preliminary, committee and first-reading progress are not treated as completed dissolution. The target requires the sitting Knesset actually being dissolved within the frozen January 27–June 30 window, ending at 11:59 PM Eastern time; an election proposal or later election date alone does not satisfy it.",
+        "source_ids": [
+          "wiki-71244652-1357961890"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d4e9316ef9cc",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x3f0bc2757babb8bb9971c9f782fe81f9db734c12d84822f1120a90681c991ff8&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d4e9316ef9cc3506c126fb92293ab2a2d9369dc7bf68b6045ade2e197937f6ec.bin",
+        "payload_sha256": "d4e9316ef9cc3506c126fb92293ab2a2d9369dc7bf68b6045ade2e197937f6ec",
+        "retrieved_at_utc": "2026-11-22T02:34:38.980767+00:00",
+        "support_quotes": [
+          "0x3f0bc2757babb8bb9971c9f782fe81f9db734c12d84822f1120a90681c991ff8",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-June-7 overview identifies the Knesset as a 120-seat legislature, with the next election scheduled by October 27, 2026. It records the March 30, 2026 budget passing and avoiding early elections at that point, followed by May pressure from Haredi factions for dissolution amid the conscription-law dispute. Those developments concern the sitting legislature before the forecast. [wiki-71244652-1357961890]\n\nThe same historical version records the government-backed dissolution bill passing a preliminary reading on May 20 by 110 votes with none opposed, a House Committee stage on June 1 by nine votes with none opposed, and its first reading the next morning by 106 votes. Preliminary, committee and first-reading progress are not treated as completed dissolution. The target requires the sitting Knesset actually being dissolved within the frozen January 27–June 30 window, ending at 11:59 PM Eastern time; an election proposal or later election date alone does not satisfy it. [wiki-71244652-1357961890]",
+    "limitations": [
+      "Historical secondary-source legislative chronology, not a complete news dossier or an independent official legal finding.",
+      "The overview has inconsistently labelled legislative-reading references; only explicitly stated stages are retained, not inferred passage into law.",
+      "Native No settlement is verified; no exhaustive independent proof of non-dissolution is claimed.",
+      "Original crowd observation time is retained."
+    ]
+  },
+  {
+    "event_key": "metaculus:43822",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "dd03943ecdc12c2c3492f083a2c0d3b740451d931d735541306c4c6bbf0ef805",
+    "criteria_sha256": "b1b2a3e8c14db3a12014359271d086f48856c40a795800f83e3467c5e9db995d",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-29T00:00:00Z",
+    "target_match_explanation": "The original criterion asks whether Já receives the most votes in the 2026 negotiations referendum. The signed commission report identifies that exact August 29 referendum and separately counts Já and Nei, directly addressing the target.",
+    "outcome_explanation": "The electoral-commission report signed in Reykjavík on September 22 records Já 105,338 (47.2%) and Nei 118,047 (52.8%), totaling 223,385 valid votes. Nei has more votes, supporting the original No label. Dots in the Icelandic counts are thousands separators. No numerical outcome is exposed in model inputs.",
+    "background_sufficiency_explanation": "A pinned pre-forecast revision establishes accession history, government proposal, parliamentary approval, referendum schedule and ballot polarity. The current dataset narrative is replaced by only these dated claims.",
+    "context_coverage_level": "historical_referendum_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "wiki-84144507-1361524252",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1361524252&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4721438ae1c9d6ae4657b4314db6948b18cfb5496b38a0326ac8787250a94f15.bin",
+        "payload_sha256": "4721438ae1c9d6ae4657b4314db6948b18cfb5496b38a0326ac8787250a94f15",
+        "retrieved_at_utc": "2026-11-22T02:37:35.369006+00:00",
+        "support_quotes": [
+          "A '''referendum on the resumption of European Union membership''' negotiations is due to be held in [[Iceland]] on 29 August 2026.",
+          "Iceland [[Accession of Iceland to the European Union|applied to join]] the [[European Union|EU]] in 2009, but negotiations have been suspended since 2013.",
+          "Following the [[2024 Icelandic parliamentary election]], the [[Social Democratic Alliance]], [[Viðreisn]] and [[People's Party (Iceland)|People's Party]] formed a new coalition government, which agreed to hold a referendum on resuming negotiations on EU membership by 2027.",
+          "On 28 May 2026, the Althing approved the proposal to hold the referendum.",
+          "Á Ísland að hefja á ný aðildarviðræður við Evrópusambandið?",
+          "(Should negotiations on Iceland's membership in the European Union start again?)",
+          "{{lang|is|Já.}}<br/>(Yes.)",
+          "{{lang|is|Nei.}}<br/>(No.)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Icelandic European Union membership negotiations referendum",
+        "wiki_page_id": 84144507,
+        "wiki_revision_id": 1361524252,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "84144507",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1361524252"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-July-5 overview schedules Iceland’s referendum on resuming EU membership negotiations for August 29, 2026. It records Iceland applying in 2009 and negotiations being suspended since 2013. Following the 2024 election, the Social Democratic Alliance, Viðreisn and People’s Party formed a government agreeing to a referendum by 2027; the overview records Althing approval of the referendum proposal on May 28, 2026.",
+        "source_ids": [
+          "wiki-84144507-1361524252"
+        ]
+      },
+      {
+        "text": "The historical overview gives the proposed question as “Á Ísland að hefja á ný aðildarviðræður við Evrópusambandið?”—whether negotiations on Iceland’s EU membership should start again—with Já (Yes) and Nei (No) as choices. Reopening negotiations is distinct from actually joining the EU, adopting the euro, or merely supporting the holding of a referendum. The frozen question resolves on whether Já receives the most votes; no membership-opinion poll is substituted for that outcome or for the stored Metaculus probability.",
+        "source_ids": [
+          "wiki-84144507-1361524252"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-88ea7b639535",
+        "source_url": "https://assets.ctfassets.net/8k0h54kbe6bj/79iCOCyZXCBCCV8k6jz0QG/5ef76afbf75aebefad481fdc853f5ae3/0ae957db-7952-4e0b-bfbc-5992a7fdcbb4.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/88ea7b6395353a6b3172941088fd291987e3e142f09bb7b2242c1180fb582a94.bin",
+        "payload_sha256": "88ea7b6395353a6b3172941088fd291987e3e142f09bb7b2242c1180fb582a94",
+        "retrieved_at_utc": "2026-11-22T02:37:48.744597+00:00",
+        "support_quotes": [
+          "Kosningaskýrsla landskjörstjórnar",
+          "Þjóðaratkvæðagreiðsla 29. ágúst 2026",
+          "Fjöldi atkvæða greidd Já 105.338 47,2%",
+          "Fjöldi atkvæða greidd Nei 118.047 52,8%",
+          "Fjöldi gildra atkvæða 223.385 99,3%",
+          "Í Reykjavík, 22. september 2026",
+          "Kristín Edwald (sign.)"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-July-5 overview schedules Iceland’s referendum on resuming EU membership negotiations for August 29, 2026. It records Iceland applying in 2009 and negotiations being suspended since 2013. Following the 2024 election, the Social Democratic Alliance, Viðreisn and People’s Party formed a government agreeing to a referendum by 2027; the overview records Althing approval of the referendum proposal on May 28, 2026. [wiki-84144507-1361524252]\n\nThe historical overview gives the proposed question as “Á Ísland að hefja á ný aðildarviðræður við Evrópusambandið?”—whether negotiations on Iceland’s EU membership should start again—with Já (Yes) and Nei (No) as choices. Reopening negotiations is distinct from actually joining the EU, adopting the euro, or merely supporting the holding of a referendum. The frozen question resolves on whether Já receives the most votes; no membership-opinion poll is substituted for that outcome or for the stored Metaculus probability. [wiki-84144507-1361524252]",
+    "limitations": [
+      "Background is a dated secondary overview, not an exhaustive campaign/polling dossier.",
+      "The commission report is a signed primary document served from its public content CDN, discovered through the referendum overview; the current island.is commission landing page returned HTTP 403 and was not bypassed.",
+      "The report’s September 22 signature date is distinguished from the August 29 vote. No exact first public result-announcement time is claimed.",
+      "Original crowd observation is June 25 while forecast date is July 5; no fresh probability is invented."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x34e779bcb09867f7a5e1a90f69e469dd18bc8e8050a50bc71a174125eec569da",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2a24b722df6397538bc75cc861693c6fe3fb0a816614b81bb172f11556d61a78",
+    "criteria_sha256": "eccb5dbc642d9a1279994ee84c5c974782d9f3910e4b92b8cda3e5f83f3b87ce",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, title and complete frozen rules match Daniel Vilela winning the Goiás gubernatorial election, including runoff and exclusion of pre-election temporary/interim appointments. Prior succession is not used to establish the label.",
+    "outcome_explanation": "The exact election contract is closed and explicitly UMA-resolved with vector [\"1\", \"0\"], agreeing with the original provider label.",
+    "background_sufficiency_explanation": "Dated career/party/succession facts plus election dates and two-round mechanics distinguish the relevant future vote from an already completed office transition.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79663629-1346484639",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1346484639&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25c273234295ca83409c6870f3c6f4a8b39bb2b378b757bc108e77c633a9f896.bin",
+        "payload_sha256": "25c273234295ca83409c6870f3c6f4a8b39bb2b378b757bc108e77c633a9f896",
+        "retrieved_at_utc": "2026-11-22T02:39:22.365258+00:00",
+        "support_quotes": [
+          "| name          = Daniel Vilela",
+          "| office        = Governor of [[Goiás]]",
+          "| term_start    = 31 March 2026",
+          "| predecessor   = [[Ronaldo Caiado]]",
+          "| office1       = Vice Governor of Goiás",
+          "| term_start1   = 1 January 2023",
+          "| term_end1     = 31 March 2026",
+          "| party         = [[Brazilian Democratic Movement]] (since 2007)",
+          "From 2015 to 2019, he was a member of the [[Chamber of Deputies (Brazil)|Chamber of Deputies]]."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Daniel Vilela",
+        "wiki_page_id": 79663629,
+        "wiki_revision_id": 1346484639,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79663629",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1346484639"
+      },
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-September-13 biography identifies Daniel Vilela as a Brazilian Democratic Movement politician who succeeded Ronaldo Caiado as governor of Goiás on March 31, 2026, after serving as vice governor from January 2023. It also records federal Chamber of Deputies service from 2015 to 2019. His pre-election succession into office is background and does not itself satisfy the upcoming election-winner target.",
+        "source_ids": [
+          "wiki-79663629-1346484639"
+        ]
+      },
+      {
+        "text": "The pinned election overview schedules the first round for October 4, 2026 and, if no governor candidate receives a majority of valid votes, a runoff for October 25. It states that governor and vice-governor elections use the same two-round system and dates as the presidential contest. This Goiás contract concerns the winner of that election, excludes temporary/interim appointments, and preserves its June 2027 fallback; becoming governor earlier through succession is a different event.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6265056a6d10",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x34e779bcb09867f7a5e1a90f69e469dd18bc8e8050a50bc71a174125eec569da&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/6265056a6d105c4545175420ded69f9ae89046168c6564d91f2b300b4226a1e4.bin",
+        "payload_sha256": "6265056a6d105c4545175420ded69f9ae89046168c6564d91f2b300b4226a1e4",
+        "retrieved_at_utc": "2026-11-22T02:39:17.265345+00:00",
+        "support_quotes": [
+          "0x34e779bcb09867f7a5e1a90f69e469dd18bc8e8050a50bc71a174125eec569da",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-September-13 biography identifies Daniel Vilela as a Brazilian Democratic Movement politician who succeeded Ronaldo Caiado as governor of Goiás on March 31, 2026, after serving as vice governor from January 2023. It also records federal Chamber of Deputies service from 2015 to 2019. His pre-election succession into office is background and does not itself satisfy the upcoming election-winner target. [wiki-79663629-1346484639]\n\nThe pinned election overview schedules the first round for October 4, 2026 and, if no governor candidate receives a majority of valid votes, a runoff for October 25. It states that governor and vice-governor elections use the same two-round system and dates as the presidential contest. This Goiás contract concerns the winner of that election, excludes temporary/interim appointments, and preserves its June 2027 fallback; becoming governor earlier through succession is a different event. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Historical secondary-source career and election-system background, not a comprehensive state campaign/poll dossier.",
+      "Native platform settlement verified, not an independent official state vote-count audit.",
+      "The English state-election page was unavailable; a pinned biography and separate national election-system overview provide the reviewed context.",
+      "The original historical crowd probability and observation timestamp remain unchanged."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d4654281b9d3babb5a840e552289b604debe52fe582fac5f245d68a13c423fbe",
+    "criteria_sha256": "f266a0babd92fd128c10eb667aaa867ddf9eb9c523b79ec19f4f01731fb569a6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact native condition, question and full frozen rules match Éder Mauro winning the Pará gubernatorial election, distinguished from prior Belém contests and legislative office.",
+    "outcome_explanation": "The exact contract is closed and explicitly UMA-resolved with vector [\"0\", \"1\"], matching the frozen provider label.",
+    "background_sufficiency_explanation": "Pinned identity, state/party/career and prior contest context plus dated governor election mechanics provide limited task-specific background.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-63097961-1348969783",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348969783&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/1e90798c71b2742c2240b9a0e69013a0370512739516fe15adb00195b1f9437d.bin",
+        "payload_sha256": "1e90798c71b2742c2240b9a0e69013a0370512739516fe15adb00195b1f9437d",
+        "retrieved_at_utc": "2026-11-22T02:40:04.850717+00:00",
+        "support_quotes": [
+          "| name         = Éder Mauro",
+          "| birth_name   = Éder Mauro Cardoso Barra",
+          "| constituency = [[Pará]]",
+          "| party        = [[Liberal Party (Brazil, 2006)|PL]] (since 2022)",
+          "better known as '''Delegado Éder Mauro''' or simply '''Éder Mauro'''",
+          "having served as federal deputy representative since 2015.",
+          "Mauro ran for mayor of his hometown of [[Belém]] under the banner of the PSD party in 2016, but finished third with 128,549 votes (16.53% of the ballot)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Éder Mauro",
+        "wiki_page_id": 63097961,
+        "wiki_revision_id": 1348969783,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "63097961",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348969783"
+      },
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-September-13 biography identifies Éder Mauro Cardoso Barra, also known as Delegado Éder Mauro, as a politician representing Pará in the federal Chamber of Deputies since 2015 and affiliated with PL since 2022. It records his prior 2016 bid for mayor of Belém under PSD, where he finished third. That earlier municipal contest and former party affiliation are distinct from the upcoming Pará governor election; neither is treated as a current result or probability.",
+        "source_ids": [
+          "wiki-63097961-1348969783"
+        ]
+      },
+      {
+        "text": "The dated general-election overview schedules governor elections for October 4, 2026, with an October 25 runoff if no candidate receives a majority of valid votes. The supplied Pará contract resolves on the election winner, including any runoff, rather than federal-deputy reelection, a Belém mayoral result or a temporary appointment. Its official-results ambiguity rule and June 2027 fallback remain unchanged.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-de360c8c05b9",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/de360c8c05b9c8bd9f9a6e695cde71a62028697df969d27fe6642081afd24be1.bin",
+        "payload_sha256": "de360c8c05b9c8bd9f9a6e695cde71a62028697df969d27fe6642081afd24be1",
+        "retrieved_at_utc": "2026-11-22T02:40:04.411993+00:00",
+        "support_quotes": [
+          "0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-September-13 biography identifies Éder Mauro Cardoso Barra, also known as Delegado Éder Mauro, as a politician representing Pará in the federal Chamber of Deputies since 2015 and affiliated with PL since 2022. It records his prior 2016 bid for mayor of Belém under PSD, where he finished third. That earlier municipal contest and former party affiliation are distinct from the upcoming Pará governor election; neither is treated as a current result or probability. [wiki-63097961-1348969783]\n\nThe dated general-election overview schedules governor elections for October 4, 2026, with an October 25 runoff if no candidate receives a majority of valid votes. The supplied Pará contract resolves on the election winner, including any runoff, rather than federal-deputy reelection, a Belém mayoral result or a temporary appointment. Its official-results ambiguity rule and June 2027 fallback remain unchanged. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Historical career and election-system context; no comprehensive 2026 state campaign or polling dossier is claimed.",
+      "The biography contains unrelated copy-editing/attribution defects in its old parliamentary-vote section; that section is excluded.",
+      "Native contract settlement verified, not an independent official vote-count audit.",
+      "Historical crowd-observation timestamps are retained."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ca79c964c1b5b078cfb6e2d2ab307e6aca384417f8972452bce973295a66c12a",
+    "criteria_sha256": "f266a0babd92fd128c10eb667aaa867ddf9eb9c523b79ec19f4f01731fb569a6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, full question and complete frozen election-winner criteria match Hana Ghassan in Pará. Pre-election succession is distinguished from winning the election, and runoff/fallback rules are preserved.",
+    "outcome_explanation": "The exact election contract is closed and explicitly UMA-resolved with terminal vector [\"0\", \"1\"], agreeing with the frozen provider label. No label is inferred from her pre-election incumbency.",
+    "background_sufficiency_explanation": "Pinned career/party, administrative experience and succession context plus the election timetable/system establish limited task-specific background before the forecast.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82040762-1369208452",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1369208452&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/58bceca8f71cd3fd2425faae2f565333615ca687fab06ac50dfbb0fc5e2ee253.bin",
+        "payload_sha256": "58bceca8f71cd3fd2425faae2f565333615ca687fab06ac50dfbb0fc5e2ee253",
+        "retrieved_at_utc": "2026-11-22T02:40:41.154440+00:00",
+        "support_quotes": [
+          "| name               = Hana Ghassan",
+          "| party              = [[Brazilian Democratic Movement]]",
+          "| term_start2        = 1 January 2023",
+          "| term_end2          = 2 April 2026",
+          "She served as secretary of planning and administration of Pará from 2019 to 2022 and from January to August 2025.",
+          "On April 2, 2026, following Barbalho's resignation to run for the Senate, she was sworn in as the new state governor."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Hana Ghassan",
+        "wiki_page_id": 82040762,
+        "wiki_revision_id": 1369208452,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82040762",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1369208452"
+      },
+      {
+        "source_id": "wiki-72657051-1376407810",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376407810&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f.bin",
+        "payload_sha256": "5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f",
+        "retrieved_at_utc": "2026-11-22T02:41:05.049947+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1376407810,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376407810"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-September-27 biography identifies Hana Ghassan as an MDB politician who served as Pará vice governor from January 2023 to April 2026. Its infobox and career narrative record her succeeding Helder Barbalho as governor on April 2, 2026 after his resignation to run for the Senate. It also records prior state planning/administration responsibilities in 2019–2022 and January–August 2025. The older lead sentence still calling her vice governor is stale and is not used as her current-office status.",
+        "source_ids": [
+          "wiki-82040762-1369208452"
+        ]
+      },
+      {
+        "text": "The pinned general-election overview schedules governor elections for October 4, 2026, with a runoff on October 25 if no candidate receives a majority of valid votes. This contract concerns the elected winner in Pará. Ghassan’s earlier succession to office does not establish that she wins the later election; temporary/interim appointments are expressly excluded in the frozen criteria. The separate election result and June 2027 fallback remain the governing target.",
+        "source_ids": [
+          "wiki-72657051-1376407810"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4993eb43cd28",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4993eb43cd28d44c25a966c6b0dd320fd3823164a618d76f6cd72fb5a614f948.bin",
+        "payload_sha256": "4993eb43cd28d44c25a966c6b0dd320fd3823164a618d76f6cd72fb5a614f948",
+        "retrieved_at_utc": "2026-11-22T02:40:40.715440+00:00",
+        "support_quotes": [
+          "0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-September-27 biography identifies Hana Ghassan as an MDB politician who served as Pará vice governor from January 2023 to April 2026. Its infobox and career narrative record her succeeding Helder Barbalho as governor on April 2, 2026 after his resignation to run for the Senate. It also records prior state planning/administration responsibilities in 2019–2022 and January–August 2025. The older lead sentence still calling her vice governor is stale and is not used as her current-office status. [wiki-82040762-1369208452]\n\nThe pinned general-election overview schedules governor elections for October 4, 2026, with a runoff on October 25 if no candidate receives a majority of valid votes. This contract concerns the elected winner in Pará. Ghassan’s earlier succession to office does not establish that she wins the later election; temporary/interim appointments are expressly excluded in the frozen criteria. The separate election result and June 2027 fallback remain the governing target. [wiki-72657051-1376407810]",
+    "limitations": [
+      "Historical career/institutional context, not a complete state campaign or polling dossier.",
+      "The historical biography has a stale vice-governor lead; the concordant dated career narrative and infobox are used for the April succession.",
+      "Native settlement is verified, not an independent official vote-count audit.",
+      "Original crowd observation and forecast timestamps are preserved."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x826627a9999b7cd394a6f87eda719c0cdc9ded29704cb63e3929c24b2f20240f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "bf5410312b58dad4fb06de7835e1a2fbfef4a748063f82ff7f87f813ddc1408f",
+    "criteria_sha256": "7be1ca7be04350b609b79bd125561186ca3c88dd8204ecb6fd6f3683b3c5e74e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact native condition, title and complete frozen rules match Eduardo Paes winning the state governor election, distinguished from the Rio city mayoralty. Runoff and temporary-office exclusions remain intact.",
+    "outcome_explanation": "The exact contract is closed and UMA-resolved with vector [\"0\", \"1\"], agreeing with the original binary label.",
+    "background_sufficiency_explanation": "Dated party and municipal-career context plus the governor election timetable/system distinguish the politician, jurisdiction and future elected office.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-19949129-1370121304",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1370121304&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/263371f1b8eafa4a304ca01c4052141e2dd1b222c37d88aa0e208296297a6306.bin",
+        "payload_sha256": "263371f1b8eafa4a304ca01c4052141e2dd1b222c37d88aa0e208296297a6306",
+        "retrieved_at_utc": "2026-11-22T02:42:10.796562+00:00",
+        "support_quotes": [
+          "| name                = Eduardo Paes",
+          "| office              = [[List of mayors of Rio de Janeiro|Mayor of Rio de Janeiro]]",
+          "| term_start          = 1 January 2021",
+          "| term_end            = 20 March 2026",
+          "| successor           = Eduardo Cavaliere",
+          "| term_start2         = 1 January 2009",
+          "| term_end2           = 1 January 2017",
+          "| party               = [[Social Democratic Party (Brazil, 2011)|PSD]] (2021–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Eduardo Paes",
+        "wiki_page_id": 19949129,
+        "wiki_revision_id": 1370121304,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "19949129",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1370121304"
+      },
+      {
+        "source_id": "wiki-72657051-1376407810",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376407810&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f.bin",
+        "payload_sha256": "5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f",
+        "retrieved_at_utc": "2026-11-22T02:41:05.049947+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1376407810,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376407810"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-September-27 biography identifies Eduardo Paes as a PSD politician and former mayor of Rio de Janeiro city, serving in 2009–2017 and again from January 2021 to March 20, 2026, with Eduardo Cavaliere listed as successor. Those city-level offices are distinct from governor of Rio de Janeiro state, which is this contract’s target. No later gubernatorial result or numerical win estimate is inferred from his municipal career.",
+        "source_ids": [
+          "wiki-19949129-1370121304"
+        ]
+      },
+      {
+        "text": "The pinned general-election overview schedules state governor elections for October 4, 2026 and a potential October 25 runoff when no candidate wins a majority of valid votes. The frozen contract asks who wins the Rio de Janeiro gubernatorial election, including any runoff, and excludes temporary/interim appointments. It is not a question about the city mayoralty or who temporarily administers the state before the election.",
+        "source_ids": [
+          "wiki-72657051-1376407810"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-37c94b4d9e26",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x826627a9999b7cd394a6f87eda719c0cdc9ded29704cb63e3929c24b2f20240f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/37c94b4d9e2612c2131e60a12f47a6dfecbf1250f6309da8fa28b052bc553012.bin",
+        "payload_sha256": "37c94b4d9e2612c2131e60a12f47a6dfecbf1250f6309da8fa28b052bc553012",
+        "retrieved_at_utc": "2026-11-22T02:42:10.134806+00:00",
+        "support_quotes": [
+          "0x826627a9999b7cd394a6f87eda719c0cdc9ded29704cb63e3929c24b2f20240f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-September-27 biography identifies Eduardo Paes as a PSD politician and former mayor of Rio de Janeiro city, serving in 2009–2017 and again from January 2021 to March 20, 2026, with Eduardo Cavaliere listed as successor. Those city-level offices are distinct from governor of Rio de Janeiro state, which is this contract’s target. No later gubernatorial result or numerical win estimate is inferred from his municipal career. [wiki-19949129-1370121304]\n\nThe pinned general-election overview schedules state governor elections for October 4, 2026 and a potential October 25 runoff when no candidate wins a majority of valid votes. The frozen contract asks who wins the Rio de Janeiro gubernatorial election, including any runoff, and excludes temporary/interim appointments. It is not a question about the city mayoralty or who temporarily administers the state before the election. [wiki-72657051-1376407810]",
+    "limitations": [
+      "Career and institutional context only; no complete 2026 nomination/campaign/poll dossier is claimed.",
+      "Native contract settlement verified, not an independent official state vote-count audit.",
+      "Original crowd probability and observation date are retained."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x4ba91369e8319cd3a3d54681eb07ff19a9afd5ebcdb179867f560866e736fe67",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0b58791875763aa4f35ef5e864e8c23a2155f84497bc2b4c53ae348f414b3bbe",
+    "criteria_sha256": "7be1ca7be04350b609b79bd125561186ca3c88dd8204ecb6fd6f3683b3c5e74e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and complete frozen criteria match Douglas Ruas in the Rio de Janeiro gubernatorial election. The rules are identical to the separately reviewed Paes contract; legislative leadership is not substituted for the elected governorship.",
+    "outcome_explanation": "The exact native contract is closed and UMA-resolved with terminal vector [\"1\", \"0\"], agreeing with the original label.",
+    "background_sufficiency_explanation": "Pinned candidate/party and executive/legislative-career context plus dated election mechanics establish the named target before the forecast.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79882750-1352961950",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352961950&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/1351d3705424d85211b9ad09fb164825430a0b3ef3d2f7e9986c7f2b2028cf55.bin",
+        "payload_sha256": "1351d3705424d85211b9ad09fb164825430a0b3ef3d2f7e9986c7f2b2028cf55",
+        "retrieved_at_utc": "2026-11-22T02:42:55.161087+00:00",
+        "support_quotes": [
+          "| name = Douglas Ruas",
+          "| office  = President of the [[Legislative Assembly of Rio&nbsp;de&nbsp;Janeiro]]",
+          "| term_start = 17 April 2026",
+          "| party = [[Liberal Party (Brazil, 2006)|Liberal Party]] (since 2021)",
+          "He also served as secretary of cities of [[Rio de Janeiro (state)|Rio de Janeiro]] from 2023 to 2026 under Governor [[Cláudio Castro]].",
+          "He is the [[Liberal Party (Brazil, 2006)|Liberal Party]] candidate in the [[2026 Rio de Janeiro gubernatorial election|Rio de janeiro gubernatorial election]]."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Douglas Ruas",
+        "wiki_page_id": 79882750,
+        "wiki_revision_id": 1352961950,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79882750",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352961950"
+      },
+      {
+        "source_id": "wiki-72657051-1371792883",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1371792883&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e.bin",
+        "payload_sha256": "35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e",
+        "retrieved_at_utc": "2026-11-22T02:43:22.539600+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1371792883,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1371792883"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-August-30 biography identifies Douglas Ruas as a PL politician, president of the Rio de Janeiro state Legislative Assembly since April 17, 2026, and formerly the state’s cities secretary under Cláudio Castro in 2023–2026. It identifies him as PL’s candidate for the 2026 governor election. Assembly leadership and a secretary appointment are distinct from winning that future gubernatorial vote.",
+        "source_ids": [
+          "wiki-79882750-1352961950"
+        ]
+      },
+      {
+        "text": "The pinned general-election overview sets October 4, 2026 for governor elections and October 25 for a runoff if no candidate wins a majority of valid votes. This Rio de Janeiro contract asks for the elected state governor, including a possible runoff; a temporary appointment or an earlier office is expressly insufficient. It does not ask who becomes mayor of Rio city or who leads the state legislature.",
+        "source_ids": [
+          "wiki-72657051-1371792883"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8d40e755374c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x4ba91369e8319cd3a3d54681eb07ff19a9afd5ebcdb179867f560866e736fe67&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/8d40e755374c84e8548b8797cc368c8796359d5092d6e03e3a44e6505bef9513.bin",
+        "payload_sha256": "8d40e755374c84e8548b8797cc368c8796359d5092d6e03e3a44e6505bef9513",
+        "retrieved_at_utc": "2026-11-22T02:42:54.687450+00:00",
+        "support_quotes": [
+          "0x4ba91369e8319cd3a3d54681eb07ff19a9afd5ebcdb179867f560866e736fe67",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-August-30 biography identifies Douglas Ruas as a PL politician, president of the Rio de Janeiro state Legislative Assembly since April 17, 2026, and formerly the state’s cities secretary under Cláudio Castro in 2023–2026. It identifies him as PL’s candidate for the 2026 governor election. Assembly leadership and a secretary appointment are distinct from winning that future gubernatorial vote. [wiki-79882750-1352961950]\n\nThe pinned general-election overview sets October 4, 2026 for governor elections and October 25 for a runoff if no candidate wins a majority of valid votes. This Rio de Janeiro contract asks for the elected state governor, including a possible runoff; a temporary appointment or an earlier office is expressly insufficient. It does not ask who becomes mayor of Rio city or who leads the state legislature. [wiki-72657051-1371792883]",
+    "limitations": [
+      "Historical career/candidate and institutional context rather than a complete campaign/poll dossier.",
+      "Native contract settlement verified, not an independent official vote-count audit.",
+      "The source differs by one day between an old secretary appointment field and its cited headline; no exact appointment day is claimed.",
+      "Original historical crowd probability and observation time remain unchanged."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-22",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "60e6b32750603405ffe72bffef837b5f7c5dfb8807cdcef5941a87456168a685",
+    "criteria_sha256": "b9f70abd62e4f60f5d2a9a404c81a7c51370a2e4de624c42efa279c83fb7a9de",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "Exact condition, question and full frozen criteria match Ciro Gomes winning the 2026 Ceará gubernatorial election. Earlier governorship, federal office and presidential races are distinguished from the specified state vote.",
+    "outcome_explanation": "The exact native contract is closed and explicitly UMA-resolved with vector [\"0\", \"1\"], matching the original provider label.",
+    "background_sufficiency_explanation": "Pinned state/city/federal career and dated party change, combined with the governor election timetable/system, establish limited pre-forecast context.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-3873916-1358458545",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358458545&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3af16c9a9b85741b3b5fabc351af5d92c552521544b8616b896a8d5e2bee567b.bin",
+        "payload_sha256": "3af16c9a9b85741b3b5fabc351af5d92c552521544b8616b896a8d5e2bee567b",
+        "retrieved_at_utc": "2026-11-22T02:43:34.732945+00:00",
+        "support_quotes": [
+          "| name = Ciro Gomes",
+          "| office3 = [[Governor of Ceará]]",
+          "| term_start3 = 15 March 1991",
+          "| term_end3 = 6 September 1994",
+          "| office4 = [[List of mayors of Fortaleza|Mayor of Fortaleza]]",
+          "| term_start4 = 1 January 1989",
+          "| term_end4 = 2 April 1990",
+          "| office2 = [[Ministry of Finance (Brazil)|Minister of Finance]]",
+          "| term_start2 = 6 September 1994",
+          "| term_end2 = 31 December 1994",
+          "| party = [[Brazilian Social Democracy Party|PSDB]] (since 2025)",
+          "Ciro Gomes joins PSDB, announces president of the party in CE (Ceará)",
+          "date=2025-10-17"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Ciro Gomes",
+        "wiki_page_id": 3873916,
+        "wiki_revision_id": 1358458545,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "3873916",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358458545"
+      },
+      {
+        "source_id": "wiki-72657051-1369594584",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1369594584&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e2dfc59ff0a641726b617835af357e807347608343ab5ff4457947dde93e91b9.bin",
+        "payload_sha256": "e2dfc59ff0a641726b617835af357e807347608343ab5ff4457947dde93e91b9",
+        "retrieved_at_utc": "2026-11-22T02:44:00.316830+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "If no candidate for president or governor receives the majority of the valid votes in the first round, a [[runoff election]] will be held on 25 October 2026.",
+          "[[2026 Brazilian gubernatorial elections|Elections for governors and vice governors]] of all 26 [[Federative units of Brazil|states]] and of the [[Federal District (Brazil)|Federal District]] are held on the same dates and with the same two-round system as the presidential election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1369594584,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1369594584"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-August-16 biography identifies Ciro Gomes as a former Ceará governor (March 1991–September 1994), former Fortaleza mayor (1989–1990) and former federal finance minister (September–December 1994). It lists his PSDB affiliation since 2025 and cites an October 17, 2025 report of his joining that party. These are earlier offices and a pre-forecast party change, not the result of the forthcoming state election.",
+        "source_ids": [
+          "wiki-3873916-1358458545"
+        ]
+      },
+      {
+        "text": "The pinned general-election overview schedules governor elections for October 4, 2026 and an October 25 runoff if no candidate receives a majority of valid votes. The frozen Ceará contract asks whether Ciro wins that gubernatorial election, including any runoff, rather than a presidential race, a Fortaleza mayoral race or an appointed interim role. His past term as governor does not satisfy a question about a new election.",
+        "source_ids": [
+          "wiki-72657051-1369594584"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0a9260a65d3c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/0a9260a65d3c36f319fc4873c4ac947772232363c7b04e2f0aafaf0b13eb84de.bin",
+        "payload_sha256": "0a9260a65d3c36f319fc4873c4ac947772232363c7b04e2f0aafaf0b13eb84de",
+        "retrieved_at_utc": "2026-11-22T02:43:34.133158+00:00",
+        "support_quotes": [
+          "0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-August-16 biography identifies Ciro Gomes as a former Ceará governor (March 1991–September 1994), former Fortaleza mayor (1989–1990) and former federal finance minister (September–December 1994). It lists his PSDB affiliation since 2025 and cites an October 17, 2025 report of his joining that party. These are earlier offices and a pre-forecast party change, not the result of the forthcoming state election. [wiki-3873916-1358458545]\n\nThe pinned general-election overview schedules governor elections for October 4, 2026 and an October 25 runoff if no candidate receives a majority of valid votes. The frozen Ceará contract asks whether Ciro wins that gubernatorial election, including any runoff, rather than a presidential race, a Fortaleza mayoral race or an appointed interim role. His past term as governor does not satisfy a question about a new election. [wiki-72657051-1369594584]",
+    "limitations": [
+      "Historical career and institutional context, not a full 2026 state campaign/polling dossier.",
+      "No formal 2026 candidate-registration status is inferred from an older career biography.",
+      "Native market settlement verified, not an independent official state vote-count audit.",
+      "Original crowd probability and observation timestamp remain unchanged."
+    ]
   }
 ]
