@@ -5,9 +5,9 @@
     "native_lookup_blocked_or_missing": 11,
     "verified_after_initial_screen": 20,
     "reconcile_native_and_archived_target": 7,
-    "excluded_after_initial_screen": 8,
+    "excluded_after_initial_screen": 9,
     "needs_individual_timing_and_background_review": 4,
-    "existing_evidence_blocker": 7,
+    "existing_evidence_blocker": 6,
     "verified_this_pass": 3
   },
   "questions": [
@@ -476,11 +476,16 @@
       "question": "Will Tarcisio de Frietas qualify for Brazil's presidential runoff?",
       "native_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd7391798f941b8fe16773f96397ef3f91a2fc36939bdd50a78776dbf93ddd280&closed=true",
       "family": "brazil-elections-2026",
-      "existing_blocker": "The matching contract settled No. The pre-forecast biography already says Freitas was seeking reelection as governor. This raises a timing concern for presidential runoff eligibility, but the biography alone does not establish whether presidential entry or substitution was still possible.",
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "existing_evidence_blocker"
+      "screen_status": "excluded_after_initial_screen",
+      "followup_finding": "The pinned post-April 4 and pre-August 16 biography still identifies Freitas as São Paulo governor seeking reelection. The regional electoral court’s March guidance explains that a governor must resign six months before the first round to run for a different office. His continued tenure past the April 4 deadline made a presidential candidacy ineligible before the forecast. The exact contract settled No.",
+      "followup_source_urls": [
+        "https://en.wikipedia.org/w/index.php?oldid=1352901152",
+        "https://www.tre-sp.jus.br/comunicacao/noticias/2026/Marco/desincompatibilizacao-eleitoral-o-que-e-e-quais-sao-os-prazos-para-afastamentos-e-renuncias",
+        "https://gamma-api.polymarket.com/markets?condition_ids=0xd7391798f941b8fe16773f96397ef3f91a2fc36939bdd50a78776dbf93ddd280&closed=true"
+      ]
     },
     {
       "event_key": "polymarket:0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",

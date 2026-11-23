@@ -493,54 +493,5 @@
     ],
     "reason": "Native settlement is Yes on October 5, but the matching frozen/native direct-election rules require winning plus taking office or the scheduled inauguration date passing without another candidate taking office. The pre-forecast state overview gives January 6, 2027 as the term start, still future at this review. No qualifying early inauguration or historically applicable accelerated-determination exception has been verified; the current native event metadata supplies none. The native settlement alone does not reconcile that additional condition.",
     "required_next_evidence": "Verify a qualifying taking-office event or historically applicable accelerated-settlement terms; otherwise keep pending until the original inauguration condition can be evaluated. Do not silently simplify this Kalshi contract to the Polymarket election-winner criterion or treat October certification as inauguration."
-  },
-  {
-    "event_key": "polymarket:0xd7391798f941b8fe16773f96397ef3f91a2fc36939bdd50a78776dbf93ddd280",
-    "status": "blocked_requires_candidacy_timing_verification",
-    "reviewed_at": "2026-11-23",
-    "input_sha256": "34a25d9208820a0fd41d17e62d5344b6e5e2ffa9d1ecd97454a10ed21e7c549e",
-    "criteria_sha256": "3366d23eebf4c4822638ea39cc29f6f6534e354e07d11ed17ec6906649b56e18",
-    "native_evidence": {
-      "source_id": "fetched-f63ae5c519fe",
-      "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd7391798f941b8fe16773f96397ef3f91a2fc36939bdd50a78776dbf93ddd280&closed=true",
-      "payload_file": "work/simple_forecasting/verification_sources/f63ae5c519fee945a80cb11402f3f3033cf3d2a3362c09c3ec7f4aa54e87ade2.bin",
-      "payload_sha256": "f63ae5c519fee945a80cb11402f3f3033cf3d2a3362c09c3ec7f4aa54e87ade2",
-      "retrieved_at_utc": "2026-11-23T00:57:33.183889+00:00",
-      "support_quotes": [
-        "0xd7391798f941b8fe16773f96397ef3f91a2fc36939bdd50a78776dbf93ddd280",
-        "\"closed\":true",
-        "\"umaResolutionStatus\":\"resolved\"",
-        "\"[\\\"0\\\", \\\"1\\\"]\""
-      ]
-    },
-    "background_sources": [
-      {
-        "source_id": "wiki-62812142-1352901152",
-        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352901152&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
-        "payload_file": "work/simple_forecasting/verification_sources/ca857dba9263a591c602e3c972bcd7e7bdc6bc9ac3671043182fb1eee31b17cf.bin",
-        "payload_sha256": "ca857dba9263a591c602e3c972bcd7e7bdc6bc9ac3671043182fb1eee31b17cf",
-        "retrieved_at_utc": "2026-11-23T00:57:34.105112+00:00",
-        "support_quotes": [
-          "Freitas is seeking re-election as governor in the [[2026 São Paulo gubernatorial election|2026 São Paulo election]]"
-        ],
-        "availability_kind": "pinned_wiki_revision",
-        "wiki_title": "Tarcísio de Freitas",
-        "wiki_page_id": 62812142,
-        "wiki_revision_id": 1352901152,
-        "json_content_pointer": [
-          "query",
-          "pages",
-          "62812142",
-          "revisions",
-          0,
-          "slots",
-          "main",
-          "*"
-        ],
-        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352901152"
-      }
-    ],
-    "reason": "The matching contract settled No. The pre-forecast biography already says Freitas was seeking reelection as governor. This raises a timing concern for presidential runoff eligibility, but the biography alone does not establish whether presidential entry or substitution was still possible.",
-    "required_next_evidence": "Check the dated electoral authority filings and applicable registration/substitution rules as of August 16 before admitting or excluding the row."
   }
 ]

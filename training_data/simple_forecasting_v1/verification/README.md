@@ -1,6 +1,6 @@
 # Individually verified event subset
 
-333 questions verified; 11 excluded after review; 29 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
+333 questions verified; 12 excluded after review; 28 still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
 
 Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.
 
@@ -368,3 +368,4 @@ Training is paused. Any later training should use only this folder’s `train.js
 | polymarket:0xd64664c1c0a3f0b434efc5e931c7ca0ffb0037a0ac07ab4df2902cd423396be8 | excluded_temporal_leakage |
 | polymarket:0xe7d699841d03f695da20c8935f4cdf809057f3b27fa4f382e327ff731b8d75a7 | excluded_temporal_leakage |
 | polymarket:0x45c8cc04e83663319bca62cb39b4b45ec0afdc8400f9412097ac375f660cc43e | excluded_temporal_leakage |
+| polymarket:0xd7391798f941b8fe16773f96397ef3f91a2fc36939bdd50a78776dbf93ddd280 | excluded_temporal_leakage |

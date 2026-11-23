@@ -430,5 +430,42 @@
       }
     ],
     "explanation": "The August 1 pinned roster already lists 25 Democratic departures, of which 23 are voting representatives after setting aside the District of Columbia and Virgin Islands delegates. The rules include running for another office. Setting aside Fields and Cohen as well leaves 21, still above the fewer-than-20 threshold. The exact contract subsequently settled No. The late-August filing gate governs settlement timing, while the threshold was already publicly crossed."
+  },
+  {
+    "event_key": "polymarket:0xd7391798f941b8fe16773f96397ef3f91a2fc36939bdd50a78776dbf93ddd280",
+    "status": "excluded_temporal_leakage",
+    "reviewed_at": "2026-11-23",
+    "input_sha256": "34a25d9208820a0fd41d17e62d5344b6e5e2ffa9d1ecd97454a10ed21e7c549e",
+    "criteria_sha256": "3366d23eebf4c4822638ea39cc29f6f6534e354e07d11ed17ec6906649b56e18",
+    "outcome_publicly_known_by_utc": "2026-05-06T22:42:00Z",
+    "evidence_sources": [
+      {
+        "source_id": "wiki-62812142-1352901152",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352901152&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/ca857dba9263a591c602e3c972bcd7e7bdc6bc9ac3671043182fb1eee31b17cf.bin",
+        "payload_sha256": "ca857dba9263a591c602e3c972bcd7e7bdc6bc9ac3671043182fb1eee31b17cf",
+        "retrieved_at_utc": "2026-11-23T00:57:34.105112+00:00",
+        "support_quotes": [
+          "| term_start   = 1 January 2023",
+          "Freitas is seeking re-election as governor"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Tarcísio de Freitas",
+        "wiki_page_id": 62812142,
+        "wiki_revision_id": 1352901152,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "62812142",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352901152"
+      }
+    ],
+    "explanation": "The pinned post-April 4 and pre-August 16 biography still identifies Freitas as São Paulo governor seeking reelection. The regional electoral court’s March guidance explains that a governor must resign six months before the first round to run for a different office. His continued tenure past the April 4 deadline made a presidential candidacy ineligible before the forecast. The exact contract settled No."
   }
 ]
