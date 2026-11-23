@@ -43,7 +43,9 @@ class SimplifiedForecastingTests(unittest.TestCase):
                 self.assertEqual(split(r['family']),fold)
                 self.assertIn(r['label'],(0,1))
                 self.assertFalse(prohibited&r['input'].keys())
-        self.assertEqual(set(ids),{r['event_key'] for r in allrows})
+        excluded={r['event_key'] for r in json.loads((OUT/'verification/excluded_events_DO_NOT_PROMPT.json').read_text())}
+        self.assertEqual(set(ids)-excluded,{r['event_key'] for r in allrows})
+        self.assertFalse(excluded & {r['event_key'] for r in rows('approved_training_export.jsonl')})
         for i,a in enumerate(foldfamilies):
             for b in foldfamilies[i+1:]:self.assertFalse(a&b)
     def test_forecasts_precede_resolution_and_match_public_files(self):
