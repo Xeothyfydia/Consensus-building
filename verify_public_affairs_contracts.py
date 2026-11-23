@@ -4,6 +4,14 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'midterms-date': (
+        '2026 Midterm Elections happen as scheduled', '2026 United States elections',
+        ['are scheduled to be held, in large part, on November 3, 2026',
+         '[[United States midterm election|midterm elections]]'],
+        ['The pinned May overview schedules the U.S. midterm elections for November 3, 2026. The frozen contract asks whether they occur on that date.'],
+        '2026-11-03T00:00:00Z',
+        'The exact question and frozen criteria specify November 3, 2026 as the election date.'),
+
     'cornyn': (
         'John Cornyn win the Texas Republican Senate Primary runoff', '2026 United States Senate election in Texas',
         ['Incumbent senator [[John Cornyn]] is seeking a fifth term',

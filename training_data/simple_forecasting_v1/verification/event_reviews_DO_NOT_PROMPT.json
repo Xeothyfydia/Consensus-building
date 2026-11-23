@@ -23513,5 +23513,77 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xd93366079fab7bcb8a03705969822056b76226a48fd5bb7b1475a5b186cf6f07",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "07c7b0f8b87d62faf1295d6819c6fb0175f832a6901e78b615079287b2f99ab2",
+    "criteria_sha256": "1fc8f989359b5e943a2bcea4e94b94423bf2832b01b213a2a40c54cc4251dd06",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact question and frozen criteria specify November 3, 2026 as the election date.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-70357296-1355438348",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355438348&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b60611e8503a2274185cf598be107b5711ecee191ddb7992003ee495d47d65cc.bin",
+        "payload_sha256": "b60611e8503a2274185cf598be107b5711ecee191ddb7992003ee495d47d65cc",
+        "retrieved_at_utc": "2026-11-23T01:59:04.943917+00:00",
+        "support_quotes": [
+          "are scheduled to be held, in large part, on November 3, 2026",
+          "[[United States midterm election|midterm elections]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States elections",
+        "wiki_page_id": 70357296,
+        "wiki_revision_id": 1355438348,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "70357296",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355438348"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned May overview schedules the U.S. midterm elections for November 3, 2026. The frozen contract asks whether they occur on that date.",
+        "source_ids": [
+          "wiki-70357296-1355438348"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ca19c8476f14",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd93366079fab7bcb8a03705969822056b76226a48fd5bb7b1475a5b186cf6f07&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/ca19c8476f14ce88dc1f3a87c3d802f1431759fd69d230db68be44f7e2421af0.bin",
+        "payload_sha256": "ca19c8476f14ce88dc1f3a87c3d802f1431759fd69d230db68be44f7e2421af0",
+        "retrieved_at_utc": "2026-11-23T01:59:04.023994+00:00",
+        "support_quotes": [
+          "0xd93366079fab7bcb8a03705969822056b76226a48fd5bb7b1475a5b186cf6f07",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned May overview schedules the U.S. midterm elections for November 3, 2026. The frozen contract asks whether they occur on that date. [wiki-70357296-1355438348]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
