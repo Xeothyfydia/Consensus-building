@@ -26807,5 +26807,73 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:43987",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3544e68e06653754bc1fe5be0f8008cb2338d7c63a2ab298307fe2f9a63d1fdd",
+    "criteria_sha256": "ca6a2314176a8d8e1be75a57d61d863d30a369b1a87740ded8e9a15fde141790",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The archived criterion requires written withdrawal notices to both countries, distinct from declining an extension during joint review.",
+    "outcome_explanation": "The September 12 dated trade analysis reports no announced withdrawal notice. USTR’s October statement corroborates continued participation by announcing consultations for the 2027 review. Together these support No.",
+    "background_sufficiency_explanation": "The pre-forecast USTR statement establishes the status of the agreement and the July review.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "fetched-b5a120ff01dc",
+        "source_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+        "payload_file": "work/simple_forecasting/verification_sources/b5a120ff01dc99e23d8ab521d08fd582873bde410349b5af7a09c51f520ad3a2.bin",
+        "payload_sha256": "b5a120ff01dc99e23d8ab521d08fd582873bde410349b5af7a09c51f520ad3a2",
+        "retrieved_at_utc": "2026-11-23T07:46:44.155321+00:00",
+        "support_quotes": [
+          "July 01, 2026",
+          "did not agree to renew the USMCA in its current form",
+          "the Agreement remains in force"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "July 01, 2026",
+        "available_at_utc": "2026-07-02T04:00:00Z",
+        "document_identity": "USTR July 1 joint review statement"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "USTR announced on July 1 that the United States declined to renew the USMCA in its current form and that the agreement remained in force. The forecast asks whether the United States subsequently delivered written withdrawal notices to Canada and Mexico under Article 34.6.",
+        "source_ids": [
+          "fetched-b5a120ff01dc"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-95947c48ac52",
+        "source_url": "https://tetakawi.com/blog/the-usmca-2026-review-what-manufacturers-actually-need-to-prepare-for/",
+        "payload_file": "work/simple_forecasting/verification_sources/95947c48ac5276f5d45e8df1eff6f65a656b0d07f1bb121766376be74bf3eb42.bin",
+        "payload_sha256": "95947c48ac5276f5d45e8df1eff6f65a656b0d07f1bb121766376be74bf3eb42",
+        "retrieved_at_utc": "2026-11-23T07:46:45.038168+00:00",
+        "support_quotes": [
+          "As of September 12, no party has announced a withdrawal notice"
+        ]
+      },
+      {
+        "source_id": "fetched-d69a04ac780c",
+        "source_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ustr-seeks-public-comment-2027-joint-review-usmca",
+        "payload_file": "work/simple_forecasting/verification_sources/d69a04ac780cbddd5b02bb94963a48e366a3461ccb66f8facb321b7aada2ce4b.bin",
+        "payload_sha256": "d69a04ac780cbddd5b02bb94963a48e366a3461ccb66f8facb321b7aada2ce4b",
+        "retrieved_at_utc": "2026-11-23T07:46:45.398238+00:00",
+        "support_quotes": [
+          "October 02, 2026",
+          "in advance of the 2027 joint review"
+        ]
+      }
+    ],
+    "verified_background": "USTR announced on July 1 that the United States declined to renew the USMCA in its current form and that the agreement remained in force. The forecast asks whether the United States subsequently delivered written withdrawal notices to Canada and Mexico under Article 34.6. [fetched-b5a120ff01dc]",
+    "limitations": [
+      "Sources cover the public record. USTR’s planned 2027 review corroborates continuity but does not independently attest to the absence of private correspondence."
+    ]
   }
 ]

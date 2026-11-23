@@ -2,11 +2,11 @@
   "as_of": "2026-11-23",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "native_lookup_blocked_or_missing": 17,
+    "native_lookup_blocked_or_missing": 16,
+    "verified_after_initial_screen": 10,
     "reconcile_native_and_archived_target": 7,
     "needs_individual_timing_and_background_review": 16,
     "existing_evidence_blocker": 7,
-    "verified_after_initial_screen": 9,
     "verified_this_pass": 3,
     "excluded_after_initial_screen": 1
   },
@@ -121,7 +121,8 @@
       "native_url": "https://www.metaculus.com/api/posts/43987/",
       "family": "usmca-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "verified_after_initial_screen",
+      "followup_finding": "Verified against trade and USTR records. The original epoch-2 test contains another USMCA question."
     },
     {
       "event_key": "metaculus:44395",
