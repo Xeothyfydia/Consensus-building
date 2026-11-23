@@ -25745,5 +25745,82 @@
     "limitations": [
       "The No label is supported by reporting on continuity of the government and opposition demands. Parliamentary records were not exhaustively audited."
     ]
+  },
+  {
+    "event_key": "metaculus:43985",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d3ab630dd001610a5dde13310673971c406bb77c56be995790cd8a5ee3d8560b",
+    "criteria_sha256": "b4072abacb1f08c54b03b915e2a5658558c67a40f293ac3e24a4e6e48eddf269",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00+03:00",
+    "target_match_explanation": "The original question asks whether Erdoğan had actually become eligible for another consecutive term before September 1.",
+    "outcome_explanation": "September Hürriyet and October Reuters reporting still describe eligibility as contingent on parliament taking future action. This supports No for eligibility by the deadline.",
+    "background_sufficiency_explanation": "The pinned pre-forecast account explains the term limit and potential exceptions.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "credible_reporting",
+    "background_sources": [
+      {
+        "source_id": "wiki-77045850-1361902525",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1361902525&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/0f213ab5722c1a6518b4b2a7cc635cd5d6789497727f3a72adae871e26d6b0e7.bin",
+        "payload_sha256": "0f213ab5722c1a6518b4b2a7cc635cd5d6789497727f3a72adae871e26d6b0e7",
+        "retrieved_at_utc": "2026-11-23T05:05:14.035339+00:00",
+        "support_quotes": [
+          "is term-limited unless there is a [[snap election]]",
+          "may circumvent this provision by fielding a constitutional amendment"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Next Turkish presidential election",
+        "wiki_page_id": 77045850,
+        "wiki_revision_id": 1361902525,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "77045850",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1361902525"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned July election overview describes Erdoğan as term-limited under the ordinary schedule. It identifies an early election and a potential constitutional amendment as routes discussed before the forecast.",
+        "source_ids": [
+          "wiki-77045850-1361902525"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2462665c5530",
+        "source_url": "https://www.hurriyetdailynews.com/amp/turkiye-to-hold-elections-in-2028-justice-minister-227036",
+        "payload_file": "work/simple_forecasting/verification_sources/2462665c5530d8f8290c4d6af56828267ebe69fc2376eab09eba6549456fafe3.bin",
+        "payload_sha256": "2462665c5530d8f8290c4d6af56828267ebe69fc2376eab09eba6549456fafe3",
+        "retrieved_at_utc": "2026-11-23T05:05:34.831452+00:00",
+        "support_quotes": [
+          "if the Turkish parliament decides to dissolve itself"
+        ]
+      },
+      {
+        "source_id": "fetched-63ddee3a3d0f",
+        "source_url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/15/turkey-floats-earlier-2028-vote-that-would-clear-way-for-erdogan-to-run-again",
+        "payload_file": "work/simple_forecasting/verification_sources/63ddee3a3d0f2a66ba7ab7445d51e8b8903ca80bbce538180e9ee62d68052559.bin",
+        "payload_sha256": "63ddee3a3d0f2a66ba7ab7445d51e8b8903ca80bbce538180e9ee62d68052559",
+        "retrieved_at_utc": "2026-11-23T05:05:35.763632+00:00",
+        "support_quotes": [
+          "the constitution would allow him to run again if parliament calls an election early"
+        ]
+      }
+    ],
+    "verified_background": "The pinned July election overview describes Erdoğan as term-limited under the ordinary schedule. It identifies an early election and a potential constitutional amendment as routes discussed before the forecast. [wiki-77045850-1361902525]",
+    "limitations": [
+      "Post-deadline reporting corroborates the continued conditional status."
+    ]
   }
 ]
