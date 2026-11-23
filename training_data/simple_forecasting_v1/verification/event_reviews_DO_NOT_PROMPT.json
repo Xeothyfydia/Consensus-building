@@ -26315,5 +26315,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "manifold:2lZdlsyUPh",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "bc976aa5236d759bde44d901ffb0be654309f18d02c8cdfe16a9583928d0d19b",
+    "criteria_sha256": "954dcb7285dfbf002712b8e6f0eaa4d0d0385aecded95f05208cccfaf9ff06b3",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native market and frozen text match, including the archived definition of control or majority.",
+    "outcome_explanation": "Manifold finalized the matched binary contract as YES.",
+    "background_sufficiency_explanation": "The pinned pre-forecast overview establishes the scheduled election or chamber structure.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-70357296-1359751533",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1359751533&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b32b8ab4258816f09d5e8571b1d5c1b1a17d043b68db28b927105a723e114f10.bin",
+        "payload_sha256": "b32b8ab4258816f09d5e8571b1d5c1b1a17d043b68db28b927105a723e114f10",
+        "retrieved_at_utc": "2026-11-23T07:29:31.096773+00:00",
+        "support_quotes": [
+          "are scheduled to be held, in large part, on November 3, 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States elections",
+        "wiki_page_id": 70357296,
+        "wiki_revision_id": 1359751533,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "70357296",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1359751533"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned midterm overview schedules the general election for November 3, 2026. The contract requires Democrats to control both chambers and explicitly settles No for a 50–50 Senate.",
+        "source_ids": [
+          "wiki-70357296-1359751533"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ddca025ac7f7",
+        "source_url": "https://api.manifold.markets/v0/market/2lZdlsyUPh",
+        "payload_file": "work/simple_forecasting/verification_sources/ddca025ac7f7557d7463f3bf32ab72ba6d7d15f4c77eed8bef8fd42479088cb6.bin",
+        "payload_sha256": "ddca025ac7f7557d7463f3bf32ab72ba6d7d15f4c77eed8bef8fd42479088cb6",
+        "retrieved_at_utc": "2026-11-23T07:29:49.559334+00:00",
+        "support_quotes": [
+          "2lZdlsyUPh",
+          "\"isResolved\":true",
+          "\"YES\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned midterm overview schedules the general election for November 3, 2026. The contract requires Democrats to control both chambers and explicitly settles No for a 50–50 Senate. [wiki-70357296-1359751533]",
+    "limitations": [
+      "The label is the native settlement. No separate nationwide seat tally was reconstructed."
+    ]
+  },
+  {
+    "event_key": "manifold:s6IEnP0Ig8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "798f104fc754cd9d1009ac5f2eda673b56d862b9e1bd846a83991c61f7f757c4",
+    "criteria_sha256": "3356e40012428677b9096bd8f3627d4f64312965174a925a3360e90755a5f5ad",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native market and frozen text match, including the archived definition of control or majority.",
+    "outcome_explanation": "Manifold finalized the matched binary contract as YES.",
+    "background_sufficiency_explanation": "The pinned pre-forecast overview establishes the scheduled election or chamber structure.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78311563-1376859211",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376859211&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7fa6548eeed800c4b08c52c975df1752f354dd5207446d3191b8da85de713847.bin",
+        "payload_sha256": "7fa6548eeed800c4b08c52c975df1752f354dd5207446d3191b8da85de713847",
+        "retrieved_at_utc": "2026-11-23T07:29:31.861778+00:00",
+        "support_quotes": [
+          "All 435 seats in the [[United States House of Representatives]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections",
+        "wiki_page_id": 78311563,
+        "wiki_revision_id": 1376859211,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78311563",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376859211"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned House overview identifies 435 voting seats up for election. The contract requires at least 218 Democratic seats, including independents who caucus with Democrats. It does not require a Democratic Speaker.",
+        "source_ids": [
+          "wiki-78311563-1376859211"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-43ceed23c3ef",
+        "source_url": "https://api.manifold.markets/v0/market/s6IEnP0Ig8",
+        "payload_file": "work/simple_forecasting/verification_sources/43ceed23c3eff4c6aa29c7934676f44a3c3ef6a248ae22c0ea3945845fa6cdb5.bin",
+        "payload_sha256": "43ceed23c3eff4c6aa29c7934676f44a3c3ef6a248ae22c0ea3945845fa6cdb5",
+        "retrieved_at_utc": "2026-11-23T07:29:59.753446+00:00",
+        "support_quotes": [
+          "s6IEnP0Ig8",
+          "\"isResolved\":true",
+          "\"YES\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned House overview identifies 435 voting seats up for election. The contract requires at least 218 Democratic seats, including independents who caucus with Democrats. It does not require a Democratic Speaker. [wiki-78311563-1376859211]",
+    "limitations": [
+      "The label is the native settlement. No separate nationwide seat tally was reconstructed."
+    ]
+  },
+  {
+    "event_key": "manifold:BpoEJNtlQoDBpfjBmK0y",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e5aeac299c40b8c89582cae36a7937cdad9a74986ac08f296b73d49dd8d325b1",
+    "criteria_sha256": "5c94a647a34f6c317ddbeb7cdc12c4cb479c3ef680549a9be119eb9e0a986d1a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native market and frozen text match, including the archived definition of control or majority.",
+    "outcome_explanation": "Manifold finalized the matched binary contract as NO.",
+    "background_sufficiency_explanation": "The pinned pre-forecast overview establishes the scheduled election or chamber structure.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65785708-1362581462",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1362581462&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c4af5c860a0138123a7f9e23e1dd471f00a2bf2002e16c4db6a4768c88e1888a.bin",
+        "payload_sha256": "c4af5c860a0138123a7f9e23e1dd471f00a2bf2002e16c4db6a4768c88e1888a",
+        "retrieved_at_utc": "2026-11-23T07:29:32.557570+00:00",
+        "support_quotes": [
+          "33 Class 2 seats, as well as 2 Class 3 seats being determined in special elections"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate elections",
+        "wiki_page_id": 65785708,
+        "wiki_revision_id": 1362581462,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65785708",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1362581462"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned Senate overview lists 33 regular races and two special elections. The contract defines a Republican majority as at least 51 seats, or 50 plus a Republican vice president, with qualifying caucusing independents counted.",
+        "source_ids": [
+          "wiki-65785708-1362581462"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0d0ae977f71d",
+        "source_url": "https://api.manifold.markets/v0/market/BpoEJNtlQoDBpfjBmK0y",
+        "payload_file": "work/simple_forecasting/verification_sources/0d0ae977f71d8b0b2fef7fdbcafa573b094adb902af263c038f2ec61326ffb07.bin",
+        "payload_sha256": "0d0ae977f71d8b0b2fef7fdbcafa573b094adb902af263c038f2ec61326ffb07",
+        "retrieved_at_utc": "2026-11-23T07:30:09.625988+00:00",
+        "support_quotes": [
+          "BpoEJNtlQoDBpfjBmK0y",
+          "\"isResolved\":true",
+          "\"NO\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned Senate overview lists 33 regular races and two special elections. The contract defines a Republican majority as at least 51 seats, or 50 plus a Republican vice president, with qualifying caucusing independents counted. [wiki-65785708-1362581462]",
+    "limitations": [
+      "The label is the native settlement. No separate nationwide seat tally was reconstructed."
+    ]
   }
 ]
