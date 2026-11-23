@@ -24387,5 +24387,79 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x182390641d3b1b47cc64274b9da290efd04221c586651ba190880713da6347d9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9d9eaad6e9258194adf2a7ce5433a800ad83216bc8ad6c4d97ef53ba1e0fc614",
+    "criteria_sha256": "bfed7607bfd34b7d2342736c8a1c5354d9606b60558209a8953d31ff14e2539e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-14T00:00:00Z",
+    "target_match_explanation": "The original criteria require a publicly announced mutual agreement on the specified subject regardless of when it takes effect. The separately reviewed June Islamabad Memorandum text contains a nuclear-weapons commitment, consistent with the native Yes settlement.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82923583-1352528417",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352528417&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/ff2e7a36774f85c8d2e6a67fb0c8207d815015615658ad60877c4d668d160fd3.bin",
+        "payload_sha256": "ff2e7a36774f85c8d2e6a67fb0c8207d815015615658ad60877c4d668d160fd3",
+        "retrieved_at_utc": "2026-11-23T02:31:30.281102+00:00",
+        "support_quotes": [
+          "Talks failed to reach an agreement",
+          "[[Nuclear program of Iran|Iranian nuclear program]]",
+          "The talks concluded on 12 April 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Islamabad Talks",
+        "wiki_page_id": 82923583,
+        "wiki_revision_id": 1352528417,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82923583",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352528417"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview records that the April 2026 U.S.–Iran talks in Islamabad ended without an agreement and identifies Iran’s nuclear program as a point of disagreement. The market asks whether a publicly announced mutual agreement covering nuclear research or weapons development is reached by year-end.",
+        "source_ids": [
+          "wiki-82923583-1352528417"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-23d8680b18f2",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x182390641d3b1b47cc64274b9da290efd04221c586651ba190880713da6347d9&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/23d8680b18f29f10a6423ea402adffb3e72688ba11b6d1aee9de24a4a03784a0.bin",
+        "payload_sha256": "23d8680b18f29f10a6423ea402adffb3e72688ba11b6d1aee9de24a4a03784a0",
+        "retrieved_at_utc": "2026-11-22T03:32:22.441478+00:00",
+        "support_quotes": [
+          "0x182390641d3b1b47cc64274b9da290efd04221c586651ba190880713da6347d9",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview records that the April 2026 U.S.–Iran talks in Islamabad ended without an agreement and identifies Iran’s nuclear program as a point of disagreement. The market asks whether a publicly announced mutual agreement covering nuclear research or weapons development is reached by year-end. [wiki-82923583-1352528417]",
+    "limitations": [
+      "The June memorandum was a framework agreement. The native settlement is the label evidence.",
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

@@ -4,6 +4,16 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'iran-nuclear-agreement': (
+        'US-Iran nuclear deal before 2027', 'Islamabad Talks',
+        ['Talks failed to reach an agreement', '[[Nuclear program of Iran|Iranian nuclear program]]',
+         'The talks concluded on 12 April 2026'],
+        ['The pinned overview records that the April 2026 U.S.–Iran talks in Islamabad ended without an agreement and identifies Iran’s nuclear program as a point of disagreement. The market asks whether a publicly announced mutual agreement covering nuclear research or weapons development is reached by year-end.'],
+        '2026-06-14T00:00:00Z',
+        'The original criteria require a publicly announced mutual agreement on the specified subject regardless of when it takes effect. The separately reviewed June Islamabad Memorandum text contains a nuclear-weapons commitment, consistent with the native Yes settlement.',
+        ['The June memorandum was a framework agreement. The native settlement is the label evidence.'],
+    ),
+
     'schumer-next-leader': (
         'Chuck Schumer be the next US Senate Minority Leader', 'Chuck Schumer',
         ['| office1 = [[Party leaders of the United States Senate|Senate Minority Leader]]',
