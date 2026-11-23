@@ -20,7 +20,7 @@ For California, prior-year official voter/certification documents establish the 
 
 AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.
 
-Training is paused. Any later training should use only this folder’s `train.jsonl`; validation/test family assignments are preserved from the candidate corpus. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the current tiny held-out folds cannot support a credible accuracy comparison.
+Training is paused. Any later training should use only this folder’s `train.jsonl`; family assignments follow the candidate corpus with whole-family overrides in POLICY.json. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the held-out family count still limits the strength of accuracy comparisons.
 
 | Event | Result |
 |---|---|

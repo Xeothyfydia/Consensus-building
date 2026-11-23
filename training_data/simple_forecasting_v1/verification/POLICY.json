@@ -19,5 +19,13 @@
   "selection_rule": "Choose by subject diversity, source availability and criteria clarity; never by forecasting scores or desired label balance",
   "sequential_completion_required": "Finish one event, verify its source/criteria/background checks and confirm its verified export before beginning the next. A blocker is not approval.",
   "unsuitable_record_disposition": "Preserve frozen candidates; separately exclude source-supported already-known outcomes, inconsistent targets and individually reviewed undefined-horizon negatives. Explicitly blocked records cannot be re-admitted until their evidence conflicts are reconciled and the block is resolved.",
-  "reporting_outcomes": "Reporting-only labels require explicit credible-sources permission in the frozen criteria and reviewed evidence from at least two publication hosts. Keep the credible_reporting grade separate from primary documents and native settlements. Different hosts do not establish statistical independence. Preserve exact-count discrepancies; admit only the directly supported binary target, not an invented precise measurement."
+  "reporting_outcomes": "Reporting-only labels require explicit credible-sources permission in the frozen criteria and reviewed evidence from at least two publication hosts. Keep the credible_reporting grade separate from primary documents and native settlements. Different hosts do not establish statistical independence. Preserve exact-count discrepancies; admit only the directly supported binary target, not an invented precise measurement.",
+  "split_overrides_by_family": {
+    "canada-elections-2026": "test",
+    "german-elections-2026": "test",
+    "korea-elections-2026": "test",
+    "serbia-elections-2026": "test",
+    "sweden-elections-2026": "test"
+  },
+  "split_allocation_note": "Expanded the test set with five complete election families. This is a family holdout that includes several countries and is not a chronological backtest."
 }
