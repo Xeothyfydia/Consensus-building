@@ -22141,5 +22141,150 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xb6f26187d7459a50e69881a10ec6b08c4c0ec028ad026de8318378959aed6b50",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a6f80de0d1dde52be91cb05c7ea0d3721c924a0a89cd4c1de46af04aa9cc8e2d",
+    "criteria_sha256": "2e2f6774895e7240bf3d7d55133e336a611dae9f24269ade180dcb4358fc7e13",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-09T00:00:00Z",
+    "target_match_explanation": "The exact frozen rules cover the Democratic nomination in ME-02 and specify that a post-nomination replacement does not change the settlement.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78501245-1353276455",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353276455&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/af523634f91ff37ee95d54f42464d2fbb04d699b6af43f037e0cf4c100bbe5c6.bin",
+        "payload_sha256": "af523634f91ff37ee95d54f42464d2fbb04d699b6af43f037e0cf4c100bbe5c6",
+        "retrieved_at_utc": "2026-11-23T01:30:24.391423+00:00",
+        "support_quotes": [
+          "[[Joe Baldacci]], [[Maine Senate|state senator]] from the [[Maine's 9th State Senate district|9th district]] (2020–present)",
+          "entered the Democratic primary as a challenger to Golden"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Maine",
+        "wiki_page_id": 78501245,
+        "wiki_revision_id": 1353276455,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78501245",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353276455"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast election overview lists Joe Baldacci as a state senator from Maine’s 9th district since 2020 and records state auditor Matthew Dunlap’s entry into the nomination contest. The frozen contract concerns Maine’s 2nd congressional district and specifies a June 9 Democratic primary.",
+        "source_ids": [
+          "wiki-78501245-1353276455"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-682c7b3d089c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xb6f26187d7459a50e69881a10ec6b08c4c0ec028ad026de8318378959aed6b50&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/682c7b3d089cca268ffee253ac4fafaed783038a8e1becbeac53a14b1cd6aca2.bin",
+        "payload_sha256": "682c7b3d089cca268ffee253ac4fafaed783038a8e1becbeac53a14b1cd6aca2",
+        "retrieved_at_utc": "2026-11-23T01:30:13.884689+00:00",
+        "support_quotes": [
+          "0xb6f26187d7459a50e69881a10ec6b08c4c0ec028ad026de8318378959aed6b50",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast election overview lists Joe Baldacci as a state senator from Maine’s 9th district since 2020 and records state auditor Matthew Dunlap’s entry into the nomination contest. The frozen contract concerns Maine’s 2nd congressional district and specifies a June 9 Democratic primary. [wiki-78501245-1353276455]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x399b69600812f9997ee0dcac06c74c9351f230baa53765eacbc443a77bc520b9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "115f1c5a2a3d84dc97837a48b58c77c61dfaef705858cba30121ea8eb22a0509",
+    "criteria_sha256": "65b542d0eb285f51cf651473f7b36fba80f21b1d898bb4abf748af73368ff7e2",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The exact frozen rules cover the Democratic nomination in MI-13 and specify that a post-nomination replacement does not change the settlement.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78594645-1357943713",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1357943713&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f362f414e9204e868dfc9f771142b471d1a4482a5cccff903eacbcc22b2d44c4.bin",
+        "payload_sha256": "f362f414e9204e868dfc9f771142b471d1a4482a5cccff903eacbcc22b2d44c4",
+        "retrieved_at_utc": "2026-11-23T01:30:24.981320+00:00",
+        "support_quotes": [
+          "[[Shri Thanedar]], incumbent U.S. representative (2023–present)",
+          "[[Donavan McKinney]], state representative from the [[Michigan's 11th House of Representatives district|11th district]]",
+          "The 13th district is based solely in [[Wayne County, Michigan|Wayne County]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Michigan",
+        "wiki_page_id": 78594645,
+        "wiki_revision_id": 1357943713,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78594645",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1357943713"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast election overview places Michigan’s 13th district in Wayne County and identifies Shri Thanedar as the incumbent and state representative Donavan McKinney as a Democratic challenger. The frozen contract specifies the August 4 Democratic primary.",
+        "source_ids": [
+          "wiki-78594645-1357943713"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-29d8219b51d7",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x399b69600812f9997ee0dcac06c74c9351f230baa53765eacbc443a77bc520b9&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/29d8219b51d719f5e48ea89b7f8f5200b5ba3cc37bd8c5d0f09cd056913d2c5a.bin",
+        "payload_sha256": "29d8219b51d719f5e48ea89b7f8f5200b5ba3cc37bd8c5d0f09cd056913d2c5a",
+        "retrieved_at_utc": "2026-11-23T01:30:15.051591+00:00",
+        "support_quotes": [
+          "0x399b69600812f9997ee0dcac06c74c9351f230baa53765eacbc443a77bc520b9",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast election overview places Michigan’s 13th district in Wayne County and identifies Shri Thanedar as the incumbent and state representative Donavan McKinney as a Democratic challenger. The frozen contract specifies the August 4 Democratic primary. [wiki-78594645-1357943713]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
