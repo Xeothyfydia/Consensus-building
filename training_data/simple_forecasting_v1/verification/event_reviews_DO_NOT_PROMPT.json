@@ -27628,5 +27628,77 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXBERNIEENDORSE-26NOV03-CBOO",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b5d964263e6e32ad64ae4ecedbb2f1a79f72914e8f289bbb97512545199ab348",
+    "criteria_sha256": "dd5672152cc27125ea46f4fa65977b05bc505f2d8a3499704f09fb829c33c8b0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "Same named endorser, candidate, race and deadline. The live rules broaden eligibility to include endorsements conditioned only on entering or remaining in the race; the frozen rules exclude conditional endorsements. An unconditional endorsement satisfying the frozen rules would also qualify under the live rules.",
+    "outcome_explanation": "Kalshi finalized No on November 3 under the broader rules, supporting No under the narrower frozen wording. The candidate campaign’s October 31 announcement of endorsements from senators did not identify Sanders.",
+    "background_sufficiency_explanation": "The pinned context establishes the nominees and distinct political endorsements available before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65816354-1376863487",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376863487&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f4affa80d30167881dc5903ad0ae3862e4c37e88f38b13f05ebd0fde319f4e89.bin",
+        "payload_sha256": "f4affa80d30167881dc5903ad0ae3862e4c37e88f38b13f05ebd0fde319f4e89",
+        "retrieved_at_utc": "2026-11-23T08:33:28.402894+00:00",
+        "support_quotes": [
+          "| nominee1           = [[Andy Barr]]",
+          "| nominee2           = [[Charles Booker (American politician)|Charles Booker]]",
+          "Charles Booker endorsed for U.S. Senate by Sen. Elizabeth Warren",
+          "* [[Our Revolution]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Kentucky",
+        "wiki_page_id": 65816354,
+        "wiki_revision_id": 1376863487,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65816354",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376863487"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast Kentucky Senate overview identifies Charles Booker as the Democratic nominee and Andy Barr as the Republican nominee. Booker had support from Elizabeth Warren and Our Revolution. The organization’s support does not establish a personal endorsement by Bernie Sanders.",
+        "source_ids": [
+          "wiki-65816354-1376863487"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-72b5a76f7cb0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXBERNIEENDORSE-26NOV03-CBOO",
+        "payload_file": "work/simple_forecasting/verification_sources/72b5a76f7cb0f936e99644ef6483b8d467e1b193055fb5d946ac4d53f1462054.bin",
+        "payload_sha256": "72b5a76f7cb0f936e99644ef6483b8d467e1b193055fb5d946ac4d53f1462054",
+        "retrieved_at_utc": "2026-11-23T08:33:19.662803+00:00",
+        "support_quotes": [
+          "KXBERNIEENDORSE-26NOV03-CBOO",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\"",
+          "An endorsement conditioned only on the candidate"
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast Kentucky Senate overview identifies Charles Booker as the Democratic nominee and Andy Barr as the Republican nominee. Booker had support from Elizabeth Warren and Our Revolution. The organization’s support does not establish a personal endorsement by Bernie Sanders. [wiki-65816354-1376863487]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

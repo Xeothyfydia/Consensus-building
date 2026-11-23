@@ -3,8 +3,8 @@
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
     "native_lookup_blocked_or_missing": 11,
-    "verified_after_initial_screen": 20,
-    "reconcile_native_and_archived_target": 7,
+    "verified_after_initial_screen": 21,
+    "reconcile_native_and_archived_target": 6,
     "excluded_after_initial_screen": 9,
     "needs_individual_timing_and_background_review": 4,
     "existing_evidence_blocker": 6,
@@ -204,7 +204,13 @@
       "family": "us-midterms-2026",
       "native_final": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target"
+      "screen_status": "verified_after_initial_screen",
+      "followup_finding": "Native finalized No even under broader conditional-endorsement rules. Verified for training in the existing midterms family.",
+      "followup_source_urls": [
+        "https://en.wikipedia.org/w/index.php?oldid=1376863487",
+        "https://api.elections.kalshi.com/trade-api/v2/markets/KXBERNIEENDORSE-26NOV03-CBOO",
+        "https://charlesbookerky.org/press-releases/us-senators-endorse-booker"
+      ]
     },
     {
       "event_key": "kalshi:KXREDISTRICTING-26-FL",
