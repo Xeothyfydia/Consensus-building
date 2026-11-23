@@ -161,5 +161,27 @@
     ],
     "corroborating_url": "https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89736",
     "explanation": "This forecast was issued July 19. The pinned July 18 election overview identifies Larkin as no longer running in FL-23 and running in FL-25. The Florida Division of Elections records that he qualified in FL-25 on June 11, before the forecast. His FL-23 No outcome was already ascertainable under the active ballot and this row is unsuitable for the retrospective training export."
+  },
+  {
+    "event_key": "polymarket:0x6a5695fb003f6ceb9075445d9a8d2b16c142c148de52cd8826c8dad60ff7483f",
+    "status": "excluded_inconsistent_question_and_rules",
+    "reviewed_at": "2026-11-23",
+    "input_sha256": "9b06bfd9b5155c1de9e99077899b07b26fa00ef61c926b77178d99e67f75a926",
+    "criteria_sha256": "cb607edd9ce4ab7b0de3a5deea7f9de1e72270f8df9d0b6372793cd43dda4505",
+    "evidence_sources": [
+      {
+        "source_id": "fetched-713369c96bce",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x6a5695fb003f6ceb9075445d9a8d2b16c142c148de52cd8826c8dad60ff7483f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/713369c96bcee8f31599af51ff5e66a922d08f120c786ca094c5f20d5f80b5aa.bin",
+        "payload_sha256": "713369c96bcee8f31599af51ff5e66a922d08f120c786ca094c5f20d5f80b5aa",
+        "retrieved_at_utc": "2026-11-23T01:38:41.326045+00:00",
+        "support_quotes": [
+          "0x6a5695fb003f6ceb9075445d9a8d2b16c142c148de52cd8826c8dad60ff7483f",
+          "TX-33?",
+          "TX-233 congressional district seat"
+        ]
+      }
+    ],
+    "explanation": "The headline identifies TX-33, but the frozen settlement text specifies TX-233. The exact native condition repeats both identifiers. The terminal No does not establish a documented correction of the district in the payout rule. Exclude the record rather than silently changing the target."
   }
 ]

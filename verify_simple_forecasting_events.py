@@ -202,7 +202,10 @@ def validate_exclusion(record,original):
  if record.get('input_sha256')!=fingerprint(original) or record.get('criteria_sha256')!=digest(original['resolution_criteria'].encode()):raise ValueError('Exclusion bound to a different input')
  if not record.get('explanation') or not record.get('evidence_sources'):raise ValueError('Exclusion requires reviewed evidence')
  if record.get('status')=='excluded_inconsistent_question_and_rules':
-  if original['question']!='Will Renan Santos win the first round of the 2026 Brazilian presidential election?' or 'margin of victory' not in original['resolution_criteria'] or 'higher range bracket' not in original['resolution_criteria']:raise ValueError('Inconsistent-target exclusion not reviewed for this question')
+  rules=original['resolution_criteria']
+  brazil_mismatch=(original['question']=='Will Renan Santos win the first round of the 2026 Brazilian presidential election?' and 'margin of victory' in rules and 'higher range bracket' in rules)
+  texas_mismatch=(original['question']=='Will Julie Johnson be the Democratic nominee for TX-33?' and 'TX-233 congressional district seat' in rules)
+  if not (brazil_mismatch or texas_mismatch):raise ValueError('Inconsistent-target exclusion not reviewed for this question')
   for source in record['evidence_sources']:
    check_source(source)
    if not source['source_url'].startswith('https://gamma-api.polymarket.com/markets?condition_ids='+original['event_key'].split(':',1)[1]+'&'):raise ValueError('Exclusion native identity mismatch')
