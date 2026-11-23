@@ -25666,5 +25666,84 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:44512",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2e6d7d6858315eef02f93413d8f3fd05f27ff950032587c3b3f65c6d2ff697f5",
+    "criteria_sha256": "eaa95165e90904157f6da693d0ed44f25a632f56b5c29a51b700738e4d55b0f7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00+02:00",
+    "target_match_explanation": "The original criteria cover formal resignation, removal, collective resignation or successful no confidence before September 1.",
+    "outcome_explanation": "Reuters and AP identify Rama as serving prime minister in October and report the opposition was still seeking his resignation and a caretaker government. Rama told Reuters he would not resign. This supports No through the September deadline.",
+    "background_sufficiency_explanation": "The pinned chronology establishes the cause and demands of the protests.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "credible_reporting",
+    "background_sources": [
+      {
+        "source_id": "wiki-83313353-1367214851",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367214851&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/57eea108324e43184f86a468821686a40bd70361e5551e5cf4f2abd11a8acdc1.bin",
+        "payload_sha256": "57eea108324e43184f86a468821686a40bd70361e5551e5cf4f2abd11a8acdc1",
+        "retrieved_at_utc": "2026-11-23T04:04:41.403750+00:00",
+        "support_quotes": [
+          "Opposition to proposed luxury tourism developments",
+          "Resignation of [[Edi Rama]] and the [[Rama IV Government|Rama government]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Flamingo Revolution",
+        "wiki_page_id": 83313353,
+        "wiki_revision_id": 1367214851,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "83313353",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367214851"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast account ties the Flamingo protests to opposition to proposed coastal tourism developments and lists the resignation of Edi Rama and his government among the demands.",
+        "source_ids": [
+          "wiki-83313353-1367214851"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-158cdb1b43b8",
+        "source_url": "https://theprint.in/world/albanias-rama-says-he-will-not-resign-over-protests/3072596/",
+        "payload_file": "work/simple_forecasting/verification_sources/158cdb1b43b8b8bcd028131ce2dc6dc8580f814f3a20da56cd7ccbaa932f9028.bin",
+        "payload_sha256": "158cdb1b43b8b8bcd028131ce2dc6dc8580f814f3a20da56cd7ccbaa932f9028",
+        "retrieved_at_utc": "2026-11-23T04:05:24.404843+00:00",
+        "support_quotes": [
+          "he would not resign",
+          "We had elections last year"
+        ]
+      },
+      {
+        "source_id": "fetched-1a599cb8d2e2",
+        "source_url": "https://apnews.com/article/2c04ef79a5bbbfcf054b161111c85b50",
+        "payload_file": "work/simple_forecasting/verification_sources/1a599cb8d2e2ad6591cb904d18aba752a75323752e9e8426408f4affa83ac724.bin",
+        "payload_sha256": "1a599cb8d2e2ad6591cb904d18aba752a75323752e9e8426408f4affa83ac724",
+        "retrieved_at_utc": "2026-11-23T04:04:54.771301+00:00",
+        "support_quotes": [
+          "calling for the resignation of Prime Minister Edi Rama",
+          "caretaker government"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast account ties the Flamingo protests to opposition to proposed coastal tourism developments and lists the resignation of Edi Rama and his government among the demands. [wiki-83313353-1367214851]",
+    "limitations": [
+      "The No label is supported by reporting on continuity of the government and opposition demands. Parliamentary records were not exhaustively audited."
+    ]
   }
 ]
