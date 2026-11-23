@@ -19436,5 +19436,85 @@
       "The question’s “Yay” is mapped to the Senate’s official “Yea” spelling; other categories are preserved.",
       "Index completeness and per-vote identity checks are specific to this reviewed fixed-window question."
     ]
+  },
+  {
+    "event_key": "polymarket:0x21ab0908882e00031041d17716d3c6c56d93dfc5f460c551c33fec2ea33ae112",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "94aa2f52ab880c4f9c656628384c8ad94e7c2c52e80e222475684f9585d68365",
+    "criteria_sha256": "3c3e39519937b0e1bef1ba3cad916fb706c88669caa1e3ddb166b9c77e13a546",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules identify Benson in the Michigan Democratic primary for governor, including the runoff and cancellation clauses.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-22433126-1358146723",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358146723&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/96c95dc0c236ba307f6b2c1d92053709f8febdfe7e19ebf3d1d9ca612f774ac3.bin",
+        "payload_sha256": "96c95dc0c236ba307f6b2c1d92053709f8febdfe7e19ebf3d1d9ca612f774ac3",
+        "retrieved_at_utc": "2026-11-23T01:00:12.023780+00:00",
+        "support_quotes": [
+          "Secretary of State of Michigan]]",
+          "| term_start         = January 1, 2019",
+          "she announced her candidacy for  Michigan governor",
+          "who is term-limited and ineligible to run again."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Jocelyn Benson",
+        "wiki_page_id": 22433126,
+        "wiki_revision_id": 1358146723,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "22433126",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358146723"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Before the July 5 forecast, Jocelyn Benson was Michigan secretary of state, in office since January 2019. She had announced a campaign for governor to succeed term-limited incumbent Gretchen Whitmer.",
+        "source_ids": [
+          "wiki-22433126-1358146723"
+        ]
+      },
+      {
+        "text": "The frozen rules specify the August 4 Democratic gubernatorial primary and its overall winner, including a runoff if needed. The outcome concerns the party nomination.",
+        "source_ids": [
+          "wiki-22433126-1358146723"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6e539622d82b",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x21ab0908882e00031041d17716d3c6c56d93dfc5f460c551c33fec2ea33ae112&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/6e539622d82bdc16363ef305c922d2d0b95039bfd7f030502bd6528872aecf31.bin",
+        "payload_sha256": "6e539622d82bdc16363ef305c922d2d0b95039bfd7f030502bd6528872aecf31",
+        "retrieved_at_utc": "2026-11-23T01:00:11.073952+00:00",
+        "support_quotes": [
+          "0x21ab0908882e00031041d17716d3c6c56d93dfc5f460c551c33fec2ea33ae112",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Before the July 5 forecast, Jocelyn Benson was Michigan secretary of state, in office since January 2019. She had announced a campaign for governor to succeed term-limited incumbent Gretchen Whitmer. [wiki-22433126-1358146723]\n\nThe frozen rules specify the August 4 Democratic gubernatorial primary and its overall winner, including a runoff if needed. The outcome concerns the party nomination. [wiki-22433126-1358146723]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
