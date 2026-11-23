@@ -26255,5 +26255,65 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0xf43d99c0b796e0e5226dffa31c71c9fab943e3f79c0182c144eea93dc6b77ae2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4c6189335d24d90a18372c94bacbdb58a806243a4698a5931025bd40690e9bb7",
+    "criteria_sha256": "1e7abee92b9ff40822ff573939f3b78c5491e7b9c2c77cdba723508e2bf10607",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-18T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules concern Lauf winning the August 18 FL-19 Republican primary.",
+    "outcome_explanation": "Polymarket finalized the exact contract as No.",
+    "background_sufficiency_explanation": "The received FEC statement establishes candidate identity and district before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c498bb449b6a",
+        "source_url": "https://docquery.fec.gov/pdf/811/202602099825934811/202602099825934811.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c498bb449b6a44282c10a2aea20b1afb1362b33f731c086205efd105a4b0e5c2.bin",
+        "payload_sha256": "c498bb449b6a44282c10a2aea20b1afb1362b33f731c086205efd105a4b0e5c2",
+        "retrieved_at_utc": "2026-11-23T07:27:27.902954+00:00",
+        "support_quotes": [
+          "02/09/2026",
+          "Catalina Lauf for Congress",
+          "State & District of Candidate"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "02/09/2026",
+        "available_at_utc": "2026-02-10T00:00:00Z",
+        "document_identity": "FEC received February 9, 2026 statement of candidacy, filing 202602099825934811"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Catalina Lauf’s February 2026 FEC statement identifies her candidacy in Florida’s 19th congressional district and names Catalina Lauf for Congress as her principal campaign committee.",
+        "source_ids": [
+          "fetched-c498bb449b6a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6ff341dfcd5f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xf43d99c0b796e0e5226dffa31c71c9fab943e3f79c0182c144eea93dc6b77ae2&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/6ff341dfcd5fe82d1c8cc621a0d98ec89e30e9c035ad4ea51f8f79def3f06d64.bin",
+        "payload_sha256": "6ff341dfcd5fe82d1c8cc621a0d98ec89e30e9c035ad4ea51f8f79def3f06d64",
+        "retrieved_at_utc": "2026-11-23T01:48:16.899390+00:00",
+        "support_quotes": [
+          "0xf43d99c0b796e0e5226dffa31c71c9fab943e3f79c0182c144eea93dc6b77ae2",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Catalina Lauf’s February 2026 FEC statement identifies her candidacy in Florida’s 19th congressional district and names Catalina Lauf for Congress as her principal campaign committee. [fetched-c498bb449b6a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
