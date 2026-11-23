@@ -27406,5 +27406,84 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "metaculus:43437",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "dbd4022300eaf697a48f8c4ee72c1d02346f6c158fe0a46b257f6ed73eeeb6d4",
+    "criteria_sha256": "6010e883a59f42943d4ebc4625014e7aa467160f5fc43a2fa9a143978e95de9e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The archived question requires a successful coup in Africa or Latin America during the stated window.",
+    "outcome_explanation": "The reviewed global Powell–Thyne event data lists only a failed Niger attempt in its 2026 window. Post-deadline reporting confirms the Niger attempt was thwarted and reports no successful African coup. No qualifying Latin American event was identified in the reviewed global data and reporting.",
+    "background_sufficiency_explanation": "The pinned historical chronology provides examples of a takeover and an attempt.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "wiki-29751544-1348545461",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348545461&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3db45629e220798894e60a71c48a08e968939b70d6de8c57d17e85452b91627d.bin",
+        "payload_sha256": "3db45629e220798894e60a71c48a08e968939b70d6de8c57d17e85452b91627d",
+        "retrieved_at_utc": "2026-11-23T08:07:09.330404+00:00",
+        "support_quotes": [
+          "[[2025 Beninese coup attempt]]",
+          "Military colonel announces that the armed forces are taking control in Madagascar"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of coups and coup attempts since 2010",
+        "wiki_page_id": 29751544,
+        "wiki_revision_id": 1348545461,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "29751544",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348545461"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast chronology records the 2025 military takeover in Madagascar and a separate 2025 coup attempt in Benin. The question distinguishes a successful seizure of power from an attempt.",
+        "source_ids": [
+          "wiki-29751544-1348545461"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1e8f933b22f4",
+        "source_url": "https://jonathanmpowell.com/wp-content/uploads/2026/08/pt_20260829.csv",
+        "payload_file": "work/simple_forecasting/verification_sources/1e8f933b22f4b9a77d0ba5eb59bf0d8158adcaab27746adcf345195be87a9012.bin",
+        "payload_sha256": "1e8f933b22f4b9a77d0ba5eb59bf0d8158adcaab27746adcf345195be87a9012",
+        "retrieved_at_utc": "2026-11-23T08:07:33.342389+00:00",
+        "support_quotes": [
+          "country,ccode,ccode_gw,ccode_polity,year,month,day,coup,version",
+          "Niger,436,,,2026,8,29,1,V2026.08.29"
+        ]
+      },
+      {
+        "source_id": "fetched-713ce0966164",
+        "source_url": "https://www.africanexponent.com/11-successful-coups-in-6-years-in-just-9-african-countries/",
+        "payload_file": "work/simple_forecasting/verification_sources/713ce096616463b70cf2cc6379eb15a080ebb04cc7b104caa740ea12d9615f50.bin",
+        "payload_sha256": "713ce096616463b70cf2cc6379eb15a080ebb04cc7b104caa740ea12d9615f50",
+        "retrieved_at_utc": "2026-11-23T08:07:33.668760+00:00",
+        "support_quotes": [
+          "No successful coup has been recorded in Africa in 2026",
+          "the August 2026 attempt in Niger was thwarted"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast chronology records the 2025 military takeover in Madagascar and a separate 2025 coup attempt in Benin. The question distinguishes a successful seizure of power from an attempt. [wiki-29751544-1348545461]",
+    "limitations": [
+      "The global research dataset snapshot ends August 29. Later African reporting covers the rest of the window; a complete independent audit of every Latin American jurisdiction was outside this review."
+    ]
   }
 ]
