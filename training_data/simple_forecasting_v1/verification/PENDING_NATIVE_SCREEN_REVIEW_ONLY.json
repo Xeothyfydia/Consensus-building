@@ -4,10 +4,10 @@
   "counts": {
     "native_lookup_blocked_or_missing": 17,
     "reconcile_native_and_archived_target": 7,
-    "needs_individual_timing_and_background_review": 19,
+    "needs_individual_timing_and_background_review": 18,
     "existing_evidence_blocker": 7,
     "verified_this_pass": 3,
-    "verified_after_initial_screen": 7
+    "verified_after_initial_screen": 8
   },
   "questions": [
     {
@@ -442,7 +442,7 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
@@ -504,7 +504,11 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "needs_individual_timing_and_background_review",
+      "followup_finding": "The creator retroactively resolved Yes for April based on ISW and AFP after debating whether the estimates count separately. April predates the forecast cutoff. Verify dated release of both inputs and whether the later adjudication was material before accepting the record.",
+      "followup_source_urls": [
+        "https://api.manifold.markets/v0/comments?contractId=lUSdpt96lp&limit=60"
+      ]
     },
     {
       "event_key": "manifold:2lZdlsyUPh",

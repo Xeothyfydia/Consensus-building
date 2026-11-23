@@ -26637,5 +26637,85 @@
     "limitations": [
       "The native settlement supplies the binary label. Estimates from the designated mapping sources were not independently recomputed."
     ]
+  },
+  {
+    "event_key": "polymarket:0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "11356dd60907a32a5b02dad67c25e00de61e8575eae93604d2a68ff51b9b4e6c",
+    "criteria_sha256": "22bfd07723ff41bcec1214b43d03a51f9e53ef7c1dbed1bb32bd9e745d32607a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-10T00:00:00Z",
+    "target_match_explanation": "The original contract requires in-person substantive diplomacy, including authorized mediation, by November 30.",
+    "outcome_explanation": "Associated Press reported the two delegations actually met in Abu Dhabi on November 10 in U.S.-mediated peace talks. The matching native market settled Yes.",
+    "background_sufficiency_explanation": "A pinned timeline establishes earlier negotiating rounds and the mediating format before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-70255183-1376526422",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376526422&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/79b91e6b3b41531211d7b9faabacb516d35bdd83a6bc7335873fd6bce70a561b.bin",
+        "payload_sha256": "79b91e6b3b41531211d7b9faabacb516d35bdd83a6bc7335873fd6bce70a561b",
+        "retrieved_at_utc": "2026-11-23T07:37:27.411129+00:00",
+        "support_quotes": [
+          "on 23 and 24 January 2026, with a second round of trilateral negotiations on 4 and 5 February also in Abu Dhabi",
+          "Trilateral meetings between the US, Ukraine and Russia took place in [[Geneva]], Switzerland, on 17 and 18 February 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Peace negotiations in the Russo-Ukrainian war (2022–present)",
+        "wiki_page_id": 70255183,
+        "wiki_revision_id": 1376526422,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "70255183",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376526422"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned account records U.S.-mediated meetings between Russian and Ukrainian representatives in Abu Dhabi in January and February 2026 and a later February round in Geneva. The forecast is about a subsequent qualifying meeting.",
+        "source_ids": [
+          "wiki-70255183-1376526422"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3b85bde42b7e",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/3b85bde42b7ea69d4e9f965968faa180eee05991a72413c90e441d54e338300f.bin",
+        "payload_sha256": "3b85bde42b7ea69d4e9f965968faa180eee05991a72413c90e441d54e338300f",
+        "retrieved_at_utc": "2026-11-23T07:37:07.449321+00:00",
+        "support_quotes": [
+          "0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      },
+      {
+        "source_id": "fetched-9dfaea414e28",
+        "source_url": "https://apnews.com/article/3d878a3e56d5df5bd198a6d20c824d18",
+        "payload_file": "work/simple_forecasting/verification_sources/9dfaea414e28676af1cac1cf249be444de3bf28d3c56fc5c66dd00f586cf76f4.bin",
+        "payload_sha256": "9dfaea414e28676af1cac1cf249be444de3bf28d3c56fc5c66dd00f586cf76f4",
+        "retrieved_at_utc": "2026-11-23T07:37:39.336900+00:00",
+        "support_quotes": [
+          "Russia and Ukraine hold nearly 4 hours of US-mediated talks in Abu Dhabi"
+        ]
+      }
+    ],
+    "verified_background": "The pinned account records U.S.-mediated meetings between Russian and Ukrainian representatives in Abu Dhabi in January and February 2026 and a later February round in Geneva. The forecast is about a subsequent qualifying meeting. [wiki-70255183-1376526422]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
