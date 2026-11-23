@@ -4,6 +4,21 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'reynoso': (
+        'Antonio Reynoso be the Democratic nominee', '2026 United States House of Representatives elections in New York',
+        ['[[Antonio Reynoso]], [[Brooklyn]] [[Government of New York City#Borough presidents|Borough President]] (2022–present)',
+         'NY-7 Congress Race: Antonio Reynoso lands Rep. Pat Ryan backing in race to replace Velázquez'],
+        ['The pre-forecast New York election overview identifies Antonio Reynoso as Brooklyn borough president since 2022 and cites dated coverage of his campaign to replace Nydia Velázquez in NY-07. The frozen rules specify a June 23 Democratic primary.'],
+        '2026-06-23T00:00:00Z',
+        'The frozen target is the Democratic nomination in NY-07 and preserves the post-nomination replacement clause.'),
+    'massie': (
+        'Thomas Massie be the Republican nominee', 'Thomas Massie',
+        ['district      = {{ushr|KY|4|4th}}', 'term_start    = November 6, 2012',
+         "to rally support for primary challenger Ed Gallrein"],
+        ['The pre-forecast biography identifies Thomas Massie as the KY-04 incumbent since 2012 and records that Donald Trump rallied for his challenger Ed Gallrein in March 2026. The frozen rules schedule the Republican primary for May 19.'],
+        '2026-05-19T00:00:00Z',
+        'The frozen target is the Republican nomination in KY-04 and preserves the post-nomination replacement clause.'),
+
     'baldacci': (
         'Joe Baldacci be the Democratic nominee', '2026 United States House of Representatives elections in Maine',
         ["[[Joe Baldacci]], [[Maine Senate|state senator]] from the [[Maine's 9th State Senate district|9th district]] (2020–present)",

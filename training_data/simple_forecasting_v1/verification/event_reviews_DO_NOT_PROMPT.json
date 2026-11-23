@@ -22286,5 +22286,150 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xdc00146a77dbe0f17e69b4c5d71e9358b0e9eaae4908ab993e0fff0c566abb11",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4ad2b0ebadf04e1382880261fe5f723fd6a2ad107fc5cfbb25b76b51212aa37a",
+    "criteria_sha256": "baf5919512661c772c288da9ce62fa3ef8797e26d5152de0435c157cbe9b34ea",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-23T00:00:00Z",
+    "target_match_explanation": "The frozen target is the Democratic nomination in NY-07 and preserves the post-nomination replacement clause.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78594668-1353383540",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353383540&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c5ecdf0f132de913eb9866082f86e1fa17479f3fa9a6a592ac8210c34c3848a9.bin",
+        "payload_sha256": "c5ecdf0f132de913eb9866082f86e1fa17479f3fa9a6a592ac8210c34c3848a9",
+        "retrieved_at_utc": "2026-11-23T01:38:53.653762+00:00",
+        "support_quotes": [
+          "[[Antonio Reynoso]], [[Brooklyn]] [[Government of New York City#Borough presidents|Borough President]] (2022–present)",
+          "NY-7 Congress Race: Antonio Reynoso lands Rep. Pat Ryan backing in race to replace Velázquez"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in New York",
+        "wiki_page_id": 78594668,
+        "wiki_revision_id": 1353383540,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78594668",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353383540"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast New York election overview identifies Antonio Reynoso as Brooklyn borough president since 2022 and cites dated coverage of his campaign to replace Nydia Velázquez in NY-07. The frozen rules specify a June 23 Democratic primary.",
+        "source_ids": [
+          "wiki-78594668-1353383540"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7b23fa75a932",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xdc00146a77dbe0f17e69b4c5d71e9358b0e9eaae4908ab993e0fff0c566abb11&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/7b23fa75a932948817bbca9dcd3daabfcc4b3db66d2cddf3365490b5e2c544e9.bin",
+        "payload_sha256": "7b23fa75a932948817bbca9dcd3daabfcc4b3db66d2cddf3365490b5e2c544e9",
+        "retrieved_at_utc": "2026-11-23T01:38:42.740407+00:00",
+        "support_quotes": [
+          "0xdc00146a77dbe0f17e69b4c5d71e9358b0e9eaae4908ab993e0fff0c566abb11",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast New York election overview identifies Antonio Reynoso as Brooklyn borough president since 2022 and cites dated coverage of his campaign to replace Nydia Velázquez in NY-07. The frozen rules specify a June 23 Democratic primary. [wiki-78594668-1353383540]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xe3033b163d0e0e30cb3154049f28295dada348030e5c6cdfe58ed0d4e393c7e9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e842ff7a36e6254e481f913d09c748190657c586b8968e8bcc885da7d285dc39",
+    "criteria_sha256": "a0485702a475464b7eda113bbf49d2b420dcae688b6e3e8d65db8723711bb615",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-19T00:00:00Z",
+    "target_match_explanation": "The frozen target is the Republican nomination in KY-04 and preserves the post-nomination replacement clause.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-28005891-1353155611",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353155611&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/24879342183a6e5bbd3f4ae5579d04c8892dfc6006e15d1013044eed83bc203a.bin",
+        "payload_sha256": "24879342183a6e5bbd3f4ae5579d04c8892dfc6006e15d1013044eed83bc203a",
+        "retrieved_at_utc": "2026-11-23T01:38:44.543155+00:00",
+        "support_quotes": [
+          "district      = {{ushr|KY|4|4th}}",
+          "term_start    = November 6, 2012",
+          "to rally support for primary challenger Ed Gallrein"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Thomas Massie",
+        "wiki_page_id": 28005891,
+        "wiki_revision_id": 1353155611,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "28005891",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353155611"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast biography identifies Thomas Massie as the KY-04 incumbent since 2012 and records that Donald Trump rallied for his challenger Ed Gallrein in March 2026. The frozen rules schedule the Republican primary for May 19.",
+        "source_ids": [
+          "wiki-28005891-1353155611"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5448e9c38f77",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xe3033b163d0e0e30cb3154049f28295dada348030e5c6cdfe58ed0d4e393c7e9&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/5448e9c38f778f0bd25aa852c821c75ce586282ebbf4f44852f4ee9d83561e71.bin",
+        "payload_sha256": "5448e9c38f778f0bd25aa852c821c75ce586282ebbf4f44852f4ee9d83561e71",
+        "retrieved_at_utc": "2026-11-23T01:38:43.676521+00:00",
+        "support_quotes": [
+          "0xe3033b163d0e0e30cb3154049f28295dada348030e5c6cdfe58ed0d4e393c7e9",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast biography identifies Thomas Massie as the KY-04 incumbent since 2012 and records that Donald Trump rallied for his challenger Ed Gallrein in March 2026. The frozen rules schedule the Republican primary for May 19. [wiki-28005891-1353155611]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
