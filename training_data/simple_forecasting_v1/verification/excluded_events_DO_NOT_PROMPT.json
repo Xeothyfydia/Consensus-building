@@ -86,5 +86,42 @@
       }
     ],
     "explanation": "The frozen and native descriptions require substantive Hamas disarmament and voluntary relinquishment of control, including succession exceptions, but give no definite event deadline. Waiting 1–2 weeks after an announcement is an assessment lag, not an end horizon. The creator resolved No in July 2026, but a trading close or creator resolution timestamp is not substituted for an explicit event deadline. Exclude this ambiguous finite-time negative target; preserve its original label and wording, and do not invent a 2026 cutoff."
+  },
+  {
+    "event_key": "manifold:hEZcA8l59I",
+    "status": "excluded_temporal_leakage",
+    "reviewed_at": "2026-11-23",
+    "input_sha256": "8bdf9505c6e4e3ba23dc7fcb539cccaf08ebff8ddd0185bdb1df9bb20cb1b7d8",
+    "criteria_sha256": "cb0415725c1dcfe13bca56abf888d5353009c6229c3070bafff5d01eaa894be2",
+    "outcome_publicly_known_by_utc": "2026-05-03T16:38:50Z",
+    "evidence_sources": [
+      {
+        "source_id": "wiki-82240292-1352337517",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352337517&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4d435ced3554462da66709f4194875b53c4059678104aa69a4d3444d19b279c2.bin",
+        "payload_sha256": "4d435ced3554462da66709f4194875b53c4059678104aa69a4d3444d19b279c2",
+        "retrieved_at_utc": "2026-11-23T07:44:40.042698+00:00",
+        "support_quotes": [
+          "directing DHS to resume TSA payroll beginning March 30",
+          "The DHS shutdown finally concluded on April 30"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States federal government shutdowns",
+        "wiki_page_id": 82240292,
+        "wiki_revision_id": 1352337517,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82240292",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352337517"
+      }
+    ],
+    "explanation": "The targeted February–April DHS shutdown ended April 30 and the public pre-forecast record describes the federal government resuming TSA payroll. The May 10 forecast comes after the specified payment window closed. Manifold recorded No later in May, but the market settlement timestamp does not extend the underlying forecast window."
   }
 ]
