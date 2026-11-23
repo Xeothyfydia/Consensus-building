@@ -4,6 +4,20 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'lasher': (
+        'Micah Lasher be the democratic nominee', 'Micah Lasher',
+        ["[[New York's 69th State Assembly district|69th]]", 'January 1, 2025',
+         'securing victory with 52.82 percent of the vote'],
+        ['The pinned biography records Lasher’s service in New York’s 69th Assembly district beginning in January 2025 and his 52.82% vote share in the 2024 Assembly primary. The frozen contract concerns the separate June 23 Democratic nomination contest for NY-12 in the U.S. House.'],
+        '2026-06-23T00:00:00Z',
+        'The exact frozen rules identify the NY-12 Democratic nomination and preserve the post-nomination replacement clause.'),
+    'perez': (
+        'Marie Gluesenkamp Perez advance', 'Marie Gluesenkamp Perez',
+        ['district            = {{ushr|WA|3|3rd}}', 'term_start          = January 3, 2023'],
+        ['The pinned biography identifies Marie Gluesenkamp Perez as the WA-03 House incumbent since January 2023. The frozen rules specify an August 4 nonpartisan primary in which the two highest vote-getters qualify for the general election.'],
+        '2026-08-04T00:00:00Z',
+        'The exact frozen rules concern advancement from the WA-03 top-two primary.'),
+
     'reynoso': (
         'Antonio Reynoso be the Democratic nominee', '2026 United States House of Representatives elections in New York',
         ['[[Antonio Reynoso]], [[Brooklyn]] [[Government of New York City#Borough presidents|Borough President]] (2022–present)',

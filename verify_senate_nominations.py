@@ -50,4 +50,14 @@ if __name__ == '__main__':
                   ['to finish the last two years of former', '[[Ashley Moody]], incumbent U.S. senator (2025–present)'],
                   'The dated Florida overview lists Ashley Moody as the incumbent US senator since 2025 and explains that the special election fills the final two years of Marco Rubio’s term. It schedules the primary for August 18.'),
     }
-    verify(*cases[sys.argv[1]])
+    if sys.argv[1] == 'rogers':
+        reviewed_election(
+            'Mike Rogers win the Republican Primary', 'Mike Rogers (Michigan politician)',
+            ['district1           = {{ushr|MI|8|8th}}',
+             'Rogers was the Republican nominee in the [[2024 United States Senate election in Michigan]], narrowly losing to'],
+            ['The pinned biography records that Mike Rogers previously represented Michigan’s 8th congressional district and was the Republican Senate nominee in 2024, losing narrowly to Elissa Slotkin. The 2026 contract covers the Republican Senate primary.'],
+            '2026-08-04T00:00:00Z',
+            'The exact rules specify the winner of the Michigan Republican Senate primary and provide for Other if it does not take place.',
+        )
+    else:
+        verify(*cases[sys.argv[1]])

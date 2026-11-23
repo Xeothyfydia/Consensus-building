@@ -22431,5 +22431,222 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x3ff129c6f6737846a0b7912778da9c68f3766fbe4c8056224bd12de7e3ecfc10",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ad18da23239db53834fb94e45fbb8e84245615d832c6b0d94b2d6ba701744613",
+    "criteria_sha256": "220bc8a0f4ff9a5c8831d53aa6b940e41bd52771c30eb1dc0d59fd986a0ca742",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-23T00:00:00Z",
+    "target_match_explanation": "The exact frozen rules identify the NY-12 Democratic nomination and preserve the post-nomination replacement clause.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-77448255-1353006730",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353006730&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/95e71116312fa9f76097ef4ef6f1d5c6150fa023923061422cbdbe3a6523d436.bin",
+        "payload_sha256": "95e71116312fa9f76097ef4ef6f1d5c6150fa023923061422cbdbe3a6523d436",
+        "retrieved_at_utc": "2026-11-23T01:41:09.524225+00:00",
+        "support_quotes": [
+          "[[New York's 69th State Assembly district|69th]]",
+          "January 1, 2025",
+          "securing victory with 52.82 percent of the vote"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Micah Lasher",
+        "wiki_page_id": 77448255,
+        "wiki_revision_id": 1353006730,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "77448255",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353006730"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography records Lasher’s service in New York’s 69th Assembly district beginning in January 2025 and his 52.82% vote share in the 2024 Assembly primary. The frozen contract concerns the separate June 23 Democratic nomination contest for NY-12 in the U.S. House.",
+        "source_ids": [
+          "wiki-77448255-1353006730"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ea400277be2c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x3ff129c6f6737846a0b7912778da9c68f3766fbe4c8056224bd12de7e3ecfc10&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/ea400277be2c457abc8313864aa533ca5bf00def746e1bd63c785571a583a6cf.bin",
+        "payload_sha256": "ea400277be2c457abc8313864aa533ca5bf00def746e1bd63c785571a583a6cf",
+        "retrieved_at_utc": "2026-11-23T01:41:08.964500+00:00",
+        "support_quotes": [
+          "0x3ff129c6f6737846a0b7912778da9c68f3766fbe4c8056224bd12de7e3ecfc10",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography records Lasher’s service in New York’s 69th Assembly district beginning in January 2025 and his 52.82% vote share in the 2024 Assembly primary. The frozen contract concerns the separate June 23 Democratic nomination contest for NY-12 in the U.S. House. [wiki-77448255-1353006730]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xef720745be0a15b63c392854dacae4227a9deafe11fdf6afe79bdf45754dd10a",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "231ea881cbeae8cf213f96b8add361e40459260979ad88d28c6840c12b2f2fed",
+    "criteria_sha256": "b0da334ef47f4702db0c90f4d97116aabc1dc78d0a357d7dd52175d29f4eca0c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The exact frozen rules concern advancement from the WA-03 top-two primary.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72157087-1355432797",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355432797&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/25d40f2acb5bdd1c439f8d10bb6a4da966aa6d69a47d05083ef2603855a6fe46.bin",
+        "payload_sha256": "25d40f2acb5bdd1c439f8d10bb6a4da966aa6d69a47d05083ef2603855a6fe46",
+        "retrieved_at_utc": "2026-11-23T01:41:10.787517+00:00",
+        "support_quotes": [
+          "district            = {{ushr|WA|3|3rd}}",
+          "term_start          = January 3, 2023"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Marie Gluesenkamp Perez",
+        "wiki_page_id": 72157087,
+        "wiki_revision_id": 1355432797,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72157087",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355432797"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography identifies Marie Gluesenkamp Perez as the WA-03 House incumbent since January 2023. The frozen rules specify an August 4 nonpartisan primary in which the two highest vote-getters qualify for the general election.",
+        "source_ids": [
+          "wiki-72157087-1355432797"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-53125410dd02",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xef720745be0a15b63c392854dacae4227a9deafe11fdf6afe79bdf45754dd10a&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/53125410dd02c14a8de2a9f9800c5615ad8398cc3903034fe24588e5eb7ef184.bin",
+        "payload_sha256": "53125410dd02c14a8de2a9f9800c5615ad8398cc3903034fe24588e5eb7ef184",
+        "retrieved_at_utc": "2026-11-23T01:41:10.235860+00:00",
+        "support_quotes": [
+          "0xef720745be0a15b63c392854dacae4227a9deafe11fdf6afe79bdf45754dd10a",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography identifies Marie Gluesenkamp Perez as the WA-03 House incumbent since January 2023. The frozen rules specify an August 4 nonpartisan primary in which the two highest vote-getters qualify for the general election. [wiki-72157087-1355432797]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xfa7a559ac626ee079bd1a58b78a9c32fc9c1d3129e72f7f28b7209b2368a54c1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a494b7a09e824e7e3591a223b05143997ebb26b364e35f80f8972bd22159518e",
+    "criteria_sha256": "81005f7de4f2882b8a390b492e14f5c318d6b5e5bafef4ae2189494816bb3c83",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The exact rules specify the winner of the Michigan Republican Senate primary and provide for Other if it does not take place.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-412632-1361375544",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1361375544&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/1489bde25340284cffa482b3890c9b4652fc2b55ecde7bce17ed07beb38daeae.bin",
+        "payload_sha256": "1489bde25340284cffa482b3890c9b4652fc2b55ecde7bce17ed07beb38daeae",
+        "retrieved_at_utc": "2026-11-23T01:38:45.415911+00:00",
+        "support_quotes": [
+          "district1           = {{ushr|MI|8|8th}}",
+          "Rogers was the Republican nominee in the [[2024 United States Senate election in Michigan]], narrowly losing to"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Mike Rogers (Michigan politician)",
+        "wiki_page_id": 412632,
+        "wiki_revision_id": 1361375544,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "412632",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1361375544"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography records that Mike Rogers previously represented Michigan’s 8th congressional district and was the Republican Senate nominee in 2024, losing narrowly to Elissa Slotkin. The 2026 contract covers the Republican Senate primary.",
+        "source_ids": [
+          "wiki-412632-1361375544"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4b9684c8e931",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xfa7a559ac626ee079bd1a58b78a9c32fc9c1d3129e72f7f28b7209b2368a54c1&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4b9684c8e931abcfc3e6c38ea1f05d3683011921615375eb668e58c5cc395855.bin",
+        "payload_sha256": "4b9684c8e931abcfc3e6c38ea1f05d3683011921615375eb668e58c5cc395855",
+        "retrieved_at_utc": "2026-11-23T01:38:44.916075+00:00",
+        "support_quotes": [
+          "0xfa7a559ac626ee079bd1a58b78a9c32fc9c1d3129e72f7f28b7209b2368a54c1",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography records that Mike Rogers previously represented Michigan’s 8th congressional district and was the Republican Senate nominee in 2024, losing narrowly to Elissa Slotkin. The 2026 contract covers the Republican Senate primary. [wiki-412632-1361375544]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
