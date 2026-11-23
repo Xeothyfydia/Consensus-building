@@ -25330,5 +25330,109 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xc3e3cdca0347d289129169eb6b030784dfce7dec02e08bf836e530c12a055141",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "347a45e450b98de9b50092c37fa14bb3d883fb9c1bb25a1302b6f7efbbd829ef",
+    "criteria_sha256": "ad0a3d08f42471c1d955e2806e99a578098829fcf0f92347772e5ced1c45997b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules name Delegado André David and rank candidates by valid votes in Sergipe, with the target being the candidate with the second-most votes. The rules preserve the alphabetical tie-break and TSE fallback.",
+    "outcome_explanation": "The closed, UMA-resolved native contract reports settlement vector [\"0\", \"1\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-pt-7938340-72852007",
+        "source_url": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&revids=72852007&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/0ac3de4ae50030dcebbbf171420288efa5c84bd84adaa2ac386eae9e37bd75ea.bin",
+        "payload_sha256": "0ac3de4ae50030dcebbbf171420288efa5c84bd84adaa2ac386eae9e37bd75ea",
+        "retrieved_at_utc": "2026-11-23T03:23:16.262213+00:00",
+        "support_quotes": [
+          "conhecido como",
+          "foi oficializado pelo Republicanos como candidato ao [[Senado Federal]] por Sergipe",
+          "companheiro de chapa para as duas vagas destinadas ao estado"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "André David",
+        "wiki_page_id": 7938340,
+        "wiki_revision_id": 72852007,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "7938340",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://pt.wikipedia.org/w/index.php?oldid=72852007",
+        "wiki_language": "pt"
+      },
+      {
+        "source_id": "wiki-72657051-1376407810",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376407810&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f.bin",
+        "payload_sha256": "5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f",
+        "retrieved_at_utc": "2026-11-22T02:41:05.049947+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1376407810,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376407810"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "André David Caldas Rosa Rodrigues, known as Delegado André David, was nominated by Republicanos for one of Sergipe’s two Federal Senate seats alongside Eduardo Amorim.",
+        "source_ids": [
+          "wiki-pt-7938340-72852007"
+        ]
+      },
+      {
+        "text": "The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.",
+        "source_ids": [
+          "wiki-72657051-1376407810"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d6ca38e40506",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc3e3cdca0347d289129169eb6b030784dfce7dec02e08bf836e530c12a055141&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d6ca38e4050629a20c149725d612810f5d552eea204d3a033dcb654afeb3dff0.bin",
+        "payload_sha256": "d6ca38e4050629a20c149725d612810f5d552eea204d3a033dcb654afeb3dff0",
+        "retrieved_at_utc": "2026-11-23T01:19:00.958441+00:00",
+        "support_quotes": [
+          "0xc3e3cdca0347d289129169eb6b030784dfce7dec02e08bf836e530c12a055141",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "André David Caldas Rosa Rodrigues, known as Delegado André David, was nominated by Republicanos for one of Sergipe’s two Federal Senate seats alongside Eduardo Amorim. [wiki-pt-7938340-72852007]\n\nThe pre-forecast national election overview lists 54 of 81 Federal Senate seats for election. [wiki-72657051-1376407810]",
+    "limitations": [
+      "Candidate and institutional background without a candidate polling series.",
+      "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
+    ]
   }
 ]

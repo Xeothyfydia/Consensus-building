@@ -4,6 +4,11 @@ import argparse
 from verify_diverse_elections import BASE, admit, check_source, exact_native, historical, rows
 
 CASES = {
+    'Delegado André David': ('André David', 'Sergipe', 'second-most',
+                             ['conhecido como', 'foi oficializado pelo Republicanos como candidato ao [[Senado Federal]] por Sergipe',
+                              'companheiro de chapa para as duas vagas destinadas ao estado'],
+                             'André David Caldas Rosa Rodrigues, known as Delegado André David, was nominated by Republicanos for one of Sergipe’s two Federal Senate seats alongside Eduardo Amorim.'),
+
     'André Moura': ('André Moura', 'Sergipe', 'most',
                     ['1 February 2011', '31 January 2019', 'constituency = [[Sergipe]]'],
                     'André Moura represented Sergipe in the Chamber of Deputies from 2011 to 2019.'),
@@ -36,7 +41,7 @@ def verify(name):
     record = next(row for row in rows(BASE / 'event_inputs.jsonl')
                   if f'{name} win the {rank} votes in the 2026 {state} Senate election' in row['question'])
     cutoff = record['forecast_as_of_utc']
-    biography, _ = historical(title, cutoff)
+    biography, _ = historical(title, cutoff, language='pt' if name == 'Delegado André David' else 'en')
     biography['support_quotes'] = quotes
     election, _ = historical('2026 Brazilian general election', cutoff)
     election['support_quotes'] = ['54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]']
