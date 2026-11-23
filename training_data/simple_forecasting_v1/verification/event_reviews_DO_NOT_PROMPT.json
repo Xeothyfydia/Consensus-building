@@ -23370,5 +23370,148 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x780eda657742337ca48284a55e7f2103d35484f16e05c49271cf1ed4e8cac89c",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1af67955d177af9903e18dcc09481c8949c883f46028642622380fbb520e787e",
+    "criteria_sha256": "f270e6e92a70b1801b6ec25ebdf368c13f787607c88f08e73b4d34979bcac156",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-26T00:00:00Z",
+    "target_match_explanation": "The exact question and frozen market rules cover a Cornyn victory by at least nine percentage points in the runoff. The native settlement supplies the binary label.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65822774-1353099072",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353099072&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f2d25e5cfcf111d1a5837e7eabddb7eca476cb3cf6c5d1aecb7d421b5b0ae430.bin",
+        "payload_sha256": "f2d25e5cfcf111d1a5837e7eabddb7eca476cb3cf6c5d1aecb7d421b5b0ae430",
+        "retrieved_at_utc": "2026-11-23T01:55:55.139655+00:00",
+        "support_quotes": [
+          "Incumbent senator [[John Cornyn]] is seeking a fifth term",
+          "which is progressing to a runoff after no candidate reached a majority in the first round"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Texas",
+        "wiki_page_id": 65822774,
+        "wiki_revision_id": 1353099072,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65822774",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353099072"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview identifies incumbent John Cornyn and Texas Attorney General Ken Paxton as the Republican runoff contenders after no candidate won a first-round majority. The original rules schedule the runoff for May 26 and base the margin on valid votes.",
+        "source_ids": [
+          "wiki-65822774-1353099072"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-eaab5f0fd8e1",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x780eda657742337ca48284a55e7f2103d35484f16e05c49271cf1ed4e8cac89c&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/eaab5f0fd8e153ee31c11d6522a3f092fa7a2b5b568091d86513682c1ad8087c.bin",
+        "payload_sha256": "eaab5f0fd8e153ee31c11d6522a3f092fa7a2b5b568091d86513682c1ad8087c",
+        "retrieved_at_utc": "2026-11-23T01:55:54.176188+00:00",
+        "support_quotes": [
+          "0x780eda657742337ca48284a55e7f2103d35484f16e05c49271cf1ed4e8cac89c",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview identifies incumbent John Cornyn and Texas Attorney General Ken Paxton as the Republican runoff contenders after no candidate won a first-round majority. The original rules schedule the runoff for May 26 and base the margin on valid votes. [wiki-65822774-1353099072]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7d8ec7081ebac5b628ea2875a02172359e89954e6390a94a306ea8721a4e9940",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4f58a7639d74ac09bddc09dd258d888ee1396e32e7675280fac84af196a28850",
+    "criteria_sha256": "9a01a171976779301df79e43436536b4ef02dd9c2a11bf9e8cdfcaf68d90161d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact market ranks candidates by valid votes in Denton County and applies its surname tie-break and nominee-replacement provisions.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-61246185-1377928324",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1377928324&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4a4c97714cf6a437c66d4f1fe511d43798fdad916cf1850ac3755bff07778c71.bin",
+        "payload_sha256": "4a4c97714cf6a437c66d4f1fe511d43798fdad916cf1850ac3755bff07778c71",
+        "retrieved_at_utc": "2026-11-23T01:55:56.043455+00:00",
+        "support_quotes": [
+          "[[Denton County, Texas|Denton]]\n| {{party shading/Republican}} |237,978\n| {{party shading/Republican}} |53.07%\n| {{party shading/Democratic}} |200,676\n| {{party shading/Democratic}} |44.75%"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2024 United States Senate election in Texas",
+        "wiki_page_id": 61246185,
+        "wiki_revision_id": 1377928324,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "61246185",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1377928324"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned historical results table records that in the 2024 U.S. Senate election, the Republican candidate received 53.07% and the Democratic candidate 44.75% in Denton County. The frozen contract covers the separate November 3, 2026 county-level result.",
+        "source_ids": [
+          "wiki-61246185-1377928324"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-252e1efbd7d0",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7d8ec7081ebac5b628ea2875a02172359e89954e6390a94a306ea8721a4e9940&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/252e1efbd7d03c2d105dee1eb8817b337419396f5d5912fd5fb9204d4e1f71be.bin",
+        "payload_sha256": "252e1efbd7d03c2d105dee1eb8817b337419396f5d5912fd5fb9204d4e1f71be",
+        "retrieved_at_utc": "2026-11-23T01:55:55.420230+00:00",
+        "support_quotes": [
+          "0x7d8ec7081ebac5b628ea2875a02172359e89954e6390a94a306ea8721a4e9940",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned historical results table records that in the 2024 U.S. Senate election, the Republican candidate received 53.07% and the Democratic candidate 44.75% in Denton County. The frozen contract covers the separate November 3, 2026 county-level result. [wiki-61246185-1377928324]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

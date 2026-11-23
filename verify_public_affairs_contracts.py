@@ -4,6 +4,20 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'cornyn': (
+        'John Cornyn win the Texas Republican Senate Primary runoff', '2026 United States Senate election in Texas',
+        ['Incumbent senator [[John Cornyn]] is seeking a fifth term',
+         'which is progressing to a runoff after no candidate reached a majority in the first round'],
+        ['The pinned overview identifies incumbent John Cornyn and Texas Attorney General Ken Paxton as the Republican runoff contenders after no candidate won a first-round majority. The original rules schedule the runoff for May 26 and base the margin on valid votes.'],
+        '2026-05-26T00:00:00Z',
+        'The exact question and frozen market rules cover a Cornyn victory by at least nine percentage points in the runoff. The native settlement supplies the binary label.'),
+    'denton': (
+        'Democrats win Denton County', '2024 United States Senate election in Texas',
+        ['[[Denton County, Texas|Denton]]\n| {{party shading/Republican}} |237,978\n| {{party shading/Republican}} |53.07%\n| {{party shading/Democratic}} |200,676\n| {{party shading/Democratic}} |44.75%'],
+        ['The pinned historical results table records that in the 2024 U.S. Senate election, the Republican candidate received 53.07% and the Democratic candidate 44.75% in Denton County. The frozen contract covers the separate November 3, 2026 county-level result.'],
+        '2026-11-03T00:00:00Z',
+        'The exact market ranks candidates by valid votes in Denton County and applies its surname tie-break and nominee-replacement provisions.'),
+
     'progressistas': (
         'Progressistas (PP) hold the most seats', '2026 Brazilian general election',
         ['54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]',
