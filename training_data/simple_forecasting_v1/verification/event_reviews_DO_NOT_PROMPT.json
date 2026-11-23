@@ -23801,5 +23801,77 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xee84f81ac4694cf2fdbbdeb293438f97143a6b35b7178bcfbbb097c494aae1c4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "667b706df8f90dfb22c06c88dd51cc8121527c551575b05a6c74680b0aaac36e",
+    "criteria_sha256": "9480e21279c0196d200be0aeadd88be172cdf9b921e916d28dceeca73a1da55a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The original rules and exact native question cover the joint Republican ranges of 47–49 Senate seats and 193–207 House seats.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65785708-1376911945",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376911945&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e7bb42f6f94ecab2c40d15ac643421481962ea152af9bc25ecfc2a051e5ff59a.bin",
+        "payload_sha256": "e7bb42f6f94ecab2c40d15ac643421481962ea152af9bc25ecfc2a051e5ff59a",
+        "retrieved_at_utc": "2026-11-23T02:06:35.885021+00:00",
+        "support_quotes": [
+          "| election_date = November 3, 2026",
+          "33 Class 2 seats, as well as 2 Class 3 seats being determined in special elections"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate elections",
+        "wiki_page_id": 65785708,
+        "wiki_revision_id": 1376911945,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65785708",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376911945"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview schedules the November 3 Senate elections and lists 33 regular races plus two special elections. The frozen contract requires the Republican seat totals in both chambers to fall within their respective ranges after the midterms.",
+        "source_ids": [
+          "wiki-65785708-1376911945"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-587f3b91e531",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xee84f81ac4694cf2fdbbdeb293438f97143a6b35b7178bcfbbb097c494aae1c4&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/587f3b91e531ffa5d3fe99ca2de220ebab543e0d25642ff42d49508473d690c2.bin",
+        "payload_sha256": "587f3b91e531ffa5d3fe99ca2de220ebab543e0d25642ff42d49508473d690c2",
+        "retrieved_at_utc": "2026-11-23T02:06:34.966257+00:00",
+        "support_quotes": [
+          "0xee84f81ac4694cf2fdbbdeb293438f97143a6b35b7178bcfbbb097c494aae1c4",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview schedules the November 3 Senate elections and lists 33 regular races plus two special elections. The frozen contract requires the Republican seat totals in both chambers to fall within their respective ranges after the midterms. [wiki-65785708-1376911945]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

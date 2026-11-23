@@ -4,6 +4,14 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'combined-seats': (
+        'Republicans hold 47–49 Senate seats and 193–207 House seats', '2026 United States Senate elections',
+        ['| election_date = November 3, 2026',
+         '33 Class 2 seats, as well as 2 Class 3 seats being determined in special elections'],
+        ['The pinned overview schedules the November 3 Senate elections and lists 33 regular races plus two special elections. The frozen contract requires the Republican seat totals in both chambers to fall within their respective ranges after the midterms.'],
+        '2026-11-03T00:00:00Z',
+        'The original rules and exact native question cover the joint Republican ranges of 47–49 Senate seats and 193–207 House seats.'),
+
     'senate-51': (
         'Republican Party hold exactly 51 Senate seats', '2026 United States Senate elections',
         ['| election_date = November 3, 2026',
