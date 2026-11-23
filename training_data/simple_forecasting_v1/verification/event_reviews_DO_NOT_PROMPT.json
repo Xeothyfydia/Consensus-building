@@ -27769,5 +27769,89 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3a2eb21fb0509cc42071797ed006143ac8f75eed38681a08942448912c756326",
+    "criteria_sha256": "91b9a0daae5d6de18d9feb7d793526c9dfc7cb1bc5db3074174e67ee0d7dc3d7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-06T00:00:00Z",
+    "target_match_explanation": "The exact market opened May 22 at 19:11 UTC after Reuters reported Gabbard’s resignation announcement at 17:30 UTC. The parent event has no Gabbard option. Its rules count announcements immediately, and its settlement identifies Wiles as the qualifying departure in this iteration.",
+    "outcome_explanation": "The exact None contract finalized No. Its same-parent Wiles option finalized Yes. November 6 reporting confirms the announcement that Wiles would leave the chief-of-staff role.",
+    "background_sufficiency_explanation": "The pinned Cabinet overview establishes the institutional context for the contract’s list and announcement rules.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78310531-1379467985",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379467985&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a902f12af3f90296db86deda3077efc7039d47b117575c8b261fbe152a62d591.bin",
+        "payload_sha256": "a902f12af3f90296db86deda3077efc7039d47b117575c8b261fbe152a62d591",
+        "retrieved_at_utc": "2026-11-21T14:57:03.563501+00:00",
+        "support_quotes": [
+          "| date_formed                = {{Start date|2025|01|20}}",
+          "| deputy_government_head     = [[JD Vance]]",
+          "heads of executive departments require the [[advice and consent]] of the [[United States Senate]]",
+          "The president may also designate heads of other agencies and non-Senate-confirmed members"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Second cabinet of Donald Trump",
+        "wiki_page_id": 78310531,
+        "wiki_revision_id": 1379467985,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78310531",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379467985"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast overview dates the second Trump Cabinet to January 20, 2025 and identifies JD Vance as vice president. It distinguishes executive-department heads subject to Senate advice and consent from other officials designated Cabinet-level by the president. Literal historical text is used; the live transcluded cabinet roster is not rendered to introduce later personnel changes.",
+        "source_ids": [
+          "wiki-78310531-1379467985"
+        ]
+      },
+      {
+        "text": "This contract defines its own eligible Cabinet roles, excludes acting officials and OSTP, and counts a qualifying resignation/removal announcement even if the effective departure is later. A person moving from one Cabinet-level job to another can still count as leaving the first role. A failed or withdrawn nomination alone does not count. The bespoke role list controls rather than a general media use of “Cabinet”.",
+        "source_ids": [
+          "wiki-78310531-1379467985"
+        ]
+      },
+      {
+        "text": "The named outcome is “None before 2027”: any qualifying next departure in the contract window makes that outcome false before year-end. A parent rule describing Yes for an individual departure must not be confused with Yes for this no-departure outcome. Merely holding a Cabinet job in the pre-forecast overview does not imply remaining through December.",
+        "source_ids": [
+          "wiki-78310531-1379467985"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-86879d89c7a7",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/86879d89c7a736fcf27d863c0cdae8e476d01e23d89a0b3c2c8c94ec742a9962.bin",
+        "payload_sha256": "86879d89c7a736fcf27d863c0cdae8e476d01e23d89a0b3c2c8c94ec742a9962",
+        "retrieved_at_utc": "2026-11-21T14:56:11.201003+00:00",
+        "support_quotes": [
+          "0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast overview dates the second Trump Cabinet to January 20, 2025 and identifies JD Vance as vice president. It distinguishes executive-department heads subject to Senate advice and consent from other officials designated Cabinet-level by the president. Literal historical text is used; the live transcluded cabinet roster is not rendered to introduce later personnel changes. [wiki-78310531-1379467985]\n\nThis contract defines its own eligible Cabinet roles, excludes acting officials and OSTP, and counts a qualifying resignation/removal announcement even if the effective departure is later. A person moving from one Cabinet-level job to another can still count as leaving the first role. A failed or withdrawn nomination alone does not count. The bespoke role list controls rather than a general media use of “Cabinet”. [wiki-78310531-1379467985]\n\nThe named outcome is “None before 2027”: any qualifying next departure in the contract window makes that outcome false before year-end. A parent rule describing Yes for an individual departure must not be confused with Yes for this no-departure outcome. Merely holding a Cabinet job in the pre-forecast overview does not imply remaining through December. [wiki-78310531-1379467985]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

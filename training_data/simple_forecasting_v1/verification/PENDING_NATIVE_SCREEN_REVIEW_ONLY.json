@@ -3,10 +3,10 @@
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
     "native_lookup_blocked_or_missing": 11,
-    "verified_after_initial_screen": 22,
+    "verified_after_initial_screen": 23,
     "reconcile_native_and_archived_target": 6,
     "excluded_after_initial_screen": 9,
-    "existing_evidence_blocker": 6,
+    "existing_evidence_blocker": 5,
     "verified_this_pass": 3,
     "needs_individual_timing_and_background_review": 3
   },
@@ -509,11 +509,16 @@
       "question": "Will no one leave the Trump Cabinet before 2027?",
       "native_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168&closed=true",
       "family": "us-cabinet-2026",
-      "existing_blocker": "A deeper pre-forecast cabinet history lists Tulsi Gabbard as a former DNI and a replacement sworn in August 3, before the October 11 forecast and after the native market creation date in May. This potentially already falsifies None before 2027. The later November 6 native settlement is not enough to rule out a delayed settlement or a changed/rolling next-departure window. The initial admission is withdrawn pending reconciliation.",
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "existing_evidence_blocker"
+      "screen_status": "verified_after_initial_screen",
+      "followup_finding": "Gabbard announcement preceded exact parent market opening. Wiles won this iteration on November 6. The existing Cabinet family is ineligible for the fresh follow-up.",
+      "followup_source_urls": [
+        "https://gamma-api.polymarket.com/events?slug=who-will-be-the-next-to-leave-the-trump-cabinet-474",
+        "https://www.reuters.com/world/white-house-forced-top-spy-gabbard-resign-source-says-2026-05-22/",
+        "https://www.axios.com/2026/11/06/susie-wiles-trump-stephen-miller-chief-of-staff"
+      ]
     },
     {
       "event_key": "manifold:hEZcA8l59I",

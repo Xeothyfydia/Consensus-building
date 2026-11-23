@@ -175,11 +175,19 @@ class IndividualEventVerificationTests(unittest.TestCase):
    with self.assertRaisesRegex(ValueError,'not known before forecast'):validate_exclusion(bad,self.inputs[key])
    bad=copy.deepcopy(record);bad['outcome_publicly_known_by_utc']='2020-01-01T00:00:00Z'
    with self.assertRaisesRegex(ValueError,'postdates claimed'):validate_exclusion(bad,self.inputs[key])
- def test_known_temporal_conflict_cannot_be_readmitted_from_old_review(self):
-  blocked=json.loads((OUT/'blocked_events_DO_NOT_PROMPT.json').read_text())
-  record=next(r for r in blocked if r.get('withdrawn_review'))
-  key=record['event_key'];self.assertNotIn(key,{r['event_key'] for r in rows(OUT/'event_inputs.jsonl')})
-  with self.assertRaisesRegex(ValueError,'Unresolved blocked review'):validate_review(record['withdrawn_review'],self.inputs[key],self.audits[key])
+ def test_blocked_event_cannot_be_readmitted_from_a_prior_review(self):
+  from unittest.mock import patch
+  reviews=json.loads((OUT/'event_reviews_DO_NOT_PROMPT.json').read_text())
+  record=next(r for r in reviews if r['event_key']=='polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168')
+  key=record['event_key']
+  original_read=Path.read_text
+  def read(path,*args,**kwargs):
+   if path==OUT/'blocked_events_DO_NOT_PROMPT.json':
+    return json.dumps([dict(event_key=key,status='blocked_temporal_contract_window_conflict')])
+   return original_read(path,*args,**kwargs)
+  with patch.object(Path,'read_text',read):
+   with self.assertRaisesRegex(ValueError,'Unresolved blocked review'):
+    validate_review(record,self.inputs[key],self.audits[key])
  def test_undefined_horizon_exclusion_cannot_apply_to_an_unreviewed_question(self):
   from verify_simple_forecasting_events import validate_exclusion,fingerprint,digest
   exclusions=json.loads((OUT/'excluded_events_DO_NOT_PROMPT.json').read_text())
