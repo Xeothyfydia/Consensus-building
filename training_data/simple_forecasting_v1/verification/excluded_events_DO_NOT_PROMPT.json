@@ -259,5 +259,45 @@
       }
     ],
     "explanation": "The historical revision before the August 2 forecast already records Beardsley as withdrawn from the federal Senate contest and running for state Senate. Delaware’s official candidate records show a June 25 filing for State Senate District 14 and no Beardsley entry among qualified federal Senate primary candidates; the statewide filing deadline was July 14. The exact federal contract finalized No. The earlier publicly documented exit makes this unsuitable for training or prospective evaluation."
+  },
+  {
+    "event_key": "polymarket:0xd64664c1c0a3f0b434efc5e931c7ca0ffb0037a0ac07ab4df2902cd423396be8",
+    "status": "excluded_temporal_leakage",
+    "reviewed_at": "2026-11-23",
+    "input_sha256": "b75c83e4c2145787420ba8fb8faced0894a3c6357398c8cbfd436fb01b4fbb8e",
+    "criteria_sha256": "621baa1c625cd888e4080e0fd4d63c8a88eee71c3b15c62e963083416f4e2c7b",
+    "outcome_publicly_known_by_utc": "2026-08-01T20:47:29Z",
+    "evidence_sources": [
+      {
+        "source_id": "wiki-65785708-1367226478",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367226478&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/28b82ed7e73b586b5a82fbdb2a250a250b69c23508bb232279ca1da60374c05e.bin",
+        "payload_sha256": "28b82ed7e73b586b5a82fbdb2a250a250b69c23508bb232279ca1da60374c05e",
+        "retrieved_at_utc": "2026-11-23T02:35:57.342287+00:00",
+        "support_quotes": [
+          "48}}<br />{{Small|[[#Iowa|Iowa]]}}<br />{{Small|Retiring}}",
+          "49}}<br />{{Small|[[#Kentucky|{{abbr|Ky.|Kentucky}}]]}}<br />{{Small|Retiring}}",
+          "50}}<br />{{Small|[[#Montana|{{abbr|Mont.|Montana}}]]}}<br />{{Small|Retiring}}",
+          "51}}<br />{{Small|[[#North Carolina|{{abbr|N.C.|North Carolina}}]]}}<br />{{Small|Retiring}}",
+          "53}}<br />{{Small|[[#Wyoming|{{abbr|Wyo.|Wyoming}}]]}}<br />{{Small|Retiring}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate elections",
+        "wiki_page_id": 65785708,
+        "wiki_revision_id": 1367226478,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65785708",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367226478"
+      }
+    ],
+    "explanation": "Before the August 2 cutoff the pinned Senate election overview already recorded five Republican regular-election seats with retiring incumbents: Iowa, Kentucky, Montana, North Carolina and Wyoming. Five is sufficient to defeat the fewer-than-five forecast without counting Alabama or Oklahoma. The later filing-deadline settlement gate did not delay knowledge of this threshold. The exact market finalized No."
   }
 ]

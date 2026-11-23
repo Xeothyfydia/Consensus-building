@@ -5,8 +5,8 @@
     "native_lookup_blocked_or_missing": 11,
     "verified_after_initial_screen": 20,
     "reconcile_native_and_archived_target": 7,
-    "excluded_after_initial_screen": 5,
-    "needs_individual_timing_and_background_review": 7,
+    "excluded_after_initial_screen": 6,
+    "needs_individual_timing_and_background_review": 6,
     "existing_evidence_blocker": 7,
     "verified_this_pass": 3
   },
@@ -438,7 +438,12 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "excluded_after_initial_screen",
+      "followup_finding": "Before the August 2 cutoff the pinned Senate election overview already recorded five Republican regular-election seats with retiring incumbents: Iowa, Kentucky, Montana, North Carolina and Wyoming. Five is sufficient to defeat the fewer-than-five forecast without counting Alabama or Oklahoma. The later filing-deadline settlement gate did not delay knowledge of this threshold. The exact market finalized No.",
+      "followup_source_urls": [
+        "https://en.wikipedia.org/w/index.php?oldid=1367226478",
+        "https://gamma-api.polymarket.com/markets?condition_ids=0xd64664c1c0a3f0b434efc5e931c7ca0ffb0037a0ac07ab4df2902cd423396be8&closed=true"
+      ]
     },
     {
       "event_key": "polymarket:0xfca8283b2e4ec0825818ca2b93860cd47c7c7d07d57fb581b9bc1f1593ddda7a",
@@ -604,7 +609,12 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "existing_evidence_blocker"
+      "screen_status": "existing_evidence_blocker",
+      "followup_finding": "November 19–20 reporting confirms DOJ dropped its appeal seeking to delay certification. Election officials intended to certify; the target date is November 25. Retain the blocker pending the state certification itself.",
+      "followup_source_urls": [
+        "https://www.reuters.com/legal/government/us-justice-department-drops-appeal-alaska-senate-suit-2026-11-20/",
+        "https://alaskanews.com/elections/ak-elections"
+      ]
     },
     {
       "event_key": "manifold:s6IEnP0Ig8",
