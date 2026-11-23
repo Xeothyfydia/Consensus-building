@@ -21776,5 +21776,224 @@
       "Candidate and institutional background without a candidate polling series.",
       "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
     ]
+  },
+  {
+    "event_key": "polymarket:0x35fc6fb38021d969a3e0987a7eb51517acfc3b1a3faf3ebfd31afc3874a876d7",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2c495779fdc0ed9afb3256ecab1e8b302ace4be53cfa9ea62fa882f2838a26de",
+    "criteria_sha256": "8fd9e44ce048cf410be51df6d0419a8a3c57becda9f051d0a2c479d150323b2f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-15T22:00:00Z",
+    "target_match_explanation": "The frozen criteria cover the qualifying RRC filing by 7 p.m. Brasília time, including coalition and federation filings and excluding individual RRCI filings.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1357946060",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1357946060&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b122067346441bf316aba33ccc64c91c47a9983f8cad76bf3020f8a79deaf758.bin",
+        "payload_sha256": "b122067346441bf316aba33ccc64c91c47a9983f8cad76bf3020f8a79deaf758",
+        "retrieved_at_utc": "2026-11-23T01:21:25.770397+00:00",
+        "support_quotes": [
+          "General elections will be held in [[Brazil]] on 4 October 2026",
+          "Incumbent president [[Luiz Inácio Lula da Silva]] of the [[Workers' Party (Brazil)|Workers' Party]]",
+          "announced his intention to seek re-election"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1357946060,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1357946060"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview schedules the general election for October 4 and records incumbent Workers’ Party president Lula’s intention to seek another term. The contract requires a qualifying candidacy registration filing by the party or a coalition or federation that includes it.",
+        "source_ids": [
+          "wiki-72657051-1357946060"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b620a377b561",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x35fc6fb38021d969a3e0987a7eb51517acfc3b1a3faf3ebfd31afc3874a876d7&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b620a377b56168424890d75d6922e9d435b3bd0aa5ce5c643eed94e659c82b9e.bin",
+        "payload_sha256": "b620a377b56168424890d75d6922e9d435b3bd0aa5ce5c643eed94e659c82b9e",
+        "retrieved_at_utc": "2026-11-23T01:21:24.871113+00:00",
+        "support_quotes": [
+          "0x35fc6fb38021d969a3e0987a7eb51517acfc3b1a3faf3ebfd31afc3874a876d7",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview schedules the general election for October 4 and records incumbent Workers’ Party president Lula’s intention to seek another term. The contract requires a qualifying candidacy registration filing by the party or a coalition or federation that includes it. [wiki-72657051-1357946060]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x707ca13ce9038662dcea98e2b87ffceb55c7dbe6c73a864a3ad04c1d6716f5ee",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "62028920e6bc83d074b32ff92a5001835e0a684124351910e3230a62a3d845a1",
+    "criteria_sha256": "5333f071a0e3f89e7b86a63a45e98918bec5a480adef5052dbbd3b125e5db406",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The frozen rules cover the overall winner of the Bahia gubernatorial election, including a possible runoff, and exclude interim appointments.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-56469763-1348754605",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348754605&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a9b03b2f822efe58fc2008da9f8bb903eb67e7862d6885a4c70c34d9a9148401.bin",
+        "payload_sha256": "a9b03b2f822efe58fc2008da9f8bb903eb67e7862d6885a4c70c34d9a9148401",
+        "retrieved_at_utc": "2026-11-23T01:21:26.278451+00:00",
+        "support_quotes": [
+          "commonly known as '''ACM Neto'''",
+          "Neto ran in the [[2022 Bahia gubernatorial election]]",
+          "winning 47.21% of the vote"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Antônio Carlos Magalhães Neto",
+        "wiki_page_id": 56469763,
+        "wiki_revision_id": 1348754605,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "56469763",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348754605"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography identifies Antônio Carlos Peixoto de Magalhães Neto as ACM Neto and records his 47.21% vote share in his unsuccessful 2022 Bahia gubernatorial campaign. The 2026 contract covers the October 4 election and an October 25 runoff if needed.",
+        "source_ids": [
+          "wiki-56469763-1348754605"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-12ab764d3f43",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x707ca13ce9038662dcea98e2b87ffceb55c7dbe6c73a864a3ad04c1d6716f5ee&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/12ab764d3f43b8d42c9707fa8a200323d07bfa3085925b94504e317627e9f913.bin",
+        "payload_sha256": "12ab764d3f43b8d42c9707fa8a200323d07bfa3085925b94504e317627e9f913",
+        "retrieved_at_utc": "2026-11-23T01:14:57.360816+00:00",
+        "support_quotes": [
+          "0x707ca13ce9038662dcea98e2b87ffceb55c7dbe6c73a864a3ad04c1d6716f5ee",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography identifies Antônio Carlos Peixoto de Magalhães Neto as ACM Neto and records his 47.21% vote share in his unsuccessful 2022 Bahia gubernatorial campaign. The 2026 contract covers the October 4 election and an October 25 runoff if needed. [wiki-56469763-1348754605]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x003e6ffdf25f45a8d5679831551658e1b54094187f552fc6ef4b26bca404c971",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1e16ca791f3dd1b55cd6706c09cdc48f840304afb59426da31bc9f97c190a1c2",
+    "criteria_sha256": "3366d23eebf4c4822638ea39cc29f6f6534e354e07d11ed17ec6906649b56e18",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The frozen rules count a runoff berth or an outright first-round win for Michelle Bolsonaro.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1369594584",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1369594584&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e2dfc59ff0a641726b617835af357e807347608343ab5ff4457947dde93e91b9.bin",
+        "payload_sha256": "e2dfc59ff0a641726b617835af357e807347608343ab5ff4457947dde93e91b9",
+        "retrieved_at_utc": "2026-11-22T02:44:00.316830+00:00",
+        "support_quotes": [
+          "! Withdrawn or declined to be candidates\n|-\n|\n* [[Joaquim Barbosa]]",
+          "[[Michelle Bolsonaro]], [[First Lady of Brazil]] (2019–2023)",
+          "using the [[two-round system]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1369594584,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1369594584"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast election overview describes Brazil’s two-round presidential system and lists former first lady Michelle Bolsonaro under withdrawn or declined presidential contenders.",
+        "source_ids": [
+          "wiki-72657051-1369594584"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-69c12789eb68",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x003e6ffdf25f45a8d5679831551658e1b54094187f552fc6ef4b26bca404c971&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/69c12789eb6858f4adda9b4d244ff6ff99775dfe137046aff4eac3c31d0b474f.bin",
+        "payload_sha256": "69c12789eb6858f4adda9b4d244ff6ff99775dfe137046aff4eac3c31d0b474f",
+        "retrieved_at_utc": "2026-11-23T01:21:26.609283+00:00",
+        "support_quotes": [
+          "0x003e6ffdf25f45a8d5679831551658e1b54094187f552fc6ef4b26bca404c971",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast election overview describes Brazil’s two-round presidential system and lists former first lady Michelle Bolsonaro under withdrawn or declined presidential contenders. [wiki-72657051-1369594584]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
