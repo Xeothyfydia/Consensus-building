@@ -4,6 +4,20 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'progressistas': (
+        'Progressistas (PP) hold the most seats', '2026 Brazilian general election',
+        ['54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]',
+         '| party5 = Progressistas', '| election_date = 4 October 2026'],
+        ['The pinned election overview schedules the October 4 vote, names Progressistas, and records that 54 of the Federal Senate’s 81 seats are contested. The contract ranks parties across the whole chamber, including seats outside the 2026 election.'],
+        '2026-10-04T00:00:00Z',
+        'The frozen rules rank parties by total Senate seats and use listed party abbreviations to break ties.'),
+    'vance': (
+        'JD Vance have a diplomatic meeting with Iran', 'JD Vance',
+        ['Vance was the head of the U.S. delegation at the [[Islamabad Talks|April 2026 negotiations with Iran in Islamabad]]'],
+        ['The pinned biography identifies JD Vance as the head of the U.S. delegation to the April 2026 negotiations with Iran in Islamabad. Those talks predate the market opening and provide background for the forecast about a later qualifying meeting.'],
+        '2026-06-21T17:49:47Z',
+        'The original rules require Vance to be physically present and actively negotiate on behalf of the United States. They allow authorized mediation. The June 21 timestamp is the recorded native close.'),
+
     'pahlavi': (
         'Reza Pahlavi enter Iran', 'Reza Pahlavi',
         ['the former [[Crown prince|Crown Prince]] of the [[Pahlavi dynasty]] of Iran',

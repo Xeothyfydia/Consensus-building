@@ -23226,5 +23226,149 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x0fd58b8cc096471f4b61488308ac5532ed360971af2ed98b20edca6375beda59",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8da809f671831cb5688fa3976424ac6bc93c5fd3a035c420baee1215b3490411",
+    "criteria_sha256": "1bbcc7100068976107b7f259dc85a9fa01ef6ebb1525313f65c375be30cc7834",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The frozen rules rank parties by total Senate seats and use listed party abbreviations to break ties.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]",
+          "| party5 = Progressistas",
+          "| election_date = 4 October 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned election overview schedules the October 4 vote, names Progressistas, and records that 54 of the Federal Senate’s 81 seats are contested. The contract ranks parties across the whole chamber, including seats outside the 2026 election.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8b5b085f904d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x0fd58b8cc096471f4b61488308ac5532ed360971af2ed98b20edca6375beda59&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/8b5b085f904d3fd6c1be5c964e12a5ad707a7560deddec02703c1ca6a235c914.bin",
+        "payload_sha256": "8b5b085f904d3fd6c1be5c964e12a5ad707a7560deddec02703c1ca6a235c914",
+        "retrieved_at_utc": "2026-11-23T01:52:46.414268+00:00",
+        "support_quotes": [
+          "0x0fd58b8cc096471f4b61488308ac5532ed360971af2ed98b20edca6375beda59",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned election overview schedules the October 4 vote, names Progressistas, and records that 54 of the Federal Senate’s 81 seats are contested. The contract ranks parties across the whole chamber, including seats outside the 2026 election. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xc45a4c5c01082f8c727add1be91ab92d6c4fb782dddc6ec0e92b7b992fa62202",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9893b1e7f6032338faf02b20435240bf1af01a7da42ebb84e3e568da729dd91e",
+    "criteria_sha256": "6c8599cd44053fd65eb0bcb099684fcec8fe3a8690ea05792cddeaf714183fd5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-21T17:49:47Z",
+    "target_match_explanation": "The original rules require Vance to be physically present and actively negotiate on behalf of the United States. They allow authorized mediation. The June 21 timestamp is the recorded native close.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-53396477-1355571656",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355571656&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/89f3cdb27c7f4e753bddaa4520821544e3f2d505803c3aa16505448456350e59.bin",
+        "payload_sha256": "89f3cdb27c7f4e753bddaa4520821544e3f2d505803c3aa16505448456350e59",
+        "retrieved_at_utc": "2026-11-23T01:53:02.228817+00:00",
+        "support_quotes": [
+          "Vance was the head of the U.S. delegation at the [[Islamabad Talks|April 2026 negotiations with Iran in Islamabad]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "JD Vance",
+        "wiki_page_id": 53396477,
+        "wiki_revision_id": 1355571656,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "53396477",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355571656"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography identifies JD Vance as the head of the U.S. delegation to the April 2026 negotiations with Iran in Islamabad. Those talks predate the market opening and provide background for the forecast about a later qualifying meeting.",
+        "source_ids": [
+          "wiki-53396477-1355571656"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c80286c2dd6c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc45a4c5c01082f8c727add1be91ab92d6c4fb782dddc6ec0e92b7b992fa62202&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/c80286c2dd6c75b0b154408355fa867397943d8c186bd738425d890d74a5693a.bin",
+        "payload_sha256": "c80286c2dd6c75b0b154408355fa867397943d8c186bd738425d890d74a5693a",
+        "retrieved_at_utc": "2026-11-23T01:52:45.946442+00:00",
+        "support_quotes": [
+          "0xc45a4c5c01082f8c727add1be91ab92d6c4fb782dddc6ec0e92b7b992fa62202",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography identifies JD Vance as the head of the U.S. delegation to the April 2026 negotiations with Iran in Islamabad. Those talks predate the market opening and provide background for the forecast about a later qualifying meeting. [wiki-53396477-1355571656]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
