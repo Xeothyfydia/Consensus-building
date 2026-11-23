@@ -24668,5 +24668,79 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x3fe18d2b6303ee3a7e406aab679dbc0b0f7504dc6b477a31c69c6ffb04e9e11c",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "14c68f083e5f2a7e2af56e153a491b4c99f002f79f09c3ae1c74c623251a1946",
+    "criteria_sha256": "6361f8a73afb23214b7e8a1a0c5e4381af4fdb5602455ff751e3f88ad0d2cf04",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-30T21:00:00Z",
+    "target_match_explanation": "The native and frozen rules match the June 30 Israeli local-time deadline and specify the kind of incident that would qualify.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81700264-1333215848",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1333215848&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/493fbfce7f216c38e8dfa7ff27eab44b40a47607864544cd703121779e9a1efd.bin",
+        "payload_sha256": "493fbfce7f216c38e8dfa7ff27eab44b40a47607864544cd703121779e9a1efd",
+        "retrieved_at_utc": "2026-11-23T02:37:26.461317+00:00",
+        "support_quotes": [
+          "[[20 July 2024 Israeli attack on Yemen]]",
+          "[[May 2025 Israeli attacks on Yemen]]",
+          "[[September 2025 Israeli attacks in Yemen]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Israeli attack on Yemen",
+        "wiki_page_id": 81700264,
+        "wiki_revision_id": 1333215848,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81700264",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1333215848"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned historical index lists earlier Israeli strikes in Yemen in July 2024 and May and September 2025. Those incidents provide historical context for the separate 2026 forecast.",
+        "source_ids": [
+          "wiki-81700264-1333215848"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7f26c7552a6f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x3fe18d2b6303ee3a7e406aab679dbc0b0f7504dc6b477a31c69c6ffb04e9e11c&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/7f26c7552a6f11ef06e42da0c4ee8204e9dcd145eeb13167f330147867153cd2.bin",
+        "payload_sha256": "7f26c7552a6f11ef06e42da0c4ee8204e9dcd145eeb13167f330147867153cd2",
+        "retrieved_at_utc": "2026-11-23T02:21:32.020985+00:00",
+        "support_quotes": [
+          "0x3fe18d2b6303ee3a7e406aab679dbc0b0f7504dc6b477a31c69c6ffb04e9e11c",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned historical index lists earlier Israeli strikes in Yemen in July 2024 and May and September 2025. Those incidents provide historical context for the separate 2026 forecast. [wiki-81700264-1333215848]",
+    "limitations": [
+      "The background establishes earlier incidents only. The outcome evidence is the exact native market settlement.",
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

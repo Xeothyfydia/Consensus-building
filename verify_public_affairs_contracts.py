@@ -4,6 +4,16 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'yemen-june': (
+        'Israel strike on Yemen by June 30', 'Israeli attack on Yemen',
+        ['[[20 July 2024 Israeli attack on Yemen]]', '[[May 2025 Israeli attacks on Yemen]]',
+         '[[September 2025 Israeli attacks in Yemen]]'],
+        ['The pinned historical index lists earlier Israeli strikes in Yemen in July 2024 and May and September 2025. Those incidents provide historical context for the separate 2026 forecast.'],
+        '2026-06-30T21:00:00Z',
+        'The native and frozen rules match the June 30 Israeli local-time deadline and specify the kind of incident that would qualify.',
+        ['The background establishes earlier incidents only. The outcome evidence is the exact native market settlement.'],
+    ),
+
     'us-iran-november-ceasefire': (
         'US x Iran ceasefire continues through November 15', 'Islamabad Memorandum',
         ['The memorandum was a 14-point "framework agreement"',
