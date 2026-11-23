@@ -2,10 +2,10 @@
   "as_of": "2026-11-23",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "native_lookup_blocked_or_missing": 16,
-    "verified_after_initial_screen": 10,
+    "native_lookup_blocked_or_missing": 13,
+    "verified_after_initial_screen": 14,
     "reconcile_native_and_archived_target": 7,
-    "needs_individual_timing_and_background_review": 16,
+    "needs_individual_timing_and_background_review": 15,
     "existing_evidence_blocker": 7,
     "verified_this_pass": 3,
     "excluded_after_initial_screen": 1
@@ -41,7 +41,11 @@
       "native_url": "https://www.metaculus.com/api/posts/39886/",
       "family": "russia-ukraine-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "followup_finding": "June commentary establishes earlier RIC contacts but cannot resolve the through-August window. Seek a later source that covers the specific participation and meeting criteria.",
+      "followup_source_urls": [
+        "https://www.scmp.com/opinion/china-opinion/article/3356827/dont-count-russia-india-china-triangle-out-just-yet"
+      ]
     },
     {
       "event_key": "metaculus:42559",
@@ -65,7 +69,7 @@
       "native_url": "https://www.metaculus.com/api/posts/37137/",
       "family": "us-midterms-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "metaculus:42151",
@@ -113,7 +117,7 @@
       "native_url": "https://www.metaculus.com/api/posts/43986/",
       "family": "russia-ukraine-2026",
       "native_lookup": "HTTP 429",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "metaculus:43987",
@@ -130,7 +134,7 @@
       "native_url": "https://www.metaculus.com/api/posts/44395/",
       "family": "us-scotus-2026",
       "native_lookup": "HTTP 429",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "metaculus:44406",
@@ -308,7 +312,7 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "polymarket:0x16c63b7cc37f012b9f59ee164ec03877914c701d06d48291ae8d6fc08a088b0d",

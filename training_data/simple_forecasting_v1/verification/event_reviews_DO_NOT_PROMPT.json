@@ -26875,5 +26875,322 @@
     "limitations": [
       "Sources cover the public record. USTR’s planned 2027 review corroborates continuity but does not independently attest to the absence of private correspondence."
     ]
+  },
+  {
+    "event_key": "metaculus:43986",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1ea24defdc6311e80c0032c41ef8e4e82c50ff84f55b980b4637373422fa9cd2",
+    "criteria_sha256": "5b5ef6f050f0c42c3ea9b9f212b71a3ecee1b09dab2f247eeb5eb739ca915603",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The frozen criterion requires a specific date, rather than preparations or a statement of intent.",
+    "outcome_explanation": "An October electoral summary still lists no election date. The European Commission report corroborates the continuation of martial law and the absence of elections during the reporting period. This supports No.",
+    "background_sufficiency_explanation": "The pinned election overview establishes the legal and planning situation at the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "wiki-68497293-1352725888",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352725888&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3eae10f94a97bcd85a22fd3b756bef0ab79b9645f46c599fe71d179718d931f3.bin",
+        "payload_sha256": "3eae10f94a97bcd85a22fd3b756bef0ab79b9645f46c599fe71d179718d931f3",
+        "retrieved_at_utc": "2026-11-23T02:42:54.868725+00:00",
+        "support_quotes": [
+          "bans presidential, parliamentary, and local elections under martial law"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Next Ukrainian presidential election",
+        "wiki_page_id": 68497293,
+        "wiki_revision_id": 1352725888,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68497293",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352725888"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned election overview describes the legal prohibition on holding presidential elections under martial law. The forecast requires an authorized announcement of a specific presidential election date.",
+        "source_ids": [
+          "wiki-68497293-1352725888"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-337bdbd0fda6",
+        "source_url": "https://publications.europa.eu/resource/cellar/ec7a2701-d869-11f1-8501-01aa75ed71a1.0001.03/DOC_1",
+        "payload_file": "work/simple_forecasting/verification_sources/337bdbd0fda6433f3cecd54cf09ee9be2e948b95f8b65679810ded65ee628775.bin",
+        "payload_sha256": "337bdbd0fda6433f3cecd54cf09ee9be2e948b95f8b65679810ded65ee628775",
+        "retrieved_at_utc": "2026-11-23T07:50:25.455159+00:00",
+        "support_quotes": [
+          "No elections took place during the reporting period",
+          "valid until 31 October 2026"
+        ]
+      },
+      {
+        "source_id": "fetched-9ea271ecf605",
+        "source_url": "https://www.valg.info/en/elections/world/ukraine",
+        "payload_file": "work/simple_forecasting/verification_sources/9ea271ecf605b1c35fe99b589d71fd587185d09ec13e94863d6c706524539946.bin",
+        "payload_sha256": "9ea271ecf605b1c35fe99b589d71fd587185d09ec13e94863d6c706524539946",
+        "retrieved_at_utc": "2026-11-23T07:50:26.255408+00:00",
+        "support_quotes": [
+          "No election date"
+        ]
+      }
+    ],
+    "verified_background": "The pinned election overview describes the legal prohibition on holding presidential elections under martial law. The forecast requires an authorized announcement of a specific presidential election date. [wiki-68497293-1352725888]",
+    "limitations": [
+      "A continued prohibition on holding an election is corroboration. The separate absence of a specific public date is material to this label."
+    ]
+  },
+  {
+    "event_key": "metaculus:37137",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "37c17db023461de1f384b65ae8af9a7cac32fc467d81cc65b22275a7348b3b81",
+    "criteria_sha256": "d8d02ba459b039d92e3475e03ab0c2f67a31b552cf035d67b54b310c7b765238",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The frozen criterion requires passage of qualifying statutory protections, beyond introduction or committee referral.",
+    "outcome_explanation": "The 119th Congress SAFE Banking bill was introduced and referred in June. November 11 coverage reports governors still calling on Congress to pass the protections. These records support No by November 3.",
+    "background_sufficiency_explanation": "The dated bill establishes the relevant policy mechanism before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "fetched-b803437bb19a",
+        "source_url": "https://www.govinfo.gov/content/pkg/BILLS-118s2860is/pdf/BILLS-118s2860is.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b803437bb19acbfee09fb40b3f7b5606eba55d0728baea57429b5e4e83189570.bin",
+        "payload_sha256": "b803437bb19acbfee09fb40b3f7b5606eba55d0728baea57429b5e4e83189570",
+        "retrieved_at_utc": "2026-11-23T07:51:07.244978+00:00",
+        "support_quotes": [
+          "SEPTEMBER 20, 2023",
+          "State-sanctioned marijuana businesses",
+          "SAFER Banking Act"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "SEPTEMBER 20, 2023",
+        "available_at_utc": "2023-09-22T00:00:00Z",
+        "document_identity": "Introduced 118th Congress S. 2860"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The 118th Congress introduced S. 2860 in September 2023 to protect financial institutions that serve qualifying state-sanctioned cannabis businesses. The forecast asks whether Congress passes qualifying protections by November 3, 2026.",
+        "source_ids": [
+          "fetched-b803437bb19a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f4cf733b5d01",
+        "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4942is/pdf/BILLS-119s4942is.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f4cf733b5d01d12e500a643463e4360d46f6735718463b0d86c25b6a49d76121.bin",
+        "payload_sha256": "f4cf733b5d01d12e500a643463e4360d46f6735718463b0d86c25b6a49d76121",
+        "retrieved_at_utc": "2026-11-23T07:51:07.521132+00:00",
+        "support_quotes": [
+          "JUNE 24, 2026",
+          "referred to the"
+        ]
+      },
+      {
+        "source_id": "fetched-3a34022e2029",
+        "source_url": "https://bankingjournal.aba.com/2026/11/governors-press-congress-to-pass-cannabis-banking-bill/",
+        "payload_file": "work/simple_forecasting/verification_sources/3a34022e2029919e2faa16cc0587c16a9823909aef3d870c630b1b871b329b5d.bin",
+        "payload_sha256": "3a34022e2029919e2faa16cc0587c16a9823909aef3d870c630b1b871b329b5d",
+        "retrieved_at_utc": "2026-11-23T07:51:07.859820+00:00",
+        "support_quotes": [
+          "November 11, 2026",
+          "it is time for Congress to pass legislation"
+        ]
+      }
+    ],
+    "verified_background": "The 118th Congress introduced S. 2860 in September 2023 to protect financial institutions that serve qualifying state-sanctioned cannabis businesses. The forecast asks whether Congress passes qualifying protections by November 3, 2026. [fetched-b803437bb19a]",
+    "limitations": [
+      "The outcome is based on the bill record and post-deadline reporting of its pending status."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x90b3a63203c32bc263c308ed8aabd6114db4cd1c9817e8a9bc9245074dd00157",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "172d63efe2d54f83444f58bebb4b3d9187e2d541bd55d1b3c18b6c6546bd283a",
+    "criteria_sha256": "8fc94faed468b2c3c1df159a962027fdf128502462f9d85aafceece63cc75f50",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-06T00:00:00Z",
+    "target_match_explanation": "The exact market asks who wins the TN-09 Democratic nomination. The May announcement was contingent on the map challenge and did not settle the August nomination.",
+    "outcome_explanation": "Polymarket finalized the matching contract as No.",
+    "background_sufficiency_explanation": "The pre-forecast coverage establishes the campaign decision and express condition for reentry.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-1239533-1355527606",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355527606&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8504d67be9d3d0aea33978b3b240dac765ee021e08661d1a3fe3d7339434e3c3.bin",
+        "payload_sha256": "8504d67be9d3d0aea33978b3b240dac765ee021e08661d1a3fe3d7339434e3c3",
+        "retrieved_at_utc": "2026-11-23T01:44:02.419533+00:00",
+        "support_quotes": [
+          "Cohen will retire from the House in 2027 after announcing that he would not run for re-election",
+          "after 19 years in Congress, ends reelection bid"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Steve Cohen (politician)",
+        "wiki_page_id": 1239533,
+        "wiki_revision_id": 1355527606,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "1239533",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355527606"
+      },
+      {
+        "source_id": "fetched-8b4a1200367a",
+        "source_url": "https://mainstreetindependent.com/articles/2026-05-16-rep-steve-cohen-ending-campaign-after-redraw-of-his-memphis-district",
+        "payload_file": "work/simple_forecasting/verification_sources/8b4a1200367a854610d7ec0caf88a9ac41eb47c0bdf29b3737ba9644d828fbf3.bin",
+        "payload_sha256": "8b4a1200367a854610d7ec0caf88a9ac41eb47c0bdf29b3737ba9644d828fbf3",
+        "retrieved_at_utc": "2026-11-23T07:52:09.945348+00:00",
+        "support_quotes": [
+          "would reenter the race if his old district is restored",
+          "May 15, 2026"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "May 15, 2026",
+        "available_at_utc": "2026-05-17T00:00:00Z",
+        "document_identity": "May 16 coverage of Cohen campaign withdrawal"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On May 15, AP reported that Steve Cohen ended his reelection bid under Tennessee’s redrawn map. Cohen was still challenging the map in court and said he would reenter the race if his old district were restored.",
+        "source_ids": [
+          "wiki-1239533-1355527606",
+          "fetched-8b4a1200367a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0f12a2ed4c05",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x90b3a63203c32bc263c308ed8aabd6114db4cd1c9817e8a9bc9245074dd00157&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/0f12a2ed4c05d78a9ff76be530a4afa8926c6eacc26200fbf56d3c5970b0fc24.bin",
+        "payload_sha256": "0f12a2ed4c05d78a9ff76be530a4afa8926c6eacc26200fbf56d3c5970b0fc24",
+        "retrieved_at_utc": "2026-11-23T01:44:01.656234+00:00",
+        "support_quotes": [
+          "0x90b3a63203c32bc263c308ed8aabd6114db4cd1c9817e8a9bc9245074dd00157",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "On May 15, AP reported that Steve Cohen ended his reelection bid under Tennessee’s redrawn map. Cohen was still challenging the map in court and said he would reenter the race if his old district were restored. [wiki-1239533-1355527606, fetched-8b4a1200367a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:44395",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9e48a2c5c0e196d6087020fe4c33b31685a219cec34325536a5553738104be90",
+    "criteria_sha256": "44f3385034868f933566fb7f5cdc204ab871a20a36c2d193389f717cac0814a5",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The frozen criterion requires an announcement or confirmation of retirement, resignation, or permanent departure before September 1.",
+    "outcome_explanation": "The October official roster lists all nine named justices and October reporting quotes Alito intending to remain through the term. The roster corroborates continuity, and neither the reviewed reporting nor the court record identifies a qualifying announcement by the deadline.",
+    "background_sufficiency_explanation": "The pinned institutional account establishes the tenure context before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "wiki-31737-1363908855",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1363908855&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/0b1462845adec39aacb1b27c1856cb7e91d7f3da2a1e91ab977d0fcc2845a6af.bin",
+        "payload_sha256": "0b1462845adec39aacb1b27c1856cb7e91d7f3da2a1e91ab977d0fcc2845a6af",
+        "retrieved_at_utc": "2026-11-23T07:52:18.874738+00:00",
+        "support_quotes": [
+          "Because justices have indefinite tenure, timing of vacancies can be unpredictable"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Supreme Court of the United States",
+        "wiki_page_id": 31737,
+        "wiki_revision_id": 1363908855,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "31737",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1363908855"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned court overview describes the justices’ indefinite tenure and the resulting uncertainty about when vacancies arise. The forecast concerns a qualifying public announcement by any of the nine named justices.",
+        "source_ids": [
+          "wiki-31737-1363908855"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-fc709303c993",
+        "source_url": "https://www.supremecourt.gov/oral_arguments/hearinglists/HearingList-October2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/fc709303c9939b10d16e14456418dfec8dbc0fec144592e51f7ceecf659e4268.bin",
+        "payload_sha256": "fc709303c9939b10d16e14456418dfec8dbc0fec144592e51f7ceecf659e4268",
+        "retrieved_at_utc": "2026-11-23T07:52:38.190773+00:00",
+        "support_quotes": [
+          "October Term, 2026",
+          "Roberts",
+          "Thomas",
+          "Alito",
+          "Sotomayor",
+          "Kagan",
+          "Gorsuch",
+          "Kavanaugh",
+          "Barrett",
+          "Jackson"
+        ]
+      },
+      {
+        "source_id": "fetched-e4b746b230ba",
+        "source_url": "https://www.washingtonpost.com/politics/2026/10/06/justice-alito-says-he-wont-retire-during-lame-duck-session-congress/",
+        "payload_file": "work/simple_forecasting/verification_sources/e4b746b230bac69442f22b4ef3c5300ab8e8e4cc36921611c095672e0e3690cc.bin",
+        "payload_sha256": "e4b746b230bac69442f22b4ef3c5300ab8e8e4cc36921611c095672e0e3690cc",
+        "retrieved_at_utc": "2026-11-23T07:52:39.204142+00:00",
+        "support_quotes": [
+          "I intend to stick around through this term"
+        ]
+      }
+    ],
+    "verified_background": "The pinned court overview describes the justices’ indefinite tenure and the resulting uncertainty about when vacancies arise. The forecast concerns a qualifying public announcement by any of the nine named justices. [wiki-31737-1363908855]",
+    "limitations": [
+      "A roster alone cannot rule out a prior announcement of future retirement."
+    ]
   }
 ]
