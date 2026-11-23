@@ -25434,5 +25434,170 @@
       "Candidate and institutional background without a candidate polling series.",
       "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCAWEALTHTAX-26",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "949b036f60547580d4f50dc37a285f2383b4fbcafc407c745217dd1360b9d2ff",
+    "criteria_sha256": "e09c0cbc1f9868240d59e06a5e3595d1c857583591fc6f4fe969697ad4083313",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact Kalshi payout rule covers passage of the one-time billionaire tax, distinct from ballot qualification. The archived certifier footer is preserved.",
+    "outcome_explanation": "Kalshi finalized the exact contract as No. The native settlement does not establish an exact vote share.",
+    "background_sufficiency_explanation": "The dated overview identifies the ballot measure and substantive proposal before the cutoff.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-77036970-1368705630",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1368705630&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/98d51a125823200458bb43259728e4785ee886f26c31b5f8e72a07a8227a9117.bin",
+        "payload_sha256": "98d51a125823200458bb43259728e4785ee886f26c31b5f8e72a07a8227a9117",
+        "retrieved_at_utc": "2026-11-23T03:57:29.390048+00:00",
+        "support_quotes": [
+          "[[2026 California Proposition 40|Proposition 40]]",
+          "one-time 5% tax on their [[Wealth tax|accumulated wealth]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 California elections",
+        "wiki_page_id": 77036970,
+        "wiki_revision_id": 1368705630,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "77036970",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1368705630"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned California election overview identifies Proposition 40 as a petition-placed ballot measure proposing a one-time five percent tax on accumulated wealth for the state’s billionaires.",
+        "source_ids": [
+          "wiki-77036970-1368705630"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-eed8336c8bbc",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCAWEALTHTAX-26",
+        "payload_file": "work/simple_forecasting/verification_sources/eed8336c8bbced41b8586af93a0df388eb09e3ae3ed57dc74ca002715e3ea8f7.bin",
+        "payload_sha256": "eed8336c8bbced41b8586af93a0df388eb09e3ae3ed57dc74ca002715e3ea8f7",
+        "retrieved_at_utc": "2026-11-23T03:57:49.877731+00:00",
+        "support_quotes": [
+          "KXCAWEALTHTAX-26",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned California election overview identifies Proposition 40 as a petition-placed ballot measure proposing a one-time five percent tax on accumulated wealth for the state’s billionaires. [wiki-77036970-1368705630]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "04fb558fbd3a4a561c5317ef6ecb14b1bc94631f89b00a6d56b4cc5d1ff3ae9a",
+    "criteria_sha256": "a87819f72e502bd0dee86cae1cf4fa40b0e764da0de3fa5819b97539746ecc4f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-18T00:00:00Z",
+    "target_match_explanation": "The exact native contract concerns California Secretary of State ballot certification for the one-time billionaire tax by June 25, with passage at the election outside its scope.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned May revision describes the announced signature count. A dated June 18 report cited by a later revision corroborates ballot qualification after the forecast.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82716860-1353354394",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353354394&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a3bf0647a2892a2bcecd821d587c20bc57aa6de819e9d18a839a1af352080d45.bin",
+        "payload_sha256": "a3bf0647a2892a2bcecd821d587c20bc57aa6de819e9d18a839a1af352080d45",
+        "retrieved_at_utc": "2026-11-23T03:58:05.399319+00:00",
+        "support_quotes": [
+          "On April 26, 2026, SEIU-UHW announced that they had collected 1.6 million signatures",
+          "874,641 required to qualify for the November ballot",
+          "One-Time Wealth Tax for State-Funded Health Care Programs Initiative"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 California Proposition 40",
+        "wiki_page_id": 82716860,
+        "wiki_revision_id": 1353354394,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82716860",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353354394"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast overview reports that the sponsor said on April 26 it had collected 1.6 million signatures, against a requirement of 874,641. The contract asks about official certification for the ballot by June 25. The sponsor’s signature count is a separate step from certification.",
+        "source_ids": [
+          "wiki-82716860-1353354394"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1bd4f7324223",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/1bd4f7324223828212c1c6dd39bfbbbf9eb57f35e8aa0f9bd4c578dfa4c32e7a.bin",
+        "payload_sha256": "1bd4f7324223828212c1c6dd39bfbbbf9eb57f35e8aa0f9bd4c578dfa4c32e7a",
+        "retrieved_at_utc": "2026-11-23T01:51:04.699333+00:00",
+        "support_quotes": [
+          "0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      },
+      {
+        "source_id": "wiki-82716860-1387057758",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1387057758&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4f091ba1f65d6bfeaca951df00f7bd3ddcc16ef87605759df1974ae12b316658.bin",
+        "payload_sha256": "4f091ba1f65d6bfeaca951df00f7bd3ddcc16ef87605759df1974ae12b316658",
+        "retrieved_at_utc": "2026-11-23T03:58:32.702767+00:00",
+        "support_quotes": [
+          "The billionaires tax qualifies, and tech"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 California Proposition 40",
+        "wiki_page_id": 82716860,
+        "wiki_revision_id": 1387057758,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82716860",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1387057758"
+      }
+    ],
+    "verified_background": "The pinned pre-forecast overview reports that the sponsor said on April 26 it had collected 1.6 million signatures, against a requirement of 874,641. The contract asks about official certification for the ballot by June 25. The sponsor’s signature count is a separate step from certification. [wiki-82716860-1353354394]",
+    "limitations": [
+      "The authoritative binary label is the native settlement. June 18 is the start of the reporting date used as the cutoff bound."
+    ]
   }
 ]
