@@ -27260,5 +27260,151 @@
     "limitations": [
       "The return report is unofficial and does not establish a candidate result."
     ]
+  },
+  {
+    "event_key": "polymarket:0x271e1d96693db79b42a277dc5f64b61a72bc1a0fad85586fd28c7d89b9b96231",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "693fcbf418b31075d97b741262c5c8ef56c8c4337468f8e9eab6bdafb30fb6f0",
+    "criteria_sha256": "abbb62bce9f52812d2e52f7adddb8c500f3cc8476da478bafb2226f27672df8c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-06T00:00:00Z",
+    "target_match_explanation": "The exact native question and frozen rules define the outcome using the named railway station and the designated map. The August timing bound predates the August 19 native settlement.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-2879020-1361842906",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1361842906&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/6dc063bcfd6d30123e84b3f824aecf035fd528d9d2ddae3e0d88e068693ad566.bin",
+        "payload_sha256": "6dc063bcfd6d30123e84b3f824aecf035fd528d9d2ddae3e0d88e068693ad566",
+        "retrieved_at_utc": "2026-11-23T08:04:19.421818+00:00",
+        "support_quotes": [
+          "City in Donetsk Oblast, Ukraine",
+          "is an industrial city in [[Donetsk Oblast]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Kostiantynivka",
+        "wiki_page_id": 2879020,
+        "wiki_revision_id": 1361842906,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "2879020",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1361842906"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned geographic overview identifies Kostiantynivka as an industrial city in Ukraine’s Donetsk Oblast. The market concerns a named railway station rather than control of the entire city.",
+        "source_ids": [
+          "wiki-2879020-1361842906"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a2b3d029d810",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x271e1d96693db79b42a277dc5f64b61a72bc1a0fad85586fd28c7d89b9b96231&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/a2b3d029d81082c84604ef8c8bccc9023f876d3dad141f39e6874a5060036474.bin",
+        "payload_sha256": "a2b3d029d81082c84604ef8c8bccc9023f876d3dad141f39e6874a5060036474",
+        "retrieved_at_utc": "2026-11-23T08:03:59.334086+00:00",
+        "support_quotes": [
+          "0x271e1d96693db79b42a277dc5f64b61a72bc1a0fad85586fd28c7d89b9b96231",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned geographic overview identifies Kostiantynivka as an industrial city in Ukraine’s Donetsk Oblast. The market concerns a named railway station rather than control of the entire city. [wiki-2879020-1361842906]",
+    "limitations": [
+      "The exact market settlement supplies the binary label. This review does not reconstruct the historical map shading independently.",
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7e50b661a2bedc670bcf32fc9ece12616f6fc4fba5dbe8526292bf3447374009",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2a99be7bfee665d26a8278624a42ad67cbc6a299c53341d343a7fcc58dd86a84",
+    "criteria_sha256": "50b754207c25801484e3d1930cd9493a83cf7e87366bcfd2b97713ad7691a0eb",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-06T00:00:00Z",
+    "target_match_explanation": "The exact native question and frozen rules define the outcome using the named railway station and the designated map. The August timing bound predates the August 19 native settlement.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-2879020-1356442615",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1356442615&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e9e16e0c8a833ca9f72606c440ef9edc16171f9a3270c5ffeff3294f1dcaae7e.bin",
+        "payload_sha256": "e9e16e0c8a833ca9f72606c440ef9edc16171f9a3270c5ffeff3294f1dcaae7e",
+        "retrieved_at_utc": "2026-11-23T08:04:18.859854+00:00",
+        "support_quotes": [
+          "City in Donetsk Oblast, Ukraine",
+          "is an industrial city in [[Donetsk Oblast]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Kostiantynivka",
+        "wiki_page_id": 2879020,
+        "wiki_revision_id": 1356442615,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "2879020",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1356442615"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned geographic overview identifies Kostiantynivka as an industrial city in Ukraine’s Donetsk Oblast. The market concerns a named railway station rather than control of the entire city.",
+        "source_ids": [
+          "wiki-2879020-1356442615"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4879d05d5ad3",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7e50b661a2bedc670bcf32fc9ece12616f6fc4fba5dbe8526292bf3447374009&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4879d05d5ad32ea7b0460e99138a190de4b9e5f7598e97dba721e506a43b4ad4.bin",
+        "payload_sha256": "4879d05d5ad32ea7b0460e99138a190de4b9e5f7598e97dba721e506a43b4ad4",
+        "retrieved_at_utc": "2026-11-23T08:03:58.894381+00:00",
+        "support_quotes": [
+          "0x7e50b661a2bedc670bcf32fc9ece12616f6fc4fba5dbe8526292bf3447374009",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned geographic overview identifies Kostiantynivka as an industrial city in Ukraine’s Donetsk Oblast. The market concerns a named railway station rather than control of the entire city. [wiki-2879020-1356442615]",
+    "limitations": [
+      "The exact market settlement supplies the binary label. This review does not reconstruct the historical map shading independently.",
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

@@ -3,9 +3,9 @@
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
     "native_lookup_blocked_or_missing": 12,
-    "verified_after_initial_screen": 15,
+    "verified_after_initial_screen": 17,
     "reconcile_native_and_archived_target": 7,
-    "needs_individual_timing_and_background_review": 15,
+    "needs_individual_timing_and_background_review": 13,
     "existing_evidence_blocker": 7,
     "verified_this_pass": 3,
     "excluded_after_initial_screen": 1
@@ -283,7 +283,8 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "needs_individual_timing_and_background_review",
+      "followup_finding": "The pinned Kramatorsk settlement page describes a different named locality from the point in the frozen contract. Obtain a dated source for the correct locality before admitting."
     },
     {
       "event_key": "polymarket:0x2cfbd8aabc3519021dc16ab0c7e0f42b0fdac191e64bcc3c42c2319c4c0117f3",
@@ -348,7 +349,7 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "polymarket:0xe7d699841d03f695da20c8935f4cdf809057f3b27fa4f382e327ff731b8d75a7",
@@ -368,7 +369,7 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "polymarket:0xf43d99c0b796e0e5226dffa31c71c9fab943e3f79c0182c144eea93dc6b77ae2",
