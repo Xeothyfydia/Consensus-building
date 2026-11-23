@@ -23873,5 +23873,149 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x1a8808d7a309a210b3e413331005c3d7e8cd27d2da4a4acd4ff04b4072d2ed81",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "55dfbed866695c849489a820cabd57ede71430d96809387ef94a8ee651ea4597",
+    "criteria_sha256": "95c1291f451c74e49d87ebc406f0612507170fecb59157c3726583e0a4f0f26b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-01T04:00:00Z",
+    "target_match_explanation": "The exact native rules cover a permanent Israel–Iran agreement by July 31 Eastern time and exclude temporary arrangements.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82888027-1360543850",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360543850&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/6e7edc6442ead3f1b9a8eea9f23b061f1e86547490361114fb3f5a0fc2249b2b.bin",
+        "payload_sha256": "6e7edc6442ead3f1b9a8eea9f23b061f1e86547490361114fb3f5a0fc2249b2b",
+        "retrieved_at_utc": "2026-11-23T02:07:55.510663+00:00",
+        "support_quotes": [
+          "United States and Iran agreed on temporary ceasefire for two weeks",
+          "new ceasefire conditions for a period of 60 days were agreed"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Iran war ceasefire",
+        "wiki_page_id": 82888027,
+        "wiki_revision_id": 1360543850,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82888027",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360543850"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast overview describes a temporary April U.S.–Iran ceasefire and subsequent 60-day ceasefire terms. The frozen market requires a permanent end to hostilities agreed between Israel and Iran.",
+        "source_ids": [
+          "wiki-82888027-1360543850"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e87adc600852",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1a8808d7a309a210b3e413331005c3d7e8cd27d2da4a4acd4ff04b4072d2ed81&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/e87adc60085213ab3ff034177c2670d1be1760316548ea6dd2a13af646b933d0.bin",
+        "payload_sha256": "e87adc60085213ab3ff034177c2670d1be1760316548ea6dd2a13af646b933d0",
+        "retrieved_at_utc": "2026-11-23T02:07:54.389960+00:00",
+        "support_quotes": [
+          "0x1a8808d7a309a210b3e413331005c3d7e8cd27d2da4a4acd4ff04b4072d2ed81",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast overview describes a temporary April U.S.–Iran ceasefire and subsequent 60-day ceasefire terms. The frozen market requires a permanent end to hostilities agreed between Israel and Iran. [wiki-82888027-1360543850]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x6c3f1009a0c91ba9f7aae44aeadf86863b0d433b60f7a090fd00c945019aa32f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b47ab2655c3963a3e278f8688d450fe11e07ff7d54aba81084e7e1f432de7ea5",
+    "criteria_sha256": "eafd5b41ca24c0f8a1ba6f9cfd04cfeb4929a9bbf56db685c59cbd22f21ffaa9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-01T04:00:00Z",
+    "target_match_explanation": "The exact native rules require a qualifying mutually agreed suspension by October 31 Eastern time.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81171451-1353298408",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353298408&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/87c7865dab1a70dda559b15644f2aac9b4c6ad23bcb5efb47cff1d1955aa4431.bin",
+        "payload_sha256": "87c7865dab1a70dda559b15644f2aac9b4c6ad23bcb5efb47cff1d1955aa4431",
+        "retrieved_at_utc": "2026-11-23T02:07:56.230192+00:00",
+        "support_quotes": [
+          "Peace negotiations in the [[Russo-Ukrainian war]] have been ongoing since the war began in 2014",
+          "Between 2014 and 2022 there were 29 [[ceasefire]]s"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Peace negotiations in the Russo-Ukrainian war",
+        "wiki_page_id": 81171451,
+        "wiki_revision_id": 1353298408,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81171451",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353298408"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview describes negotiations dating back to 2014 and records earlier ceasefires between 2014 and 2022. The frozen rules ask for a mutually agreed suspension of direct engagement in the applicable 2026 window.",
+        "source_ids": [
+          "wiki-81171451-1353298408"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-00d989030dc8",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x6c3f1009a0c91ba9f7aae44aeadf86863b0d433b60f7a090fd00c945019aa32f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/00d989030dc81231b6c4f3ebc4b8ee112d510d27dbe1408f98645dd51674cfd2.bin",
+        "payload_sha256": "00d989030dc81231b6c4f3ebc4b8ee112d510d27dbe1408f98645dd51674cfd2",
+        "retrieved_at_utc": "2026-11-23T02:07:55.818287+00:00",
+        "support_quotes": [
+          "0x6c3f1009a0c91ba9f7aae44aeadf86863b0d433b60f7a090fd00c945019aa32f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview describes negotiations dating back to 2014 and records earlier ceasefires between 2014 and 2022. The frozen rules ask for a mutually agreed suspension of direct engagement in the applicable 2026 window. [wiki-81171451-1353298408]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

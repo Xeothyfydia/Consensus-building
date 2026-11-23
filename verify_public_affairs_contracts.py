@@ -4,6 +4,21 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'israel-iran-peace': (
+        'Israel x Iran permanent peace deal by July 31', '2026 Iran war ceasefire',
+        ['United States and Iran agreed on temporary ceasefire for two weeks',
+         'new ceasefire conditions for a period of 60 days were agreed'],
+        ['The pinned pre-forecast overview describes a temporary April U.S.–Iran ceasefire and subsequent 60-day ceasefire terms. The frozen market requires a permanent end to hostilities agreed between Israel and Iran.'],
+        '2026-08-01T04:00:00Z',
+        'The exact native rules cover a permanent Israel–Iran agreement by July 31 Eastern time and exclude temporary arrangements.'),
+    'russia-ukraine-ceasefire': (
+        'Russia x Ukraine ceasefire agreement by October 31', 'Peace negotiations in the Russo-Ukrainian war',
+        ['Peace negotiations in the [[Russo-Ukrainian war]] have been ongoing since the war began in 2014',
+         'Between 2014 and 2022 there were 29 [[ceasefire]]s'],
+        ['The pinned overview describes negotiations dating back to 2014 and records earlier ceasefires between 2014 and 2022. The frozen rules ask for a mutually agreed suspension of direct engagement in the applicable 2026 window.'],
+        '2026-11-01T04:00:00Z',
+        'The exact native rules require a qualifying mutually agreed suspension by October 31 Eastern time.'),
+
     'combined-seats': (
         'Republicans hold 47–49 Senate seats and 193–207 House seats', '2026 United States Senate elections',
         ['| election_date = November 3, 2026',
