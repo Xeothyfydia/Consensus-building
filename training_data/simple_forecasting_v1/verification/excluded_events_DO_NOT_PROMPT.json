@@ -123,5 +123,43 @@
       }
     ],
     "explanation": "The targeted February–April DHS shutdown ended April 30 and the public pre-forecast record describes the federal government resuming TSA payroll. The May 10 forecast comes after the specified payment window closed. Manifold recorded No later in May, but the market settlement timestamp does not extend the underlying forecast window."
+  },
+  {
+    "event_key": "polymarket:0x27882ac2c84bac7ce950c4187caa74842575d3f915f4d8c9a7c4520934980a58",
+    "status": "excluded_temporal_leakage",
+    "reviewed_at": "2026-11-23",
+    "input_sha256": "339aca9331d9ba26a51b096703c4fb0f8139f7cae8e23d07ae966d41619155e5",
+    "criteria_sha256": "b300ef06695050521ba7c0b0caeea74de03a3ca95e598572a1c540f3904b207e",
+    "outcome_publicly_known_by_utc": "2026-07-18T17:18:28Z",
+    "evidence_sources": [
+      {
+        "source_id": "wiki-78461749-1364811232",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364811232&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e6d7d8d7c0ec1f2d559c674dbebfaf60a58c1745a5f83490d3478da68e004cce.bin",
+        "payload_sha256": "e6d7d8d7c0ec1f2d559c674dbebfaf60a58c1745a5f83490d3478da68e004cce",
+        "retrieved_at_utc": "2026-11-23T01:48:18.214275+00:00",
+        "support_quotes": [
+          "Oliver Larkin, digital strategist ''(running in the 25th district)''",
+          "Oliver Larkin, digital strategist ''(previously ran in the 23rd district)''"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Florida",
+        "wiki_page_id": 78461749,
+        "wiki_revision_id": 1364811232,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78461749",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364811232"
+      }
+    ],
+    "corroborating_url": "https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89736",
+    "explanation": "This forecast was issued July 19. The pinned July 18 election overview identifies Larkin as no longer running in FL-23 and running in FL-25. The Florida Division of Elections records that he qualified in FL-25 on June 11, before the forecast. His FL-23 No outcome was already ascertainable under the active ballot and this row is unsuitable for the retrospective training export."
   }
 ]
