@@ -22648,5 +22648,223 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x9d68465261466ff75df821881efdb495983f40a02e64d6c310dc91b6c8a39597",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9323d9c53330561af08224d3a20ac0bca00e485d5738e3745385cc53fb5904a5",
+    "criteria_sha256": "bb1f05b58c2268300ddaa1a79d7506fa53d32a0894485572613ce9609cff2d88",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-16T00:00:00Z",
+    "target_match_explanation": "The original market rules cover the Republican nomination in OK-01.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-70619828-1348282562",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348282562&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c30f84dc8af5e8f509442aca188dd76eeb5c670ef1324d23f2183a7ae0636e90.bin",
+        "payload_sha256": "c30f84dc8af5e8f509442aca188dd76eeb5c670ef1324d23f2183a7ae0636e90",
+        "retrieved_at_utc": "2026-11-23T01:43:53.036170+00:00",
+        "support_quotes": [
+          "|district    = 69th",
+          "|term_start  = November 16, 2022",
+          "Republican Party]]'s nomination  to succeed [[Kevin Hern]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Mark Tedford",
+        "wiki_page_id": 70619828,
+        "wiki_revision_id": 1348282562,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "70619828",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348282562"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography places Mark Tedford in Oklahoma’s 69th state House district starting in November 2022 and records his filing for the Republican nomination to succeed Kevin Hern in the U.S. House. The frozen contract covers OK-01.",
+        "source_ids": [
+          "wiki-70619828-1348282562"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a87cf99aad5f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x9d68465261466ff75df821881efdb495983f40a02e64d6c310dc91b6c8a39597&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/a87cf99aad5fec68c5d63802cceeb8664d8da8a93f9a5e25d1c637076a799647.bin",
+        "payload_sha256": "a87cf99aad5fec68c5d63802cceeb8664d8da8a93f9a5e25d1c637076a799647",
+        "retrieved_at_utc": "2026-11-23T01:43:52.204353+00:00",
+        "support_quotes": [
+          "0x9d68465261466ff75df821881efdb495983f40a02e64d6c310dc91b6c8a39597",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography places Mark Tedford in Oklahoma’s 69th state House district starting in November 2022 and records his filing for the Republican nomination to succeed Kevin Hern in the U.S. House. The frozen contract covers OK-01. [wiki-70619828-1348282562]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x4168c55800f52740c0ca9c326569455ecd66075071e2825f4f4938bed2fafff4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f5c5eef84a53c8f4801ca90e9fa39b8500e6e69b88ab7191e1bd53b0bb921424",
+    "criteria_sha256": "e2e8528ce960aaa700822a5917de3e354d28d82d3fa81a5b86003e870a494d86",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The original market rules cover the Republican nomination in MO-06.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79317975-1359840450",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1359840450&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a9d7cb29a0fffd04c4e3243a0fcfe848a6756e9d5247dd57f7394f4ffade68b4.bin",
+        "payload_sha256": "a9d7cb29a0fffd04c4e3243a0fcfe848a6756e9d5247dd57f7394f4ffade68b4",
+        "retrieved_at_utc": "2026-11-23T01:44:03.537879+00:00",
+        "support_quotes": [
+          "Nathanael Schultz, business owner",
+          "was re-elected with 70.7% of the vote in 2024",
+          "Powerful House Republican Joins Retirement Wave"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Missouri",
+        "wiki_page_id": 79317975,
+        "wiki_revision_id": 1359840450,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79317975",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1359840450"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview lists business owner Nathanael Schultz in the MO-06 Republican field. It records incumbent Sam Graves’s 70.7% share in the 2024 general election and cites March 2026 reporting of his retirement.",
+        "source_ids": [
+          "wiki-79317975-1359840450"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9062ad3f4f42",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x4168c55800f52740c0ca9c326569455ecd66075071e2825f4f4938bed2fafff4&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/9062ad3f4f4221702dd02af9848b8090a47996e56d0307a2678e3f6b44174862.bin",
+        "payload_sha256": "9062ad3f4f4221702dd02af9848b8090a47996e56d0307a2678e3f6b44174862",
+        "retrieved_at_utc": "2026-11-23T01:44:02.937071+00:00",
+        "support_quotes": [
+          "0x4168c55800f52740c0ca9c326569455ecd66075071e2825f4f4938bed2fafff4",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview lists business owner Nathanael Schultz in the MO-06 Republican field. It records incumbent Sam Graves’s 70.7% share in the 2024 general election and cites March 2026 reporting of his retirement. [wiki-79317975-1359840450]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xba002127a4a4ac0e950c838e59055c2cd2985db328153c8c237c9d592467316a",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7382eda0304a4727c994aee2e7efe19ac02426f92e9be1728c381149409cb333",
+    "criteria_sha256": "c3efd2bf6762beabb35531c5cd6661f7f2728836881edb6aab0cc689e1c479bd",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-08T00:00:00Z",
+    "target_match_explanation": "The original rules cover the Rhode Island Democratic Senate nomination.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80341765-1362294534",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1362294534&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7b1dc19c47fb94f4a84dbd45f85ff2597da5fe58871e2f03fb603f9e01a20ee3.bin",
+        "payload_sha256": "7b1dc19c47fb94f4a84dbd45f85ff2597da5fe58871e2f03fb603f9e01a20ee3",
+        "retrieved_at_utc": "2026-11-23T01:44:04.261789+00:00",
+        "support_quotes": [
+          "Connor Burbridge, elder care worker",
+          "East Providence elder care worker launches US Senate primary against Jack Reed"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Rhode Island",
+        "wiki_page_id": 80341765,
+        "wiki_revision_id": 1362294534,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80341765",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1362294534"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview lists elder care worker Connor Burbridge in the Democratic field and cites April 2025 reporting on his primary challenge to Jack Reed. The market concerns Rhode Island’s Democratic Senate nomination.",
+        "source_ids": [
+          "wiki-80341765-1362294534"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8f93f2af9b90",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xba002127a4a4ac0e950c838e59055c2cd2985db328153c8c237c9d592467316a&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/8f93f2af9b904d092d36810efaf32d43daade06bc44d2ae5605b01b81181027f.bin",
+        "payload_sha256": "8f93f2af9b904d092d36810efaf32d43daade06bc44d2ae5605b01b81181027f",
+        "retrieved_at_utc": "2026-11-23T01:44:03.772184+00:00",
+        "support_quotes": [
+          "0xba002127a4a4ac0e950c838e59055c2cd2985db328153c8c237c9d592467316a",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview lists elder care worker Connor Burbridge in the Democratic field and cites April 2025 reporting on his primary challenge to Jack Reed. The market concerns Rhode Island’s Democratic Senate nomination. [wiki-80341765-1362294534]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

@@ -50,7 +50,16 @@ if __name__ == '__main__':
                   ['to finish the last two years of former', '[[Ashley Moody]], incumbent U.S. senator (2025–present)'],
                   'The dated Florida overview lists Ashley Moody as the incumbent US senator since 2025 and explains that the special election fills the final two years of Marco Rubio’s term. It schedules the primary for August 18.'),
     }
-    if sys.argv[1] == 'rogers':
+    if sys.argv[1] == 'burbridge':
+        reviewed_election(
+            'Connor Burbridge be the Democratic nominee', '2026 United States Senate election in Rhode Island',
+            ['Connor Burbridge, elder care worker',
+             'East Providence elder care worker launches US Senate primary against Jack Reed'],
+            ['The pre-forecast overview lists elder care worker Connor Burbridge in the Democratic field and cites April 2025 reporting on his primary challenge to Jack Reed. The market concerns Rhode Island’s Democratic Senate nomination.'],
+            '2026-09-08T00:00:00Z',
+            'The original rules cover the Rhode Island Democratic Senate nomination.',
+        )
+    elif sys.argv[1] == 'rogers':
         reviewed_election(
             'Mike Rogers win the Republican Primary', 'Mike Rogers (Michigan politician)',
             ['district1           = {{ushr|MI|8|8th}}',

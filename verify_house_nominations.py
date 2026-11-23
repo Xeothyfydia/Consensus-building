@@ -4,6 +4,21 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'tedford': (
+        'Mark Tedford be the Republican nominee', 'Mark Tedford',
+        ['|district    = 69th', '|term_start  = November 16, 2022',
+         "Republican Party]]'s nomination  to succeed [[Kevin Hern]]"],
+        ['The pinned biography places Mark Tedford in Oklahoma’s 69th state House district starting in November 2022 and records his filing for the Republican nomination to succeed Kevin Hern in the U.S. House. The frozen contract covers OK-01.'],
+        '2026-06-16T00:00:00Z',
+        'The original market rules cover the Republican nomination in OK-01.'),
+    'schultz': (
+        'Nathanael Schultz be the Republican nominee', '2026 United States House of Representatives elections in Missouri',
+        ['Nathanael Schultz, business owner', 'was re-elected with 70.7% of the vote in 2024',
+         'Powerful House Republican Joins Retirement Wave'],
+        ['The pre-forecast overview lists business owner Nathanael Schultz in the MO-06 Republican field. It records incumbent Sam Graves’s 70.7% share in the 2024 general election and cites March 2026 reporting of his retirement.'],
+        '2026-08-04T00:00:00Z',
+        'The original market rules cover the Republican nomination in MO-06.'),
+
     'lasher': (
         'Micah Lasher be the democratic nominee', 'Micah Lasher',
         ["[[New York's 69th State Assembly district|69th]]", 'January 1, 2025',
