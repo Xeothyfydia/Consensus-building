@@ -24596,5 +24596,77 @@
       ],
       "explanation": "The federal election statute fixes Election Day on November 3, 2026. The native and frozen market texts both contain the descriptive date typo. The named CA-07 midterm race and all substantive criteria agree."
     }
+  },
+  {
+    "event_key": "polymarket:0xc83347e2b7a1d1341cba0fc6d03696c3be31c783b732355a04c8f8621ef4df09",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "089c878caa02359fcc41c151fb7bd129c8ee6fba3df703012b5df7e6823298fb",
+    "criteria_sha256": "6241ff11d320d9cc6bff3df70c1d1690e213559f8d9952a23ca3f016c2dc6932",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-02T00:00:00Z",
+    "target_match_explanation": "The exact original rules define the No outcome by a qualifying U.S. action against Iran before the November 15 local deadline. Contemporary reporting places the event associated with the native No settlement on November 2. The date is conservatively recorded at the start of that day.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-83441543-1377038422",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1377038422&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e6db3d8a094552ae939e34f9212c779a34cd4f87b770b76b51027659efefb262.bin",
+        "payload_sha256": "e6db3d8a094552ae939e34f9212c779a34cd4f87b770b76b51027659efefb262",
+        "retrieved_at_utc": "2026-11-23T02:31:31.363614+00:00",
+        "support_quotes": [
+          "The memorandum was a 14-point \"framework agreement\"",
+          "The United States and Iran reached a final agreed-upon text for a peace deal to end the war on 12 June 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Islamabad Memorandum",
+        "wiki_page_id": 83441543,
+        "wiki_revision_id": 1377038422,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "83441543",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1377038422"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned chronology describes the June U.S.–Iran Islamabad Memorandum as a 14-point framework agreement. The October forecast asks whether the ceasefire continues through November 15 under the market’s specific definition.",
+        "source_ids": [
+          "wiki-83441543-1377038422"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9b0e086e0e4b",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc83347e2b7a1d1341cba0fc6d03696c3be31c783b732355a04c8f8621ef4df09&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/9b0e086e0e4bbb5ca8b420d9baaf1fa2bb61cf441e73ed9f943241500c2e5999.bin",
+        "payload_sha256": "9b0e086e0e4bbb5ca8b420d9baaf1fa2bb61cf441e73ed9f943241500c2e5999",
+        "retrieved_at_utc": "2026-11-23T02:13:20.748494+00:00",
+        "support_quotes": [
+          "0xc83347e2b7a1d1341cba0fc6d03696c3be31c783b732355a04c8f8621ef4df09",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned chronology describes the June U.S.–Iran Islamabad Memorandum as a 14-point framework agreement. The October forecast asks whether the ceasefire continues through November 15 under the market’s specific definition. [wiki-83441543-1377038422]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

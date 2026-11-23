@@ -4,6 +4,15 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'us-iran-november-ceasefire': (
+        'US x Iran ceasefire continues through November 15', 'Islamabad Memorandum',
+        ['The memorandum was a 14-point "framework agreement"',
+         'The United States and Iran reached a final agreed-upon text for a peace deal to end the war on 12 June 2026'],
+        ['The pinned chronology describes the June U.S.–Iran Islamabad Memorandum as a 14-point framework agreement. The October forecast asks whether the ceasefire continues through November 15 under the market’s specific definition.'],
+        '2026-11-02T00:00:00Z',
+        'The exact original rules define the No outcome by a qualifying U.S. action against Iran before the November 15 local deadline. Contemporary reporting places the event associated with the native No settlement on November 2. The date is conservatively recorded at the start of that day.',
+    ),
+
     'iran-nuclear-agreement': (
         'US-Iran nuclear deal before 2027', 'Islamabad Talks',
         ['Talks failed to reach an agreement', '[[Nuclear program of Iran|Iranian nuclear program]]',
