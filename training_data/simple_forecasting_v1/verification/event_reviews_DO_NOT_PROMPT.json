@@ -25187,5 +25187,75 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXBRPRES1R-26OCT04-LSIL",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c9158c5254a00849a8fe7a72f16b2f5d7d86affc21cb479a1d7dd8d1217e80de",
+    "criteria_sha256": "3108fa198802201440743ca44c32133c209f4579932b18d2979c08abdf0dff79",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact Kalshi payout rule matches the archived first-round question, with the archived TSE source footer preserved.",
+    "outcome_explanation": "Kalshi finalized the exact first-round contract as No. This label does not establish Lula’s first-round vote rank or the final runoff outcome.",
+    "background_sufficiency_explanation": "The pinned pre-forecast overview establishes the electoral system and candidate context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1371792883",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1371792883&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e.bin",
+        "payload_sha256": "35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e",
+        "retrieved_at_utc": "2026-11-22T02:43:22.539600+00:00",
+        "support_quotes": [
+          "| election_date = 4 October 2026",
+          "using the [[two-round system]]",
+          "has announced his intention to seek re-election"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1371792883,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1371792883"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview schedules Brazil’s first-round presidential vote for October 4, describes the two-round system, and records incumbent Lula’s intention to seek reelection.",
+        "source_ids": [
+          "wiki-72657051-1371792883"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e796f7248206",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXBRPRES1R-26OCT04-LSIL",
+        "payload_file": "work/simple_forecasting/verification_sources/e796f7248206090bfacd6ede79e8716920e01aa2c93dedd1c7074caf2e8b90e2.bin",
+        "payload_sha256": "e796f7248206090bfacd6ede79e8716920e01aa2c93dedd1c7074caf2e8b90e2",
+        "retrieved_at_utc": "2026-11-23T02:51:49.252911+00:00",
+        "support_quotes": [
+          "KXBRPRES1R-26OCT04-LSIL",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview schedules Brazil’s first-round presidential vote for October 4, describes the two-round system, and records incumbent Lula’s intention to seek reelection. [wiki-72657051-1371792883]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
