@@ -25599,5 +25599,72 @@
     "limitations": [
       "The authoritative binary label is the native settlement. June 18 is the start of the reporting date used as the cutoff bound."
     ]
+  },
+  {
+    "event_key": "metaculus:43527",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "81d2b2df41b51b81d190b5904f6699dabd39aca1d3797218df3fdbf2373de648",
+    "criteria_sha256": "04e905c14979dd4a6aa612005a0396ae45175b25ad4fb86b042709ab397a19e5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The frozen rules ask whether a federal order blocks USPS voter-based transmission restrictions on Election Day.",
+    "outcome_explanation": "The September 4 Massachusetts district court injunction covered November 3 and the Supreme Court denied a stay. This supports Yes under the archived rule.",
+    "background_sufficiency_explanation": "The dated May ruling establishes the case posture before the forecast.",
+    "context_coverage_level": "historical_case_posture",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "fetched-c7db03e89116",
+        "source_url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/zdvxgzbdnpx/DCD%20-%20Mail-in%20ballot%20ruling%2020260528.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c7db03e89116d9869d43da88bfce1b967e079598db0c15c6f1aa4e9e976dd845.bin",
+        "payload_sha256": "c7db03e89116d9869d43da88bfce1b967e079598db0c15c6f1aa4e9e976dd845",
+        "retrieved_at_utc": "2026-11-23T04:02:42.424742+00:00",
+        "support_quotes": [
+          "May 28, 2026",
+          "Plaintiffs’ claims are not ripe"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "May 28, 2026",
+        "available_at_utc": "2026-05-29T04:00:00Z",
+        "document_identity": "May 28 D.C. District Court mail-ballot ruling"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In May the D.C. district court denied preliminary relief as unripe because USPS had yet to adopt a final rule. The challenge concerned proposed restrictions on transmitting federal election ballots.",
+        "source_ids": [
+          "fetched-c7db03e89116"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f2eb1860101f",
+        "source_url": "https://www.mass.gov/doc/elections-uspspreliminary-injunction/download",
+        "payload_file": "work/simple_forecasting/verification_sources/f2eb1860101f1ab6a91635c897637feff63d17afad06e6f03c8197bcd3c6d72e.bin",
+        "payload_sha256": "f2eb1860101f1ab6a91635c897637feff63d17afad06e6f03c8197bcd3c6d72e",
+        "retrieved_at_utc": "2026-11-23T04:02:43.010607+00:00",
+        "support_quotes": [
+          "September 4, 2026",
+          "November 3, 2026 midterm elections"
+        ]
+      },
+      {
+        "source_id": "fetched-713a9d8d8a65",
+        "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a305.html",
+        "payload_file": "work/simple_forecasting/verification_sources/713a9d8d8a65f9cef4d7af7746328b2ee7e3e044eb73d524fa476d8f4022a01c.bin",
+        "payload_sha256": "713a9d8d8a65f9cef4d7af7746328b2ee7e3e044eb73d524fa476d8f4022a01c",
+        "retrieved_at_utc": "2026-11-23T04:02:43.709117+00:00",
+        "support_quotes": [
+          "for stay presented to Justice Jackson and by her referred to the Court is denied"
+        ]
+      }
+    ],
+    "verified_background": "In May the D.C. district court denied preliminary relief as unripe because USPS had yet to adopt a final rule. The challenge concerned proposed restrictions on transmitting federal election ballots. [fetched-c7db03e89116]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
