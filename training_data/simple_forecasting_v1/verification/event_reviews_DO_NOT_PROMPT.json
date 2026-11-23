@@ -23585,5 +23585,149 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "47a9273e418c7a8a2d44e51ad81fd929bac91c496333591e7b34d319d1ee1def",
+    "criteria_sha256": "3ce8c2e54f72a254d99fb8fa2091a807b8dd844ee8faca6bed3d7b2f22f86912",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native question and frozen seat-attribution rules cover five Democratic House seats in Arizona.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78505911-1379150349",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379150349&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/10f1d21b6fb9d859f4dc4754b5bb874ed5eb64d589a5b6533ef78f60a6c004fe.bin",
+        "payload_sha256": "10f1d21b6fb9d859f4dc4754b5bb874ed5eb64d589a5b6533ef78f60a6c004fe",
+        "retrieved_at_utc": "2026-11-23T02:01:59.802516+00:00",
+        "support_quotes": [
+          "All 9 Arizona seats to the [[United States House of Representatives]]",
+          "| election_date = November 3, 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Arizona",
+        "wiki_page_id": 78505911,
+        "wiki_revision_id": 1379150349,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78505911",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379150349"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview schedules Arizona’s nine regular U.S. House races for November 3. The frozen contract counts Democratic wins for the incoming Congress across those races and excludes special elections for the remainder of an existing term.",
+        "source_ids": [
+          "wiki-78505911-1379150349"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-485a5575938f",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/485a5575938f714ad9adebfecd5a81476df49ba492be752c4dece1f0ace98b10.bin",
+        "payload_sha256": "485a5575938f714ad9adebfecd5a81476df49ba492be752c4dece1f0ace98b10",
+        "retrieved_at_utc": "2026-11-23T02:01:58.996067+00:00",
+        "support_quotes": [
+          "0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview schedules Arizona’s nine regular U.S. House races for November 3. The frozen contract counts Democratic wins for the incoming Congress across those races and excludes special elections for the remainder of an existing term. [wiki-78505911-1379150349]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xcee04ba47d02f6c64642369b34193c355f64de1b9ae425c71ea4efef1989d271",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "54f7ff05997c1129dea76f1ea8e907afe3fc806e0f83ea0b481480403ef40b83",
+    "criteria_sha256": "51f36153f7913d8c649a21b50289264eed15c4c2deb720be469893f83c7daae6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-01T04:00:00Z",
+    "target_match_explanation": "The exact frozen rules distinguish an official termination or suspension announcement from an exemption or a conditional statement.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82937256-1374044276",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374044276&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a352da2595bce7bff681d72a572ba4fd89eda71ea6117f653ac6b4b21c9c25b0.bin",
+        "payload_sha256": "a352da2595bce7bff681d72a572ba4fd89eda71ea6117f653ac6b4b21c9c25b0",
+        "retrieved_at_utc": "2026-11-23T02:01:58.736550+00:00",
+        "support_quotes": [
+          "On 13&nbsp;July, Trump announced that the US will reinstate the blockade.",
+          "On 14&nbsp;June, Trump and Iran announced that they had reached [[Islamabad Memorandum|an agreement]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States naval blockade of Iran",
+        "wiki_page_id": 82937256,
+        "wiki_revision_id": 1374044276,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82937256",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374044276"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview records the June Islamabad Memorandum announcement and the July 13 announcement reinstating the U.S. naval blockade. The frozen contract asks about a subsequent official U.S. announcement of general termination or suspension within its window.",
+        "source_ids": [
+          "wiki-82937256-1374044276"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-11ed933e2a37",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xcee04ba47d02f6c64642369b34193c355f64de1b9ae425c71ea4efef1989d271&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/11ed933e2a377bc4e186f1cd4d90ac4c0c162874c6046a71a090d9991fef3a33.bin",
+        "payload_sha256": "11ed933e2a377bc4e186f1cd4d90ac4c0c162874c6046a71a090d9991fef3a33",
+        "retrieved_at_utc": "2026-11-23T02:01:57.828208+00:00",
+        "support_quotes": [
+          "0xcee04ba47d02f6c64642369b34193c355f64de1b9ae425c71ea4efef1989d271",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview records the June Islamabad Memorandum announcement and the July 13 announcement reinstating the U.S. naval blockade. The frozen contract asks about a subsequent official U.S. announcement of general termination or suspension within its window. [wiki-82937256-1374044276]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

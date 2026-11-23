@@ -4,6 +4,20 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'arizona-seats': (
+        'Democrats win exactly 5 House seats in Arizona', '2026 United States House of Representatives elections in Arizona',
+        ['All 9 Arizona seats to the [[United States House of Representatives]]', '| election_date = November 3, 2026'],
+        ['The pinned overview schedules Arizona’s nine regular U.S. House races for November 3. The frozen contract counts Democratic wins for the incoming Congress across those races and excludes special elections for the remainder of an existing term.'],
+        '2026-11-03T00:00:00Z',
+        'The exact native question and frozen seat-attribution rules cover five Democratic House seats in Arizona.'),
+    'blockade': (
+        'US announces end of Iranian blockade by October 31', '2026 United States naval blockade of Iran',
+        ['On 13&nbsp;July, Trump announced that the US will reinstate the blockade.',
+         'On 14&nbsp;June, Trump and Iran announced that they had reached [[Islamabad Memorandum|an agreement]]'],
+        ['The pinned overview records the June Islamabad Memorandum announcement and the July 13 announcement reinstating the U.S. naval blockade. The frozen contract asks about a subsequent official U.S. announcement of general termination or suspension within its window.'],
+        '2026-11-01T04:00:00Z',
+        'The exact frozen rules distinguish an official termination or suspension announcement from an exemption or a conditional statement.'),
+
     'midterms-date': (
         '2026 Midterm Elections happen as scheduled', '2026 United States elections',
         ['are scheduled to be held, in large part, on November 3, 2026',
