@@ -25822,5 +25822,73 @@
     "limitations": [
       "Post-deadline reporting corroborates the continued conditional status."
     ]
+  },
+  {
+    "event_key": "metaculus:43609",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7fb20efc04e7016606594aa5c9779cd8eb596a155030ddb732fc389d31a27833",
+    "criteria_sha256": "81a986d57457e0535cca83484687836cea80e6f92ccee93aa22d21302c5f9434",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The archived criterion requires a new declaration in an executive order or proclamation.",
+    "outcome_explanation": "The official September notice continued the 2018 foreign-election-interference emergency. Its language does not declare a new emergency. The post-deadline Brennan Center declaration inventory was checked for a separate qualifying declaration and supports No.",
+    "background_sufficiency_explanation": "The pre-forecast Federal Register edition documents the prior election action.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "fetched-8648c1a92535",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-03/pdf/2026-06601.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/8648c1a925357a874d49aa32952a925467400282e500e4c192ebf4ddcd8d85d3.bin",
+        "payload_sha256": "8648c1a925357a874d49aa32952a925467400282e500e4c192ebf4ddcd8d85d3",
+        "retrieved_at_utc": "2026-11-23T06:59:13.604760+00:00",
+        "support_quotes": [
+          "Executive Order 14399 of March 31, 2026",
+          "United States Postal Service Rulemaking"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "March 31, 2026",
+        "available_at_utc": "2026-04-04T00:00:00Z",
+        "document_identity": "April 3 Federal Register edition of EO 14399"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The published March 31 executive order addressed voter eligibility verification and called for USPS rulemaking for mail ballots. The forecast concerns whether a separate executive order or proclamation declares an election-integrity national emergency.",
+        "source_ids": [
+          "fetched-8648c1a92535"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d8d0709966ea",
+        "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202600569/html/DCPD-202600569.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/d8d0709966ea8f53ab65a1ba8616a02644ca976683cb4a087a6c592f810b098a.bin",
+        "payload_sha256": "d8d0709966ea8f53ab65a1ba8616a02644ca976683cb4a087a6c592f810b098a",
+        "retrieved_at_utc": "2026-11-23T06:59:13.808909+00:00",
+        "support_quotes": [
+          "the national emergency declared on September 12, 2018",
+          "continue in effect beyond September 12, 2026"
+        ]
+      },
+      {
+        "source_id": "fetched-ae740e9609ff",
+        "source_url": "https://www.brennancenter.org/our-work/research-reports/declared-national-emergencies-under-national-emergencies-act",
+        "payload_file": "work/simple_forecasting/verification_sources/ae740e9609ff85e33f2e5f84ec0c8f378dd1cf072716d303729c43aacb589cc3.bin",
+        "payload_sha256": "ae740e9609ff85e33f2e5f84ec0c8f378dd1cf072716d303729c43aacb589cc3",
+        "retrieved_at_utc": "2026-11-23T06:59:14.073045+00:00",
+        "support_quotes": [
+          "November 5, 2026",
+          "51 declared national emergencies are in effect"
+        ]
+      }
+    ],
+    "verified_background": "The published March 31 executive order addressed voter eligibility verification and called for USPS rulemaking for mail ballots. The forecast concerns whether a separate executive order or proclamation declares an election-integrity national emergency. [fetched-8648c1a92535]",
+    "limitations": [
+      "Negative label is supported by the declaration inventory and the official continuation notice."
+    ]
   }
 ]
