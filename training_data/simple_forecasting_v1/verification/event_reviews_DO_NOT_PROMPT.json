@@ -24161,5 +24161,77 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xadb3dda930d411bdab3c579f50408b538e66e8b2af8edecdcbcecff7f66aa84b",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f4ecfa3a4a78a64af5e1f50611ccfa1192ef29cfdaf405ec287ee518a4ba1d60",
+    "criteria_sha256": "9a93a0fc437d85a26bd70585a8a97f09bef2101f9e8bf006df07d1cdf587db9c",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T04:00:00Z",
+    "target_match_explanation": "The original rules specify the qualifying written instruments, published government announcements, or formal Ukrainian government actions and the June 30 Eastern-time deadline.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-70255183-1354657717",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1354657717&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/bc3a08f2bf5af638f00766a79a456fe9a83762440bf0004f58bf4075b579e750.bin",
+        "payload_sha256": "bc3a08f2bf5af638f00766a79a456fe9a83762440bf0004f58bf4075b579e750",
+        "retrieved_at_utc": "2026-11-23T02:13:28.184766+00:00",
+        "support_quotes": [
+          "On 11 March, U.S. and Ukrainian officials met in [[Jeddah]], Saudi Arabia.",
+          "Ukraine accepted the U.S. plan for a 30-day ceasefire"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Peace negotiations in the Russo-Ukrainian war (2022–present)",
+        "wiki_page_id": 70255183,
+        "wiki_revision_id": 1354657717,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "70255183",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1354657717"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned chronology records the March 2025 U.S.–Ukraine meeting in Jeddah and Ukraine’s acceptance of a U.S. proposal for a 30-day ceasefire. The market asks about formal Ukrainian acceptance of a U.S.-endorsed framework intended to end the war.",
+        "source_ids": [
+          "wiki-70255183-1354657717"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-48ba13da399a",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xadb3dda930d411bdab3c579f50408b538e66e8b2af8edecdcbcecff7f66aa84b&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/48ba13da399a354d4fb1a94c05716fd3e1a4600f1d1a674f5ce639655297f709.bin",
+        "payload_sha256": "48ba13da399a354d4fb1a94c05716fd3e1a4600f1d1a674f5ce639655297f709",
+        "retrieved_at_utc": "2026-11-23T02:13:20.095436+00:00",
+        "support_quotes": [
+          "0xadb3dda930d411bdab3c579f50408b538e66e8b2af8edecdcbcecff7f66aa84b",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned chronology records the March 2025 U.S.–Ukraine meeting in Jeddah and Ukraine’s acceptance of a U.S. proposal for a 30-day ceasefire. The market asks about formal Ukrainian acceptance of a U.S.-endorsed framework intended to end the war. [wiki-70255183-1354657717]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

@@ -4,6 +4,14 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'ukraine-framework': (
+        'Ukraine officially agrees to a US backed ceasefire framework', 'Peace negotiations in the Russo-Ukrainian war (2022–present)',
+        ['On 11 March, U.S. and Ukrainian officials met in [[Jeddah]], Saudi Arabia.',
+         'Ukraine accepted the U.S. plan for a 30-day ceasefire'],
+        ['The pinned chronology records the March 2025 U.S.–Ukraine meeting in Jeddah and Ukraine’s acceptance of a U.S. proposal for a 30-day ceasefire. The market asks about formal Ukrainian acceptance of a U.S.-endorsed framework intended to end the war.'],
+        '2026-07-01T04:00:00Z',
+        'The original rules specify the qualifying written instruments, published government announcements, or formal Ukrainian government actions and the June 30 Eastern-time deadline.'),
+
     'israel-iran-peace': (
         'Israel x Iran permanent peace deal by July 31', '2026 Iran war ceasefire',
         ['United States and Iran agreed on temporary ceasefire for two weeks',
