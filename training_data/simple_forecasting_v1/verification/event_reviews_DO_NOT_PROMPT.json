@@ -24902,5 +24902,213 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXMAYORLA-26-NRAM",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cea8429ad3d8ffc7190c14559603fa0fd25f328cf30acb911308e8831c7e9112",
+    "criteria_sha256": "724df2788e10dd8907553056bded6b0771c6abaad19a883eb45b413b1bc63f27",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact ticker and native payout rules match the frozen candidate-winner criterion. The archived certification-source footer is preserved.",
+    "outcome_explanation": "Kalshi finalized the exact contract as yes.",
+    "background_sufficiency_explanation": "The pinned overview provides candidate and general-election context before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-76987285-1371574079",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1371574079&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/754cf72056e6f639ecc5b9ffafe78ad681c76d80eaa6ed04843b410e512100f4.bin",
+        "payload_sha256": "754cf72056e6f639ecc5b9ffafe78ad681c76d80eaa6ed04843b410e512100f4",
+        "retrieved_at_utc": "2026-11-23T02:45:41.833942+00:00",
+        "support_quotes": [
+          "With 93% of the vote tabulated on 8 June, election observers concluded that Bass and Raman advanced to a runoff election",
+          "will be held on November 3, 2026 to elect the"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Los Angeles mayoral election",
+        "wiki_page_id": 76987285,
+        "wiki_revision_id": 1371574079,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "76987285",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1371574079"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview records that Nithya Raman and incumbent Karen Bass advanced to the Los Angeles mayoral runoff based on June primary returns. It schedules the general election for November 3.",
+        "source_ids": [
+          "wiki-76987285-1371574079"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-23514a64c177",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMAYORLA-26-NRAM",
+        "payload_file": "work/simple_forecasting/verification_sources/23514a64c177c94213759e4eda33d2ff1401b7f74730d229e2099a90ceac49dc.bin",
+        "payload_sha256": "23514a64c177c94213759e4eda33d2ff1401b7f74730d229e2099a90ceac49dc",
+        "retrieved_at_utc": "2026-11-23T02:46:11.315007+00:00",
+        "support_quotes": [
+          "KXMAYORLA-26-NRAM",
+          "\"status\":\"finalized\"",
+          "\"yes\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview records that Nithya Raman and incumbent Karen Bass advanced to the Los Angeles mayoral runoff based on June primary returns. It schedules the general election for November 3. [wiki-76987285-1371574079]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTXRAILROAD-26-BFRE",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3c0459d556d8f92a2ecbaa39401e58fc0bb7b1bb358ebf22eef43b37ea128967",
+    "criteria_sha256": "9f782f164761156caae0ce0fc1d9c8cc8ae4d5f173d2cc75b4aeea35c72b5136",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact ticker and native payout rules match the frozen candidate-winner criterion. The archived certification-source footer is preserved.",
+    "outcome_explanation": "Kalshi finalized the exact contract as no.",
+    "background_sufficiency_explanation": "The pinned overview provides candidate and general-election context before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81210591-1379512358",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379512358&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e48693058270c9f4a106a879e5e6117bb9417bc835c0a7ef22a3963c0e702226.bin",
+        "payload_sha256": "e48693058270c9f4a106a879e5e6117bb9417bc835c0a7ef22a3963c0e702226",
+        "retrieved_at_utc": "2026-11-23T02:45:42.278743+00:00",
+        "support_quotes": [
+          "French narrowly won the runoff 50.6% to 49.4%.",
+          "French will face state representative [[Jon Rosenthal]] in the general election."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Texas elections",
+        "wiki_page_id": 81210591,
+        "wiki_revision_id": 1379512358,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81210591",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379512358"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview records Bo French winning the Republican Railroad Commission primary runoff 50.6% to 49.4% and facing state representative Jon Rosenthal in the general election.",
+        "source_ids": [
+          "wiki-81210591-1379512358"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ba229ea9b4ae",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTXRAILROAD-26-BFRE",
+        "payload_file": "work/simple_forecasting/verification_sources/ba229ea9b4aea743b7a65e99a862e9fe5222ce26246703191330e17aa6805463.bin",
+        "payload_sha256": "ba229ea9b4aea743b7a65e99a862e9fe5222ce26246703191330e17aa6805463",
+        "retrieved_at_utc": "2026-11-23T02:46:20.085164+00:00",
+        "support_quotes": [
+          "KXTXRAILROAD-26-BFRE",
+          "\"status\":\"finalized\"",
+          "\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview records Bo French winning the Republican Railroad Commission primary runoff 50.6% to 49.4% and facing state representative Jon Rosenthal in the general election. [wiki-81210591-1379512358]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXMDSD2-26-EBUR",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e33f1240a5c792e2d6131d9384c8d9b75dfa8b560ee3b46ff73aea57023c7bdd",
+    "criteria_sha256": "4cfe3603a39141f31c8f3eae2426090965cbd5ebdf1248625a27a0871b964de7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact ticker and native payout rules match the frozen candidate-winner criterion. The archived certification-source footer is preserved.",
+    "outcome_explanation": "Kalshi finalized the exact contract as no.",
+    "background_sufficiency_explanation": "The pinned overview provides candidate and general-election context before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79254198-1379187989",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379187989&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a557b9aba2113b030fe3687184b9879942c659617ae3770c0468099ab1466519.bin",
+        "payload_sha256": "a557b9aba2113b030fe3687184b9879942c659617ae3770c0468099ab1466519",
+        "retrieved_at_utc": "2026-11-23T02:45:42.935348+00:00",
+        "support_quotes": [
+          "| candidate2 = Eric Van Buren",
+          "*Eric Van Buren, paralegal",
+          "|{{party shading/Democratic}}|Eric Van Buren (D)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Maryland Senate election",
+        "wiki_page_id": 79254198,
+        "wiki_revision_id": 1379187989,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79254198",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379187989"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast Maryland Senate election overview identifies Eric Van Buren, a paralegal, as the Democratic candidate in District 2. The frozen market concerns winning the general election.",
+        "source_ids": [
+          "wiki-79254198-1379187989"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f9d7142d09a5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMDSD2-26-EBUR",
+        "payload_file": "work/simple_forecasting/verification_sources/f9d7142d09a5c0b4a25a96c00416dddd0336a4aaba66121991ce42d0796c0a81.bin",
+        "payload_sha256": "f9d7142d09a5c0b4a25a96c00416dddd0336a4aaba66121991ce42d0796c0a81",
+        "retrieved_at_utc": "2026-11-23T02:46:28.819516+00:00",
+        "support_quotes": [
+          "KXMDSD2-26-EBUR",
+          "\"status\":\"finalized\"",
+          "\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast Maryland Senate election overview identifies Eric Van Buren, a paralegal, as the Democratic candidate in District 2. The frozen market concerns winning the general election. [wiki-79254198-1379187989]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
