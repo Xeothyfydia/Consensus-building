@@ -26195,5 +26195,65 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x2cfbd8aabc3519021dc16ab0c7e0f42b0fdac191e64bcc3c42c2319c4c0117f3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "25be2fbc204165114680299889a79f631488ffb4cec8d322d93f5a3cd6ab5959",
+    "criteria_sha256": "65b542d0eb285f51cf651473f7b36fba80f21b1d898bb4abf748af73368ff7e2",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The original rules and exact market specify the August 4 Democratic nomination in MI-13.",
+    "outcome_explanation": "Polymarket explicitly finalized the exact market as Yes.",
+    "background_sufficiency_explanation": "The dated campaign announcement establishes the candidate, district and incumbent challenge before the May 2026 forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-44f76afd7ddd",
+        "source_url": "https://www.cbsnews.com/detroit/news/donavan-mckinney-announces-run-for-congress/",
+        "payload_file": "work/simple_forecasting/verification_sources/44f76afd7ddd7768e0f45ecc7b6714d67904793f1abe454aa45b48df3a902bb2.bin",
+        "payload_sha256": "44f76afd7ddd7768e0f45ecc7b6714d67904793f1abe454aa45b48df3a902bb2",
+        "retrieved_at_utc": "2026-11-23T07:24:02.752036+00:00",
+        "support_quotes": [
+          "April 28, 2025",
+          "Donavan McKinney announces run for Congress",
+          "seeking to oust Shri Thanedar"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "April 28, 2025",
+        "available_at_utc": "2025-04-29T05:00:00Z",
+        "document_identity": "CBS Detroit April 28, 2025 announcement coverage"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "CBS Detroit reported in April 2025 that Michigan state representative Donavan McKinney was running for the MI-13 House seat and challenging incumbent Shri Thanedar in the Democratic primary.",
+        "source_ids": [
+          "fetched-44f76afd7ddd"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b59a02e36c9c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x2cfbd8aabc3519021dc16ab0c7e0f42b0fdac191e64bcc3c42c2319c4c0117f3&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b59a02e36c9c48bf7d190c2ba1f83a6d434aef1c15898777847eaf3eff21e300.bin",
+        "payload_sha256": "b59a02e36c9c48bf7d190c2ba1f83a6d434aef1c15898777847eaf3eff21e300",
+        "retrieved_at_utc": "2026-11-23T01:30:30.649617+00:00",
+        "support_quotes": [
+          "0x2cfbd8aabc3519021dc16ab0c7e0f42b0fdac191e64bcc3c42c2319c4c0117f3",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "CBS Detroit reported in April 2025 that Michigan state representative Donavan McKinney was running for the MI-13 House seat and challenging incumbent Shri Thanedar in the Democratic primary. [fetched-44f76afd7ddd]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
