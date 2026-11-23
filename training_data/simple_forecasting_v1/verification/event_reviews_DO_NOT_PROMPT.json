@@ -24314,5 +24314,78 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x1fcd3ae1354548976caa4e7a6185ef2be6226c33388454c6f1467a07788e5546",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b3b5ee07dfe8dc83f37fa815036f48ee102a6150ec3154be66bdad5df72c3104",
+    "criteria_sha256": "58870a876014b54a6b7a14bdc941ae63412669cd2df065f57232a0d91922dec8",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact original contract concerns selection for the incoming Congress and retains its June 2027 fallback.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-326708-1376682482",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376682482&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/2e01678660750fedc5da23c2fbc086922277e926324de3833bb69c708f3f93f8.bin",
+        "payload_sha256": "2e01678660750fedc5da23c2fbc086922277e926324de3833bb69c708f3f93f8",
+        "retrieved_at_utc": "2026-11-23T02:03:16.406166+00:00",
+        "support_quotes": [
+          "| office1 = [[Party leaders of the United States Senate|Senate Minority Leader]]",
+          "| term_start1 = January 3, 2025",
+          "| state = [[New York (state)|New York]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Chuck Schumer",
+        "wiki_page_id": 326708,
+        "wiki_revision_id": 1376682482,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "326708",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376682482"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography identifies Chuck Schumer as a U.S. senator from New York and records that his Senate minority leadership term began in January 2025. The market asks who is chosen as the first minority leader of the next Congress after the November 3 election.",
+        "source_ids": [
+          "wiki-326708-1376682482"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-543e7ebb6f52",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1fcd3ae1354548976caa4e7a6185ef2be6226c33388454c6f1467a07788e5546&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/543e7ebb6f52dcf09c25a190ec3cdf56ee6518d21cf129e80729363333ce6bd3.bin",
+        "payload_sha256": "543e7ebb6f52dcf09c25a190ec3cdf56ee6518d21cf129e80729363333ce6bd3",
+        "retrieved_at_utc": "2026-11-23T02:03:15.489063+00:00",
+        "support_quotes": [
+          "0x1fcd3ae1354548976caa4e7a6185ef2be6226c33388454c6f1467a07788e5546",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography identifies Chuck Schumer as a U.S. senator from New York and records that his Senate minority leadership term began in January 2025. The market asks who is chosen as the first minority leader of the next Congress after the November 3 election. [wiki-326708-1376682482]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

@@ -4,6 +4,14 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'schumer-next-leader': (
+        'Chuck Schumer be the next US Senate Minority Leader', 'Chuck Schumer',
+        ['| office1 = [[Party leaders of the United States Senate|Senate Minority Leader]]',
+         '| term_start1 = January 3, 2025', '| state = [[New York (state)|New York]]'],
+        ['The pinned biography identifies Chuck Schumer as a U.S. senator from New York and records that his Senate minority leadership term began in January 2025. The market asks who is chosen as the first minority leader of the next Congress after the November 3 election.'],
+        '2026-11-03T00:00:00Z',
+        'The exact original contract concerns selection for the incoming Congress and retains its June 2027 fallback.'),
+
     'ukraine-framework': (
         'Ukraine officially agrees to a US backed ceasefire framework', 'Peace negotiations in the Russo-Ukrainian war (2022–present)',
         ['On 11 March, U.S. and Ukrainian officials met in [[Jeddah]], Saudi Arabia.',
