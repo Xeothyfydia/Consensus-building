@@ -2,8 +2,8 @@
   "as_of": "2026-11-23",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "native_lookup_blocked_or_missing": 13,
-    "verified_after_initial_screen": 14,
+    "native_lookup_blocked_or_missing": 12,
+    "verified_after_initial_screen": 15,
     "reconcile_native_and_archived_target": 7,
     "needs_individual_timing_and_background_review": 15,
     "existing_evidence_blocker": 7,
@@ -77,7 +77,7 @@
       "native_url": "https://www.metaculus.com/api/posts/42151/",
       "family": "us-midterms-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "verified_after_initial_screen"
     },
     {
       "event_key": "metaculus:43437",
@@ -159,7 +159,8 @@
       "family": "us-midterms-2026",
       "native_final": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target"
+      "screen_status": "reconcile_native_and_archived_target",
+      "followup_finding": "Frozen criteria require swearing-in for the term beginning in 2027. Live rules add an accelerated media-call exception. Establish historical applicability or wait for the original office-taking condition."
     },
     {
       "event_key": "kalshi:KXLAPRIMARY-05D26-JFLE",
@@ -501,7 +502,8 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target"
+      "screen_status": "reconcile_native_and_archived_target",
+      "followup_finding": "Live description adds a June 15 clarification defining sufficient announcements and qualifying nuclear agreement. Establish outcome under frozen criteria independently before admission."
     },
     {
       "event_key": "manifold:lUSdpt96lp",
@@ -565,7 +567,8 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target"
+      "screen_status": "reconcile_native_and_archived_target",
+      "followup_finding": "Live text adds an August 29 clarification removing the requirement for a Russian government announcement or admission. Establish the outcome under the original threshold before admission."
     },
     {
       "event_key": "manifold:ULun8EOAAn",

@@ -27192,5 +27192,73 @@
     "limitations": [
       "A roster alone cannot rule out a prior announcement of future retirement."
     ]
+  },
+  {
+    "event_key": "metaculus:42151",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f3faf601636d7e68afc246eb2e2467c1ec1d9f3cab83268b1998c12e292b03da",
+    "criteria_sha256": "a641d8c0f4bd455f3d068d2ecf793c1c1c29a1115d804ef61f57a069e2735ce9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The universal criterion is falsified by a state continuing to offer and accept ballots by mail in the covered election.",
+    "outcome_explanation": "Oregon’s official election guidance and ballot-return report document continued mail-ballot voting in the November 3 election. This supports No for the all-states prohibition.",
+    "background_sufficiency_explanation": "The dated executive order supplies the pre-forecast federal policy context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "fetched-8648c1a92535",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-03/pdf/2026-06601.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/8648c1a925357a874d49aa32952a925467400282e500e4c192ebf4ddcd8d85d3.bin",
+        "payload_sha256": "8648c1a925357a874d49aa32952a925467400282e500e4c192ebf4ddcd8d85d3",
+        "retrieved_at_utc": "2026-11-23T06:59:13.604760+00:00",
+        "support_quotes": [
+          "Executive Order 14399 of March 31, 2026",
+          "United States Postal Service Rulemaking"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "March 31, 2026",
+        "available_at_utc": "2026-04-04T00:00:00Z",
+        "document_identity": "Federal Register publication of EO 14399"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The March 31 executive order directed USPS rulemaking for federal mail ballots. The frozen question requires a binding nationwide prohibition on no-excuse mail voting that actually applies in the November midterms.",
+        "source_ids": [
+          "fetched-8648c1a92535"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f4122f2197e3",
+        "source_url": "https://sos.oregon.gov/elections/Pages/current-election.aspx",
+        "payload_file": "work/simple_forecasting/verification_sources/f4122f2197e36715d6a6ec85f22e82b12d3ec7f4c673effd5fa93be2817dd15e.bin",
+        "payload_sha256": "f4122f2197e36715d6a6ec85f22e82b12d3ec7f4c673effd5fa93be2817dd15e",
+        "retrieved_at_utc": "2026-11-23T08:01:15.604176+00:00",
+        "support_quotes": [
+          "Oregon held a statewide general election on November 3, 2026",
+          "for returned ballots to be processed and signatures verified"
+        ]
+      },
+      {
+        "source_id": "fetched-b889a8eed3d8",
+        "source_url": "https://sos.oregon.gov/elections/Documents/2026-general-election-unofficial-ballot-returns.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b889a8eed3d8a279271c48001e17d69baebad119741ac7f32b8e06705229cc08.bin",
+        "payload_sha256": "b889a8eed3d8a279271c48001e17d69baebad119741ac7f32b8e06705229cc08",
+        "retrieved_at_utc": "2026-11-23T08:01:16.964050+00:00",
+        "support_quotes": [
+          "Election Date: 11/3/2026",
+          "Ballots Received"
+        ]
+      }
+    ],
+    "verified_background": "The March 31 executive order directed USPS rulemaking for federal mail ballots. The frozen question requires a binding nationwide prohibition on no-excuse mail voting that actually applies in the November midterms. [fetched-8648c1a92535]",
+    "limitations": [
+      "The return report is unofficial and does not establish a candidate result."
+    ]
   }
 ]
