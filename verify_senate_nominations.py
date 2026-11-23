@@ -15,6 +15,21 @@ def verify(name, state, party, title, day, date_quote, quotes, context):
 if __name__ == '__main__':
     import sys
     cases = {
+        'turek': ('Josh Turek', 'Iowa', 'Democratic', '2026 United States Senate election in Iowa',
+                  '2026-06-02', 'will be held on June 2, 2026',
+                  ['[[Joni Ernst]] declined to seek re-election to a third term',
+                   "[[Josh Turek]], [[Iowa House of Representatives|state representative]] from the [[Iowa's 20th House of Representatives district|20th district]] (2023–present)"],
+                  'The dated Iowa overview identifies Josh Turek as the state representative for District 20 since 2023 and lists him in the Democratic field. Incumbent Joni Ernst declined to seek another term. The primary was scheduled for June 2.'),
+        'dooley': ('Derek Dooley', 'Georgia', 'Republican', '2026 United States Senate election in Georgia',
+                   '2026-05-19', 'will be held on May 19, 2026, with runoff elections on June 16, 2026',
+                   ['[[Derek Dooley (American football)|Derek Dooley]], former [[Tennessee Volunteers football]] head coach',
+                    'Former college football coach Derek Dooley enters Georgia Senate race'],
+                   'The dated Georgia overview lists former Tennessee football coach Derek Dooley in the Republican field. It schedules the primary for May 19 and a June 16 runoff if no candidate receives a majority.'),
+        'mizusawa': ('Bert Mizusawa', 'Virginia', 'Republican', '2026 United States Senate election in Virginia',
+                     '2026-08-04', 'will be held on August 4, 2026',
+                     ['[[Bert Mizusawa]], retired [[United States Army]] [[Major general (United States)|major general]], candidate for U.S. Senate in [[2018 United States Senate election in Virginia|2018]]',
+                      '[[Mark Warner]] is running for re-election to a fourth term'],
+                     'The dated Virginia overview lists retired Army major general Bert Mizusawa, a former 2018 Senate candidate, in the Republican field. Democratic incumbent Mark Warner was seeking a fourth term. The primary was scheduled for August 4.'),
         'coons': ('Chris Coons', 'Delaware', 'Democratic', '2026 United States Senate election in Delaware',
                   '2026-09-15', 'will take place on September 15, 2026',
                   ['[[Chris Coons]] is seeking a third full term', 'incumbent U.S. senator (2010–present)'],

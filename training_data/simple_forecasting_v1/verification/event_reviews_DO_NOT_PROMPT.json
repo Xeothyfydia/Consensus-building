@@ -20847,5 +20847,315 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xebca06463a9dcfa46dce21d63313c31db6c58b9ab68c09cceb988378f9c2174f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5af45b54a27251e9b634d6c68a2e634849c48e3274eee8da8ea137f01e4a1695",
+    "criteria_sha256": "c1200f98e755e2331e059a1db3f4b97710f7949c2e10aba7fec157adca06da3c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-02T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules identify Josh Turek in the Democratic Senate nomination contest in Iowa.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65816344-1355610596",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355610596&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/bbe68fbcded82d1e9f45375634b6c54b5a9e20303394ac0874b52c86afe33551.bin",
+        "payload_sha256": "bbe68fbcded82d1e9f45375634b6c54b5a9e20303394ac0874b52c86afe33551",
+        "retrieved_at_utc": "2026-11-23T01:11:37.136967+00:00",
+        "support_quotes": [
+          "will be held on June 2, 2026",
+          "[[Joni Ernst]] declined to seek re-election to a third term",
+          "[[Josh Turek]], [[Iowa House of Representatives|state representative]] from the [[Iowa's 20th House of Representatives district|20th district]] (2023–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Iowa",
+        "wiki_page_id": 65816344,
+        "wiki_revision_id": 1355610596,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65816344",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355610596"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated Iowa overview identifies Josh Turek as the state representative for District 20 since 2023 and lists him in the Democratic field. Incumbent Joni Ernst declined to seek another term. The primary was scheduled for June 2.",
+        "source_ids": [
+          "wiki-65816344-1355610596"
+        ]
+      },
+      {
+        "text": "The contract uses the winner of the Democratic Senate primary in Iowa and specifies Other if the primary does not take place. The primary determines the nomination for the later general election.",
+        "source_ids": [
+          "wiki-65816344-1355610596"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9a500a255669",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xebca06463a9dcfa46dce21d63313c31db6c58b9ab68c09cceb988378f9c2174f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/9a500a25566931fc41d1331cd44a3f36581dffdac7c034e10829a6dcb15d800f.bin",
+        "payload_sha256": "9a500a25566931fc41d1331cd44a3f36581dffdac7c034e10829a6dcb15d800f",
+        "retrieved_at_utc": "2026-11-23T01:11:37.524521+00:00",
+        "support_quotes": [
+          "0xebca06463a9dcfa46dce21d63313c31db6c58b9ab68c09cceb988378f9c2174f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated Iowa overview identifies Josh Turek as the state representative for District 20 since 2023 and lists him in the Democratic field. Incumbent Joni Ernst declined to seek another term. The primary was scheduled for June 2. [wiki-65816344-1355610596]\n\nThe contract uses the winner of the Democratic Senate primary in Iowa and specifies Other if the primary does not take place. The primary determines the nomination for the later general election. [wiki-65816344-1355610596]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x3b408ff1bc692be77ce9c3b1044ca4f6a0af3c1d2f245cb096c299005c4a0d48",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "81a8dd3dbb8391df9f9357058ab55f9737bfcfe656d3d846152c3539e609d4f2",
+    "criteria_sha256": "9e560076558565511c5cb0b11bf7d9b682229153ecb7af3045f7ebd2bfd3c93c",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-19T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules identify Derek Dooley in the Republican Senate nomination contest in Georgia.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65816330-1353348489",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353348489&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/d1873bdc07f073c17986edb401ec26aff404fd8af077712124b910dec9f67901.bin",
+        "payload_sha256": "d1873bdc07f073c17986edb401ec26aff404fd8af077712124b910dec9f67901",
+        "retrieved_at_utc": "2026-11-23T01:11:38.117629+00:00",
+        "support_quotes": [
+          "will be held on May 19, 2026, with runoff elections on June 16, 2026",
+          "[[Derek Dooley (American football)|Derek Dooley]], former [[Tennessee Volunteers football]] head coach",
+          "Former college football coach Derek Dooley enters Georgia Senate race"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Georgia",
+        "wiki_page_id": 65816330,
+        "wiki_revision_id": 1353348489,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65816330",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353348489"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated Georgia overview lists former Tennessee football coach Derek Dooley in the Republican field. It schedules the primary for May 19 and a June 16 runoff if no candidate receives a majority.",
+        "source_ids": [
+          "wiki-65816330-1353348489"
+        ]
+      },
+      {
+        "text": "The contract uses the winner of the Republican Senate primary in Georgia and specifies Other if the primary does not take place. The primary determines the nomination for the later general election.",
+        "source_ids": [
+          "wiki-65816330-1353348489"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-71af2d69251d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x3b408ff1bc692be77ce9c3b1044ca4f6a0af3c1d2f245cb096c299005c4a0d48&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/71af2d69251db44d61c5d90cb3f71eee21b39203a52d37968cedaf74e0717f75.bin",
+        "payload_sha256": "71af2d69251db44d61c5d90cb3f71eee21b39203a52d37968cedaf74e0717f75",
+        "retrieved_at_utc": "2026-11-23T01:11:38.507104+00:00",
+        "support_quotes": [
+          "0x3b408ff1bc692be77ce9c3b1044ca4f6a0af3c1d2f245cb096c299005c4a0d48",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated Georgia overview lists former Tennessee football coach Derek Dooley in the Republican field. It schedules the primary for May 19 and a June 16 runoff if no candidate receives a majority. [wiki-65816330-1353348489]\n\nThe contract uses the winner of the Republican Senate primary in Georgia and specifies Other if the primary does not take place. The primary determines the nomination for the later general election. [wiki-65816330-1353348489]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x114ba3133f9949f6a34f75caf515b6eb43eecf19a71958fdb0950f4bd94cf10e",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "559ec82663e130bbdfd0520ef1bf917fdfc8860cd76ed400969d87ffa0d79629",
+    "criteria_sha256": "aa69a7858a02c43b07a84bc3b001e278a7a9b367d8550789b7480186258780ff",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules identify Bert Mizusawa in the Republican Senate nomination contest in Virginia.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65822777-1353356163",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353356163&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5235851fb8fa44ac3fec96f079d465a1d1c38b436a1963c967d2eb09e06012c7.bin",
+        "payload_sha256": "5235851fb8fa44ac3fec96f079d465a1d1c38b436a1963c967d2eb09e06012c7",
+        "retrieved_at_utc": "2026-11-23T01:11:39.822724+00:00",
+        "support_quotes": [
+          "will be held on August 4, 2026",
+          "[[Bert Mizusawa]], retired [[United States Army]] [[Major general (United States)|major general]], candidate for U.S. Senate in [[2018 United States Senate election in Virginia|2018]]",
+          "[[Mark Warner]] is running for re-election to a fourth term"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Virginia",
+        "wiki_page_id": 65822777,
+        "wiki_revision_id": 1353356163,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65822777",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353356163"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated Virginia overview lists retired Army major general Bert Mizusawa, a former 2018 Senate candidate, in the Republican field. Democratic incumbent Mark Warner was seeking a fourth term. The primary was scheduled for August 4.",
+        "source_ids": [
+          "wiki-65822777-1353356163"
+        ]
+      },
+      {
+        "text": "The contract uses the winner of the Republican Senate primary in Virginia and specifies Other if the primary does not take place. The primary determines the nomination for the later general election.",
+        "source_ids": [
+          "wiki-65822777-1353356163"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-18faa77a41ea",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x114ba3133f9949f6a34f75caf515b6eb43eecf19a71958fdb0950f4bd94cf10e&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/18faa77a41ea3da25c3b93fc4c9a5c15ffba0b82f282aafb15440981f28ec023.bin",
+        "payload_sha256": "18faa77a41ea3da25c3b93fc4c9a5c15ffba0b82f282aafb15440981f28ec023",
+        "retrieved_at_utc": "2026-11-23T01:11:40.073948+00:00",
+        "support_quotes": [
+          "0x114ba3133f9949f6a34f75caf515b6eb43eecf19a71958fdb0950f4bd94cf10e",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated Virginia overview lists retired Army major general Bert Mizusawa, a former 2018 Senate candidate, in the Republican field. Democratic incumbent Mark Warner was seeking a fourth term. The primary was scheduled for August 4. [wiki-65822777-1353356163]\n\nThe contract uses the winner of the Republican Senate primary in Virginia and specifies Other if the primary does not take place. The primary determines the nomination for the later general election. [wiki-65822777-1353356163]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xd4a3de1964b1f3fa1edeca40dbc3ef6663a56fda84e804066c23096b615904f9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6111ea6dc818e4a2847f64615f697e486d3b0ce1a3c7bc2f2a0a5d3b24188c28",
+    "criteria_sha256": "14b25088963b8ac3f823090c8a48ec78d1f4bd2020de093f7e48eca070257d84",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-18T00:00:00Z",
+    "target_match_explanation": "The exact native condition, question and full frozen rules match Byron Donalds winning the Republican gubernatorial nomination in Florida.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72045956-1354904500",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1354904500&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/855c36100618ee9ede735b79a85e28ec93e6107df1e291b17cfff4fd7051b0fd.bin",
+        "payload_sha256": "855c36100618ee9ede735b79a85e28ec93e6107df1e291b17cfff4fd7051b0fd",
+        "retrieved_at_utc": "2026-11-23T01:11:39.075656+00:00",
+        "support_quotes": [
+          "will take place on August 18, 2026",
+          "seek re-election to a third consecutive term",
+          "[[Byron Donalds]], [[U.S. representative]] for {{ushr|FL|19}} (2021–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Florida gubernatorial election",
+        "wiki_page_id": 72045956,
+        "wiki_revision_id": 1354904500,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72045956",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1354904500"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast overview lists Byron Donalds as a gubernatorial candidate and US representative for Florida’s 19th district since 2021. It says incumbent Ron DeSantis was ineligible for a third consecutive term and schedules the primary for August 18. The contract concerns the Republican nomination, a separate contest from the November general election.",
+        "source_ids": [
+          "wiki-72045956-1354904500"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-601b2db4c81d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd4a3de1964b1f3fa1edeca40dbc3ef6663a56fda84e804066c23096b615904f9&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/601b2db4c81d31399066f35e8025a0e5751229d42778ebeda5ded81afeaee46f.bin",
+        "payload_sha256": "601b2db4c81d31399066f35e8025a0e5751229d42778ebeda5ded81afeaee46f",
+        "retrieved_at_utc": "2026-11-23T01:11:39.339488+00:00",
+        "support_quotes": [
+          "0xd4a3de1964b1f3fa1edeca40dbc3ef6663a56fda84e804066c23096b615904f9",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast overview lists Byron Donalds as a gubernatorial candidate and US representative for Florida’s 19th district since 2021. It says incumbent Ron DeSantis was ineligible for a third consecutive term and schedules the primary for August 18. The contract concerns the Republican nomination, a separate contest from the November general election. [wiki-72045956-1354904500]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
