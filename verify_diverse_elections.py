@@ -16,7 +16,7 @@ def cached_fetch(url,purpose):
  return fetch(url,purpose)
 
 def historical(title, cutoff, language='en'):
- if language not in ('en','pt'):raise ValueError('Historical wiki language not reviewed')
+ if language not in ('en','pt','fr'):raise ValueError('Historical wiki language not reviewed')
  host=f'https://{language}.wikipedia.org'
  url=host+'/w/api.php?'+urlencode(dict(action='query',prop='revisions',titles=title,rvprop='ids|timestamp',rvstart=cutoff,rvlimit=1,format='json'))
  record=cached_fetch(url,'historical_revision_discovery')

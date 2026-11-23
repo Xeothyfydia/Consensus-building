@@ -37,6 +37,21 @@ class IndividualEventVerificationTests(unittest.TestCase):
   self.assertNotIn('wiki_title',json.dumps(row))
   self.assertNotIn('2027 Haitian general election',json.dumps(row))
   self.assertTrue(all('oldid=' in s['url'] for s in row['background_sources']))
+ def test_french_blocker_history_is_bound_and_not_exported(self):
+  key='polymarket:0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74'
+  record=next(r for r in json.loads((OUT/'blocked_events_DO_NOT_PROMPT.json').read_text()) if r['event_key']==key)
+  source=record['additional_pre_forecast_chronology_evidence'][0]
+  self.assertEqual(source['wiki_language'],'fr')
+  self.assertTrue(check_source(source,self.inputs[key]['forecast_as_of_utc']))
+  spoof=copy.deepcopy(source);spoof['wiki_language']='en'
+  with self.assertRaisesRegex(ValueError,'language mismatch'):check_source(spoof,self.inputs[key]['forecast_as_of_utc'])
+  self.assertNotIn(key,{r['event_key'] for r in rows(OUT/'event_inputs.jsonl')})
+ def test_iaea_background_not_available_at_earlier_document_date(self):
+  review=next(r for r in self.reviews if r['event_key']=='metaculus:44230')
+  source=review['background_sources'][0]
+  self.assertEqual(source['publication_date_quote'],'Derestricted 10 June 2026')
+  with self.assertRaisesRegex(ValueError,'not before forecast'):check_source(source,'2026-06-05T00:00:00Z')
+  self.assertTrue(check_source(source,'2026-07-19T00:05:55+00:00'))
  def test_source_corruption_and_missing_quotes_rejected(self):
   p=copy.deepcopy(self.reviews[0]['background_sources'][0]);p['payload_sha256']='0'*64
   with self.assertRaisesRegex(ValueError,'byte hash'):read_source(p)
