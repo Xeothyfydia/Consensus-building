@@ -3,12 +3,12 @@
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
     "native_lookup_blocked_or_missing": 11,
-    "verified_after_initial_screen": 21,
+    "verified_after_initial_screen": 22,
     "reconcile_native_and_archived_target": 6,
     "excluded_after_initial_screen": 9,
-    "needs_individual_timing_and_background_review": 4,
     "existing_evidence_blocker": 6,
-    "verified_this_pass": 3
+    "verified_this_pass": 3,
+    "needs_individual_timing_and_background_review": 3
   },
   "questions": [
     {
@@ -185,7 +185,8 @@
       "family": "us-midterms-2026",
       "native_final": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "verified_after_initial_screen",
+      "followup_finding": "Finalized No after the September primaries. A contested Delaware primary remained at the forecast cutoff. Verified in the existing midterms family."
     },
     {
       "event_key": "kalshi:KXMINASGOV-26OCT04-CAZE",

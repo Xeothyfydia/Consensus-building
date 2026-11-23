@@ -27700,5 +27700,74 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXLOSEPRIMARYSENATED-26NOV03-1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2a679eb7d946c0efafbd2c0a309350c772ba6ebdcb63dfca3b8bb2ea6a745527",
+    "criteria_sha256": "f19c9eb962a5be5a1abf08f5b9681a4b2c2193531ce46d594f1f3d2fd25d2091",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-15T00:00:00Z",
+    "target_match_explanation": "The exact Kalshi ticker and operative rules match the frozen threshold, including the incumbent, party, full-term and top-two clauses.",
+    "outcome_explanation": "Kalshi finalized No on September 16. This verifies the exactly-one contract result; it does not by itself supply an independently audited national count.",
+    "background_sufficiency_explanation": "The pinned candidate field establishes a remaining incumbent contest at the forecast cutoff.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-77009032-1371466646",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1371466646&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/d9fcffd3d4f11aa182e0a270206ceb20312dec5de6cd889cf66343dc81b7bb2b.bin",
+        "payload_sha256": "d9fcffd3d4f11aa182e0a270206ceb20312dec5de6cd889cf66343dc81b7bb2b",
+        "retrieved_at_utc": "2026-11-23T08:35:04.521493+00:00",
+        "support_quotes": [
+          "Jeff Appelhans, historian",
+          "[[Chris Coons]], incumbent U.S. senator (2010–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Delaware",
+        "wiki_page_id": 77009032,
+        "wiki_revision_id": 1371466646,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "77009032",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1371466646"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff Delaware election overview lists incumbent Democratic U.S. senator Chris Coons and challenger Jeff Appelhans in the primary field. Delaware still had a contested primary scheduled for September 15. The national contract counts an incumbent losing renomination; a retirement or an incumbent advancing from a top-two primary does not count.",
+        "source_ids": [
+          "wiki-77009032-1371466646"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e2e0d5cf727f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXLOSEPRIMARYSENATED-26NOV03-1",
+        "payload_file": "work/simple_forecasting/verification_sources/e2e0d5cf727f98fb8d8b591a6eff3b805e5a6ecb72bc1aa2f38014585f15b3a8.bin",
+        "payload_sha256": "e2e0d5cf727f98fb8d8b591a6eff3b805e5a6ecb72bc1aa2f38014585f15b3a8",
+        "retrieved_at_utc": "2026-11-23T08:34:57.617631+00:00",
+        "support_quotes": [
+          "KXLOSEPRIMARYSENATED-26NOV03-1",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff Delaware election overview lists incumbent Democratic U.S. senator Chris Coons and challenger Jeff Appelhans in the primary field. Delaware still had a contested primary scheduled for September 15. The national contract counts an incumbent losing renomination; a retirement or an incumbent advancing from a top-two primary does not count. [wiki-77009032-1371466646]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
