@@ -213,6 +213,19 @@ def validate_exclusion(record,original):
    matches=[m for m in doc if m.get('conditionId')==original['event_key'].split(':',1)[1]]
    if len(matches)!=1 or normalize(matches[0]['question'])!=normalize(original['question']) or normalize(matches[0]['description'])!=normalize(original['resolution_criteria']):raise ValueError('Native evidence does not confirm frozen target inconsistency')
   return True
+ if record.get('status')=='excluded_superseded_nomination_process':
+  ticker='KXLAPRIMARY-05D26-JFLE'
+  if original['event_key']!=f'kalshi:{ticker}' or 'wins the nomination for the Democratic Party' not in original['resolution_criteria']:raise ValueError('Superseded nomination exclusion not reviewed for this question')
+  official,native=record['evidence_sources']
+  if official['source_url']!='https://www.sos.la.gov/news-events/november-3-election-qualifying-reminders':raise ValueError('Election authority identity mismatch')
+  check_source(official,original['forecast_as_of_utc'])
+  if 'Representative is not considered a closed party office' not in read_source(official):raise ValueError('Open-primary change missing')
+  if native['source_url']!=f'https://api.elections.kalshi.com/trade-api/v2/markets/{ticker}':raise ValueError('Exclusion native identity mismatch')
+  check_source(native)
+  market=json.loads(decode_payload((ROOT/native['payload_file']).read_bytes()))['market']
+  expected=normalize(market['rules_primary']+' Outcome verified from Democratic Party of Louisiana (https://louisianadems.org).')
+  if market['ticker']!=ticker or market['status']!='finalized' or market['result']!='no' or expected!=normalize(original['resolution_criteria']):raise ValueError('Native evidence does not confirm superseded nomination target')
+  return True
  if record.get('status')=='excluded_undefined_resolution_horizon':
   if original['event_key']!='manifold:dUzApqSQdN' or 'Resolution requires a meaningful act of disarmament from Hamas as an organization' not in original['resolution_criteria']:raise ValueError('Undefined-horizon exclusion not reviewed for this question')
   for source in record['evidence_sources']:

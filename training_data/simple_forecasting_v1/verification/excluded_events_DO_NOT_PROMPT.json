@@ -183,5 +183,43 @@
       }
     ],
     "explanation": "The headline identifies TX-33, but the frozen settlement text specifies TX-233. The exact native condition repeats both identifiers. The terminal No does not establish a documented correction of the district in the payout rule. Exclude the record rather than silently changing the target."
+  },
+  {
+    "event_key": "kalshi:KXLAPRIMARY-05D26-JFLE",
+    "status": "excluded_superseded_nomination_process",
+    "reviewed_at": "2026-11-23",
+    "input_sha256": "dbd7cdf28c31d484d1cd024b16d0ecc40f99739fafc4de15da0d0463843b2700",
+    "criteria_sha256": "0655c9cac7d5f56b96790efacef20a73b015d6beec8ea8bf1c7cacde5cff4a8b",
+    "evidence_sources": [
+      {
+        "source_id": "fetched-f7f644e1e9b9",
+        "source_url": "https://www.sos.la.gov/news-events/november-3-election-qualifying-reminders",
+        "payload_file": "work/simple_forecasting/verification_sources/f7f644e1e9b96293d835d566a432ff26e2b8fee99452a632d209148bc8771a09.bin",
+        "payload_sha256": "f7f644e1e9b96293d835d566a432ff26e2b8fee99452a632d209148bc8771a09",
+        "retrieved_at_utc": "2026-11-23T08:22:07.926445+00:00",
+        "support_quotes": [
+          "July 08, 2026",
+          "Representative is not considered a closed party office",
+          "August 5-7, 2026"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "Louisiana Secretary of State July 8, 2026 qualifying announcement",
+        "publication_date_quote": "July 08, 2026",
+        "available_at_utc": "2026-07-09T05:00:00Z"
+      },
+      {
+        "source_id": "fetched-7d93253fd172",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXLAPRIMARY-05D26-JFLE",
+        "payload_file": "work/simple_forecasting/verification_sources/7d93253fd172e6c21b287e39415211837ca46e4240f17f333b98f205a52d858d.bin",
+        "payload_sha256": "7d93253fd172e6c21b287e39415211837ca46e4240f17f333b98f205a52d858d",
+        "retrieved_at_utc": "2026-11-23T08:16:37.031613+00:00",
+        "support_quotes": [
+          "KXLAPRIMARY-05D26-JFLE",
+          "wins the nomination for the Democratic Party",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "explanation": "Kalshi finalized No under its frozen Democratic nomination wording. By the forecast, Louisiana had replaced the congressional closed-party primary with a November open primary. The July 8 election notice explains that U.S. House candidates qualify regardless of party in August. A party-affiliated candidate in the open primary is not the winner of the canceled nomination contest. Exclude the superseded target without treating the open primary as an equivalent outcome."
   }
 ]
