@@ -24832,5 +24832,75 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXMIDTERMMOV-TXGOVR-P6",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "127992182a332189134a0bef467d7f99b15b44fa63db757257520ef3b19f5850",
+    "criteria_sha256": "28cd21abd115e18566fb37f0b8febd8d75b4f9b888aea06454ca7e1ddb6385b0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact ticker and both payout rules match the archived criteria after accounting for a separate certification-source footer in the archive. The rules use an inclusive six-point threshold without rounding.",
+    "outcome_explanation": "Kalshi finalized the exact contract as No. No precise margin is inferred from the settlement.",
+    "background_sufficiency_explanation": "The dated election overview establishes the candidate, incumbency and scheduled election.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291486-1379509909",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379509909&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/dbec9852b5ba3d5c60a88763f7b95af4f4c56e86da2a64b579b37bd5cc445c20.bin",
+        "payload_sha256": "dbec9852b5ba3d5c60a88763f7b95af4f4c56e86da2a64b579b37bd5cc445c20",
+        "retrieved_at_utc": "2026-11-23T02:43:46.179103+00:00",
+        "support_quotes": [
+          "| nominee1 = [[Greg Abbott]]",
+          "incumbent [[Greg Abbott]] is seeking a fourth term",
+          "is scheduled to take place on November 3, 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Texas gubernatorial election",
+        "wiki_page_id": 72291486,
+        "wiki_revision_id": 1379509909,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291486",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379509909"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast overview schedules the Texas gubernatorial race for November 3 and identifies Republican incumbent Greg Abbott as the nominee seeking a fourth term. The market threshold is a Republican win by at least six percentage points.",
+        "source_ids": [
+          "wiki-72291486-1379509909"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4ccd92d7058d",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMIDTERMMOV-TXGOVR-P6",
+        "payload_file": "work/simple_forecasting/verification_sources/4ccd92d7058ddd31abbb64509441f2210b3240322fc33b645ce81df7fcc3cbd0.bin",
+        "payload_sha256": "4ccd92d7058ddd31abbb64509441f2210b3240322fc33b645ce81df7fcc3cbd0",
+        "retrieved_at_utc": "2026-11-23T02:44:04.916556+00:00",
+        "support_quotes": [
+          "KXMIDTERMMOV-TXGOVR-P6",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast overview schedules the Texas gubernatorial race for November 3 and identifies Republican incumbent Greg Abbott as the nominee seeking a fourth term. The market threshold is a Republican win by at least six percentage points. [wiki-72291486-1379509909]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
