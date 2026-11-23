@@ -4,6 +4,14 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'senate-51': (
+        'Republican Party hold exactly 51 Senate seats', '2026 United States Senate elections',
+        ['| election_date = November 3, 2026',
+         '33 Class 2 seats, as well as 2 Class 3 seats being determined in special elections'],
+        ['The pre-forecast overview schedules the Senate elections for November 3 and identifies 33 regular races and two special elections. The frozen contract asks whether Republicans reach exactly 51 seats across the resulting Senate, including seats already held.'],
+        '2026-11-03T00:00:00Z',
+        'The original market rules specify attribution of seats after the election and the exact target is 51 seats.'),
+
     'arizona-seats': (
         'Democrats win exactly 5 House seats in Arizona', '2026 United States House of Representatives elections in Arizona',
         ['All 9 Arizona seats to the [[United States House of Representatives]]', '| election_date = November 3, 2026'],
