@@ -19516,5 +19516,707 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x6b59b736ef8ec2c0f88139eb426dfcdbe7a0549e3415884f28b07a9b66602544",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "19e519ac584e9152ad5cdb2cd926a4cb654c81789741f636c336aa652be43aa2",
+    "criteria_sha256": "a6fb09166371e36c436d89c947e7d2ca30e900cea273760ec64e2512b7b5ddc8",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-30T00:00:00Z",
+    "target_match_explanation": "Exact native rules and condition identify the Colorado Democratic gubernatorial primary and its overall winner.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-54294621-1355062095",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355062095&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/16fa049acd1b01eaded1a7e5fe58f67c5bb286783db81c3d3aea7e3effa50c1c.bin",
+        "payload_sha256": "16fa049acd1b01eaded1a7e5fe58f67c5bb286783db81c3d3aea7e3effa50c1c",
+        "retrieved_at_utc": "2026-11-23T01:04:48.771939+00:00",
+        "support_quotes": [
+          "Attorney General of Colorado]]",
+          "Weiser announced his candidacy to replace term-limited",
+          "Weiser won 90% of the delegate vote",
+          "Colorado Democratic primary on June 30th"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Phil Weiser",
+        "wiki_page_id": 54294621,
+        "wiki_revision_id": 1355062095,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "54294621",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355062095"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Colorado attorney general Phil Weiser announced his gubernatorial campaign in January 2025 to succeed term-limited Jared Polis. The March 28 Democratic assembly gave Weiser 90% of its delegate vote and the top ballot position. That assembly result was a pre-primary development.",
+        "source_ids": [
+          "wiki-54294621-1355062095"
+        ]
+      },
+      {
+        "text": "The contract concerns the overall winner of the June 30 Democratic primary, including any runoff. Assembly delegates did not decide the primary outcome.",
+        "source_ids": [
+          "wiki-54294621-1355062095"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d5409816ed1b",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x6b59b736ef8ec2c0f88139eb426dfcdbe7a0549e3415884f28b07a9b66602544&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d5409816ed1b69ad535d0ea551c08f3ff00e12f1cff3d7624c766981e5d19d21.bin",
+        "payload_sha256": "d5409816ed1b69ad535d0ea551c08f3ff00e12f1cff3d7624c766981e5d19d21",
+        "retrieved_at_utc": "2026-11-23T01:04:47.861420+00:00",
+        "support_quotes": [
+          "0x6b59b736ef8ec2c0f88139eb426dfcdbe7a0549e3415884f28b07a9b66602544",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Colorado attorney general Phil Weiser announced his gubernatorial campaign in January 2025 to succeed term-limited Jared Polis. The March 28 Democratic assembly gave Weiser 90% of its delegate vote and the top ballot position. That assembly result was a pre-primary development. [wiki-54294621-1355062095]\n\nThe contract concerns the overall winner of the June 30 Democratic primary, including any runoff. Assembly delegates did not decide the primary outcome. [wiki-54294621-1355062095]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xd25c820d3aee1c735c0fa62c36f4905632ab8c6988653b5b4134593b3209eb7f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "26f4fb99020181027fc2120f0857386b65875a2a57866cd84b6902b8706c2664",
+    "criteria_sha256": "d9b8e4c08753a58c4ecb6967bf244d81cdb59dee7f2ff213a2042dbe48e54a43",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-11T00:00:00Z",
+    "target_match_explanation": "Exact native rules and condition identify Demuth in the Minnesota Republican primary for governor.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-59005146-1355727123",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355727123&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e5bbf181dd3fc319b33390d77c81cffd11ff3fb336cde5be8ea6c01316b29738.bin",
+        "payload_sha256": "e5bbf181dd3fc319b33390d77c81cffd11ff3fb336cde5be8ea6c01316b29738",
+        "retrieved_at_utc": "2026-11-23T01:04:49.922965+00:00",
+        "support_quotes": [
+          "62nd [[Speaker of the Minnesota House of Representatives]]",
+          "In November 2025, Demuth announced her candidacy for the Republican nomination",
+          "selected attorney Ryan Wilson as her running mate"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Lisa Demuth",
+        "wiki_page_id": 59005146,
+        "wiki_revision_id": 1355727123,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "59005146",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355727123"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Minnesota House speaker Lisa Demuth announced her bid for the Republican gubernatorial nomination in November 2025 and selected attorney Ryan Wilson as her running mate.",
+        "source_ids": [
+          "wiki-59005146-1355727123"
+        ]
+      },
+      {
+        "text": "The contract concerns the overall winner of the August 11 Republican primary. It preserves the runoff and no-primary clauses.",
+        "source_ids": [
+          "wiki-59005146-1355727123"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d4648b1958e3",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd25c820d3aee1c735c0fa62c36f4905632ab8c6988653b5b4134593b3209eb7f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d4648b1958e351b0f7ddf3271feba83ef02079529d3b2312e1d7cffaa1b25ef8.bin",
+        "payload_sha256": "d4648b1958e351b0f7ddf3271feba83ef02079529d3b2312e1d7cffaa1b25ef8",
+        "retrieved_at_utc": "2026-11-23T01:04:49.326619+00:00",
+        "support_quotes": [
+          "0xd25c820d3aee1c735c0fa62c36f4905632ab8c6988653b5b4134593b3209eb7f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Minnesota House speaker Lisa Demuth announced her bid for the Republican gubernatorial nomination in November 2025 and selected attorney Ryan Wilson as her running mate. [wiki-59005146-1355727123]\n\nThe contract concerns the overall winner of the August 11 Republican primary. It preserves the runoff and no-primary clauses. [wiki-59005146-1355727123]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xbbd623c4191ca76dec466507375d6df85b403b7e14f9cbd3d09f2c450ae0cd96",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "05cc9c44930e4fd23c94285cd462559a2123e4ed0a04aba6f0b45f483f24b70f",
+    "criteria_sha256": "d9b8e4c08753a58c4ecb6967bf244d81cdb59dee7f2ff213a2042dbe48e54a43",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-11T00:00:00Z",
+    "target_match_explanation": "Exact native rules and condition identify Lindell in the Minnesota Republican gubernatorial primary.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291456-1361467195",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1361467195&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/66c9013b4fe801d335b533e008c0a248743d2c9785dfdd560d587a6965ebb4ce.bin",
+        "payload_sha256": "66c9013b4fe801d335b533e008c0a248743d2c9785dfdd560d587a6965ebb4ce",
+        "retrieved_at_utc": "2026-11-23T01:05:23.561656+00:00",
+        "support_quotes": [
+          "*[[Mike Lindell]], founder and CEO of [[My Pillow, Inc.|My Pillow]]",
+          "Running mate: Phillip Parrish"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Minnesota gubernatorial election",
+        "wiki_page_id": 72291456,
+        "wiki_revision_id": 1361467195,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291456",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1361467195"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical election overview lists MyPillow founder Mike Lindell in the Republican field and names Phillip Parrish as his running mate.",
+        "source_ids": [
+          "wiki-72291456-1361467195"
+        ]
+      },
+      {
+        "text": "The contract concerns the overall winner of the August 11 Republican gubernatorial primary, including a runoff if required. A campaign announcement or party convention result does not determine that vote.",
+        "source_ids": [
+          "wiki-72291456-1361467195"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5abb9a7b2118",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xbbd623c4191ca76dec466507375d6df85b403b7e14f9cbd3d09f2c450ae0cd96&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/5abb9a7b211882b460cb78ccb4108e359e8c7d69f95ff04b3e79e360603d176c.bin",
+        "payload_sha256": "5abb9a7b211882b460cb78ccb4108e359e8c7d69f95ff04b3e79e360603d176c",
+        "retrieved_at_utc": "2026-11-23T01:04:50.329115+00:00",
+        "support_quotes": [
+          "0xbbd623c4191ca76dec466507375d6df85b403b7e14f9cbd3d09f2c450ae0cd96",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The historical election overview lists MyPillow founder Mike Lindell in the Republican field and names Phillip Parrish as his running mate. [wiki-72291456-1361467195]\n\nThe contract concerns the overall winner of the August 11 Republican gubernatorial primary, including a runoff if required. A campaign announcement or party convention result does not determine that vote. [wiki-72291456-1361467195]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x0f1843cae1fa85c263c1f8118554fcff73f8af53d58d0f9fa5283490e69a7d94",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "47f33e47f95ecb2d6e889ba893c2d1edb57bc895b7e5cf86ae48ae8dacd6627e",
+    "criteria_sha256": "efaf4c523d16127f85efba89e60849da6e864f88280c5638a3aa605312d1ec93",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-11T00:00:00Z",
+    "target_match_explanation": "Exact native rules and condition identify Barnes in the Wisconsin Democratic gubernatorial primary.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291495-1361806407",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1361806407&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/40221f587ba7dc51ae0b953db034328e7fac40f8360251b570a321be8bd9d336.bin",
+        "payload_sha256": "40221f587ba7dc51ae0b953db034328e7fac40f8360251b570a321be8bd9d336",
+        "retrieved_at_utc": "2026-11-23T01:05:24.140899+00:00",
+        "support_quotes": [
+          "*[[Mandela Barnes]], former [[Lieutenant Governor of Wisconsin|lieutenant governor]] (2019–2023)",
+          "nominee for U.S. Senate in [[2022 United States Senate election in Wisconsin|2022]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Wisconsin gubernatorial election",
+        "wiki_page_id": 72291495,
+        "wiki_revision_id": 1361806407,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291495",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1361806407"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical Democratic field lists Mandela Barnes, Wisconsin lieutenant governor from 2019 through 2023 and the party’s 2022 US Senate nominee.",
+        "source_ids": [
+          "wiki-72291495-1361806407"
+        ]
+      },
+      {
+        "text": "The August 11 contract concerns winning the Democratic gubernatorial primary, with its runoff and no-primary clauses preserved. The earlier Senate nomination provides political background.",
+        "source_ids": [
+          "wiki-72291495-1361806407"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-147869b67c57",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x0f1843cae1fa85c263c1f8118554fcff73f8af53d58d0f9fa5283490e69a7d94&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/147869b67c5787e36c5c656638793f367e6abbc3374f7e5967790930297adc91.bin",
+        "payload_sha256": "147869b67c5787e36c5c656638793f367e6abbc3374f7e5967790930297adc91",
+        "retrieved_at_utc": "2026-11-23T01:04:51.511330+00:00",
+        "support_quotes": [
+          "0x0f1843cae1fa85c263c1f8118554fcff73f8af53d58d0f9fa5283490e69a7d94",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The historical Democratic field lists Mandela Barnes, Wisconsin lieutenant governor from 2019 through 2023 and the party’s 2022 US Senate nominee. [wiki-72291495-1361806407]\n\nThe August 11 contract concerns winning the Democratic gubernatorial primary, with its runoff and no-primary clauses preserved. The earlier Senate nomination provides political background. [wiki-72291495-1361806407]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x201305cdb4e6a8c4b4c48f1e24835fce62fbfc75efd608255e36c7d504fde6c8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cd02bf67f58f2bc4094811bb3475ed4fa57369dda3723d3cb58b1dac15e1e5a9",
+    "criteria_sha256": "3008d228edb53568ece2d1ed311f5a92ed529bd0d079598ad5ddc023204ac602",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-02T00:00:00Z",
+    "target_match_explanation": "Exact native rules and condition identify Steen in the Iowa Republican gubernatorial primary.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291444-1353252553",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353252553&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/95ea1460bf6cb1460e693f7c6541e948c467c1f516e366c07e745d49e09e6870.bin",
+        "payload_sha256": "95ea1460bf6cb1460e693f7c6541e948c467c1f516e366c07e745d49e09e6870",
+        "retrieved_at_utc": "2026-11-23T01:05:24.856933+00:00",
+        "support_quotes": [
+          "Adam Steen, former director of the Iowa Department of Administrative Services (2021–2025)",
+          "State Rep. Dean Fisher endorses Adam Steen for Iowa governor"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Iowa gubernatorial election",
+        "wiki_page_id": 72291444,
+        "wiki_revision_id": 1353252553,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291444",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353252553"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical Iowa election overview lists Adam Steen, who directed the state Department of Administrative Services from 2021 to 2025. It records an endorsement from state representative Dean Fisher.",
+        "source_ids": [
+          "wiki-72291444-1353252553"
+        ]
+      },
+      {
+        "text": "The contract asks whether Steen wins the June 2 Republican gubernatorial primary, with the runoff and no-primary clauses preserved.",
+        "source_ids": [
+          "wiki-72291444-1353252553"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-43b2610eadf3",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x201305cdb4e6a8c4b4c48f1e24835fce62fbfc75efd608255e36c7d504fde6c8&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/43b2610eadf331e1aba94e9271a1b3bef1956e86672a4b82e2baf304d15c8dd7.bin",
+        "payload_sha256": "43b2610eadf331e1aba94e9271a1b3bef1956e86672a4b82e2baf304d15c8dd7",
+        "retrieved_at_utc": "2026-11-23T01:04:52.408493+00:00",
+        "support_quotes": [
+          "0x201305cdb4e6a8c4b4c48f1e24835fce62fbfc75efd608255e36c7d504fde6c8",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The historical Iowa election overview lists Adam Steen, who directed the state Department of Administrative Services from 2021 to 2025. It records an endorsement from state representative Dean Fisher. [wiki-72291444-1353252553]\n\nThe contract asks whether Steen wins the June 2 Republican gubernatorial primary, with the runoff and no-primary clauses preserved. [wiki-72291444-1353252553]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xa34f2fb5664f2cc079ba616597ab300bbbe6dd91e3d597f5bc45693c6ea20082",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "eee576c323bd85d714bee240d3ed410301d3375d983847034dc3597acb157616",
+    "criteria_sha256": "81e465cb59ffa229696f950a3afdf143125e6e75a02607e60877c7c0069c19be",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-01T00:00:00Z",
+    "target_match_explanation": "Exact native rules and condition identify Terlaje in the Guam Democratic primary for governor.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72396062-1357280141",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1357280141&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/61ea8abd2f64b5679811e5e7d9e9574823543f9692ec67f4e4231ed6e9a2251b.bin",
+        "payload_sha256": "61ea8abd2f64b5679811e5e7d9e9574823543f9692ec67f4e4231ed6e9a2251b",
+        "retrieved_at_utc": "2026-11-23T01:05:25.905903+00:00",
+        "support_quotes": [
+          "[[Therese Terlaje]], territorial legislator (2017–present) and former speaker of the [[Guam Legislature]]",
+          "| candidate={{ubl|[[Therese Terlaje]]|[[Sabina Perez]]}}"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Guam gubernatorial election",
+        "wiki_page_id": 72396062,
+        "wiki_revision_id": 1357280141,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72396062",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1357280141"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated Guam election overview identifies Therese Terlaje as a territorial legislator since 2017 and a former legislative speaker. It lists her ticket with Sabina Perez.",
+        "source_ids": [
+          "wiki-72396062-1357280141"
+        ]
+      },
+      {
+        "text": "The frozen contract covers the August 1 Democratic primary for governor, including any runoff.",
+        "source_ids": [
+          "wiki-72396062-1357280141"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f7d1b34689a0",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xa34f2fb5664f2cc079ba616597ab300bbbe6dd91e3d597f5bc45693c6ea20082&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/f7d1b34689a0829e2d3c1a5338a0813d3a414ef0996aa00b5eb2f638a29f1dae.bin",
+        "payload_sha256": "f7d1b34689a0829e2d3c1a5338a0813d3a414ef0996aa00b5eb2f638a29f1dae",
+        "retrieved_at_utc": "2026-11-23T01:04:52.958208+00:00",
+        "support_quotes": [
+          "0xa34f2fb5664f2cc079ba616597ab300bbbe6dd91e3d597f5bc45693c6ea20082",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated Guam election overview identifies Therese Terlaje as a territorial legislator since 2017 and a former legislative speaker. It lists her ticket with Sabina Perez. [wiki-72396062-1357280141]\n\nThe frozen contract covers the August 1 Democratic primary for governor, including any runoff. [wiki-72396062-1357280141]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x22776ecdacca07302e6cc578cdcf26df93b4233d5a8166cbf131cb32fec425b9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "97c0f66821620fa86773ecee6bfb4b62f4c5e4543aa8bebb113633d306a55172",
+    "criteria_sha256": "6481bc43c2147ff20d06eff7dcbb47c207f26d95d300b0865b94900f341e4359",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-06T00:00:00Z",
+    "target_match_explanation": "The exact condition and complete frozen rules concern Jerri Green in the Tennessee Democratic gubernatorial primary.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291484-1360236525",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360236525&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/620b5f47dd6595c4468c224713534729744cc81e3271e28e1284be0f53c4a552.bin",
+        "payload_sha256": "620b5f47dd6595c4468c224713534729744cc81e3271e28e1284be0f53c4a552",
+        "retrieved_at_utc": "2026-11-23T01:06:23.167829+00:00",
+        "support_quotes": [
+          "*Jerri Green, [[Memphis City Council|Memphis city council]]or from the 2nd district"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Tennessee gubernatorial election",
+        "wiki_page_id": 72291484,
+        "wiki_revision_id": 1360236525,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291484",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360236525"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned election overview lists Jerri Green in the gubernatorial field and identifies her as the Memphis city council member for District 2.",
+        "source_ids": [
+          "wiki-72291484-1360236525"
+        ]
+      },
+      {
+        "text": "The contract concerns the overall winner of the August 6 Tennessee Democratic gubernatorial primary and retains the runoff and cancellation clauses.",
+        "source_ids": [
+          "wiki-72291484-1360236525"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0b6c7c6646ec",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x22776ecdacca07302e6cc578cdcf26df93b4233d5a8166cbf131cb32fec425b9&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/0b6c7c6646ec25f23961fbbb5c170f1161794d3e228ce431ff8e0f7300c6659b.bin",
+        "payload_sha256": "0b6c7c6646ec25f23961fbbb5c170f1161794d3e228ce431ff8e0f7300c6659b",
+        "retrieved_at_utc": "2026-11-23T01:04:53.586147+00:00",
+        "support_quotes": [
+          "0x22776ecdacca07302e6cc578cdcf26df93b4233d5a8166cbf131cb32fec425b9",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned election overview lists Jerri Green in the gubernatorial field and identifies her as the Memphis city council member for District 2. [wiki-72291484-1360236525]\n\nThe contract concerns the overall winner of the August 6 Tennessee Democratic gubernatorial primary and retains the runoff and cancellation clauses. [wiki-72291484-1360236525]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7351fc78d06ad1bf25ee4e4f07d6e404451ba7ea062a4ce968ccdea9145a1ec3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "881cbac9c3022806453ecbd517ed06529c8cf42f63357a29dd13d853e695015f",
+    "criteria_sha256": "6481bc43c2147ff20d06eff7dcbb47c207f26d95d300b0865b94900f341e4359",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-06T00:00:00Z",
+    "target_match_explanation": "The exact condition and complete frozen rules concern Carnita Atwater in the Tennessee Democratic gubernatorial primary.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291484-1360236525",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360236525&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/620b5f47dd6595c4468c224713534729744cc81e3271e28e1284be0f53c4a552.bin",
+        "payload_sha256": "620b5f47dd6595c4468c224713534729744cc81e3271e28e1284be0f53c4a552",
+        "retrieved_at_utc": "2026-11-23T01:06:23.167829+00:00",
+        "support_quotes": [
+          "*Carnita Atwater, museum president, candidate for [[Governor of Tennessee|governor]] in [[2022 Tennessee gubernatorial election|2022]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Tennessee gubernatorial election",
+        "wiki_page_id": 72291484,
+        "wiki_revision_id": 1360236525,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291484",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360236525"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned election overview lists Carnita Atwater, a museum president who previously ran for governor in 2022.",
+        "source_ids": [
+          "wiki-72291484-1360236525"
+        ]
+      },
+      {
+        "text": "The contract concerns the overall winner of the August 6 Tennessee Democratic gubernatorial primary and retains the runoff and cancellation clauses.",
+        "source_ids": [
+          "wiki-72291484-1360236525"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a325d7fc870b",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7351fc78d06ad1bf25ee4e4f07d6e404451ba7ea062a4ce968ccdea9145a1ec3&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/a325d7fc870b9b515c4e63e16123e0dcdaf34e2e84e5dcb5b1c2c2d74b3b6404.bin",
+        "payload_sha256": "a325d7fc870b9b515c4e63e16123e0dcdaf34e2e84e5dcb5b1c2c2d74b3b6404",
+        "retrieved_at_utc": "2026-11-23T01:04:53.952505+00:00",
+        "support_quotes": [
+          "0x7351fc78d06ad1bf25ee4e4f07d6e404451ba7ea062a4ce968ccdea9145a1ec3",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned election overview lists Carnita Atwater, a museum president who previously ran for governor in 2022. [wiki-72291484-1360236525]\n\nThe contract concerns the overall winner of the August 6 Tennessee Democratic gubernatorial primary and retains the runoff and cancellation clauses. [wiki-72291484-1360236525]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xaeb57cf07ae50c2846d59f46f210b6269b8192afdd875ee7902e65e1ae64c23f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b9b5f632765cef3377e525ca492a83c18b9a4ac027821ecaabdff43d5d37e3ec",
+    "criteria_sha256": "3ba498853e02024a4643ea37f236be450ecf93876c3721b08d9c83d7bbc7c574",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-06T00:00:00Z",
+    "target_match_explanation": "The exact condition and complete frozen rules concern John Rose in the Tennessee Republican gubernatorial primary.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291484-1364442442",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1364442442&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5f3ebb88ba5d8b07ddb1487bb60c356375f77bbab9d82d9f356ee4874a610055.bin",
+        "payload_sha256": "5f3ebb88ba5d8b07ddb1487bb60c356375f77bbab9d82d9f356ee4874a610055",
+        "retrieved_at_utc": "2026-11-23T01:06:23.814151+00:00",
+        "support_quotes": [
+          "[[John Rose (Tennessee politician)|John Rose]], [[U.S. representative]] from {{ushr|TN|6}} (2019–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Tennessee gubernatorial election",
+        "wiki_page_id": 72291484,
+        "wiki_revision_id": 1364442442,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291484",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1364442442"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned election overview lists John Rose in the gubernatorial field and identifies his prior office as US representative for Tennessee’s sixth district since 2019.",
+        "source_ids": [
+          "wiki-72291484-1364442442"
+        ]
+      },
+      {
+        "text": "The contract concerns the overall winner of the August 6 Tennessee Republican gubernatorial primary and retains the runoff and cancellation clauses.",
+        "source_ids": [
+          "wiki-72291484-1364442442"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7b00906dff0c",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xaeb57cf07ae50c2846d59f46f210b6269b8192afdd875ee7902e65e1ae64c23f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/7b00906dff0c1e0ce3ef4d4becc97d3d371fa8498f7aa4991f26991e26ecf103.bin",
+        "payload_sha256": "7b00906dff0c1e0ce3ef4d4becc97d3d371fa8498f7aa4991f26991e26ecf103",
+        "retrieved_at_utc": "2026-11-23T01:04:54.428148+00:00",
+        "support_quotes": [
+          "0xaeb57cf07ae50c2846d59f46f210b6269b8192afdd875ee7902e65e1ae64c23f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned election overview lists John Rose in the gubernatorial field and identifies his prior office as US representative for Tennessee’s sixth district since 2019. [wiki-72291484-1364442442]\n\nThe contract concerns the overall winner of the August 6 Tennessee Republican gubernatorial primary and retains the runoff and cancellation clauses. [wiki-72291484-1364442442]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
