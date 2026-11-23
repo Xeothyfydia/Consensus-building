@@ -20530,5 +20530,322 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x173c9a8c124777f2efb35508135163727a9ae551bfb3233d06492d789ab8dbde",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "39736faaac2c53913a7dcfcd0670b597667538612c19aa5eef4d2f4b701554db",
+    "criteria_sha256": "1a61a8b0bbd17b96b19c18884d5e70baa7e9023755af1e4e609e74a85a6896bc",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-15T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules identify Chris Coons in the Democratic Senate nomination contest in Delaware.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-77009032-1367198486",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367198486&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/2dc1022a9726514834a6a062ab5ba7c5bbcd99f374a53ad8ca4a3cea00ec5e60.bin",
+        "payload_sha256": "2dc1022a9726514834a6a062ab5ba7c5bbcd99f374a53ad8ca4a3cea00ec5e60",
+        "retrieved_at_utc": "2026-11-23T01:09:42.071763+00:00",
+        "support_quotes": [
+          "will take place on September 15, 2026",
+          "[[Chris Coons]] is seeking a third full term",
+          "incumbent U.S. senator (2010–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Delaware",
+        "wiki_page_id": 77009032,
+        "wiki_revision_id": 1367198486,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "77009032",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367198486"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated Delaware overview lists Chris Coons as the sitting Democratic senator since 2010 and says he was seeking a third full term. It schedules the primary for September 15.",
+        "source_ids": [
+          "wiki-77009032-1367198486"
+        ]
+      },
+      {
+        "text": "The contract uses the winner of the Democratic Senate primary in Delaware and specifies Other if the primary does not take place. The primary determines the nomination for the later general election.",
+        "source_ids": [
+          "wiki-77009032-1367198486"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d01b77a764ea",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x173c9a8c124777f2efb35508135163727a9ae551bfb3233d06492d789ab8dbde&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d01b77a764eaaabbea0fda388741966028d5fbee8a342b3142353f832f1e31fd.bin",
+        "payload_sha256": "d01b77a764eaaabbea0fda388741966028d5fbee8a342b3142353f832f1e31fd",
+        "retrieved_at_utc": "2026-11-23T01:09:41.126466+00:00",
+        "support_quotes": [
+          "0x173c9a8c124777f2efb35508135163727a9ae551bfb3233d06492d789ab8dbde",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated Delaware overview lists Chris Coons as the sitting Democratic senator since 2010 and says he was seeking a third full term. It schedules the primary for September 15. [wiki-77009032-1367198486]\n\nThe contract uses the winner of the Democratic Senate primary in Delaware and specifies Other if the primary does not take place. The primary determines the nomination for the later general election. [wiki-77009032-1367198486]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xf78be595172a9db8c6323e1927aa44b2fa2d52805d97bf4a9664593b42326534",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "97995a44190e8b24030589fc009b9d314702bb13f62ac71bc10c723a5df5da2b",
+    "criteria_sha256": "3af9bf1b97bdc730c87f29b2a544e49020a7b9400305c9733d666ee1681c759c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-08T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules identify Chris Pappas in the Democratic Senate nomination contest in New Hampshire.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-74047015-1367197987",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367197987&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b6fd7a1a68c3490f6834dea27723bf8b50ca718c6e6890594ad1f67b79a39c47.bin",
+        "payload_sha256": "b6fd7a1a68c3490f6834dea27723bf8b50ca718c6e6890594ad1f67b79a39c47",
+        "retrieved_at_utc": "2026-11-23T01:09:43.401977+00:00",
+        "support_quotes": [
+          "will be held on September 8, 2026",
+          "[[Jeanne Shaheen]] declined to seek re-election to a fourth term",
+          "[[Chris Pappas (American politician)|Chris Pappas]], [[U.S. representative]] for {{ushr|NH|1}} (2019–present)",
+          "Progressive Manzur To Challenge Pappas in Dem Senate Primary"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in New Hampshire",
+        "wiki_page_id": 74047015,
+        "wiki_revision_id": 1367197987,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "74047015",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367197987"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated overview records Jeanne Shaheen’s decision to retire, lists first-district US representative Chris Pappas in the Democratic field, and cites Karishma Manzur’s challenge. It schedules the primary for September 8.",
+        "source_ids": [
+          "wiki-74047015-1367197987"
+        ]
+      },
+      {
+        "text": "The contract uses the winner of the Democratic Senate primary in New Hampshire and specifies Other if the primary does not take place. The primary determines the nomination for the later general election.",
+        "source_ids": [
+          "wiki-74047015-1367197987"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5b809ed41f07",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xf78be595172a9db8c6323e1927aa44b2fa2d52805d97bf4a9664593b42326534&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/5b809ed41f078af8c45e68800332cf8d9c074f572be8794b064a1eecc402811b.bin",
+        "payload_sha256": "5b809ed41f078af8c45e68800332cf8d9c074f572be8794b064a1eecc402811b",
+        "retrieved_at_utc": "2026-11-23T01:09:42.530537+00:00",
+        "support_quotes": [
+          "0xf78be595172a9db8c6323e1927aa44b2fa2d52805d97bf4a9664593b42326534",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated overview records Jeanne Shaheen’s decision to retire, lists first-district US representative Chris Pappas in the Democratic field, and cites Karishma Manzur’s challenge. It schedules the primary for September 8. [wiki-74047015-1367197987]\n\nThe contract uses the winner of the Democratic Senate primary in New Hampshire and specifies Other if the primary does not take place. The primary determines the nomination for the later general election. [wiki-74047015-1367197987]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x9743ef770e5caafc6a8676aaa87d4303908ebf31f42826cc152948964d0a05d7",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0d7b45eab0d56ac6d64b8ea94c9ae34e3499f2dc86b5640b872f2b41dbcf61fc",
+    "criteria_sha256": "81ba7888890242836e76ba90c5dcb1d1d39a3d36356ecea1c3b3e14a1c6eb566",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-18T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules identify Ashley B. Moody in the Republican Senate nomination contest in Florida.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78339621-1362408049",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1362408049&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/93e042dc273131472bd85b86263552007d19dc53920c117df52cf90583c4f9c6.bin",
+        "payload_sha256": "93e042dc273131472bd85b86263552007d19dc53920c117df52cf90583c4f9c6",
+        "retrieved_at_utc": "2026-11-23T01:09:44.386058+00:00",
+        "support_quotes": [
+          "will be held August 18, 2026",
+          "to finish the last two years of former",
+          "[[Ashley Moody]], incumbent U.S. senator (2025–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate special election in Florida",
+        "wiki_page_id": 78339621,
+        "wiki_revision_id": 1362408049,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78339621",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1362408049"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated Florida overview lists Ashley Moody as the incumbent US senator since 2025 and explains that the special election fills the final two years of Marco Rubio’s term. It schedules the primary for August 18.",
+        "source_ids": [
+          "wiki-78339621-1362408049"
+        ]
+      },
+      {
+        "text": "The contract uses the winner of the Republican Senate primary in Florida and specifies Other if the primary does not take place. The primary determines the nomination for the later general election.",
+        "source_ids": [
+          "wiki-78339621-1362408049"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-33a9d7bde2cc",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x9743ef770e5caafc6a8676aaa87d4303908ebf31f42826cc152948964d0a05d7&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/33a9d7bde2cc0f8690397726ae6d490773619c64ef52584b082b42db673a34d4.bin",
+        "payload_sha256": "33a9d7bde2cc0f8690397726ae6d490773619c64ef52584b082b42db673a34d4",
+        "retrieved_at_utc": "2026-11-23T01:09:43.763447+00:00",
+        "support_quotes": [
+          "0x9743ef770e5caafc6a8676aaa87d4303908ebf31f42826cc152948964d0a05d7",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated Florida overview lists Ashley Moody as the incumbent US senator since 2025 and explains that the special election fills the final two years of Marco Rubio’s term. It schedules the primary for August 18. [wiki-78339621-1362408049]\n\nThe contract uses the winner of the Republican Senate primary in Florida and specifies Other if the primary does not take place. The primary determines the nomination for the later general election. [wiki-78339621-1362408049]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x294cb485e8649a22ce12387104065729533d1b79db63b41f89ce5072429e08bf",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3bc3d8290edc0a04d51511cd747730935109bb8972d247e64c44f77c52b9c8d9",
+    "criteria_sha256": "52ae41cb83492ced36db8e4f4a2fbdf66e43ef5cd6e7e114628c17ed09482fe9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-15T00:00:00Z",
+    "target_match_explanation": "The exact native condition and frozen rules identify John Shulli in the Republican Senate nomination contest in Delaware.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-77009032-1369022313",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1369022313&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/48fe887dad8958476e9cb3405dfb6d8ed1bc65da57b5b02a3b687e04ad260317.bin",
+        "payload_sha256": "48fe887dad8958476e9cb3405dfb6d8ed1bc65da57b5b02a3b687e04ad260317",
+        "retrieved_at_utc": "2026-11-23T01:10:23.947179+00:00",
+        "support_quotes": [
+          "will take place on September 15, 2026",
+          "*John Shulli, instructor at the [[U.S. Army War College]]",
+          "John Shulli, U.S. Senate"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Delaware",
+        "wiki_page_id": 77009032,
+        "wiki_revision_id": 1369022313,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "77009032",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1369022313"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated Delaware overview lists John Shulli, an instructor at the US Army War College, among the Republican Senate contenders and schedules the primary for September 15.",
+        "source_ids": [
+          "wiki-77009032-1369022313"
+        ]
+      },
+      {
+        "text": "The contract uses the winner of the Republican Senate primary in Delaware and specifies Other if the primary does not take place. The primary determines the nomination for the later general election.",
+        "source_ids": [
+          "wiki-77009032-1369022313"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b6a18cdc645d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x294cb485e8649a22ce12387104065729533d1b79db63b41f89ce5072429e08bf&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b6a18cdc645de8973443177d71b939a6048ecd22815e3a23a854725b81d2441d.bin",
+        "payload_sha256": "b6a18cdc645de8973443177d71b939a6048ecd22815e3a23a854725b81d2441d",
+        "retrieved_at_utc": "2026-11-23T01:10:35.872610+00:00",
+        "support_quotes": [
+          "0x294cb485e8649a22ce12387104065729533d1b79db63b41f89ce5072429e08bf",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The dated Delaware overview lists John Shulli, an instructor at the US Army War College, among the Republican Senate contenders and schedules the primary for September 15. [wiki-77009032-1369022313]\n\nThe contract uses the winner of the Republican Senate primary in Delaware and specifies Other if the primary does not take place. The primary determines the nomination for the later general election. [wiki-77009032-1369022313]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
