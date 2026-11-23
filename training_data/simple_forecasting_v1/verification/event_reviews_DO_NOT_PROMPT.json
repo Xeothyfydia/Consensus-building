@@ -24461,5 +24461,140 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b803cb7ba7f1c701d5c66986bb5bdc382be1514ae854ed5771c81e554178fbca",
+    "criteria_sha256": "a88a9f2f2542409457224325c1d2c2ebb7dd5b206b6c201522691d931f22ad92",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native market concerns Doris Matsui winning the 2026 CA-07 House race. The documented calendar erratum corrects only the descriptive date.",
+    "outcome_explanation": "The market explicitly settled Yes.",
+    "background_sufficiency_explanation": "Official pre-forecast map documents and a pinned candidate biography supply dated district and candidate context.",
+    "context_coverage_level": "candidate_and_redistricting_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-4920f3732525",
+        "source_url": "https://vig.cdn.sos.ca.gov/2025/special/pdf/complete-vig.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4920f3732525e7540420cd328a8e3adc492ae56b117471b5178ebe2307939b13.bin",
+        "payload_sha256": "4920f3732525e7540420cd328a8e3adc492ae56b117471b5178ebe2307939b13",
+        "retrieved_at_utc": "2026-11-20T05:56:11.650345+00:00",
+        "support_quotes": [
+          "17th day of September, 2025",
+          "starting in 2026",
+          "2030"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "California 2025 statewide special-election official voter guide",
+        "publication_date_quote": "17th day of September, 2025",
+        "available_at_utc": "2025-11-05T00:00:00Z",
+        "availability_explanation": "Official voter guide certified September 17 for distribution before the November 4, 2025 election; fixed 2025 document edition."
+      },
+      {
+        "source_id": "fetched-e6926bcd91d6",
+        "source_url": "https://elections.cdn.sos.ca.gov/sov/2025-special/sov/complete-sov.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e6926bcd91d6b6ec5ab1afcd3d98cb16f8d55c584d0370ef977e5d0076487d41.bin",
+        "payload_sha256": "e6926bcd91d6b6ec5ab1afcd3d98cb16f8d55c584d0370ef977e5d0076487d41",
+        "retrieved_at_utc": "2026-11-20T05:56:52.003188+00:00",
+        "support_quotes": [
+          "12 day of December, 2025",
+          "The following proposed law was approved by voters",
+          "7,453,339",
+          "64.4%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "California November 4, 2025 statewide special-election certified Statement of Vote",
+        "publication_date_quote": "12 day of December, 2025",
+        "available_at_utc": "2026-01-01T00:00:00Z",
+        "availability_explanation": "Fixed official 2025 election report with December 12, 2025 certification and matching 2025 PDF creation metadata; conservative beginning-of-2026 availability bound, not a claimed exact posting hour."
+      },
+      {
+        "source_id": "wiki-1548355-1377867993",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1377867993&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c284257a608fc072aae0cc8346987c6204999ddda346e2a446545e0ac8044dc4.bin",
+        "payload_sha256": "c284257a608fc072aae0cc8346987c6204999ddda346e2a446545e0ac8044dc4",
+        "retrieved_at_utc": "2026-11-23T01:43:53.945017+00:00",
+        "support_quotes": [
+          "{{ushr|CA|7|C}} (2023–present)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Doris Matsui",
+        "wiki_page_id": 1548355,
+        "wiki_revision_id": 1377867993,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "1548355",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1377867993"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "California’s official 2025 special-election voter guide described Proposition 50 as authorizing temporary congressional district maps starting with the 2026 elections and continuing through the 2030 cycle, after which the independent commission would resume drawing maps. This is structural context for a 2026 district-party forecast: the district number should not automatically be assumed to describe the same geography or incumbent as in the prior election.",
+        "source_ids": [
+          "fetched-4920f3732525"
+        ]
+      },
+      {
+        "text": "The Secretary of State’s certified statement for the November 4, 2025 special election records Proposition 50 as approved with 7,453,339 Yes votes, or 64.4%. This prior-year result was known before the 2026 forecast. It establishes the map-change context, not the winner of any 2026 House race. No old-district incumbent, constituency polling or candidate advantage is inferred for the redrawn district.",
+        "source_ids": [
+          "fetched-e6926bcd91d6"
+        ]
+      },
+      {
+        "text": "The pinned biography records that Doris Matsui represented a district numbered CA-07 from 2023. Proposition 50 changed the maps for 2026, so the earlier office does not establish the boundaries of the new district.",
+        "source_ids": [
+          "wiki-1548355-1377867993",
+          "fetched-4920f3732525"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2fe92a1cfeec",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/2fe92a1cfeecdffe9c077729660deb1ca5ea294adbdc022b946c726978aac4c3.bin",
+        "payload_sha256": "2fe92a1cfeecdffe9c077729660deb1ca5ea294adbdc022b946c726978aac4c3",
+        "retrieved_at_utc": "2026-11-23T01:43:53.349065+00:00",
+        "support_quotes": [
+          "0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "California’s official 2025 special-election voter guide described Proposition 50 as authorizing temporary congressional district maps starting with the 2026 elections and continuing through the 2030 cycle, after which the independent commission would resume drawing maps. This is structural context for a 2026 district-party forecast: the district number should not automatically be assumed to describe the same geography or incumbent as in the prior election. [fetched-4920f3732525]\n\nThe Secretary of State’s certified statement for the November 4, 2025 special election records Proposition 50 as approved with 7,453,339 Yes votes, or 64.4%. This prior-year result was known before the 2026 forecast. It establishes the map-change context, not the winner of any 2026 House race. No old-district incumbent, constituency polling or candidate advantage is inferred for the redrawn district. [fetched-e6926bcd91d6]\n\nThe pinned biography records that Doris Matsui represented a district numbered CA-07 from 2023. Proposition 50 changed the maps for 2026, so the earlier office does not establish the boundaries of the new district. [wiki-1548355-1377867993, fetched-4920f3732525]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ],
+    "criteria_erratum": {
+      "kind": "us_house_2026_calendar_typo",
+      "corrected_resolution_criteria": "This market will resolve according to the individual who wins the CA-07 congressional district seat in the U.S. House of Representatives in the 2026 midterm elections. The midterm elections will take place on November 3, 2026.\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the United States government, specifically the Federal Election Commission (https://www.fec.gov/).",
+      "supporting_sources": [
+        {
+          "source_id": "fetched-ecad32a83ebd",
+          "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title2/pdf/USCODE-2024-title2-chap1-sec7.pdf",
+          "payload_file": "work/simple_forecasting/verification_sources/ecad32a83ebd2e325257087a4f83061189d01ec81f71c03060fff5ea2fcca955.bin",
+          "payload_sha256": "ecad32a83ebd2e325257087a4f83061189d01ec81f71c03060fff5ea2fcca955",
+          "retrieved_at_utc": "2026-11-20T05:53:11.984803+00:00",
+          "support_quotes": [
+            "§ 7. Time of election",
+            "The Tuesday next after the 1st Monday in No-"
+          ]
+        }
+      ],
+      "explanation": "The federal election statute fixes Election Day on November 3, 2026. The native and frozen market texts both contain the descriptive date typo. The named CA-07 midterm race and all substantive criteria agree."
+    }
   }
 ]
