@@ -4,6 +4,21 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'braun': (
+        'John Braun advance to the general election', '2026 United States House of Representatives elections in Washington',
+        ['[[John Braun]] (Republican), minority leader of the [[Washington Senate]]',
+         'State Sen. John Braun will challenge U.S. Rep. Marie Gluesenkamp Perez'],
+        ['The pinned Washington election overview identifies John Braun as the Republican state Senate minority leader and cites 2025 coverage of his challenge to incumbent Marie Gluesenkamp Perez. The frozen rules specify an August 4 top-two primary in WA-03.'],
+        '2026-08-04T00:00:00Z',
+        'The original rules cover advancement from the nonpartisan WA-03 primary to the general election.'),
+    'bilzerian': (
+        'Dan Bilzerian be the Republican nominee', 'Dan Bilzerian',
+        ["In April 2026, Bilzerian announced that he would be running in the Republican primary for Florida's 6th congressional district against incumbent Representative Randy Fine.",
+         'BILZERIAN, DANIEL BRANDON - FEC'],
+        ['The pinned biography cites Dan Bilzerian’s FEC candidate record and records his April 2026 announcement that he would challenge incumbent Randy Fine for the FL-06 Republican nomination. The frozen rules schedule the primary for August 18.'],
+        '2026-08-18T00:00:00Z',
+        'The original rules cover the FL-06 Republican nomination and preserve the post-nomination replacement clause.'),
+
     'blake': (
         'Michael Blake be the Democratic nominee', '2026 United States House of Representatives elections in New York',
         ["[[Michael Blake (politician)|Michael Blake]], former [[New York state assembly|state assemblymember]]",

@@ -23082,5 +23082,149 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x619165fe3568255c0a048d9350b5011c19f17bcec0474e867a1a983e6411ceff",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "38d3d74d0b7fecec9558c67cf168b8ac0b4d9ab5d4359afdf9b2278b88b36c88",
+    "criteria_sha256": "b0da334ef47f4702db0c90f4d97116aabc1dc78d0a357d7dd52175d29f4eca0c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The original rules cover advancement from the nonpartisan WA-03 primary to the general election.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78641801-1353326749",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353326749&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/95a1d3b5fa6a50aef78c100144d9c742b38791ac5c19e8248cadba4b28948f2f.bin",
+        "payload_sha256": "95a1d3b5fa6a50aef78c100144d9c742b38791ac5c19e8248cadba4b28948f2f",
+        "retrieved_at_utc": "2026-11-23T01:51:06.015156+00:00",
+        "support_quotes": [
+          "[[John Braun]] (Republican), minority leader of the [[Washington Senate]]",
+          "State Sen. John Braun will challenge U.S. Rep. Marie Gluesenkamp Perez"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Washington",
+        "wiki_page_id": 78641801,
+        "wiki_revision_id": 1353326749,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78641801",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353326749"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned Washington election overview identifies John Braun as the Republican state Senate minority leader and cites 2025 coverage of his challenge to incumbent Marie Gluesenkamp Perez. The frozen rules specify an August 4 top-two primary in WA-03.",
+        "source_ids": [
+          "wiki-78641801-1353326749"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-01f28c534a60",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x619165fe3568255c0a048d9350b5011c19f17bcec0474e867a1a983e6411ceff&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/01f28c534a60686f097269eaa7ffc8b96b291212d0d7688bff10e2b981d9cf16.bin",
+        "payload_sha256": "01f28c534a60686f097269eaa7ffc8b96b291212d0d7688bff10e2b981d9cf16",
+        "retrieved_at_utc": "2026-11-23T01:41:09.768135+00:00",
+        "support_quotes": [
+          "0x619165fe3568255c0a048d9350b5011c19f17bcec0474e867a1a983e6411ceff",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned Washington election overview identifies John Braun as the Republican state Senate minority leader and cites 2025 coverage of his challenge to incumbent Marie Gluesenkamp Perez. The frozen rules specify an August 4 top-two primary in WA-03. [wiki-78641801-1353326749]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xfcdd3c3c0b496d86b67f302333ca2bcf80fa5258c1b8d85922907815be7ea3b6",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f26fa101e8c7dc7d7d3e4de53ba399eea7a4996fb98860eacd99228bfea19308",
+    "criteria_sha256": "90434cc8bd5b6da20f673fc71febf0cb51466271b2895c410aed473663208b8a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-18T00:00:00Z",
+    "target_match_explanation": "The original rules cover the FL-06 Republican nomination and preserve the post-nomination replacement clause.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-40695760-1363675859",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1363675859&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/6d72c0d99f0436b846031673988a2eb0319f4bec94eb04d7d7f6c0838bdc2996.bin",
+        "payload_sha256": "6d72c0d99f0436b846031673988a2eb0319f4bec94eb04d7d7f6c0838bdc2996",
+        "retrieved_at_utc": "2026-11-23T01:51:07.053224+00:00",
+        "support_quotes": [
+          "In April 2026, Bilzerian announced that he would be running in the Republican primary for Florida's 6th congressional district against incumbent Representative Randy Fine.",
+          "BILZERIAN, DANIEL BRANDON - FEC"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Dan Bilzerian",
+        "wiki_page_id": 40695760,
+        "wiki_revision_id": 1363675859,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "40695760",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1363675859"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography cites Dan Bilzerian’s FEC candidate record and records his April 2026 announcement that he would challenge incumbent Randy Fine for the FL-06 Republican nomination. The frozen rules schedule the primary for August 18.",
+        "source_ids": [
+          "wiki-40695760-1363675859"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4e19eacd3fc1",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xfcdd3c3c0b496d86b67f302333ca2bcf80fa5258c1b8d85922907815be7ea3b6&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4e19eacd3fc1248f3b67a1b2ac65fc373fdba927b8b0a2ee620378d057916bce.bin",
+        "payload_sha256": "4e19eacd3fc1248f3b67a1b2ac65fc373fdba927b8b0a2ee620378d057916bce",
+        "retrieved_at_utc": "2026-11-23T01:51:06.552763+00:00",
+        "support_quotes": [
+          "0xfcdd3c3c0b496d86b67f302333ca2bcf80fa5258c1b8d85922907815be7ea3b6",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography cites Dan Bilzerian’s FEC candidate record and records his April 2026 announcement that he would challenge incumbent Randy Fine for the FL-06 Republican nomination. The frozen rules schedule the primary for August 18. [wiki-40695760-1363675859]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
