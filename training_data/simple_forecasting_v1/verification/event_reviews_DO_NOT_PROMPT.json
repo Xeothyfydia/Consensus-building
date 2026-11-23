@@ -22866,5 +22866,221 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x1522a8bc6e0edaec715b93b1bb35558ff56906ede6bcbe55282267a8a167fa64",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4b21db7f7364475662204a94f44d56dc7cef6a29a5787bb226a73ae3a2aa4c94",
+    "criteria_sha256": "270cc6946211bd89d505c378a127cf57060a7f0d9049092ef4ca0ddf1709da3b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-23T00:00:00Z",
+    "target_match_explanation": "The exact rules concern the NY-15 Democratic nomination.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78594668-1353383540",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353383540&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c5ecdf0f132de913eb9866082f86e1fa17479f3fa9a6a592ac8210c34c3848a9.bin",
+        "payload_sha256": "c5ecdf0f132de913eb9866082f86e1fa17479f3fa9a6a592ac8210c34c3848a9",
+        "retrieved_at_utc": "2026-11-23T01:38:53.653762+00:00",
+        "support_quotes": [
+          "[[Michael Blake (politician)|Michael Blake]], former [[New York state assembly|state assemblymember]]",
+          "UNITE HERE Local 100 union endorses Michael Blake over Ritchie Torres for NY-15"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in New York",
+        "wiki_page_id": 78594668,
+        "wiki_revision_id": 1353383540,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78594668",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353383540"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview lists former state assemblymember Michael Blake in the NY-15 Democratic field and cites reporting that UNITE HERE Local 100 endorsed him over Ritchie Torres. The contract covers the June 23 Democratic nomination.",
+        "source_ids": [
+          "wiki-78594668-1353383540"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4e44480c425e",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1522a8bc6e0edaec715b93b1bb35558ff56906ede6bcbe55282267a8a167fa64&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4e44480c425e763dc3dd6f25405e8a9f446e523c36f88abbe4412549e2e6c314.bin",
+        "payload_sha256": "4e44480c425e763dc3dd6f25405e8a9f446e523c36f88abbe4412549e2e6c314",
+        "retrieved_at_utc": "2026-11-23T01:48:14.367483+00:00",
+        "support_quotes": [
+          "0x1522a8bc6e0edaec715b93b1bb35558ff56906ede6bcbe55282267a8a167fa64",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview lists former state assemblymember Michael Blake in the NY-15 Democratic field and cites reporting that UNITE HERE Local 100 endorsed him over Ritchie Torres. The contract covers the June 23 Democratic nomination. [wiki-78594668-1353383540]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xbeaf469ddc59c3aea0d6c7690eb70b69e3077a9d059f79859130636993ca4f98",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3083aac43851c105a06cac3f609b94d85700e188823ad1a726b9ea950be465cb",
+    "criteria_sha256": "e2e8528ce960aaa700822a5917de3e354d28d82d3fa81a5b86003e870a494d86",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-04T00:00:00Z",
+    "target_match_explanation": "The exact rules concern the MO-06 Republican nomination.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79317975-1352977952",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352977952&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/cdb35e0f367d41ad8715019fb0f141697b3d4178c1eaf51115dae334a051dc55.bin",
+        "payload_sha256": "cdb35e0f367d41ad8715019fb0f141697b3d4178c1eaf51115dae334a051dc55",
+        "retrieved_at_utc": "2026-11-23T01:48:15.639148+00:00",
+        "support_quotes": [
+          "[[Chris Stigall]], radio show host",
+          "Missouri U.S. Rep. Sam Graves to retire"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Missouri",
+        "wiki_page_id": 79317975,
+        "wiki_revision_id": 1352977952,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79317975",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352977952"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview identifies radio host Chris Stigall in the MO-06 Republican field and cites coverage of Sam Graves’s retirement and the race for the open seat. The market specifies an August 4 primary.",
+        "source_ids": [
+          "wiki-79317975-1352977952"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4c78f42d8406",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xbeaf469ddc59c3aea0d6c7690eb70b69e3077a9d059f79859130636993ca4f98&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/4c78f42d8406edd4ef77a53dfa26c76a660b228b1b69e7f6d0806740535b85bc.bin",
+        "payload_sha256": "4c78f42d8406edd4ef77a53dfa26c76a660b228b1b69e7f6d0806740535b85bc",
+        "retrieved_at_utc": "2026-11-23T01:48:14.717934+00:00",
+        "support_quotes": [
+          "0xbeaf469ddc59c3aea0d6c7690eb70b69e3077a9d059f79859130636993ca4f98",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview identifies radio host Chris Stigall in the MO-06 Republican field and cites coverage of Sam Graves’s retirement and the race for the open seat. The market specifies an August 4 primary. [wiki-79317975-1352977952]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xde1bcc66938e7784e7dff73e6801ae6a4d70a01992211de2fdce1ae065faa31e",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "af4984532032e6ff4d0973a25e34f0f74a1f2b34bc6daba3ba1f1b71dff1525b",
+    "criteria_sha256": "701e8f7343b3e1d977fc04be07e3c6693fb028f36289884e53adfac8dca5a46f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-18T00:00:00Z",
+    "target_match_explanation": "The exact rules concern the FL-20 Democratic nomination.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78461749-1358129266",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358129266&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/eb6543d50d14b73480add225eb3304998b99c404246803088bc53a08d89de9b8.bin",
+        "payload_sha256": "eb6543d50d14b73480add225eb3304998b99c404246803088bc53a08d89de9b8",
+        "retrieved_at_utc": "2026-11-23T01:48:30.497082+00:00",
+        "support_quotes": [
+          "Elijah Manley, substitute teacher and activist",
+          "Broward Activist Elijah Manley Officially Challenging Rep. Cherfilus-McCormick in 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Florida",
+        "wiki_page_id": 78461749,
+        "wiki_revision_id": 1358129266,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78461749",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358129266"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview lists substitute teacher and activist Elijah Manley in the FL-20 Democratic field and cites February 2025 reporting on his challenge to Sheila Cherfilus-McCormick. The contract specifies an August 18 primary.",
+        "source_ids": [
+          "wiki-78461749-1358129266"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-eeb4e0a378e8",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xde1bcc66938e7784e7dff73e6801ae6a4d70a01992211de2fdce1ae065faa31e&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/eeb4e0a378e89fedfa0df941036b2e667ce62253a0b637756bfc88123a1480bf.bin",
+        "payload_sha256": "eeb4e0a378e89fedfa0df941036b2e667ce62253a0b637756bfc88123a1480bf",
+        "retrieved_at_utc": "2026-11-23T01:48:16.137586+00:00",
+        "support_quotes": [
+          "0xde1bcc66938e7784e7dff73e6801ae6a4d70a01992211de2fdce1ae065faa31e",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview lists substitute teacher and activist Elijah Manley in the FL-20 Democratic field and cites February 2025 reporting on his challenge to Sheila Cherfilus-McCormick. The contract specifies an August 18 primary. [wiki-78461749-1358129266]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

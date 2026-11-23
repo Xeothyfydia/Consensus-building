@@ -4,6 +4,24 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'blake': (
+        'Michael Blake be the Democratic nominee', '2026 United States House of Representatives elections in New York',
+        ["[[Michael Blake (politician)|Michael Blake]], former [[New York state assembly|state assemblymember]]",
+         'UNITE HERE Local 100 union endorses Michael Blake over Ritchie Torres for NY-15'],
+        ['The pre-forecast overview lists former state assemblymember Michael Blake in the NY-15 Democratic field and cites reporting that UNITE HERE Local 100 endorsed him over Ritchie Torres. The contract covers the June 23 Democratic nomination.'],
+        '2026-06-23T00:00:00Z', 'The exact rules concern the NY-15 Democratic nomination.'),
+    'stigall': (
+        'Chris Stigall be the Republican nominee', '2026 United States House of Representatives elections in Missouri',
+        ['[[Chris Stigall]], radio show host', 'Missouri U.S. Rep. Sam Graves to retire'],
+        ['The pre-forecast overview identifies radio host Chris Stigall in the MO-06 Republican field and cites coverage of Sam Graves’s retirement and the race for the open seat. The market specifies an August 4 primary.'],
+        '2026-08-04T00:00:00Z', 'The exact rules concern the MO-06 Republican nomination.'),
+    'manley': (
+        'Elijah Manley be the Democratic nominee', '2026 United States House of Representatives elections in Florida',
+        ['Elijah Manley, substitute teacher and activist',
+         'Broward Activist Elijah Manley Officially Challenging Rep. Cherfilus-McCormick in 2026'],
+        ['The pre-forecast overview lists substitute teacher and activist Elijah Manley in the FL-20 Democratic field and cites February 2025 reporting on his challenge to Sheila Cherfilus-McCormick. The contract specifies an August 18 primary.'],
+        '2026-08-18T00:00:00Z', 'The exact rules concern the FL-20 Democratic nomination.'),
+
     'tedford': (
         'Mark Tedford be the Republican nominee', 'Mark Tedford',
         ['|district    = 69th', '|term_start  = November 16, 2022',
