@@ -25890,5 +25890,103 @@
     "limitations": [
       "Negative label is supported by the declaration inventory and the official continuation notice."
     ]
+  },
+  {
+    "event_key": "metaculus:44414",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d7a95ab4c6b20bfae52ded764092462d00a08e41f0665953177c9599562ea3f6",
+    "criteria_sha256": "4358328a11b326cfdc421bf94f30712edb8cbf2a1049c4487d88eff2761fc9e2",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The archived rules require a Form 1 filing for a Carlson-founded or co-founded party after July 3 and before September 1.",
+    "outcome_explanation": "The FEC party-committee Form 1 search returned 33 records within the window. Review of the list and the potentially ambiguous new filings did not identify a Carlson-founded party, supporting No.",
+    "background_sufficiency_explanation": "The dated report establishes the publicly discussed third-party proposal.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "fetched-02aac3227832",
+        "source_url": "https://www.theguardian.com/us-news/2026/jul/02/tucker-carlson-new-political-party-idea-interview",
+        "payload_file": "work/simple_forecasting/verification_sources/02aac3227832d07c06d01e7f7afe1a61c112cb77707a665d31c7098e20d1dff0.bin",
+        "payload_sha256": "02aac3227832d07c06d01e7f7afe1a61c112cb77707a665d31c7098e20d1dff0",
+        "retrieved_at_utc": "2026-11-23T07:15:39.287941+00:00",
+        "support_quotes": [
+          "Thu 2 Jul 2026",
+          "help build a third party"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "Thu 2 Jul 2026",
+        "available_at_utc": "2026-07-03T00:00:00Z",
+        "document_identity": "Guardian July 2 dated report of Carlson interview"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The July 2 report quotes Tucker Carlson saying he would help build a third party. The forecast asks whether a party he founded or co-founded formally filed a Statement of Organization with the FEC during the specified period.",
+        "source_ids": [
+          "fetched-02aac3227832"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1d572bb8f7ad",
+        "source_url": "https://api.open.fec.gov/v1/filings/?api_key=DEMO_KEY&form_type=F1&committee_type=X&committee_type=Y&min_receipt_date=2026-07-04&max_receipt_date=2026-08-31&per_page=100",
+        "payload_file": "work/simple_forecasting/verification_sources/1d572bb8f7ad7d5a79aa3d8af1fafc4c7d23e96f6ca2d213d33084048730e031.bin",
+        "payload_sha256": "1d572bb8f7ad7d5a79aa3d8af1fafc4c7d23e96f6ca2d213d33084048730e031",
+        "retrieved_at_utc": "2026-11-23T07:15:40.163641+00:00",
+        "support_quotes": [
+          "AMERICA FIRST PARTY",
+          "US MAJORITY PARTY",
+          "TEAM GREEN"
+        ]
+      },
+      {
+        "source_id": "fetched-ef1b25cdf996",
+        "source_url": "https://docquery.fec.gov/pdf/490/202608289904046490/202608289904046490.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/ef1b25cdf9969e6d9cab0f3c4c35839be0bc49994279cea0ce499c81998e8b44.bin",
+        "payload_sha256": "ef1b25cdf9969e6d9cab0f3c4c35839be0bc49994279cea0ce499c81998e8b44",
+        "retrieved_at_utc": "2026-11-23T07:15:40.742412+00:00",
+        "support_quotes": [
+          "Cartier, John"
+        ]
+      },
+      {
+        "source_id": "fetched-099a9d720a13",
+        "source_url": "https://docquery.fec.gov/pdf/148/202608029899313148/202608029899313148.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/099a9d720a1309794fa0c37aa0b0a224c2dad108078f8ccc2b57e2d5770a784b.bin",
+        "payload_sha256": "099a9d720a1309794fa0c37aa0b0a224c2dad108078f8ccc2b57e2d5770a784b",
+        "retrieved_at_utc": "2026-11-23T07:15:41.142988+00:00",
+        "support_quotes": [
+          "HYNES, Randell"
+        ]
+      },
+      {
+        "source_id": "fetched-3a027566b82a",
+        "source_url": "https://docquery.fec.gov/pdf/866/202607159875041866/202607159875041866.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/3a027566b82a7848d556caec51dbe3b97cee0a68b4d397f469334756b418a66b.bin",
+        "payload_sha256": "3a027566b82a7848d556caec51dbe3b97cee0a68b4d397f469334756b418a66b",
+        "retrieved_at_utc": "2026-11-23T07:15:41.299413+00:00",
+        "support_quotes": [
+          "SDSD, DSDS"
+        ]
+      },
+      {
+        "source_id": "fetched-90d15061fa9b",
+        "source_url": "https://docquery.fec.gov/pdf/277/202607069874770277/202607069874770277.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/90d15061fa9b8a6fc1f640e3fcebd4a8680e0941e24367c34aab2d8616b9ca64.bin",
+        "payload_sha256": "90d15061fa9b8a6fc1f640e3fcebd4a8680e0941e24367c34aab2d8616b9ca64",
+        "retrieved_at_utc": "2026-11-23T07:15:41.522554+00:00",
+        "support_quotes": [
+          "Lambright, Ellen"
+        ]
+      }
+    ],
+    "verified_background": "The July 2 report quotes Tucker Carlson saying he would help build a third party. The forecast asks whether a party he founded or co-founded formally filed a Statement of Organization with the FEC during the specified period. [fetched-02aac3227832]",
+    "limitations": [
+      "The negative label is based on the public processed FEC party-committee filing index and inspection of ambiguous filings. Form 1 does not contain a dedicated founder field."
+    ]
   }
 ]
