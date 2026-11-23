@@ -27485,5 +27485,79 @@
     "limitations": [
       "The global research dataset snapshot ends August 29. Later African reporting covers the rest of the window; a complete independent audit of every Latin American jurisdiction was outside this review."
     ]
+  },
+  {
+    "event_key": "polymarket:0x729e6b80e055d18a38a801a195a668488cc35afe00c47bf403d83718a94649b8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "165c7e2f557b6c2c888c89e7c645acf445ed0b4598a15759f51a8143cbfb9774",
+    "criteria_sha256": "b300ef06695050521ba7c0b0caeea74de03a3ca95e598572a1c540f3904b207e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-08T00:00:00Z",
+    "target_match_explanation": "The original native contract concerns the FL-23 nomination. The state qualifying period began after the June 7 forecast. The eventual FL-25 filing and campaign must not be confused with winning FL-23.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78461749-1358129266",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358129266&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/eb6543d50d14b73480add225eb3304998b99c404246803088bc53a08d89de9b8.bin",
+        "payload_sha256": "eb6543d50d14b73480add225eb3304998b99c404246803088bc53a08d89de9b8",
+        "retrieved_at_utc": "2026-11-23T01:48:30.497082+00:00",
+        "support_quotes": [
+          "[[Jared Moskowitz]], incumbent U.S. representative from the 23rd district ''(running in the 25th district)''",
+          "Jared Moskowitz officially launches re-election campaign in new CD 25",
+          "date=May 28, 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States House of Representatives elections in Florida",
+        "wiki_page_id": 78461749,
+        "wiki_revision_id": 1358129266,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78461749",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358129266"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview records that Jared Moskowitz held the FL-23 seat under the prior map and announced a reelection campaign in redrawn FL-25 in May. The forecast was made before Florida’s June 8–12 congressional qualifying period. A campaign announcement was distinct from completed ballot qualification.",
+        "source_ids": [
+          "wiki-78461749-1358129266"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5db64388c94a",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x729e6b80e055d18a38a801a195a668488cc35afe00c47bf403d83718a94649b8&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/5db64388c94ae3e9c6182cc77c7ead576b5ce6620ca219394587d7656700cc26.bin",
+        "payload_sha256": "5db64388c94ae3e9c6182cc77c7ead576b5ce6620ca219394587d7656700cc26",
+        "retrieved_at_utc": "2026-11-23T01:30:16.185035+00:00",
+        "support_quotes": [
+          "0x729e6b80e055d18a38a801a195a668488cc35afe00c47bf403d83718a94649b8",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview records that Jared Moskowitz held the FL-23 seat under the prior map and announced a reelection campaign in redrawn FL-25 in May. The forecast was made before Florida’s June 8–12 congressional qualifying period. A campaign announcement was distinct from completed ballot qualification. [wiki-78461749-1358129266]",
+    "limitations": [
+      "The federal qualifying handbook independently confirms the June 12 deadline. The rule uses the original FL-23 primary and not the result of the FL-25 race.",
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
