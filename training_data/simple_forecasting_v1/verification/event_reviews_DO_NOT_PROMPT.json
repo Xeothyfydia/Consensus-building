@@ -25988,5 +25988,212 @@
     "limitations": [
       "The negative label is based on the public processed FEC party-committee filing index and inspection of ambiguous filings. Form 1 does not contain a dedicated founder field."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCORNYNTALARICO-26NOV03-YES",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c8c384d41d1f05746b450cc1bd99b9bdce634563b15fe2c14adba2bfc98d3447",
+    "criteria_sha256": "9b6e3bdcef1bd8d1af1f4f093b02c052613a520bc6af4361e9e208db89695822",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact ticker and native payout rules match the archived target. The archived certification-source footer is preserved.",
+    "outcome_explanation": "Kalshi finalized the exact contract as No.",
+    "background_sufficiency_explanation": "A pinned pre-forecast source establishes the candidate or officeholder context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65822774-1379604900",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379604900&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e778ab8e51c31c18b69315196cbc7d1f1f41ae54fc6a3db8c81446fbfc6669c9.bin",
+        "payload_sha256": "e778ab8e51c31c18b69315196cbc7d1f1f41ae54fc6a3db8c81446fbfc6669c9",
+        "retrieved_at_utc": "2026-11-23T07:19:08.205011+00:00",
+        "support_quotes": [
+          "Paxton defeated Cornyn with 64% of the runoff vote",
+          "[[James Talarico]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate election in Texas",
+        "wiki_page_id": 65822774,
+        "wiki_revision_id": 1379604900,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65822774",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379604900"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned Texas Senate overview reports that Ken Paxton defeated incumbent John Cornyn in the Republican runoff. It identifies James Talarico as the Democratic contender. The target is a qualifying public endorsement from Cornyn, which is separate from the nomination result.",
+        "source_ids": [
+          "wiki-65822774-1379604900"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-95de292d3ab6",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCORNYNTALARICO-26NOV03-YES",
+        "payload_file": "work/simple_forecasting/verification_sources/95de292d3ab63074d832d325d21aca507ebd965ba1219d42e0462a2681b23b7a.bin",
+        "payload_sha256": "95de292d3ab63074d832d325d21aca507ebd965ba1219d42e0462a2681b23b7a",
+        "retrieved_at_utc": "2026-11-23T07:19:34.835796+00:00",
+        "support_quotes": [
+          "KXCORNYNTALARICO-26NOV03-YES",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned Texas Senate overview reports that Ken Paxton defeated incumbent John Cornyn in the Republican runoff. It identifies James Talarico as the Democratic contender. The target is a qualifying public endorsement from Cornyn, which is separate from the nomination result. [wiki-65822774-1379604900]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXUSVIGOV-26-WMOS",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f2523f9ffa3bf2cbce262544c428792a3edd21061fb50f699fc3e3140f7c5c5e",
+    "criteria_sha256": "1b1fb4fdfaf976e2b57247aa062b1817136b776876ce3662ce16df7935c5fe06",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact ticker and native payout rules match the archived target. The archived certification-source footer is preserved.",
+    "outcome_explanation": "Kalshi finalized the exact contract as No.",
+    "background_sufficiency_explanation": "A pinned pre-forecast source establishes the candidate or officeholder context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79125605-1371013236",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1371013236&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/867e960bfbb3a972050c6dc76112b5e9870499240288aa32299de5df81b57d2e.bin",
+        "payload_sha256": "867e960bfbb3a972050c6dc76112b5e9870499240288aa32299de5df81b57d2e",
+        "retrieved_at_utc": "2026-11-23T07:19:08.641158+00:00",
+        "support_quotes": [
+          "[[Warren Mosler]], hedge fund executive, financier, and perennial candidate",
+          "Running mate: Colin Robertson"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Virgin Islands gubernatorial election",
+        "wiki_page_id": 79125605,
+        "wiki_revision_id": 1371013236,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79125605",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1371013236"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned overview lists financier Warren Mosler and his running mate Colin Robertson in the U.S. Virgin Islands gubernatorial contest. The market concerns the winner of the election.",
+        "source_ids": [
+          "wiki-79125605-1371013236"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-649954063cc2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUSVIGOV-26-WMOS",
+        "payload_file": "work/simple_forecasting/verification_sources/649954063cc2c8560dbd9258716e1ffa284a92dfab3de3467113219afd034f65.bin",
+        "payload_sha256": "649954063cc2c8560dbd9258716e1ffa284a92dfab3de3467113219afd034f65",
+        "retrieved_at_utc": "2026-11-23T07:19:44.575777+00:00",
+        "support_quotes": [
+          "KXUSVIGOV-26-WMOS",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned overview lists financier Warren Mosler and his running mate Colin Robertson in the U.S. Virgin Islands gubernatorial contest. The market concerns the winner of the election. [wiki-79125605-1371013236]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSCHUMEROUT-25-NOV26",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "87fd59d43eab175aad48df0d9b06cf060fc1991ed5dc5bb4dd802a48662dceac",
+    "criteria_sha256": "30f876901cd119b6766c1e42e0d32b39692fe1cd07410d3f181ebcabb09df9b5",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact ticker and native payout rules match the archived target. The archived certification-source footer is preserved.",
+    "outcome_explanation": "Kalshi finalized the exact contract as No.",
+    "background_sufficiency_explanation": "A pinned pre-forecast source establishes the candidate or officeholder context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-326708-1376682482",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376682482&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/2e01678660750fedc5da23c2fbc086922277e926324de3833bb69c708f3f93f8.bin",
+        "payload_sha256": "2e01678660750fedc5da23c2fbc086922277e926324de3833bb69c708f3f93f8",
+        "retrieved_at_utc": "2026-11-23T02:03:16.406166+00:00",
+        "support_quotes": [
+          "| office1 = [[Party leaders of the United States Senate|Senate Minority Leader]]",
+          "| term_start1 = January 3, 2025"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Chuck Schumer",
+        "wiki_page_id": 326708,
+        "wiki_revision_id": 1376682482,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "326708",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376682482"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography lists Chuck Schumer as Senate minority leader from January 3, 2025. The original market tests whether he leaves that role before November 3.",
+        "source_ids": [
+          "wiki-326708-1376682482"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-227ee57e52b6",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSCHUMEROUT-25-NOV26",
+        "payload_file": "work/simple_forecasting/verification_sources/227ee57e52b6cb870de80899f4a0d4fe434679705a7902479cecfacf286ae534.bin",
+        "payload_sha256": "227ee57e52b6cb870de80899f4a0d4fe434679705a7902479cecfacf286ae534",
+        "retrieved_at_utc": "2026-11-23T07:19:53.997564+00:00",
+        "support_quotes": [
+          "KXSCHUMEROUT-25-NOV26",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography lists Chuck Schumer as Senate minority leader from January 3, 2025. The original market tests whether he leaves that role before November 3. [wiki-326708-1376682482]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
