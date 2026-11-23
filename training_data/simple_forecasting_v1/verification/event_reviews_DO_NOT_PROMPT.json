@@ -24017,5 +24017,149 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x524ce344b80a160c237d91a33efdd8b82468b0dc0d33f60d500f8bf69b80b8bb",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9e8d9bc425cb5266cb0da0630c382289e62cdbbf0c69a6033219e9e63aa0818c",
+    "criteria_sha256": "f1e7e8b4c4e645a22d12180d4dfd4f768bb6199e41aef5d5b516da594f0933dd",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-30T20:30:00Z",
+    "target_match_explanation": "The exact market rules define continuation through September 30 at 11:59 p.m. Iran Standard Time and specify what interrupts it.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82888027-1370740678",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1370740678&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/ecb04d05d0d06abd6063b03db893fce7037842a9dc8ef191ae35ba4e9cafb748.bin",
+        "payload_sha256": "ecb04d05d0d06abd6063b03db893fce7037842a9dc8ef191ae35ba4e9cafb748",
+        "retrieved_at_utc": "2026-11-23T02:10:45.903113+00:00",
+        "support_quotes": [
+          "new ceasefire conditions were agreed upon on 12 June",
+          "United States and Iran agreed on temporary ceasefire for two weeks"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Iran war ceasefire",
+        "wiki_page_id": 82888027,
+        "wiki_revision_id": 1370740678,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82888027",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1370740678"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview describes the temporary U.S.–Iran ceasefire in April and renewed terms in June. The market sets its own criterion for continuation of a ceasefire between Israel and Iran.",
+        "source_ids": [
+          "wiki-82888027-1370740678"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a2c973add6f2",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x524ce344b80a160c237d91a33efdd8b82468b0dc0d33f60d500f8bf69b80b8bb&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/a2c973add6f203f8e06fa1e4fbe2b159820d3c51b31130b4abc539f2c41eb9e9.bin",
+        "payload_sha256": "a2c973add6f203f8e06fa1e4fbe2b159820d3c51b31130b4abc539f2c41eb9e9",
+        "retrieved_at_utc": "2026-11-23T02:10:44.722774+00:00",
+        "support_quotes": [
+          "0x524ce344b80a160c237d91a33efdd8b82468b0dc0d33f60d500f8bf69b80b8bb",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview describes the temporary U.S.–Iran ceasefire in April and renewed terms in June. The market sets its own criterion for continuation of a ceasefire between Israel and Iran. [wiki-82888027-1370740678]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xc3d5708780de5528998aeb53ca90e7ade64804f9f2386392a681435d5c42b44d",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "685a411a3f8367e4f2092156db32d0d7497e20c9e58e61f29d112aa0c219355d",
+    "criteria_sha256": "f1e7e8b4c4e645a22d12180d4dfd4f768bb6199e41aef5d5b516da594f0933dd",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-31T20:30:00Z",
+    "target_match_explanation": "The exact market rules define continuation through October 31 at 11:59 p.m. Iran Standard Time and specify what interrupts it.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"1\", \"0\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82888027-1370740678",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1370740678&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/ecb04d05d0d06abd6063b03db893fce7037842a9dc8ef191ae35ba4e9cafb748.bin",
+        "payload_sha256": "ecb04d05d0d06abd6063b03db893fce7037842a9dc8ef191ae35ba4e9cafb748",
+        "retrieved_at_utc": "2026-11-23T02:10:45.903113+00:00",
+        "support_quotes": [
+          "new ceasefire conditions were agreed upon on 12 June",
+          "United States and Iran agreed on temporary ceasefire for two weeks"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Iran war ceasefire",
+        "wiki_page_id": 82888027,
+        "wiki_revision_id": 1370740678,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82888027",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1370740678"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview describes the temporary U.S.–Iran ceasefire in April and renewed terms in June. The market sets its own criterion for continuation of a ceasefire between Israel and Iran.",
+        "source_ids": [
+          "wiki-82888027-1370740678"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-de4849cc982a",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc3d5708780de5528998aeb53ca90e7ade64804f9f2386392a681435d5c42b44d&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/de4849cc982a6fcf64b4395be81a022f028e8b2f0a1b715394a0202b5115aee8.bin",
+        "payload_sha256": "de4849cc982a6fcf64b4395be81a022f028e8b2f0a1b715394a0202b5115aee8",
+        "retrieved_at_utc": "2026-11-23T02:10:46.355905+00:00",
+        "support_quotes": [
+          "0xc3d5708780de5528998aeb53ca90e7ade64804f9f2386392a681435d5c42b44d",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview describes the temporary U.S.–Iran ceasefire in April and renewed terms in June. The market sets its own criterion for continuation of a ceasefire between Israel and Iran. [wiki-82888027-1370740678]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

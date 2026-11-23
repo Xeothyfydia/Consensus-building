@@ -103,6 +103,19 @@ CASES = {
         'The exact frozen rules rank the candidates by valid votes in the first round and use an alphabetical surname tie-break. The target is third place.'),
 }
 
+for month_day, deadline in (
+    ('September 30', '2026-09-30T20:30:00Z'),
+    ('October 31', '2026-10-31T20:30:00Z'),
+):
+    CASES[f'israel-iran-{month_day.split()[0].lower()}'] = (
+        f'Israel x Iran ceasefire continues through {month_day}', '2026 Iran war ceasefire',
+        ['new ceasefire conditions were agreed upon on 12 June',
+         'United States and Iran agreed on temporary ceasefire for two weeks'],
+        ['The pre-forecast overview describes the temporary U.S.–Iran ceasefire in April and renewed terms in June. The market sets its own criterion for continuation of a ceasefire between Israel and Iran.'],
+        deadline,
+        f'The exact market rules define continuation through {month_day} at 11:59 p.m. Iran Standard Time and specify what interrupts it.',
+    )
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('event', choices=CASES)
