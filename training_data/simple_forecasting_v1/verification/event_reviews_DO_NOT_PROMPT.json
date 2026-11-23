@@ -27559,5 +27559,74 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "kalshi:KXMINLEAD120-26NOV30-JNEG",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "72b8da0c036cf159ff30fafa08622489b004224119d376b78224df9ab8757ccf",
+    "criteria_sha256": "df749b1ddb18efb5012ccb312b68514e61822d230c5171ca89f6a3a32ebc68d0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The ticker and full native payout rules match the archived criteria for the 120th Congress minority party leadership election, including the accelerated resolution clause.",
+    "outcome_explanation": "Kalshi finalized No on November 10. Contemporary reporting identified Jim Jordan as the winner of the relevant Republican conference vote.",
+    "background_sufficiency_explanation": "Pinned pre-forecast biography establishes the candidate’s distinct existing leadership role. The frozen rules explain which party selects the minority leader.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-44301554-1376231333",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376231333&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/331e700cdd8916bf49e9b0887334f416a67ccdfa1e9039577778bde89815732f.bin",
+        "payload_sha256": "331e700cdd8916bf49e9b0887334f416a67ccdfa1e9039577778bde89815732f",
+        "retrieved_at_utc": "2026-11-23T08:24:49.070606+00:00",
+        "support_quotes": [
+          "House assistant Democratic leader]], succeeding [[Jim Clyburn]]",
+          "On March 20, 2024, Neguse was elected"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Joe Neguse",
+        "wiki_page_id": 44301554,
+        "wiki_revision_id": 1376231333,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "44301554",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376231333"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Neguse was elected House assistant Democratic leader in March 2024, succeeding Jim Clyburn. That role gives him leadership experience but carries no entitlement to the minority leader post. Under the contract the party left in the minority after the 2026 election chooses the leader, so the House result determines which caucus or conference holds the relevant vote.",
+        "source_ids": [
+          "wiki-44301554-1376231333"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1b4963ef71a1",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMINLEAD120-26NOV30-JNEG",
+        "payload_file": "work/simple_forecasting/verification_sources/1b4963ef71a1a27613a479bbe3b64ff9a22601a3164935b5efca544437cdde7c.bin",
+        "payload_sha256": "1b4963ef71a1a27613a479bbe3b64ff9a22601a3164935b5efca544437cdde7c",
+        "retrieved_at_utc": "2026-11-23T08:24:48.319023+00:00",
+        "support_quotes": [
+          "KXMINLEAD120-26NOV30-JNEG",
+          "\"status\":\"finalized\"",
+          "\"result\":\"no\""
+        ]
+      }
+    ],
+    "verified_background": "Neguse was elected House assistant Democratic leader in March 2024, succeeding Jim Clyburn. That role gives him leadership experience but carries no entitlement to the minority leader post. Under the contract the party left in the minority after the 2026 election chooses the leader, so the House result determines which caucus or conference holds the relevant vote. [wiki-44301554-1376231333]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

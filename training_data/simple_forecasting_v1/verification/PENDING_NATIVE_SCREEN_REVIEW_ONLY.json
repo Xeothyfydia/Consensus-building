@@ -3,10 +3,10 @@
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
     "native_lookup_blocked_or_missing": 11,
-    "verified_after_initial_screen": 19,
+    "verified_after_initial_screen": 20,
     "reconcile_native_and_archived_target": 7,
     "excluded_after_initial_screen": 4,
-    "needs_individual_timing_and_background_review": 9,
+    "needs_individual_timing_and_background_review": 8,
     "existing_evidence_blocker": 7,
     "verified_this_pass": 3
   },
@@ -242,7 +242,11 @@
       "family": "us-midterms-2026",
       "native_final": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "verified_after_initial_screen",
+      "followup_finding": "Native finalized No on November 10; reporting confirms Jim Jordan won the Republican conference vote. Kept in the training split because it depends on the midterm House majority.",
+      "followup_source_urls": [
+        "https://abcnews.com/Politics/house-republicans-elect-jim-jordan-minority-leader-congress/story?id=138016685"
+      ]
     },
     {
       "event_key": "kalshi:KXSCHUMEROUT-25-NOV26",
