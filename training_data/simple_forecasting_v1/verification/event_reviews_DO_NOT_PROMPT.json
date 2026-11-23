@@ -21995,5 +21995,151 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xcfeec50a34d9429bfdc60d180f391b828924b88bd40c5b2361a43b7375b7a533",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "342cda6af41438a5069f147b642d15b80ff7515fc71ae06213872fc60a001783",
+    "criteria_sha256": "64e8a6a3df09c25e24cb989d3e6e01b90dbb1b31d810b96b79016398b155ee51",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-01T04:00:00Z",
+    "target_match_explanation": "The exact frozen rules require physical entry onto Iranian land before the May 31 Eastern-time deadline. Airspace and maritime entry do not qualify.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-613947-1353259345",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353259345&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f6915e3026821c401659484208f4996e6090843aad5a15d220ebf7d15015e3f9.bin",
+        "payload_sha256": "f6915e3026821c401659484208f4996e6090843aad5a15d220ebf7d15015e3f9",
+        "retrieved_at_utc": "2026-11-23T01:27:45.923981+00:00",
+        "support_quotes": [
+          "the former [[Crown prince|Crown Prince]] of the [[Pahlavi dynasty]] of Iran",
+          "he moved to the United States to undergo pilot training",
+          "Iran's exiled crown prince rises as a figure in protests, decades after leaving his homeland"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Reza Pahlavi",
+        "wiki_page_id": 613947,
+        "wiki_revision_id": 1353259345,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "613947",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353259345"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography identifies Reza Pahlavi as Iran’s former crown prince, records that he left for pilot training in the United States in 1978, and cites January 2026 reporting on his role in Iranian opposition politics from exile.",
+        "source_ids": [
+          "wiki-613947-1353259345"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-18dd0996dc44",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xcfeec50a34d9429bfdc60d180f391b828924b88bd40c5b2361a43b7375b7a533&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/18dd0996dc449c0f1b76cbc425f63439b7aed52ccd3e9c3700c02ed28045ccd0.bin",
+        "payload_sha256": "18dd0996dc449c0f1b76cbc425f63439b7aed52ccd3e9c3700c02ed28045ccd0",
+        "retrieved_at_utc": "2026-11-23T01:27:35.713931+00:00",
+        "support_quotes": [
+          "0xcfeec50a34d9429bfdc60d180f391b828924b88bd40c5b2361a43b7375b7a533",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography identifies Reza Pahlavi as Iran’s former crown prince, records that he left for pilot training in the United States in 1978, and cites January 2026 reporting on his role in Iranian opposition politics from exile. [wiki-613947-1353259345]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x93897d7b3c157488d634a23c538b6540a181a91e249c863df9b0b0a8fab65405",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "73f3bbb6307c19e831711bf186a162f868c533ae98d4d1eb2125c4c19d940db1",
+    "criteria_sha256": "471418ee38e358c2fc6bde3269c377c488efdb9c6dee33d4a57e5f3e6989a630",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact frozen rules rank the candidates by valid votes in the first round and use an alphabetical surname tie-break. The target is third place.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72657051-1371792883",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1371792883&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e.bin",
+        "payload_sha256": "35fe5aa51f0f115a1506297afc96b75468b0c7d48ab258d4918003c6ea2d547e",
+        "retrieved_at_utc": "2026-11-22T02:43:22.539600+00:00",
+        "support_quotes": [
+          "On 21 February 2025, Marçal was declared ineligible until 2032",
+          "On 20 August 2026, Brazil's [[Superior Electoral Court]] unanimously ruled to bar Marçal from participating in debates",
+          "The court also barred him from carrying out campaign activities"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1371792883,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1371792883"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast overview reports earlier electoral eligibility rulings involving Pablo Marçal and an August 20 Superior Electoral Court order restricting debates and campaign activities. These legal and campaigning constraints were public before the forecast.",
+        "source_ids": [
+          "wiki-72657051-1371792883"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0f49b2ba0859",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x93897d7b3c157488d634a23c538b6540a181a91e249c863df9b0b0a8fab65405&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/0f49b2ba0859a796c14c49ac39d19064f999b8e29e7cdb880a57af3c0bb1faa7.bin",
+        "payload_sha256": "0f49b2ba0859a796c14c49ac39d19064f999b8e29e7cdb880a57af3c0bb1faa7",
+        "retrieved_at_utc": "2026-11-23T01:27:37.828871+00:00",
+        "support_quotes": [
+          "0x93897d7b3c157488d634a23c538b6540a181a91e249c863df9b0b0a8fab65405",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast overview reports earlier electoral eligibility rulings involving Pablo Marçal and an August 20 Superior Electoral Court order restricting debates and campaign activities. These legal and campaigning constraints were public before the forecast. [wiki-72657051-1371792883]",
+    "limitations": [
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]
