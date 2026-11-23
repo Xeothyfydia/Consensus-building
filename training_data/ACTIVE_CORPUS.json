@@ -56,5 +56,13 @@
   "qwen_experiment_total_charged_or_reserved_usd": 0.03875398,
   "qwen_spending_ledger": "../runs/focused-qwen-2026-11-20/spending_ledger.json",
   "active_protocol": "SIMPLE_FORECASTING_POLICY.json",
-  "event_verification_policy": "simple_forecasting_v1/verification/POLICY.json"
+  "event_verification_policy": "simple_forecasting_v1/verification/POLICY.json",
+  "provisional_training_split": {
+    "file": "simple_forecasting_v1/verification/train_with_unverified.jsonl",
+    "records": 259,
+    "verified_records": 197,
+    "pending_records": 62,
+    "purpose": "Optional training split with provider labels for all records pending at publication. Individual verification is still pending. The verified export remains the default.",
+    "evaluation_limitation": "Eight added questions share recorded families with the existing validation split and one shares a family with the existing test split. Use a fresh holdout for a model fitted to this expanded split."
+  }
 }
