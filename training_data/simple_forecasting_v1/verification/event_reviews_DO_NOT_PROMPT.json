@@ -24742,5 +24742,95 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "metaculus:39711",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "436a2aa5945592897fef4a98639e65996f923cf6c4b35fda17257af3251c9af0",
+    "criteria_sha256": "faa313c97cecdc67a46bcc23c11184cefa66720271e9be6cfa6b2204650041d1",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The archived Metaculus target concerns actual Board membership before November 3. The attempted removal and the legal dispute are distinct from ceasing to hold the Board seat.",
+    "outcome_explanation": "The Supreme Court denied a stay of the order preserving Cook’s seat. The Fed records her voting on October 28 and its official biography corroborates continuing Board service. The official records support No.",
+    "background_sufficiency_explanation": "The pinned biography establishes the Board seat and the unresolved removal dispute before the forecast.",
+    "context_coverage_level": "historical_case_posture",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "wiki-56314951-1355152437",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355152437&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/ec6de72117e646f6de260c4f170e04d2b93f9bca5b6f4f20bc6eac5b8bfb2001.bin",
+        "payload_sha256": "ec6de72117e646f6de260c4f170e04d2b93f9bca5b6f4f20bc6eac5b8bfb2001",
+        "retrieved_at_utc": "2026-11-23T02:40:58.682662+00:00",
+        "support_quotes": [
+          "May 23, 2022",
+          "attempted to remove Cook; the action is currently being contested"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Lisa Cook",
+        "wiki_page_id": 56314951,
+        "wiki_revision_id": 1355152437,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "56314951",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355152437"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography records that Cook joined the Federal Reserve Board in May 2022. It describes the president’s August 2025 attempt to remove her as contested in court as of the forecast date.",
+        "source_ids": [
+          "wiki-56314951-1355152437"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-99c7f2d38490",
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25a312_5468.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/99c7f2d38490b63529fb021cf37a87396b94314e9132409fcf4cf14f928e3337.bin",
+        "payload_sha256": "99c7f2d38490b63529fb021cf37a87396b94314e9132409fcf4cf14f928e3337",
+        "retrieved_at_utc": "2026-11-23T02:41:39.582879+00:00",
+        "support_quotes": [
+          "Decided June 29, 2026",
+          "Application for stay denied."
+        ]
+      },
+      {
+        "source_id": "fetched-9ac187c3f981",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/9ac187c3f981ee23f5ff450c79545720db4afd4164f268803234c03f7dde8f2f.bin",
+        "payload_sha256": "9ac187c3f981ee23f5ff450c79545720db4afd4164f268803234c03f7dde8f2f",
+        "retrieved_at_utc": "2026-11-20T07:58:33.328468+00:00",
+        "support_quotes": [
+          "October 28, 2026",
+          "Voting against the monetary policy action were Lisa D. Cook"
+        ]
+      },
+      {
+        "source_id": "fetched-02276a118b3c",
+        "source_url": "https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/02276a118b3cb5424ae5fef64b1fdf76d3bcb6a41b3f2057daab0a90a4763f0a.bin",
+        "payload_sha256": "02276a118b3cb5424ae5fef64b1fdf76d3bcb6a41b3f2057daab0a90a4763f0a",
+        "retrieved_at_utc": "2026-11-23T02:41:39.858952+00:00",
+        "support_quotes": [
+          "Lisa D. Cook took office as a member of the Board of Governors",
+          "She was reappointed to the Board"
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography records that Cook joined the Federal Reserve Board in May 2022. It describes the president’s August 2025 attempt to remove her as contested in court as of the forecast date. [wiki-56314951-1355152437]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
