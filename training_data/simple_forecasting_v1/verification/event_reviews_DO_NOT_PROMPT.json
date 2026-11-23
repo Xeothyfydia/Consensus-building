@@ -21157,5 +21157,315 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0x1572a7888f388ba02102e118f7829cf151f5e961d63e8ed9be8ce55d882512a4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b666dd46c7f3882068711d2d866c36cf58856d8574ee02e51cdea518a0f35ec6",
+    "criteria_sha256": "95ab982b908dfd84bf796b6c8cbb7e3462950deb9f620ee4c056762d74d13035",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules name Gaguim and rank candidates by valid votes in Tocantins, with the target being the candidate with the second-most votes. The rules preserve the alphabetical tie-break and TSE fallback.",
+    "outcome_explanation": "The closed, UMA-resolved native contract reports settlement vector [\"0\", \"1\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79752281-1348811044",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348811044&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f643e9ab5db7cf95f7c773d5d7f764e0e110015c16b2f8fdd1477c3479935a90.bin",
+        "payload_sha256": "f643e9ab5db7cf95f7c773d5d7f764e0e110015c16b2f8fdd1477c3479935a90",
+        "retrieved_at_utc": "2026-11-23T01:15:06.552908+00:00",
+        "support_quotes": [
+          "better known as",
+          "From 2009 to 2010, he served as [[governor of Tocantins]]",
+          "serving as a member of the [[Chamber of Deputies (Brazil)|Chamber of Deputies]] since 2015"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Carlos Gaguim",
+        "wiki_page_id": 79752281,
+        "wiki_revision_id": 1348811044,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79752281",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348811044"
+      },
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Carlos Henrique Amorim, known as Gaguim, represented Tocantins in the Chamber of Deputies from 2015 and served as governor from 2009 to 2010.",
+        "source_ids": [
+          "wiki-79752281-1348811044"
+        ]
+      },
+      {
+        "text": "The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e37608ee14cf",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1572a7888f388ba02102e118f7829cf151f5e961d63e8ed9be8ce55d882512a4&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/e37608ee14cf76eb311b4de44c53ecd0672dcd51b7159f2ed1f047062623069f.bin",
+        "payload_sha256": "e37608ee14cf76eb311b4de44c53ecd0672dcd51b7159f2ed1f047062623069f",
+        "retrieved_at_utc": "2026-11-23T01:14:58.388503+00:00",
+        "support_quotes": [
+          "0x1572a7888f388ba02102e118f7829cf151f5e961d63e8ed9be8ce55d882512a4",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Carlos Henrique Amorim, known as Gaguim, represented Tocantins in the Chamber of Deputies from 2015 and served as governor from 2009 to 2010. [wiki-79752281-1348811044]\n\nThe pre-forecast national election overview lists 54 of 81 Federal Senate seats for election. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Candidate and institutional background without a candidate polling series.",
+      "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xb3891d3b59557cedde1dad5c365db1cff8dffb7aa189cf49ac87639af95a2468",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e700e9d0727f66dff7d9acbe39cd9732f35a19a8cf567466ee417c2eb431a8f0",
+    "criteria_sha256": "0ae6010024e7235e7a05d5f69cfe4526f647343f9a91a6d6fb4207a87dd0dbc3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules name Roseana Sarney and rank candidates by valid votes in Maranhão, with the target being the candidate with the most votes. The rules preserve the alphabetical tie-break and TSE fallback.",
+    "outcome_explanation": "The closed, UMA-resolved native contract reports settlement vector [\"0\", \"1\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-15038839-1374200860",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374200860&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/6900511c21c142436c74dbba42231840b778d03cdef086d00a280d444eb834a7.bin",
+        "payload_sha256": "6900511c21c142436c74dbba42231840b778d03cdef086d00a280d444eb834a7",
+        "retrieved_at_utc": "2026-11-23T01:15:00.029967+00:00",
+        "support_quotes": [
+          "[[Federal Senate (Brazil)|Senator]] for [[Maranhão]]",
+          "1 February 2003",
+          "17 April 2009",
+          "[[List of Governors of Maranhão|Governor of Maranhão]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Roseana Sarney",
+        "wiki_page_id": 15038839,
+        "wiki_revision_id": 1374200860,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "15038839",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374200860"
+      },
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Roseana Sarney represented Maranhão in the Federal Senate from 2003 to 2009 and previously served as governor of Maranhão.",
+        "source_ids": [
+          "wiki-15038839-1374200860"
+        ]
+      },
+      {
+        "text": "The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-06a34ce17af5",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xb3891d3b59557cedde1dad5c365db1cff8dffb7aa189cf49ac87639af95a2468&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/06a34ce17af5b608686e8ba0ad278fd213f636f004e8987c73cf6a65fd0bd801.bin",
+        "payload_sha256": "06a34ce17af5b608686e8ba0ad278fd213f636f004e8987c73cf6a65fd0bd801",
+        "retrieved_at_utc": "2026-11-23T01:14:59.556152+00:00",
+        "support_quotes": [
+          "0xb3891d3b59557cedde1dad5c365db1cff8dffb7aa189cf49ac87639af95a2468",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Roseana Sarney represented Maranhão in the Federal Senate from 2003 to 2009 and previously served as governor of Maranhão. [wiki-15038839-1374200860]\n\nThe pre-forecast national election overview lists 54 of 81 Federal Senate seats for election. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Candidate and institutional background without a candidate polling series.",
+      "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "47f1f3a54c0cc4ec4aec71bcaa4be404f6077646fa30835bf4a7eca92836cdb9",
+    "criteria_sha256": "3902b36c921925f86cbd50b2da7a6bf27b414a5fcb726a7df1ed596ca7b109d9",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules name André do Prado and rank candidates by valid votes in São Paulo, with the target being the candidate with the second-most votes. The rules preserve the alphabetical tie-break and TSE fallback.",
+    "outcome_explanation": "The closed, UMA-resolved native contract reports settlement vector [\"1\", \"0\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-75384247-1348750500",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348750500&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/ce642120d23defb33230eda669e5cc8343fb4c535f5324eb86e4a61f0199f4a1.bin",
+        "payload_sha256": "ce642120d23defb33230eda669e5cc8343fb4c535f5324eb86e4a61f0199f4a1",
+        "retrieved_at_utc": "2026-11-23T01:15:00.855773+00:00",
+        "support_quotes": [
+          "President of the [[Legislative Assembly of São Paulo]]",
+          "15 March 2023",
+          "reelected in 2014, 2018 and 2022"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "André do Prado",
+        "wiki_page_id": 75384247,
+        "wiki_revision_id": 1348750500,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "75384247",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348750500"
+      },
+      {
+        "source_id": "wiki-72657051-1376407810",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376407810&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f.bin",
+        "payload_sha256": "5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f",
+        "retrieved_at_utc": "2026-11-22T02:41:05.049947+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1376407810,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376407810"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "André do Prado became president of the São Paulo Legislative Assembly in March 2023 after winning reelection to the assembly in 2014, 2018 and 2022.",
+        "source_ids": [
+          "wiki-75384247-1348750500"
+        ]
+      },
+      {
+        "text": "The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.",
+        "source_ids": [
+          "wiki-72657051-1376407810"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7d21afccc500",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/7d21afccc500600895cc1f13b30055d14a2b3a1968479937a4626ad5922ebb81.bin",
+        "payload_sha256": "7d21afccc500600895cc1f13b30055d14a2b3a1968479937a4626ad5922ebb81",
+        "retrieved_at_utc": "2026-11-23T01:15:00.346504+00:00",
+        "support_quotes": [
+          "0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "André do Prado became president of the São Paulo Legislative Assembly in March 2023 after winning reelection to the assembly in 2014, 2018 and 2022. [wiki-75384247-1348750500]\n\nThe pre-forecast national election overview lists 54 of 81 Federal Senate seats for election. [wiki-72657051-1376407810]",
+    "limitations": [
+      "Candidate and institutional background without a candidate polling series.",
+      "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
+    ]
   }
 ]

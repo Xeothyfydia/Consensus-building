@@ -1,0 +1,54 @@
+"""Verify selected Brazilian Senate ranking contracts."""
+import argparse
+
+from verify_diverse_elections import BASE, admit, check_source, exact_native, historical, rows
+
+CASES = {
+    'Gaguim': ('Carlos Gaguim', 'Tocantins', 'second-most',
+               ['better known as', 'From 2009 to 2010, he served as [[governor of Tocantins]]',
+                'serving as a member of the [[Chamber of Deputies (Brazil)|Chamber of Deputies]] since 2015'],
+               'Carlos Henrique Amorim, known as Gaguim, represented Tocantins in the Chamber of Deputies from 2015 and served as governor from 2009 to 2010.'),
+    'Roseana Sarney': ('Roseana Sarney', 'Maranhão', 'most',
+                      ['[[Federal Senate (Brazil)|Senator]] for [[Maranhão]]', '1 February 2003',
+                       '17 April 2009', '[[List of Governors of Maranhão|Governor of Maranhão]]'],
+                      'Roseana Sarney represented Maranhão in the Federal Senate from 2003 to 2009 and previously served as governor of Maranhão.'),
+    'André do Prado': ('André do Prado', 'São Paulo', 'second-most',
+                       ['President of the [[Legislative Assembly of São Paulo]]',
+                        '15 March 2023', 'reelected in 2014, 2018 and 2022'],
+                       'André do Prado became president of the São Paulo Legislative Assembly in March 2023 after winning reelection to the assembly in 2014, 2018 and 2022.'),
+}
+
+
+def verify(name):
+    title, state, rank, quotes, career = CASES[name]
+    record = next(row for row in rows(BASE / 'event_inputs.jsonl')
+                  if f'{name} win the {rank} votes in the 2026 {state} Senate election' in row['question'])
+    cutoff = record['forecast_as_of_utc']
+    biography, _ = historical(title, cutoff)
+    biography['support_quotes'] = quotes
+    election, _ = historical('2026 Brazilian general election', cutoff)
+    election['support_quotes'] = ['54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]']
+    for source in (biography, election):
+        check_source(source, cutoff)
+    claims = [
+        dict(text=career, source_ids=[biography['source_id']]),
+        dict(text='The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.',
+             source_ids=[election['source_id']]),
+    ]
+    outcome, market = exact_native(record)
+    return admit(
+        record['event_key'], [biography, election], claims, [outcome], '2026-10-04T00:00:00Z',
+        f'The exact condition and frozen rules name {name} and rank candidates by valid votes in {state}, with the target being the candidate with the {rank} votes. The rules preserve the alphabetical tie-break and TSE fallback.',
+        f'The closed, UMA-resolved native contract reports settlement vector {market["outcomePrices"]}, matching the dataset label.',
+        'Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.',
+        limits=['Candidate and institutional background without a candidate polling series.',
+                'Outcome independently corroborated from the native settlement, with official vote totals outside this review.'],
+        context_level='historical_election_and_career_context',
+        label_evidence_kind='native_platform_settlement',
+    )
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('candidate', choices=CASES)
+    verify(parser.parse_args().candidate)
