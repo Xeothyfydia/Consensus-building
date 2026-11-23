@@ -24233,5 +24233,86 @@
       "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
       "Native contract settlement verified, not an independent official election-count audit."
     ]
+  },
+  {
+    "event_key": "polymarket:0xd73237bb27cdc455578e9a0788c358bd79609d394f43a270bde10cde4788105f",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2675537c62c885fdf8b5bbf7a946f3e111657433a915d29585b98e995bcea845",
+    "criteria_sha256": "c75fed9bdc6b0bbfd9d9a991bf7a957de1160414d323ed30dc718a99e3a9783f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-29T00:00:00Z",
+    "target_match_explanation": "The frozen question specifies Watson and the Supremacy Clause issue concerning receipt after Election Day, with an August 1 deadline.",
+    "outcome_explanation": "On June 29 the Supreme Court held that the federal election-day statutes allowed Mississippi to count absentee ballots postmarked by election day and received within the state’s grace period. This supports No, matching the exact native settlement.",
+    "background_sufficiency_explanation": "The pinned lower-court history supplies the case posture before the forecast. The Supreme Court opinion is retained as outcome evidence.",
+    "context_coverage_level": "historical_case_posture",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81564887-1345079789",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1345079789&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/589a70acf97621626c0143f5fa2edd540e2100be0f32d4c073202e5aede64f88.bin",
+        "payload_sha256": "589a70acf97621626c0143f5fa2edd540e2100be0f32d4c073202e5aede64f88",
+        "retrieved_at_utc": "2026-11-23T02:21:32.975309+00:00",
+        "support_quotes": [
+          "federal election-day statutes require ballots for federal office to be both cast and received by Election Day",
+          "preempt]] Mississippi's law"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Watson v. Republican National Committee",
+        "wiki_page_id": 81564887,
+        "wiki_revision_id": 1345079789,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81564887",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1345079789"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned case history reports that in October 2024 the Fifth Circuit held that federal election-day statutes required federal ballots to be received by Election Day and preempted Mississippi’s law. The forecast concerns the Supreme Court’s subsequent decision in that same case.",
+        "source_ids": [
+          "wiki-81564887-1345079789"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c0e45a7071ac",
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-1260_g3cn.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c0e45a7071ac9a5cf7626940d41f11aa037c9e17e02979ae9a418cbfd351deb0.bin",
+        "payload_sha256": "c0e45a7071ac9a5cf7626940d41f11aa037c9e17e02979ae9a418cbfd351deb0",
+        "retrieved_at_utc": "2026-11-23T02:22:22.842194+00:00",
+        "support_quotes": [
+          "Decided June 29, 2026",
+          "counting absentee ballots postmarked by election day"
+        ]
+      },
+      {
+        "source_id": "fetched-56b2b080c50a",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xd73237bb27cdc455578e9a0788c358bd79609d394f43a270bde10cde4788105f&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/56b2b080c50a04112e4df635a9592c2a176632425e8e0c632f8a4e1a83c35b93.bin",
+        "payload_sha256": "56b2b080c50a04112e4df635a9592c2a176632425e8e0c632f8a4e1a83c35b93",
+        "retrieved_at_utc": "2026-11-23T02:21:32.466511+00:00",
+        "support_quotes": [
+          "0xd73237bb27cdc455578e9a0788c358bd79609d394f43a270bde10cde4788105f",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned case history reports that in October 2024 the Fifth Circuit held that federal election-day statutes required federal ballots to be received by Election Day and preempted Mississippi’s law. The forecast concerns the Supreme Court’s subsequent decision in that same case. [wiki-81564887-1345079789]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
