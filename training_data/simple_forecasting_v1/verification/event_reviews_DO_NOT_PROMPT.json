@@ -25110,5 +25110,82 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:41490",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4624c7a7b304ca551e29d3544081f11278daa20133fce12fa1ddddd16952168f",
+    "criteria_sha256": "4cce8d72961224b21b10d5db1b5eceeb10fd1f6ccfef5c8c384f5082d6cac9d9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The archived Metaculus question permits consensus media reporting on the winner of the 2026 Ohio gubernatorial election.",
+    "outcome_explanation": "NBC News and News 5 Cleveland identify Amy Acton as winner, supporting No for Ramaswamy.",
+    "background_sufficiency_explanation": "The pinned background identifies the general election nominees before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "credible_reporting",
+    "background_sources": [
+      {
+        "source_id": "wiki-72291465-1353189629",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353189629&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e453f49aab8d3a1de4da6c005c8d7aa63a4e4b1fe77a011041c1cedb5d22c16e.bin",
+        "payload_sha256": "e453f49aab8d3a1de4da6c005c8d7aa63a4e4b1fe77a011041c1cedb5d22c16e",
+        "retrieved_at_utc": "2026-11-23T02:49:20.420011+00:00",
+        "support_quotes": [
+          "| nominee1 = [[Vivek Ramaswamy]]",
+          "| nominee2 = [[Amy Acton]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Ohio gubernatorial election",
+        "wiki_page_id": 72291465,
+        "wiki_revision_id": 1353189629,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72291465",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353189629"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned May election overview identifies Vivek Ramaswamy and Amy Acton as nominees for the Ohio governorship.",
+        "source_ids": [
+          "wiki-72291465-1353189629"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-98fb66069cea",
+        "source_url": "https://www.nbcnews.com/politics/2026-elections/ohio-governor-results",
+        "payload_file": "work/simple_forecasting/verification_sources/98fb66069cea7ecfc744db571ec60e1b37f9a198895c22a8968928bf52438503.bin",
+        "payload_sha256": "98fb66069cea7ecfc744db571ec60e1b37f9a198895c22a8968928bf52438503",
+        "retrieved_at_utc": "2026-11-23T02:49:55.162153+00:00",
+        "support_quotes": [
+          "Amy Acton Wins"
+        ]
+      },
+      {
+        "source_id": "fetched-13dee46a088e",
+        "source_url": "https://www.news5cleveland.com/news/politics/ohio-politics/democrat-amy-acton-is-ohios-next-governor",
+        "payload_file": "work/simple_forecasting/verification_sources/13dee46a088e117b7ab58415791940937eaf353744ffe10cb9ffedcf3d937f15.bin",
+        "payload_sha256": "13dee46a088e117b7ab58415791940937eaf353744ffe10cb9ffedcf3d937f15",
+        "retrieved_at_utc": "2026-11-23T02:49:55.501767+00:00",
+        "support_quotes": [
+          "Amy Acton is Ohio’s next governor"
+        ]
+      }
+    ],
+    "verified_background": "The pinned May election overview identifies Vivek Ramaswamy and Amy Acton as nominees for the Ohio governorship. [wiki-72291465-1353189629]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

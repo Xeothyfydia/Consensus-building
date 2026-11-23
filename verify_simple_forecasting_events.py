@@ -164,7 +164,7 @@ def validate_review(review,original,audit):
  if evidence_kind not in {'primary_document','native_platform_settlement','primary_document_and_native_settlement','credible_reporting'}:raise ValueError('Unsupported label evidence kind')
  if evidence_kind=='credible_reporting':
   from urllib.parse import urlparse
-  if 'credible sources' not in normalize(original['resolution_criteria']).lower():raise ValueError('Frozen criteria do not explicitly permit credible sources')
+  if not any(phrase in normalize(original['resolution_criteria']).lower() for phrase in ('credible sources', 'consensus of credible media reports')):raise ValueError('Frozen criteria do not explicitly permit credible sources')
   hosts={urlparse(s['source_url']).hostname for s in review['outcome_sources']}
   if len(hosts)<2:raise ValueError('Credible reporting requires two distinct publisher hosts')
  if evidence_kind in ('native_platform_settlement','primary_document_and_native_settlement'):native_outcome(review,original['forecast_as_of_utc'])
