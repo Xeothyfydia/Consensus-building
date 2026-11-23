@@ -25257,5 +25257,78 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x13020efe51380a9c239edc3fff72de8403eca48d4a5e377d37ecaaf1768e1495",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9b66b0ece562ba72add2be7a983019ee68e70f4672c3e71adff5dbb7b0712796",
+    "criteria_sha256": "48eb6108d21936394397d520ff8d6db0804a84d161af87ba4a8b775b23f012da",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact native and frozen rules require both conditions, with state classifications based on the 2024 presidential results.",
+    "outcome_explanation": "The exact condition is closed and explicitly UMA-resolved. Its final binary settlement vector is [\"0\", \"1\"], agreeing with the dataset label.",
+    "background_sufficiency_explanation": "The pinned revision supplies event-specific historical electoral, candidate/party and institutional context before the forecast; reviewed support locators are checked against raw wikitext.",
+    "context_coverage_level": "historical_election_and_government_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65785708-1379562743",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379562743&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/be7a0cf73719efe2782959980be08a9924878b7131a677005cbc0a16fcb31d62.bin",
+        "payload_sha256": "be7a0cf73719efe2782959980be08a9924878b7131a677005cbc0a16fcb31d62",
+        "retrieved_at_utc": "2026-11-23T02:03:17.405933+00:00",
+        "support_quotes": [
+          "Five incumbent Democratic senators represent states won by [[Kamala Harris]] by single-digit margins in 2024",
+          "Democrats are defending 13 seats and Republicans 22"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate elections",
+        "wiki_page_id": 65785708,
+        "wiki_revision_id": 1379562743,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65785708",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379562743"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned Senate overview identifies five Democratic incumbents in states Harris won by single digits in 2024 and reports that Democrats were defending 13 seats and Republicans 22. The market requires both a Republican Senate win in a Harris-won state and a Republican Senate loss in a state Trump won by at least ten percentage points.",
+        "source_ids": [
+          "wiki-65785708-1379562743"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-36496863a03d",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x13020efe51380a9c239edc3fff72de8403eca48d4a5e377d37ecaaf1768e1495&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/36496863a03d732edba99c6dac86f4cb8f0c676ee381f7d6c4e788ad0d57b61f.bin",
+        "payload_sha256": "36496863a03d732edba99c6dac86f4cb8f0c676ee381f7d6c4e788ad0d57b61f",
+        "retrieved_at_utc": "2026-11-23T03:11:34.836410+00:00",
+        "support_quotes": [
+          "0x13020efe51380a9c239edc3fff72de8403eca48d4a5e377d37ecaaf1768e1495",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned Senate overview identifies five Democratic incumbents in states Harris won by single digits in 2024 and reports that Democrats were defending 13 seats and Republicans 22. The market requires both a Republican Senate win in a Harris-won state and a Republican Senate loss in a state Trump won by at least ten percentage points. [wiki-65785708-1379562743]",
+    "limitations": [
+      "The binary settlement does not identify which condition failed.",
+      "Historical secondary-source institutional context rather than a complete campaign/polling dossier.",
+      "Original crowd observation and forecast timestamps are retained, without claiming contemporaneous order-book reconstruction.",
+      "Native contract settlement verified, not an independent official election-count audit."
+    ]
   }
 ]

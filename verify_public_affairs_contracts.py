@@ -4,6 +4,16 @@ import argparse
 from verify_diverse_elections import reviewed_election
 
 CASES = {
+    'senate-cross-state': (
+        'Reps lose Senate Seat in any Trump+10 State and win in a Kamala State', '2026 United States Senate elections',
+        ['Five incumbent Democratic senators represent states won by [[Kamala Harris]] by single-digit margins in 2024',
+         'Democrats are defending 13 seats and Republicans 22'],
+        ['The pinned Senate overview identifies five Democratic incumbents in states Harris won by single digits in 2024 and reports that Democrats were defending 13 seats and Republicans 22. The market requires both a Republican Senate win in a Harris-won state and a Republican Senate loss in a state Trump won by at least ten percentage points.'],
+        '2026-11-03T00:00:00Z',
+        'The exact native and frozen rules require both conditions, with state classifications based on the 2024 presidential results.',
+        ['The binary settlement does not identify which condition failed.'],
+    ),
+
     'yemen-june': (
         'Israel strike on Yemen by June 30', 'Israeli attack on Yemen',
         ['[[20 July 2024 Israeli attack on Yemen]]', '[[May 2025 Israeli attacks on Yemen]]',
