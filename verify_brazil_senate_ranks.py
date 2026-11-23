@@ -4,6 +4,18 @@ import argparse
 from verify_diverse_elections import BASE, admit, check_source, exact_native, historical, rows
 
 CASES = {
+    'André Moura': ('André Moura', 'Sergipe', 'most',
+                    ['1 February 2011', '31 January 2019', 'constituency = [[Sergipe]]'],
+                    'André Moura represented Sergipe in the Chamber of Deputies from 2011 to 2019.'),
+    'Capitão Contar': ('Renan Contar', 'Mato Grosso do Sul', 'second-most',
+                       ['Renan Barbosa Contar', 'nickname         = Capitão Contar',
+                        '[[state deputy]] for [[Mato Grosso do Sul]] from 2019 to 2023'],
+                       'Renan Barbosa Contar, known as Capitão Contar, served as a Mato Grosso do Sul state deputy from 2019 to 2023.'),
+    'Sanderson': ('Sanderson (politician)', 'Rio Grande do Sul', 'second-most',
+                  ['Ubiratan Antunes Sanderson', 'constituency = [[Rio Grande do Sul]]',
+                   'serving as a member of the [[Chamber of Deputies (Brazil)|Chamber of Deputies]] since 2019'],
+                  'Ubiratan Antunes Sanderson represented Rio Grande do Sul in the Chamber of Deputies starting in 2019.'),
+
     'Gaguim': ('Carlos Gaguim', 'Tocantins', 'second-most',
                ['better known as', 'From 2009 to 2010, he served as [[governor of Tocantins]]',
                 'serving as a member of the [[Chamber of Deputies (Brazil)|Chamber of Deputies]] since 2015'],

@@ -21467,5 +21467,314 @@
       "Candidate and institutional background without a candidate polling series.",
       "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
     ]
+  },
+  {
+    "event_key": "polymarket:0x5f6dd73dbfb47119fbbd86be3e5bade018e6f5b6b6212839c948e4febe2e6020",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e81403daaeee7d1ca870699bcf14faaee905ebd28f2db3db6b3fdcd7cc0ede06",
+    "criteria_sha256": "d556afbb112aa0622d1b3e0c0f78fb115f6cc98ae05e1a73a6f25eba804ee1c3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules name André Moura and rank candidates by valid votes in Sergipe, with the target being the candidate with the most votes. The rules preserve the alphabetical tie-break and TSE fallback.",
+    "outcome_explanation": "The closed, UMA-resolved native contract reports settlement vector [\"0\", \"1\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80069117-1348750626",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348750626&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/37395da72c99fdeebb34bad192c8b838f0fae39528597122164ebd39b9a05bea.bin",
+        "payload_sha256": "37395da72c99fdeebb34bad192c8b838f0fae39528597122164ebd39b9a05bea",
+        "retrieved_at_utc": "2026-11-23T01:18:58.773433+00:00",
+        "support_quotes": [
+          "1 February 2011",
+          "31 January 2019",
+          "constituency = [[Sergipe]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "André Moura",
+        "wiki_page_id": 80069117,
+        "wiki_revision_id": 1348750626,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80069117",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348750626"
+      },
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "André Moura represented Sergipe in the Chamber of Deputies from 2011 to 2019.",
+        "source_ids": [
+          "wiki-80069117-1348750626"
+        ]
+      },
+      {
+        "text": "The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d376031f2bc5",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x5f6dd73dbfb47119fbbd86be3e5bade018e6f5b6b6212839c948e4febe2e6020&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d376031f2bc5cfe3752bae46e175a1e79a48ccf8ecb29fc9bebc58f2cb038bc7.bin",
+        "payload_sha256": "d376031f2bc5cfe3752bae46e175a1e79a48ccf8ecb29fc9bebc58f2cb038bc7",
+        "retrieved_at_utc": "2026-11-23T01:18:57.889144+00:00",
+        "support_quotes": [
+          "0x5f6dd73dbfb47119fbbd86be3e5bade018e6f5b6b6212839c948e4febe2e6020",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "André Moura represented Sergipe in the Chamber of Deputies from 2011 to 2019. [wiki-80069117-1348750626]\n\nThe pre-forecast national election overview lists 54 of 81 Federal Senate seats for election. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Candidate and institutional background without a candidate polling series.",
+      "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "49395484c18ca545d9d9bfe907e0d2e1e82661efce9e95ef4d1533f037f4733b",
+    "criteria_sha256": "56b0218531bc559042d7230b2b9ddaabf472d4bc410b98a4c40f22ded7830ebd",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules name Capitão Contar and rank candidates by valid votes in Mato Grosso do Sul, with the target being the candidate with the second-most votes. The rules preserve the alphabetical tie-break and TSE fallback.",
+    "outcome_explanation": "The closed, UMA-resolved native contract reports settlement vector [\"1\", \"0\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72075029-1350131449",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1350131449&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/905971403b3f7c9b563d9639a87318b5f9e24e12e02887deec7b1be6b0cbb4c6.bin",
+        "payload_sha256": "905971403b3f7c9b563d9639a87318b5f9e24e12e02887deec7b1be6b0cbb4c6",
+        "retrieved_at_utc": "2026-11-23T01:19:05.701527+00:00",
+        "support_quotes": [
+          "Renan Barbosa Contar",
+          "nickname         = Capitão Contar",
+          "[[state deputy]] for [[Mato Grosso do Sul]] from 2019 to 2023"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Renan Contar",
+        "wiki_page_id": 72075029,
+        "wiki_revision_id": 1350131449,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72075029",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1350131449"
+      },
+      {
+        "source_id": "wiki-72657051-1374535932",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374535932&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3.bin",
+        "payload_sha256": "b73884342472d70cb02d263d4291c8a850eec322395bd18ba4e7354b510b8dc3",
+        "retrieved_at_utc": "2026-11-22T02:39:29.519459+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1374535932,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374535932"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Renan Barbosa Contar, known as Capitão Contar, served as a Mato Grosso do Sul state deputy from 2019 to 2023.",
+        "source_ids": [
+          "wiki-72075029-1350131449"
+        ]
+      },
+      {
+        "text": "The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.",
+        "source_ids": [
+          "wiki-72657051-1374535932"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-55cb585bfdaa",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/55cb585bfdaa1652abc2e2d17bd5be996a5f41792b15a3e2af6f1e7bf4fe0445.bin",
+        "payload_sha256": "55cb585bfdaa1652abc2e2d17bd5be996a5f41792b15a3e2af6f1e7bf4fe0445",
+        "retrieved_at_utc": "2026-11-23T01:18:59.122921+00:00",
+        "support_quotes": [
+          "0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"1\\\", \\\"0\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Renan Barbosa Contar, known as Capitão Contar, served as a Mato Grosso do Sul state deputy from 2019 to 2023. [wiki-72075029-1350131449]\n\nThe pre-forecast national election overview lists 54 of 81 Federal Senate seats for election. [wiki-72657051-1374535932]",
+    "limitations": [
+      "Candidate and institutional background without a candidate polling series.",
+      "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x44f4b07cccdb47f7f9a0a8213d72b4402167810e662ec25b34d6ccc4a84347bf",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-23",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6e42edb07f825352cadd1a08f2374cacb7f2efeb4725a93b951348272250deeb",
+    "criteria_sha256": "b074d31d996b08b9353b8fa7a6ced1a5c1bd0374b78b8cde8d0ffb5ef940fbce",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The exact condition and frozen rules name Sanderson and rank candidates by valid votes in Rio Grande do Sul, with the target being the candidate with the second-most votes. The rules preserve the alphabetical tie-break and TSE fallback.",
+    "outcome_explanation": "The closed, UMA-resolved native contract reports settlement vector [\"0\", \"1\"], matching the dataset label.",
+    "background_sufficiency_explanation": "Pinned pre-forecast sources establish the named candidate’s connection to the state and the scale of the national Senate contest.",
+    "context_coverage_level": "historical_election_and_career_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-80340300-1349210563",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1349210563&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/22409048bbd1e0eb4594afed760fa8c05f45362bfe50b1280cef087095e5a9f5.bin",
+        "payload_sha256": "22409048bbd1e0eb4594afed760fa8c05f45362bfe50b1280cef087095e5a9f5",
+        "retrieved_at_utc": "2026-11-23T01:19:00.469307+00:00",
+        "support_quotes": [
+          "Ubiratan Antunes Sanderson",
+          "constituency = [[Rio Grande do Sul]]",
+          "serving as a member of the [[Chamber of Deputies (Brazil)|Chamber of Deputies]] since 2019"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Sanderson (politician)",
+        "wiki_page_id": 80340300,
+        "wiki_revision_id": 1349210563,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "80340300",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1349210563"
+      },
+      {
+        "source_id": "wiki-72657051-1376407810",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376407810&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f.bin",
+        "payload_sha256": "5ab6fba84e4954286254ae3337d0d77e9460cea17f8b34fb1669a618ac44a52f",
+        "retrieved_at_utc": "2026-11-22T02:41:05.049947+00:00",
+        "support_quotes": [
+          "54 of the 81 seats in the [[Federal Senate (Brazil)|Federal Senate]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Brazilian general election",
+        "wiki_page_id": 72657051,
+        "wiki_revision_id": 1376407810,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72657051",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376407810"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Ubiratan Antunes Sanderson represented Rio Grande do Sul in the Chamber of Deputies starting in 2019.",
+        "source_ids": [
+          "wiki-80340300-1349210563"
+        ]
+      },
+      {
+        "text": "The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.",
+        "source_ids": [
+          "wiki-72657051-1376407810"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ba746fc39d75",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x44f4b07cccdb47f7f9a0a8213d72b4402167810e662ec25b34d6ccc4a84347bf&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/ba746fc39d75b7b275d298f632158278ca19f94e81ca54c7bdadd58da7fb9bce.bin",
+        "payload_sha256": "ba746fc39d75b7b275d298f632158278ca19f94e81ca54c7bdadd58da7fb9bce",
+        "retrieved_at_utc": "2026-11-23T01:18:59.991132+00:00",
+        "support_quotes": [
+          "0x44f4b07cccdb47f7f9a0a8213d72b4402167810e662ec25b34d6ccc4a84347bf",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "Ubiratan Antunes Sanderson represented Rio Grande do Sul in the Chamber of Deputies starting in 2019. [wiki-80340300-1349210563]\n\nThe pre-forecast national election overview lists 54 of 81 Federal Senate seats for election. [wiki-72657051-1376407810]",
+    "limitations": [
+      "Candidate and institutional background without a candidate polling series.",
+      "Outcome independently corroborated from the native settlement, with official vote totals outside this review."
+    ]
   }
 ]
