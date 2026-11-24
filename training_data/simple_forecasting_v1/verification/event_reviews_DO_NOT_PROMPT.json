@@ -28240,5 +28240,61 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:37523",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0bb2b8fbb431ef116da961cd4404f36768cd5501dfdaf8ffee7bbce96229ea84",
+    "criteria_sha256": "f82cf9e1d98f5bf10c6e8276fe45caac4bf8ef852986c3e6eb8232bebb6be606",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-01T00:00:00Z",
+    "target_match_explanation": "The embedded Metaculus title, original direct-attack rule and exact crowd observation match. The additional exclusions for defensive interceptions without counter-strikes and splinter groups not acting under Houthi leadership clarify what constitutes a targeted attack by the named parties.",
+    "outcome_explanation": "Metaculus resolved No on June 3. The platform adjudication supplies the full-window label. A Congressional Research Service report described the truce as holding through February 2026, which corroborates the earlier part of the period.",
+    "background_sufficiency_explanation": "The dated Omani statement establishes the terms and timing of the ceasefire before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-65c6e86330d5",
+        "source_url": "https://www.fm.gov.om/en/24568/",
+        "payload_file": "work/simple_forecasting/verification_sources/65c6e86330d5075886eaac64f4ad0e197576db63d2667ec09a8cc615d0b16291.bin",
+        "payload_sha256": "65c6e86330d5075886eaac64f4ad0e197576db63d2667ec09a8cc615d0b16291",
+        "retrieved_at_utc": "2026-11-24T01:50:42.700150+00:00",
+        "support_quotes": [
+          "6 May 2025",
+          "neither side will target the other"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "6 May 2025",
+        "available_at_utc": "2025-05-07T00:00:00Z",
+        "document_identity": "Oman Foreign Ministry May 6 ceasefire announcement"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Oman announced a U.S.–Houthi ceasefire on May 6, 2025 and said both sides would refrain from targeting each other, including American vessels in the Red Sea and Bab al-Mandab Strait. The forecast requires a targeted direct attack. Rhetoric about ending the truce does not itself meet that trigger.",
+        "source_ids": [
+          "fetched-65c6e86330d5"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6f3bce4dfcdd",
+        "source_url": "https://www.metaculus.com/questions/37523/",
+        "payload_file": "work/simple_forecasting/verification_sources/6f3bce4dfcdd7cc7667c570ecbaf5abd2610accd2c53b4934d285b5ca4fe95ff.bin",
+        "payload_sha256": "6f3bce4dfcdd7cc7667c570ecbaf5abd2610accd2c53b4934d285b5ca4fe95ff",
+        "retrieved_at_utc": "2026-11-24T01:38:29.563263+00:00",
+        "support_quotes": [
+          "ceasefire between the U.S."
+        ]
+      }
+    ],
+    "verified_background": "Oman announced a U.S.–Houthi ceasefire on May 6, 2025 and said both sides would refrain from targeting each other, including American vessels in the Red Sea and Bab al-Mandab Strait. The forecast requires a targeted direct attack. Rhetoric about ending the truce does not itself meet that trigger. [fetched-65c6e86330d5]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

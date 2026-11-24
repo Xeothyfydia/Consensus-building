@@ -2,8 +2,8 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "native_lookup_blocked_or_missing": 8,
-    "verified_after_initial_screen": 28,
+    "verified_after_initial_screen": 29,
+    "native_lookup_blocked_or_missing": 7,
     "reconcile_native_and_archived_target": 4,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
@@ -17,11 +17,13 @@
       "native_url": "https://www.metaculus.com/api/posts/37523/",
       "family": "us-iran-israel-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No and historical crowd match. Fine print excludes splinter groups and interceptions without counter-strikes. Reconcile the September 2025 reported truce announcement with the original direct-hostilities trigger and check the qualifying window for a direct strike.",
+      "screen_status": "verified_after_initial_screen",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "The native No and 40% crowd observation match. A reported declaration ending the truce does not meet the direct-attack trigger; CRS describes the truce as holding through February.",
       "followup_source_urls": [
-        "https://www.metaculus.com/questions/37523/"
+        "https://www.fm.gov.om/en/24568/",
+        "https://www.metaculus.com/questions/37523/",
+        "https://www.everycrsreport.com/files/2026-02-20_IF12581_da21e932cd542506208f3469da3b446c2d81f1e7.html"
       ],
       "native_review_snapshot": {
         "key": "metaculus:37523",
