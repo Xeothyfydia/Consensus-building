@@ -48,3 +48,7 @@ Compared all 809 questions in the original preview with 2,204 indexed contracts 
 - Reserve Bank of Australia raises its policy rate at its June meeting, 17.5% from synchronized midpoint quotes in the two hike brackets of `KXCBDECISIONAUSTRALIA-26JUN16`.
 
 Samsung's strike contract opened after the relevant benchmark cutoff or lacked a usable pre-cutoff observation under the checked route, so it was not added. The ranked Metaculus leads reviewed in this pass did not supply a new matching question with a usable probability. The preview now has 11 unverified questions with historical crowd data, six from Kalshi and five from Polymarket. One additional BTF-3 question (Cepeda) is already in the verified corpus with a Polymarket price. These counts are observed matches, not an estimate of all platform coverage across 1,471 binary rows.
+
+## Targeted follow-up search
+
+Added the May 15 Senate confirmation of Kevin Warsh using the corresponding Polymarket Yes price before the May 7 BTF-3 cutoff. Other Warsh rows either repeat that target or differ in deadline or swearing-in requirements. The Swiss Metaculus referendum lead requires both a national and a cantonal majority, while the BTF-3 question asks for the cantonal majority alone. The Iran ceasefire search did not supply a pre-cutoff quote for the benchmark's continuous May 1–31 trigger. This is a targeted follow-up, with the rest of the pool still incompletely searched.
