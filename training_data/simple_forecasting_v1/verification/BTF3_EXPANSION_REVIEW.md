@@ -99,3 +99,7 @@ Shelved three question rows covering Starship Flight 12 (launch and splashdown) 
 ## Additional payout-rule comparisons
 
 Checked seven unshelved questions against market results or catalog rules. The seven checked mappings fail the rules comparison. They include Seoul’s final poll versus the election result, Roraima’s June supplementary election versus the October election, and the Georgia Republican primary first-round leader versus the eventual nominee. The qualifying count remains 13. The audit preserves the source links and the mismatch for each compared lead.
+
+## Primary elections and other targeted leads
+
+Reviewed six questions. The Kalshi Los Angeles runoff-advancement series is a lead for Spencer Pratt’s top-two finish. Its public May 27 quote is after the May 12 cutoff, and the native lookup returned HTTP 503. The located comparable Polymarket series opened after the cutoff. The separate Los Angeles 40% question, Galway West pact question and West Virginia court question had no usable match in this search. The Labour ballot and Georgia Democratic primary leads differed in payout terms. The count remains 13.
