@@ -95,3 +95,7 @@ The separate [supplemental search log](btf3_supplemental_search_DO_NOT_PROMPT.js
 ## Shelved history lookups
 
 Shelved three question rows covering Starship Flight 12 (launch and splashdown) and Tulsi Gabbard’s departure. The supplemental audit records the retry conditions. Reviewed seven other candidate contracts. The G7 attendance market opened after the benchmark cutoff. Six other leads had different payout conditions, including a brief encounter versus a formal Trump–Xi bilateral meeting and when the LIRR strike ended versus whether it began. The qualifying total remains 13.
+
+## Additional payout-rule comparisons
+
+Checked seven unshelved questions against market results or catalog rules. The seven checked mappings fail the rules comparison. They include Seoul’s final poll versus the election result, Roraima’s June supplementary election versus the October election, and the Georgia Republican primary first-round leader versus the eventual nominee. The qualifying count remains 13. The audit preserves the source links and the mismatch for each compared lead.
