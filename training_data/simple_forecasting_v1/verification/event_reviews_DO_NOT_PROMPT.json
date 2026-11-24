@@ -28843,5 +28843,74 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0a837e90d229d8beb606354b5f3c5cfc6a61e374092582ec585b799d7acae5bb",
+    "criteria_sha256": "36dab44984224ff3c6f2f12ecf7cec8e95ebd910f791029db4f6d99d941cd5d7",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-25T00:00:00Z",
+    "target_match_explanation": "Both targets concern a decrease at the Bank of Israel’s May 25 monetary decision. Their fallback deadlines differ if the meeting is delayed, but the Bank announced the cut on the scheduled date.",
+    "outcome_explanation": "The Bank of Israel announced a reduction from 4% to 3.75% on May 25, and the matching Polymarket contract finalized Yes.",
+    "background_sufficiency_explanation": "The dated central-bank minutes establish the prior rate and decision mechanism without exposing the May outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-eb89d926dcf4",
+        "source_url": "https://www.boi.org.il/media/nm1mrdml/report-on-the-bank-of-israel-s-discussions-prior-to-deciding-on-the-interest-rate-300326.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/eb89d926dcf498a590837a4719174c2af141014bbf9d23f8ba811885107a6830.bin",
+        "payload_sha256": "eb89d926dcf498a590837a4719174c2af141014bbf9d23f8ba811885107a6830",
+        "retrieved_at_utc": "2026-11-24T07:15:49.533570+00:00",
+        "support_quotes": [
+          "April 13, 2026",
+          "keep the interest rate at a level of 4 percent",
+          "majority vote"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "Bank of Israel minutes of March 30, 2026 rate decision, edition dated April 13, 2026",
+        "publication_date_quote": "April 13, 2026",
+        "available_at_utc": "2026-04-14T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In its April 13 minutes, the Bank of Israel records that the Monetary Committee held the policy rate at 4% at its March 30 decision. The minutes describe the committee decision as a majority vote of participating members. The May forecast concerns whether the next scheduled monetary decision reduces that policy rate.",
+        "source_ids": [
+          "fetched-eb89d926dcf4"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0e18b7708dfb",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/0e18b7708dfbaa71e30e22bd3fabc540cbf64d965edfd50d41f8e242fd9b9c54.bin",
+        "payload_sha256": "0e18b7708dfbaa71e30e22bd3fabc540cbf64d965edfd50d41f8e242fd9b9c54",
+        "retrieved_at_utc": "2026-11-24T07:15:32.338614+00:00",
+        "support_quotes": [
+          "0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      },
+      {
+        "source_id": "fetched-538aaf01f617",
+        "source_url": "https://boi.org.il/en/communication-and-publications/press-releases/25-05-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/538aaf01f617795d4a25abc56b9614733edbd282fe13c957b97b1d9d30b0679c.bin",
+        "payload_sha256": "538aaf01f617795d4a25abc56b9614733edbd282fe13c957b97b1d9d30b0679c",
+        "retrieved_at_utc": "2026-11-24T07:15:51.531128+00:00",
+        "support_quotes": [
+          "May 25, 2026 to lower the interest to 3.75 percent"
+        ]
+      }
+    ],
+    "verified_background": "In its April 13 minutes, the Bank of Israel records that the Monetary Committee held the policy rate at 4% at its March 30 decision. The minutes describe the committee decision as a majority vote of participating members. The May forecast concerns whether the next scheduled monetary decision reduces that policy rate. [fetched-eb89d926dcf4]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
