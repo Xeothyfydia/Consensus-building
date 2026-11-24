@@ -3,8 +3,8 @@
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
     "native_lookup_blocked_or_missing": 11,
-    "verified_after_initial_screen": 23,
-    "reconcile_native_and_archived_target": 6,
+    "verified_after_initial_screen": 24,
+    "reconcile_native_and_archived_target": 5,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
     "verified_this_pass": 3,
@@ -327,8 +327,12 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target",
-      "followup_finding": "Native Yes. Frozen and live versions agree on majority and vice-presidential tie-break. They differ on the fallback office (Majority Leader versus president pro tempore), and live criteria expressly specify independent caucus intent and seat attribution. Establish a decisive majority under the archived rule without relying on the changed fallback."
+      "screen_status": "verified_after_initial_screen",
+      "followup_finding": "Decisive majority corroborates the exact native Yes under the original credible-reporting standard. The amended fallback does not apply.",
+      "followup_source_urls": [
+        "https://www.cbsnews.com/news/senate-control-democrats-republicans-2026-midterm-elections/",
+        "https://www.reuters.com/legal/government/democrats-seize-congress-sweeping-midterm-repudiation-trump-2026-11-04/"
+      ]
     },
     {
       "event_key": "polymarket:0x90b3a63203c32bc263c308ed8aabd6114db4cd1c9817e8a9bc9245074dd00157",

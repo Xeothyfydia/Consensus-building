@@ -27853,5 +27853,84 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x307a1ed89d60b61002dd5bbf00e1408c5ed2ab3fcdb056191ca7ef9bc34d38f3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d21457c0931cd4ead40094e226a9037c496f16ad1ed932efe1c696653d6117e0",
+    "criteria_sha256": "3374a67fd32363532c26d7e3c6833320c3a21a516431e9849fce2c8565c898f5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact platform target is Democratic Senate control. The live rules change the fallback office and detail attribution, but credible election reporting establishes a decisive majority under the frozen rule without invoking the fallback.",
+    "outcome_explanation": "The exact contract settled Yes. CBS projected Democratic control and Reuters independently reported a majority of at least 54; the original rules accept consensus credible reporting. No exact final seat count is asserted.",
+    "background_sufficiency_explanation": "The pinned historical overview supplies the pre-election Senate baseline and scope of elections.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-65785708-1355774884",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355774884&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/95f44f63e4a0c107d6fbb1a1b786354f6e3a20b4f973cbb257d2a7e90ec44e5c.bin",
+        "payload_sha256": "95f44f63e4a0c107d6fbb1a1b786354f6e3a20b4f973cbb257d2a7e90ec44e5c",
+        "retrieved_at_utc": "2026-11-24T01:18:05.997578+00:00",
+        "support_quotes": [
+          "35{{efn|33 Class 2 seats, as well as 2 Class 3 seats",
+          "| seats_before1          = 53",
+          "Senate control requires 51 seats or 50 seats with control of the vice presidency."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States Senate elections",
+        "wiki_page_id": 65785708,
+        "wiki_revision_id": 1355774884,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "65785708",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355774884"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned May Senate election overview records Republicans holding 53 seats before the election and lists 35 seats to be contested, including two special elections. A 51-seat majority controls the Senate. A 50-seat party needs the vice presidency to control a tied chamber.",
+        "source_ids": [
+          "wiki-65785708-1355774884"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-920116255749",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x307a1ed89d60b61002dd5bbf00e1408c5ed2ab3fcdb056191ca7ef9bc34d38f3&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/92011625574984143c2afc68e62128a281fac9d78614d5386c911ea471bcbd64.bin",
+        "payload_sha256": "92011625574984143c2afc68e62128a281fac9d78614d5386c911ea471bcbd64",
+        "retrieved_at_utc": "2026-11-23T03:11:34.464121+00:00",
+        "support_quotes": [
+          "0x307a1ed89d60b61002dd5bbf00e1408c5ed2ab3fcdb056191ca7ef9bc34d38f3",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      },
+      {
+        "source_id": "fetched-c6e49869fa7b",
+        "source_url": "https://www.cbsnews.com/news/senate-control-democrats-republicans-2026-midterm-elections/",
+        "payload_file": "work/simple_forecasting/verification_sources/c6e49869fa7ba44610bdfc67c0c613fab62ccccd8eeca2648e5f737320fad71c.bin",
+        "payload_sha256": "c6e49869fa7ba44610bdfc67c0c613fab62ccccd8eeca2648e5f737320fad71c",
+        "retrieved_at_utc": "2026-11-24T01:18:37.775685+00:00",
+        "support_quotes": [
+          "Democrats won control of the Senate in the 2026 elections"
+        ]
+      }
+    ],
+    "verified_background": "The pinned May Senate election overview records Republicans holding 53 seats before the election and lists 35 seats to be contested, including two special elections. A 51-seat majority controls the Senate. A 50-seat party needs the vice presidency to control a tied chamber. [wiki-65785708-1355774884]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
