@@ -28097,5 +28097,82 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:39142",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "080dc1e29b03da8d5a2a2aa48ff75fb402a806495cebc4f65906755dc47894b0",
+    "criteria_sha256": "0d9cbceb5899787618c3b9e00396e5eb89e03a9b87917abcc9378e0fd50c0ed7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T00:00:00Z",
+    "target_match_explanation": "The public Metaculus record matches the exact title, main rule and published crowd observation. Its fine print excludes collateral exemptions, which could not qualify under the original requirement that a merits decision could overturn Obergefell.",
+    "outcome_explanation": "Metaculus resolved the exact question No on July 27. The Supreme Court docket confirms the Davis example was denied in November 2025. Native adjudication supplies the full-window label rather than extrapolating from that individual docket.",
+    "background_sufficiency_explanation": "Pinned case history establishes the constitutional rule and date before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-44399484-1348454547",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1348454547&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5e397765d252b3519e6f1417e2fd04bb721b3e87ed4b398f47f2d084ffd19622.bin",
+        "payload_sha256": "5e397765d252b3519e6f1417e2fd04bb721b3e87ed4b398f47f2d084ffd19622",
+        "retrieved_at_utc": "2026-11-24T01:38:49.123194+00:00",
+        "support_quotes": [
+          "On June 26, 2015, the U.S. Supreme Court held in a 5–4 decision that the Fourteenth Amendment requires all states to grant same-sex marriages"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Obergefell v. Hodges",
+        "wiki_page_id": 44399484,
+        "wiki_revision_id": 1348454547,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "44399484",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1348454547"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned case history records the Supreme Court’s 2015 decision requiring states to allow and recognize same-sex marriages under the Fourteenth Amendment. The forecast concerns a grant of review in a case where a merits decision could overturn that right.",
+        "source_ids": [
+          "wiki-44399484-1348454547"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a441c05c46fe",
+        "source_url": "https://www.metaculus.com/questions/39142/",
+        "payload_file": "work/simple_forecasting/verification_sources/a441c05c46fe7676504f093c2230eada354f89407c865cbaa7387473f5b08bc8.bin",
+        "payload_sha256": "a441c05c46fe7676504f093c2230eada354f89407c865cbaa7387473f5b08bc8",
+        "retrieved_at_utc": "2026-11-24T01:38:30.622222+00:00",
+        "support_quotes": [
+          "constitutional right to same-sex marriage"
+        ]
+      },
+      {
+        "source_id": "fetched-1e7208fbe405",
+        "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-125.html",
+        "payload_file": "work/simple_forecasting/verification_sources/1e7208fbe4054a3dd655514e7e46ab6622cb6d374878b3bea00ac0453fb69993.bin",
+        "payload_sha256": "1e7208fbe4054a3dd655514e7e46ab6622cb6d374878b3bea00ac0453fb69993",
+        "retrieved_at_utc": "2026-11-24T01:45:33.663545+00:00",
+        "support_quotes": [
+          "Petition DENIED.",
+          "Nov 10 2025"
+        ]
+      }
+    ],
+    "verified_background": "The pinned case history records the Supreme Court’s 2015 decision requiring states to allow and recognize same-sex marriages under the Fourteenth Amendment. The forecast concerns a grant of review in a case where a merits decision could overturn that right. [wiki-44399484-1348454547]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

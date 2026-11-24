@@ -2,8 +2,8 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "native_lookup_blocked_or_missing": 10,
-    "verified_after_initial_screen": 26,
+    "native_lookup_blocked_or_missing": 9,
+    "verified_after_initial_screen": 27,
     "reconcile_native_and_archived_target": 4,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
@@ -63,12 +63,13 @@
       "native_url": "https://www.metaculus.com/api/posts/39142/",
       "family": "us-scotus-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No and crowd match. Fine print excludes collateral religious exemptions. Davis was denied in November 2025; check the Supreme Court orders and petitions through June 30 for any other direct challenge and verify dated background.",
+      "screen_status": "verified_after_initial_screen",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "Native No admitted after reconciling the collateral-exemption clarification and checking the original crowd observation. Supreme Court docket confirms that the Davis example was denied.",
       "followup_source_urls": [
-        "https://www.supremecourt.gov/orders/ordersofthecourt",
-        "https://www.metaculus.com/questions/39142/"
+        "https://www.metaculus.com/questions/39142/",
+        "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-125.html",
+        "https://en.wikipedia.org/w/index.php?oldid=1348454547"
       ],
       "native_review_snapshot": {
         "key": "metaculus:39142",
