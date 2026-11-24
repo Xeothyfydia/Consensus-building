@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
     "native_lookup_blocked_or_missing": 11,
@@ -292,7 +292,11 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target"
+      "screen_status": "reconcile_native_and_archived_target",
+      "followup_finding": "Native Yes. Reuters reports at least 258 Democratic House wins attributed to AP, which would cap Republicans at 177 in a 435-voting-seat House. The archived payout rule still calls for AP, Fox and NBC consensus or official certification and explicitly covers November special elections. The revised rule instead counts voting seats determining representation in the 120th Congress, adds independent caucus counting and changes party attribution and sources. Verify the archived source and seat coverage before admission.",
+      "followup_source_urls": [
+        "https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/"
+      ]
     },
     {
       "event_key": "polymarket:0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084",
@@ -323,7 +327,8 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target"
+      "screen_status": "reconcile_native_and_archived_target",
+      "followup_finding": "Native Yes. Frozen and live versions agree on majority and vice-presidential tie-break. They differ on the fallback office (Majority Leader versus president pro tempore), and live criteria expressly specify independent caucus intent and seat attribution. Establish a decisive majority under the archived rule without relying on the changed fallback."
     },
     {
       "event_key": "polymarket:0x90b3a63203c32bc263c308ed8aabd6114db4cd1c9817e8a9bc9245074dd00157",
@@ -343,7 +348,11 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target"
+      "screen_status": "reconcile_native_and_archived_target",
+      "followup_finding": "Native Yes. The frozen rule requires AP/Fox/NBC agreement on both chambers or official certification and uses the first Senate Majority Leader for ambiguity. The live rule changes the resolution sources and substitutes the Senate president pro tempore. Confirm both chambers under the archived source rule. This question overlaps the midterms family even though its recorded family ID differs.",
+      "followup_source_urls": [
+        "https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/"
+      ]
     },
     {
       "event_key": "polymarket:0x729e6b80e055d18a38a801a195a668488cc35afe00c47bf403d83718a94649b8",
@@ -539,7 +548,12 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "existing_evidence_blocker"
+      "screen_status": "existing_evidence_blocker",
+      "followup_finding": "Native No. The July addition solicits feedback about using media calls, swearing-in or certification and records no final decision. The frozen rule names official Clerk results. The Clerk’s published election statistics page still lists 2024 as its latest edition. AP-based reporting supports the numerical direction but does not establish the designated official result.",
+      "followup_source_urls": [
+        "https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/",
+        "https://clerk.house.gov/Members/ViewElectionInformation"
+      ]
     },
     {
       "event_key": "manifold:NNlsyzOsns",
