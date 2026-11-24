@@ -78,7 +78,53 @@
         "content_type": "application/json",
         "last_modified_claim": null,
         "status": "retrieved_pending_body_review"
-      }
+      },
+      "alternative_archive_checks": [
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F38166%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": null,
+          "error": "The read operation timed out"
+        },
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F38166%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": 503,
+          "error": "<html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</"
+        },
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F38166%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": 503,
+          "error": "<html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F38166%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/38166/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F38166%2Fpresidential-impoundment-authority-expanded-before-november-3-2026%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/38166/presidential-impoundment-authority-expanded-before-november-3-2026/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        }
+      ]
     },
     {
       "event_key": "metaculus:39142",
@@ -226,7 +272,53 @@
         "content_type": "application/json",
         "last_modified_claim": null,
         "status": "retrieved_pending_body_review"
-      }
+      },
+      "alternative_archive_checks": [
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F42559%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": null,
+          "error": "The read operation timed out"
+        },
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F42559%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": null,
+          "error": "The read operation timed out"
+        },
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F42559%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": null,
+          "error": "The read operation timed out"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F42559%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/42559/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F42559%2Fnew-england-conventions-cancellation%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/42559/new-england-conventions-cancellation/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        }
+      ]
     },
     {
       "event_key": "metaculus:43259",
@@ -279,7 +371,53 @@
         "status": "retrieval_failed",
         "error": "HTTP Error 503: Service Unavailable",
         "retrieved_at_utc": "2026-11-24T02:18:48.035353+00:00"
-      }
+      },
+      "alternative_archive_checks": [
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F43259%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": null,
+          "error": "The read operation timed out"
+        },
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-21-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F43259%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": null,
+          "error": "The read operation timed out"
+        },
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-25-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F43259%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": 503,
+          "error": "<html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F43259%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/43259/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F43259%2Fanother-usiran-face-to-face-meeting-by-june-6%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/43259/another-usiran-face-to-face-meeting-by-june-6/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        }
+      ]
     },
     {
       "event_key": "metaculus:37137",
@@ -463,7 +601,47 @@
         "content_type": "application/json",
         "last_modified_claim": null,
         "status": "retrieved_pending_body_review"
-      }
+      },
+      "alternative_archive_checks": [
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-30-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F44406%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": 503,
+          "error": "<html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</"
+        },
+        {
+          "service": "Common Crawl",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-34-index?url=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F44406%2F&matchType=prefix&output=json&filter=status%3A200",
+          "http_status": 503,
+          "error": "<html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F44406%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/44406/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        },
+        {
+          "service": "Arquivo.pt",
+          "url": "https://arquivo.pt/textsearch?versionHistory=https%3A%2F%2Fwww.metaculus.com%2Fquestions%2F44406%2Fwill-vladimir-putin-visit-iran-before-september-1-2026%2F&maxItems=5",
+          "http_status": 200,
+          "indexed_results": 0,
+          "returned_items": 0
+        },
+        {
+          "service": "Archive.today",
+          "url": "https://archive.ph/https://www.metaculus.com/questions/44406/will-vladimir-putin-visit-iran-before-september-1-2026/",
+          "http_status": 503,
+          "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+        }
+      ]
     },
     {
       "event_key": "metaculus:43304",
