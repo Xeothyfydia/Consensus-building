@@ -4,9 +4,9 @@
   "counts": {
     "verified_after_initial_screen": 33,
     "native_lookup_blocked_or_missing": 5,
-    "existing_evidence_blocker": 6,
+    "existing_evidence_blocker": 5,
     "reconcile_native_and_archived_target": 2,
-    "excluded_after_initial_screen": 11,
+    "excluded_after_initial_screen": 12,
     "verified_this_pass": 3
   },
   "questions": [
@@ -509,14 +509,14 @@
       "question": "Will Bennett 2026 win the next Israeli legislative election? [Yes: Bennett 2026]",
       "native_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISRAELKNESSET-26-BEN",
       "family": "us-iran-israel-2026",
-      "existing_blocker": "The frozen text names Bennett 2026, while pre-forecast background identifies its joint Together list with Yesh Atid. Separate native event-level important information says a party ceasing to contest separately resolves No and only its successor/survivor can resolve Yes. This material term is absent from the frozen input. The event metadata is retrieved now; its identifier is not independent proof of historical availability. Native finalized No alone does not establish whether the target was still uncertain at the forecast or how the option mapped to Together.",
       "native_final": true,
       "native_criteria_exact": true,
-      "screen_status": "existing_evidence_blocker",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No. Post-election reporting placing Together behind Likud supports No as a numerical result. The event-level successor clause could have determined No earlier when Bennett joined Together. Obtain pre-cutoff option mapping and a dated copy of the applicable event-level rules.",
+      "screen_status": "excluded_after_initial_screen",
+      "full_queue_review_disposition": "excluded",
+      "full_queue_review_finding": "The archived wording names Bennett 2026 and allows an alliance to win but omits the event-level successor term. The October 11 forecast followed the public creation of the joint Together list. Kalshi lists Bennett 2026 and Together as separate options, with a rule making a party that stops contesting separately ineligible. A forecast about Together’s eventual seat plurality would be a different target. Excluded because the frozen input cannot faithfully represent the contract; no claim is made that the current metadata alone proves when the rule was first displayed.",
       "followup_source_urls": [
-        "https://api.elections.kalshi.com/trade-api/v2/markets/KXISRAELKNESSET-26-BEN"
+        "https://api.elections.kalshi.com/trade-api/v2/events/KXISRAELKNESSET-26",
+        "https://en.wikipedia.org/w/index.php?oldid=1379546975"
       ],
       "native_review_snapshot": {
         "key": "kalshi:KXISRAELKNESSET-26-BEN",

@@ -255,6 +255,20 @@ def validate_review(review,original,audit):
 def validate_exclusion(record,original):
  if record.get('input_sha256')!=fingerprint(original) or record.get('criteria_sha256')!=digest(original['resolution_criteria'].encode()):raise ValueError('Exclusion bound to a different input')
  if not record.get('explanation') or not record.get('evidence_sources'):raise ValueError('Exclusion requires reviewed evidence')
+ if record.get('status')=='excluded_missing_successor_rule':
+  if original['event_key']!='kalshi:KXISRAELKNESSET-26-BEN' or 'party, coalition, or alliance' not in original['resolution_criteria']:
+   raise ValueError('Successor-rule exclusion applies only to the reviewed Bennett question')
+  background,platform=record['evidence_sources']
+  check_source(background,original['forecast_as_of_utc'])
+  check_source(platform)
+  expected='https://api.elections.kalshi.com/trade-api/v2/events/KXISRAELKNESSET-26'
+  if platform['source_url']!=expected:raise ValueError('Successor-rule event URL mismatch')
+  event=json.loads(decode_payload((ROOT/platform['payload_file']).read_bytes()))
+  names={m['ticker']:m['yes_sub_title'] for m in event['markets']}
+  terms=event['event']['product_metadata']['important_info']['markdown']
+  if event['event']['event_ticker']!='KXISRAELKNESSET-26' or names.get('KXISRAELKNESSET-26-BEN')!='Bennett 2026' or names.get('KXISRAELKNESSET-26-TOGE')!='Together' or 'ceases to contest the election as a separate party, it resolves to No' not in terms:
+   raise ValueError('Native event does not confirm separate successor option and rule')
+  return True
  if record.get('status')=='excluded_inconsistent_question_and_rules':
   rules=original['resolution_criteria']
   brazil_mismatch=(original['question']=='Will Renan Santos win the first round of the 2026 Brazilian presidential election?' and 'margin of victory' in rules and 'higher range bracket' in rules)

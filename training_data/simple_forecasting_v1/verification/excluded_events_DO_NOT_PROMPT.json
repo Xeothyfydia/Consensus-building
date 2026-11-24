@@ -549,5 +549,53 @@
       }
     ],
     "explanation": "The Iranian Revolutionary Guard navy announced and enforced renewed closure on April 18, and the Supreme National Security Council issued a statement opposing a limited reopening. The April 21 JMIC advisory describes reduced traffic since the closure announcement, after more than 48 hours. The contract allows a blockade as well as closure, and occasional transits do not erase the enforced restrictions. The April episode was publicly documented before the May 24 cutoff."
+  },
+  {
+    "event_key": "kalshi:KXISRAELKNESSET-26-BEN",
+    "status": "excluded_missing_successor_rule",
+    "reviewed_at": "2026-11-24",
+    "input_sha256": "84099b163695dcd7d3c68a88f7031e6e7711df02adf27c97b82a30557ea0e4a2",
+    "criteria_sha256": "38c5245a8a42a6c5b1b3416244e908920d6b074867eb70a4795aeccb6ec01e7e",
+    "evidence_sources": [
+      {
+        "source_id": "wiki-71244652-1379546975",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379546975&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041.bin",
+        "payload_sha256": "22d345ccdb6ff84ab5641885005a281d9555577f5c825a7ba57c9a41beaeb041",
+        "retrieved_at_utc": "2026-11-22T02:31:17.423896+00:00",
+        "support_quotes": [
+          "Together is a joint list between [[Bennett 2026]], headed by Bennett, and [[Yesh Atid]], headed by [[Yair Lapid]], with Bennett heading the combined list.",
+          "Later that month, Bennett 2026 and [[Yesh Atid]] announced their intention to contest the election jointly in an alliance named [[Together (Israel)|Together]]."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Israeli legislative election",
+        "wiki_page_id": 71244652,
+        "wiki_revision_id": 1379546975,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71244652",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379546975"
+      },
+      {
+        "source_id": "fetched-84a1f0e6da98",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXISRAELKNESSET-26",
+        "payload_file": "work/simple_forecasting/verification_sources/84a1f0e6da986d63a734393198603b7fd6c105f4f5f58983cbb5a7f8b4fcc713.bin",
+        "payload_sha256": "84a1f0e6da986d63a734393198603b7fd6c105f4f5f58983cbb5a7f8b4fcc713",
+        "retrieved_at_utc": "2026-11-22T02:35:54.183796+00:00",
+        "support_quotes": [
+          "KXISRAELKNESSET-26-BEN",
+          "KXISRAELKNESSET-26-TOGE",
+          "ceases to contest the election as a separate party"
+        ]
+      }
+    ],
+    "explanation": "The archived wording names Bennett 2026 and allows an alliance to win but omits the event-level successor term. The October 11 forecast followed the public creation of the joint Together list. Kalshi lists Bennett 2026 and Together as separate options, with a rule making a party that stops contesting separately ineligible. A forecast about Together’s eventual seat plurality would be a different target. Excluded because the frozen input cannot faithfully represent the contract; no claim is made that the current metadata alone proves when the rule was first displayed."
   }
 ]
