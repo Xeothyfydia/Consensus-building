@@ -59,9 +59,9 @@
   "event_verification_policy": "simple_forecasting_v1/verification/POLICY.json",
   "provisional_training_split": {
     "file": "simple_forecasting_v1/verification/train_with_unverified.jsonl",
-    "records": 249,
+    "records": 248,
     "verified_records": 197,
-    "pending_records": 52,
+    "pending_records": 51,
     "purpose": "Optional training split with provider labels for candidates pending at publication, with subsequent exclusions removed. Counts describe the publication cohort. The verified export remains the default.",
     "evaluation_limitation": "Eight added questions share recorded families with the existing validation split and one shares a family with the existing test split. Use a fresh holdout for a model fitted to this expanded split."
   }

@@ -291,7 +291,7 @@ def validate_exclusion(record,original):
  if record.get('status')!='excluded_temporal_leakage':raise ValueError('Unreviewed exclusion reason')
  for source in record['evidence_sources']:
   check_source(source,original['forecast_as_of_utc'])
-  if original['event_key']=='manifold:lUSdpt96lp' and source['availability_kind']=='versioned_public_document':
+  if original['event_key'] in {'manifold:lUSdpt96lp','manifold:NNlsyzOsns'} and source['availability_kind']=='versioned_public_document':
    if stamp(source['available_at_utc'])>stamp(record['outcome_publicly_known_by_utc']):raise ValueError('Exclusion evidence postdates claimed public knowledge')
    continue
   if source['availability_kind']!='pinned_wiki_revision':raise ValueError('Exclusion timestamp type not reviewed')

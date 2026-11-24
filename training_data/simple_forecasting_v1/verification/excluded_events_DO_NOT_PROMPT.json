@@ -508,5 +508,46 @@
       }
     ],
     "explanation": "The creator settled Yes for April citing ISW on May 2 and AFP on May 4. Both publications preceded the June 7 forecast. AFP analyzed ISW data and the creator subsequently accepted the two named publishers for this specific contract. The exclusion removes a retrospective adjudication of already-public evidence."
+  },
+  {
+    "event_key": "manifold:NNlsyzOsns",
+    "status": "excluded_temporal_leakage",
+    "reviewed_at": "2026-11-24",
+    "input_sha256": "75770110695b71c9a31947615c787b77f4a3124a6ae82697612cdd0f54b400e0",
+    "criteria_sha256": "cc9e49f0c1ea8c86bd4461bf3db49773f181742995747e26f6fab57861b17835",
+    "outcome_publicly_known_by_utc": "2026-04-22T00:00:00Z",
+    "evidence_sources": [
+      {
+        "source_id": "fetched-de6ba2f6ddfd",
+        "source_url": "https://apnews.com/article/ab475cb979825b956a10d60103026b37",
+        "payload_file": "work/simple_forecasting/verification_sources/de6ba2f6ddfd92e4a211eecad02ef1ea9091d4e09ca13455531afc51959a7704.bin",
+        "payload_sha256": "de6ba2f6ddfd92e4a211eecad02ef1ea9091d4e09ca13455531afc51959a7704",
+        "retrieved_at_utc": "2026-11-24T02:07:29.939577+00:00",
+        "support_quotes": [
+          "April 18, 2026",
+          "The strait is closed until the U.S. blockade is lifted"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "April 18, 2026",
+        "available_at_utc": "2026-04-19T00:00:00Z",
+        "document_identity": "AP April 18 dispatch on Iranian closure policy"
+      },
+      {
+        "source_id": "fetched-c52475aaaf35",
+        "source_url": "https://www.ukmto.org/-/media/ukmto/products/update-035-jmic-advisory-note-21-april.pdf?rev=24ca2150cbb74f608c320cb615cd9cf6",
+        "payload_file": "work/simple_forecasting/verification_sources/c52475aaaf35e5c2d05c6f39904f113eb1b0caabbe49dbccdcab0f14e9ea1d55.bin",
+        "payload_sha256": "c52475aaaf35e5c2d05c6f39904f113eb1b0caabbe49dbccdcab0f14e9ea1d55",
+        "retrieved_at_utc": "2026-11-24T02:07:30.437363+00:00",
+        "support_quotes": [
+          "21 April 2026",
+          "greatly reduced since Iranian announcement of closure"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "21 April 2026",
+        "available_at_utc": "2026-04-22T00:00:00Z",
+        "document_identity": "JMIC advisory 035 dated April 21"
+      }
+    ],
+    "explanation": "The Iranian Revolutionary Guard navy announced and enforced renewed closure on April 18, and the Supreme National Security Council issued a statement opposing a limited reopening. The April 21 JMIC advisory describes reduced traffic since the closure announcement, after more than 48 hours. The contract allows a blockade as well as closure, and occasional transits do not erase the enforced restrictions. The April episode was publicly documented before the May 24 cutoff."
   }
 ]

@@ -6,9 +6,9 @@
     "native_lookup_blocked_or_missing": 5,
     "existing_evidence_blocker": 6,
     "reconcile_native_and_archived_target": 2,
-    "excluded_after_initial_screen": 10,
+    "excluded_after_initial_screen": 11,
     "verified_this_pass": 3,
-    "needs_individual_timing_and_background_review": 2
+    "needs_individual_timing_and_background_review": 1
   },
   "questions": [
     {
@@ -915,12 +915,12 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native Yes with matching wording. Pre-cutoff closure statements need proof of authority and explicit policy plus actual continuity over 48 hours. Obtain the underlying state-media or diplomatic announcement and timeline; exclude if qualifying closure was already known. Reuters quotes an IRGC adviser declaring the strait closed via state media on March 2. The preceding February 28 JMIC advisory had no formally communicated closure. The March statement still requires evidence of authority and qualifying continuity beyond 48 hours.",
+      "screen_status": "excluded_after_initial_screen",
+      "full_queue_review_disposition": "excluded",
+      "full_queue_review_finding": "The Iranian Revolutionary Guard navy announced and enforced renewed closure on April 18, and the Supreme National Security Council issued a statement opposing a limited reopening. The April 21 JMIC advisory describes reduced traffic since the closure announcement, after more than 48 hours. The contract allows a blockade as well as closure, and occasional transits do not erase the enforced restrictions. The April episode was publicly documented before the May 24 cutoff.",
       "followup_source_urls": [
-        "https://api.manifold.markets/v0/market/NNlsyzOsns",
-        "https://www.reuters.com/world/middle-east/iran-vows-attack-any-ship-trying-pass-through-strait-hormuz-2026-03-02/"
+        "https://apnews.com/article/ab475cb979825b956a10d60103026b37",
+        "https://www.ukmto.org/-/media/ukmto/products/update-035-jmic-advisory-note-21-april.pdf?rev=24ca2150cbb74f608c320cb615cd9cf6"
       ],
       "native_review_snapshot": {
         "key": "manifold:NNlsyzOsns",
