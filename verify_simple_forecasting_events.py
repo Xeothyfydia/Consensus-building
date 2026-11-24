@@ -12,6 +12,7 @@ import datetime as dt
 import gzip
 import hashlib
 import json
+import re
 from pathlib import Path
 import subprocess
 import tempfile
@@ -113,9 +114,37 @@ def check_source(proof,cutoff=None):
   if available>=stamp(cutoff):raise ValueError('Background is not before forecast time')
  return text
 
+def metaculus_question(source, event_key):
+ if not event_key.startswith('metaculus:'):
+  raise ValueError('Metaculus evidence requires a Metaculus event')
+ post_id=int(event_key.split(':',1)[1])
+ if source['source_url']!=f'https://www.metaculus.com/questions/{post_id}/':
+  raise ValueError('Metaculus URL identity mismatch')
+ html=decode_payload((ROOT/source['payload_file']).read_bytes()).decode()
+ matches={}
+ for script in re.finditer(r'self\.__next_f\.push\((.*?)\)</script>',html):
+  frame=json.loads(script[1])
+  if len(frame)<2 or not isinstance(frame[1],str):
+   continue
+  for match in re.finditer(r'"question":(?=\{"id":)',frame[1]):
+   question=json.JSONDecoder().raw_decode(frame[1][match.end():])[0]
+   if question.get('post_id')==post_id:
+    matches[json.dumps(question,sort_keys=True)]=question
+ if len(matches)!=1:
+  raise ValueError('Metaculus embedded question missing or ambiguous')
+ return next(iter(matches.values()))
+
 def native_outcome(review,forecast_cutoff=None):
  values=[]
  for source in review['outcome_sources']:
+  if source['source_url'].startswith('https://www.metaculus.com/questions/'):
+   question=metaculus_question(source,review['event_key'])
+   if question.get('status')!='resolved' or question.get('type')!='binary' or question.get('resolution') not in ('yes','no'):
+    raise ValueError('Metaculus question lacks a final binary settlement')
+   if forecast_cutoff and stamp(question['actual_resolve_time'])<=stamp(forecast_cutoff):
+    raise ValueError('Native settlement is not after forecast')
+   values.append(int(question['resolution']=='yes'))
+   continue
   native_host=source['source_url'].startswith(('https://api.elections.kalshi.com/','https://gamma-api.polymarket.com/','https://api.manifold.markets/v0/market/'))
   if not native_host:continue
   body=decode_payload((ROOT/source['payload_file']).read_bytes())
@@ -168,6 +197,16 @@ def validate_review(review,original,audit):
   hosts={urlparse(s['source_url']).hostname for s in review['outcome_sources']}
   if len(hosts)<2:raise ValueError('Credible reporting requires two distinct publisher hosts')
  if evidence_kind in ('native_platform_settlement','primary_document_and_native_settlement'):native_outcome(review,original['forecast_as_of_utc'])
+ for source in review['outcome_sources']:
+  if source['source_url'].startswith('https://www.metaculus.com/questions/') and review['event_key'].startswith('metaculus:') and evidence_kind=='native_platform_settlement':
+   q=metaculus_question(source,review['event_key'])
+   if normalize(q['title'])!=normalize(original['question']) or normalize(q['resolution_criteria'])!=normalize(original['resolution_criteria']) or q.get('fine_print','').strip():
+    raise ValueError('Metaculus operative rules require reconciliation')
+   observed=stamp(original['crowd_observed_at_utc']).timestamp()
+   history=q['aggregations'][q['default_aggregation_method']]['history']
+   centers=[x['centers'] for x in history if x['start_time']<=observed and (x['end_time'] is None or observed<x['end_time'])]
+   if centers!=[[original['crowd_probability']]]:
+    raise ValueError('Metaculus crowd observation does not match')
  if review['event_key']=='metaculus:44547':
   from verify_senate_rollcall_absence import verify_rollcall_sources
   if verify_rollcall_sources(review['outcome_sources'])!=review['label']:raise ValueError('Official roll-call computation disagrees with dataset label')

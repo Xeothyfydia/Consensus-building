@@ -2,8 +2,8 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "native_lookup_blocked_or_missing": 11,
-    "verified_after_initial_screen": 25,
+    "native_lookup_blocked_or_missing": 10,
+    "verified_after_initial_screen": 26,
     "reconcile_native_and_archived_target": 4,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
@@ -17,7 +17,22 @@
       "native_url": "https://www.metaculus.com/api/posts/37523/",
       "family": "us-iran-israel-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No and historical crowd match. Fine print excludes splinter groups and interceptions without counter-strikes. Reconcile the September 2025 reported truce announcement with the original direct-hostilities trigger and check the qualifying window for a direct strike.",
+      "followup_source_urls": [
+        "https://www.metaculus.com/questions/37523/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:37523",
+        "result": "no",
+        "settled": "2026-06-03T11:58:00Z",
+        "criteria_same": true,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/6f3bce4dfcdd7cc7667c570ecbaf5abd2610accd2c53b4934d285b5ca4fe95ff.bin",
+        "sha256": "6f3bce4dfcdd7cc7667c570ecbaf5abd2610accd2c53b4934d285b5ca4fe95ff",
+        "url": "https://www.metaculus.com/questions/37523/"
+      }
     },
     {
       "event_key": "metaculus:38166",
@@ -25,7 +40,22 @@
       "native_url": "https://www.metaculus.com/api/posts/38166/",
       "family": "us-scotus-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No. The first sentence changed, although both versions retain the greater-authority requirement. The embedded fine print is an unresolved reference and the native crowd history shows 14% versus 13% frozen. Recover the operative fine print and original aggregation provenance, then check legislation and qualifying court dispositions.",
+      "followup_source_urls": [
+        "https://www.metaculus.com/questions/38166/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:38166",
+        "result": "no",
+        "settled": "2026-11-03T14:13:00Z",
+        "criteria_same": false,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/5ddeb3556402cd4562c3c746c50f11265afef60d1569a0ca517bfe8cdf897ece.bin",
+        "sha256": "5ddeb3556402cd4562c3c746c50f11265afef60d1569a0ca517bfe8cdf897ece",
+        "url": "https://www.metaculus.com/questions/38166/"
+      }
     },
     {
       "event_key": "metaculus:39142",
@@ -33,7 +63,23 @@
       "native_url": "https://www.metaculus.com/api/posts/39142/",
       "family": "us-scotus-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No and crowd match. Fine print excludes collateral religious exemptions. Davis was denied in November 2025; check the Supreme Court orders and petitions through June 30 for any other direct challenge and verify dated background.",
+      "followup_source_urls": [
+        "https://www.supremecourt.gov/orders/ordersofthecourt",
+        "https://www.metaculus.com/questions/39142/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:39142",
+        "result": "no",
+        "settled": "2026-07-27T22:30:00Z",
+        "criteria_same": true,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/a441c05c46fe7676504f093c2230eada354f89407c865cbaa7387473f5b08bc8.bin",
+        "sha256": "a441c05c46fe7676504f093c2230eada354f89407c865cbaa7387473f5b08bc8",
+        "url": "https://www.metaculus.com/questions/39142/"
+      }
     },
     {
       "event_key": "metaculus:39886",
@@ -44,8 +90,21 @@
       "screen_status": "native_lookup_blocked_or_missing",
       "followup_finding": "June commentary establishes earlier RIC contacts but cannot resolve the through-August window. Seek a later source that covers the specific participation and meeting criteria.",
       "followup_source_urls": [
-        "https://www.scmp.com/opinion/china-opinion/article/3356827/dont-count-russia-india-china-triangle-out-just-yet"
-      ]
+        "https://www.scmp.com/opinion/china-opinion/article/3356827/dont-count-russia-india-china-triangle-out-just-yet",
+        "https://www.metaculus.com/questions/39886/"
+      ],
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No and crowd match. Fine print requires a distinct simultaneous session attended by all three leaders and excludes bilateral meetings and informal huddles. June commentary does not cover the full window. Check the three governments’ calendars and meeting readouts through August 31.",
+      "native_review_snapshot": {
+        "key": "metaculus:39886",
+        "result": "no",
+        "settled": "2026-09-02T10:25:00Z",
+        "criteria_same": true,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/5adece43e53c8e17ffc4229fc94c2ee484f6721ac528bcf25c5e24b34148c4ec.bin",
+        "sha256": "5adece43e53c8e17ffc4229fc94c2ee484f6721ac528bcf25c5e24b34148c4ec",
+        "url": "https://www.metaculus.com/questions/39886/"
+      }
     },
     {
       "event_key": "metaculus:42559",
@@ -53,7 +112,23 @@
       "native_url": "https://www.metaculus.com/api/posts/42559/",
       "family": "public-health-measles-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No. Fine print annuls unrelated cancellations or rescheduling. GoProvidence confirms the Rhode Island Anime Con schedule, but a preview cannot prove it took place. Confirm the conduct and dates of all three events and reconcile the 8.2% live historical center versus 15% frozen.",
+      "followup_source_urls": [
+        "https://www.goprovidence.com/blog/stories/post/rhode-island-anime-con-comes-to-providence/",
+        "https://www.metaculus.com/questions/42559/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:42559",
+        "result": "no",
+        "settled": "2026-11-09T14:58:00Z",
+        "criteria_same": true,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/85ca5c9b9862bfcf46249021927c56bdabfc00b727d6a1f2bc5cc1bd5f69b32e.bin",
+        "sha256": "85ca5c9b9862bfcf46249021927c56bdabfc00b727d6a1f2bc5cc1bd5f69b32e",
+        "url": "https://www.metaculus.com/questions/42559/"
+      }
     },
     {
       "event_key": "metaculus:43259",
@@ -61,7 +136,23 @@
       "native_url": "https://www.metaculus.com/api/posts/43259/",
       "family": "us-iran-israel-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No. Main text requires face-to-face engagement, while fine print permits remote meetings. Historical center is 70% versus 65% frozen. Reconcile the aggregation and verify the original in-person target with named outlet or government records through June 5.",
+      "followup_source_urls": [
+        "https://www.reuters.com/business/finance/high-wire-diplomacy-delivered-us-iran-deal-hardest-stage-lies-ahead-sources-say-2026-06-18/",
+        "https://www.metaculus.com/questions/43259/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:43259",
+        "result": "no",
+        "settled": "2026-06-16T13:06:00Z",
+        "criteria_same": true,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/e1799442cae947c8d59036e34b0538846ff12164b101534e3285e6b589d219bb.bin",
+        "sha256": "e1799442cae947c8d59036e34b0538846ff12164b101534e3285e6b589d219bb",
+        "url": "https://www.metaculus.com/questions/43259/"
+      }
     },
     {
       "event_key": "metaculus:37137",
@@ -93,8 +184,8 @@
       "native_url": "https://www.metaculus.com/api/posts/38783/",
       "family": "target:02c4c5372f564e44",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing",
-      "followup_finding": "The public HTML embeds the exact denaturalization title, native No on July 6 at 19:27 UTC, and a recency-weighted history interval covering May 28 at 00:00 UTC with center 0.001, matching the frozen crowd probability. The old deportation wording persists in metadata. Admission still requires a validator for the embedded record, complete rules comparison and verified pre-cutoff background.",
+      "screen_status": "verified_after_initial_screen",
+      "followup_finding": "Embedded title, original rules, final No and 0.1% crowd observation validated. Verified and added to epoch-2 follow-up after frozen overlap checks.",
       "followup_source_urls": [
         "https://www.metaculus.com/questions/38783/"
       ],
@@ -107,7 +198,23 @@
       "native_url": "https://www.metaculus.com/api/posts/43707/",
       "family": "china-taiwan-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Exact original criteria and native No matched. Pinned cross-strait history supplies pre-cutoff simulated blockade background. Admission failed because the live historical center is 3.770198997% versus 5% frozen. Recover a dated platform snapshot or benchmark aggregation provenance to reconcile that discrepancy.",
+      "followup_source_urls": [
+        "https://en.wikipedia.org/w/index.php?oldid=1358521059",
+        "https://www.metaculus.com/questions/43707/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:43707",
+        "result": "no",
+        "settled": "2026-09-01T13:43:00Z",
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/fffe525b836507366da2dd5c6b6eb56dac0b3ee1e22577ee7d371381e9bce5ae.bin",
+        "sha256": "fffe525b836507366da2dd5c6b6eb56dac0b3ee1e22577ee7d371381e9bce5ae",
+        "url": "https://www.metaculus.com/questions/43707/"
+      }
     },
     {
       "event_key": "metaculus:43941",
@@ -120,8 +227,21 @@
       "followup_source_urls": [
         "https://content.lavote.gov/docs/rrcc/documents/recount-schedule---statewide-general-election-11-03-26-v-4.pdf",
         "https://apnews.com/article/a86250b9e833ea907a88623e9c1caaab",
-        "https://cityclerk.lacity.org/onlinedocs/2026/26-1100_misc_clk_certification_6-29-26.pdf"
-      ]
+        "https://cityclerk.lacity.org/onlinedocs/2026/26-1100_misc_clk_certification_6-29-26.pdf",
+        "https://www.metaculus.com/questions/43941/"
+      ],
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No and crowd match. Settlement occurred November 6, before the official declaration required by the original rule. County certification was scheduled for November 27 and conclusion for December 1. Obtain official declaration and recount status. The race overlaps frozen data.",
+      "native_review_snapshot": {
+        "key": "metaculus:43941",
+        "result": "no",
+        "settled": "2026-11-06T14:20:00Z",
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/25948aec145106a841ccc69dc77c213f83afd3317ed02353a69e4c60426cba11.bin",
+        "sha256": "25948aec145106a841ccc69dc77c213f83afd3317ed02353a69e4c60426cba11",
+        "url": "https://www.metaculus.com/questions/43941/"
+      }
     },
     {
       "event_key": "metaculus:43986",
@@ -154,7 +274,24 @@
       "native_url": "https://www.metaculus.com/api/posts/44406/",
       "family": "us-iran-israel-2026",
       "native_lookup": "HTTP 429",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No and crowd match. August reporting says the proposed August 12 Tehran meeting could not convene and describes a later September conference. This resolves that lead, but the native physical-presence fine print and the rest of the July 15–August 31 travel window still require reconciliation and dated background.",
+      "followup_source_urls": [
+        "https://anewz.tv/region/middle-east/23207/tehran-to-host-caspian-sea-conference-in-september/news",
+        "https://www.iranintl.com/en/202608116458",
+        "https://www.metaculus.com/questions/44406/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:44406",
+        "result": "no",
+        "settled": "2026-09-01T13:57:00Z",
+        "criteria_same": true,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/b5ec337ef49978d7111b94ed69f1a0f136e210603a5b55d1581475753dc729f1.bin",
+        "sha256": "b5ec337ef49978d7111b94ed69f1a0f136e210603a5b55d1581475753dc729f1",
+        "url": "https://www.metaculus.com/questions/44406/"
+      }
     },
     {
       "event_key": "metaculus:43304",
@@ -162,7 +299,22 @@
       "native_url": "https://www.metaculus.com/api/posts/43304/",
       "family": "russia-ukraine-2026",
       "native_lookup": "HTTP 429",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No and crowd match. Fine print excludes elite-only power struggles and defines major outlets. Early October protest reporting does not establish the full window through October 31. Verify mass-unrest criteria across the complete window and pin pre-cutoff context.",
+      "followup_source_urls": [
+        "https://www.metaculus.com/questions/43304/"
+      ],
+      "native_review_snapshot": {
+        "key": "metaculus:43304",
+        "result": "no",
+        "settled": "2026-11-04T14:20:00Z",
+        "criteria_same": true,
+        "fine_print": true,
+        "file": "work/simple_forecasting/verification_sources/0a47d7789b143baf5519b34f42fc04954aef581b7c4094682e58f2e517e80993.bin",
+        "sha256": "0a47d7789b143baf5519b34f42fc04954aef581b7c4094682e58f2e517e80993",
+        "url": "https://www.metaculus.com/questions/43304/"
+      }
     },
     {
       "event_key": "kalshi:KXATTYGENWI-26-R",
@@ -172,7 +324,22 @@
       "native_final": true,
       "native_criteria_exact": false,
       "screen_status": "reconcile_native_and_archived_target",
-      "followup_finding": "Frozen criteria require swearing-in for the term beginning in 2027. Live rules add an accelerated media-call exception. Establish historical applicability or wait for the original office-taking condition."
+      "followup_finding": "Frozen criteria require swearing-in for the term beginning in 2027. Live rules add an accelerated media-call exception. Establish historical applicability or wait for the original office-taking condition.",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No under live accelerated media-call rules. The frozen rule uses swearing-in for the 2027 term; obtain the office-taking record or prove the accelerated exception applied to the archived contract.",
+      "followup_source_urls": [
+        "https://api.elections.kalshi.com/trade-api/v2/markets/KXATTYGENWI-26-R"
+      ],
+      "native_review_snapshot": {
+        "key": "kalshi:KXATTYGENWI-26-R",
+        "result": "no",
+        "settled": "2026-11-04T06:56:50.651709Z",
+        "criteria_same": false,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/0eacb7a4d9b2647c851738c40c85b357b97de8758b5ee7dec8043339a433e5de.bin",
+        "sha256": "0eacb7a4d9b2647c851738c40c85b357b97de8758b5ee7dec8043339a433e5de",
+        "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXATTYGENWI-26-R"
+      }
     },
     {
       "event_key": "kalshi:KXLAPRIMARY-05D26-JFLE",
@@ -202,7 +369,22 @@
       "existing_blocker": "Native settlement is Yes on October 5, but the matching frozen/native direct-election rules require winning plus taking office or the scheduled inauguration date passing without another candidate taking office. The pre-forecast state overview gives January 6, 2027 as the term start, still future at this review. No qualifying early inauguration or historically applicable accelerated-determination exception has been verified; the current native event metadata supplies none. The native settlement alone does not reconcile that additional condition.",
       "native_final": true,
       "native_criteria_exact": true,
-      "screen_status": "existing_evidence_blocker"
+      "screen_status": "existing_evidence_blocker",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native Yes after October voting. Exact payout text requires taking office or passage of the scheduled inauguration without another person taking office. Obtain January 2027 inauguration evidence.",
+      "followup_source_urls": [
+        "https://api.elections.kalshi.com/trade-api/v2/markets/KXMINASGOV-26OCT04-CAZE"
+      ],
+      "native_review_snapshot": {
+        "key": "kalshi:KXMINASGOV-26OCT04-CAZE",
+        "result": "yes",
+        "settled": "2026-10-05T15:41:37.117866Z",
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/fe2bd219fdd2e19be90a6ef528be41efb59e246f51b9bca2b31c5313ad112377.bin",
+        "sha256": "fe2bd219fdd2e19be90a6ef528be41efb59e246f51b9bca2b31c5313ad112377",
+        "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMINASGOV-26OCT04-CAZE"
+      }
     },
     {
       "event_key": "kalshi:KXBERNIEENDORSE-26NOV03-CBOO",
@@ -246,7 +428,22 @@
       "existing_blocker": "The frozen text names Bennett 2026, while pre-forecast background identifies its joint Together list with Yesh Atid. Separate native event-level important information says a party ceasing to contest separately resolves No and only its successor/survivor can resolve Yes. This material term is absent from the frozen input. The event metadata is retrieved now; its identifier is not independent proof of historical availability. Native finalized No alone does not establish whether the target was still uncertain at the forecast or how the option mapped to Together.",
       "native_final": true,
       "native_criteria_exact": true,
-      "screen_status": "existing_evidence_blocker"
+      "screen_status": "existing_evidence_blocker",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No. Post-election reporting placing Together behind Likud supports No as a numerical result. The event-level successor clause could have determined No earlier when Bennett joined Together. Obtain pre-cutoff option mapping and a dated copy of the applicable event-level rules.",
+      "followup_source_urls": [
+        "https://api.elections.kalshi.com/trade-api/v2/markets/KXISRAELKNESSET-26-BEN"
+      ],
+      "native_review_snapshot": {
+        "key": "kalshi:KXISRAELKNESSET-26-BEN",
+        "result": "no",
+        "settled": "2026-10-30T02:56:58.55372Z",
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/849ebdb33e6da30bc1d736e8a5d1994406de12ba87c95da508ff62eaca53d725.bin",
+        "sha256": "849ebdb33e6da30bc1d736e8a5d1994406de12ba87c95da508ff62eaca53d725",
+        "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISRAELKNESSET-26-BEN"
+      }
     },
     {
       "event_key": "kalshi:KXMINLEAD120-26NOV30-JNEG",
@@ -303,8 +500,21 @@
       "followup_source_urls": [
         "https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/",
         "https://apnews.com/article/721096a4d9ba2cd68683692361798cdb",
-        "https://clerk.house.gov/Members/ViewElectionInformation"
-      ]
+        "https://clerk.house.gov/Members/ViewElectionInformation",
+        "https://gamma-api.polymarket.com/markets?condition_ids=0xa2e43598547f2e90e3eee195812c8814202b9b66f6c540d7e15a265cbe93f68f&closed=true"
+      ],
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native Yes. AP reports at least 258 Democratic seats, implying at most 177 Republican seats in a 435-seat chamber. Frozen rules require all relevant races conclusively called by AP, Fox and NBC or official certification and include qualifying November special elections. Obtain final coverage or certification.",
+      "native_review_snapshot": {
+        "key": "polymarket:0xa2e43598547f2e90e3eee195812c8814202b9b66f6c540d7e15a265cbe93f68f",
+        "result": "[\"1\", \"0\"]",
+        "settled": "2026-11-06 03:30:33.930212+00",
+        "criteria_same": false,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/2aefbfaadccc869d3be832317338ba7be65a5dcf016bf58871717c3f4ac8047c.bin",
+        "sha256": "2aefbfaadccc869d3be832317338ba7be65a5dcf016bf58871717c3f4ac8047c",
+        "url": "https://gamma-api.polymarket.com/markets?condition_ids=0xa2e43598547f2e90e3eee195812c8814202b9b66f6c540d7e15a265cbe93f68f&closed=true"
+      }
     },
     {
       "event_key": "polymarket:0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084",
@@ -315,7 +525,22 @@
       "native_question_exact": true,
       "native_criteria_exact": true,
       "screen_status": "needs_individual_timing_and_background_review",
-      "followup_finding": "The pinned Kramatorsk settlement page describes a different named locality from the point in the frozen contract. Obtain a dated source for the correct locality before admitting."
+      "followup_finding": "The pinned Kramatorsk settlement page describes a different named locality from the point in the frozen contract. Obtain a dated source for the correct locality before admitting.",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No under matching rules. The target is the exact marked intersection, not another place called Sofiivka. Obtain pre-cutoff context for that locality and the archived ISW layers at the cutoff and deadline or verify the authorized fallback conditions.",
+      "followup_source_urls": [
+        "https://gamma-api.polymarket.com/markets?condition_ids=0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084&closed=true"
+      ],
+      "native_review_snapshot": {
+        "key": "polymarket:0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084",
+        "result": "[\"0\", \"1\"]",
+        "settled": "2026-07-01 06:10:56+00",
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/ce8befa5f0248c9b3b24051357f447b2ee4eb368184adcc59eac9f29d562499f.bin",
+        "sha256": "ce8befa5f0248c9b3b24051357f447b2ee4eb368184adcc59eac9f29d562499f",
+        "url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084&closed=true"
+      }
     },
     {
       "event_key": "polymarket:0x2cfbd8aabc3519021dc16ab0c7e0f42b0fdac191e64bcc3c42c2319c4c0117f3",
@@ -467,8 +692,22 @@
       "followup_finding": "July 10 LCP quotes Greens leader Marine Tondelier attributing the collapse to the Socialist Party vote. July 11 RTL reports Clémentine Autain, a member of L’Après, withdrew her own presidential candidacy. The Socialist Party is outside the four named withdrawal parties, and the sources do not establish that either statement was issued as a formal cancellation on behalf of the organizers. Native Yes is confirmed, but the qualifying trigger and its date remain unresolved.",
       "followup_source_urls": [
         "https://lcp.fr/actualites/les-adherents-du-ps-ont-decide-d-enterrer-la-primaire-marine-tondelier-acte-la-rupture",
-        "https://www.rtl.fr/actu/politique/il-n-y-aura-pas-de-primaire-clementine-autain-renonce-a-etre-candidate-a-la-presidentielle-et-n-exclut-pas-de-soutenir-jean-luc-melenchon-7900654390"
-      ]
+        "https://www.rtl.fr/actu/politique/il-n-y-aura-pas-de-primaire-clementine-autain-renonce-a-etre-candidate-a-la-presidentielle-et-n-exclut-pas-de-soutenir-jean-luc-melenchon-7900654390",
+        "https://quiproposequoi2027.fr/primaires",
+        "https://gamma-api.polymarket.com/markets?condition_ids=0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74&closed=true"
+      ],
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native Yes under matching rules. Later reporting points to a September Greens withdrawal but does not establish three named withdrawals or a formal organizer cancellation. Date that exact trigger and distinguish it from July candidate withdrawals and the separate Socialist primary.",
+      "native_review_snapshot": {
+        "key": "polymarket:0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74",
+        "result": "[\"1\", \"0\"]",
+        "settled": "2026-10-18 11:40:42+00",
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/5973fd3595852740625703e648113c180dd5ffd279461d5fbab3c64c8731c846.bin",
+        "sha256": "5973fd3595852740625703e648113c180dd5ffd279461d5fbab3c64c8731c846",
+        "url": "https://gamma-api.polymarket.com/markets?condition_ids=0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74&closed=true"
+      }
     },
     {
       "event_key": "polymarket:0xd64664c1c0a3f0b434efc5e931c7ca0ffb0037a0ac07ab4df2902cd423396be8",
@@ -566,8 +805,21 @@
       "followup_finding": "Native No. The July addition solicits feedback about using media calls, swearing-in or certification and records no final decision. The frozen rule names official Clerk results. The Clerk’s published election statistics page still lists 2024 as its latest edition. AP-based reporting supports the numerical direction but does not establish the designated official result.",
       "followup_source_urls": [
         "https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/",
-        "https://clerk.house.gov/Members/ViewElectionInformation"
-      ]
+        "https://clerk.house.gov/Members/ViewElectionInformation",
+        "https://api.manifold.markets/v0/market/uISNlAqC2E"
+      ],
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No. July text solicits feedback on alternatives to official results. AP arithmetic supports No; the frozen Clerk source still lists 2024 as its latest published election statistics. Obtain official 2026 results covering the majority threshold.",
+      "native_review_snapshot": {
+        "key": "manifold:uISNlAqC2E",
+        "result": "NO",
+        "settled": 1793763246838,
+        "criteria_same": false,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/a537f51c532ca723f43e5950b22426e3a3708943686f619310749f9996281fcd.bin",
+        "sha256": "a537f51c532ca723f43e5950b22426e3a3708943686f619310749f9996281fcd",
+        "url": "https://api.manifold.markets/v0/market/uISNlAqC2E"
+      }
     },
     {
       "event_key": "manifold:NNlsyzOsns",
@@ -577,7 +829,22 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review"
+      "screen_status": "needs_individual_timing_and_background_review",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native Yes with matching wording. Pre-cutoff closure statements need proof of authority and explicit policy plus actual continuity over 48 hours. Obtain the underlying state-media or diplomatic announcement and timeline; exclude if qualifying closure was already known.",
+      "followup_source_urls": [
+        "https://api.manifold.markets/v0/market/NNlsyzOsns"
+      ],
+      "native_review_snapshot": {
+        "key": "manifold:NNlsyzOsns",
+        "result": "YES",
+        "settled": 1789165642349,
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/e07eaf4268f7007a3e10d69fc4cab0f4bb2546202d05bfe42026322ad07aa06a.bin",
+        "sha256": "e07eaf4268f7007a3e10d69fc4cab0f4bb2546202d05bfe42026322ad07aa06a",
+        "url": "https://api.manifold.markets/v0/market/NNlsyzOsns"
+      }
     },
     {
       "event_key": "manifold:cnlR6p5sZl",
@@ -588,7 +855,24 @@
       "native_question_exact": true,
       "native_criteria_exact": false,
       "screen_status": "reconcile_native_and_archived_target",
-      "followup_finding": "Live description adds a June 15 clarification defining sufficient announcements and qualifying nuclear agreement. Establish outcome under frozen criteria independently before admission."
+      "followup_finding": "Live description adds a June 15 clarification defining sufficient announcements and qualifying nuclear agreement. Establish outcome under frozen criteria independently before admission.",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No after an amended announcement rule. The UN records a June 17 memorandum and Reuters distinguishes it from a binding deal. Confirm the text of both governments’ commitments through June 30 and dated pre-cutoff negotiation context.",
+      "followup_source_urls": [
+        "https://digitallibrary.un.org/record/4131103/files/A_81-396--S_2026_765-EN.pdf",
+        "https://www.reuters.com/world/middle-east/verification-is-key-us-iran-nuclear-talks-saudi-foreign-minister-says-2026-06-17/",
+        "https://api.manifold.markets/v0/market/cnlR6p5sZl"
+      ],
+      "native_review_snapshot": {
+        "key": "manifold:cnlR6p5sZl",
+        "result": "NO",
+        "settled": 1782908902859,
+        "criteria_same": false,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/39dc903a301b1adc410fd9ae0ef72e1ff839f312c5ceada1c89d40d0233f3b6a.bin",
+        "sha256": "39dc903a301b1adc410fd9ae0ef72e1ff839f312c5ceada1c89d40d0233f3b6a",
+        "url": "https://api.manifold.markets/v0/market/cnlR6p5sZl"
+      }
     },
     {
       "event_key": "manifold:lUSdpt96lp",
@@ -601,8 +885,22 @@
       "screen_status": "needs_individual_timing_and_background_review",
       "followup_finding": "The creator retroactively resolved Yes for April based on ISW and AFP after debating whether the estimates count separately. April predates the forecast cutoff. Verify dated release of both inputs and whether the later adjudication was material before accepting the record.",
       "followup_source_urls": [
-        "https://api.manifold.markets/v0/comments?contractId=lUSdpt96lp&limit=60"
-      ]
+        "https://api.manifold.markets/v0/comments?contractId=lUSdpt96lp&limit=60",
+        "https://www.euronews.com/2026/07/03/ukraine-frontline-frozen-in-june-as-russian-momentum-falters-june-analysis-shows",
+        "https://api.manifold.markets/v0/market/lUSdpt96lp"
+      ],
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native Yes in July under matching wording. April reports raised a pre-cutoff trigger, but AFP reused ISW and the sign depends on infiltration treatment. Obtain the qualifying calendar month, two enumerated sources and their calculations under the same definition, and determine the earliest public date.",
+      "native_review_snapshot": {
+        "key": "manifold:lUSdpt96lp",
+        "result": "YES",
+        "settled": 1784615429396,
+        "criteria_same": true,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/c9a1dc4f150f407b7c9e81c3017a286ec4799c32a9ffb3094f0e2bc706792d63.bin",
+        "sha256": "c9a1dc4f150f407b7c9e81c3017a286ec4799c32a9ffb3094f0e2bc706792d63",
+        "url": "https://api.manifold.markets/v0/market/lUSdpt96lp"
+      }
     },
     {
       "event_key": "manifold:2lZdlsyUPh",
@@ -653,7 +951,23 @@
       "native_question_exact": true,
       "native_criteria_exact": false,
       "screen_status": "reconcile_native_and_archived_target",
-      "followup_finding": "Live text adds an August 29 clarification removing the requirement for a Russian government announcement or admission. Establish the outcome under the original threshold before admission."
+      "followup_finding": "Live text adds an August 29 clarification removing the requirement for a Russian government announcement or admission. Establish the outcome under the original threshold before admission.",
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No under changed wording. November monitoring did not find a decree, but original rules also cover use of the existing general-mobilization structure. Review Russian government announcements and legal instruments through October 31 and compare the live additions.",
+      "followup_source_urls": [
+        "https://pulse.errata.page/en/mobilization/reports/2026-11-11-regular/",
+        "https://api.manifold.markets/v0/market/0g05Ecq2Ug"
+      ],
+      "native_review_snapshot": {
+        "key": "manifold:0g05Ecq2Ug",
+        "result": "NO",
+        "settled": 1793956162121,
+        "criteria_same": false,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/1abdb9c33bdb1d03b9ba125a63173a9dd586ec89e8b9fa7783fd10f3edbc5847.bin",
+        "sha256": "1abdb9c33bdb1d03b9ba125a63173a9dd586ec89e8b9fa7783fd10f3edbc5847",
+        "url": "https://api.manifold.markets/v0/market/0g05Ecq2Ug"
+      }
     },
     {
       "event_key": "manifold:ULun8EOAAn",
@@ -668,8 +982,23 @@
       "followup_finding": "November 19–20 reporting confirms DOJ dropped its appeal seeking to delay certification. Election officials intended to certify; the target date is November 25. Retain the blocker pending the state certification itself.",
       "followup_source_urls": [
         "https://www.reuters.com/legal/government/us-justice-department-drops-appeal-alaska-senate-suit-2026-11-20/",
-        "https://alaskanews.com/elections/ak-elections"
-      ]
+        "https://alaskanews.com/elections/ak-elections",
+        "https://apnews.com/article/f1fd4d243bf764ec46ff94db4c792953",
+        "https://www.elections.alaska.gov/election-results/",
+        "https://api.manifold.markets/v0/market/ULun8EOAAn"
+      ],
+      "full_queue_review_disposition": "pending",
+      "full_queue_review_finding": "Native No with an added early media-call option. AP called Peltola the winner, while the prior state result was unofficial and certification was targeted for November 25. Obtain the state’s certified general-election result.",
+      "native_review_snapshot": {
+        "key": "manifold:ULun8EOAAn",
+        "result": "NO",
+        "settled": 1794471870899,
+        "criteria_same": false,
+        "fine_print": false,
+        "file": "work/simple_forecasting/verification_sources/00c600d25a0fd9d07526473ab3a6b97a88d9a08d1ec3a99358723acb0a7341e2.bin",
+        "sha256": "00c600d25a0fd9d07526473ab3a6b97a88d9a08d1ec3a99358723acb0a7341e2",
+        "url": "https://api.manifold.markets/v0/market/ULun8EOAAn"
+      }
     },
     {
       "event_key": "manifold:s6IEnP0Ig8",

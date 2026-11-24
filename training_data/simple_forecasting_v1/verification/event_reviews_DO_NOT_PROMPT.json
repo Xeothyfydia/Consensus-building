@@ -28031,5 +28031,71 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:38783",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "eede4b873cb99175ae4d62c0dd046567d9d5eb134c92dc3598de8b90b4b240ca",
+    "criteria_sha256": "d262c580d62eb0a268aea5683571a98234e2b5e672aebeefa6d2db5e435c7a5a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T00:00:00Z",
+    "target_match_explanation": "The embedded post identity, full title, original operative criteria, absence of substantive fine print and frozen crowd observation match. The URL slug retains an earlier short title but the operative question concerns a filed denaturalization case.",
+    "outcome_explanation": "Metaculus resolved the exact question No on July 6, following the June 30 cutoff.",
+    "background_sufficiency_explanation": "The pre-cutoff biography establishes Musk’s naturalized citizenship and the frozen rule specifies the legal filing trigger.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-909036-1358118708",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358118708&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c6810cfd129b6459b7e1a68e8197440038fa186e60ba38a97a227550b28ae4f4.bin",
+        "payload_sha256": "c6810cfd129b6459b7e1a68e8197440038fa186e60ba38a97a227550b28ae4f4",
+        "retrieved_at_utc": "2026-11-24T01:38:56.775161+00:00",
+        "support_quotes": [
+          "Musk became a U.S. citizen in 2002."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Elon Musk",
+        "wiki_page_id": 909036,
+        "wiki_revision_id": 1358118708,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "909036",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358118708"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned biography records that Elon Musk became a U.S. citizen in 2002. The forecast concerns a federal lawsuit seeking revocation of naturalization under 8 U.S.C. § 1451. Public discussion of deportation or an expression of intent to investigate does not itself establish a filed lawsuit.",
+        "source_ids": [
+          "wiki-909036-1358118708"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-46de5a3ba691",
+        "source_url": "https://www.metaculus.com/questions/38783/",
+        "payload_file": "work/simple_forecasting/verification_sources/46de5a3ba6912288200d37d59a71c5516d95d9434fe4a07d87a56821fbc4411f.bin",
+        "payload_sha256": "46de5a3ba6912288200d37d59a71c5516d95d9434fe4a07d87a56821fbc4411f",
+        "retrieved_at_utc": "2026-11-24T01:34:35.124544+00:00",
+        "support_quotes": [
+          "denaturalization lawsuit against Elon Musk"
+        ]
+      }
+    ],
+    "verified_background": "The pinned biography records that Elon Musk became a U.S. citizen in 2002. The forecast concerns a federal lawsuit seeking revocation of naturalization under 8 U.S.C. § 1451. Public discussion of deportation or an expression of intent to investigate does not itself establish a filed lawsuit. [wiki-909036-1358118708]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
