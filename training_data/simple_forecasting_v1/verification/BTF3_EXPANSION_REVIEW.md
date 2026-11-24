@@ -103,3 +103,7 @@ Checked seven unshelved questions against market results or catalog rules. The s
 ## Primary elections and other targeted leads
 
 Reviewed six questions. The Kalshi Los Angeles runoff-advancement series is a lead for Spencer Pratt’s top-two finish. Its public May 27 quote is after the May 12 cutoff, and the native lookup returned HTTP 503. The located comparable Polymarket series opened after the cutoff. The separate Los Angeles 40% question, Galway West pact question and West Virginia court question had no usable match in this search. The Labour ballot and Georgia Democratic primary leads differed in payout terms. The count remains 13.
+
+## Iowa Democratic Senate primary
+
+The qualifying count increased to **14**, including five Kalshi and nine Polymarket events. The archived Polymarket Yes price for Josh Turek was **74.5% at 2026-05-13 23:00:11 UTC**, before the BTF-3 cutoff. The saved contract rules explicitly identify the winner of the Iowa Democratic Senate primary. Iowa Code §43.65, the final candidate list and the reporting on the June 2 primary reconcile this with the benchmark target. This qualifies an existing provisional row and leaves it in the unverified preview.
