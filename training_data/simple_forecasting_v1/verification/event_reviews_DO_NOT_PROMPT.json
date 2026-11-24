@@ -27932,5 +27932,104 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x16c63b7cc37f012b9f59ee164ec03877914c701d06d48291ae8d6fc08a088b0d",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7c2eba66ad27cc56e2dc8ce8f84e040275429618ccfcf34106ec941bf22c706b",
+    "criteria_sha256": "669da7f98532f7475b1322e4a922e5d3cb5030001c3b76146d3054cf45ae1366",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "AP, NBC News (via WSAZ) and Fox News each report Democratic control of both chambers. Clear majorities make the revised fallback immaterial here.",
+    "outcome_explanation": "The exact market settled Yes and all three original named outlets report Democratic control of both chambers.",
+    "background_sufficiency_explanation": "The pinned election overview supplies the schedule and chamber scopes.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-70357296-1357970744",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1357970744&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/2d0a0bc2a8934ba1de180b4434930c6a134a39164110c8bb95974b58cb231db5.bin",
+        "payload_sha256": "2d0a0bc2a8934ba1de180b4434930c6a134a39164110c8bb95974b58cb231db5",
+        "retrieved_at_utc": "2026-11-24T01:21:28.307590+00:00",
+        "support_quotes": [
+          "| election_day = November 3",
+          "35 of 100 seats",
+          "All 435 voting members"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 United States elections",
+        "wiki_page_id": 70357296,
+        "wiki_revision_id": 1357970744,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "70357296",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1357970744"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned June election overview scheduled the midterms for November 3, with all 435 voting House seats and 35 of 100 Senate seats on the ballot.",
+        "source_ids": [
+          "wiki-70357296-1357970744"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-766fcddeb283",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x16c63b7cc37f012b9f59ee164ec03877914c701d06d48291ae8d6fc08a088b0d&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/766fcddeb283329dc48f7b14c560479705da2dc8096ecc4a72863927aa804add.bin",
+        "payload_sha256": "766fcddeb283329dc48f7b14c560479705da2dc8096ecc4a72863927aa804add",
+        "retrieved_at_utc": "2026-11-23T02:37:20.639553+00:00",
+        "support_quotes": [
+          "0x16c63b7cc37f012b9f59ee164ec03877914c701d06d48291ae8d6fc08a088b0d",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      },
+      {
+        "source_id": "fetched-73e5b45191c0",
+        "source_url": "https://apnews.com/article/721096a4d9ba2cd68683692361798cdb",
+        "payload_file": "work/simple_forecasting/verification_sources/73e5b45191c04ecf67f0c990d83de3799066fd1fecbfa59e37c23da4c929c875.bin",
+        "payload_sha256": "73e5b45191c04ecf67f0c990d83de3799066fd1fecbfa59e37c23da4c929c875",
+        "retrieved_at_utc": "2026-11-24T01:21:48.129890+00:00",
+        "support_quotes": [
+          "the Senate also in Democratic hands"
+        ]
+      },
+      {
+        "source_id": "fetched-0db818cdbc91",
+        "source_url": "https://www.wsaz.com/2026/11/04/nbc-news-democrats-win-control-us-house/",
+        "payload_file": "work/simple_forecasting/verification_sources/0db818cdbc9166702362ddb47ebc072ce9e1b6af6e9a5ae29a9aa4cd8f7f21a4.bin",
+        "payload_sha256": "0db818cdbc9166702362ddb47ebc072ce9e1b6af6e9a5ae29a9aa4cd8f7f21a4",
+        "retrieved_at_utc": "2026-11-24T01:22:33.882115+00:00",
+        "support_quotes": [
+          "NBC News: Democrats win full control of Congress"
+        ]
+      },
+      {
+        "source_id": "fetched-c898c458f625",
+        "source_url": "https://www.foxnews.com/politics/voter-poll-2026-midterm-elections-usher-blue-wave-democrats-win-control-congress.amp",
+        "payload_file": "work/simple_forecasting/verification_sources/c898c458f625aa7909f1cf5b6253c3ccdd7acc5d4e4306957d43edcdb97698bc.bin",
+        "payload_sha256": "c898c458f625aa7909f1cf5b6253c3ccdd7acc5d4e4306957d43edcdb97698bc",
+        "retrieved_at_utc": "2026-11-24T01:22:37.599347+00:00",
+        "support_quotes": [
+          "Democrats win control of Congress"
+        ]
+      }
+    ],
+    "verified_background": "The pinned June election overview scheduled the midterms for November 3, with all 435 voting House seats and 35 of 100 Senate seats on the ballot. [wiki-70357296-1357970744]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
