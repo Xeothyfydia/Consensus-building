@@ -107,3 +107,9 @@ Reviewed six questions. The Kalshi Los Angeles runoff-advancement series is a le
 ## Iowa Democratic Senate primary
 
 The qualifying count increased to **14**, including five Kalshi and nine Polymarket events. The archived Polymarket Yes price for Josh Turek was **74.5% at 2026-05-13 23:00:11 UTC**, before the BTF-3 cutoff. The saved contract rules explicitly identify the winner of the Iowa Democratic Senate primary. Iowa Code §43.65, the final candidate list and the reporting on the June 2 primary reconcile this with the benchmark target. This qualifies an existing provisional row and leaves it in the unverified preview.
+
+## Uploaded ForecastBench intake
+
+The all-events CSV has 4,344 distinct venue IDs. All 172 rich CSV rows repeat IDs from that file. The 38 pair rows are comparison leads, including 34 flagged as duplicates by the uploader. They do not supply independent rows. Three of the 23 pairs marked as binary on both sides have conflicting labels and require native rule comparison before any merge.
+
+The initial screen found 376 binary rows already represented by venue ID or normalized title in the existing candidate registry, 1,961 rows without a binary final label, 1,483 rows outside the May-onward resolution and snapshot window, and 450 rows outside the existing title scope. The 74 remaining rows are candidates for individual review, with cross-platform and underlying-event duplication still to check. One candidate, the U.S.–Canada tariff agreement, was independently verified using the exact contract, native price history, a pinned pre-cutoff background revision, and native settlement. The source CSV hash and uploaded daily snapshot are in the audit. This is a ForecastBench addition to the verified corpus and follow-up.

@@ -28912,5 +28912,74 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d7d4c2dcef5ad4500e46a30095f0b1c88e04a2979fb61bd58baf64565390dda2",
+    "criteria_sha256": "8e909dd099169e9ba73555a3ae42025ad5108576cecf18fc95234e8fc689dd81",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-01T03:59:00Z",
+    "target_match_explanation": "The CSV points to the exact market. Full native criteria require both countries to announce acceptance of the same agreement by the deadline.",
+    "outcome_explanation": "The same native contract settled No after the September 30 Eastern deadline, matching the uploaded label.",
+    "background_sufficiency_explanation": "The pinned trade overview provides the policy history and distinguishes legislative action from the agreement required by the contract.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-17206485-1375829398",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1375829398&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/2e9f3387c13fe3d91156c26ad5976c2f35f65f90c2c95c0060052d82595d2917.bin",
+        "payload_sha256": "2e9f3387c13fe3d91156c26ad5976c2f35f65f90c2c95c0060052d82595d2917",
+        "retrieved_at_utc": "2026-11-24T07:18:51.903841+00:00",
+        "support_quotes": [
+          "In February 2026, the United States House of Representatives voted to repeal tariffs",
+          "219–211",
+          "actual repeal would still require Senate approval and presidential assent"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Canada–United States trade relations",
+        "wiki_page_id": 17206485,
+        "wiki_revision_id": 1375829398,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "17206485",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1375829398"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast trade overview records that the U.S. imposed broad Canadian tariffs in 2025 and that the U.S. House voted 219–211 in February 2026 to repeal the Canadian tariffs. It explains that the House vote alone did not repeal the tariffs. This market asks for a bilateral diplomatic agreement to lower U.S. tariffs, a different trigger from a congressional vote or unilateral move.",
+        "source_ids": [
+          "wiki-17206485-1375829398"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-28b629175961",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/28b629175961329834d0da66bd839b1bf63fd860a1b02b6afed678f011459c42.bin",
+        "payload_sha256": "28b629175961329834d0da66bd839b1bf63fd860a1b02b6afed678f011459c42",
+        "retrieved_at_utc": "2026-11-24T07:18:51.296343+00:00",
+        "support_quotes": [
+          "0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast trade overview records that the U.S. imposed broad Canadian tariffs in 2025 and that the U.S. House voted 219–211 in February 2026 to repeal the Canadian tariffs. It explains that the House vote alone did not repeal the tariffs. This market asks for a bilateral diplomatic agreement to lower U.S. tariffs, a different trigger from a congressional vote or unilateral move. [wiki-17206485-1375829398]",
+    "limitations": [
+      "Qualification is based on native settlement. The 6.5% daily uploaded value is preserved as provenance. The model input uses the exact 3.75% native observation 31 seconds before the next UTC midnight cutoff."
+    ]
   }
 ]
