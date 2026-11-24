@@ -31,3 +31,7 @@ The [candidate preview](btf3_expansion_preview_DO_NOT_PROMPT.jsonl) contains **8
 | Platform search still needed | 781 |
 
 Cached leads are similarity matches and can have different dates, entities or payout criteria. The preview includes each source question's ID, criteria, background, dates, provider label and lead references where available. Its crowd fields are empty until verified historical data is found. Provider backgrounds and labels still need review. The 809 rows are a screening pool; the number ultimately eligible for addition cannot yet be estimated from the match evidence. This preview is outside the training and evaluation exports.
+
+## Provisional crowd prices
+
+Three of the 809 preview rows now have timestamped historical market prices. The preview saves each source URL, raw payload hash, contract ID and observation time. The Deb Haaland and Josh Turek probabilities come from nomination markets and carry a provisional mapping note for the corresponding primary questions. Other rows still have null crowd values. The cached search leads were used to prioritize this pass. This is partial coverage of the preview; the rows without a probability have not all had a fresh platform search.
