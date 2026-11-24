@@ -28773,5 +28773,75 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x5d861bb608d5f9e41dee2ec7180d6c6f1d115182d3e3092a9173f6051872e6c1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d0ed1638bfa4890a230274a9d50b0b6eecda16b6f0175796d61b23ba3ad8c6fe",
+    "criteria_sha256": "7bea4b070d5b6d62354f4267dfe67d781203216cd947b9a4fac8ae53c1c3c560",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-30T00:00:00Z",
+    "target_match_explanation": "Both targets use Elliott winning the same scheduled Conservative Party of British Columbia leadership race. The benchmark has a July 1 postponement clause, and the contest proceeded on May 30.",
+    "outcome_explanation": "Polymarket finalized the named candidate contract as No, matching the BTF-3 label.",
+    "background_sufficiency_explanation": "The pinned overview identifies the office, candidate field, and contest schedule.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81759866-1353398879",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353398879&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/d50f2050417280e8ad9dc9b78505d9da38a022397aa4bd1dc6eea51af8fb0ff5.bin",
+        "payload_sha256": "d50f2050417280e8ad9dc9b78505d9da38a022397aa4bd1dc6eea51af8fb0ff5",
+        "retrieved_at_utc": "2026-11-24T07:12:41.165755+00:00",
+        "support_quotes": [
+          "election_date = May 30, 2026",
+          "candidate2 = Caroline Elliott",
+          "Party announces leadership race date for May 30 and the rules of the race"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Conservative Party of British Columbia leadership election",
+        "wiki_page_id": 81759866,
+        "wiki_revision_id": 1353398879,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81759866",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353398879"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast overview records that the Conservative Party of British Columbia scheduled its leadership election for May 30. It identifies former BC United vice-president Caroline Elliott among the approved candidates. The contest selects the next party leader.",
+        "source_ids": [
+          "wiki-81759866-1353398879"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c96eaa8a3996",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x5d861bb608d5f9e41dee2ec7180d6c6f1d115182d3e3092a9173f6051872e6c1&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/c96eaa8a3996eb55bf70115f99972abb1ca1503e4064df8c5088a6d173d76daa.bin",
+        "payload_sha256": "c96eaa8a3996eb55bf70115f99972abb1ca1503e4064df8c5088a6d173d76daa",
+        "retrieved_at_utc": "2026-11-24T07:12:49.912001+00:00",
+        "support_quotes": [
+          "0x5d861bb608d5f9e41dee2ec7180d6c6f1d115182d3e3092a9173f6051872e6c1",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast overview records that the Conservative Party of British Columbia scheduled its leadership election for May 30. It identifies former BC United vice-president Caroline Elliott among the approved candidates. The contest selects the next party leader. [wiki-81759866-1353398879]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
