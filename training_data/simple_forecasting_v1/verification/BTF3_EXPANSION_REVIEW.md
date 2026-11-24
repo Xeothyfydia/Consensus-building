@@ -56,3 +56,7 @@ Added the May 15 Senate confirmation of Kevin Warsh using the corresponding Poly
 ## Monsanto price lookup
 
 Added the historical Polymarket price for the Monsanto v. Durnell FIFRA preemption question as a provisional lead. Its December deadline is later than the benchmark's July 1 deadline, but the Court issued its opinion on June 25. The first Metaculus contract, 37117, is annulled. Its replacement, 43682, opened after the May 14 BTF-3 cutoff. The mifepristone and reconciliation leads found in this pass have different triggers or dates.
+
+## Exact Bank of Japan target lookup
+
+Added the Kalshi 25-basis-point June Bank of Japan contract as a provisional price match to the question about reaching a 1.0% target from 0.75%. The two records about this meeting share an underlying event. The preview records the different rescheduling and target-range rules. The other court and international-policy leads checked in this pass did not produce a usable same-target observation.
