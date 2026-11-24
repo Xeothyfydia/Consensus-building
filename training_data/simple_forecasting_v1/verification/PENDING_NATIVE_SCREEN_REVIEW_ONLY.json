@@ -93,7 +93,13 @@
       "native_url": "https://www.metaculus.com/api/posts/38783/",
       "family": "target:02c4c5372f564e44",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing"
+      "screen_status": "native_lookup_blocked_or_missing",
+      "followup_finding": "The public HTML embeds the exact denaturalization title, native No on July 6 at 19:27 UTC, and a recency-weighted history interval covering May 28 at 00:00 UTC with center 0.001, matching the frozen crowd probability. The old deportation wording persists in metadata. Admission still requires a validator for the embedded record, complete rules comparison and verified pre-cutoff background.",
+      "followup_source_urls": [
+        "https://www.metaculus.com/questions/38783/"
+      ],
+      "followup_payload_file": "work/simple_forecasting/verification_sources/46de5a3ba6912288200d37d59a71c5516d95d9434fe4a07d87a56821fbc4411f.bin",
+      "followup_payload_sha256": "46de5a3ba6912288200d37d59a71c5516d95d9434fe4a07d87a56821fbc4411f"
     },
     {
       "event_key": "metaculus:43707",
@@ -293,9 +299,11 @@
       "native_question_exact": true,
       "native_criteria_exact": false,
       "screen_status": "reconcile_native_and_archived_target",
-      "followup_finding": "Native Yes. Reuters reports at least 258 Democratic House wins attributed to AP, which would cap Republicans at 177 in a 435-voting-seat House. The archived payout rule still calls for AP, Fox and NBC consensus or official certification and explicitly covers November special elections. The revised rule instead counts voting seats determining representation in the 120th Congress, adds independent caucus counting and changes party attribution and sources. Verify the archived source and seat coverage before admission.",
+      "followup_finding": "Native Yes. Reuters reports at least 258 Democratic House wins attributed to AP, which would cap Republicans at 177 in a 435-voting-seat House. The archived payout rule still calls for AP, Fox and NBC consensus or official certification and explicitly covers November special elections. The revised rule instead counts voting seats determining representation in the 120th Congress, adds independent caucus counting and changes party attribution and sources. Verify the archived source and seat coverage before admission. November 24 review confirmed AP’s 258 seats is a lower bound. The House Clerk’s published statistics page lists 2024 as its latest edition. The numerical threshold and original all-races settlement trigger are distinct.",
       "followup_source_urls": [
-        "https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/"
+        "https://www.reuters.com/world/us/north-carolina-win-gives-democrats-biggest-us-house-majority-since-early-1990s-2026-11-22/",
+        "https://apnews.com/article/721096a4d9ba2cd68683692361798cdb",
+        "https://clerk.house.gov/Members/ViewElectionInformation"
       ]
     },
     {
