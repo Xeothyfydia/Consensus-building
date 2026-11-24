@@ -2,8 +2,8 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "verified_after_initial_screen": 31,
-    "native_lookup_blocked_or_missing": 6,
+    "verified_after_initial_screen": 32,
+    "native_lookup_blocked_or_missing": 5,
     "reconcile_native_and_archived_target": 3,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
@@ -203,12 +203,13 @@
       "native_url": "https://www.metaculus.com/api/posts/43707/",
       "family": "china-taiwan-2026",
       "native_lookup": "HTTP 403",
-      "screen_status": "native_lookup_blocked_or_missing",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Exact original criteria and native No matched. Pinned cross-strait history supplies pre-cutoff simulated blockade background. Admission failed because the live historical center is 3.770198997% versus 5% frozen. Recover a dated platform snapshot or benchmark aggregation provenance to reconcile that discrepancy.",
+      "screen_status": "verified_after_initial_screen",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "ForecastBench samples the end of the UTC date. Metaculus had 3.77% at the start of June 11 and 5% at the end, which matches the frozen observation. Exact rules and native No verified.",
       "followup_source_urls": [
         "https://en.wikipedia.org/w/index.php?oldid=1358521059",
-        "https://www.metaculus.com/questions/43707/"
+        "https://www.metaculus.com/questions/43707/",
+        "https://raw.githubusercontent.com/forecastingresearch/forecastbench/664de710b35a6bbf8766df1f6fc8002c7f2eca0c/src/sources/metaculus.py"
       ],
       "native_review_snapshot": {
         "key": "metaculus:43707",
@@ -219,6 +220,17 @@
         "file": "work/simple_forecasting/verification_sources/fffe525b836507366da2dd5c6b6eb56dac0b3ee1e22577ee7d371381e9bce5ae.bin",
         "sha256": "fffe525b836507366da2dd5c6b6eb56dac0b3ee1e22577ee7d371381e9bce5ae",
         "url": "https://www.metaculus.com/questions/43707/"
+      },
+      "sampling_method_source": {
+        "source_url": "https://raw.githubusercontent.com/forecastingresearch/forecastbench/664de710b35a6bbf8766df1f6fc8002c7f2eca0c/src/sources/metaculus.py",
+        "final_url": "https://raw.githubusercontent.com/forecastingresearch/forecastbench/664de710b35a6bbf8766df1f6fc8002c7f2eca0c/src/sources/metaculus.py",
+        "purpose": "forecastbench_daily_sampling_method",
+        "payload_file": "work/simple_forecasting/verification_sources/759077db4382dd0eb1b9ae360d650c554bf8d04564becf3ddb428a7930166e93.bin",
+        "payload_sha256": "759077db4382dd0eb1b9ae360d650c554bf8d04564becf3ddb428a7930166e93",
+        "retrieved_at_utc": "2026-11-24T01:57:51.122715+00:00",
+        "content_type": "text/plain; charset=utf-8",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review"
       }
     },
     {
@@ -281,7 +293,7 @@
       "native_lookup": "HTTP 429",
       "screen_status": "verified_after_initial_screen",
       "full_queue_review_disposition": "verified",
-      "full_queue_review_finding": "Native No and historical crowd verified. The physical-presence clarification preserves the personal-visit target. The proposed August summit did not convene.",
+      "full_queue_review_finding": "Native No and historical crowd verified. The physical-presence clarification preserves the personal-visit target. The proposed August summit did not convene. The 6% observation matches the start of the stored UTC date; current native history gives 5% at day end. Do not represent the benchmark day-end value as independently reproduced for this older review.",
       "followup_source_urls": [
         "https://english.news.cn/20260425/efde7a0ddc204aecafb1de084754d87e/c.html",
         "https://www.metaculus.com/questions/44406/",

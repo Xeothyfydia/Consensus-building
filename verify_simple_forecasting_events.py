@@ -212,6 +212,12 @@ def validate_review(review,original,audit):
    if normalize(q['title'])!=normalize(original['question']) or normalize(q['resolution_criteria'])!=normalize(original['resolution_criteria']) or (fine_print and not reviewed_clarification):
     raise ValueError('Metaculus operative rules require reconciliation')
    observed=stamp(original['crowd_observed_at_utc']).timestamp()
+   if review['event_key']=='metaculus:43707' and audit.get('dataset')=='ForecastBench':
+    # ForecastBench labels this value by UTC date and samples the end of that day.
+    day_end=stamp(original['crowd_observed_at_utc'])+dt.timedelta(days=1,microseconds=-1)
+    if day_end>=stamp(original['forecast_as_of_utc']):
+     raise ValueError('ForecastBench daily crowd value is not before forecast')
+    observed=day_end.timestamp()
    history=q['aggregations'][q['default_aggregation_method']]['history']
    centers=[x['centers'] for x in history if x['start_time']<=observed and (x['end_time'] is None or observed<x['end_time'])]
    if centers!=[[original['crowd_probability']]]:

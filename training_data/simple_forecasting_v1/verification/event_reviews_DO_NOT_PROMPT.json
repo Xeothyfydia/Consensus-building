@@ -28452,5 +28452,72 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:43707",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8b7e33d3849e27e3124bcc0f98d24d990641b3f053272e6606566c989c2b5e6c",
+    "criteria_sha256": "f9af7f862a8266cd3efec5921e38695a079d3245866ac3ba492d874b7955a889",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The exact post, original rule requiring a public U.S. executive accusation, crowd observation and absence of additional operative rules are checked against the embedded platform record.",
+    "outcome_explanation": "Metaculus resolved the exact question No on September 1. This is the platform adjudication of the accusation trigger.",
+    "background_sufficiency_explanation": "The pinned pre-cutoff history documents a prior simulated blockade and helps distinguish the question’s specific diplomatic trigger from military exercises.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-2596399-1358521059",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358521059&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4993a80170a4cc0e51c607a53718e4ccf6688887ab5adbf7be2fd2620e174690.bin",
+        "payload_sha256": "4993a80170a4cc0e51c607a53718e4ccf6688887ab5adbf7be2fd2620e174690",
+        "retrieved_at_utc": "2026-11-21T14:28:16.577375+00:00",
+        "support_quotes": [
+          "In late 2025, China conducted extensive military drills around Taiwan",
+          "claiming to simulate a blockade"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Cross-strait relations",
+        "wiki_page_id": 2596399,
+        "wiki_revision_id": 1358521059,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "2596399",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358521059"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned cross-strait overview describes late-2025 Chinese drills that simulated a blockade around Taiwan. The forecast requires a public accusation by the U.S. executive branch that China intentionally restricted traffic entering a Taiwan seaport. An exercise or simulation alone does not satisfy that criterion.",
+        "source_ids": [
+          "wiki-2596399-1358521059"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-fffe525b8365",
+        "source_url": "https://www.metaculus.com/questions/43707/",
+        "payload_file": "work/simple_forecasting/verification_sources/fffe525b836507366da2dd5c6b6eb56dac0b3ee1e22577ee7d371381e9bce5ae.bin",
+        "payload_sha256": "fffe525b836507366da2dd5c6b6eb56dac0b3ee1e22577ee7d371381e9bce5ae",
+        "retrieved_at_utc": "2026-11-24T01:38:32.493423+00:00",
+        "support_quotes": [
+          "blockade or quarantine Taiwan before September 1, 2026"
+        ]
+      }
+    ],
+    "verified_background": "The pinned cross-strait overview describes late-2025 Chinese drills that simulated a blockade around Taiwan. The forecast requires a public accusation by the U.S. executive branch that China intentionally restricted traffic entering a Taiwan seaport. An exercise or simulation alone does not satisfy that criterion. [wiki-2596399-1358521059]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
