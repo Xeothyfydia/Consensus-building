@@ -1,6 +1,6 @@
 # Epoch-2 follow-up coverage
 
-The target is 40 fresh questions for comparison with the frozen +0.221 log-odds shift. The follow-up holds 14 verified questions across 13 recorded event families. The original model-development and diagnostic test splits are frozen at commit `fc79add` (301 records).
+The target is 40 fresh questions for comparison with the frozen +0.221 log-odds shift. The follow-up holds 15 verified questions across 14 recorded event families. The original model-development and diagnostic test splits are frozen at commit `fc79add` (301 records).
 
 Of the 12 pending records, only Karen Bass’s reelection has a family ID absent from the frozen splits, and it overlaps the underlying mayoral runoff in those splits. Additional independent candidates with public pre-resolution crowd probabilities are necessary to reach 40.
 
@@ -13,3 +13,5 @@ The British Columbia Conservative leadership election adds one distinct family. 
 The May 25 Bank of Israel rate decision adds one distinct family. The Polymarket Yes price was 78.5% at 2026-05-16 08:00:10 UTC. The dated April minutes establish the prior 4% rate and the Bank’s May 25 release confirms the cut to 3.75%. The contract also settled Yes.
 
 The uploaded ForecastBench collection yielded the September U.S.–Canada bilateral tariff agreement question. The native Polymarket history put Yes at 3.75% at 2026-09-23 23:59:29 UTC and the native market settled No. This is a September bilateral tariff announcement target, distinct from the July USMCA joint-review question. The upload’s 6.5% daily snapshot differs from the native value at the selected cutoff and is recorded in the candidate audit.
+
+The uploaded ForecastBench Bulgaria presidential-election contract adds one family. Iliana Yotova’s Kalshi Yes midpoint was 90.95% at 2026-10-10 00:00 UTC. Kalshi finalized Yes, and Bulgaria’s electoral commission declared her elected after the November 1 runoff. The upload’s 89% daily observation is retained in the audit.

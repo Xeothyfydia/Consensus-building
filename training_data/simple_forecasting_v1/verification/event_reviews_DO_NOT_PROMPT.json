@@ -28981,5 +28981,83 @@
     "limitations": [
       "Qualification is based on native settlement. The 6.5% daily uploaded value is preserved as provenance. The model input uses the exact 3.75% native observation 31 seconds before the next UTC midnight cutoff."
     ]
+  },
+  {
+    "event_key": "kalshi:KXBULGARIAPRES-26NOV15-IYOT",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6822b10618489b7332bb2f743d78b3851d3f97da5a06bdf334fbdcd64b032176",
+    "criteria_sha256": "7c9dd1b0b512cfd04ef4232ad7ac3fd1ebe79c232811910723baa1d56986d36d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-25T00:00:00Z",
+    "target_match_explanation": "The exact venue ticker and rules identify Yotova winning the 2026 Bulgarian presidential election. The ticker contains NOV15, but the payout rule is for the election winner and sets no separate voting-date condition.",
+    "outcome_explanation": "Kalshi finalized Yes. The Central Election Commission formally declared Yotova elected after the November 1 runoff.",
+    "background_sufficiency_explanation": "The pinned election overview identifies the candidate and candidacy before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78095655-1379334420",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379334420&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f4a9a8fcb4d6778cb52a3af3282250585acf6fbdff2ef77243648895f700bd8d.bin",
+        "payload_sha256": "f4a9a8fcb4d6778cb52a3af3282250585acf6fbdff2ef77243648895f700bd8d",
+        "retrieved_at_utc": "2026-11-24T07:22:04.782804+00:00",
+        "support_quotes": [
+          "Yotova is a member of the",
+          "She is running as an independent and her candidacy is supported by"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Bulgarian presidential election",
+        "wiki_page_id": 78095655,
+        "wiki_revision_id": 1379334420,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78095655",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379334420"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff election overview identifies Iliana Yotova, also transliterated Iotova, as an independent presidential candidate backed by Progressive Bulgaria. The race selects Bulgaria’s president and the question asks whether that candidate is the eventual winner.",
+        "source_ids": [
+          "wiki-78095655-1379334420"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-61ec05909aba",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXBULGARIAPRES-26NOV15-IYOT",
+        "payload_file": "work/simple_forecasting/verification_sources/61ec05909abaa3c30ebb3d72616c56ec1cb5de3dcc2031b81841d1eca5dea9b2.bin",
+        "payload_sha256": "61ec05909abaa3c30ebb3d72616c56ec1cb5de3dcc2031b81841d1eca5dea9b2",
+        "retrieved_at_utc": "2026-11-24T07:21:52.515646+00:00",
+        "support_quotes": [
+          "KXBULGARIAPRES-26NOV15-IYOT",
+          "\"finalized\""
+        ]
+      },
+      {
+        "source_id": "fetched-7380c8142095",
+        "source_url": "https://www.cik.bg/bg/decisions/441/2026-11-03",
+        "payload_file": "work/simple_forecasting/verification_sources/7380c81420955598c7fb01f323008e9ac72a89a1811e53f94ac90ae9e470a109.bin",
+        "payload_sha256": "7380c81420955598c7fb01f323008e9ac72a89a1811e53f94ac90ae9e470a109",
+        "retrieved_at_utc": "2026-11-24T07:22:40.010223+00:00",
+        "support_quotes": [
+          "ОБЯВЯВА за избрана за президент на Република България Илияна Малинова Йотова"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff election overview identifies Iliana Yotova, also transliterated Iotova, as an independent presidential candidate backed by Progressive Bulgaria. The race selects Bulgaria’s president and the question asks whether that candidate is the eventual winner. [wiki-78095655-1379334420]",
+    "limitations": [
+      "The supplied daily snapshot was 89%. The model input uses the native hourly closing bid and ask midpoint of 90.95%."
+    ]
   }
 ]

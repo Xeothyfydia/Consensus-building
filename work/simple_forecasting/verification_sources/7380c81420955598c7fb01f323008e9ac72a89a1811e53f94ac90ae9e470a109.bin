@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+	<meta charset="UTF-8">
+	<title>Централна избирателна комисия</title>
+	<meta content="width=device-width, initial-scale=1" name="viewport">
+
+	<meta name="msapplication-config" content="none"/>
+	<meta name="msapplication-TileColor" content="#FFFFFF" />
+	<meta name="msapplication-TileImage" content="https://www.cik.bg/apple-touch-icon-precomposed.png" />
+	<link rel="apple-touch-icon-precomposed" href="https://www.cik.bg/apple-touch-icon-precomposed.png" />
+	<link rel="icon" type="image/png" href="https://www.cik.bg/apple-touch-icon-precomposed.png" />
+
+	<link href="https://www.cik.bg/assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+	<link href="https://www.cik.bg/assets/css/calendar.css" rel="stylesheet" type="text/css">
+	<link href="https://www.cik.bg/assets/css/flipclock.css" rel="stylesheet" type="text/css">
+	<link href="https://www.cik.bg/assets/css/style.css?ts=32" rel="stylesheet" type="text/css">
+	<!-- <link rel="alternate" type="application/rss+xml" title="Decisions" href="https://www.cik.bg/bg/rss" /> -->
+	<!-- <link rel="stylesheet" type="text/css" href="./css/print.css"> -->
+	<link href='//fonts.googleapis.com/css?family=Ubuntu+Condensed&amp;subset=latin,cyrillic-ext' rel='stylesheet' type='text/css'>
+	<script src="https://www.cik.bg/assets/js/jquery-1.11.3.min.js"></script>
+	<!--[if lt IE 9]>
+	<script src="https://www.cik.bg/assets/js/html5shiv.min.js"></script>
+	<script src="https://www.cik.bg/assets/js/respond.min.js"></script>
+	<![endif]-->
+</head>
+<body class="cik pvr2026">
+	<header class="header-wrapper">
+	<div class="lang-menu-block container-fluid">
+		<div class="container">
+			<ul class="lang-menu">
+				<li class="first"><a href="/bg">Начало</a></li>
+				<li class="lang en"><a href="/en/">English</a></li>
+				<li class="lang bg current"><a href="/bg/">Български</a></li>
+				<!--<li><a href="#">карта на сайта</a></li>-->
+			</ul>
+		</div>
+	</div>
+	<div class="main-title-wrapper container-fluid">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-6 main-title-block cik"><h1><a href="https://www.cik.bg/bg" title="Централна избирателна комисия">Централна избирателна комисия</a></h1><img class="print-logo" src="https://www.cik.bg/assets/images/logobg_print.svg" alt=""></div>
+				<div class="col-md-3 col-sm-9 search-block-wrapper">
+					<div class="search-block">
+						<form action="https://www.cik.bg/bg/search" method="get">
+								<input type="search" name="q" value="" class="search-field" placeholder="търси">
+								<button type="submit" class="search-btn"><span class="arrow-right"></span></button>
+							</form>
+					</div>
+				</div>
+				<div class="col-md-3 col-sm-3 media-btn-block">
+					<div class="font-size-block">
+						<a href="#"><div class="big-font"></div></a>
+						<a href="#"><div class="small-font"></div></a>
+					</div>
+					<div class="media-block">
+						<a href="https://www.facebook.com/cikbg" title="Facebook"><div class="facebook"></div></a>
+						<!-- <a href="//www.youtube.com/user/cikbulgaria" title="YouTube"><div class="youtube"></div></a> -->
+						<a href="//www.vbox7.com/cikbg" title="Vbox 7"><div class="vbox"></div></a>
+						<a href="//www.youtube.com/channel/UC1IbhR8-YZCyo0o6NfbEdAQ" title="YouTube"><div class="youtube"></div></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</header>
+<div class="container-fluid main-menu-wrapper">
+	<div class="container">
+		<div class="main-menu-block">
+			<ul class="main-menu">
+				<li><a href="https://www.cik.bg/bg/about_us">За нас</a></li><li><a href="https://www.cik.bg/bg/about_us/certificates">Сертификати</a></li><li><a href="https://www.cik.bg/bg/about_us/members">Състав на ЦИК</a></li><li><a href="https://www.cik.bg/bg/press">Пресцентър</a></li><li><a href="https://www.cik.bg/bg/sessions">Заседания на ЦИК</a></li><li><a href="https://www.cik.bg/bg/decisions">Решения на ЦИК</a></li><li><a href="https://www.cik.bg/bg/registers">Регистри</a></li><li><a href="https://www.cik.bg/bg/documents">Нормативни и вътрешни актове</a></li><li><a href="https://www.cik.bg/bg/international_cooperation">Международна дейност</a></li><li><a href="https://www.cik.bg/bg/os">Обществен съвет</a></li><li><a href="https://www.cik.bg/bg/projects">Проекти</a></li><li><a href="https://www.cik.bg/bg/careers">Кариери</a></li><li><a href="https://www.cik.bg/bg/contacts">Контакти</a></li><li><a href="https://www.cik.bg/bg/links">Полезни връзки</a></li><li><a href="https://www.cik.bg/bg/zdoi">Достъп до информация по ЗДОИ</a></li><li><a href="https://www.cik.bg/bg/zop">Профил на купувача</a></li><li><a href="https://www.cik.bg/bg/general_data">Обобщени данни</a></li><li><a href="https://www.cik.bg/bg/auan-art.496a-ik">Съобщения за съставяне на АУАН по чл. 496а ИК</a></li>			</ul>
+			<select name="drop-menu" class="drop-menu" onchange="window.location = this.value;"><option value="#">Меню</option><option value="https://www.cik.bg/bg/about_us">За нас</option><option value="https://www.cik.bg/bg/about_us/certificates">Сертификати</option><option value="https://www.cik.bg/bg/about_us/members">Състав на ЦИК</option><option value="https://www.cik.bg/bg/press">Пресцентър</option><option value="https://www.cik.bg/bg/sessions">Заседания на ЦИК</option><option value="https://www.cik.bg/bg/decisions">Решения на ЦИК</option><option value="https://www.cik.bg/bg/registers">Регистри</option><option value="https://www.cik.bg/bg/documents">Нормативни и вътрешни актове</option><option value="https://www.cik.bg/bg/international_cooperation">Международна дейност</option><option value="https://www.cik.bg/bg/os">Обществен съвет</option><option value="https://www.cik.bg/bg/projects">Проекти</option><option value="https://www.cik.bg/bg/careers">Кариери</option><option value="https://www.cik.bg/bg/contacts">Контакти</option><option value="https://www.cik.bg/bg/links">Полезни връзки</option><option value="https://www.cik.bg/bg/zdoi">Достъп до информация по ЗДОИ</option><option value="https://www.cik.bg/bg/zop">Профил на купувача</option><option value="https://www.cik.bg/bg/general_data">Обобщени данни</option><option value="https://www.cik.bg/bg/auan-art.496a-ik">Съобщения за съставяне на АУАН по чл. 496а ИК</option></select>		</div>
+	</div>
+</div>	<div class="container-fluid main-block-wrapper">
+	<div class="container main-block">
+		<div class="row">
+			<div class="col-md-8">
+				<ul class="breadcrumb">
+					<li><a href="https://www.cik.bg/bg/1">ЦИК</a></li><li><a href="https://www.cik.bg/bg/decisions">Решения на ЦИК</a></li>				</ul>
+				<p class="resh-title">Централна Избирателна Комисия</p><hr class="resh-splitter"><p class="resh-title">РЕШЕНИЕ <br/>№ 441-ПВР<br/>София, 3 ноември 2026&nbsp;г.</p><p>ОТНОСНО: обявяване на окончателните резултати от изборите за президент и вицепрезидент на републиката и на имената на избраните президент и вицепрезидент на републиката</p><p style="text-align: justify;">На 25 октомври 2026 г. се произведоха избори за президент и вицепрезидент на републиката, в които от общия брой избиратели по смисъла на чл. 42, ал. 1 от Конституцията на Република България, възлизащ на 6 584 025 избиратели, гласуваха 1&nbsp;525 034 избиратели според положените в избирателните списъци подписи.</p>
+<p style="text-align: justify;">С Решение № <a href="https://www.cik.bg/bg/decisions/416/2026-10-27">416-ПВР от 27 октомври 2026</a> г. Централната избирателна комисия одобри анализа на несъответствията, окончателните числови данни и актуализацията на базата данни от изборите за президент и вицепрезидент на републиката на 25 октомври 2026 г.</p>
+<p style="text-align: justify;">На основание чл. 93, ал. 4 във връзка с ал. 3 и чл. 94 от Конституцията на Република България и чл. 57, ал. 1, чл. 311, ал. 1, т. 3 и т. 4 и чл. 342, ал. 1 и ал. 2 от Изборния кодекс, с Решение № <a href="https://www.cik.bg/bg/decisions/417/2026-10-27">417-ПВР от 27 октомври 2026 </a>г. Централната избирателна комисия обяви резултатите от изборите за президент и вицепрезидент на републиката, произведени на 25 октомври 2026 г., за отделните кандидатски листи, предложени от партии, коалиции и инициативни комитети, по реда на вписване в бюлетината за гласуване за президент и вицепрезидент на републиката. Като констатира, че в произведените на 25 октомври 2026 г. избори няма избран президент и вицепрезидент на републиката по смисъла на чл. 93, ал. 3 от Конституцията на Република България, Централната избирателна комисия определи първите двама кандидати по кандидатски листи, получили най-много гласове, обяви имената на кандидатите, които да участват в нов избор, съгласно чл. 93, ал. 4 във връзка с чл. 94 от Конституцията на Република България и обяви датата за произвеждане на новия избор &ndash; 1&nbsp;ноември 2026 г.</p>
+<p style="text-align: justify;">На основание чл. 93, ал. 4 от Конституцията на Република България и Решение № <a href="https://www.cik.bg/bg/decisions/417/2026-10-27">417-ПВР от 27 октомври 2026</a> г. на Централната избирателна комисия на 1 ноември 2026 г. се произведе нов избор за президент и вицепрезидент на републиката, в който гласуваха 1&nbsp;902&nbsp;933 избиратели според положените в избирателните списъци подписи.</p>
+<p style="text-align: justify;">С Решение № <a href="https://www.cik.bg/bg/decisions/440/2026-11-03">440-ПВР от 3 ноември 2026</a> г. Централната избирателна комисия одобри анализа на несъответствията, окончателните числови данни и актуализацията на базата данни от новия избор за президент и вицепрезидент на републиката на 1 ноември 2026 г.</p>
+<p style="text-align: justify;">Предвид изложеното и на основание чл. 93 и чл. 94 от Конституцията на Република България, чл. 57, ал.&nbsp;1, т. 1, чл.&nbsp;311, ал. 1, т. 5 и чл. 344 от Изборния кодекс и Решение № <a href="https://www.cik.bg/bg/decisions/416/2026-10-27">416-ПВР от 27&nbsp;октомври 2026&nbsp;</a>г., Решение № <a href="https://www.cik.bg/bg/decisions/417/2026-10-27">417-ПВР от 27 октомври 2026</a> г. и Решение № 4<a href="https://www.cik.bg/bg/decisions/440/2026-11-03">40-ПВР от 3 ноември 2026 </a>г. Централната избирателна комисия</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: center;"><strong>Р Е Ш И :</strong></p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">1.&nbsp;ОБЯВЯВА резултатите по кандидатски листи за всички кандидати в изборите за президент и вицепрезидент на републиката, произведени на 25 октомври 2026 г., по реда на вписване в бюлетината за гласуване за президент и вицепрезидент на републиката, както следва:</p>
+<p style="text-align: justify;">№ 1&nbsp;&nbsp;&nbsp;&nbsp; Георги Николов Димов и Димитър Атанасов Шивиков, Инициативен комитет &ndash; 14 840 действителни гласове</p>
+<p style="text-align: justify;">№ 2&nbsp;&nbsp;&nbsp;&nbsp; Росен Пламенов Миленов и Иван Стефанов Иванов, Инициативен комитет &ndash; 8368 действителни гласове</p>
+<p style="text-align: justify;">№ 3&nbsp;&nbsp;&nbsp;&nbsp; Иванка Великова Цветанова-Петкова и Панайот Александров Кючуков, Инициативен комитет &ndash; 4527 действителни гласове</p>
+<p style="text-align: justify;">№ 4&nbsp;&nbsp;&nbsp;&nbsp; Андрей Атанасов Гюров и Георги Димитров Кандев, Инициативен комитет &ndash; 486 232 действителни гласове</p>
+<p style="text-align: justify;">№ 5&nbsp;&nbsp;&nbsp;&nbsp; Йордан Иванов Малджански и Валентин Асенов Христов, Инициативен комитет &ndash; 2505 действителни гласове</p>
+<p style="text-align: justify;">№ 6&nbsp;&nbsp;&nbsp;&nbsp; Камен Захариев Тасков и Галя Димитрова Иванова, Инициативен комитет &ndash; 1752 действителни гласове</p>
+<p style="text-align: justify;">№ 7&nbsp;&nbsp;&nbsp;&nbsp; Нако Райнов Стефанов и Нина Петкова Ламбова, Инициативен комитет &ndash; 2460 действителни гласове</p>
+<p style="text-align: justify;">№ 8&nbsp;&nbsp;&nbsp;&nbsp; Методи Веселинов Бъчваров и Ленин Велинов Станоев, Инициативен комитет &ndash; 1563 действителни гласове</p>
+<p style="text-align: justify;">№ 9&nbsp;&nbsp;&nbsp;&nbsp; Ивайло Петров Симеонов и Косьо Христов Стойчев, Инициативен комитет &ndash; 14&nbsp;209 действителни гласове</p>
+<p style="text-align: justify;">№ 10&nbsp; Мария Петрова Колева и Валери Йорданов Велковски, ПРАВОТО &ndash; 3818 действителни гласове</p>
+<p style="text-align: justify;">№ 11&nbsp; Костадин Тодоров Костадинов и Петър Петров Волгин, ВЪЗРАЖДАНЕ &ndash; 190 910 действителни гласове</p>
+<p style="text-align: justify;">№ 12&nbsp; Александър Трифонов Томов и Александър Цветанов Гарибов, БЪЛГАРСКА СОЦИАЛДЕМОКРАЦИЯ &ndash; ЕВРОЛЕВИЦА &ndash; 2505 действителни гласове</p>
+<p style="text-align: justify;">№ 13&nbsp; Борис Кирилов Анзов и Бранимир Мичев Мичев, Инициативен комитет &ndash; 1141 действителни гласове</p>
+<p style="text-align: justify;">№ 14&nbsp; Румяна Методиева Ченалова и Георги Минчев Георгиев, Инициативен комитет &ndash; 3687 действителни гласове</p>
+<p style="text-align: justify;">№ 15&nbsp; Лъчезар Аспарухов Аврамов и Ивайло Дражев Атанасов, Инициативен комитет &ndash; 1165 действителни гласове</p>
+<p style="text-align: justify;">№ 16&nbsp; Иво Иванов Лулчев и Стефан Димитров Попов, Инициативен комитет &ndash; 1120 действителни гласове</p>
+<p style="text-align: justify;">№ 17&nbsp; Радостин Петев Василев и Красимир Цветков Манов, ПП МЕЧ &ndash; 70&nbsp;127 действителни гласове</p>
+<p style="text-align: justify;">№ 18&nbsp; Иван Маркос Христанов и Стоянка Гинева Черкезова, Инициативен комитет &ndash; 36&nbsp;407 действителни гласове</p>
+<p style="text-align: justify;">№ 19&nbsp; Ивелин Людмилов Михайлов и Юлиана Младенова Матеева, ПП ВЕЛИЧИЕ &ndash;57&nbsp;643 действителни гласове</p>
+<p style="text-align: justify;">№ 20&nbsp; Величка Неделчова Георгиева и Росен Игнатов Иванов, Инициативен комитет &ndash; 1397 действителни гласове</p>
+<p style="text-align: justify;">№ 21&nbsp; Волен Николов Сидеров и Славчо Георгиев Велков, Инициативен комитет &ndash; 4047 действителни гласове</p>
+<p style="text-align: justify;">№ 22&nbsp; Николай Нанков Ненчев и Цвета Кирилова Кирилова, БЗНС &ndash; 5783 действителни гласове</p>
+<p style="text-align: justify;">№ 23&nbsp; Искра Йорданова Недева и Стоян Руменов Георгиев, Инициативен комитет &ndash; 1213 действителни гласове</p>
+<p style="text-align: justify;">№ 24&nbsp; Пламен Панайотов Пасков и Светозар Стоянов Съев, Инициативен комитет &ndash; 2810 действителни гласове</p>
+<p style="text-align: justify;">№ 25&nbsp; Илияна Малинова Йотова и Кирил Александров Вълчев, Инициативен комитет &ndash; 528 951 действителни гласове</p>
+<p style="text-align: justify;">№ 26&nbsp; Боян Боянов Станков Расате и Йордан Стоянов Манасиев, Инициативен комитет &ndash; 2321 действителни гласове</p>
+<p style="text-align: justify;">№ 27&nbsp; Венцислав Атанасов Ангелов и Атанас Иванов Стефанов, ПП НАРОДНА ПАРТИЯ ИСТИНАТА И САМО ИСТИНАТА &ndash; 2856 действителни гласове</p>
+<p style="text-align: justify;">Не подкрепям никого &ndash; 67&nbsp;353 действителни гласове</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">2.&nbsp;ОБЯВЯВА окончателните резултати от новия избор за президент и вицепрезидент на републиката, произведен на 1 ноември 2026&nbsp;г., както следва:</p>
+<p style="text-align: justify;">№ 4&nbsp;Андрей Атанасов Гюров и Георги Димитров Кандев, Инициативен комитет &ndash; 750&nbsp;251 действителни гласове</p>
+<p style="text-align: justify;">№ 25&nbsp;Илияна Малинова Йотова и Кирил Александров Вълчев, Инициативен комитет &ndash; 1&nbsp;093&nbsp;852 действителни гласове</p>
+<p style="text-align: justify;">Не подкрепям никого &ndash; 56 080 действителни гласове</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">3.&nbsp;ОБЯВЯВА за избрана за президент на Република България Илияна Малинова Йотова.</p>
+<p style="text-align: justify;">4.&nbsp;ОБЯВЯВА за избран за вицепрезидент на Република България Кирил Александров Вълчев.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Решението да се обнародва в &bdquo;Държавен вестник&ldquo;.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p>ПРЕДСЕДАТЕЛ:</p>
+<p>Георги Хорозов</p>
+<p>&nbsp;</p>
+<p>СЕКРЕТАР:</p>
+<p>Йорданка Ганчева</p>
+<p>&nbsp;</p>
+<p>ЗАМ.-ПРЕДСЕДАТЕЛИ:</p>
+<p>Исмаил Осман&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>Маргарита Махаева</p>
+<p>&nbsp;</p>
+<p>Ч Л Е Н О В Е:&nbsp;</p>
+<p>Алина Добрева&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>Анна Александрова</p>
+<p>Вяра Тодева&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>Георги Баханов</p>
+<p>Десислава Абрашева&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>Зинаида Златанова</p>
+<p>Иван Кърчев&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>Йордан Василев</p>
+<p>Лазарина Бонева-Харалампиева&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>Стоянка Балова</p>
+<p>Цветан Енчев</p>
+<p>&nbsp;</p><br/><p>ГХ/ЛТ</p><br /><p>* Публикувано на <time datetime="2026-11-03T16:31:00">03.11.2026 в 16:31 часа</time></p><p>Свързани решения:</p><p><a href="https://www.cik.bg/bg/decisions/417/2026-10-27">417-ПВР/<time datetime="2026-10-27">27.10.2026</time></a></p><p><a href="https://www.cik.bg/bg/decisions/416/2026-10-27">416-ПВР/<time datetime="2026-10-27">27.10.2026</time></a></p><p><a href="https://www.cik.bg/bg/decisions/440/2026-11-03">440-ПВР/<time datetime="2026-11-03">03.11.2026</time></a></p><p><a href="https://www.cik.bg/bg/decisions/458/2026-11-06">458-ПВР/<time datetime="2026-11-06">06.11.2026</time></a></p>			</div>
+			<div class="col-md-4 col-sm-5 normal-font-size calendar-col">
+	<div class="title"><h4 style="color:white;">Календар</h4></div>
+	<ul class="list-unstyled">
+		<li class="calendar-item">
+			<div class="calendar-wrapper">
+				<div class="calendar sa"><div class="navi-block"><div class="navi navi-left"><a href="#" data-date="01.10.2026">&lt;</a></div><div class="month"><a href="#">Ноември 2026</a></div><div class="navi navi-right"><a href="#" data-date="01.12.2026">&gt;</a></div></div><div class="table-resposive"><table class="table"><thead><tr><th>Пон</th><th>Вт</th><th>Ср</th><th>Чет</th><th>Пет</th><th>Съб</th><th>Нед</th></tr></thead><tbody><tr><td colspan="6"></td><td class="weekend"><a href="https://www.cik.bg/bg/calendar/2026-11-01">1</a></td></tr><tr><td  >2</td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-03">3</a></td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-04">4</a></td><td  >5</td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-06">6</a></td><td class="weekend" >7</td><td class="weekend" >8</td></tr><tr><td  >9</td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-10">10</a></td><td  >11</td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-12">12</a></td><td  >13</td><td class="weekend" >14</td><td class="weekend" >15</td></tr><tr><td  >16</td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-17">17</a></td><td  >18</td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-19">19</a></td><td  >20</td><td class="weekend" >21</td><td class="weekend" >22</td></tr><tr><td  >23</td><td ><a href="https://www.cik.bg/bg/calendar/2026-11-24">24</a></td><td  >25</td><td  >26</td><td  >27</td><td class="weekend" >28</td><td class="weekend" >29</td></tr><tr><td  >30</td><td colspan="6">&nbsp;</td></tr></tbody></table></div></div>			</div>
+		</li>
+	</ul>
+	<div class="title"><h4 style="color:white;">Решения</h4></div>
+	<ul class="decision-list normal-font-size list-unstyled"><li><span><a href="https://www.cik.bg/bg/decisions/469/2026-11-19">№ 469-ЗДОИ / 19.11.2026</a></span><p><span>относно: </span>заявления на Д. В. Т. за предоставяне на достъп до обществена информация относно договори за медийно отразяване, финансирани чрез медийни пакети</p></li><li><span><a href="https://www.cik.bg/bg/decisions/468/2026-11-19">№ 468-ПВР / 19.11.2026</a></span><p><span>относно: </span>Сигнали от С. Г. Г. с вх. № ЦИК-ПВР-06-217/2 и вх. № ЦИК-ПВР-06-217/3 от 16.11.2026 г., относно действия на кмета на Столична община и областния управител на област София-град във връзка с образуването на избирателните секции на територията на 23-ти изборен район – София за изборите за президент и вицепрезидент на Република България на 25 октомври 2026 г.</p></li><li><span><a href="https://www.cik.bg/bg/decisions/467/2026-11-19">№ 467-ПВР / 19.11.2026</a></span><p><span>относно: </span>Решение № 11171 от 05.11.2026 г. на ВАС по административно дело № 11229/2026 г. във връзка със сигнали с вх. № ЦИК-ПВР-03-1619 от 29.10.2026 г., вх. № ЦИК-ПВР-17-1637 от 29.10.2026 г., вх. № ЦИК-ПВР-14-1314 от 26.10.2026 г. и вх. № ЦИК-ПВР-09-1613 от 29.10.2026 г.</p></li><li><a class="all-decisions-link" href="https://www.cik.bg/bg/decisions">всички решения</a></li></ul><ul class="decision-list normal-font-size list-unstyled"><li><a href="https://www.cik.bg/upload/289667/%E2%84%96+85-17112026-bld.pdf">Протокол №85/17.11.2026</a></li><li><a href="https://www.cik.bg/upload/289625/%E2%84%96+84-12112026-bld.pdf">Протокол №84/12.11.2026</a></li><li><a href="https://www.cik.bg/upload/289582/%E2%84%96+83-10112026-bld.pdf">Протокол №83/10.11.2026</a></li><li><a href="https://www.cik.bg/upload/289478/%E2%84%96+82-06112026-bld.pdf">Протокол №82/06.11.2026</a></li><li><a href="https://www.cik.bg/upload/289343/%E2%84%96+81-04112026-bld.pdf">Протокол №81/04.11.2026</a></li><li><a class="all-decisions-link" href="https://www.cik.bg/bg/protocols">всички протоколи</a></li></ul><ul class="decision-list normal-font-size list-unstyled"><li><time datetime="2026-11-24">24.11.2026</time> <a href="https://www.cik.bg/upload/289669/%D0%9F%D0%A0%D0%9E%D0%95%D0%9A%D0%A2+%D0%9D%D0%90+%D0%94%D0%9D%D0%95%D0%92%D0%95%D0%9D+%D0%A0%D0%95%D0%94+24_11_2026.docx">Проект за дневен ред</a></li><li><time datetime="2026-11-19">19.11.2026</time> <a href="https://www.cik.bg/upload/289641/%D0%94%D0%9D%D0%95%D0%92%D0%95%D0%9D+%D0%A0%D0%95%D0%94+19_11_2026.docx">Дневен ред</a></li><li><time datetime="2026-11-17">17.11.2026</time> <a href="https://www.cik.bg/upload/289629/%D0%94%D0%9D%D0%95%D0%92%D0%95%D0%9D+%D0%A0%D0%95%D0%94+17_11_2026.docx">Дневен ред</a></li><li><time datetime="2026-11-12">12.11.2026</time> <a href="https://www.cik.bg/upload/289575/%D0%94%D0%9D%D0%95%D0%92%D0%95%D0%9D+%D0%A0%D0%95%D0%94+12_11_2026.docx">Дневен ред</a></li><li><time datetime="2026-11-10">10.11.2026</time> <a href="https://www.cik.bg/upload/289470/%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%98%D0%97%D0%98%D0%A0%D0%90%D0%9D+%D0%94%D0%9D%D0%95%D0%92%D0%95%D0%9D+%D0%A0%D0%95%D0%94+10_11_2026.docx">Актуализиран дневен ред</a></li><li><a class="all-decisions-link" href="https://www.cik.bg/bg/agendas">всички дневни редове</a></li></ul></div>
+<script>
+$(document).on('click', '.navi-left a, .navi-right a', function(e) {
+	e.preventDefault();
+	$.ajax({
+		type : 'GET',
+		url : "https://www.cik.bg/bg/calendar",
+		data : { date : $(this).data('date')}
+	}).done(function(r) {
+		$('.calendar-wrapper').html(r);
+	})
+});
+</script>
+		</div>
+		<footer>
+	<div class="row normal-font-size">
+		<div class="col"><p><a href="https://www.cik.bg/bg/archive">Архив на ЦИК за проведени избори</a></p></div><div class="col"><p><a href="https://www.cik.bg/bg/reports">Доклади на ЦИК</a></p></div><div class="col"><p><a href="https://www.cik.bg/bg/zzlpspoins">Информация по ЗЗЛПСПОИНС</a></p></div><div class="col"><p><a href="https://www.cik.bg/bg/reglament-2018-1724">Информация съгласно Регламент 2018/1724</a></p></div><div class="col"><p><a href="https://www.cik.bg/bg/edu">Обучителен портал</a></p></div><div class="col"><p><a href="https://www.cik.bg/bg/links">Полезни връзки</a></p></div><div class="col"><p><a href="https://www.cik.bg/bg/accessibility">Декларация за достъпност</a></p></div>	</div>
+</footer>	</div>
+</div>
+	<script>
+	$(function () {
+		$('.big-font').on('click', function(e){
+			e.preventDefault();
+			$('html').addClass('big');
+		});
+		$('.small-font').on('click', function(e){
+			e.preventDefault();
+			$('html').removeClass('big');
+		});
+	});
+
+	// Google Analytics
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount', 'UA-720296-2']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		//return;
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	</script>
+	<script src="https://www.cik.bg/assets/js/main.js?ts=23"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"649165e16b9e459396d5a5e3b76505f8","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
