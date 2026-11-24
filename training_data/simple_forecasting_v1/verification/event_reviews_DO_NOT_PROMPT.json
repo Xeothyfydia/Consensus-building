@@ -28363,5 +28363,94 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "manifold:cnlR6p5sZl",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9500ad10b41190891b58d93ebc40659a717c41463e8c345b031a3e36e177fc80",
+    "criteria_sha256": "1404a3820ce362992bd79ecc2bb1359185a4c12f15dde7565d00a824c09d4517",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T00:00:00Z",
+    "target_match_explanation": "The live criteria add a June clarification that is not used to relax the frozen binding-accord requirement. The July 7 CRS account and the Swiss government chronology independently distinguish the June memorandum and talks from the later nuclear agreement they were meant to negotiate.",
+    "outcome_explanation": "Manifold resolved No. The Swiss account identifies the June talks, and CRS describes the June memorandum as committing the two sides to future negotiation of a deal on the nuclear program. These records support No under the archived rule.",
+    "background_sufficiency_explanation": "Pinned diplomatic history establishes the earlier U.S.–Iran negotiating round.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79685207-1355732840",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355732840&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7abe5a889b75b7e700b70ab3b30969a8626fdbae607210d97e494f44306235ce.bin",
+        "payload_sha256": "7abe5a889b75b7e700b70ab3b30969a8626fdbae607210d97e494f44306235ce",
+        "retrieved_at_utc": "2026-11-24T01:54:45.449156+00:00",
+        "support_quotes": [
+          "On April 11, Vance, Witkoff, and Kushner arrived in [[Islamabad]] for [[Islamabad Talks|peace talks]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2025–2026 Iran–United States negotiations",
+        "wiki_page_id": 79685207,
+        "wiki_revision_id": 1355732840,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79685207",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355732840"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff negotiations history records J.D. Vance, Steve Witkoff and Jared Kushner arriving in Islamabad for peace talks on April 11. The frozen contract asks whether diplomacy produces a publicly confirmed binding nuclear accord with verifiable enrichment or stockpile commitments by the end of June.",
+        "source_ids": [
+          "wiki-79685207-1355732840"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-39dc903a301b",
+        "source_url": "https://api.manifold.markets/v0/market/cnlR6p5sZl",
+        "payload_file": "work/simple_forecasting/verification_sources/39dc903a301b1adc410fd9ae0ef72e1ff839f312c5ceada1c89d40d0233f3b6a.bin",
+        "payload_sha256": "39dc903a301b1adc410fd9ae0ef72e1ff839f312c5ceada1c89d40d0233f3b6a",
+        "retrieved_at_utc": "2026-11-24T01:40:14.701375+00:00",
+        "support_quotes": [
+          "\"resolution\":\"NO\"",
+          "cnlR6p5sZl"
+        ]
+      },
+      {
+        "source_id": "fetched-75a034e64a94",
+        "source_url": "https://www.everycrsreport.com/files/2026-07-07_IF11583_c1fd2eec3761575e2f1db9cdd402dbdc19769c53.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/75a034e64a94634ecbde20b6802f387f59aa89d85796b349c347b680d54cfb8e.bin",
+        "payload_sha256": "75a034e64a94634ecbde20b6802f387f59aa89d85796b349c347b680d54cfb8e",
+        "retrieved_at_utc": "2026-11-24T01:55:05.504211+00:00",
+        "support_quotes": [
+          "Updated July 7, 2026",
+          "negotiating and achieving"
+        ]
+      },
+      {
+        "source_id": "fetched-f4c7ef0137c9",
+        "source_url": "https://www.eda.admin.ch/en/memorandum-of-understanding-between-the-usa-and-iran",
+        "payload_file": "work/simple_forecasting/verification_sources/f4c7ef0137c96b71e5c3a5981db7ef604083b8d39b055dae26ab5d71a149789f.bin",
+        "payload_sha256": "f4c7ef0137c96b71e5c3a5981db7ef604083b8d39b055dae26ab5d71a149789f",
+        "retrieved_at_utc": "2026-11-22T03:30:34.971955+00:00",
+        "support_quotes": [
+          "21.06.2026",
+          "intensive diplomatic talks"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff negotiations history records J.D. Vance, Steve Witkoff and Jared Kushner arriving in Islamabad for peace talks on April 11. The frozen contract asks whether diplomacy produces a publicly confirmed binding nuclear accord with verifiable enrichment or stockpile commitments by the end of June. [wiki-79685207-1355732840]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

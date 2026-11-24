@@ -2,9 +2,9 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "verified_after_initial_screen": 30,
+    "verified_after_initial_screen": 31,
     "native_lookup_blocked_or_missing": 6,
-    "reconcile_native_and_archived_target": 4,
+    "reconcile_native_and_archived_target": 3,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
     "verified_this_pass": 3,
@@ -860,14 +860,15 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target",
+      "screen_status": "verified_after_initial_screen",
       "followup_finding": "Live description adds a June 15 clarification defining sufficient announcements and qualifying nuclear agreement. Establish outcome under frozen criteria independently before admission.",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No after an amended announcement rule. The UN records a June 17 memorandum and Reuters distinguishes it from a binding deal. Confirm the text of both governments’ commitments through June 30 and dated pre-cutoff negotiation context.",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "Native No and the Swiss and CRS chronology establish that the June memorandum initiated negotiations for a later nuclear deal, so it does not satisfy the frozen binding-accord trigger.",
       "followup_source_urls": [
-        "https://digitallibrary.un.org/record/4131103/files/A_81-396--S_2026_765-EN.pdf",
-        "https://www.reuters.com/world/middle-east/verification-is-key-us-iran-nuclear-talks-saudi-foreign-minister-says-2026-06-17/",
-        "https://api.manifold.markets/v0/market/cnlR6p5sZl"
+        "https://api.manifold.markets/v0/market/cnlR6p5sZl",
+        "https://www.everycrsreport.com/files/2026-07-07_IF11583_c1fd2eec3761575e2f1db9cdd402dbdc19769c53.pdf",
+        "https://www.eda.admin.ch/en/memorandum-of-understanding-between-the-usa-and-iran",
+        "https://en.wikipedia.org/w/index.php?oldid=1355732840"
       ],
       "native_review_snapshot": {
         "key": "manifold:cnlR6p5sZl",
