@@ -2,8 +2,8 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "native_lookup_blocked_or_missing": 9,
-    "verified_after_initial_screen": 27,
+    "native_lookup_blocked_or_missing": 8,
+    "verified_after_initial_screen": 28,
     "reconcile_native_and_archived_target": 4,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
@@ -95,7 +95,7 @@
         "https://www.metaculus.com/questions/39886/"
       ],
       "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No and crowd match. Fine print requires a distinct simultaneous session attended by all three leaders and excludes bilateral meetings and informal huddles. June commentary does not cover the full window. Check the three governments’ calendars and meeting readouts through August 31.",
+      "full_queue_review_finding": "Native No and crowd match. Fine print requires a distinct simultaneous session attended by all three leaders and excludes bilateral meetings and informal huddles. June commentary does not cover the full window. Check the three governments’ calendars and meeting readouts through August 31. Re-review found the fine print speaks of attendance by all three leaders, while the main rule expressly allows all three foreign ministers. Confirm the minister-level window before treating the native No as dispositive.",
       "native_review_snapshot": {
         "key": "metaculus:39886",
         "result": "no",
@@ -275,13 +275,13 @@
       "native_url": "https://www.metaculus.com/api/posts/44406/",
       "family": "us-iran-israel-2026",
       "native_lookup": "HTTP 429",
-      "screen_status": "native_lookup_blocked_or_missing",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No and crowd match. August reporting says the proposed August 12 Tehran meeting could not convene and describes a later September conference. This resolves that lead, but the native physical-presence fine print and the rest of the July 15–August 31 travel window still require reconciliation and dated background.",
+      "screen_status": "verified_after_initial_screen",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "Native No and historical crowd verified. The physical-presence clarification preserves the personal-visit target. The proposed August summit did not convene.",
       "followup_source_urls": [
-        "https://anewz.tv/region/middle-east/23207/tehran-to-host-caspian-sea-conference-in-september/news",
-        "https://www.iranintl.com/en/202608116458",
-        "https://www.metaculus.com/questions/44406/"
+        "https://english.news.cn/20260425/efde7a0ddc204aecafb1de084754d87e/c.html",
+        "https://www.metaculus.com/questions/44406/",
+        "https://anewz.tv/region/middle-east/23207/tehran-to-host-caspian-sea-conference-in-september/news"
       ],
       "native_review_snapshot": {
         "key": "metaculus:44406",

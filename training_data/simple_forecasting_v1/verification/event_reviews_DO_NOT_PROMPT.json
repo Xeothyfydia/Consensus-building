@@ -28174,5 +28174,71 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:44406",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3fc5563034e75db9a9cbef38a4e765e9ea4df0c4eb89d02a0b555b0c105512b1",
+    "criteria_sha256": "a64e745e296faab1f3468e64ef34ecfa7359a6367325759570bfa64920c945ff",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The exact title, frozen rules and crowd observation match. The fine print specifies physical presence on the ground, including at an airport, consistent with a personal visit; virtual participation, overflight and presence at an overseas Iranian diplomatic mission do not establish a personal visit to Iran.",
+    "outcome_explanation": "Metaculus resolved No on September 1. AnewZ confirms the proposed August 12 summit could not convene. The native settlement supplies the full-window label; the report addresses that specific summit lead.",
+    "background_sufficiency_explanation": "The dated April report supplies the prospective trip context and conditions for the summit.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-4c58a927b7ea",
+        "source_url": "https://english.news.cn/20260425/efde7a0ddc204aecafb1de084754d87e/c.html",
+        "payload_file": "work/simple_forecasting/verification_sources/4c58a927b7ea4b66f9a882939c5ec44737b8a6470190513921c65ffe5f7a84b7.bin",
+        "payload_sha256": "4c58a927b7ea4b66f9a882939c5ec44737b8a6470190513921c65ffe5f7a84b7",
+        "retrieved_at_utc": "2026-11-24T01:48:55.561290+00:00",
+        "support_quotes": [
+          "MOSCOW, April 25",
+          "plans to hold the Caspian Summit on Aug. 12"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "MOSCOW, April 25",
+        "available_at_utc": "2026-04-26T00:00:00Z",
+        "document_identity": "Xinhua Moscow dispatch April 25 2026 on proposed Caspian summit"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "An April 25 Xinhua dispatch reported that Iran planned to host an August 12 Caspian summit if conditions allowed. The summit presented a possible opportunity for Putin to visit, but the report did not confirm his attendance.",
+        "source_ids": [
+          "fetched-4c58a927b7ea"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b5ec337ef499",
+        "source_url": "https://www.metaculus.com/questions/44406/",
+        "payload_file": "work/simple_forecasting/verification_sources/b5ec337ef49978d7111b94ed69f1a0f136e210603a5b55d1581475753dc729f1.bin",
+        "payload_sha256": "b5ec337ef49978d7111b94ed69f1a0f136e210603a5b55d1581475753dc729f1",
+        "retrieved_at_utc": "2026-11-24T01:38:33.378351+00:00",
+        "support_quotes": [
+          "Will Vladimir Putin visit Iran before September 1, 2026?"
+        ]
+      },
+      {
+        "source_id": "fetched-cc54013f2c57",
+        "source_url": "https://anewz.tv/region/middle-east/23207/tehran-to-host-caspian-sea-conference-in-september/news",
+        "payload_file": "work/simple_forecasting/verification_sources/cc54013f2c575d9079306e105e2e13958a07c9adbbd323d7a59e0ec3d33d629a.bin",
+        "payload_sha256": "cc54013f2c575d9079306e105e2e13958a07c9adbbd323d7a59e0ec3d33d629a",
+        "retrieved_at_utc": "2026-11-24T01:48:56.880658+00:00",
+        "support_quotes": [
+          "the event could not be convened"
+        ]
+      }
+    ],
+    "verified_background": "An April 25 Xinhua dispatch reported that Iran planned to host an August 12 Caspian summit if conditions allowed. The summit presented a possible opportunity for Putin to visit, but the report did not confirm his attendance. [fetched-4c58a927b7ea]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
