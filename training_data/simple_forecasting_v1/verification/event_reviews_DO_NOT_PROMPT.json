@@ -28703,5 +28703,75 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x02031465497d820bbdcc2a75d3c93d39e0ff7cbfa50d314707d71c6952f2db3a",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a692d885b892820020becac03d164f194be1f16a53b6f596f92dabd580866141",
+    "criteria_sha256": "92f80b32ed13db3e1cbdc179c8da5226845595772a26e8ada305ce97112ebfd0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-24T00:00:00Z",
+    "target_match_explanation": "The same May Venice election, named candidate and potential runoff are covered. The benchmark treats postponement past July 1 as No, and the contest took place on the scheduled dates.",
+    "outcome_explanation": "The matching Polymarket contract finalized No for Andrea Martella. The official municipal result was cross-checked by public source and is consistent with No.",
+    "background_sufficiency_explanation": "The timestamped municipal overview provides the election, city, incumbent and schedule without using results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82622606-1353442483",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353442483&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/48a2dd9517dbd1d9c1a3c8914913e3614263c81878acd7ed468a5745820dff6f.bin",
+        "payload_sha256": "48a2dd9517dbd1d9c1a3c8914913e3614263c81878acd7ed468a5745820dff6f",
+        "retrieved_at_utc": "2026-11-24T07:09:40.376108+00:00",
+        "support_quotes": [
+          "| [[Venice]]",
+          "[[Luigi Brugnaro]]",
+          "Elezioni amministrative, fissata la data del voto per 626 Comuni: da Venezia a Reggio Calabria, ai seggi il 24 e il 25 maggio"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Italian local elections",
+        "wiki_page_id": 82622606,
+        "wiki_revision_id": 1353442483,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82622606",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353442483"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast municipal-election overview lists Venice in Veneto and identifies Luigi Brugnaro as its incumbent mayor. Its cited February scheduling report puts the Venice vote on May 24–25. The forecast concerns who becomes mayor in that municipal contest, including a runoff if required.",
+        "source_ids": [
+          "wiki-82622606-1353442483"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b2b403d5a33e",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x02031465497d820bbdcc2a75d3c93d39e0ff7cbfa50d314707d71c6952f2db3a&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/b2b403d5a33e26b854c655c25ad60ecbb5962310efbfeb82cc81dfe79539bd10.bin",
+        "payload_sha256": "b2b403d5a33e26b854c655c25ad60ecbb5962310efbfeb82cc81dfe79539bd10",
+        "retrieved_at_utc": "2026-11-24T07:11:00.645561+00:00",
+        "support_quotes": [
+          "0x02031465497d820bbdcc2a75d3c93d39e0ff7cbfa50d314707d71c6952f2db3a",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast municipal-election overview lists Venice in Veneto and identifies Luigi Brugnaro as its incumbent mayor. Its cited February scheduling report puts the Venice vote on May 24–25. The forecast concerns who becomes mayor in that municipal contest, including a runoff if required. [wiki-82622606-1353442483]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
