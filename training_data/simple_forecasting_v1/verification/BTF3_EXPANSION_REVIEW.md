@@ -60,3 +60,20 @@ Added the historical Polymarket price for the Monsanto v. Durnell FIFRA preempti
 ## Exact Bank of Japan target lookup
 
 Added the Kalshi 25-basis-point June Bank of Japan contract as a provisional price match to the question about reaching a 1.0% target from 0.75%. The two records about this meeting share an underlying event. The preview records the different rescheduling and target-range rules. The other court and international-policy leads checked in this pass did not produce a usable same-target observation.
+
+## Broad Polymarket and Manifold search
+
+The binary Parquet for BTF-3 revision `dab8b6c08757dbfcd72a94e85908bd726e8f1a40` contains 1,471 rows. Its SHA-256 is `19426148d7445c09af212fd7d92a97b030885f847cedbf1032d63e02211bba7f`. This pass recovered the 809 scoped questions from `fdd8b75`, checked the 14 existing preview rows for event-family overlap, and submitted all other 795 to Polymarket Gamma and Manifold search. This supplements the earlier Kalshi and Metaculus catalog comparison. The live Metaculus search endpoint returned HTTP 403. Individual public question pages are a separate lookup route.
+
+| Search result among the 795 | Questions |
+|---|---:|
+| Added to preview | 3 |
+| Rule mismatch recorded | 13 |
+| Observed contract opened after cutoff | 2 |
+| Title lead still needs adjudication | 454 |
+| Search returned no usable title lead | 190 |
+| Polymarket search still errored after retry | 133 |
+
+The [per-question search audit](btf3_crowd_search_audit_DO_NOT_PROMPT.jsonl) records query text, ranked leads, retries and reasons where reviewed. The added prices are Caroline Elliott at **76%**, Gregg Hull at **74%**, and Nirav Shah at **35.5%**. Each uses the last available Polymarket Yes price returned by the CLOB endpoint with one-minute fidelity over the 24-hour query window ending at its BTF-3 cutoff. The contract and price-history responses are stored with hashes. Outcome and background verification remain separate.
+
+The conservative target count started at **8 distinct events**, including the verified Cepeda event, and reached **11** (5 Kalshi and 6 Polymarket). All three additions contribute to the qualifying count. Hull supplies the qualifying observation for the same-date New Mexico gubernatorial primary family already represented by Haaland's provisional nomination mapping. Across all priced preview rows and Cepeda there are now 18 questions in 14 underlying event families, including three families whose only prices have provisional rule mappings. Event IDs and count flags are in the preview. The verified exports were held fixed. The search has outstanding title leads and access errors, so these figures do not establish the maximum size of the expansion.
