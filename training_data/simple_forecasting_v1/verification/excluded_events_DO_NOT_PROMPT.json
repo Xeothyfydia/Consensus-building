@@ -467,5 +467,46 @@
       }
     ],
     "explanation": "The pinned post-April 4 and pre-August 16 biography still identifies Freitas as São Paulo governor seeking reelection. The regional electoral court’s March guidance explains that a governor must resign six months before the first round to run for a different office. His continued tenure past the April 4 deadline made a presidential candidacy ineligible before the forecast. The exact contract settled No."
+  },
+  {
+    "event_key": "manifold:lUSdpt96lp",
+    "status": "excluded_temporal_leakage",
+    "reviewed_at": "2026-11-24",
+    "input_sha256": "58c10d11b8873cd395952d3f8118d7b867043326cfdba971c99f92903269a109",
+    "criteria_sha256": "d3ddc0ca35f94d6f353adede4dd2c9e71028cf2def3372625d08fd3e9036d9b6",
+    "outcome_publicly_known_by_utc": "2026-05-05T00:00:00Z",
+    "evidence_sources": [
+      {
+        "source_id": "fetched-1f55311e7370",
+        "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-may-2-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/1f55311e7370496e7662168686f80457369b61643ec0eb0bba67620248ed44c9.bin",
+        "payload_sha256": "1f55311e7370496e7662168686f80457369b61643ec0eb0bba67620248ed44c9",
+        "retrieved_at_utc": "2026-11-24T02:04:58.873762+00:00",
+        "support_quotes": [
+          "May 2, 2026",
+          "Russian forces lost control of 116 square kilometers in April 2026"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "May 2, 2026",
+        "available_at_utc": "2026-05-03T00:00:00Z",
+        "document_identity": "May 2 ISW campaign assessment"
+      },
+      {
+        "source_id": "fetched-38b2a0d677f8",
+        "source_url": "https://www.themoscowtimes.com/2026/05/04/russia-lost-ground-in-ukraine-in-april-a-first-since-mid-2023-afp-analysis-a92679/pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/38b2a0d677f8ac16964b6730e8354b91579a4b34d31e024a86226813bc1c5289.bin",
+        "payload_sha256": "38b2a0d677f8ac16964b6730e8354b91579a4b34d31e024a86226813bc1c5289",
+        "retrieved_at_utc": "2026-11-24T02:04:19.658913+00:00",
+        "support_quotes": [
+          "May 04, 2026",
+          "AFP analysis of data from the Institute for the Study of War"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "May 04, 2026",
+        "available_at_utc": "2026-05-05T00:00:00Z",
+        "document_identity": "May 4 AFP dispatch published by The Moscow Times"
+      }
+    ],
+    "explanation": "The creator settled Yes for April citing ISW on May 2 and AFP on May 4. Both publications preceded the June 7 forecast. AFP analyzed ISW data and the creator subsequently accepted the two named publishers for this specific contract. The exclusion removes a retrospective adjudication of already-public evidence."
   }
 ]

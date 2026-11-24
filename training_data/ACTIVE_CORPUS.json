@@ -38,10 +38,10 @@
     "approved_export": "simple_forecasting_v1/verification/approved_training_export.jsonl",
     "status_file": "simple_forecasting_v1/verification/STATUS.json",
     "readiness_report": "simple_forecasting_v1/verification/README.md",
-    "active_events": 344,
+    "active_events": 345,
     "event_families": 50,
     "checkpoint_candidates": 0,
-    "approved_training_records": 225,
+    "approved_training_records": 226,
     "validation_file": "simple_forecasting_v1/verification/validation.jsonl",
     "test_file": "simple_forecasting_v1/verification/test.jsonl"
   },
@@ -59,9 +59,9 @@
   "event_verification_policy": "simple_forecasting_v1/verification/POLICY.json",
   "provisional_training_split": {
     "file": "simple_forecasting_v1/verification/train_with_unverified.jsonl",
-    "records": 250,
+    "records": 249,
     "verified_records": 197,
-    "pending_records": 53,
+    "pending_records": 52,
     "purpose": "Optional training split with provider labels for candidates pending at publication, with subsequent exclusions removed. Counts describe the publication cohort. The verified export remains the default.",
     "evaluation_limitation": "Eight added questions share recorded families with the existing validation split and one shares a family with the existing test split. Use a fresh holdout for a model fitted to this expanded split."
   }

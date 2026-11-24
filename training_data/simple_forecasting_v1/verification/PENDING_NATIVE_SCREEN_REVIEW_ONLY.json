@@ -2,13 +2,13 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "verified_after_initial_screen": 31,
+    "verified_after_initial_screen": 32,
     "native_lookup_blocked_or_missing": 5,
     "existing_evidence_blocker": 6,
-    "reconcile_native_and_archived_target": 3,
-    "excluded_after_initial_screen": 9,
+    "reconcile_native_and_archived_target": 2,
+    "excluded_after_initial_screen": 10,
     "verified_this_pass": 3,
-    "needs_individual_timing_and_background_review": 3
+    "needs_individual_timing_and_background_review": 2
   },
   "questions": [
     {
@@ -141,10 +141,11 @@
       "native_lookup": "HTTP 403",
       "screen_status": "native_lookup_blocked_or_missing",
       "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No. Fine print annuls unrelated cancellations or rescheduling. GoProvidence confirms the Rhode Island Anime Con schedule, but a preview cannot prove it took place. Confirm the conduct and dates of all three events and reconcile the 8.2% live historical center versus 15% frozen.",
+      "full_queue_review_finding": "Native No. Fine print annuls unrelated cancellations or rescheduling. GoProvidence confirms the Rhode Island Anime Con schedule, but a preview cannot prove it took place. Confirm the conduct and dates of all three events and reconcile the 8.2% live historical center versus 15% frozen. August 8 coverage confirms Fan Expo Boston took place. Rhode Island Anime Con coverage still needs an actual-event record, and the frozen 15% differs from the available 9% UTC day-end history.",
       "followup_source_urls": [
         "https://www.goprovidence.com/blog/stories/post/rhode-island-anime-con-comes-to-providence/",
-        "https://www.metaculus.com/questions/42559/"
+        "https://www.metaculus.com/questions/42559/",
+        "https://www.bostonglobe.com/2026/08/08/metro/fan-expo-boston/"
       ],
       "native_review_snapshot": {
         "key": "metaculus:42559",
@@ -778,10 +779,11 @@
         "https://lcp.fr/actualites/les-adherents-du-ps-ont-decide-d-enterrer-la-primaire-marine-tondelier-acte-la-rupture",
         "https://www.rtl.fr/actu/politique/il-n-y-aura-pas-de-primaire-clementine-autain-renonce-a-etre-candidate-a-la-presidentielle-et-n-exclut-pas-de-soutenir-jean-luc-melenchon-7900654390",
         "https://quiproposequoi2027.fr/primaires",
-        "https://gamma-api.polymarket.com/markets?condition_ids=0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74&closed=true"
+        "https://gamma-api.polymarket.com/markets?condition_ids=0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74&closed=true",
+        "https://www.lemonde.fr/politique/article/2026/09/21/presidentielle-2027-les-ecologistes-trancheront-en-decembre-sur-l-avenir-de-la-candidature-de-marine-tondelier_6779300_823448.html"
       ],
       "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native Yes under matching rules. Later reporting points to a September Greens withdrawal but does not establish three named withdrawals or a formal organizer cancellation. Date that exact trigger and distinguish it from July candidate withdrawals and the separate Socialist primary.",
+      "full_queue_review_finding": "Native Yes under matching rules. Later reporting points to a September Greens withdrawal but does not establish three named withdrawals or a formal organizer cancellation. Date that exact trigger and distinguish it from July candidate withdrawals and the separate Socialist primary. September 21 reporting documents the Greens formally acknowledging failure of the joint primary. It establishes one named party’s position; the formal organizer cancellation or three-party threshold remains unconfirmed.",
       "native_review_snapshot": {
         "key": "polymarket:0x4a8be083c607742c3ab1493d01075009865f5fc8cfbb0563370a8f0bea8cae74",
         "result": "[\"1\", \"0\"]",
@@ -915,9 +917,10 @@
       "native_criteria_exact": true,
       "screen_status": "needs_individual_timing_and_background_review",
       "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native Yes with matching wording. Pre-cutoff closure statements need proof of authority and explicit policy plus actual continuity over 48 hours. Obtain the underlying state-media or diplomatic announcement and timeline; exclude if qualifying closure was already known.",
+      "full_queue_review_finding": "Native Yes with matching wording. Pre-cutoff closure statements need proof of authority and explicit policy plus actual continuity over 48 hours. Obtain the underlying state-media or diplomatic announcement and timeline; exclude if qualifying closure was already known. Reuters quotes an IRGC adviser declaring the strait closed via state media on March 2. The preceding February 28 JMIC advisory had no formally communicated closure. The March statement still requires evidence of authority and qualifying continuity beyond 48 hours.",
       "followup_source_urls": [
-        "https://api.manifold.markets/v0/market/NNlsyzOsns"
+        "https://api.manifold.markets/v0/market/NNlsyzOsns",
+        "https://www.reuters.com/world/middle-east/iran-vows-attack-any-ship-trying-pass-through-strait-hormuz-2026-03-02/"
       ],
       "native_review_snapshot": {
         "key": "manifold:NNlsyzOsns",
@@ -967,15 +970,15 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review",
+      "screen_status": "excluded_after_initial_screen",
       "followup_finding": "The creator retroactively resolved Yes for April based on ISW and AFP after debating whether the estimates count separately. April predates the forecast cutoff. Verify dated release of both inputs and whether the later adjudication was material before accepting the record.",
       "followup_source_urls": [
-        "https://api.manifold.markets/v0/comments?contractId=lUSdpt96lp&limit=60",
-        "https://www.euronews.com/2026/07/03/ukraine-frontline-frozen-in-june-as-russian-momentum-falters-june-analysis-shows",
-        "https://api.manifold.markets/v0/market/lUSdpt96lp"
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-may-2-2026/",
+        "https://www.themoscowtimes.com/2026/05/04/russia-lost-ground-in-ukraine-in-april-a-first-since-mid-2023-afp-analysis-a92679/pdf",
+        "https://api.manifold.markets/v0/comments?contractId=lUSdpt96lp&limit=100"
       ],
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native Yes in July under matching wording. April reports raised a pre-cutoff trigger, but AFP reused ISW and the sign depends on infiltration treatment. Obtain the qualifying calendar month, two enumerated sources and their calculations under the same definition, and determine the earliest public date.",
+      "full_queue_review_disposition": "excluded",
+      "full_queue_review_finding": "The creator settled Yes for April citing ISW on May 2 and AFP on May 4. Both publications preceded the June 7 forecast. AFP analyzed ISW data and the creator subsequently accepted the two named publishers for this specific contract. The exclusion removes a retrospective adjudication of already-public evidence.",
       "native_review_snapshot": {
         "key": "manifold:lUSdpt96lp",
         "result": "YES",
@@ -1035,13 +1038,15 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": false,
-      "screen_status": "reconcile_native_and_archived_target",
+      "screen_status": "verified_after_initial_screen",
       "followup_finding": "Live text adds an August 29 clarification removing the requirement for a Russian government announcement or admission. Establish the outcome under the original threshold before admission.",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No under changed wording. November monitoring did not find a decree, but original rules also cover use of the existing general-mobilization structure. Review Russian government announcements and legal instruments through October 31 and compare the live additions.",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "Native No. Creator comments confirm the original government-announcement interpretation and report no qualifying event.",
       "followup_source_urls": [
-        "https://pulse.errata.page/en/mobilization/reports/2026-11-11-regular/",
-        "https://api.manifold.markets/v0/market/0g05Ecq2Ug"
+        "https://api.manifold.markets/v0/market/0g05Ecq2Ug",
+        "https://api.manifold.markets/v0/comments?contractId=0g05Ecq2Ug&limit=100",
+        "https://en.wikipedia.org/w/index.php?oldid=1365892112",
+        "https://pulse.errata.page/en/mobilization/reports/2026-11-11-regular/"
       ],
       "native_review_snapshot": {
         "key": "manifold:0g05Ecq2Ug",

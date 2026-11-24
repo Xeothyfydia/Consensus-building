@@ -28453,5 +28453,83 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "manifold:0g05Ecq2Ug",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "728e969d6f53caa20bf0bd85fbee1e32d6cf7ae1c9c84168994ef952e055cf0e",
+    "criteria_sha256": "f80473786042837b899d7a47a34367b38c1913f5f4cea6798e1d0f28b6648e83",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-01T00:00:00Z",
+    "target_match_explanation": "The exact market settles the same deadline and new-wave event. The creator explicitly recognized that the frozen rule is based on Russian government announcements or admissions; wording added to the description also contemplates broader evidence of compulsory enlistment. The creator found no qualifying event, and the broadened source allowance does not introduce evidence of an announcement under the frozen trigger.",
+    "outcome_explanation": "Manifold settled No. The creator’s comment reports no qualifying event, and a November monitoring report records no new decree or mass reservist summons. This is native adjudication, without claiming a complete independent audit of government announcements.",
+    "background_sufficiency_explanation": "Pinned historical context identifies the prior mobilization and distinguishes it from the forecast of a new wave.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-71809503-1365892112",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1365892112&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/d1d75328c3fd5bb8b8ab724845fb8f0e69d1c8571eafc0fc37a7a8b45488e772.bin",
+        "payload_sha256": "d1d75328c3fd5bb8b8ab724845fb8f0e69d1c8571eafc0fc37a7a8b45488e772",
+        "retrieved_at_utc": "2026-11-24T02:03:06.853030+00:00",
+        "support_quotes": [
+          "On 21 September 2022, [[Russia]] declared that it was initiating a \"partial [[mobilization]]\" of [[Reservist|military reservists]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2022 Russian mobilization",
+        "wiki_page_id": 71809503,
+        "wiki_revision_id": 1365892112,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "71809503",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1365892112"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A pinned historical account records Russia announcing a partial mobilization of reservists on September 21, 2022. That earlier wave provides context for the forecast, which asks for a new wave identifiable from Russian government announcements or admissions.",
+        "source_ids": [
+          "wiki-71809503-1365892112"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1abdb9c33bdb",
+        "source_url": "https://api.manifold.markets/v0/market/0g05Ecq2Ug",
+        "payload_file": "work/simple_forecasting/verification_sources/1abdb9c33bdb1d03b9ba125a63173a9dd586ec89e8b9fa7783fd10f3edbc5847.bin",
+        "payload_sha256": "1abdb9c33bdb1d03b9ba125a63173a9dd586ec89e8b9fa7783fd10f3edbc5847",
+        "retrieved_at_utc": "2026-11-24T01:40:15.431132+00:00",
+        "support_quotes": [
+          "\"resolution\":\"NO\"",
+          "0g05Ecq2Ug"
+        ]
+      },
+      {
+        "source_id": "fetched-f57792feddd0",
+        "source_url": "https://api.manifold.markets/v0/comments?contractId=0g05Ecq2Ug&limit=100",
+        "payload_file": "work/simple_forecasting/verification_sources/f57792feddd008a4fc82f509bacb6af23d30e4d32b5083045f493e7012070273.bin",
+        "payload_sha256": "f57792feddd008a4fc82f509bacb6af23d30e4d32b5083045f493e7012070273",
+        "retrieved_at_utc": "2026-11-24T02:02:57.819584+00:00",
+        "support_quotes": [
+          "Appears to not have happened",
+          "announcements/admissions by the Russian government"
+        ]
+      }
+    ],
+    "verified_background": "A pinned historical account records Russia announcing a partial mobilization of reservists on September 21, 2022. That earlier wave provides context for the forecast, which asks for a new wave identifiable from Russian government announcements or admissions. [wiki-71809503-1365892112]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
