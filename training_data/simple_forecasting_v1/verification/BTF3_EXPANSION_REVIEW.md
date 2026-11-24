@@ -52,3 +52,7 @@ Samsung's strike contract opened after the relevant benchmark cutoff or lacked a
 ## Targeted follow-up search
 
 Added the May 15 Senate confirmation of Kevin Warsh using the corresponding Polymarket Yes price before the May 7 BTF-3 cutoff. Other Warsh rows either repeat that target or differ in deadline or swearing-in requirements. The Swiss Metaculus referendum lead requires both a national and a cantonal majority, while the BTF-3 question asks for the cantonal majority alone. The Iran ceasefire search did not supply a pre-cutoff quote for the benchmark's continuous May 1–31 trigger. This is a targeted follow-up, with the rest of the pool still incompletely searched.
+
+## Monsanto price lookup
+
+Added the historical Polymarket price for the Monsanto v. Durnell FIFRA preemption question as a provisional lead. Its December deadline is later than the benchmark's July 1 deadline, but the Court issued its opinion on June 25. The first Metaculus contract, 37117, is annulled. Its replacement, 43682, opened after the May 14 BTF-3 cutoff. The mifepristone and reconciliation leads found in this pass have different triggers or dates.
