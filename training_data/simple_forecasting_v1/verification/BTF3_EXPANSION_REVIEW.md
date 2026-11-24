@@ -35,3 +35,7 @@ Cached leads are similarity matches and can have different dates, entities or pa
 ## Provisional crowd prices
 
 Three of the 809 preview rows now have timestamped historical market prices. The preview saves each source URL, raw payload hash, contract ID and observation time. The Deb Haaland and Josh Turek probabilities come from nomination markets and carry a provisional mapping note for the corresponding primary questions. Other rows still have null crowd values. The cached search leads were used to prioritize this pass. This is partial coverage of the preview; the rows without a probability have not all had a fresh platform search.
+
+## Preview filtered to rows with crowd data
+
+The current preview retains nine unverified rows with pre-cutoff crowd prices. Six prices were added to the three already populated. The Bank of Japan and Bank of England estimates use synchronized Kalshi midpoint sums across disjoint hike brackets. The England quotes are wide and the preview records both the component quotes and the summed bounds. The remaining 800 rows were removed from the current preview and remain recoverable from its original commit `fdd8b75`. Blank rows include questions outside the targeted lookup coverage, so removal means a usable price was not obtained in this pass and does not establish that no market exists. Active verified splits and the frozen follow-up were not changed.
