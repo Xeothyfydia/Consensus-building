@@ -201,11 +201,12 @@ def validate_review(review,original,audit):
   if source['source_url'].startswith('https://www.metaculus.com/questions/') and review['event_key'].startswith('metaculus:') and evidence_kind=='native_platform_settlement':
    q=metaculus_question(source,review['event_key'])
    fine_print=q.get('fine_print','').strip()
-   # These exact clarifications preserve the frozen merits, physical-visit and direct-attack triggers.
+   # These exact clarifications preserve the frozen frozen triggers for the named questions.
    reviewed_clarifications={
     'metaculus:39142':'b1a819133cd8fb7db68081d9d8c9469c17a0059d5b6db0250c69ab98feac56f8',
     'metaculus:44406':'71d7f42d3eac689c1d955eb373c9d7762e655c20f7dd702c2fb4202289647828',
     'metaculus:37523':'2b5b71bccb460c605bf20971c1b5c6acf574e759ec860aeb5da6135c5b2a228a',
+    'metaculus:43304':'041cedcd4b9780edc5c4e09c3a6292289cf95862ab0bcb7e8a5a7fbd6fa5492c',
    }
    reviewed_clarification=digest(q.get('fine_print','').encode())==reviewed_clarifications.get(review['event_key'])
    if normalize(q['title'])!=normalize(original['question']) or normalize(q['resolution_criteria'])!=normalize(original['resolution_criteria']) or (fine_print and not reviewed_clarification):

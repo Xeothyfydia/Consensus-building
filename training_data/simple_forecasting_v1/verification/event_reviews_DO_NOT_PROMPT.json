@@ -28296,5 +28296,72 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:43304",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9084ad1f046b8a75400c629c43b39bc7360da71f0623a16129ba7d8025c58a87",
+    "criteria_sha256": "d4c922c675c1d3062dec0b614814844831d9887613dc48e57fab4a310e60d159",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-01T00:00:00Z",
+    "target_match_explanation": "The exact title, criteria and historical crowd observation match. Fine print excludes an elite-only power struggle, already outside the frozen multi-region unrest criterion, and gives examples of major outlets without changing the three-outlet threshold.",
+    "outcome_explanation": "Metaculus resolved No on November 4 after the October 31 window. The platform settlement supplies the full-window label; no independent census of unrest is claimed.",
+    "background_sufficiency_explanation": "Pinned election history provides dated political context before the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68779631-1376844691",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376844691&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3b36bac1e4f23c875a6edc3e06fabb3989ac938209bf6ee8bafdfce59f475ffe.bin",
+        "payload_sha256": "3b36bac1e4f23c875a6edc3e06fabb3989ac938209bf6ee8bafdfce59f475ffe",
+        "retrieved_at_utc": "2026-11-24T01:52:41.070604+00:00",
+        "support_quotes": [
+          "Legislative elections were held in [[Russia]] from 18 to 20 September 2026",
+          "Russian Supreme Court]] banned the principal opposition party, [[Yabloko]], from participating"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Russian legislative election",
+        "wiki_page_id": 68779631,
+        "wiki_revision_id": 1376844691,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68779631",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376844691"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned election overview records the September 18–20 Duma election and an August court decision barring Yabloko from participating. These facts provide political context. The forecast requires sustained unrest with qualifying coverage, geographic spread and a specified government response.",
+        "source_ids": [
+          "wiki-68779631-1376844691"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0a47d7789b14",
+        "source_url": "https://www.metaculus.com/questions/43304/",
+        "payload_file": "work/simple_forecasting/verification_sources/0a47d7789b143baf5519b34f42fc04954aef581b7c4094682e58f2e517e80993.bin",
+        "payload_sha256": "0a47d7789b143baf5519b34f42fc04954aef581b7c4094682e58f2e517e80993",
+        "retrieved_at_utc": "2026-11-24T01:38:33.794376+00:00",
+        "support_quotes": [
+          "nationwide anti-government uprising in Russia"
+        ]
+      }
+    ],
+    "verified_background": "The pinned election overview records the September 18–20 Duma election and an August court decision barring Yabloko from participating. These facts provide political context. The forecast requires sustained unrest with qualifying coverage, geographic spread and a specified government response. [wiki-68779631-1376844691]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

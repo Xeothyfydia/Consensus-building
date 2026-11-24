@@ -2,8 +2,8 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "verified_after_initial_screen": 29,
-    "native_lookup_blocked_or_missing": 7,
+    "verified_after_initial_screen": 30,
+    "native_lookup_blocked_or_missing": 6,
     "reconcile_native_and_archived_target": 4,
     "excluded_after_initial_screen": 9,
     "existing_evidence_blocker": 5,
@@ -302,11 +302,12 @@
       "native_url": "https://www.metaculus.com/api/posts/43304/",
       "family": "russia-ukraine-2026",
       "native_lookup": "HTTP 429",
-      "screen_status": "native_lookup_blocked_or_missing",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No and crowd match. Fine print excludes elite-only power struggles and defines major outlets. Early October protest reporting does not establish the full window through October 31. Verify mass-unrest criteria across the complete window and pin pre-cutoff context.",
+      "screen_status": "verified_after_initial_screen",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "Verified native No and 1% crowd observation. Fine print clarifies outlet examples and excludes elite-only conflict already outside the original criteria.",
       "followup_source_urls": [
-        "https://www.metaculus.com/questions/43304/"
+        "https://www.metaculus.com/questions/43304/",
+        "https://en.wikipedia.org/w/index.php?oldid=1376844691"
       ],
       "native_review_snapshot": {
         "key": "metaculus:43304",
