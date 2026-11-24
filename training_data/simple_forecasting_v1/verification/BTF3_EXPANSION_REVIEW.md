@@ -1,0 +1,20 @@
+# BTF-3 binary expansion
+
+Hugging Face revision: `dab8b6c08757dbfcd72a94e85908bd726e8f1a40`. The binary configuration exposes a single upstream split, `test`, of 1,471 rows. The schema includes a question UUID, title, resolution criteria, background, historical reference and cutoff dates, binary resolution and explanation, and two SOTA fields. This review used DuckDB against the SHA-256-verified binary Parquet after the `datasets` installation ran out of workspace space. The upstream test split is independent of the repository's split assignment.
+
+This is a targeted screen of ten resolved current-events rows, using existing Kalshi match leads, Metaculus searches and Polymarket alternatives. The rest of the BTF-3 inventory did not receive event-by-event platform verification in this pass.
+
+| BTF-3 question | ID | Disposition |
+|---|---|---|
+| Iván Cepeda first-round vote plurality | 98e04788-6997-559b-8cc3-e4060da67a34 | Added. The [Polymarket contract](https://polymarket.com/event/colombia-presidential-election-1st-round-winner/will-ivn-cepeda-castro-win-the-1st-round-of-the-2026-colombian-presidential-election) measures the same first-round plurality. The round took place on schedule and De la Espriella led without a tie, so the differing fallback provisions did not affect the label. |
+| Paloma Valencia top two | 09517ada-d4ba-5522-aabb-59b83d5774a6 | No usable match. Kalshi's second-place contract is narrower. The Polymarket candidate-pair contracts opened May 13 and are narrower as well. |
+| Keiko Fujimori runoff plurality | a7698b19-7df7-5ddf-8366-756fd5db4df3 | Overlaps the frozen Peru election family. The runoff against Roberto Sánchez is already represented by the Sánchez winner question. |
+| Chatrie Supreme Court disposition | 044eca74-078c-5b13-97a8-643d48941987 | No usable match. Kalshi measures a Fourth Amendment violation and opened after the BTF-3 cutoff. |
+| Keir Starmer serving on July 1 | 2f23efc6-8d96-5548-9e68-2ca30fd5f9db | No usable match. Kalshi counts announcements of future departure, while the benchmark asks who holds office at a specific time. |
+| María Corina Machado return to Venezuela | b8a571c0-68ac-5dac-bb98-da79a6a0920d | No usable match. The Polymarket deadline is June 30 at 11:59 p.m. Eastern and its opening boundary is market creation. BTF-3 uses May 10 through July 1 UTC; the different window can change the result. |
+| Swiss referendum majority of cantons | 297aef8b-6fa0-5ee0-888f-0a0774b1661a | No usable match. The located Polymarket question concerns overall passage rather than the cantonal majority alone. |
+| Josh Turek June 2 primary | 3862b725-0251-54b6-8b19-3a676449c86a | Related nomination contract identified. Held for exact primary-versus-nomination rule and identity checks and independent pre-cutoff history verification. |
+| Franck Emmanuel Biya appointment | 000440d4-ff07-5eb8-a8dd-409dac11db84 | No matching crowd contract found in the checked leads. |
+| Paul Biya appoints a vice president | 20aa3e9e-7865-5dec-90da-5515103fdbbe | No matching crowd contract found in the checked leads. |
+
+The admitted row uses the BTF-3 reference time as UTC, independently pinned pre-cutoff background, and the last hourly Polymarket history observation returned before the cutoff. The observed market price was 87.5%. The market history is a price-based crowd proxy. BTF-3 SOTA fields are absent from the export. The existing family split function assigns the Colombia family to training. No related event was found in the three frozen verification splits at `fc79add`; this record was kept in training and was not added to the epoch-2 follow-up.

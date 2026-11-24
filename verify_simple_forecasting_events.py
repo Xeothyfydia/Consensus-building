@@ -222,6 +222,21 @@ def validate_review(review,original,audit):
    centers=[x['centers'] for x in history if x['start_time']<=observed and (x['end_time'] is None or observed<x['end_time'])]
    if centers!=[[original['crowd_probability']]]:
     raise ValueError('Metaculus crowd observation does not match')
+ if audit.get('dataset')=='BTF-3':
+  crowd=audit['crowd_history']
+  check_source(crowd)
+  market_source=next(s for s in review['outcome_sources'] if s['source_url'].startswith('https://gamma-api.polymarket.com/markets?condition_ids='))
+  market=next(m for m in json.loads(decode_payload((ROOT/market_source['payload_file']).read_bytes())) if m['conditionId']==original['event_key'].split(':',1)[1])
+  token=json.loads(market['clobTokenIds'])[json.loads(market['outcomes']).index('Yes')]
+  from urllib.parse import urlparse,parse_qs
+  url=urlparse(crowd['source_url'])
+  if (url.scheme,url.netloc,url.path)!=('https','clob.polymarket.com','/prices-history') or parse_qs(url.query).get('market')!=[token]:
+   raise ValueError('Crowd history is not bound to the matching Yes contract')
+  cutoff=stamp(original['forecast_as_of_utc']).timestamp()
+  history=json.loads(decode_payload((ROOT/crowd['payload_file']).read_bytes()))['history']
+  latest=max((p for p in history if p['t']<=cutoff),key=lambda p:p['t'],default=None)
+  if latest is None or latest['t']!=stamp(original['crowd_observed_at_utc']).timestamp() or latest['p']!=original['crowd_probability']:
+   raise ValueError('BTF-3 crowd history does not match the forecast input')
  if review['event_key']=='metaculus:44547':
   from verify_senate_rollcall_absence import verify_rollcall_sources
   if verify_rollcall_sources(review['outcome_sources'])!=review['label']:raise ValueError('Official roll-call computation disagrees with dataset label')
@@ -315,10 +330,23 @@ def validate_exclusion(record,original):
  if stamp(record['outcome_publicly_known_by_utc'])>=stamp(original['forecast_as_of_utc']):raise ValueError('Outcome not known before forecast')
  return True
 
-def build():
- OUT.mkdir(exist_ok=True)
+def candidate_records():
  inputs={r['event_key']:r for r in rows(BASE/'event_inputs.jsonl')}
  audits={r['event_key']:r for r in rows(BASE/'provenance_and_labels_DO_NOT_PROMPT.jsonl')}
+ supplemental=OUT/'btf3_candidates_DO_NOT_PROMPT.jsonl'
+ if supplemental.exists():
+  for entry in rows(supplemental):
+   original,audit=entry['input'],entry['audit']
+   key=original['event_key']
+   if key in inputs or key in audits or audit['event_key']!=key:
+    raise ValueError('Duplicate or mismatched BTF-3 candidate identity')
+   inputs[key]=original
+   audits[key]=audit
+ return inputs,audits
+
+def build():
+ OUT.mkdir(exist_ok=True)
+ inputs,audits=candidate_records()
  policy=json.loads((OUT/'POLICY.json').read_text())
  split_overrides=policy.get('split_overrides_by_family', {})
  family_splits=collections.defaultdict(set)
@@ -362,7 +390,7 @@ def build():
  policy=json.loads((OUT/'POLICY.json').read_text())
  summary=dict(excluded_questions=len(excluded),training_paused=policy.get('training_paused',False),split_families={f:len({r['family'] for r in approved if r['split']==f}) for f in ('train','validation','test')},criteria_errata_applied=sum(r.get('criteria_erratum_applied',False) for r in results),context_coverage_levels=dict(collections.Counter(r.get('context_coverage_level') for r in results if r['status']=='verified_training_ready')),label_evidence_kinds=dict(collections.Counter(r.get('label_evidence_kind') for r in results if r['status']=='verified_training_ready')),status='EVENT_BY_EVENT_VERIFICATION_IN_PROGRESS',provider_labelled_candidate_questions=len(inputs),verified_ready_questions=len(approved),pending_questions=len(pending),failed_reviews=sum(r['status']=='verification_failed' for r in results),verified_ready_families=len({r['family'] for r in approved}),split_records={f:sum(r['split']==f for r in approved) for f in ('train','validation','test')},minimum_starter_size_met=len(approved)>=100,training_smoke_test_data_ready=len(approved)>=100,training_launch_ready=False,evaluation_ready=False,evaluation_limitation='The held-out family count and concentration of election questions limit comparative accuracy claims.',minimum_starter_questions=100,background_cutoff='before the single forecast date, not merely before resolution',checkpoints_required=False,analyst_reasoning_required=False,training_started=False,new_model_calls=0,inference_spend_usd=0)
  (OUT/'STATUS.json').write_text(json.dumps(summary,indent=2)+'\n')
- lines=['# Individually verified event subset','',f"{len(approved)} questions verified; {len(excluded)} excluded after review; {len(pending)} still pending. The 373-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.",'','Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.','', 'AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.','', 'Training is paused. Any later training should use only this folder’s `train.jsonl`; family assignments follow the candidate corpus with whole-family overrides in POLICY.json. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the held-out family count still limits the strength of accuracy comparisons.','', '| Event | Result |','|---|---|']
+ lines=['# Individually verified event subset','',f"{len(approved)} questions verified; {len(excluded)} excluded after review; {len(pending)} still pending. The {len(inputs)}-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.",'','Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.','', 'AI-curator verification is not independent human certification. Archived captures prove historical availability; version-specific public documents may also qualify with explicit publication/version evidence. Current pages containing old event dates alone are insufficient for forecast background.','', 'Training is paused. Any later training should use only this folder’s `train.jsonl`; family assignments follow the candidate corpus with whole-family overrides in POLICY.json. The minimum starter size and split counts are reported in STATUS.json. A count-qualified subset can support an initial training smoke test; the held-out family count still limits the strength of accuracy comparisons.','', '| Event | Result |','|---|---|']
  lines[6:6]=['Historical governor context uses a raw Wikipedia revision published April 10, 2026. Names, parties and dates are extracted from literal frozen wikitext, not rendered templates or current Wikidata. Revision identity, timestamp and bytes are checked. This is a secondary historical roster, not an independently audited official biography.','','Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.','',f"Context coverage: {summary['context_coverage_levels']}. Resolution evidence: {summary['label_evidence_kinds']}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.",'', 'For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.','']
  lines += [f"| {r['event_key']} | {r['status']} |" for r in results+exclusions]
  lines[6:6]=['Historical Wikipedia revisions may be English, Portuguese or French; the language/host, revision identity, timestamp and exact raw text are bound together. Only pinned oldid citations enter inputs. Current titles of moved pages and later outcomes stay in the audit. French-language evidence currently supports a blocked-case audit, not an approved French-primary forecast.','', 'Resolution evidence grades remain distinct: primary document, native platform settlement, both, or credible reporting. Reporting-only admission requires that the frozen criteria explicitly accept credible sources and at least two publication hosts are reviewed. Different hosts do not establish statistical source independence; exact-count disagreements may support only a robust binary threshold, never an invented precise count.','', 'The McConnell fixed-window roll-call label is recomputed from the complete official index and every selected vote XML on every export. Exact official XML snapshots are retained in official_rollcall_snapshots_DO_NOT_PROMPT for reproduction without the changing live register. Missing records, wrong member/session/date identity, unknown vote categories or a qualifying vote cannot silently support a No label. These outcome snapshots never enter forecast inputs.','']

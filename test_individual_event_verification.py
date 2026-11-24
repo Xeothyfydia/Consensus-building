@@ -3,14 +3,13 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from verify_simple_forecasting_events import BASE, OUT, ROOT, check_source, read_source, validate_review, rows, native_outcome
+from verify_simple_forecasting_events import BASE, OUT, ROOT, check_source, read_source, validate_review, rows, native_outcome, candidate_records
 
 class IndividualEventVerificationTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.reviews=json.loads((OUT/'event_reviews_DO_NOT_PROMPT.json').read_text())
-  cls.inputs={r['event_key']:r for r in rows(BASE/'event_inputs.jsonl')}
-  cls.audits={r['event_key']:r for r in rows(BASE/'provenance_and_labels_DO_NOT_PROMPT.jsonl')}
+  cls.inputs,cls.audits=candidate_records()
  def test_first_event_is_source_verified(self):
   r=next(r for r in self.reviews if r['event_key']=='metaculus:24819')
   self.assertTrue(validate_review(r,self.inputs[r['event_key']],self.audits[r['event_key']]))
@@ -201,7 +200,7 @@ class IndividualEventVerificationTests(unittest.TestCase):
   self.assertEqual(registry['active_dataset']['directory'],'simple_forecasting_v1/verification')
   self.assertIn('/verification/',registry['active_dataset']['approved_export'])
   status=json.loads((OUT/'STATUS.json').read_text())
-  self.assertEqual(status['verified_ready_questions']+status['excluded_questions']+status['pending_questions'],373)
+  self.assertEqual(status['verified_ready_questions']+status['excluded_questions']+status['pending_questions'],len(self.inputs))
   self.assertTrue(status['training_paused']);self.assertFalse(status['training_started']);self.assertEqual(status['failed_reviews'],0)
   base=json.loads((BASE/'STATUS.json').read_text());self.assertFalse(base['training_data_ready'])
 

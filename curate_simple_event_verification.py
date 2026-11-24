@@ -3,7 +3,7 @@ import json
 import datetime as dt
 from pathlib import Path
 from lifecycle_source_integrity import inspect_source
-from verify_simple_forecasting_events import BASE, OUT, ROOT, fingerprint, digest, build, check_source
+from verify_simple_forecasting_events import BASE, OUT, ROOT, fingerprint, digest, build, check_source, candidate_records
 
 def archived(source_id,quotes):
     source=next(r for r in map(json.loads,(ROOT/'training_data/reviewed_sources.jsonl').read_text().splitlines()) if r['source_id']==source_id)
@@ -35,8 +35,8 @@ def legacy_outcome(key):
     return dict(source_id='outcome-'+key,source_url=r['source_url'],payload_file=r['payload_file'],payload_sha256=r['payload_sha256'],support_quotes=r['support_locators'])
 
 def admit(key,background_sources,claims,outcome_sources,stop,match,outcome,adequacy,limits=None,context_level='event_specific_context',label_evidence_kind='primary_document',criteria_erratum=None):
-    original=next(r for r in map(json.loads,(BASE/'event_inputs.jsonl').read_text().splitlines()) if r['event_key']==key)
-    audit=next(r for r in map(json.loads,(BASE/'provenance_and_labels_DO_NOT_PROMPT.jsonl').read_text().splitlines()) if r['event_key']==key)
+    inputs,audits=candidate_records()
+    original,audit=inputs[key],audits[key]
     review=dict(event_key=key,status='verified_training_ready',reviewed_at=dt.datetime.now(dt.timezone.utc).date().isoformat(),reviewer='AI-curator source/criteria review; not independent human certification',input_sha256=fingerprint(original),criteria_sha256=digest(original['resolution_criteria'].encode()),label=audit['label'],forecast_stop_exclusive_utc=stop,target_match_explanation=match,outcome_explanation=outcome,background_sufficiency_explanation=adequacy,context_coverage_level=context_level,label_evidence_kind=label_evidence_kind,background_sources=background_sources,background_claims=claims,outcome_sources=outcome_sources,verified_background='\n\n'.join(c['text']+' ['+', '.join(c['source_ids'])+']' for c in claims),limitations=limits or ['Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction.'])
     if criteria_erratum:review['criteria_erratum']=criteria_erratum
     from verify_simple_forecasting_events import validate_review

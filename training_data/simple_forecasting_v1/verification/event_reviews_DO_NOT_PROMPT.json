@@ -28624,5 +28624,84 @@
     "limitations": [
       "Historical ISW layers were not independently reconstructed."
     ]
+  },
+  {
+    "event_key": "polymarket:0xc00920db6f5e84821a61bd31578499bbc9bd125949572b589b7a9e4b0f13bad3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5aa4d8a9124b5c9b653869028a4b509cec99c8908523185f2632323b7dabd14a",
+    "criteria_sha256": "5a270c15d82f1f91d70820234df3739c94ba448e0a004729c18251dcb792c5be",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-31T13:00:00Z",
+    "target_match_explanation": "Both contracts identify the same first-round vote plurality. The round occurred on schedule; a different candidate received a clear plurality without a tie. The later Polymarket fallback deadline and BTF-3 postponement and tie provisions therefore cannot affect this label.",
+    "outcome_explanation": "The exact Polymarket contract finalized No. WOLA cites electoral authority results with De la Espriella ahead of Cepeda. BTF-3 also labels the same first-round target No.",
+    "background_sufficiency_explanation": "The archived pre-forecast election overview establishes the office and first-round calendar.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79603998-1353592255",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353592255&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/27f860f9130a20dced9b8ead06e9469c95f56098ecef38197b459bb3a6594e59.bin",
+        "payload_sha256": "27f860f9130a20dced9b8ead06e9469c95f56098ecef38197b459bb3a6594e59",
+        "retrieved_at_utc": "2026-11-24T02:57:09.916199+00:00",
+        "support_quotes": [
+          "| election_date = 31 May 2026",
+          "Presidential elections are scheduled to be held in [[Colombia]] on 31 May 2026"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Colombian presidential election",
+        "wiki_page_id": 79603998,
+        "wiki_revision_id": 1353592255,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79603998",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353592255"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pinned pre-forecast election overview scheduled Colombia’s first-round presidential election for May 31, 2026. The question asks who receives the most valid votes in that first round, independent of the June runoff.",
+        "source_ids": [
+          "wiki-79603998-1353592255"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2872895c7ede",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc00920db6f5e84821a61bd31578499bbc9bd125949572b589b7a9e4b0f13bad3&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/2872895c7edea9e0e12bdde2188f29814ac4d2c931e7a38822e3453f5612727f.bin",
+        "payload_sha256": "2872895c7edea9e0e12bdde2188f29814ac4d2c931e7a38822e3453f5612727f",
+        "retrieved_at_utc": "2026-11-24T02:57:55.718342+00:00",
+        "support_quotes": [
+          "0xc00920db6f5e84821a61bd31578499bbc9bd125949572b589b7a9e4b0f13bad3",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      },
+      {
+        "source_id": "fetched-494b58e6a296",
+        "source_url": "https://www.wola.org/analysis/five-outcomes-of-colombias-first-round-presidential-elections/",
+        "payload_file": "work/simple_forecasting/verification_sources/494b58e6a2967745f32c01d28e04f9c2a824c0c6b4465ab89863bf679d279be2.bin",
+        "payload_sha256": "494b58e6a2967745f32c01d28e04f9c2a824c0c6b4465ab89863bf679d279be2",
+        "retrieved_at_utc": "2026-11-24T02:57:56.517497+00:00",
+        "support_quotes": [
+          "43.74%",
+          "40.9%"
+        ]
+      }
+    ],
+    "verified_background": "The pinned pre-forecast election overview scheduled Colombia’s first-round presidential election for May 31, 2026. The question asks who receives the most valid votes in that first round, independent of the June runoff. [wiki-79603998-1353592255]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
