@@ -29059,5 +29059,144 @@
     "limitations": [
       "The supplied daily snapshot was 89%. The model input uses the native hourly closing bid and ask midpoint of 90.95%."
     ]
+  },
+  {
+    "event_key": "metaculus:44986",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "757d8c258d9dae345d06003a87dc28d8fbfb02ac99257d3ad52a2731d62501b5",
+    "criteria_sha256": "14c9bf325ad44d8071b0217c957c81ab9687ed5c3e762b5bd22f241ccb6590ef",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-31T00:00:00Z",
+    "target_match_explanation": "The exact Metaculus question matches the CSV title. The full native rule requires every trading-day closing yield in the specified month to reach 5%.",
+    "outcome_explanation": "Metaculus finalized Yes, matching the binary label. The last trading date was still in the future as of the selected cutoff.",
+    "background_sufficiency_explanation": "The pinned historical revision supplies instrument context, and the exact operative market rule specifies the threshold, observation and frequency.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-469008-1367024351",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367024351&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a84516b4ed84a77a226cbe50749f315371d59ef4bb3db33d554972a96e2c0298.bin",
+        "payload_sha256": "a84516b4ed84a77a226cbe50749f315371d59ef4bb3db33d554972a96e2c0298",
+        "retrieved_at_utc": "2026-11-24T07:26:35.372524+00:00",
+        "support_quotes": [
+          "The U.S. federal government suspended issuing 30-year Treasury bonds",
+          "Treasury Reintroduces 30-Year Bond"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "United States Treasury security",
+        "wiki_page_id": 469008,
+        "wiki_revision_id": 1367024351,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "469008",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367024351"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-forecast overview documents 30-year bonds as a class of U.S. Treasury securities. The market tracks the closing yield for that maturity on each August trading day, so the threshold concerns the yield rather than the bond’s price or coupon.",
+        "source_ids": [
+          "wiki-469008-1367024351"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3703cc3f0c42",
+        "source_url": "https://www.metaculus.com/questions/44986/",
+        "payload_file": "work/simple_forecasting/verification_sources/3703cc3f0c42ce062ed92ba0c33e92ea0e53c5a7db980174b009bc8dbeafc1a0.bin",
+        "payload_sha256": "3703cc3f0c42ce062ed92ba0c33e92ea0e53c5a7db980174b009bc8dbeafc1a0",
+        "retrieved_at_utc": "2026-11-24T07:26:24.180558+00:00",
+        "support_quotes": [
+          "entire month of August 2026",
+          "Resolved",
+          "Yes"
+        ]
+      }
+    ],
+    "verified_background": "The pre-forecast overview documents 30-year bonds as a class of U.S. Treasury securities. The market tracks the closing yield for that maturity on each August trading day, so the threshold concerns the yield rather than the bond’s price or coupon. [wiki-469008-1367024351]",
+    "limitations": [
+      "Outcome verification uses native settlement. The cutoff is during August, before the monthly condition could settle Yes."
+    ]
+  },
+  {
+    "event_key": "metaculus:43682",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c98548ed597066b5f73e97b27601daea3cb94bae788f43e04bc2b6c33e5e92b5",
+    "criteria_sha256": "07ae594ceed73da599d4bb19629cc39b8dd26b3192a5d571c1a5f6791a58f6e0",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-25T00:00:00Z",
+    "target_match_explanation": "The exact Metaculus question and uploaded title match. The native rules count reversal, vacatur or setting aside the Missouri judgment. This broader target is retained as written.",
+    "outcome_explanation": "Metaculus finalized Yes on June 25, matching the uploaded binary label.",
+    "background_sufficiency_explanation": "The pinned case overview supplies the docket, argument and the legal question before the opinion.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-82725640-1352359696",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352359696&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4c11f1e71bfff9a65f2786b46f7500533958e0615674a3abef836d471efa83ba.bin",
+        "payload_sha256": "4c11f1e71bfff9a65f2786b46f7500533958e0615674a3abef836d471efa83ba",
+        "retrieved_at_utc": "2026-11-24T07:27:24.264170+00:00",
+        "support_quotes": [
+          "Docket = 24-1068",
+          "ArgueDate = April 27",
+          "QuestionsPresented = Whether"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Monsanto Co. v. Durnell",
+        "wiki_page_id": 82725640,
+        "wiki_revision_id": 1352359696,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "82725640",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352359696"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff case overview identifies Supreme Court docket 24-1068 and records oral argument on April 27. It describes the question presented as whether federal pesticide law preempts a Missouri failure-to-warn claim. That dispute concerns the judgment against Monsanto that the crowd question tracks.",
+        "source_ids": [
+          "wiki-82725640-1352359696"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-376ac75c9103",
+        "source_url": "https://www.metaculus.com/questions/43682/",
+        "payload_file": "work/simple_forecasting/verification_sources/376ac75c9103b983fd203c5e5be092446f2a6f99929b4668c43bdc6cca797d9c.bin",
+        "payload_sha256": "376ac75c9103b983fd203c5e5be092446f2a6f99929b4668c43bdc6cca797d9c",
+        "retrieved_at_utc": "2026-11-24T06:20:49.777730+00:00",
+        "support_quotes": [
+          "Monsanto Company v. John L. Durnell",
+          "Resolved",
+          "Yes"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff case overview identifies Supreme Court docket 24-1068 and records oral argument on April 27. It describes the question presented as whether federal pesticide law preempts a Missouri failure-to-warn claim. That dispute concerns the judgment against Monsanto that the crowd question tracks. [wiki-82725640-1352359696]",
+    "limitations": [
+      "Outcome evidence is the native final settlement. Native recency-weighted history gives 60% at the selected cutoff. The uploaded daily snapshot recorded 55%. The provisional BTF-3 version about the same case is part of the same underlying event family."
+    ]
   }
 ]

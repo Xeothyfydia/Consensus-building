@@ -15,7 +15,7 @@
   "model_calls_required": false,
   "training_paused": true,
   "training_pause_requested_at": "2026-11-20",
-  "verification_priority": "Events unrelated to the 2026 US election; prioritize distinct underlying event families and topics, not question count",
+  "verification_priority": "Prioritize politics (including international current affairs and public policy), technology, and markets. Within those areas, favor diversity across distinct underlying event families and topics.",
   "selection_rule": "Choose by subject diversity, source availability and criteria clarity; never by forecasting scores or desired label balance",
   "sequential_completion_required": "Finish one event, verify its source/criteria/background checks and confirm its verified export before beginning the next. A blocker is not approval.",
   "unsuitable_record_disposition": "Preserve frozen candidates; separately exclude source-supported already-known outcomes, inconsistent targets and individually reviewed undefined-horizon negatives. Explicitly blocked records cannot be re-admitted until their evidence conflicts are reconciled and the block is resolved.",
@@ -35,5 +35,10 @@
     "target:0ae8f1477f6e066f": "test",
     "target:02c4c5372f564e44": "test"
   },
-  "split_allocation_note": "Expanded the test set with five complete election families. This is a family holdout that includes several countries and is not a chronological backtest. Two contracts on California Proposition 40 are reserved for the frozen epoch-2 follow-up and must be treated as one underlying event family."
+  "split_allocation_note": "Expanded the test set with five complete election families. This is a family holdout that includes several countries and is not a chronological backtest. Two contracts on California Proposition 40 are reserved for the frozen epoch-2 follow-up and must be treated as one underlying event family.",
+  "preferred_topics": [
+    "politics",
+    "technology",
+    "markets"
+  ]
 }
