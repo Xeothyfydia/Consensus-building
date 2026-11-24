@@ -2,13 +2,12 @@
   "as_of": "2026-11-24",
   "scope": "Platform availability, final settlement status and rule comparison only. This screen does not validate decisive event timing, dated background or a binary label.",
   "counts": {
-    "verified_after_initial_screen": 32,
+    "verified_after_initial_screen": 33,
     "native_lookup_blocked_or_missing": 5,
     "existing_evidence_blocker": 6,
     "reconcile_native_and_archived_target": 2,
     "excluded_after_initial_screen": 11,
-    "verified_this_pass": 3,
-    "needs_individual_timing_and_background_review": 1
+    "verified_this_pass": 3
   },
   "questions": [
     {
@@ -609,11 +608,14 @@
       "native_final": true,
       "native_question_exact": true,
       "native_criteria_exact": true,
-      "screen_status": "needs_individual_timing_and_background_review",
+      "screen_status": "verified_after_initial_screen",
       "followup_finding": "The pinned Kramatorsk settlement page describes a different named locality from the point in the frozen contract. Obtain a dated source for the correct locality before admitting.",
-      "full_queue_review_disposition": "pending",
-      "full_queue_review_finding": "Native No under matching rules. The target is the exact marked intersection, not another place called Sofiivka. Obtain pre-cutoff context for that locality and the archived ISW layers at the cutoff and deadline or verify the authorized fallback conditions.",
+      "full_queue_review_disposition": "verified",
+      "full_queue_review_finding": "Verified native No under unchanged rules. Versioned map geometry locates the contract intersection; historical ISW layers were not independently reconstructed.",
       "followup_source_urls": [
+        "https://api.openstreetmap.org/api/0.6/way/1004080587/34.json",
+        "https://api.openstreetmap.org/api/0.6/node/2503972841/5.json",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-march-25-2026/",
         "https://gamma-api.polymarket.com/markets?condition_ids=0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084&closed=true"
       ],
       "native_review_snapshot": {

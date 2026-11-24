@@ -28531,5 +28531,98 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "04fbf85f6d67a968f486fa17ead5cc8fe9e3b7e587d60a972a756568a3dc713a",
+    "criteria_sha256": "2fa604e7953a7ef8ef1d2c90e7140706e16109181b4830369959d8fd438e6218",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T03:59:00Z",
+    "target_match_explanation": "Exact condition, full question and original rules match. Versioned map geometry independently locates the relevant street near the contract point. The same-named settlement in the previously examined Wikipedia revision has different coordinates.",
+    "outcome_explanation": "The exact Polymarket contract finalized No after the June deadline. The label rests on native adjudication under the unchanged ISW shading, persistence and fallback rules.",
+    "background_sufficiency_explanation": "Pre-cutoff versioned map geometry and contemporaneous regional reporting establish the target and relevant background.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e430218a7c24",
+        "source_url": "https://api.openstreetmap.org/api/0.6/way/1004080587/34.json",
+        "payload_file": "work/simple_forecasting/verification_sources/e430218a7c242206e1f56c1c38fbad50c20c94566f4e0c26f7077aae3eae5d4f.bin",
+        "payload_sha256": "e430218a7c242206e1f56c1c38fbad50c20c94566f4e0c26f7077aae3eae5d4f",
+        "retrieved_at_utc": "2026-11-24T02:09:35.117367+00:00",
+        "support_quotes": [
+          "2025-09-18T09:35:44Z",
+          "2503972841",
+          "Дружби вулиця"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "2025-09-18T09:35:44Z",
+        "available_at_utc": "2025-09-19T00:00:00Z",
+        "document_identity": "OpenStreetMap way 1004080587 version 34"
+      },
+      {
+        "source_id": "fetched-dd38650e45b2",
+        "source_url": "https://api.openstreetmap.org/api/0.6/node/2503972841/5.json",
+        "payload_file": "work/simple_forecasting/verification_sources/dd38650e45b25fcdf1bbcf1643803e990a34ca3aac8b5c55fc05f86656bba7f6.bin",
+        "payload_sha256": "dd38650e45b25fcdf1bbcf1643803e990a34ca3aac8b5c55fc05f86656bba7f6",
+        "retrieved_at_utc": "2026-11-24T02:09:59.774820+00:00",
+        "support_quotes": [
+          "2021-11-18T18:19:25Z",
+          "48.4944606",
+          "37.3772993"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "2021-11-18T18:19:25Z",
+        "available_at_utc": "2021-11-19T00:00:00Z",
+        "document_identity": "OpenStreetMap node 2503972841 version 5"
+      },
+      {
+        "source_id": "fetched-9d4871c7ff75",
+        "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-march-25-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/9d4871c7ff75c8a94afee21dfd4a75ee3e5e260fd1e69b94aa6f08bdd5421090.bin",
+        "payload_sha256": "9d4871c7ff75c8a94afee21dfd4a75ee3e5e260fd1e69b94aa6f08bdd5421090",
+        "retrieved_at_utc": "2026-11-24T02:09:36.686278+00:00",
+        "support_quotes": [
+          "March 25, 2026",
+          "just south of Druzhkivka"
+        ],
+        "availability_kind": "versioned_public_document",
+        "publication_date_quote": "March 25, 2026",
+        "available_at_utc": "2026-03-26T00:00:00Z",
+        "document_identity": "ISW March 25 Russian Offensive Campaign Assessment"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A pre-forecast OpenStreetMap revision places a node of Druzhby Street within about four meters of the frozen contract coordinate. Use the contract’s marked intersection as the geographic target. ISW’s March 25 assessment describes military activity in the broader Kostyantynivka–Druzhkivka area; that regional reporting does not establish control of the marked point.",
+        "source_ids": [
+          "fetched-e430218a7c24",
+          "fetched-dd38650e45b2",
+          "fetched-9d4871c7ff75"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ce8befa5f024",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/ce8befa5f0248c9b3b24051357f447b2ee4eb368184adcc59eac9f29d562499f.bin",
+        "payload_sha256": "ce8befa5f0248c9b3b24051357f447b2ee4eb368184adcc59eac9f29d562499f",
+        "retrieved_at_utc": "2026-11-23T08:03:58.424333+00:00",
+        "support_quotes": [
+          "0x1277ec079bd88b9fb7722274d9d1c4dd16e5b424401e1ff4d528ab5eafe3a084",
+          "\"closed\":true",
+          "\"umaResolutionStatus\":\"resolved\"",
+          "\"[\\\"0\\\", \\\"1\\\"]\""
+        ]
+      }
+    ],
+    "verified_background": "A pre-forecast OpenStreetMap revision places a node of Druzhby Street within about four meters of the frozen contract coordinate. Use the contract’s marked intersection as the geographic target. ISW’s March 25 assessment describes military activity in the broader Kostyantynivka–Druzhkivka area; that regional reporting does not establish control of the marked point. [fetched-e430218a7c24, fetched-dd38650e45b2, fetched-9d4871c7ff75]",
+    "limitations": [
+      "Historical ISW layers were not independently reconstructed."
+    ]
   }
 ]
