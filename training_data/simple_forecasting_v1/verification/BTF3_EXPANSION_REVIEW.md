@@ -39,3 +39,12 @@ Three of the 809 preview rows now have timestamped historical market prices. The
 ## Preview filtered to rows with crowd data
 
 The current preview retains nine unverified rows with pre-cutoff crowd prices. Six prices were added to the three already populated. The Bank of Japan and Bank of England estimates use synchronized Kalshi midpoint sums across disjoint hike brackets. The England quotes are wide and the preview records both the component quotes and the summed bounds. The remaining 800 rows were removed from the current preview and remain recoverable from its original commit `fdd8b75`. Blank rows include questions outside the targeted lookup coverage, so removal means a usable price was not obtained in this pass and does not establish that no market exists. Active verified splits and the frozen follow-up were not changed.
+
+## Expanded Kalshi and Metaculus cross-check
+
+Compared all 809 questions in the original preview with 2,204 indexed contracts from the 13 pinned ForecastBench files and the cached 54-series Kalshi catalog. The comparison ranked title leads for review. Similarity was used for discovery only, and the inventory does not cover every platform contract. Added two provisional Kalshi prices after inspecting the native contract or bracket descriptions and retrieving pre-cutoff hourly candles:
+
+- California's June 2 gubernatorial primary advances two Democrats, 24% from `KXGOVCAPRIMARYPARTY-26-2D`.
+- Reserve Bank of Australia raises its policy rate at its June meeting, 17.5% from synchronized midpoint quotes in the two hike brackets of `KXCBDECISIONAUSTRALIA-26JUN16`.
+
+Samsung's strike contract opened after the relevant benchmark cutoff or lacked a usable pre-cutoff observation under the checked route, so it was not added. The ranked Metaculus leads reviewed in this pass did not supply a new matching question with a usable probability. The preview now has 11 unverified questions with historical crowd data, six from Kalshi and five from Polymarket. One additional BTF-3 question (Cepeda) is already in the verified corpus with a Polymarket price. These counts are observed matches, not an estimate of all platform coverage across 1,471 binary rows.
