@@ -18,3 +18,16 @@ This is a targeted screen of ten resolved current-events rows, using existing Ka
 | Paul Biya appoints a vice president | 20aa3e9e-7865-5dec-90da-5515103fdbbe | No matching crowd contract found in the checked leads. |
 
 The admitted row uses the BTF-3 reference time as UTC, independently pinned pre-cutoff background, and the last hourly Polymarket history observation returned before the cutoff. The observed market price was 87.5%. The market history is a price-based crowd proxy. BTF-3 SOTA fields are absent from the export. The existing family split function assigns the Colombia family to training. No related event was found in the three frozen verification splits at `fc79add`; this record was kept in training and was not added to the epoch-2 follow-up.
+
+## Unverified expansion preview
+
+The [candidate preview](btf3_expansion_preview_DO_NOT_PROMPT.jsonl) contains **809 unverified BTF-3 rows** for initial sizing. It uses the repository's existing topical title screen, requires a binary provider label and a past expected resolution date, and removes normalized exact-title matches, already admitted BTF-3 IDs and the previously confirmed Peru overlap. The screen set aside 660 out-of-scope titles and two existing overlaps from the 1,471 source rows. Similar questions can still cover the same underlying event, so 809 counts question rows, not independent events.
+
+| Platform search status | Questions |
+|---|---:|
+| Cached platform leads to check | 22 |
+| Previously identified rule mismatch | 4 |
+| Earlier search found no usable match | 2 |
+| Platform search still needed | 781 |
+
+Cached leads are similarity matches and can have different dates, entities or payout criteria. The preview includes each source question's ID, criteria, background, dates, provider label and lead references where available. Its crowd fields are empty until verified historical data is found. Provider backgrounds and labels still need review. The 809 rows are a screening pool; the number ultimately eligible for addition cannot yet be estimated from the match evidence. This preview is outside the training and evaluation exports.
