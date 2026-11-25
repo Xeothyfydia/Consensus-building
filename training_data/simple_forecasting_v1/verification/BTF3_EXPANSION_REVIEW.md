@@ -125,3 +125,7 @@ The post-April all-events CSV contains 2,976 venue IDs, all present in the earli
 ### Further post-April training intake
 
 Added 10 verified questions to training, bringing the training split to 249. All additions have native Metaculus crowd history, operative criteria and fine print, final settlement, and pre-cutoff background. Added venue IDs: `metaculus:40281`, `metaculus:43360`, `metaculus:44239`, `metaculus:43900`, `metaculus:41805`, `metaculus:44241`, `metaculus:43435`, `metaculus:40238`, `metaculus:43853`, `metaculus:43479`. The California climate disclosure and Brookmont catastrophe-bond ETF questions remain outside the verified exports.
+
+### Additional verified training admissions
+
+Four post-April Metaculus questions passed individual verification and entered training. The California SB 253/SB 261 question uses the November 2025 Ninth Circuit docket order as dated background. The Brookmont catastrophe-bond ETF question uses the SEC-filed February 2025 prospectus. The James M. McDonald appointment and large data-center grid restriction questions use pinned contemporaneous background revisions. The frozen follow-up and other evaluation files are byte-identical.

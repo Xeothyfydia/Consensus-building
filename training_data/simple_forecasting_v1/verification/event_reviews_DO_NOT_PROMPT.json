@@ -32168,5 +32168,254 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "metaculus:44117",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a4c4b7f9925863b56f2f3c15325a5648e3c0c1eb815018831a178a9a4c1422b3",
+    "criteria_sha256": "60fb158e8f464b17bc275d67ce2dbb76969dd742f64d9237b1c1fcf3a8f3b4fb",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-29T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-83442545-1363241273",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1363241273&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c6413a8065d47be00e62c991d0c1be71068ca6ac44ed042af2110bf1c01cef68.bin",
+        "payload_sha256": "c6413a8065d47be00e62c991d0c1be71068ca6ac44ed042af2110bf1c01cef68",
+        "retrieved_at_utc": "2026-11-25T01:50:45.522006+00:00",
+        "support_quotes": [
+          "status             = Nominee"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "James M. McDonald",
+        "wiki_page_id": 83442545,
+        "wiki_revision_id": 1363241273,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "83442545",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1363241273"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff biography identifies James M. McDonald as the nominee for U.S. Attorney for the Southern District of New York. The question requires that he take the oath and assume the role.",
+        "source_ids": [
+          "wiki-83442545-1363241273"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ef4543be33de",
+        "source_url": "https://www.metaculus.com/questions/44117/",
+        "payload_file": "work/simple_forecasting/verification_sources/ef4543be33de5c5a401df196020ba6e2d1903983c25c4aed98d6adfbe3e8128a.bin",
+        "payload_sha256": "ef4543be33de5c5a401df196020ba6e2d1903983c25c4aed98d6adfbe3e8128a",
+        "retrieved_at_utc": "2026-11-25T01:50:21.458193+00:00",
+        "support_quotes": [
+          "Will James M. McDonald be sworn in as US Attorney for the Southern District of New York before August 22, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff biography identifies James M. McDonald as the nominee for U.S. Attorney for the Southern District of New York. The question requires that he take the oath and assume the role. [wiki-83442545-1363241273]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:40938",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d7621fa425166f82917d831bb27ab05d70c9f0aec767f1327dd42b5d4d8d8d77",
+    "criteria_sha256": "14bda9c5086e2d41e5e7fb5d1ef0dcc911db77bbce63b5df35807012ebeca157",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1c4be85871e8",
+        "source_url": "https://www.fbm.com/content/uploads/2025/11/2025-11-18-Order-GIP-Motion.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/1c4be85871e8077a75fcb15507c26b040c7818af55da1bce590b77420aae8f23.bin",
+        "payload_sha256": "1c4be85871e8077a75fcb15507c26b040c7818af55da1bce590b77420aae8f23",
+        "retrieved_at_utc": "2026-11-25T01:50:47.432856+00:00",
+        "support_quotes": [
+          "Case: 25-5327, 11/18/2025, DktEntry: 44.1",
+          "Senate Bill 261 and denied as to the enforcement of Senate Bill 253."
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "Ninth Circuit No. 25-5327 docket entry 44.1",
+        "publication_date_quote": "Case: 25-5327, 11/18/2025",
+        "available_at_utc": "2025-11-25T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A November 2025 federal appeals court order granted an injunction pending appeal against enforcement of SB 261 and declined to enjoin SB 253. The forecast concerns the status of both laws on September 1.",
+        "source_ids": [
+          "fetched-1c4be85871e8"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-300a615fe605",
+        "source_url": "https://www.metaculus.com/questions/40938/",
+        "payload_file": "work/simple_forecasting/verification_sources/300a615fe6054745259afd17072ca6af50287d9c5498c220514d2241a14c7630.bin",
+        "payload_sha256": "300a615fe6054745259afd17072ca6af50287d9c5498c220514d2241a14c7630",
+        "retrieved_at_utc": "2026-11-25T01:50:19.730884+00:00",
+        "support_quotes": [
+          "Will California Emissions Reporting Laws SB 253 and SB 261 Be In Effect on September 1, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "A November 2025 federal appeals court order granted an injunction pending appeal against enforcement of SB 261 and declined to enjoin SB 253. The forecast concerns the status of both laws on September 1. [fetched-1c4be85871e8]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43824",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "146f9ce8b1c24a0f8d7ea59bae16516fd69c27e8431a4fc125b471b7875b331a",
+    "criteria_sha256": "86ff7ef7de97cb6e3c4e7ba173da4667b687525a6d16e24091633cdf659f7922",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-14T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-dd9c43a9f649",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1771146/000199937125001952/brookmont-497_022725.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/dd9c43a9f64949bdf56559467b054bb7464f047b31ed7ab5ea6c781fe1c50d92.bin",
+        "payload_sha256": "dd9c43a9f64949bdf56559467b054bb7464f047b31ed7ab5ea6c781fe1c50d92",
+        "retrieved_at_utc": "2026-11-25T01:51:36.602114+00:00",
+        "support_quotes": [
+          "Brookmont Catastrophic Bond ETF",
+          "February 27, 2025",
+          "NYSE Arca"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "SEC EDGAR accession 0001999371-25-001952, amended prospectus",
+        "publication_date_quote": "February 27, 2025",
+        "available_at_utc": "2025-02-28T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical overview identifies the catastrophe-bond ETF. The question uses its named price series and specified two-day price move.",
+        "source_ids": [
+          "fetched-dd9c43a9f649"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4046aaa722ed",
+        "source_url": "https://www.metaculus.com/questions/43824/",
+        "payload_file": "work/simple_forecasting/verification_sources/4046aaa722edc49db850c95176f58f2b060960e8c4b80eb923190e6462365c3a.bin",
+        "payload_sha256": "4046aaa722edc49db850c95176f58f2b060960e8c4b80eb923190e6462365c3a",
+        "retrieved_at_utc": "2026-11-25T01:50:20.327139+00:00",
+        "support_quotes": [
+          "Will the Brookmont Catastrophic Bond ETF drop at least $0.25 within two days before September 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The historical overview identifies the catastrophe-bond ETF. The question uses its named price series and specified two-day price move. [fetched-dd9c43a9f649]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43494",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "aa78e55e5905ea74d8c54e05b03cf1b99e0c384b5a790cd37c087a6295565ee0",
+    "criteria_sha256": "67cc5f5bf2524e729d582541796afe09e686eb5048111983496a4fe031f54637",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-10T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-579730-1365617126",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1365617126&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5c386b96975ad2193249b9af7fb7ca6e29dfdd5e4b87ce51d5952742b626c20b.bin",
+        "payload_sha256": "5c386b96975ad2193249b9af7fb7ca6e29dfdd5e4b87ce51d5952742b626c20b",
+        "retrieved_at_utc": "2026-11-25T01:50:46.230279+00:00",
+        "support_quotes": [
+          "IT infrastructure"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Data center",
+        "wiki_page_id": 579730,
+        "wiki_revision_id": 1365617126,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "579730",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1365617126"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The archived overview describes the use of data centers for computing infrastructure. The native rules require a qualifying binding restriction on new large-facility grid connection requests.",
+        "source_ids": [
+          "wiki-579730-1365617126"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8e12f83c03d7",
+        "source_url": "https://www.metaculus.com/questions/43494/",
+        "payload_file": "work/simple_forecasting/verification_sources/8e12f83c03d7dfeeb8c645e7a7a7e43417bc6a1e6f6c0ba6ceb157e46b414ff4.bin",
+        "payload_sha256": "8e12f83c03d7dfeeb8c645e7a7a7e43417bc6a1e6f6c0ba6ceb157e46b414ff4",
+        "retrieved_at_utc": "2026-11-25T01:50:20.896878+00:00",
+        "support_quotes": [
+          "Will any U.S. state or EU member state restrict large-scale data center grid connections before September 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The archived overview describes the use of data centers for computing infrastructure. The native rules require a qualifying binding restriction on new large-facility grid connection requests. [wiki-579730-1365617126]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
