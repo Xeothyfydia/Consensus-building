@@ -37489,5 +37489,72 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "manifold:nuLNPLQpnQ",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2ec2f6c2cb79ef904c66293735de8ed47321a6582b228e6a8a898d55a40070e9",
+    "criteria_sha256": "931f1f884bfa1e7c239aefdeaad6746e23c7f6d2b85d0dacef7dc51eeb41fd91",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-25T00:00:00Z",
+    "target_match_explanation": "Exact FutureWorld linked Manifold question and native operative rules.",
+    "outcome_explanation": "The venue finalized Yes. The June 25 reporting confirms the entry price increased from $599 to $699 on Apple’s U.S. store, which qualifies under the price-rise rule.",
+    "background_sufficiency_explanation": "Version-specific publication provides dated context before the reconstructed forecast cutoff.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-733876250f63",
+        "source_url": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/",
+        "payload_file": "work/simple_forecasting/verification_sources/733876250f63a03cec1b0573fb14f55e9de9240e03a13c8fb7dbe97972011230.bin",
+        "payload_sha256": "733876250f63a03cec1b0573fb14f55e9de9240e03a13c8fb7dbe97972011230",
+        "retrieved_at_utc": "2026-11-25T08:45:43.998939+00:00",
+        "support_quotes": [
+          "March 4, 2026",
+          "starting at just $599"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/",
+        "publication_date_quote": "March 4, 2026",
+        "available_at_utc": "2026-03-05T00:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Apple launched the MacBook Neo at a $599 starting price. The forecast tests whether that standard entry price rises or the qualifying configuration disappears under the market rules.",
+        "source_ids": [
+          "fetched-733876250f63"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2e74970788b9",
+        "source_url": "https://www.macrumors.com/2026/06/25/apple-just-increased-prices/",
+        "payload_file": "work/simple_forecasting/verification_sources/2e74970788b967e9f266ec35ba433bbb1e074589a937ad587a3a8c1a80fe3f5c.bin",
+        "payload_sha256": "2e74970788b967e9f266ec35ba433bbb1e074589a937ad587a3a8c1a80fe3f5c",
+        "retrieved_at_utc": "2026-11-25T08:45:44.312554+00:00",
+        "support_quotes": [
+          "$699, up from $599"
+        ]
+      },
+      {
+        "source_id": "fetched-2ebdbbc3c174",
+        "source_url": "https://api.manifold.markets/v0/market/nuLNPLQpnQ",
+        "payload_file": "work/simple_forecasting/verification_sources/2ebdbbc3c1742e59f78910ceca106af947b16136423618ed189d00db6a87d271.bin",
+        "payload_sha256": "2ebdbbc3c1742e59f78910ceca106af947b16136423618ed189d00db6a87d271",
+        "retrieved_at_utc": "2026-11-25T08:45:42.646028+00:00",
+        "support_quotes": [
+          "nuLNPLQpnQ",
+          "\"isResolved\":true"
+        ]
+      }
+    ],
+    "verified_background": "Apple launched the MacBook Neo at a $599 starting price. The forecast tests whether that standard entry price rises or the qualifying configuration disappears under the market rules. [fetched-733876250f63]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
