@@ -163,3 +163,9 @@ The current public FutureX Online snapshot has 75 rows and no binary outcome col
 ### Five distinct FutureWorld event families
 
 Added four training questions and one validation question from FutureWorldv2 and their exact Manifold contracts. The additions cover May U.S. manufacturing output, the June ECB rate decision, the Senate Banking CLARITY markup, the initial May U.S. payroll release, and NVIDIA's June Taipei Windows PC processor announcement. Each question has native trade history, exact venue rules, dated background, and a verified final label corroborated by a primary publication. The cutoff is independently reconstructed at the end of the benchmark reference day in UTC+8 and precedes the decisive public release. Existing test and epoch-2 follow-up files are byte-identical.
+
+### Vike and NeuPortal historical trade cross-check
+
+Checked six distinct NeuPortal candidates against exact native Polymarket condition IDs and Vike. The daily trade and top-of-book Parquet scans did not yield an eligible same-day observation for these contracts. Vike's market-specific trades endpoint returned an eligible pre-cutoff observation for all six. The candidate audit records the exact trade, transaction hash, timestamp, and source query. A trade of the No token is converted to a Yes probability by subtracting its price from one. This price type can differ from the ledger's sampled quote.
+
+Admitted three new event families with timed quotes, dated source background, and native binary settlements. Apple's September 30 market-cap rank enters validation. The October SPY and spot gold price questions enter training. Three leads remain under review. The October NVIDIA rank contract needs clarification of the Saturday deadline and the applicable market close. The Silver and WTI thresholds need underlying-asset history to verify the first qualifying touch was after the cutoff. The original test and epoch-2 follow-up remain byte-identical.

@@ -37093,5 +37093,186 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "polymarket:0x587438c2f391f5ebc41f4994f04bf45514b07f130292a35dc9ec43b293aabb22",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b38a452faba083b2c61fed1401fe6590ad23e32359bc190527442f28de0e0226",
+    "criteria_sha256": "f13497612a37293859235d98cca534f347b10181306734d11f0fa69694247c95",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-30T00:00:00Z",
+    "target_match_explanation": "The ledger’s market identifier and caption match the native question. The full operative venue rules are retained.",
+    "outcome_explanation": "The finalized native binary settlement agrees with the public ledger label.",
+    "background_sufficiency_explanation": "The dated source supplies historical factual context. The Vike Polymarket trade and its on-chain locator are recorded separately.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bab6b5489ef9",
+        "source_url": "https://images.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/",
+        "payload_file": "work/simple_forecasting/verification_sources/bab6b5489ef9694e9b626defc2d1c8313a8f735c3b510cc93c3a91962d078d6e.bin",
+        "payload_sha256": "bab6b5489ef9694e9b626defc2d1c8313a8f735c3b510cc93c3a91962d078d6e",
+        "retrieved_at_utc": "2026-11-25T08:28:45.716875+00:00",
+        "support_quotes": [
+          "July 30, 2026",
+          "fiscal 2026 third quarter ended June 27, 2026"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://images.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/",
+        "publication_date_quote": "July 30, 2026",
+        "available_at_utc": "2026-07-31T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Apple’s July results identify the company and the end of its fiscal third quarter. This contract settles on global equity market capitalization at the September 30 close rather than revenue or earnings rank.",
+        "source_ids": [
+          "fetched-bab6b5489ef9"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-bab41a9cab10",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x587438c2f391f5ebc41f4994f04bf45514b07f130292a35dc9ec43b293aabb22&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/bab41a9cab104951fad2440cd7a8f8724085762d30676dc6ba7a56464a5c1cd5.bin",
+        "payload_sha256": "bab41a9cab104951fad2440cd7a8f8724085762d30676dc6ba7a56464a5c1cd5",
+        "retrieved_at_utc": "2026-11-25T08:28:44.676572+00:00",
+        "support_quotes": [
+          "0x587438c2f391f5ebc41f4994f04bf45514b07f130292a35dc9ec43b293aabb22",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "Apple’s July results identify the company and the end of its fiscal third quarter. This contract settles on global equity market capitalization at the September 30 close rather than revenue or earnings rank. [fetched-bab6b5489ef9]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x0cb89595e95d7a887b50855c5f3a4fa1b40efc63cfebd0c7c456830100c0c0bc",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8f59f75376d4bb5c88e2c97ed64c42815788ba49122e6dd3be649dfa5d6d100a",
+    "criteria_sha256": "ee95127b357a3854b8173e5b3fe60929a931c7cd6a2a7fb17d86d60efe9b6940",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-31T00:00:00Z",
+    "target_match_explanation": "The ledger’s market identifier and caption match the native question. The full operative venue rules are retained.",
+    "outcome_explanation": "The finalized native binary settlement agrees with the public ledger label.",
+    "background_sufficiency_explanation": "The dated source supplies historical factual context. The Vike Polymarket trade and its on-chain locator are recorded separately.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-42875dc3f3ac",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526022775/d77353d497.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/42875dc3f3acc01c9022784251e0a06b99ac68ed7d721501c08cd835b27b99ab.bin",
+        "payload_sha256": "42875dc3f3acc01c9022784251e0a06b99ac68ed7d721501c08cd835b27b99ab",
+        "retrieved_at_utc": "2026-11-25T08:28:59.812221+00:00",
+        "support_quotes": [
+          "January 26, 2026",
+          "Trust"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.sec.gov/Archives/edgar/data/884394/000119312526022775/d77353d497.htm",
+        "publication_date_quote": "January 26, 2026",
+        "available_at_utc": "2026-01-27T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The January SEC-filed prospectus identifies the SPDR S&P 500 ETF Trust and its SPY ticker. The market uses the fund’s regular-session intraday price under its specified Pyth candle rules.",
+        "source_ids": [
+          "fetched-42875dc3f3ac"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-da04acb0fbd8",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x0cb89595e95d7a887b50855c5f3a4fa1b40efc63cfebd0c7c456830100c0c0bc&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/da04acb0fbd894166d26e0bd1bf6749abae775a30493cae357ce8673a287c651.bin",
+        "payload_sha256": "da04acb0fbd894166d26e0bd1bf6749abae775a30493cae357ce8673a287c651",
+        "retrieved_at_utc": "2026-11-25T08:28:59.427573+00:00",
+        "support_quotes": [
+          "0x0cb89595e95d7a887b50855c5f3a4fa1b40efc63cfebd0c7c456830100c0c0bc",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The January SEC-filed prospectus identifies the SPDR S&P 500 ETF Trust and its SPY ticker. The market uses the fund’s regular-session intraday price under its specified Pyth candle rules. [fetched-42875dc3f3ac]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xa89593ff8b13b5fdf0b0ab2e188c151ebf14b650f6a9e36f9d8e2706121f4678",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "deb326de3bc0a73dccd27f7a8f5208a2da3162bf0ddb45477d4336f657652f62",
+    "criteria_sha256": "b2a3a51597693b84cd3efa8ee52ff14f581915133c363b334048915fc240f78f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-01T00:00:00Z",
+    "target_match_explanation": "The ledger’s market identifier and caption match the native question. The full operative venue rules are retained.",
+    "outcome_explanation": "The finalized native binary settlement agrees with the public ledger label.",
+    "background_sufficiency_explanation": "The dated source supplies historical factual context. The Vike Polymarket trade and its on-chain locator are recorded separately.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-2697304-1344724943",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1344724943&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/526f02a29666295d736055aaffbddf6a763e9621ca29289ff3b3046bad444ea0.bin",
+        "payload_sha256": "526f02a29666295d736055aaffbddf6a763e9621ca29289ff3b3046bad444ea0",
+        "retrieved_at_utc": "2026-11-25T02:03:55.449237+00:00",
+        "support_quotes": [
+          "futures"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Gold as an investment",
+        "wiki_page_id": 2697304,
+        "wiki_revision_id": 1344724943,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "2697304",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1344724943"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated gold investment overview identifies gold as an investment asset. The native rules select the XAUUSD spot-price series and an intraday price threshold, so futures prices do not substitute for that series.",
+        "source_ids": [
+          "wiki-2697304-1344724943"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1c70247da818",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xa89593ff8b13b5fdf0b0ab2e188c151ebf14b650f6a9e36f9d8e2706121f4678&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/1c70247da818f0846ce96cc96fede773108d57b14364c1fa1ac9933186a6ce3b.bin",
+        "payload_sha256": "1c70247da818f0846ce96cc96fede773108d57b14364c1fa1ac9933186a6ce3b",
+        "retrieved_at_utc": "2026-11-25T08:29:13.229789+00:00",
+        "support_quotes": [
+          "0xa89593ff8b13b5fdf0b0ab2e188c151ebf14b650f6a9e36f9d8e2706121f4678",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The dated gold investment overview identifies gold as an investment asset. The native rules select the XAUUSD spot-price series and an intraday price threshold, so futures prices do not substitute for that series. [wiki-2697304-1344724943]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
