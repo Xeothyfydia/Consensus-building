@@ -18,6 +18,8 @@ DATA_HASH = 'df73cad5949125445bb6c5eb2361855d8a33daea803dd2cde109ed7c1d636333'
 SEED = 42
 MAX_TOKENS = 1024
 MAX_SHIFT = 0.5
+QWEN35 = "Qwen/Qwen3.5-2B"
+QWEN35_REVISION = "15852e8c16360a2fea060d615a32b45270f8a8fc"
 RATIONALE_RESERVE = 256
 # Broad clusters deliberately keep shared decision processes together.
 TOPICS = {
@@ -109,15 +111,19 @@ def baselines(p, y, train, test):
                 platt=platt.predict_proba(x[test])[:, 1]), float(shift)
 
 
-def train_lora(rows, folds, include_analysis, output):
+def train_lora(rows, folds, include_analysis, output, base):
     import torch
     from peft import LoraConfig, get_peft_model
     from transformers import AutoModel, AutoTokenizer
 
     torch.manual_seed(SEED)
     rng = np.random.default_rng(SEED)
-    base = 'Qwen/Qwen2.5-0.5B'
-    tokenizer = AutoTokenizer.from_pretrained(base)
+    stronger = base == QWEN35
+    revision = QWEN35_REVISION if stronger else None
+    tokenizer = AutoTokenizer.from_pretrained(base, revision=revision)
+    microbatch = 1 if stronger else 4
+    use_bfloat16 = stronger and torch.cuda.is_bf16_supported()
+    amp_dtype = torch.bfloat16 if use_bfloat16 else torch.float16
     tokenizer.padding_side = "right"
 
     def encode(row):
@@ -143,19 +149,27 @@ def train_lora(rows, folds, include_analysis, output):
     if include_analysis:
         print('Rationale token coverage', truncation)
 
-    model = get_peft_model(AutoModel.from_pretrained(base), LoraConfig(
+    if stronger:
+        from transformers import AutoModelForImageTextToText
+        checkpoint = AutoModelForImageTextToText.from_pretrained(
+            base, revision=revision, dtype=torch.bfloat16 if use_bfloat16 else torch.float32)
+        backbone = checkpoint.model.language_model
+        del checkpoint
+    else:
+        backbone = AutoModel.from_pretrained(base)
+    model = get_peft_model(backbone, LoraConfig(
         r=8, lora_alpha=16, lora_dropout=.05, target_modules=['q_proj', 'v_proj'])).cuda()
     head = torch.nn.Linear(model.config.hidden_size, 1).cuda()
     torch.nn.init.zeros_(head.weight)
     torch.nn.init.zeros_(head.bias)
     params = [p for p in model.parameters() if p.requires_grad] + list(head.parameters())
     optimizer = torch.optim.AdamW(params, lr=1e-4)
-    scaler = torch.amp.GradScaler('cuda')
+    scaler = torch.amp.GradScaler('cuda', enabled=not use_bfloat16)
 
     def batch(indices):
         ids = [encoded[i][0] for i in indices]
         inputs = tokenizer.pad({'input_ids': ids}, padding=True, return_tensors='pt').to('cuda')
-        with torch.autocast('cuda', dtype=torch.float16):
+        with torch.autocast('cuda', dtype=amp_dtype):
             h = model(**inputs, use_cache=False).last_hidden_state
         last = inputs.attention_mask.sum(1) - 1
         shift = MAX_SHIFT * torch.tanh(head(h[torch.arange(len(ids), device='cuda'), last].float()).squeeze(1))
@@ -163,14 +177,14 @@ def train_lora(rows, folds, include_analysis, output):
         y = torch.tensor([rows[i]['label'] for i in indices], device='cuda', dtype=torch.float32)
         return torch.sigmoid(torch.logit(p) + shift), shift, y
 
-    def batches(indices):
-        return (indices[i:i+4] for i in range(0, len(indices), 4))
+    def batches(indices, size):
+        return (indices[i:i+size] for i in range(0, len(indices), size))
 
     @torch.inference_mode()
     def infer(indices):
         model.eval()
         head.eval()
-        return np.concatenate([batch(b)[0].cpu().numpy() for b in batches(indices)])
+        return np.concatenate([batch(b)[0].cpu().numpy() for b in batches(indices, microbatch)])
 
     validation = folds['validation']
     labels = np.array([rows[i]['label'] for i in validation])
@@ -179,11 +193,14 @@ def train_lora(rows, folds, include_analysis, output):
     for epoch in range(1, 4):
         model.train()
         head.train()
-        for indices in batches(rng.permutation(folds['train'])):
+        for indices in batches(rng.permutation(folds['train']), 4):
             optimizer.zero_grad(set_to_none=True)
-            p, shift, y = batch(indices)
-            loss = (p-y).square().mean() + .01 * shift.square().mean()
-            scaler.scale(loss).backward()
+            for part in batches(indices, microbatch):
+                p, shift, y = batch(part)
+                loss = ((p-y).square().sum() + .01 * shift.square().sum()) / len(indices)
+                if not torch.isfinite(loss):
+                    raise FloatingPointError('Non-finite training loss')
+                scaler.scale(loss).backward()
             scaler.unscale_(optimizer)
             torch.nn.utils.clip_grad_norm_(params, 1.0)
             scaler.step(optimizer)
@@ -235,6 +252,7 @@ def main():
     parser.add_argument('data', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--train', action='store_true')
+    parser.add_argument('--model', choices=('Qwen/Qwen2.5-0.5B', QWEN35), default='Qwen/Qwen2.5-0.5B')
     parser.add_argument('--split', type=Path)
     args = parser.parse_args()
     rows = load(args.data)
@@ -270,10 +288,11 @@ def main():
         if not torch.cuda.is_available():
             raise RuntimeError('Use a CUDA-enabled Colab GPU runtime')
         for name in ('without_analysis', 'with_analysis'):
-            forecasts[name], runs[name] = train_lora(rows, folds, name == 'with_analysis', args.output / name)
+            forecasts[name], runs[name] = train_lora(rows, folds, name == 'with_analysis', args.output / name, args.model)
             torch.cuda.empty_cache()
     result = report(rows, groups, folds['test'], forecasts)
-    result.update(splits=splits, global_shift=shift, runs=runs)
+    result.update(splits=splits, global_shift=shift, runs=runs, model=args.model,
+                  model_revision=QWEN35_REVISION if args.model == QWEN35 else None)
     (args.output / 'report.json').write_text(json.dumps(result, indent=2), encoding='utf-8')
     print(result['brier'])
 
