@@ -117,3 +117,7 @@ The initial screen found 376 binary rows already represented by venue ID or norm
 ### Second ForecastBench intake review
 
 The Bulgarian presidential election passed native-rule, dated background, native quote and official result checks. The September New Zealand rate contract remains outside the exports pending date reconciliation. The venue lists settlement at 14:46 UTC on September 1, which is 02:46 on September 2 in New Zealand. The central bank dates its decision September 2 and states generally that OCR announcements are published at 2 p.m. local time. The uploaded record gives September 1, so the public announcement time and venue chronology need to be reconciled. The qualifying follow-up now contains 15 questions.
+
+## Post-April ForecastBench exports
+
+The post-April all-events CSV contains 2,976 venue IDs, all present in the earlier upload. Its rich CSV repeats 100 of these IDs. The 35 cross-platform pairs include 31 uploader-flagged duplicate pairs and are comparison leads. Eleven questions not previously admitted passed individual verification, including Linux desktop share, U.S.–India trade, OPEC membership, the GPQA benchmark, and Starlink availability in South Africa. They use native Metaculus crowd histories, operative rules, final settlements, and dated background sources. All eleven were assigned to the training split, which now contains 239 questions. The validation, test, and frozen epoch-2 follow-up files are byte-identical to the prior versions. The California SB 253/SB 261 candidate still needs adequate dated background.
