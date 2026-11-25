@@ -52,12 +52,12 @@ def read_source(proof):
   with tempfile.TemporaryDirectory(dir=ROOT/'work') as d:
    p=Path(d)/'document.pdf';p.write_bytes(body)
    result=subprocess.run(['pdftotext','-layout',str(p),'-'],capture_output=True,check=True)
-   text=result.stdout.decode(errors='replace')
+   text=result.stdout.decode('utf-8', errors='replace')
  else:
   parser=Text();parser.feed(decode_html(body));text='\n'.join(parser.parts)
  if len(text.strip())<80:raise ValueError('Insufficient source text')
  CACHE.mkdir(exist_ok=True,parents=True)
- (CACHE/(proof['payload_sha256']+'.txt')).write_text(text)
+ (CACHE/(proof['payload_sha256']+'.txt')).write_text(text, encoding='utf-8')
  return text
 
 def check_source(proof,cutoff=None):

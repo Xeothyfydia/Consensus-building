@@ -14,7 +14,7 @@ assumptions about what the crowd priced in. Keep the baseline if evidence is thi
 
 
 def read(path):
-    return [json.loads(line) for line in Path(path).read_text().splitlines() if line.strip()]
+    return [json.loads(line) for line in Path(path).read_text(encoding='utf-8').splitlines() if line.strip()]
 
 
 def messages(packet):

@@ -22,7 +22,7 @@ def source_index():
  for name in REGISTRIES:
   path=ROOT/name
   if not path.exists():continue
-  for r in walk(json.loads(path.read_text())):
+  for r in walk(json.loads(path.read_text(encoding='utf-8'))):
    file=r.get('payload_file') or r.get('review_payload_file')
    if file:index.setdefault(r['payload_sha256'],[]).append(dict(r,payload_file=file))
  return index
@@ -52,7 +52,7 @@ def verify_consensus(r,p):
  if not reading or not locators:errors.append('consensus_numeric_source_support_missing')
  else:
   try:
-   text=' '.join((ROOT/reading).read_text().split())
+   text=' '.join((ROOT/reading).read_text(encoding='utf-8').split())
    if not all(' '.join(x.split()) in text for x in locators):errors.append('consensus_numeric_source_support_missing')
   except OSError:errors.append('consensus_reading_file_missing')
  if not r.get('reviewer') or not r.get('target_match_rationale'):errors.append('consensus_semantic_review_missing')

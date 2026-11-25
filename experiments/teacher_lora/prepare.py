@@ -13,11 +13,11 @@ import verify_simple_forecasting_events as verifier
 
 
 def read_jsonl(path):
-    return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    return [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
 
 
 def write_jsonl(path, rows):
-    path.write_text(''.join(json.dumps(row, ensure_ascii=False) + '\n' for row in rows))
+    path.write_text(''.join(json.dumps(row, ensure_ascii=False) + '\n' for row in rows), encoding='utf-8', newline='\n')
 
 
 def available(proof):
@@ -62,7 +62,7 @@ def main():
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     base = verifier.OUT
-    reviews = {r['event_key']: r for r in json.loads((base / 'event_reviews_DO_NOT_PROMPT.json').read_text())}
+    reviews = {r['event_key']: r for r in json.loads((base / 'event_reviews_DO_NOT_PROMPT.json').read_text(encoding='utf-8'))}
     names = dict(train='train', validation='validation', followup='epoch2_followup_test')
     inputs = {name: base / f'{alias}.jsonl' for name, alias in names.items()}
     splits = {name: read_jsonl(path) for name, path in inputs.items()}
@@ -92,7 +92,7 @@ def main():
     manifest = dict(commit=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
                     inputs={k: hashlib.sha256(v.read_bytes()).hexdigest() for k, v in inputs.items()},
                     counts=counts, training_overlap_exclusions=excluded, rejected=rejected)
-    (args.output / 'provenance.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    (args.output / 'provenance.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8', newline='\n')
     if counts['followup'] != len(splits['followup']):
         raise ValueError('All frozen follow-up questions must have packets')
 
