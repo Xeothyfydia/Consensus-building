@@ -121,3 +121,7 @@ The Bulgarian presidential election passed native-rule, dated background, native
 ## Post-April ForecastBench exports
 
 The post-April all-events CSV contains 2,976 venue IDs, all present in the earlier upload. Its rich CSV repeats 100 of these IDs. The 35 cross-platform pairs include 31 uploader-flagged duplicate pairs and are comparison leads. Eleven questions not previously admitted passed individual verification, including Linux desktop share, U.S.–India trade, OPEC membership, the GPQA benchmark, and Starlink availability in South Africa. They use native Metaculus crowd histories, operative rules, final settlements, and dated background sources. All eleven were assigned to the training split, which now contains 239 questions. The validation, test, and frozen epoch-2 follow-up files are byte-identical to the prior versions. The California SB 253/SB 261 candidate still needs adequate dated background.
+
+### Further post-April training intake
+
+Added 10 verified questions to training, bringing the training split to 249. All additions have native Metaculus crowd history, operative criteria and fine print, final settlement, and pre-cutoff background. Added venue IDs: `metaculus:40281`, `metaculus:43360`, `metaculus:44239`, `metaculus:43900`, `metaculus:41805`, `metaculus:44241`, `metaculus:43435`, `metaculus:40238`, `metaculus:43853`, `metaculus:43479`. The California climate disclosure and Brookmont catastrophe-bond ETF questions remain outside the verified exports.
