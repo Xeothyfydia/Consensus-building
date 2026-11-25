@@ -1,8 +1,8 @@
 # Epoch-2 follow-up coverage
 
-The target is 40 fresh questions for comparison with the frozen +0.221 log-odds shift. The follow-up holds 17 verified questions across 16 recorded event families. The original model-development and diagnostic test splits are frozen at commit `fc79add` (301 records).
+The target is 40 fresh questions for comparison with the frozen +0.221 log-odds shift. The follow-up holds 40 verified questions across 39 recorded event families. The original model-development and diagnostic test splits are frozen at commit `fc79add` (301 records).
 
-Of the 12 pending records, only Karen Bass’s reelection has a family ID absent from the frozen splits, and it overlaps the underlying mayoral runoff in those splits. Additional independent candidates with public pre-resolution crowd probabilities are necessary to reach 40.
+The 40-question follow-up target is met. Newly selected families were compared with the frozen 301-record splits, and original platform prices and rules were checked for each admission.
 
 The election-emergency, Carlson, and coup questions were already included in the optional expanded training snapshot. Their follow-up scores are only a holdout for the original frozen checkpoint and baseline.
 
@@ -17,3 +17,7 @@ The uploaded ForecastBench collection yielded the September U.S.–Canada bilate
 The uploaded ForecastBench Bulgaria presidential-election contract adds one family. Iliana Yotova’s Kalshi Yes midpoint was 90.95% at 2026-10-10 00:00 UTC. Kalshi finalized Yes, and Bulgaria’s electoral commission declared her elected after the November 1 runoff. The upload’s 89% daily observation is retained in the audit.
 
 Two further ForecastBench additions use native Metaculus histories. The August 30-year U.S. Treasury yield threshold question had an 80% Yes community forecast at the chosen cutoff. The Monsanto v. Durnell decision question had a 60% Yes native community forecast, with the uploaded 55% daily snapshot kept in the audit. Both settled Yes on Metaculus. Monsanto shares a family with the provisional BTF-3 row and counts once in the follow-up.
+
+The final expansion added 23 questions from the uploaded ForecastBench collection. It includes market and economic indicators, technology products and filings, and political and regulatory events. The native Metaculus rule and its fine print are retained together for these uploads. Forecast values are sourced from native history at the selected pre-resolution cutoff, with original uploaded daily values retained in the audit.
+
+Waymo service area remains pending. Waymo announced a staged May expansion, but the timestamp at which the qualifying public driverless area reached 1,200 square miles under the forecast’s methodology has not been established relative to the June 12 cutoff.

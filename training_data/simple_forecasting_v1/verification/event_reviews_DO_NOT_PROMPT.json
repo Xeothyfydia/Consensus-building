@@ -29198,5 +29198,1578 @@
     "limitations": [
       "Outcome evidence is the native final settlement. Native recency-weighted history gives 60% at the selected cutoff. The uploaded daily snapshot recorded 55%. The provisional BTF-3 version about the same case is part of the same underlying event family."
     ]
+  },
+  {
+    "event_key": "polymarket:0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8ec5f32eb1ef56d9bf60ff551f423dc2564f0f789233821dd65726cec6fc22a0",
+    "criteria_sha256": "5cdf5a657a05549c5aad7beb46c35d678420f7e7f00840ca173547e3a652ffbc",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-30T00:00:00Z",
+    "target_match_explanation": "The exact closed Polymarket condition ID and question title match the uploaded row. The full native operative language is included.",
+    "outcome_explanation": "The exact native contract is finalized with a terminal binary value matching the uploaded label.",
+    "background_sufficiency_explanation": "The timestamped revision supplies topic context before the forecast. The operative market rules supply the target condition.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-39120-1353540405",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353540405&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5123318df74a3bde7f852ec05fdafa452b840da3c6a9bc8c6383a7d3620263da.bin",
+        "payload_sha256": "5123318df74a3bde7f852ec05fdafa452b840da3c6a9bc8c6383a7d3620263da",
+        "retrieved_at_utc": "2026-11-24T07:30:11.524019+00:00",
+        "support_quotes": [
+          "Nvidia Corporation"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Nvidia",
+        "wiki_page_id": 39120,
+        "wiki_revision_id": 1353540405,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "39120",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353540405"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Nvidia is an American technology company. This market compares total equity market capitalization across public companies at the June 30 market close.",
+        "source_ids": [
+          "wiki-39120-1353540405"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-41cb1a6e8dfa",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/41cb1a6e8dfa3412b3a908a704215987b43f71604444295405da1688b9f9e268.bin",
+        "payload_sha256": "41cb1a6e8dfa3412b3a908a704215987b43f71604444295405da1688b9f9e268",
+        "retrieved_at_utc": "2026-11-24T07:30:50.566915+00:00",
+        "support_quotes": [
+          "0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "Nvidia is an American technology company. This market compares total equity market capitalization across public companies at the June 30 market close. [wiki-39120-1353540405]",
+    "limitations": [
+      "Uses native settlement and latest returned pre-cutoff price at the selected fidelity. The original CSV daily observation is retained in the audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a84cc51cdca8ab94f141a30051e394320f4f0b80217762870378b6bb1ae0c7f1",
+    "criteria_sha256": "5b74d6f8a38d8ee2b09cf5f63bc7042772a00bf3d1323114499f89d717e86f90",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T00:00:00Z",
+    "target_match_explanation": "The exact closed Polymarket condition ID and question title match the uploaded row. The full native operative language is included.",
+    "outcome_explanation": "The exact native contract is finalized with a terminal binary value matching the uploaded label.",
+    "background_sufficiency_explanation": "The timestamped revision supplies topic context before the forecast. The operative market rules supply the target condition.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-6206236-1353798616",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353798616&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/0f6be7ce77842918a0c90f8c526304d8f83ca01c411c66815c66753495d66c19.bin",
+        "payload_sha256": "0f6be7ce77842918a0c90f8c526304d8f83ca01c411c66815c66753495d66c19",
+        "retrieved_at_utc": "2026-11-24T07:30:12.003074+00:00",
+        "support_quotes": [
+          "Anthropic refused the [[United States Department of Defense]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Anthropic",
+        "wiki_page_id": 6206236,
+        "wiki_revision_id": 1353798616,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "6206236",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353798616"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical overview records a pre-cutoff dispute over the U.S. Defense Department’s proposed usage terms for Anthropic’s models. The market requires a qualifying commercial agreement for department use.",
+        "source_ids": [
+          "wiki-6206236-1353798616"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-18e79c299dbd",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/18e79c299dbd91780a6bca8cb90d7a3896fcd262afc4410402f8aa2101f34c64.bin",
+        "payload_sha256": "18e79c299dbd91780a6bca8cb90d7a3896fcd262afc4410402f8aa2101f34c64",
+        "retrieved_at_utc": "2026-11-24T07:30:51.436178+00:00",
+        "support_quotes": [
+          "0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The historical overview records a pre-cutoff dispute over the U.S. Defense Department’s proposed usage terms for Anthropic’s models. The market requires a qualifying commercial agreement for department use. [wiki-6206236-1353798616]",
+    "limitations": [
+      "Uses native settlement and latest returned pre-cutoff price at the selected fidelity. The original CSV daily observation is retained in the audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1bb7db272638f35dac68a7d204e64fee69f9142d0e603804452ca355e592c373",
+    "criteria_sha256": "421153c0756436b90f40d44334b33bbf3bfca082c8daca6e92615a141501c972",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-12T00:00:00Z",
+    "target_match_explanation": "The exact closed Polymarket condition ID and question title match the uploaded row. The full native operative language is included.",
+    "outcome_explanation": "The exact native contract is finalized with a terminal binary value matching the uploaded label.",
+    "background_sufficiency_explanation": "The timestamped revision supplies topic context before the forecast. The operative market rules supply the target condition.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-832774-1356618722",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1356618722&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5d383633763906a1223faab179b4aa799e84a92ebda9616bbfe3301ce23a01ae.bin",
+        "payload_sha256": "5d383633763906a1223faab179b4aa799e84a92ebda9616bbfe3301ce23a01ae",
+        "retrieved_at_utc": "2026-11-24T07:30:12.828720+00:00",
+        "support_quotes": [
+          "is a private American"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "SpaceX",
+        "wiki_page_id": 832774,
+        "wiki_revision_id": 1356618722,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "832774",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1356618722"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff company overview describes SpaceX as a private American spaceflight and telecommunications company. The market requires an actual initial public offering, which means a first sale of listed stock to the public.",
+        "source_ids": [
+          "wiki-832774-1356618722"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8e1f4446bb1a",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/8e1f4446bb1a7ad927c09c3413447f2eccbc182ade8dda8a2c00078f6585ae6a.bin",
+        "payload_sha256": "8e1f4446bb1a7ad927c09c3413447f2eccbc182ade8dda8a2c00078f6585ae6a",
+        "retrieved_at_utc": "2026-11-24T07:30:52.242940+00:00",
+        "support_quotes": [
+          "0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff company overview describes SpaceX as a private American spaceflight and telecommunications company. The market requires an actual initial public offering, which means a first sale of listed stock to the public. [wiki-832774-1356618722]",
+    "limitations": [
+      "Uses native settlement and latest returned pre-cutoff price at the selected fidelity. The original CSV daily observation is retained in the audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fce03287b4b767f4463f85eae171c9b039965ba6434a8dd0045acdddc94dc9af",
+    "criteria_sha256": "532f0527074f2fcb09ae737895cce220df7f6cfce21bbc55e979d753b69cad85",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-23T00:00:00Z",
+    "target_match_explanation": "The exact closed Polymarket condition ID and question title match the uploaded row. The full native operative language is included.",
+    "outcome_explanation": "The exact native contract is finalized with a terminal binary value matching the uploaded label.",
+    "background_sufficiency_explanation": "The timestamped revision supplies topic context before the forecast. The operative market rules supply the target condition.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-8841749-1355076737",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1355076737&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a349ef897d2b8dfa0adc30c6ee47936210674a062ce4ebb6ddd3fe42d0770f94.bin",
+        "payload_sha256": "a349ef897d2b8dfa0adc30c6ee47936210674a062ce4ebb6ddd3fe42d0770f94",
+        "retrieved_at_utc": "2026-11-24T07:30:13.303719+00:00",
+        "support_quotes": [
+          "Line of smartphones by Apple"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "IPhone",
+        "wiki_page_id": 8841749,
+        "wiki_revision_id": 1355076737,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "8841749",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1355076737"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical overview identifies the iPhone as Apple’s smartphone line. The contract requires a qualifying foldable Apple smartphone to be made available for purchase by the public.",
+        "source_ids": [
+          "wiki-8841749-1355076737"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dbb4cb49c060",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/dbb4cb49c060f2d40acdced5716f76cae900698608db30b7301d125b6de1295d.bin",
+        "payload_sha256": "dbb4cb49c060f2d40acdced5716f76cae900698608db30b7301d125b6de1295d",
+        "retrieved_at_utc": "2026-11-24T07:30:52.923688+00:00",
+        "support_quotes": [
+          "0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The historical overview identifies the iPhone as Apple’s smartphone line. The contract requires a qualifying foldable Apple smartphone to be made available for purchase by the public. [wiki-8841749-1355076737]",
+    "limitations": [
+      "Uses native settlement and latest returned pre-cutoff price at the selected fidelity. The original CSV daily observation is retained in the audit."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-24",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "36921b00cf31214ac25080028c958b4df563cbabc04d60c00496050a462f056c",
+    "criteria_sha256": "c9bad6a6560b6b5484c7b23c85e3002170d5b6acbe0469018190a26f8d80f49a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-01T00:00:00Z",
+    "target_match_explanation": "The exact closed Polymarket condition ID and question title match the uploaded row. The full native operative language is included.",
+    "outcome_explanation": "The exact native contract is finalized with a terminal binary value matching the uploaded label.",
+    "background_sufficiency_explanation": "The timestamped revision supplies topic context before the forecast. The operative market rules supply the target condition.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-68695418-1352747044",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352747044&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7fb3275c53e115b342744dd7d6945b9068e390c47cdfa50ac470519288e66884.bin",
+        "payload_sha256": "7fb3275c53e115b342744dd7d6945b9068e390c47cdfa50ac470519288e66884",
+        "retrieved_at_utc": "2026-11-24T07:32:37.548755+00:00",
+        "support_quotes": [
+          "blockchain"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Solana (blockchain platform)",
+        "wiki_page_id": 68695418,
+        "wiki_revision_id": 1352747044,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68695418",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352747044"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff source identifies Solana as a blockchain platform. The market tracks whether the specified Binance SOL/USDT series sets a new intraminute high.",
+        "source_ids": [
+          "wiki-68695418-1352747044"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-12bcba2272f4",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/12bcba2272f489932763b8739d3e205884733dbbb404ebb5770aa00e56e1b7a2.bin",
+        "payload_sha256": "12bcba2272f489932763b8739d3e205884733dbbb404ebb5770aa00e56e1b7a2",
+        "retrieved_at_utc": "2026-11-24T07:30:55.053092+00:00",
+        "support_quotes": [
+          "0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff source identifies Solana as a blockchain platform. The market tracks whether the specified Binance SOL/USDT series sets a new intraminute high. [wiki-68695418-1352747044]",
+    "limitations": [
+      "Uses native settlement and latest returned pre-cutoff price at the selected fidelity. The original CSV daily observation is retained in the audit."
+    ]
+  },
+  {
+    "event_key": "metaculus:41206",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4896a0143ec6026fd58eb64667506c715ad2a2f6e62eb5d325c5aa6bfbee6654",
+    "criteria_sha256": "17903470c5182c011a834fd5d7d1ffa634df399272ed58329ff902992a0075ab",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-6206236-1353798616",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1353798616&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/0f6be7ce77842918a0c90f8c526304d8f83ca01c411c66815c66753495d66c19.bin",
+        "payload_sha256": "0f6be7ce77842918a0c90f8c526304d8f83ca01c411c66815c66753495d66c19",
+        "retrieved_at_utc": "2026-11-24T07:30:12.003074+00:00",
+        "support_quotes": [
+          "has developed a range of"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Anthropic",
+        "wiki_page_id": 6206236,
+        "wiki_revision_id": 1353798616,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "6206236",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1353798616"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated company overview describes Anthropic as a developer of the Claude model family. This question concerns filing a public registration statement for Anthropic or a qualifying subsidiary.",
+        "source_ids": [
+          "wiki-6206236-1353798616"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b5f98cf699a2",
+        "source_url": "https://www.metaculus.com/questions/41206/",
+        "payload_file": "work/simple_forecasting/verification_sources/b5f98cf699a215d4badb10685a9e7ce797b6d7853c79d26aee158db53bd226d2.bin",
+        "payload_sha256": "b5f98cf699a215d4badb10685a9e7ce797b6d7853c79d26aee158db53bd226d2",
+        "retrieved_at_utc": "2026-11-24T07:29:45.145336+00:00",
+        "support_quotes": [
+          "Will Anthropic file an initial registration statement (S-1) with the SEC to launch an IPO, before July 1, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The dated company overview describes Anthropic as a developer of the Claude model family. This question concerns filing a public registration statement for Anthropic or a qualifying subsidiary. [wiki-6206236-1353798616]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43841",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "24056e4e0d91232ba1823dce90f9753711cb997f04fde79cd1383c5697b4117f",
+    "criteria_sha256": "3d9cfa60602ee672fe566607d03a6ba3216a210cdc994491e2e44ffbe9af8dcb",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-48795986-1367554899",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367554899&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/208ec11fdc5383615da8af709282b306ad2c31c0fa10fdf7e474dd4e96a24f01.bin",
+        "payload_sha256": "208ec11fdc5383615da8af709282b306ad2c31c0fa10fdf7e474dd4e96a24f01",
+        "retrieved_at_utc": "2026-11-25T00:55:58.285210+00:00",
+        "support_quotes": [
+          "American artificial intelligence company"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "OpenAI",
+        "wiki_page_id": 48795986,
+        "wiki_revision_id": 1367554899,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "48795986",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367554899"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff company overview identifies OpenAI as an artificial intelligence company. The question requires a public SEC filing for OpenAI or an eligible subsidiary, as defined by the native rules.",
+        "source_ids": [
+          "wiki-48795986-1367554899"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7a1f51c5a398",
+        "source_url": "https://www.metaculus.com/questions/43841/",
+        "payload_file": "work/simple_forecasting/verification_sources/7a1f51c5a398e04eb88aaf817b6ce9ca41d9f2830f0f1c001b8958b2c46ac03e.bin",
+        "payload_sha256": "7a1f51c5a398e04eb88aaf817b6ce9ca41d9f2830f0f1c001b8958b2c46ac03e",
+        "retrieved_at_utc": "2026-11-24T07:29:45.809194+00:00",
+        "support_quotes": [
+          "Will OpenAI publicly file an initial registration statement (S-1) with the SEC to launch an IPO, before September 1, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff company overview identifies OpenAI as an artificial intelligence company. The question requires a public SEC filing for OpenAI or an eligible subsidiary, as defined by the native rules. [wiki-48795986-1367554899]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43525",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6e6b624303b8f37226d4eea50bde0f1057b433d9cc2032f5e9cfb769022187fa",
+    "criteria_sha256": "3847f32a55ce07e56360868befb904913a54a1af843b5ffae12c04d6ea447205",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81396399-1352516697",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1352516697&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/8a69cc4075ef2aa0281a4716b477a057dd497051618106298f687fd855289550.bin",
+        "payload_sha256": "8a69cc4075ef2aa0281a4716b477a057dd497051618106298f687fd855289550",
+        "retrieved_at_utc": "2026-11-25T00:55:58.993959+00:00",
+        "support_quotes": [
+          "AI web browser developed by OpenAI"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "ChatGPT Atlas",
+        "wiki_page_id": 81396399,
+        "wiki_revision_id": 1352516697,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81396399",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1352516697"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated product overview identifies Atlas as a web browser developed by OpenAI. The forecast tracks a public Windows release, subject to the native rollout and product-equivalence rules.",
+        "source_ids": [
+          "wiki-81396399-1352516697"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-871c3aef2edd",
+        "source_url": "https://www.metaculus.com/questions/43525/",
+        "payload_file": "work/simple_forecasting/verification_sources/871c3aef2eddf2da546733472383d1d3c4297f2f5f90c89205d2534e1b346f24.bin",
+        "payload_sha256": "871c3aef2eddf2da546733472383d1d3c4297f2f5f90c89205d2534e1b346f24",
+        "retrieved_at_utc": "2026-11-24T07:29:47.247909+00:00",
+        "support_quotes": [
+          "Will OpenAI's ChatGPT Atlas browser be released for Windows before September 1, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The dated product overview identifies Atlas as a web browser developed by OpenAI. The forecast tracks a public Windows release, subject to the native rollout and product-equivalence rules. [wiki-81396399-1352516697]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:44244",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2b5f6301472346bc9b3ecc74311e8b7f16f1a1b5900c72c123543852b4c29534",
+    "criteria_sha256": "bdbb06357f7c6da8092851f63c69b8b66629c4c95ffa14c1838aa2be7691b487",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-47361-1366777997",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1366777997&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/724f86a6009c7166e6f56b55257d68eaec843feaf906386c90962e7e54d01a27.bin",
+        "payload_sha256": "724f86a6009c7166e6f56b55257d68eaec843feaf906386c90962e7e54d01a27",
+        "retrieved_at_utc": "2026-11-25T00:55:59.519261+00:00",
+        "support_quotes": [
+          "American stock market index composed of 30 industry leaders"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Dow Jones Industrial Average",
+        "wiki_page_id": 47361,
+        "wiki_revision_id": 1366777997,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "47361",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1366777997"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff index overview identifies the Dow as a stock index of 30 companies. The target is an announced removal of a specified component during July or August.",
+        "source_ids": [
+          "wiki-47361-1366777997"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ea973c0bd40d",
+        "source_url": "https://www.metaculus.com/questions/44244/",
+        "payload_file": "work/simple_forecasting/verification_sources/ea973c0bd40d0a75289f1bc7a905b39ca2095ae004304fd12b79483bd3a4eaac.bin",
+        "payload_sha256": "ea973c0bd40d0a75289f1bc7a905b39ca2095ae004304fd12b79483bd3a4eaac",
+        "retrieved_at_utc": "2026-11-24T07:29:47.642623+00:00",
+        "support_quotes": [
+          "Will another company get dropped from the Dow Jones Industrial Average in July or August 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff index overview identifies the Dow as a stock index of 30 companies. The target is an announced removal of a specified component during July or August. [wiki-47361-1366777997]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43991",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "076e7bb5a0a466c38856fee5a000f29ee2f495719fe9c461dc237fc32661a09e",
+    "criteria_sha256": "a4a6284fa6351dab5e048cbc72ea5238439a1798a78ebbf2a31301d9c834b43a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-08T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-572897-1360829221",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360829221&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/7ded05f73c12bd363911b5e5ea9e842f46e151f1fc1adf9239356899b230caec.bin",
+        "payload_sha256": "7ded05f73c12bd363911b5e5ea9e842f46e151f1fc1adf9239356899b230caec",
+        "retrieved_at_utc": "2026-11-25T00:56:00.117229+00:00",
+        "support_quotes": [
+          "French lawyer and politician"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Marine Le Pen",
+        "wiki_page_id": 572897,
+        "wiki_revision_id": 1360829221,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "572897",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360829221"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical biography identifies Marine Le Pen as a French politician. This question concerns her legal eligibility at the stated checkpoint, not whether she chooses to run.",
+        "source_ids": [
+          "wiki-572897-1360829221"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6b25024ce9a3",
+        "source_url": "https://www.metaculus.com/questions/43991/",
+        "payload_file": "work/simple_forecasting/verification_sources/6b25024ce9a3053986dfcc96439548563e47d736113b2b15d153f3fa5313aa2f.bin",
+        "payload_sha256": "6b25024ce9a3053986dfcc96439548563e47d736113b2b15d153f3fa5313aa2f",
+        "retrieved_at_utc": "2026-11-24T07:29:48.125986+00:00",
+        "support_quotes": [
+          "On July 8, 2026, will Marine Le Pen be ineligible to run in the 2027 French presidential election?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The historical biography identifies Marine Le Pen as a French politician. This question concerns her legal eligibility at the stated checkpoint, not whether she chooses to run. [wiki-572897-1360829221]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43502",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7e210ac294280f109bd13e22b2492197fe97b174ccd05b01bf18a3a7bb6fb3db",
+    "criteria_sha256": "3ee56aa1d28957b3673e7e3b6543e77d7568ded0e5c01053fbd71a7c19617fb3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-28249265-1360619806",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1360619806&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/c401d8f0d5d163511072e5ae38d252f736df0295ce7376d65bb1f27a099e8c65.bin",
+        "payload_sha256": "c401d8f0d5d163511072e5ae38d252f736df0295ce7376d65bb1f27a099e8c65",
+        "retrieved_at_utc": "2026-11-25T00:57:47.032612+00:00",
+        "support_quotes": [
+          "Bitcoin"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Bitcoin",
+        "wiki_page_id": 28249265,
+        "wiki_revision_id": 1360619806,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "28249265",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1360619806"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The archived overview identifies Bitcoin as a cryptocurrency. The market quantifies a dollar price threshold within the given window.",
+        "source_ids": [
+          "wiki-28249265-1360619806"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2c805d0e9f50",
+        "source_url": "https://www.metaculus.com/questions/43502/",
+        "payload_file": "work/simple_forecasting/verification_sources/2c805d0e9f50c30e9382533e9a96c3460d76a31f72e497827f72aeb6af486d94.bin",
+        "payload_sha256": "2c805d0e9f50c30e9382533e9a96c3460d76a31f72e497827f72aeb6af486d94",
+        "retrieved_at_utc": "2026-11-25T00:57:46.047659+00:00",
+        "support_quotes": [
+          "Will Bitcoin trade above $120,000 before August 1, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The archived overview identifies Bitcoin as a cryptocurrency. The market quantifies a dollar price threshold within the given window. [wiki-28249265-1360619806]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:36871",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d7f888453a1b5461041d0120955e58a5bb4030089026519b538bd4f32a9e52c5",
+    "criteria_sha256": "91fdd0bb82b2e4b2f3b5ddbe101f1c559a0ab9e77f987c46d0a650554960a969",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-57437562-1358355750",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358355750&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a4fcf681450e45d17c01f1294539a761c191032de6feb2bc375fc3656fb742fd.bin",
+        "payload_sha256": "a4fcf681450e45d17c01f1294539a761c191032de6feb2bc375fc3656fb742fd",
+        "retrieved_at_utc": "2026-11-25T00:57:59.045693+00:00",
+        "support_quotes": [
+          "Stablecoin"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Stablecoin",
+        "wiki_page_id": 57437562,
+        "wiki_revision_id": 1358355750,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "57437562",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358355750"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The archived overview describes stablecoins as cryptocurrencies designed to track a reference asset. The forecast asks about the combined market capitalization of two specified stablecoins.",
+        "source_ids": [
+          "wiki-57437562-1358355750"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f49273e99f0d",
+        "source_url": "https://www.metaculus.com/questions/36871/",
+        "payload_file": "work/simple_forecasting/verification_sources/f49273e99f0dd589824397254a0688612dd2d8b23a09ed4763a142e1e683ea34.bin",
+        "payload_sha256": "f49273e99f0dd589824397254a0688612dd2d8b23a09ed4763a142e1e683ea34",
+        "retrieved_at_utc": "2026-11-25T00:57:58.368968+00:00",
+        "support_quotes": [
+          "Will the market capitalization for USDT & USDC stablecoins surpass $300 billion USD by June 30, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The archived overview describes stablecoins as cryptocurrencies designed to track a reference asset. The forecast asks about the combined market capitalization of two specified stablecoins. [wiki-57437562-1358355750]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:38940",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5093b7c7d3759051f576686252830b4cc5a8b3d9c23b0603a935d54a53e1a925",
+    "criteria_sha256": "c0955da5d9a718293d45824d8ce24d063b159bf07beab9eefda64a03e68a6274",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-01T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-39270413-1358654071",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358654071&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/80c4a110342692d65de74d68f6117f306ff1952d3c1540edd61493596f7a2c58.bin",
+        "payload_sha256": "80c4a110342692d65de74d68f6117f306ff1952d3c1540edd61493596f7a2c58",
+        "retrieved_at_utc": "2026-11-25T00:58:11.484322+00:00",
+        "support_quotes": [
+          "recognition"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "International recognition of Palestine",
+        "wiki_page_id": 39270413,
+        "wiki_revision_id": 1358654071,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "39270413",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358654071"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The archived overview describes recognition of Palestinian statehood by individual countries. The question measures the fraction of EU member states giving recognition by its deadline.",
+        "source_ids": [
+          "wiki-39270413-1358654071"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-41991be94d3b",
+        "source_url": "https://www.metaculus.com/questions/38940/",
+        "payload_file": "work/simple_forecasting/verification_sources/41991be94d3b17e92a3ba79bac83cffccab15c283ffd4a090ab5bc44ebe4433f.bin",
+        "payload_sha256": "41991be94d3b17e92a3ba79bac83cffccab15c283ffd4a090ab5bc44ebe4433f",
+        "retrieved_at_utc": "2026-11-25T00:58:10.713356+00:00",
+        "support_quotes": [
+          "Will over 2/3 of EU member states recognize Palestinian statehood before July 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The archived overview describes recognition of Palestinian statehood by individual countries. The question measures the fraction of EU member states giving recognition by its deadline. [wiki-39270413-1358654071]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43490",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f5635dd9dacecd63ee1979d0b93802fdf8bd3515303c65fbd012720f6059cfd3",
+    "criteria_sha256": "9da05757d10f6be927e5daa2f1cf45afc8d1ff6d3d0cf7b7c7ee204ba7e16c26",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81171803-1377929436",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1377929436&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a75f6b0d94e3e2fe108f34d0a3ab227c8dd733369f13d08a310e0a389dbb8a3d.bin",
+        "payload_sha256": "a75f6b0d94e3e2fe108f34d0a3ab227c8dd733369f13d08a310e0a389dbb8a3d",
+        "retrieved_at_utc": "2026-11-25T00:58:23.911204+00:00",
+        "support_quotes": [
+          "Amendment 3"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Missouri Amendment 3",
+        "wiki_page_id": 81171803,
+        "wiki_revision_id": 1377929436,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81171803",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1377929436"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The archived overview identifies Missouri Amendment 3 as a ballot measure. Its result is distinct from other Missouri races and previous abortion-rights ballot measures.",
+        "source_ids": [
+          "wiki-81171803-1377929436"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-546938d40602",
+        "source_url": "https://www.metaculus.com/questions/43490/",
+        "payload_file": "work/simple_forecasting/verification_sources/546938d406024cc4d0fb2b28726910a089632dcead05d0a3e55561d9659e4e5e.bin",
+        "payload_sha256": "546938d406024cc4d0fb2b28726910a089632dcead05d0a3e55561d9659e4e5e",
+        "retrieved_at_utc": "2026-11-25T00:58:23.388297+00:00",
+        "support_quotes": [
+          "Will Missouri's 2026 Amendment 3 pass, repealing the 2024 abortion-rights protections?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The archived overview identifies Missouri Amendment 3 as a ballot measure. Its result is distinct from other Missouri races and previous abortion-rights ballot measures. [wiki-81171803-1377929436]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPACEXCOUNT-26AUG-14",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "589cf5fc4af31a249ebd8a4ee41d824e44f6bf730be14e803a5096a5970d4d60",
+    "criteria_sha256": "a3b3af6e2b1fb82d4029488b8d0a8aa7bba154519b9af73cd6c23010394f6fc1",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-37574004-1370360978",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1370360978&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/44f6668749fc9fc68d5c3563b28bd522d517335781fed47a0b30b9a40b1065f7.bin",
+        "payload_sha256": "44f6668749fc9fc68d5c3563b28bd522d517335781fed47a0b30b9a40b1065f7",
+        "retrieved_at_utc": "2026-11-24T07:32:39.431449+00:00",
+        "support_quotes": [
+          "Falcon 9 and Falcon Heavy"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "List of Falcon 9 and Falcon Heavy launches",
+        "wiki_page_id": 37574004,
+        "wiki_revision_id": 1370360978,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "37574004",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1370360978"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff reference lists SpaceX Falcon-family launches. The contract uses its specified definition for counting SpaceX launches during August.",
+        "source_ids": [
+          "wiki-37574004-1370360978"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSPACEXCOUNT-26AUG-14",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSPACEXCOUNT-26AUG-14",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/142af5305986be129153746c7c90df6f564be08c3d0535992915842b27df466c.bin",
+        "payload_sha256": "142af5305986be129153746c7c90df6f564be08c3d0535992915842b27df466c",
+        "retrieved_at_utc": "2026-11-25T00:59:15.917062+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXSPACEXCOUNT-26AUG-14",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff reference lists SpaceX Falcon-family launches. The contract uses its specified definition for counting SpaceX launches during August. [wiki-37574004-1370360978]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXU3-26AUG-T4.0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6ab9ba1778765a2d7f68729d1bf7abc2f42a590a7886b5ca4a0c6b9501cd5a78",
+    "criteria_sha256": "34e8bb7cc638f47a1724cdd8de351f56c7876f54e29ca408a4698ee179addbab",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-04T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-28688759-1367074525",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367074525&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/70b8be78ce5eabb55847de805d1158d924b160e6591548fab2d1718652886d82.bin",
+        "payload_sha256": "70b8be78ce5eabb55847de805d1158d924b160e6591548fab2d1718652886d82",
+        "retrieved_at_utc": "2026-11-25T00:59:18.957195+00:00",
+        "support_quotes": [
+          "unemployment"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Unemployment in the United States",
+        "wiki_page_id": 28688759,
+        "wiki_revision_id": 1367074525,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "28688759",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367074525"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff overview describes U.S. unemployment statistics. This target tracks the official August U-3 rate, using the stated threshold.",
+        "source_ids": [
+          "wiki-28688759-1367074525"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXU3-26AUG-T4.0",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXU3-26AUG-T4.0",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/135a042a7d5c1a80dc2774670ce41218092fe8f20389b40a50ca4e5e1e912a1b.bin",
+        "payload_sha256": "135a042a7d5c1a80dc2774670ce41218092fe8f20389b40a50ca4e5e1e912a1b",
+        "retrieved_at_utc": "2026-11-25T00:59:18.110270+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXU3-26AUG-T4.0",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff overview describes U.S. unemployment statistics. This target tracks the official August U-3 rate, using the stated threshold. [wiki-28688759-1367074525]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXWTI-26NOV03-T79.99",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "35d4938c2620ee28a50ba5bdf17441ee15b4cbfd5da93b46a1fc9973eda72f2f",
+    "criteria_sha256": "940f770c494e1f410a88e0a6447a9b7df9437847d3ad2589513aeb5fc1fe1048",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-797304-1347451210",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1347451210&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/eecf41d9be91122a988e8d14839770c385af882d26635da4b116536a2ec6d103.bin",
+        "payload_sha256": "eecf41d9be91122a988e8d14839770c385af882d26635da4b116536a2ec6d103",
+        "retrieved_at_utc": "2026-11-25T00:56:01.364297+00:00",
+        "support_quotes": [
+          "benchmark"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "West Texas Intermediate",
+        "wiki_page_id": 797304,
+        "wiki_revision_id": 1347451210,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "797304",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1347451210"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated overview identifies West Texas Intermediate as a benchmark grade of oil. The question targets the specified front-month futures settlement on November 3.",
+        "source_ids": [
+          "wiki-797304-1347451210"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXWTI-26NOV03-T79.99",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXWTI-26NOV03-T79.99",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/02f026151eceadca69e261b4f1abe690f6fdb0026cb43540c8a0dc0a835e3222.bin",
+        "payload_sha256": "02f026151eceadca69e261b4f1abe690f6fdb0026cb43540c8a0dc0a835e3222",
+        "retrieved_at_utc": "2026-11-25T00:59:19.402185+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXWTI-26NOV03-T79.99",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The dated overview identifies West Texas Intermediate as a benchmark grade of oil. The question targets the specified front-month futures settlement on November 3. [wiki-797304-1347451210]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSP500ADDQ-26SEP30-BE",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1bd57ad74956f239d02d66ab7fa6d5974c17e00ee2378a5199594efa9742649a",
+    "criteria_sha256": "28e1195c7b19939babead04827da1abc5a26fd6f9e91c679d041de82a6bf789b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-08T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-26328237-1366445143",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1366445143&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/9ee34a5f792ed8b9bf3e781dbc17aba96c1e5718fd334aca059b3dc757cc853a.bin",
+        "payload_sha256": "9ee34a5f792ed8b9bf3e781dbc17aba96c1e5718fd334aca059b3dc757cc853a",
+        "retrieved_at_utc": "2026-11-25T00:59:20.879613+00:00",
+        "support_quotes": [
+          "Bloom Energy"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Bloom Energy",
+        "wiki_page_id": 26328237,
+        "wiki_revision_id": 1366445143,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "26328237",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1366445143"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated overview identifies Bloom Energy as a company. The market asks whether it is added to the S&P 500 in the stated quarter.",
+        "source_ids": [
+          "wiki-26328237-1366445143"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSP500ADDQ-26SEP30-BE",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSP500ADDQ-26SEP30-BE",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/ca81e2ea7ea2b00c3ced952ae918ed222bde5cf2937049620365745bc4aac34f.bin",
+        "payload_sha256": "ca81e2ea7ea2b00c3ced952ae918ed222bde5cf2937049620365745bc4aac34f",
+        "retrieved_at_utc": "2026-11-25T00:59:20.139509+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXSP500ADDQ-26SEP30-BE",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The dated overview identifies Bloom Energy as a company. The market asks whether it is added to the S&P 500 in the stated quarter. [wiki-26328237-1366445143]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXBRENTMON-26AUG3117-T84.99",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c83316f9fe8322e7fef2ec036fdb0e3e756ea1b419440a9d77874c099a8b3c50",
+    "criteria_sha256": "4077ae30f862d0a054f33335ae7e9188f4753283c06878af7161d95de9780da9",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-31T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-1150532-1358979997",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1358979997&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3781de83f8c7772bb7575849dcc821a2dbf1d073a872354779cebef6f3afd381.bin",
+        "payload_sha256": "3781de83f8c7772bb7575849dcc821a2dbf1d073a872354779cebef6f3afd381",
+        "retrieved_at_utc": "2026-11-25T00:56:01.770263+00:00",
+        "support_quotes": [
+          "benchmark"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Brent Crude",
+        "wiki_page_id": 1150532,
+        "wiki_revision_id": 1358979997,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "1150532",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1358979997"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical overview identifies Brent as an international crude-oil benchmark. The market uses the exact settlement definition and August endpoint.",
+        "source_ids": [
+          "wiki-1150532-1358979997"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBRENTMON-26AUG3117-T84.99",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBRENTMON-26AUG3117-T84.99",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/6463a41d30296f63bf48d8217df78ed65598bf6bb1a3768e8077ea5b88011da8.bin",
+        "payload_sha256": "6463a41d30296f63bf48d8217df78ed65598bf6bb1a3768e8077ea5b88011da8",
+        "retrieved_at_utc": "2026-11-25T00:59:21.100054+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXBRENTMON-26AUG3117-T84.99",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The historical overview identifies Brent as an international crude-oil benchmark. The market uses the exact settlement definition and August endpoint. [wiki-1150532-1358979997]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXGDP-26OCT30-T3.0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "606af0ebae8a5ca01def70b4871c2da735d92285f8c09bcb0da8bcac05b80c6e",
+    "criteria_sha256": "448837fb4380678b4d0b1ee20f5456f6766ca38a89505c436068f277559a9958",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-29T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-32022-1376370033",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376370033&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/b8616cb9351fd3421022574cb5e462b5f5194e2fa6f535d0d03a2eec18b5c14b.bin",
+        "payload_sha256": "b8616cb9351fd3421022574cb5e462b5f5194e2fa6f535d0d03a2eec18b5c14b",
+        "retrieved_at_utc": "2026-11-25T00:59:22.849637+00:00",
+        "support_quotes": [
+          "gross domestic product"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Economy of the United States",
+        "wiki_page_id": 32022,
+        "wiki_revision_id": 1376370033,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "32022",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376370033"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The dated economy overview describes U.S. GDP. The forecast targets the official quarterly real GDP change under the market rules.",
+        "source_ids": [
+          "wiki-32022-1376370033"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXGDP-26OCT30-T3.0",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXGDP-26OCT30-T3.0",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/6db499787f7b654e73d758e185cd68b6596716ecf7d23040e8db042576721f7d.bin",
+        "payload_sha256": "6db499787f7b654e73d758e185cd68b6596716ecf7d23040e8db042576721f7d",
+        "retrieved_at_utc": "2026-11-25T00:59:21.743456+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXGDP-26OCT30-T3.0",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The dated economy overview describes U.S. GDP. The forecast targets the official quarterly real GDP change under the market rules. [wiki-32022-1376370033]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPI-26OCT-T0.3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "da260a0ba70fb58a6d7724865de0a1488076f6fa7d0c75eaf9067672bc8d84ab",
+    "criteria_sha256": "3a619569a4bb44b2c077bb0ce4a0386042376c256cfb4d7250198b5471bde168",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-10T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-217152-1376660670",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376660670&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/92124c99a738917d8e4b0a9b906b8bc60c1c71f7d57f74f78846e02e83a58a39.bin",
+        "payload_sha256": "92124c99a738917d8e4b0a9b906b8bc60c1c71f7d57f74f78846e02e83a58a39",
+        "retrieved_at_utc": "2026-11-25T00:56:02.239033+00:00",
+        "support_quotes": [
+          "Consumer price index"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Consumer price index",
+        "wiki_page_id": 217152,
+        "wiki_revision_id": 1376660670,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "217152",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376660670"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The archived overview describes the consumer price index as a price-level statistic. The contract tracks the official October change under its specified threshold.",
+        "source_ids": [
+          "wiki-217152-1376660670"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPI-26OCT-T0.3",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPI-26OCT-T0.3",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/7cb1093a481c5a8f09f6eb5ba87c55b48949062fc541bb5635d4ce4d7f6f1fe1.bin",
+        "payload_sha256": "7cb1093a481c5a8f09f6eb5ba87c55b48949062fc541bb5635d4ce4d7f6f1fe1",
+        "retrieved_at_utc": "2026-11-25T00:59:23.275662+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXCPI-26OCT-T0.3",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The archived overview describes the consumer price index as a price-level statistic. The contract tracks the official October change under its specified threshold. [wiki-217152-1376660670]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPICOREYOY-26AUG-T2.1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "30a596b1cb97a93c0079c1625f89f18a246d7dcb718cfe723ee0faa0776c86eb",
+    "criteria_sha256": "cf66658ef6afd06713f912cc6ad3eb6ac0b88303561f8ed65cbd72bee47949cc",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-11T00:00:00Z",
+    "target_match_explanation": "The uploaded ticker is the exact native contract. The export includes the full primary and secondary rules.",
+    "outcome_explanation": "Native finalized binary settlement agrees with the uploaded label.",
+    "background_sufficiency_explanation": "The pinned historical overview establishes the measured variable in advance. The native rules specify the exact threshold and data source.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-2774497-1368558278",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1368558278&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/716cd5949a8b9628939d006a43d493c0becd064d38df8c230ff0825dc201d36f.bin",
+        "payload_sha256": "716cd5949a8b9628939d006a43d493c0becd064d38df8c230ff0825dc201d36f",
+        "retrieved_at_utc": "2026-11-25T00:59:24.821570+00:00",
+        "support_quotes": [
+          "Core inflation"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Core inflation",
+        "wiki_page_id": 2774497,
+        "wiki_revision_id": 1368558278,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "2774497",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1368558278"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The pre-cutoff overview describes core inflation as a measure excluding selected volatile prices. This target refers to the stated annual core CPI threshold for August.",
+        "source_ids": [
+          "wiki-2774497-1368558278"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICOREYOY-26AUG-T2.1",
+        "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICOREYOY-26AUG-T2.1",
+        "purpose": "outcome",
+        "payload_file": "work/simple_forecasting/verification_sources/78644aac56c9b7bd986e8c25cc393b9f54e727b3c5b6e5f351e4c2d17f19a775.bin",
+        "payload_sha256": "78644aac56c9b7bd986e8c25cc393b9f54e727b3c5b6e5f351e4c2d17f19a775",
+        "retrieved_at_utc": "2026-11-25T00:59:24.157233+00:00",
+        "content_type": "application/json",
+        "last_modified_claim": null,
+        "status": "retrieved_pending_body_review",
+        "support_quotes": [
+          "KXCPICOREYOY-26AUG-T2.1",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The pre-cutoff overview describes core inflation as a measure excluding selected volatile prices. This target refers to the stated annual core CPI threshold for August. [wiki-2774497-1368558278]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "polymarket:0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "42b68d0c1b9c047ec84788b9c7f220821f21a41c73946eef5077ea6c890a9183",
+    "criteria_sha256": "0127430184783db515a7ea9cfc81c97a4946e52e6b64a747868cda45a473b33e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-13T00:00:00Z",
+    "target_match_explanation": "The exact closed Polymarket condition ID and question title match the uploaded row. The full native operative language is included.",
+    "outcome_explanation": "The exact native contract is finalized with a terminal binary value matching the uploaded label.",
+    "background_sufficiency_explanation": "The timestamped revision supplies topic context before the forecast. The operative market rules supply the target condition.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-73363598-1376170765",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1376170765&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/e322d4ead41e837f6814f101a9431ed459416266cef8116ec008e94be7e24975.bin",
+        "payload_sha256": "e322d4ead41e837f6814f101a9431ed459416266cef8116ec008e94be7e24975",
+        "retrieved_at_utc": "2026-11-25T00:56:00.862656+00:00",
+        "support_quotes": [
+          "Google"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Google Gemini",
+        "wiki_page_id": 73363598,
+        "wiki_revision_id": 1376170765,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "73363598",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1376170765"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The historical product overview identifies Gemini as a Google AI product. The contract tracks general public availability of a qualifying Gemini 4.0 release.",
+        "source_ids": [
+          "wiki-73363598-1376170765"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d10db586efb2",
+        "source_url": "https://gamma-api.polymarket.com/markets?condition_ids=0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2&closed=true",
+        "payload_file": "work/simple_forecasting/verification_sources/d10db586efb2479ddad77542366009633c7027a9a52b481e3ed81a1258100d6c.bin",
+        "payload_sha256": "d10db586efb2479ddad77542366009633c7027a9a52b481e3ed81a1258100d6c",
+        "retrieved_at_utc": "2026-11-24T07:30:54.421516+00:00",
+        "support_quotes": [
+          "0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2",
+          "\"umaResolutionStatus\":\"resolved\""
+        ]
+      }
+    ],
+    "verified_background": "The historical product overview identifies Gemini as a Google AI product. The contract tracks general public availability of a qualifying Gemini 4.0 release. [wiki-73363598-1376170765]",
+    "limitations": [
+      "Uses native settlement and latest returned pre-cutoff price at the selected fidelity. The original CSV daily observation is retained in the audit."
+    ]
   }
 ]

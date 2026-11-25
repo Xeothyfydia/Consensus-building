@@ -1,6 +1,6 @@
 # Individually verified event subset
 
-354 questions verified; 15 excluded after review; 12 still pending. The 381-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
+377 questions verified; 15 excluded after review; 13 still pending. The 405-question provider-labelled edition remains a candidate inventory, not a claim that every event has passed this review.
 
 Each admitted event has a reviewed outcome source, exact settlement-criteria mapping, a conservative decisive-event bound, and source-supported factual background available before its single forecast date. Source bodies are hash-checked and quoted locators are checked against text freshly extracted from those bytes. Forecast inputs contain only background source links, never outcome links or resolution explanations. No checkpoint series or expert-reasoning target is required.
 
@@ -14,7 +14,7 @@ Historical governor context uses a raw Wikipedia revision published April 10, 20
 
 Documented calendar errata correct only the descriptive November 4 → November 3 sentence for the named 2026 House election, using 2 U.S.C. §7 and calendar arithmetic. The frozen original remains unchanged. Other rule differences stop review.
 
-Context coverage: {'event_specific_context': 61, 'minimal_incumbency_context': 70, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 2, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 14, 'historical_election_and_government_context': 95, 'primary_historical_turnout_context': 1, 'archived_campaign_and_poll_context': 7, 'archived_public_health_counter_and_primary_context': 1, 'historical_campaign_and_incumbency_context': 9, 'primary_prior_election_and_incumbency_context': 1, 'historical_referendum_criteria_and_legal_context': 2, 'historical_referendum_and_poll_context': 1, 'archived_election_and_party_context': 1, 'historical_conflict_and_ceasefire_context': 2, 'historical_cross_strait_and_conditional_context': 1, 'historical_cross_strait_context': 1, 'historical_candidate_and_election_context': 8, 'historical_nuclear_testing_and_treaty_context': 2, 'historical_duma_system_and_seat_context': 10, 'historical_bilateral_diplomatic_context': 1, 'historical_peace_negotiation_context': 1, 'historical_regional_parliament_context': 2, 'historical_federal_party_list_context': 1, 'historical_organization_and_disarmament_context': 1, 'historical_multinational_mission_context': 1, 'historical_official_capacity_context': 1, 'historical_nuclear_diplomacy_context': 1, 'historical_named_leadership_context': 1, 'historical_referendum_context': 1, 'historical_election_and_career_context': 14, 'historical_election_and_candidate_context': 1, 'historical_electoral_transition_and_delay_context': 1, 'historical_sanctions_and_military_threat_context': 1, 'historical_senior_and_technical_diplomacy_context': 1, 'historical_named_diplomatic_participation_context': 2, 'historical_impeachment_and_procedural_context': 1, 'historical_party_nomination_context': 1, 'primary_pre_forecast_safeguards_access_context': 1, 'historical_nuclear_testing_context': 1, 'historical_chamber_and_federation_context': 2, 'primary_pre_forecast_reconciliation_context': 1, 'historical_senator_absence_and_return_context': 1, 'historical_case_posture': 3}. Resolution evidence: {'primary_document': 25, 'native_platform_settlement': 301, 'primary_document_and_native_settlement': 21, 'credible_reporting': 7}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
+Context coverage: {'event_specific_context': 84, 'minimal_incumbency_context': 70, 'structural_election_context': 5, 'recent_vacancy_context': 1, 'appointment_context': 1, 'historical_governor_context': 13, 'candidate_and_redistricting_context': 2, 'candidate_and_governor_context': 3, 'primary_policy_and_macro_context': 14, 'historical_election_and_government_context': 95, 'primary_historical_turnout_context': 1, 'archived_campaign_and_poll_context': 7, 'archived_public_health_counter_and_primary_context': 1, 'historical_campaign_and_incumbency_context': 9, 'primary_prior_election_and_incumbency_context': 1, 'historical_referendum_criteria_and_legal_context': 2, 'historical_referendum_and_poll_context': 1, 'archived_election_and_party_context': 1, 'historical_conflict_and_ceasefire_context': 2, 'historical_cross_strait_and_conditional_context': 1, 'historical_cross_strait_context': 1, 'historical_candidate_and_election_context': 8, 'historical_nuclear_testing_and_treaty_context': 2, 'historical_duma_system_and_seat_context': 10, 'historical_bilateral_diplomatic_context': 1, 'historical_peace_negotiation_context': 1, 'historical_regional_parliament_context': 2, 'historical_federal_party_list_context': 1, 'historical_organization_and_disarmament_context': 1, 'historical_multinational_mission_context': 1, 'historical_official_capacity_context': 1, 'historical_nuclear_diplomacy_context': 1, 'historical_named_leadership_context': 1, 'historical_referendum_context': 1, 'historical_election_and_career_context': 14, 'historical_election_and_candidate_context': 1, 'historical_electoral_transition_and_delay_context': 1, 'historical_sanctions_and_military_threat_context': 1, 'historical_senior_and_technical_diplomacy_context': 1, 'historical_named_diplomatic_participation_context': 2, 'historical_impeachment_and_procedural_context': 1, 'historical_party_nomination_context': 1, 'primary_pre_forecast_safeguards_access_context': 1, 'historical_nuclear_testing_context': 1, 'historical_chamber_and_federation_context': 2, 'primary_pre_forecast_reconciliation_context': 1, 'historical_senator_absence_and_return_context': 1, 'historical_case_posture': 3}. Resolution evidence: {'primary_document': 25, 'native_platform_settlement': 324, 'primary_document_and_native_settlement': 21, 'credible_reporting': 7}. Minimal incumbency or map/vacancy context is not a complete campaign dossier.
 
 For California, prior-year official voter/certification documents establish the map-change context; their dated, fixed editions are the availability evidence, rather than a claim of a separately recovered Wayback capture.
 
@@ -378,6 +378,29 @@ Training is paused. Any later training should use only this folder’s `train.js
 | kalshi:KXBULGARIAPRES-26NOV15-IYOT | verified_training_ready |
 | metaculus:44986 | verified_training_ready |
 | metaculus:43682 | verified_training_ready |
+| polymarket:0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95 | verified_training_ready |
+| polymarket:0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc | verified_training_ready |
+| polymarket:0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b | verified_training_ready |
+| polymarket:0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68 | verified_training_ready |
+| polymarket:0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b | verified_training_ready |
+| metaculus:41206 | verified_training_ready |
+| metaculus:43841 | verified_training_ready |
+| metaculus:43525 | verified_training_ready |
+| metaculus:44244 | verified_training_ready |
+| metaculus:43991 | verified_training_ready |
+| metaculus:43502 | verified_training_ready |
+| metaculus:36871 | verified_training_ready |
+| metaculus:38940 | verified_training_ready |
+| metaculus:43490 | verified_training_ready |
+| kalshi:KXSPACEXCOUNT-26AUG-14 | verified_training_ready |
+| kalshi:KXU3-26AUG-T4.0 | verified_training_ready |
+| kalshi:KXWTI-26NOV03-T79.99 | verified_training_ready |
+| kalshi:KXSP500ADDQ-26SEP30-BE | verified_training_ready |
+| kalshi:KXBRENTMON-26AUG3117-T84.99 | verified_training_ready |
+| kalshi:KXGDP-26OCT30-T3.0 | verified_training_ready |
+| kalshi:KXCPI-26OCT-T0.3 | verified_training_ready |
+| kalshi:KXCPICOREYOY-26AUG-T2.1 | verified_training_ready |
+| polymarket:0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2 | verified_training_ready |
 | manifold:nPUoIYsNtZKsF3qIzDlk | excluded_temporal_leakage |
 | polymarket:0x819cc40b88572690508717385d9397af991f8bc929f764fa73c99e5e10c1e55b | excluded_inconsistent_question_and_rules |
 | manifold:dUzApqSQdN | excluded_undefined_resolution_horizon |

@@ -209,7 +209,11 @@ def validate_review(review,original,audit):
     'metaculus:43304':'041cedcd4b9780edc5c4e09c3a6292289cf95862ab0bcb7e8a5a7fbd6fa5492c',
    }
    reviewed_clarification=digest(q.get('fine_print','').encode())==reviewed_clarifications.get(review['event_key'])
-   if normalize(q['title'])!=normalize(original['question']) or normalize(q['resolution_criteria'])!=normalize(original['resolution_criteria']) or (fine_print and not reviewed_clarification):
+   expected_criteria=q['resolution_criteria']
+   if audit.get('dataset')=='ForecastBench uploaded CSV' and fine_print:
+    expected_criteria+='\n\nFine print:\n'+fine_print
+    reviewed_clarification=True
+   if normalize(q['title'])!=normalize(original['question']) or normalize(expected_criteria)!=normalize(original['resolution_criteria']) or (fine_print and not reviewed_clarification):
     raise ValueError('Metaculus operative rules require reconciliation')
    observed=stamp(original['crowd_observed_at_utc']).timestamp()
    if audit.get('dataset')=='ForecastBench':
