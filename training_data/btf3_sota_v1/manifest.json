@@ -1,0 +1,24 @@
+{
+  "dataset": "futuresearch-ai/BTF-3",
+  "configuration": "binary",
+  "revision": "dab8b6c08757dbfcd72a94e85908bd726e8f1a40",
+  "parquet_sha256": "19426148d7445c09af212fd7d92a97b030885f847cedbf1032d63e02211bba7f",
+  "license": "CC-BY-NC-4.0",
+  "source_rows": 1471,
+  "export_counts": {
+    "examples": 1381,
+    "no": 937,
+    "yes": 444,
+    "endpoint_probabilities": 2
+  },
+  "excluded": {
+    "missing_sota_probability_or_rationale": 89,
+    "inconsistent_provider_dates": 1
+  },
+  "split_status": "unsplit_same_event_grouping_required",
+  "analysis_source": "sota_summary_rationale",
+  "crowd_probability_source": "sota_forecast_probability / 100",
+  "baseline_kind": "single proprietary AI forecaster",
+  "label_source": "provider resolution",
+  "export_sha256": "df73cad5949125445bb6c5eb2361855d8a33daea803dd2cde109ed7c1d636333"
+}
