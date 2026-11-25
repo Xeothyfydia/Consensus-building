@@ -37422,5 +37422,72 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "manifold:yQ565yCAc8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1dee6284093bc5959fc9ddcc003d1d67425694567ee1c22f6749450adb90392b",
+    "criteria_sha256": "ec4a2f1c6fa09c850ee8f70b76d878216d61c6a581e35a77a4ddbdfa6ea7a72e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-10T00:00:00Z",
+    "target_match_explanation": "Exact FutureWorld linked Manifold question and native operative rules.",
+    "outcome_explanation": "The initial June 10 BLS release reports the rounded monthly core increase as 0.2%, below the contract cutoff that rounds to 0.3%.",
+    "background_sufficiency_explanation": "Version-specific publication provides dated context before the reconstructed forecast cutoff.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-026b4acef58e",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011.bin",
+        "payload_sha256": "026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011",
+        "retrieved_at_utc": "2026-11-25T08:41:27.556298+00:00",
+        "support_quotes": [
+          "May 12, 2026",
+          "less food and energy"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
+        "publication_date_quote": "May 12, 2026",
+        "available_at_utc": "2026-05-13T00:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The official April CPI release provides the prior monthly baseline and distinguishes the index excluding food and energy from headline CPI. This contract measures the May core index change.",
+        "source_ids": [
+          "fetched-026b4acef58e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1cec624db733",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_06102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c.bin",
+        "payload_sha256": "1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c",
+        "retrieved_at_utc": "2026-11-25T08:41:27.799459+00:00",
+        "support_quotes": [
+          "The index for all items less food and energy rose 0.2 percent in May"
+        ]
+      },
+      {
+        "source_id": "fetched-41f3f0abad4e",
+        "source_url": "https://api.manifold.markets/v0/market/yQ565yCAc8",
+        "payload_file": "work/simple_forecasting/verification_sources/41f3f0abad4e6abc7c112bebdbd988f549acabaa9f1e4517dc635642b4f949be.bin",
+        "payload_sha256": "41f3f0abad4e6abc7c112bebdbd988f549acabaa9f1e4517dc635642b4f949be",
+        "retrieved_at_utc": "2026-11-25T08:41:26.503492+00:00",
+        "support_quotes": [
+          "yQ565yCAc8",
+          "\"isResolved\":true"
+        ]
+      }
+    ],
+    "verified_background": "The official April CPI release provides the prior monthly baseline and distinguishes the index excluding food and energy from headline CPI. This contract measures the May core index change. [fetched-026b4acef58e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
