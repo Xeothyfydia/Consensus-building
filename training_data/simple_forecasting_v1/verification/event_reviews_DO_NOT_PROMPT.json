@@ -36630,5 +36630,132 @@
     "limitations": [
       "The underlying source has day-level precision and the native Yes aggregate may differ from the uploaded rounded/benchmark snapshot. The source date and both values are retained."
     ]
+  },
+  {
+    "event_key": "infer:1717",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "46e91b19827b81df1a8df635a7427863efc7b2f15a21111a5199cf458e83248f",
+    "criteria_sha256": "b7d84b6c2f06a3309b93f6ce96d6a5b03374a75b63c31b9557d45a0663ced744",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-20T00:00:00Z",
+    "target_match_explanation": "The uploaded question matches RAND question 1717 and its age, exclusion and date rules.",
+    "outcome_explanation": "Reuters reported 14.9% for June on July 20, as released by the National Bureau of Statistics. RAND recorded Yes and settled July 27.",
+    "background_sufficiency_explanation": "The dated official methodology establishes the applicable age band and student exclusion.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document",
+    "background_sources": [
+      {
+        "source_id": "fetched-0129dd38e166",
+        "source_url": "https://www.stats.gov.cn/sj/zxfb/202401/t20240117_1946641.html",
+        "payload_file": "work/simple_forecasting/verification_sources/0129dd38e166ffd47d9234efddf99a026ac31c5a7231abef19fe3602da5f81e2.bin",
+        "payload_sha256": "0129dd38e166ffd47d9234efddf99a026ac31c5a7231abef19fe3602da5f81e2",
+        "retrieved_at_utc": "2026-11-25T07:49:17.954453+00:00",
+        "support_quotes": [
+          "2024/01/17",
+          "在校学生"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "NBS age-banded unemployment methodology notice",
+        "publication_date_quote": "2024/01/17",
+        "available_at_utc": "2024-01-18T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The January 2024 National Bureau of Statistics methodology notice defines the youth unemployment measure for 16–24-year-olds excluding students. The forecast tests whether a qualifying first publication of that measure falls below 15% by July 31.",
+        "source_ids": [
+          "fetched-0129dd38e166"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4ddd20cc9bca",
+        "source_url": "https://www.randforecastinginitiative.org/questions/1717-will-china-s-official-youth-unemployment-rate-fall-below-15-in-any-monthly-report-released-by-31-july-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/4ddd20cc9bca845cdee8166148462c464e1c30b7231926fa3fbd668412dd63ed.bin",
+        "payload_sha256": "4ddd20cc9bca845cdee8166148462c464e1c30b7231926fa3fbd668412dd63ed",
+        "retrieved_at_utc": "2026-11-25T07:49:13.116838+00:00",
+        "support_quotes": [
+          "Will China’s official youth unemployment rate fall below 15% in any monthly report released by 31 July 2026?",
+          "Resolved 27 July 2026",
+          "Yes 68% Happened"
+        ]
+      },
+      {
+        "source_id": "fetched-4d11162ce8c3",
+        "source_url": "https://www.investing.com/news/economy-news/chinas-youth-jobless-rate-falls-to-12month-low-in-june-4800212",
+        "payload_file": "work/simple_forecasting/verification_sources/4d11162ce8c3f7e020dfcd0a4f3ac60897148da6ce2773a56dfb0af672a0a63f.bin",
+        "payload_sha256": "4d11162ce8c3f7e020dfcd0a4f3ac60897148da6ce2773a56dfb0af672a0a63f",
+        "retrieved_at_utc": "2026-11-25T07:49:18.518662+00:00",
+        "support_quotes": [
+          "fell to 14.9% from 15.6% in May",
+          "July 20"
+        ]
+      }
+    ],
+    "verified_background": "The January 2024 National Bureau of Statistics methodology notice defines the youth unemployment measure for 16–24-year-olds excluding students. The forecast tests whether a qualifying first publication of that measure falls below 15% by July 31. [fetched-0129dd38e166]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "metaculus:43257",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-25",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "77727469ce8e9499c449db9090fd8d553c1e74f86960d41cd5998a410ec58180",
+    "criteria_sha256": "5476450614cea3f765c430af2dfcaa7ab0f4ce7e5022b34f44df55f57ba49984",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-22T00:00:00Z",
+    "target_match_explanation": "The CSV links to this exact Metaculus question. The export retains the native rule and operative fine print.",
+    "outcome_explanation": "The original native binary settlement matches the uploaded label.",
+    "background_sufficiency_explanation": "Historical evidence establishes the subject before the cutoff. The native rules specify the required outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-b8844acbebff",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-2019-08-26/pdf/2019-18270.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b8844acbebffc35392dcd8a0be55f5c1ee6a89df39a39d2ef8bbe070241654c5.bin",
+        "payload_sha256": "b8844acbebffc35392dcd8a0be55f5c1ee6a89df39a39d2ef8bbe070241654c5",
+        "retrieved_at_utc": "2026-11-25T07:49:57.530452+00:00",
+        "support_quotes": [
+          "August 26, 2019",
+          "Index is designed to reflect",
+          "expected stock market volatility"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "Federal Register 84 FR 44677, 2019-18270",
+        "publication_date_quote": "August 26, 2019",
+        "available_at_utc": "2019-08-27T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Cboe Volatility Index measures implied equity-market volatility. The forecast counts qualifying daily closes above the threshold within the stated date range.",
+        "source_ids": [
+          "fetched-b8844acbebff"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f038e1f5ffba",
+        "source_url": "https://www.metaculus.com/questions/43257/",
+        "payload_file": "work/simple_forecasting/verification_sources/f038e1f5ffba8477c22e0da5c864b1c9ce27c4d4c697684d3f70aedc85972392.bin",
+        "payload_sha256": "f038e1f5ffba8477c22e0da5c864b1c9ce27c4d4c697684d3f70aedc85972392",
+        "retrieved_at_utc": "2026-11-25T01:55:51.003511+00:00",
+        "support_quotes": [
+          "Will the CBOE Volatility Index (VIX) close above 30 on more than 5 trading days between April 20, 2026 and May 31, 2026?",
+          "Resolved"
+        ]
+      }
+    ],
+    "verified_background": "The Cboe Volatility Index measures implied equity-market volatility. The forecast counts qualifying daily closes above the threshold within the stated date range. [fetched-b8844acbebff]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
