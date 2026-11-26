@@ -1,0 +1,91 @@
+{
+  "selected_epoch": 3,
+  "raw_crowd_brier": 0.19338834888252127,
+  "claim_counts": {
+    "train": {
+      "2": 143,
+      "3": 20,
+      "4": 3,
+      "1": 149
+    },
+    "validation": {
+      "2": 42,
+      "3": 13,
+      "1": 18
+    },
+    "followup": {
+      "1": 40
+    }
+  },
+  "arms": {
+    "base": {
+      "total": 73,
+      "usable": 0,
+      "reached_cap": 53,
+      "errors": {
+        "malformed_json": 73
+      },
+      "shift_directions": {},
+      "brier": 0.19338834888252127,
+      "missing": 73,
+      "mean_usable_grade": null,
+      "mean_all_questions_grade": 0.0,
+      "usable_grade_bands": {
+        "0-3": 0,
+        "4-6": 0,
+        "7-8": 0
+      }
+    },
+    "lora": {
+      "total": 73,
+      "usable": 60,
+      "reached_cap": 0,
+      "errors": {
+        "invalid_citation_count": 13
+      },
+      "shift_directions": {
+        "crowd_too_high": 53,
+        "no_change": 7
+      },
+      "brier": 0.19205603449852754,
+      "missing": 13,
+      "mean_usable_grade": 1.2166666666666666,
+      "mean_all_questions_grade": 1.0,
+      "usable_grade_bands": {
+        "0-3": 57,
+        "4-6": 3,
+        "7-8": 0
+      }
+    }
+  },
+  "base_format_diagnostic": {
+    "starts_with_code_fence": 73,
+    "json_objects_after_only_stripping_fences": 20,
+    "parser_after_stripping_fences": {
+      "malformed_json": 53,
+      "invalid_fields": 13,
+      "invalid_claim_id": 5,
+      "invalid_citation_count": 2
+    }
+  },
+  "validation_paired_comparison": {
+    "crowd_brier": 0.19338834888252127,
+    "lora_brier": 0.19205603449852754,
+    "delta": -0.0013323143839937268,
+    "family_bootstrap_95_interval": [
+      -0.010510268542587414,
+      0.020556436333083655
+    ],
+    "families": 7
+  },
+  "followup_paired_comparison": {
+    "crowd_brier": 0.13191511875,
+    "lora_brier": 0.12834653429479012,
+    "delta": -0.0035685844552098833,
+    "family_bootstrap_95_interval": [
+      -0.013404929013035645,
+      0.006374241374714241
+    ],
+    "families": 39
+  }
+}
