@@ -44150,5 +44150,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26MAY28-T680",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8ff31af5082f0fb623581b9d1c86b1fb443696efb8b4f5479e6085031b0fe976",
+    "criteria_sha256": "ab59f117a0013f2357eba5cdd1fb8e21ec3d9e3e29c04ccf833545dd4c274dbb",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-28T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first April release reported 622,000, below the 680,000 threshold. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-10eeb112260a",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202603.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/10eeb112260a03ec04e0a28cef1580f2ba224c20a9315f6b80e10eb3d775a5b7.bin",
+        "payload_sha256": "10eeb112260a03ec04e0a28cef1580f2ba224c20a9315f6b80e10eb3d775a5b7",
+        "retrieved_at_utc": "2026-11-26T07:52:26.106278+00:00",
+        "support_quotes": [
+          "May 05, 2026",
+          "annual rate of 682,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sales release dated May 05, 2026",
+        "publication_date_quote": "May 05, 2026",
+        "available_at_utc": "2026-05-05T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The initial March Census estimate put sales of new single-family homes at a seasonally adjusted annual rate of 682,000. The contract concerns April.",
+        "source_ids": [
+          "fetched-10eeb112260a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-65237cc0f931",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNHSALES-26MAY28-T680",
+        "payload_file": "work/simple_forecasting/verification_sources/65237cc0f93108ba1a777b9fb3b99bf76ab8523e3529da078b6667cd5fcf8972.bin",
+        "payload_sha256": "65237cc0f93108ba1a777b9fb3b99bf76ab8523e3529da078b6667cd5fcf8972",
+        "retrieved_at_utc": "2026-11-26T07:52:25.398043+00:00",
+        "support_quotes": [
+          "KXNHSALES-26MAY28-T680",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-5a85f3f03f13",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202604.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/5a85f3f03f136964f8a031aae0b255b8a722f36ec6bc8e892387701f9cee41ed.bin",
+        "payload_sha256": "5a85f3f03f136964f8a031aae0b255b8a722f36ec6bc8e892387701f9cee41ed",
+        "retrieved_at_utc": "2026-11-26T05:27:08.025270+00:00",
+        "support_quotes": [
+          "May 28, 2026",
+          "annual rate of 622,000"
+        ]
+      }
+    ],
+    "verified_background": "The initial March Census estimate put sales of new single-family homes at a seasonally adjusted annual rate of 682,000. The contract concerns April. [fetched-10eeb112260a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26MAY21-T1.500",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "146b7336f7875a594e2aad0b7a6e4e5a6e10a10b2bb3e06b9b21f830325a048a",
+    "criteria_sha256": "90ed85c7d450d61fd34eadc56546e27377d1254b6ca6dfdf35dc9c00984829c3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-21T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first April release reported 1,465,000, below 1.5 million. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-495ee39b847d",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202603.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/495ee39b847dbf992e11c0759b9f8d62104d59a75b71e6fcc0efed5d36abf0fc.bin",
+        "payload_sha256": "495ee39b847dbf992e11c0759b9f8d62104d59a75b71e6fcc0efed5d36abf0fc",
+        "retrieved_at_utc": "2026-11-26T07:52:50.790347+00:00",
+        "support_quotes": [
+          "April 29, 2026",
+          "annual rate of 1,502,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "starts release dated April 29, 2026",
+        "publication_date_quote": "April 29, 2026",
+        "available_at_utc": "2026-04-29T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The initial March Census estimate put housing starts at a seasonally adjusted annual rate of 1,502,000. The contract concerns April.",
+        "source_ids": [
+          "fetched-495ee39b847d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-736f31b2f2d0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHOUSINGSTART-26MAY21-T1.500",
+        "payload_file": "work/simple_forecasting/verification_sources/736f31b2f2d039860aa44d1ed82ced4c71d77f0ea7531af3caaca575c2e9f9c8.bin",
+        "payload_sha256": "736f31b2f2d039860aa44d1ed82ced4c71d77f0ea7531af3caaca575c2e9f9c8",
+        "retrieved_at_utc": "2026-11-26T07:52:50.035795+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26MAY21-T1.500",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-68df036aaa80",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202604.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/68df036aaa80bfb104d3a85678ad70743a95e769b24cddafb4c3697fbb2924e1.bin",
+        "payload_sha256": "68df036aaa80bfb104d3a85678ad70743a95e769b24cddafb4c3697fbb2924e1",
+        "retrieved_at_utc": "2026-11-26T05:28:25.098376+00:00",
+        "support_quotes": [
+          "May 21, 2026",
+          "annual rate of 1,465,000"
+        ]
+      }
+    ],
+    "verified_background": "The initial March Census estimate put housing starts at a seasonally adjusted annual rate of 1,502,000. The contract concerns April. [fetched-495ee39b847d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXEHSALES-26MAY11-T4.00",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "58fa065780015f3e81980b570585cd8691f601b97a46dded273c68b9af15c4a1",
+    "criteria_sha256": "0f85eb84c6bbb224ccc9b2d9247a57041bad4577c8823ad8bbeb1061932675be",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-11T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Kalshi finalized Yes. Reuters reported the NAR first-release value of 4.02 million, above 4.00 million.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-aad87dddfac4",
+        "source_url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Economics_Research_Existing_Home_Sales_13_April_2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/aad87dddfac46eb1dab1f9b750238a812860497cd5b6b901cee2f5822acbe3a4.bin",
+        "payload_sha256": "aad87dddfac46eb1dab1f9b750238a812860497cd5b6b901cee2f5822acbe3a4",
+        "retrieved_at_utc": "2026-11-26T07:53:29.546105+00:00",
+        "support_quotes": [
+          "13 April 2026",
+          "3.98 million"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "apr release dated 13 April 2026",
+        "publication_date_quote": "13 April 2026",
+        "available_at_utc": "2026-04-14T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The first March existing-home sales release put sales at a seasonally adjusted annual rate of 3.98 million. This question concerns the April reading.",
+        "source_ids": [
+          "fetched-aad87dddfac4"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e34ea30a4bfc",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXEHSALES-26MAY11-T4.00",
+        "payload_file": "work/simple_forecasting/verification_sources/e34ea30a4bfc7e6e0fc6078db1de2e71814c60c651c9c52dcd19dcc2b7fc5c01.bin",
+        "payload_sha256": "e34ea30a4bfc7e6e0fc6078db1de2e71814c60c651c9c52dcd19dcc2b7fc5c01",
+        "retrieved_at_utc": "2026-11-26T07:53:28.622444+00:00",
+        "support_quotes": [
+          "KXEHSALES-26MAY11-T4.00",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-2708c4496238",
+        "source_url": "https://www.investing.com/news/economic-indicators/us-existing-home-sales-increase-less-than-expected-in-april-4676934",
+        "payload_file": "work/simple_forecasting/verification_sources/2708c4496238493d1d33303b940d763bdd1c6957430c6787d83e8649fedaa7a9.bin",
+        "payload_sha256": "2708c4496238493d1d33303b940d763bdd1c6957430c6787d83e8649fedaa7a9",
+        "retrieved_at_utc": "2026-11-26T07:49:32.307265+00:00",
+        "support_quotes": [
+          "May 11, 2026",
+          "annual rate of 4.02 million"
+        ]
+      }
+    ],
+    "verified_background": "The first March existing-home sales release put sales at a seasonally adjusted annual rate of 3.98 million. This question concerns the April reading. [fetched-aad87dddfac4]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
