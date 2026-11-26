@@ -38303,5 +38303,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26NOV18-T1.050",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9fe5504a4c71a5359c918de7b9fa28219b7559093a26a79463e8452f97feb653",
+    "criteria_sha256": "32bc954017d54baa3a0ebe33d76058ba68d55acfb3213ecdfc98ef62629bea11",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-18T13:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The November 18 release gave October housing starts as 1.309 million at a seasonally adjusted annual rate. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-0b86de6b8b74",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202609.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/0b86de6b8b74f42c0bbdb59a68b896f65c5bd4957c9f95906654397c3d2b716b.bin",
+        "payload_sha256": "0b86de6b8b74f42c0bbdb59a68b896f65c5bd4957c9f95906654397c3d2b716b",
+        "retrieved_at_utc": "2026-11-26T04:54:15.239929+00:00",
+        "support_quotes": [
+          "October 20, 2026",
+          "seasonally adjusted annual rate"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "oct release dated October 20, 2026",
+        "publication_date_quote": "October 20, 2026",
+        "available_at_utc": "2026-10-20T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD published their September residential construction estimates on October 20. This contract concerns October and uses the seasonally adjusted annual rate for total housing starts.",
+        "source_ids": [
+          "fetched-0b86de6b8b74"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b84625894fae",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXHOUSINGSTART-26NOV18-T1.050",
+        "payload_file": "work/simple_forecasting/verification_sources/b84625894fae015167a9ba2b77c788090b9778533f672dba9bf08b0abe554181.bin",
+        "payload_sha256": "b84625894fae015167a9ba2b77c788090b9778533f672dba9bf08b0abe554181",
+        "retrieved_at_utc": "2026-11-26T04:54:14.435453+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26NOV18-T1.050",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b04afab80707",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202610.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b04afab8070708dae432c33cc0f3f2cd552f914548ac4bfcf2a97fd99647c6f2.bin",
+        "payload_sha256": "b04afab8070708dae432c33cc0f3f2cd552f914548ac4bfcf2a97fd99647c6f2",
+        "retrieved_at_utc": "2026-11-26T04:54:15.533778+00:00",
+        "support_quotes": [
+          "November 18, 2026",
+          "seasonally adjusted annual rate"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD published their September residential construction estimates on October 20. This contract concerns October and uses the seasonally adjusted annual rate for total housing starts. [fetched-0b86de6b8b74]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26OCT20-T1.250",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7c22bf55116938c7c44459d852832e3c0ac15253092b872cfe8d0d951da7320e",
+    "criteria_sha256": "b2faa567ec5c170ade193a28502836a11e1fbaae62244f776c20b3f5d856d945",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-20T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The October 20 first release put September housing starts below 1.250 million at a seasonally adjusted annual rate. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2d555951cdb0",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202608.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/2d555951cdb0e8c3737ad814534e8d855f1eb493598a1aa27f27552ece34fdce.bin",
+        "payload_sha256": "2d555951cdb0e8c3737ad814534e8d855f1eb493598a1aa27f27552ece34fdce",
+        "retrieved_at_utc": "2026-11-26T04:54:47.512922+00:00",
+        "support_quotes": [
+          "September 17, 2026",
+          "seasonally adjusted annual rate"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 17, 2026",
+        "publication_date_quote": "September 17, 2026",
+        "available_at_utc": "2026-09-17T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD published their August new residential construction estimates on September 17. This contract concerns the following month and uses the seasonally adjusted annual rate for total housing starts.",
+        "source_ids": [
+          "fetched-2d555951cdb0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4d96856d3c5e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXHOUSINGSTART-26OCT20-T1.250",
+        "payload_file": "work/simple_forecasting/verification_sources/4d96856d3c5e9c4c1ab7af9b9dd62a7b0ed0a8525b8f00c6b32df36f565b2c00.bin",
+        "payload_sha256": "4d96856d3c5e9c4c1ab7af9b9dd62a7b0ed0a8525b8f00c6b32df36f565b2c00",
+        "retrieved_at_utc": "2026-11-26T04:54:46.733524+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26OCT20-T1.250",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-0b86de6b8b74",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202609.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/0b86de6b8b74f42c0bbdb59a68b896f65c5bd4957c9f95906654397c3d2b716b.bin",
+        "payload_sha256": "0b86de6b8b74f42c0bbdb59a68b896f65c5bd4957c9f95906654397c3d2b716b",
+        "retrieved_at_utc": "2026-11-26T04:54:15.239929+00:00",
+        "support_quotes": [
+          "October 20, 2026",
+          "1,221,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD published their August new residential construction estimates on September 17. This contract concerns the following month and uses the seasonally adjusted annual rate for total housing starts. [fetched-2d555951cdb0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
