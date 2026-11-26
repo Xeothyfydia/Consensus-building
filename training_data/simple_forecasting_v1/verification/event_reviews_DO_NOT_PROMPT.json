@@ -39187,5 +39187,1297 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26OCT22-200000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6feb0d356a5b36a51e06be60b0ff4dd62c59f103262a9124b968c80eb87c8d39",
+    "criteria_sha256": "a51cf4a99c8080e2f7981980afcf247cdfd93a82f6893ccf2a08999e5c34399f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-22T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 194,000 claims for the week ending October 17. Kalshi finalized No against the inclusive 200,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-336003478153",
+        "source_url": "https://oui.doleta.gov/press/2026/101526.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/336003478153e4a3c6e13ce179230fd555905aeef3e0f0569d833fa29c7e4d6f.bin",
+        "payload_sha256": "336003478153e4a3c6e13ce179230fd555905aeef3e0f0569d833fa29c7e4d6f",
+        "retrieved_at_utc": "2026-11-26T05:14:04.960469+00:00",
+        "support_quotes": [
+          "October 15, 2026",
+          "initial claims was 199,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26OCT22-200000\", \"2026-10-21T16:00:00+00:00\", \"2026-10-22T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/101526.pdf\", \"https://oui.doleta.gov/press/2026/102226.pdf\", \"October 15, 2026\", \"October 22, 2026\", \"October 10\", \"October 17\", \"199,000\", \"194,000\", 200000, 0] release dated October 15, 2026",
+        "publication_date_quote": "October 15, 2026",
+        "available_at_utc": "2026-10-15T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 199,000 seasonally adjusted initial jobless claims for the week ending October 10. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-336003478153"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b272f90166dd",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJOBLESSCLAIMS-26OCT22-200000",
+        "payload_file": "work/simple_forecasting/verification_sources/b272f90166dd22c294dec1eb10b40759c0088ae1cc88a8bb711da31541c7afbb.bin",
+        "payload_sha256": "b272f90166dd22c294dec1eb10b40759c0088ae1cc88a8bb711da31541c7afbb",
+        "retrieved_at_utc": "2026-11-26T05:14:03.982002+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26OCT22-200000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-6bc739a9ccf4",
+        "source_url": "https://oui.doleta.gov/press/2026/102226.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/6bc739a9ccf4035720b6f09b6108c9800bb3d35bedb358938eaefa009ab974f8.bin",
+        "payload_sha256": "6bc739a9ccf4035720b6f09b6108c9800bb3d35bedb358938eaefa009ab974f8",
+        "retrieved_at_utc": "2026-11-26T05:08:58.868030+00:00",
+        "support_quotes": [
+          "October 22, 2026",
+          "initial claims was 194,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 199,000 seasonally adjusted initial jobless claims for the week ending October 10. The contract concerns the following reporting week. [fetched-336003478153]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26OCT08-195000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a0ec88039e576740e875e9c4dbe649ab679dc05d9add6440f1dd1191c5e5956e",
+    "criteria_sha256": "684847b23968b06bcf45a57d2456f318c167331962f0de3960ecace0a43565b8",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-08T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 197,000 claims for the week ending October 3. Kalshi finalized Yes against the inclusive 195,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e33ba5adcf0e",
+        "source_url": "https://oui.doleta.gov/press/2026/100126.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e33ba5adcf0eb213d1d60ee96b55b9486d9a871250a99e28d6258a424cc0294e.bin",
+        "payload_sha256": "e33ba5adcf0eb213d1d60ee96b55b9486d9a871250a99e28d6258a424cc0294e",
+        "retrieved_at_utc": "2026-11-26T05:14:06.647982+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "initial claims was 197,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26OCT08-195000\", \"2026-10-07T16:00:00+00:00\", \"2026-10-08T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/100126.pdf\", \"https://oui.doleta.gov/press/2026/100826.pdf\", \"October 1, 2026\", \"October 8, 2026\", \"September 26\", \"October 3\", \"197,000\", \"197,000\", 195000, 1] release dated October 1, 2026",
+        "publication_date_quote": "October 1, 2026",
+        "available_at_utc": "2026-10-01T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 197,000 seasonally adjusted initial jobless claims for the week ending September 26. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-e33ba5adcf0e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a301c069d527",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJOBLESSCLAIMS-26OCT08-195000",
+        "payload_file": "work/simple_forecasting/verification_sources/a301c069d52745a6ce13a99d135140b618f7654c4b502e737184f80c06e375b0.bin",
+        "payload_sha256": "a301c069d52745a6ce13a99d135140b618f7654c4b502e737184f80c06e375b0",
+        "retrieved_at_utc": "2026-11-26T05:14:05.576214+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26OCT08-195000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-8c7f16d98620",
+        "source_url": "https://oui.doleta.gov/press/2026/100826.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/8c7f16d98620ec0c61ae851f4acc53881606bdd2026f2d00d3a1972d9c8e091d.bin",
+        "payload_sha256": "8c7f16d98620ec0c61ae851f4acc53881606bdd2026f2d00d3a1972d9c8e091d",
+        "retrieved_at_utc": "2026-11-26T05:14:06.768210+00:00",
+        "support_quotes": [
+          "October 8, 2026",
+          "initial claims was 197,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 197,000 seasonally adjusted initial jobless claims for the week ending September 26. The contract concerns the following reporting week. [fetched-e33ba5adcf0e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26OCT01-195000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "baf022265f561e85f674f543c7a8b270abf8f101808241579ac19628f25bb014",
+    "criteria_sha256": "0df1d547d970162cf905b38bfb09c989c1f5e9b9266f55aa78b842a4bca6f353",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-01T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 197,000 claims for the week ending September 26. Kalshi finalized Yes against the inclusive 195,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-4705665bc583",
+        "source_url": "https://oui.doleta.gov/press/2026/092426.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4705665bc583866f80eea7c90305ee4a2dc64bc538a21602ec8a7f5625b1b618.bin",
+        "payload_sha256": "4705665bc583866f80eea7c90305ee4a2dc64bc538a21602ec8a7f5625b1b618",
+        "retrieved_at_utc": "2026-11-26T05:14:07.937984+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "initial claims was 197,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26OCT01-195000\", \"2026-09-30T16:00:00+00:00\", \"2026-10-01T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/092426.pdf\", \"https://oui.doleta.gov/press/2026/100126.pdf\", \"September 24, 2026\", \"October 1, 2026\", \"September 19\", \"September 26\", \"197,000\", \"197,000\", 195000, 1] release dated September 24, 2026",
+        "publication_date_quote": "September 24, 2026",
+        "available_at_utc": "2026-09-24T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 197,000 seasonally adjusted initial jobless claims for the week ending September 19. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-4705665bc583"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-728ed5e401b2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJOBLESSCLAIMS-26OCT01-195000",
+        "payload_file": "work/simple_forecasting/verification_sources/728ed5e401b24cc987c0b1ac11a016e0770d476298ed5a0cbeb090c9faceeb7b.bin",
+        "payload_sha256": "728ed5e401b24cc987c0b1ac11a016e0770d476298ed5a0cbeb090c9faceeb7b",
+        "retrieved_at_utc": "2026-11-26T05:14:07.325273+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26OCT01-195000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-e33ba5adcf0e",
+        "source_url": "https://oui.doleta.gov/press/2026/100126.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e33ba5adcf0eb213d1d60ee96b55b9486d9a871250a99e28d6258a424cc0294e.bin",
+        "payload_sha256": "e33ba5adcf0eb213d1d60ee96b55b9486d9a871250a99e28d6258a424cc0294e",
+        "retrieved_at_utc": "2026-11-26T05:14:06.647982+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "initial claims was 197,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 197,000 seasonally adjusted initial jobless claims for the week ending September 19. The contract concerns the following reporting week. [fetched-4705665bc583]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26SEP24-195000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c4e2011bf7c2a1eace5180141ce3273d1cce2e51ace1d1a09d5042017a60e878",
+    "criteria_sha256": "29b289ec727cad0134081a93ece0f3ef713929cbe3d3af43a94460359cf496ec",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-24T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 197,000 claims for the week ending September 19. Kalshi finalized Yes against the inclusive 195,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a09ff781f436",
+        "source_url": "https://oui.doleta.gov/press/2026/091726.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a09ff781f436b69a753edcf6bcac9556c2dea09d40de1c4191e664b5dc32d518.bin",
+        "payload_sha256": "a09ff781f436b69a753edcf6bcac9556c2dea09d40de1c4191e664b5dc32d518",
+        "retrieved_at_utc": "2026-11-26T05:14:08.794180+00:00",
+        "support_quotes": [
+          "September 17, 2026",
+          "initial claims was 196,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26SEP24-195000\", \"2026-09-23T16:00:00+00:00\", \"2026-09-24T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/091726.pdf\", \"https://oui.doleta.gov/press/2026/092426.pdf\", \"September 17, 2026\", \"September 24, 2026\", \"September 12\", \"September 19\", \"196,000\", \"197,000\", 195000, 1] release dated September 17, 2026",
+        "publication_date_quote": "September 17, 2026",
+        "available_at_utc": "2026-09-17T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 196,000 seasonally adjusted initial jobless claims for the week ending September 12. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-a09ff781f436"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3ae8866d998a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJOBLESSCLAIMS-26SEP24-195000",
+        "payload_file": "work/simple_forecasting/verification_sources/3ae8866d998a3ba7350aaefe88035135eef5bc1890cb7c20293cc6eeebfe1e3a.bin",
+        "payload_sha256": "3ae8866d998a3ba7350aaefe88035135eef5bc1890cb7c20293cc6eeebfe1e3a",
+        "retrieved_at_utc": "2026-11-26T05:14:08.507108+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26SEP24-195000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-4705665bc583",
+        "source_url": "https://oui.doleta.gov/press/2026/092426.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4705665bc583866f80eea7c90305ee4a2dc64bc538a21602ec8a7f5625b1b618.bin",
+        "payload_sha256": "4705665bc583866f80eea7c90305ee4a2dc64bc538a21602ec8a7f5625b1b618",
+        "retrieved_at_utc": "2026-11-26T05:14:07.937984+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "initial claims was 197,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 196,000 seasonally adjusted initial jobless claims for the week ending September 12. The contract concerns the following reporting week. [fetched-a09ff781f436]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26SEP17-205000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4b63adc9f900f95b37e5fe6cf3c6fac3d6f8be56e06df5b867ca86dcc667f2e3",
+    "criteria_sha256": "78ca84c76256604cd01f0b98ae5200bffb2727c74898a6b28ad08f26e198e391",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-17T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 196,000 claims for the week ending September 12. Kalshi finalized No against the inclusive 205,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ca2fe0a4a98a",
+        "source_url": "https://oui.doleta.gov/press/2026/091026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/ca2fe0a4a98a6660a8bf23f09f85926bf5e5a1d0712ba3208b0a930add4b2808.bin",
+        "payload_sha256": "ca2fe0a4a98a6660a8bf23f09f85926bf5e5a1d0712ba3208b0a930add4b2808",
+        "retrieved_at_utc": "2026-11-26T05:14:10.618294+00:00",
+        "support_quotes": [
+          "September 10, 2026",
+          "initial claims was 206,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26SEP17-205000\", \"2026-09-16T16:00:00+00:00\", \"2026-09-17T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/091026.pdf\", \"https://oui.doleta.gov/press/2026/091726.pdf\", \"September 10, 2026\", \"September 17, 2026\", \"September 5\", \"September 12\", \"206,000\", \"196,000\", 205000, 0] release dated September 10, 2026",
+        "publication_date_quote": "September 10, 2026",
+        "available_at_utc": "2026-09-10T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 206,000 seasonally adjusted initial jobless claims for the week ending September 5. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-ca2fe0a4a98a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-fa862f324754",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26SEP17-205000",
+        "payload_file": "work/simple_forecasting/verification_sources/fa862f324754475d72b09dcb7ef9abb060f19ca2e56eb86da1d0d1200d14838e.bin",
+        "payload_sha256": "fa862f324754475d72b09dcb7ef9abb060f19ca2e56eb86da1d0d1200d14838e",
+        "retrieved_at_utc": "2026-11-26T05:14:09.915131+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26SEP17-205000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a09ff781f436",
+        "source_url": "https://oui.doleta.gov/press/2026/091726.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a09ff781f436b69a753edcf6bcac9556c2dea09d40de1c4191e664b5dc32d518.bin",
+        "payload_sha256": "a09ff781f436b69a753edcf6bcac9556c2dea09d40de1c4191e664b5dc32d518",
+        "retrieved_at_utc": "2026-11-26T05:14:08.794180+00:00",
+        "support_quotes": [
+          "September 17, 2026",
+          "initial claims was 196,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 206,000 seasonally adjusted initial jobless claims for the week ending September 5. The contract concerns the following reporting week. [fetched-ca2fe0a4a98a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26SEP10-205000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "96df5180888cf945c4da3011202543585d4a861aa29e85be3dd62f2442002661",
+    "criteria_sha256": "61ef8b8e6409468a40de225ba216c6e1526554d30c70e6faf247363e233de375",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-10T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 206,000 claims for the week ending September 5. Kalshi finalized Yes against the inclusive 205,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ddb5f2aab6d6",
+        "source_url": "https://oui.doleta.gov/press/2026/090326.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/ddb5f2aab6d64a23f703b5dc93c830e9e9c625476a2addcac35e9fe1ff67ac5c.bin",
+        "payload_sha256": "ddb5f2aab6d64a23f703b5dc93c830e9e9c625476a2addcac35e9fe1ff67ac5c",
+        "retrieved_at_utc": "2026-11-26T05:14:12.187831+00:00",
+        "support_quotes": [
+          "September 3, 2026",
+          "initial claims was 206,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26SEP10-205000\", \"2026-09-09T16:00:00+00:00\", \"2026-09-10T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/090326.pdf\", \"https://oui.doleta.gov/press/2026/091026.pdf\", \"September 3, 2026\", \"September 10, 2026\", \"August 29\", \"September 5\", \"206,000\", \"206,000\", 205000, 1] release dated September 3, 2026",
+        "publication_date_quote": "September 3, 2026",
+        "available_at_utc": "2026-09-03T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 206,000 seasonally adjusted initial jobless claims for the week ending August 29. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-ddb5f2aab6d6"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a3f9817833d4",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26SEP10-205000",
+        "payload_file": "work/simple_forecasting/verification_sources/a3f9817833d4c225daad0247b0e277833f3b69e7eb1d95981b216ffb3774083c.bin",
+        "payload_sha256": "a3f9817833d4c225daad0247b0e277833f3b69e7eb1d95981b216ffb3774083c",
+        "retrieved_at_utc": "2026-11-26T05:14:11.734343+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26SEP10-205000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ca2fe0a4a98a",
+        "source_url": "https://oui.doleta.gov/press/2026/091026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/ca2fe0a4a98a6660a8bf23f09f85926bf5e5a1d0712ba3208b0a930add4b2808.bin",
+        "payload_sha256": "ca2fe0a4a98a6660a8bf23f09f85926bf5e5a1d0712ba3208b0a930add4b2808",
+        "retrieved_at_utc": "2026-11-26T05:14:10.618294+00:00",
+        "support_quotes": [
+          "September 10, 2026",
+          "initial claims was 206,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 206,000 seasonally adjusted initial jobless claims for the week ending August 29. The contract concerns the following reporting week. [fetched-ddb5f2aab6d6]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26SEP03-205000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c3a047149c6bd12291063635e728b005e306949938c401b03609939233eabc2b",
+    "criteria_sha256": "79f5eafe93045a6edab13baebfeb75b6de89ec782c249a6c423e45f40a115dc1",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-03T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 206,000 claims for the week ending August 29. Kalshi finalized Yes against the inclusive 205,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a60e1447f694",
+        "source_url": "https://oui.doleta.gov/press/2026/082726.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a60e1447f6941120127b72b129201ae27af888cf1f4f4a2e71535b354f0ebb6f.bin",
+        "payload_sha256": "a60e1447f6941120127b72b129201ae27af888cf1f4f4a2e71535b354f0ebb6f",
+        "retrieved_at_utc": "2026-11-26T05:14:13.699035+00:00",
+        "support_quotes": [
+          "August 27, 2026",
+          "initial claims was 203,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26SEP03-205000\", \"2026-09-02T16:00:00+00:00\", \"2026-09-03T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/082726.pdf\", \"https://oui.doleta.gov/press/2026/090326.pdf\", \"August 27, 2026\", \"September 3, 2026\", \"August 22\", \"August 29\", \"203,000\", \"206,000\", 205000, 1] release dated August 27, 2026",
+        "publication_date_quote": "August 27, 2026",
+        "available_at_utc": "2026-08-27T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 203,000 seasonally adjusted initial jobless claims for the week ending August 22. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-a60e1447f694"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3df41609541c",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26SEP03-205000",
+        "payload_file": "work/simple_forecasting/verification_sources/3df41609541c2352e85cc23972ec513a7269f7d943b0a18d9dc2561838c02400.bin",
+        "payload_sha256": "3df41609541c2352e85cc23972ec513a7269f7d943b0a18d9dc2561838c02400",
+        "retrieved_at_utc": "2026-11-26T05:14:13.199866+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26SEP03-205000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ddb5f2aab6d6",
+        "source_url": "https://oui.doleta.gov/press/2026/090326.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/ddb5f2aab6d64a23f703b5dc93c830e9e9c625476a2addcac35e9fe1ff67ac5c.bin",
+        "payload_sha256": "ddb5f2aab6d64a23f703b5dc93c830e9e9c625476a2addcac35e9fe1ff67ac5c",
+        "retrieved_at_utc": "2026-11-26T05:14:12.187831+00:00",
+        "support_quotes": [
+          "September 3, 2026",
+          "initial claims was 206,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 203,000 seasonally adjusted initial jobless claims for the week ending August 22. The contract concerns the following reporting week. [fetched-a60e1447f694]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26AUG27-205000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d4790f20933731cf3135900ef3918dda2c1b95a5a4ff9df9088172fec852022f",
+    "criteria_sha256": "6f803687bdf2a25a4ccc879a32e63d3c61bac1b213a87bd698d6e3282be0c99a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-27T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 203,000 claims for the week ending August 22. Kalshi finalized No against the inclusive 205,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-3bb2d45d5ffd",
+        "source_url": "https://oui.doleta.gov/press/2026/082026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/3bb2d45d5ffd10e8a2eba762753eb0f8e20886f54b4923ed10c23b4de5ff1f3d.bin",
+        "payload_sha256": "3bb2d45d5ffd10e8a2eba762753eb0f8e20886f54b4923ed10c23b4de5ff1f3d",
+        "retrieved_at_utc": "2026-11-26T05:14:15.127372+00:00",
+        "support_quotes": [
+          "August 20, 2026",
+          "initial claims was 206,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26AUG27-205000\", \"2026-08-26T16:00:00+00:00\", \"2026-08-27T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/082026.pdf\", \"https://oui.doleta.gov/press/2026/082726.pdf\", \"August 20, 2026\", \"August 27, 2026\", \"August 15\", \"August 22\", \"206,000\", \"203,000\", 205000, 0] release dated August 20, 2026",
+        "publication_date_quote": "August 20, 2026",
+        "available_at_utc": "2026-08-20T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 206,000 seasonally adjusted initial jobless claims for the week ending August 15. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-3bb2d45d5ffd"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-76a618c9d4d2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26AUG27-205000",
+        "payload_file": "work/simple_forecasting/verification_sources/76a618c9d4d26918855bf285ec617fa50eb6f48746bceabb5aaffe98c38b566a.bin",
+        "payload_sha256": "76a618c9d4d26918855bf285ec617fa50eb6f48746bceabb5aaffe98c38b566a",
+        "retrieved_at_utc": "2026-11-26T05:14:14.449868+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26AUG27-205000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a60e1447f694",
+        "source_url": "https://oui.doleta.gov/press/2026/082726.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a60e1447f6941120127b72b129201ae27af888cf1f4f4a2e71535b354f0ebb6f.bin",
+        "payload_sha256": "a60e1447f6941120127b72b129201ae27af888cf1f4f4a2e71535b354f0ebb6f",
+        "retrieved_at_utc": "2026-11-26T05:14:13.699035+00:00",
+        "support_quotes": [
+          "August 27, 2026",
+          "initial claims was 203,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 206,000 seasonally adjusted initial jobless claims for the week ending August 15. The contract concerns the following reporting week. [fetched-3bb2d45d5ffd]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26AUG20-215000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "47dbba5d4482aa26279aed8689cbf1d407b9592529e0f100b1ad20f88ccca9d5",
+    "criteria_sha256": "f5b6c2f90ad7accfc58baa654c859dd64140a1daa47285814acf1c646a8b0126",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-20T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 206,000 claims for the week ending August 15. Kalshi finalized No against the inclusive 215,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-7f046fea52e4",
+        "source_url": "https://oui.doleta.gov/press/2026/081326.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/7f046fea52e4b60b13c45c2a868b199ff9fe448e7289add2ff9300abd9cb0fa3.bin",
+        "payload_sha256": "7f046fea52e4b60b13c45c2a868b199ff9fe448e7289add2ff9300abd9cb0fa3",
+        "retrieved_at_utc": "2026-11-26T05:14:16.502696+00:00",
+        "support_quotes": [
+          "August 13, 2026",
+          "initial claims was 209,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26AUG20-215000\", \"2026-08-19T16:00:00+00:00\", \"2026-08-20T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/081326.pdf\", \"https://oui.doleta.gov/press/2026/082026.pdf\", \"August 13, 2026\", \"August 20, 2026\", \"August 8\", \"August 15\", \"209,000\", \"206,000\", 215000, 0] release dated August 13, 2026",
+        "publication_date_quote": "August 13, 2026",
+        "available_at_utc": "2026-08-13T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 209,000 seasonally adjusted initial jobless claims for the week ending August 8. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-7f046fea52e4"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e4847740fdd9",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26AUG20-215000",
+        "payload_file": "work/simple_forecasting/verification_sources/e4847740fdd920f17bd27c137e8f71d9dcc8f97b576f609fa7e9a42201a6e32b.bin",
+        "payload_sha256": "e4847740fdd920f17bd27c137e8f71d9dcc8f97b576f609fa7e9a42201a6e32b",
+        "retrieved_at_utc": "2026-11-26T05:14:16.071069+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26AUG20-215000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-3bb2d45d5ffd",
+        "source_url": "https://oui.doleta.gov/press/2026/082026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/3bb2d45d5ffd10e8a2eba762753eb0f8e20886f54b4923ed10c23b4de5ff1f3d.bin",
+        "payload_sha256": "3bb2d45d5ffd10e8a2eba762753eb0f8e20886f54b4923ed10c23b4de5ff1f3d",
+        "retrieved_at_utc": "2026-11-26T05:14:15.127372+00:00",
+        "support_quotes": [
+          "August 20, 2026",
+          "initial claims was 206,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 209,000 seasonally adjusted initial jobless claims for the week ending August 8. The contract concerns the following reporting week. [fetched-7f046fea52e4]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26AUG06-205000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "86311df53d2007395c602bac51f2d5115f00ba76684a3e3d49deb2df72e50bb0",
+    "criteria_sha256": "458b95cc73620502ed6b5dfc4eea8e8954713bd63ee0612b69c45aa637857746",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-06T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 199,000 claims for the week ending August 1. Kalshi finalized No against the inclusive 205,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-7df07e5b3f86",
+        "source_url": "https://oui.doleta.gov/press/2026/073026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/7df07e5b3f862fbd0b7cf142ff96fca607e80d3361a5a701f4e4395193e4ce54.bin",
+        "payload_sha256": "7df07e5b3f862fbd0b7cf142ff96fca607e80d3361a5a701f4e4395193e4ce54",
+        "retrieved_at_utc": "2026-11-26T05:14:18.116777+00:00",
+        "support_quotes": [
+          "July 30, 2026",
+          "initial claims was 197,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26AUG06-205000\", \"2026-08-05T16:00:00+00:00\", \"2026-08-06T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/073026.pdf\", \"https://oui.doleta.gov/press/2026/080626.pdf\", \"July 30, 2026\", \"August 6, 2026\", \"July 25\", \"August 1\", \"197,000\", \"199,000\", 205000, 0] release dated July 30, 2026",
+        "publication_date_quote": "July 30, 2026",
+        "available_at_utc": "2026-07-30T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 197,000 seasonally adjusted initial jobless claims for the week ending July 25. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-7df07e5b3f86"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-332958ebb3f4",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26AUG06-205000",
+        "payload_file": "work/simple_forecasting/verification_sources/332958ebb3f4f4afa7a2d452358c287d84c868c79d5f7441dd7d009abcd5f192.bin",
+        "payload_sha256": "332958ebb3f4f4afa7a2d452358c287d84c868c79d5f7441dd7d009abcd5f192",
+        "retrieved_at_utc": "2026-11-26T05:14:17.499449+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26AUG06-205000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-7cbc731c7f4a",
+        "source_url": "https://oui.doleta.gov/press/2026/080626.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/7cbc731c7f4a69290d7b78ad3c8052cc7e18ae5ba64cc3183ea00eed8b559869.bin",
+        "payload_sha256": "7cbc731c7f4a69290d7b78ad3c8052cc7e18ae5ba64cc3183ea00eed8b559869",
+        "retrieved_at_utc": "2026-11-26T05:14:18.300043+00:00",
+        "support_quotes": [
+          "August 6, 2026",
+          "initial claims was 199,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 197,000 seasonally adjusted initial jobless claims for the week ending July 25. The contract concerns the following reporting week. [fetched-7df07e5b3f86]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26JUL23-205000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c1a1a4b2a9c6945d14e2866e2bb361ac2846d8e0aa0ea31720bec2cb8580a003",
+    "criteria_sha256": "e9c7ffabbc79defc857ba2ab7c0b2f929c7d1380d2ba67d06ff7fd3ce26debc8",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-23T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 187,000 claims for the week ending July 18. Kalshi finalized No against the inclusive 205,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-91c441ae6af4",
+        "source_url": "https://oui.doleta.gov/press/2026/071626.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/91c441ae6af49c5a8a3cee0af809a1095978990b4fcb03565e83fcd0a1ac6b45.bin",
+        "payload_sha256": "91c441ae6af49c5a8a3cee0af809a1095978990b4fcb03565e83fcd0a1ac6b45",
+        "retrieved_at_utc": "2026-11-26T05:14:19.488463+00:00",
+        "support_quotes": [
+          "July 16, 2026",
+          "initial claims was 208,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26JUL23-205000\", \"2026-07-22T16:00:00+00:00\", \"2026-07-23T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/071626.pdf\", \"https://oui.doleta.gov/press/2026/072326.pdf\", \"July 16, 2026\", \"July 23, 2026\", \"July 11\", \"July 18\", \"208,000\", \"187,000\", 205000, 0] release dated July 16, 2026",
+        "publication_date_quote": "July 16, 2026",
+        "available_at_utc": "2026-07-16T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 208,000 seasonally adjusted initial jobless claims for the week ending July 11. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-91c441ae6af4"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-feac54968b9c",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26JUL23-205000",
+        "payload_file": "work/simple_forecasting/verification_sources/feac54968b9cc82e68a52fe1947bf3ff000f8dda3f3463d445e46837c679db07.bin",
+        "payload_sha256": "feac54968b9cc82e68a52fe1947bf3ff000f8dda3f3463d445e46837c679db07",
+        "retrieved_at_utc": "2026-11-26T05:14:19.111515+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26JUL23-205000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-3706ba587ec9",
+        "source_url": "https://oui.doleta.gov/press/2026/072326.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/3706ba587ec91703b6b458f7b7666307af0efc6698e9da1e46e37dad4045819b.bin",
+        "payload_sha256": "3706ba587ec91703b6b458f7b7666307af0efc6698e9da1e46e37dad4045819b",
+        "retrieved_at_utc": "2026-11-26T05:14:19.698404+00:00",
+        "support_quotes": [
+          "July 23, 2026",
+          "initial claims was 187,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 208,000 seasonally adjusted initial jobless claims for the week ending July 11. The contract concerns the following reporting week. [fetched-91c441ae6af4]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26JUL16-215000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f1d66820c2c84651bab1c958d438761dd970de4220b7f5a0f7dfd63772b0a5d0",
+    "criteria_sha256": "9594114fb8d8ddaf4df714d03bb611110943f207da846bfa00826a297319e1e0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-16T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 208,000 claims for the week ending July 11. Kalshi finalized No against the inclusive 215,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-5b1f01f8f003",
+        "source_url": "https://oui.doleta.gov/press/2026/070926.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/5b1f01f8f0039d4309f86ec1f8ec5a735de1d8fc93b68d1aa6a8c6155d4b0403.bin",
+        "payload_sha256": "5b1f01f8f0039d4309f86ec1f8ec5a735de1d8fc93b68d1aa6a8c6155d4b0403",
+        "retrieved_at_utc": "2026-11-26T05:14:21.324158+00:00",
+        "support_quotes": [
+          "July 9, 2026",
+          "initial claims was 215,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26JUL16-215000\", \"2026-07-15T16:00:00+00:00\", \"2026-07-16T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/070926.pdf\", \"https://oui.doleta.gov/press/2026/071626.pdf\", \"July 9, 2026\", \"July 16, 2026\", \"July 4\", \"July 11\", \"215,000\", \"208,000\", 215000, 0] release dated July 9, 2026",
+        "publication_date_quote": "July 9, 2026",
+        "available_at_utc": "2026-07-09T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 215,000 seasonally adjusted initial jobless claims for the week ending July 4. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-5b1f01f8f003"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3cf53646a8e5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26JUL16-215000",
+        "payload_file": "work/simple_forecasting/verification_sources/3cf53646a8e54352fc63ed4efc9b7e496d7fc23933724b69a3ddc515102decd3.bin",
+        "payload_sha256": "3cf53646a8e54352fc63ed4efc9b7e496d7fc23933724b69a3ddc515102decd3",
+        "retrieved_at_utc": "2026-11-26T05:14:20.475499+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26JUL16-215000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-91c441ae6af4",
+        "source_url": "https://oui.doleta.gov/press/2026/071626.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/91c441ae6af49c5a8a3cee0af809a1095978990b4fcb03565e83fcd0a1ac6b45.bin",
+        "payload_sha256": "91c441ae6af49c5a8a3cee0af809a1095978990b4fcb03565e83fcd0a1ac6b45",
+        "retrieved_at_utc": "2026-11-26T05:14:19.488463+00:00",
+        "support_quotes": [
+          "July 16, 2026",
+          "initial claims was 208,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 215,000 seasonally adjusted initial jobless claims for the week ending July 4. The contract concerns the following reporting week. [fetched-5b1f01f8f003]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26JUL02-215000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6bb64d4c843bce4a74d2499483560ca3dfab56d5e334274f22ea2993e04d3b96",
+    "criteria_sha256": "0596ae72a3b9d38fde478ccd811cb4440d12e1098f522f269c1a8578c19a9a6f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-02T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 215,000 claims for the week ending June 27. Kalshi finalized Yes against the inclusive 215,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-90fd3a277515",
+        "source_url": "https://oui.doleta.gov/press/2026/062526.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/90fd3a277515068a84dd5074a83e1682571ec75f8009cf69bfb9a8c9c2d3dc89.bin",
+        "payload_sha256": "90fd3a277515068a84dd5074a83e1682571ec75f8009cf69bfb9a8c9c2d3dc89",
+        "retrieved_at_utc": "2026-11-26T05:14:22.503011+00:00",
+        "support_quotes": [
+          "June 25, 2026",
+          "initial claims was 215,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26JUL02-215000\", \"2026-07-01T16:00:00+00:00\", \"2026-07-02T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/062526.pdf\", \"https://oui.doleta.gov/press/2026/070226.pdf\", \"June 25, 2026\", \"July 2, 2026\", \"June 20\", \"June 27\", \"215,000\", \"215,000\", 215000, 1] release dated June 25, 2026",
+        "publication_date_quote": "June 25, 2026",
+        "available_at_utc": "2026-06-25T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 215,000 seasonally adjusted initial jobless claims for the week ending June 20. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-90fd3a277515"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ad2e0859dcea",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26JUL02-215000",
+        "payload_file": "work/simple_forecasting/verification_sources/ad2e0859dcea9a7f4e71f2e8cc1c1bac3639847a47dfa32159db28b7f6791900.bin",
+        "payload_sha256": "ad2e0859dcea9a7f4e71f2e8cc1c1bac3639847a47dfa32159db28b7f6791900",
+        "retrieved_at_utc": "2026-11-26T05:14:22.128004+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26JUL02-215000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-fdf818d2bf73",
+        "source_url": "https://oui.doleta.gov/press/2026/070226.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/fdf818d2bf73535455257b0b7e58aa4292a6b02f042fb3a5993ee42d04d58af2.bin",
+        "payload_sha256": "fdf818d2bf73535455257b0b7e58aa4292a6b02f042fb3a5993ee42d04d58af2",
+        "retrieved_at_utc": "2026-11-26T05:14:22.642698+00:00",
+        "support_quotes": [
+          "July 2, 2026",
+          "initial claims was 215,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 215,000 seasonally adjusted initial jobless claims for the week ending June 20. The contract concerns the following reporting week. [fetched-90fd3a277515]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26JUN25-230000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ac64d9635a4ff34ca23186185b722a69c083639fc991b86bcc293edda1bcc17a",
+    "criteria_sha256": "98b9e4087e05bdfffd828c05333317f490ec113995cae7384651dd5985892e5e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-25T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 215,000 claims for the week ending June 20. Kalshi finalized No against the inclusive 230,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-049adec656c2",
+        "source_url": "https://oui.doleta.gov/press/2026/061826.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/049adec656c2fe0f3c00af90d2f5c91e5825c463de352b5d2e4842c2ee4bb630.bin",
+        "payload_sha256": "049adec656c2fe0f3c00af90d2f5c91e5825c463de352b5d2e4842c2ee4bb630",
+        "retrieved_at_utc": "2026-11-26T05:14:24.457463+00:00",
+        "support_quotes": [
+          "June 18, 2026",
+          "initial claims was 226,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26JUN25-230000\", \"2026-06-24T16:00:00+00:00\", \"2026-06-25T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/061826.pdf\", \"https://oui.doleta.gov/press/2026/062526.pdf\", \"June 18, 2026\", \"June 25, 2026\", \"June 13\", \"June 20\", \"226,000\", \"215,000\", 230000, 0] release dated June 18, 2026",
+        "publication_date_quote": "June 18, 2026",
+        "available_at_utc": "2026-06-18T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 226,000 seasonally adjusted initial jobless claims for the week ending June 13. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-049adec656c2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9c3d3738dfcc",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26JUN25-230000",
+        "payload_file": "work/simple_forecasting/verification_sources/9c3d3738dfcccb84a6332713a0905e62376cd33e0b567c776a3f03d9083f32d5.bin",
+        "payload_sha256": "9c3d3738dfcccb84a6332713a0905e62376cd33e0b567c776a3f03d9083f32d5",
+        "retrieved_at_utc": "2026-11-26T05:14:23.779998+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26JUN25-230000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-90fd3a277515",
+        "source_url": "https://oui.doleta.gov/press/2026/062526.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/90fd3a277515068a84dd5074a83e1682571ec75f8009cf69bfb9a8c9c2d3dc89.bin",
+        "payload_sha256": "90fd3a277515068a84dd5074a83e1682571ec75f8009cf69bfb9a8c9c2d3dc89",
+        "retrieved_at_utc": "2026-11-26T05:14:22.503011+00:00",
+        "support_quotes": [
+          "June 25, 2026",
+          "initial claims was 215,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 226,000 seasonally adjusted initial jobless claims for the week ending June 13. The contract concerns the following reporting week. [fetched-049adec656c2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26JUN18-230000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e176044fb8d90b9561f13fb39c1aedfbdc71eccc8ab3bb5ca099d7dcae24db74",
+    "criteria_sha256": "85c22020ea9107a105ad51e4fdea9da102ed65fcf4e23c22906729e3781e5b36",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-18T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 226,000 claims for the week ending June 13. Kalshi finalized No against the inclusive 230,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-180c1fcf0650",
+        "source_url": "https://oui.doleta.gov/press/2026/061126.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/180c1fcf065063178e7ea5136979e3666f01d0bd14806602cb70fe3aa493cee7.bin",
+        "payload_sha256": "180c1fcf065063178e7ea5136979e3666f01d0bd14806602cb70fe3aa493cee7",
+        "retrieved_at_utc": "2026-11-26T05:14:25.701048+00:00",
+        "support_quotes": [
+          "June 11, 2026",
+          "initial claims was 229,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26JUN18-230000\", \"2026-06-17T16:00:00+00:00\", \"2026-06-18T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/061126.pdf\", \"https://oui.doleta.gov/press/2026/061826.pdf\", \"June 11, 2026\", \"June 18, 2026\", \"June 6\", \"June 13\", \"229,000\", \"226,000\", 230000, 0] release dated June 11, 2026",
+        "publication_date_quote": "June 11, 2026",
+        "available_at_utc": "2026-06-11T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 229,000 seasonally adjusted initial jobless claims for the week ending June 6. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-180c1fcf0650"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5095f0b2d6f9",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26JUN18-230000",
+        "payload_file": "work/simple_forecasting/verification_sources/5095f0b2d6f9b6a3594b24b5b58df921dd8a5d7bfc98f87a268349045af03e74.bin",
+        "payload_sha256": "5095f0b2d6f9b6a3594b24b5b58df921dd8a5d7bfc98f87a268349045af03e74",
+        "retrieved_at_utc": "2026-11-26T05:14:25.351752+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26JUN18-230000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-049adec656c2",
+        "source_url": "https://oui.doleta.gov/press/2026/061826.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/049adec656c2fe0f3c00af90d2f5c91e5825c463de352b5d2e4842c2ee4bb630.bin",
+        "payload_sha256": "049adec656c2fe0f3c00af90d2f5c91e5825c463de352b5d2e4842c2ee4bb630",
+        "retrieved_at_utc": "2026-11-26T05:14:24.457463+00:00",
+        "support_quotes": [
+          "June 18, 2026",
+          "initial claims was 226,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 229,000 seasonally adjusted initial jobless claims for the week ending June 6. The contract concerns the following reporting week. [fetched-180c1fcf0650]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26MAY21-215000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b7fc4b108a0bc740333c92ced05f0aaa76a4a0ec1cfd553b06884bc2920dbb5f",
+    "criteria_sha256": "5d8c6768ca0b28f8bccc6bfd639862e703f9d09f7dd16485ef88f6ca1b461b90",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-21T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 209,000 claims for the week ending May 16. Kalshi finalized No against the inclusive 215,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f8ee3fdae8f0",
+        "source_url": "https://oui.doleta.gov/press/2026/051426.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f8ee3fdae8f07f9387dd2a32b7ad169ea344af71cd55f814ec175dffa195a956.bin",
+        "payload_sha256": "f8ee3fdae8f07f9387dd2a32b7ad169ea344af71cd55f814ec175dffa195a956",
+        "retrieved_at_utc": "2026-11-26T05:14:27.004181+00:00",
+        "support_quotes": [
+          "May 14, 2026",
+          "initial claims was 211,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26MAY21-215000\", \"2026-05-20T16:00:00+00:00\", \"2026-05-21T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/051426.pdf\", \"https://oui.doleta.gov/press/2026/052126.pdf\", \"May 14, 2026\", \"May 21, 2026\", \"May 9\", \"May 16\", \"211,000\", \"209,000\", 215000, 0] release dated May 14, 2026",
+        "publication_date_quote": "May 14, 2026",
+        "available_at_utc": "2026-05-14T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 211,000 seasonally adjusted initial jobless claims for the week ending May 9. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-f8ee3fdae8f0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-32201b6685e2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26MAY21-215000",
+        "payload_file": "work/simple_forecasting/verification_sources/32201b6685e2613a74c23bb14b72980378ac63230931ed4b9b16e4262ff49a5d.bin",
+        "payload_sha256": "32201b6685e2613a74c23bb14b72980378ac63230931ed4b9b16e4262ff49a5d",
+        "retrieved_at_utc": "2026-11-26T05:14:26.654960+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26MAY21-215000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-edda43d1f900",
+        "source_url": "https://oui.doleta.gov/press/2026/052126.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/edda43d1f9009dc72999022555ce470e32436e66c9eab9f085d9e55c766c613e.bin",
+        "payload_sha256": "edda43d1f9009dc72999022555ce470e32436e66c9eab9f085d9e55c766c613e",
+        "retrieved_at_utc": "2026-11-26T05:14:27.125564+00:00",
+        "support_quotes": [
+          "May 21, 2026",
+          "initial claims was 209,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 211,000 seasonally adjusted initial jobless claims for the week ending May 9. The contract concerns the following reporting week. [fetched-f8ee3fdae8f0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26JUL30-185000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f9b33b7f14080e8e2e5cff972dd3d8cb6d25370a7a9361164b790d12a37d9382",
+    "criteria_sha256": "249439892a7e65c2f9f57a731bf73b7472330b7a5bd8b039a63241551975eda0",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-30T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 197,000 claims for the week ending July 25. Kalshi finalized Yes against the inclusive 185,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-3706ba587ec9",
+        "source_url": "https://oui.doleta.gov/press/2026/072326.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/3706ba587ec91703b6b458f7b7666307af0efc6698e9da1e46e37dad4045819b.bin",
+        "payload_sha256": "3706ba587ec91703b6b458f7b7666307af0efc6698e9da1e46e37dad4045819b",
+        "retrieved_at_utc": "2026-11-26T05:14:19.698404+00:00",
+        "support_quotes": [
+          "July 23, 2026",
+          "initial claims was 187,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26JUL30-185000\", \"2026-07-29T16:00:00+00:00\", \"2026-07-30T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/072326.pdf\", \"https://oui.doleta.gov/press/2026/073026.pdf\", \"July 23, 2026\", \"July 30, 2026\", \"July 18\", \"July 25\", \"187,000\", \"197,000\", 185000, 1] release dated July 23, 2026",
+        "publication_date_quote": "July 23, 2026",
+        "available_at_utc": "2026-07-23T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 187,000 seasonally adjusted initial jobless claims for the week ending July 18. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-3706ba587ec9"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-561cafb3f34d",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26JUL30-185000",
+        "payload_file": "work/simple_forecasting/verification_sources/561cafb3f34d0da125e88e247c453bc7dc9e8113964d6c05813777cc4efeb9fb.bin",
+        "payload_sha256": "561cafb3f34d0da125e88e247c453bc7dc9e8113964d6c05813777cc4efeb9fb",
+        "retrieved_at_utc": "2026-11-26T05:14:56.583186+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26JUL30-185000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-7df07e5b3f86",
+        "source_url": "https://oui.doleta.gov/press/2026/073026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/7df07e5b3f862fbd0b7cf142ff96fca607e80d3361a5a701f4e4395193e4ce54.bin",
+        "payload_sha256": "7df07e5b3f862fbd0b7cf142ff96fca607e80d3361a5a701f4e4395193e4ce54",
+        "retrieved_at_utc": "2026-11-26T05:14:18.116777+00:00",
+        "support_quotes": [
+          "July 30, 2026",
+          "initial claims was 197,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 187,000 seasonally adjusted initial jobless claims for the week ending July 18. The contract concerns the following reporting week. [fetched-3706ba587ec9]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26JUL09-215000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ce7e5a82fabec87066df62602824ab8a2f367c4e3a94daa70837bbf0cd0dfb63",
+    "criteria_sha256": "1321c658b6bfc88d42f9bbb78c3fceced6c9cff5d90c4940da13e9038f483a42",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-09T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 215,000 claims for the week ending July 4. Kalshi finalized Yes against the inclusive 215,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-fdf818d2bf73",
+        "source_url": "https://oui.doleta.gov/press/2026/070226.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/fdf818d2bf73535455257b0b7e58aa4292a6b02f042fb3a5993ee42d04d58af2.bin",
+        "payload_sha256": "fdf818d2bf73535455257b0b7e58aa4292a6b02f042fb3a5993ee42d04d58af2",
+        "retrieved_at_utc": "2026-11-26T05:14:22.642698+00:00",
+        "support_quotes": [
+          "July 2, 2026",
+          "initial claims was 215,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26JUL09-215000\", \"2026-07-08T16:00:00+00:00\", \"2026-07-09T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/070226.pdf\", \"https://oui.doleta.gov/press/2026/070926.pdf\", \"July 2, 2026\", \"July 9, 2026\", \"June 27\", \"July 4\", \"215,000\", \"215,000\", 215000, 1] release dated July 2, 2026",
+        "publication_date_quote": "July 2, 2026",
+        "available_at_utc": "2026-07-02T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 215,000 seasonally adjusted initial jobless claims for the week ending June 27. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-fdf818d2bf73"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1268ca30426b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26JUL09-215000",
+        "payload_file": "work/simple_forecasting/verification_sources/1268ca30426b80675d82d6eea77cd5793e1dabcb5e04f9bcdcef503e3526ee47.bin",
+        "payload_sha256": "1268ca30426b80675d82d6eea77cd5793e1dabcb5e04f9bcdcef503e3526ee47",
+        "retrieved_at_utc": "2026-11-26T05:14:57.548056+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26JUL09-215000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-5b1f01f8f003",
+        "source_url": "https://oui.doleta.gov/press/2026/070926.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/5b1f01f8f0039d4309f86ec1f8ec5a735de1d8fc93b68d1aa6a8c6155d4b0403.bin",
+        "payload_sha256": "5b1f01f8f0039d4309f86ec1f8ec5a735de1d8fc93b68d1aa6a8c6155d4b0403",
+        "retrieved_at_utc": "2026-11-26T05:14:21.324158+00:00",
+        "support_quotes": [
+          "July 9, 2026",
+          "initial claims was 215,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 215,000 seasonally adjusted initial jobless claims for the week ending June 27. The contract concerns the following reporting week. [fetched-fdf818d2bf73]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26MAY14-200000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9187820b66920b77297020546aef4353f3b3232c09b9110dbcadd2c8cace7b06",
+    "criteria_sha256": "7bff094b9f65bed2991f6e7f63212b7a13714ceb374d86648bcc52adb05d4814",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-14T12:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 211,000 claims for the week ending May 9. Kalshi finalized Yes against the inclusive 200,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-99310d47c626",
+        "source_url": "https://oui.doleta.gov/press/2026/050726.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/99310d47c6268253bf7ebe5009c47af9657550f16384422bc6f6986d73f8fff8.bin",
+        "payload_sha256": "99310d47c6268253bf7ebe5009c47af9657550f16384422bc6f6986d73f8fff8",
+        "retrieved_at_utc": "2026-11-26T05:14:58.988223+00:00",
+        "support_quotes": [
+          "May 7, 2026",
+          "initial claims was 200,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXJOBLESSCLAIMS-26MAY14-200000\", \"2026-05-13T16:00:00+00:00\", \"2026-05-14T12:30:00+00:00\", \"https://oui.doleta.gov/press/2026/050726.pdf\", \"https://oui.doleta.gov/press/2026/051426.pdf\", \"May 7, 2026\", \"May 14, 2026\", \"May 2\", \"May 9\", \"200,000\", \"211,000\", 200000, 1] release dated May 7, 2026",
+        "publication_date_quote": "May 7, 2026",
+        "available_at_utc": "2026-05-07T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 200,000 seasonally adjusted initial jobless claims for the week ending May 2. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-99310d47c626"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5570f326299a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOBLESSCLAIMS-26MAY14-200000",
+        "payload_file": "work/simple_forecasting/verification_sources/5570f326299ad107a7b18cab5d0745efdf6c96b6b8ce47e9592dcc33ee10d7ea.bin",
+        "payload_sha256": "5570f326299ad107a7b18cab5d0745efdf6c96b6b8ce47e9592dcc33ee10d7ea",
+        "retrieved_at_utc": "2026-11-26T05:14:58.642959+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26MAY14-200000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f8ee3fdae8f0",
+        "source_url": "https://oui.doleta.gov/press/2026/051426.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f8ee3fdae8f07f9387dd2a32b7ad169ea344af71cd55f814ec175dffa195a956.bin",
+        "payload_sha256": "f8ee3fdae8f07f9387dd2a32b7ad169ea344af71cd55f814ec175dffa195a956",
+        "retrieved_at_utc": "2026-11-26T05:14:27.004181+00:00",
+        "support_quotes": [
+          "May 14, 2026",
+          "initial claims was 211,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 200,000 seasonally adjusted initial jobless claims for the week ending May 2. The contract concerns the following reporting week. [fetched-99310d47c626]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
