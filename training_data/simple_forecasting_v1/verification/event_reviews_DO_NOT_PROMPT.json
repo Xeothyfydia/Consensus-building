@@ -45374,5 +45374,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONEU-26MAR19-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "314536add735ce0dbeaedc56c240afdf2c456e120c2e76e12f014552b3b8b0ad",
+    "criteria_sha256": "0b7a848b2ce432b0331230e5378d907923158dd5932268d8061cb9eb9c6a3c59",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-03-19T13:15:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The March decision left the three rates unchanged. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-451ac37a847c",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260205~001d26959b.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/451ac37a847cc6b377248c5f0ab95203ba7edc2e8524578ebdef8aae709577d3.bin",
+        "payload_sha256": "451ac37a847cc6b377248c5f0ab95203ba7edc2e8524578ebdef8aae709577d3",
+        "retrieved_at_utc": "2026-11-26T08:26:26.311491+00:00",
+        "support_quotes": [
+          "5 February 2026",
+          "2.00%, 2.15% and 2.40%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "ecb release dated 5 February 2026",
+        "publication_date_quote": "5 February 2026",
+        "available_at_utc": "2026-02-06T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The February ECB decision held the three key rates at 2.00%, 2.15% and 2.40%. This contract concerns March.",
+        "source_ids": [
+          "fetched-451ac37a847c"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-42e1ba086207",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONEU-26MAR19-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/42e1ba08620794fd7bc7d337eb6ff27f2ae19964a922684e89f8f99d39a48a78.bin",
+        "payload_sha256": "42e1ba08620794fd7bc7d337eb6ff27f2ae19964a922684e89f8f99d39a48a78",
+        "retrieved_at_utc": "2026-11-26T08:26:24.549192+00:00",
+        "support_quotes": [
+          "KXCBDECISIONEU-26MAR19-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-00a474161d28",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/00a474161d288e260ff603ff762375b4b4bcfe635c8b77492b13399f46be4e6e.bin",
+        "payload_sha256": "00a474161d288e260ff603ff762375b4b4bcfe635c8b77492b13399f46be4e6e",
+        "retrieved_at_utc": "2026-11-26T08:07:50.927506+00:00",
+        "support_quotes": [
+          "19 March 2026",
+          "2.00%, 2.15% and 2.40%"
+        ]
+      }
+    ],
+    "verified_background": "The February ECB decision held the three key rates at 2.00%, 2.15% and 2.40%. This contract concerns March. [fetched-451ac37a847c]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONCANADA-26MAR-H0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "33bf2f0b972e953e552117dd3a763cf71d56f2a903ba169e3d88647829a8f2f3",
+    "criteria_sha256": "3a70b599e17fce32c70d257979547591e6370709d004149c2b1821e778db2abe",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-03-18T13:45:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The March decision held the target at 2.25%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f1670b3c7369",
+        "source_url": "https://www.bankofcanada.ca/2026/01/fad-press-release-2026-01-28/",
+        "payload_file": "work/simple_forecasting/verification_sources/f1670b3c73699c10b24f47b30e52ce635f0ab0148d984268af22edd72f112ea4.bin",
+        "payload_sha256": "f1670b3c73699c10b24f47b30e52ce635f0ab0148d984268af22edd72f112ea4",
+        "retrieved_at_utc": "2026-11-26T08:26:27.742313+00:00",
+        "support_quotes": [
+          "January 28, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "boc release dated January 28, 2026",
+        "publication_date_quote": "January 28, 2026",
+        "available_at_utc": "2026-01-29T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The January policy decision kept the Bank of Canada overnight target at 2.25%. The contract concerns March.",
+        "source_ids": [
+          "fetched-f1670b3c7369"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c18ffa6f3099",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONCANADA-26MAR-H0",
+        "payload_file": "work/simple_forecasting/verification_sources/c18ffa6f3099cfeaa185c12720981f2526b001d355b45be40c2e845be46751af.bin",
+        "payload_sha256": "c18ffa6f3099cfeaa185c12720981f2526b001d355b45be40c2e845be46751af",
+        "retrieved_at_utc": "2026-11-26T08:26:27.032843+00:00",
+        "support_quotes": [
+          "KXCBDECISIONCANADA-26MAR-H0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-23ff59df8cc7",
+        "source_url": "https://www.bankofcanada.ca/2026/03/fad-press-release-2026-03-18/",
+        "payload_file": "work/simple_forecasting/verification_sources/23ff59df8cc745d68bc8ef5ffac159acd8f763b18899fff26f934d2d17081442.bin",
+        "payload_sha256": "23ff59df8cc745d68bc8ef5ffac159acd8f763b18899fff26f934d2d17081442",
+        "retrieved_at_utc": "2026-11-26T08:07:52.248694+00:00",
+        "support_quotes": [
+          "March 18, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ]
+      }
+    ],
+    "verified_background": "The January policy decision kept the Bank of Canada overnight target at 2.25%. The contract concerns March. [fetched-f1670b3c7369]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONENGLAND-26MAR19-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "25864cdb11fb262779c87297fd2ab19031a2ce9e3fe76acc799eb68771650fac",
+    "criteria_sha256": "82fdb60230c8021437f8dcad79cc2565e0371d6ce1a0dd61eb79f320b7105153",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-03-19T12:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The March decision held Bank Rate at 3.75%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-93fc106ea926",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/february-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/93fc106ea926a81d23949221e9ab25d4e1f52441e8be16816fda28f58015f047.bin",
+        "payload_sha256": "93fc106ea926a81d23949221e9ab25d4e1f52441e8be16816fda28f58015f047",
+        "retrieved_at_utc": "2026-11-26T08:26:29.594280+00:00",
+        "support_quotes": [
+          "5 February 2026",
+          "maintain Bank Rate at 3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "boe release dated 5 February 2026",
+        "publication_date_quote": "5 February 2026",
+        "available_at_utc": "2026-02-06T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The February decision kept Bank Rate at 3.75%. This contract concerns the March decision.",
+        "source_ids": [
+          "fetched-93fc106ea926"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-df2329f28743",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONENGLAND-26MAR19-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/df2329f2874307f61e3b6e03d6e91a71f1242e3ca4fff24b2671733d0c03a21a.bin",
+        "payload_sha256": "df2329f2874307f61e3b6e03d6e91a71f1242e3ca4fff24b2671733d0c03a21a",
+        "retrieved_at_utc": "2026-11-26T08:26:28.301128+00:00",
+        "support_quotes": [
+          "KXCBDECISIONENGLAND-26MAR19-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f250e8ed4a26",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/march-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/f250e8ed4a26cf8a9d086daefc010e2bb07e7a3551fbf5eae9e09ef1a99d4211.bin",
+        "payload_sha256": "f250e8ed4a26cf8a9d086daefc010e2bb07e7a3551fbf5eae9e09ef1a99d4211",
+        "retrieved_at_utc": "2026-11-26T08:07:54.044834+00:00",
+        "support_quotes": [
+          "19 March 2026",
+          "maintain Bank Rate at 3.75%"
+        ]
+      }
+    ],
+    "verified_background": "The February decision kept Bank Rate at 3.75%. This contract concerns the March decision. [fetched-93fc106ea926]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
