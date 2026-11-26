@@ -1,0 +1,219 @@
+{
+  "training": {
+    "original": {
+      "epoch": 3,
+      "optimizer_steps": 24
+    },
+    "expanded": {
+      "epoch": 1,
+      "optimizer_steps": 21
+    },
+    "expanded_matched": {
+      "epoch": 2,
+      "optimizer_steps": 24
+    }
+  },
+  "label_counts": {
+    "original": 8,
+    "expanded": 21,
+    "expanded_matched": 21
+  },
+  "adapter_bundle_sha256": "26cbb6257ffa6fdb2d39c9be965997f5e2228eff7c063fc5029883a28d8b404f",
+  "raw_crowd_brier": 0.2177573068181818,
+  "claim_counts": {
+    "holdout": {
+      "1": 1,
+      "2": 18,
+      "3": 3
+    }
+  },
+  "arms": {
+    "original": {
+      "total": 22,
+      "usable": 19,
+      "reached_cap": 0,
+      "errors": {
+        "invalid_citation_count": 1,
+        "malformed_json": 1,
+        "invalid_fields": 1
+      },
+      "shift_directions": {
+        "crowd_too_high": 16,
+        "no_change": 3
+      },
+      "max_size_shifts": 14,
+      "brier": 0.22263483970965206,
+      "missing": 3,
+      "mean_usable_grade": 1.263157894736842,
+      "mean_all_questions_grade": 1.0909090909090908,
+      "usable_grade_bands": {
+        "0-3": 17,
+        "4-6": 1,
+        "7-8": 1
+      },
+      "unsupported_max_size_shifts": 14
+    },
+    "expanded": {
+      "total": 22,
+      "usable": 19,
+      "reached_cap": 0,
+      "errors": {
+        "invalid_citation_count": 3
+      },
+      "shift_directions": {
+        "crowd_too_high": 18,
+        "no_change": 1
+      },
+      "max_size_shifts": 7,
+      "brier": 0.21206482932030288,
+      "missing": 3,
+      "mean_usable_grade": 0.8947368421052632,
+      "mean_all_questions_grade": 0.7727272727272727,
+      "usable_grade_bands": {
+        "0-3": 19,
+        "4-6": 0,
+        "7-8": 0
+      },
+      "unsupported_max_size_shifts": 7
+    },
+    "expanded_matched": {
+      "total": 22,
+      "usable": 19,
+      "reached_cap": 0,
+      "errors": {
+        "invalid_citation_count": 3
+      },
+      "shift_directions": {
+        "crowd_too_high": 17,
+        "no_change": 2
+      },
+      "max_size_shifts": 9,
+      "brier": 0.21328446224043743,
+      "missing": 3,
+      "mean_usable_grade": 0.7368421052631579,
+      "mean_all_questions_grade": 0.6363636363636364,
+      "usable_grade_bands": {
+        "0-3": 19,
+        "4-6": 0,
+        "7-8": 0
+      },
+      "unsupported_max_size_shifts": 9
+    }
+  },
+  "holdout_manifest": {
+    "source_commit": "a3ff94eec457cc4e5fa06295fc98470ea42e29aa",
+    "questions": 22,
+    "families": 9,
+    "rejected": [
+      [
+        "metaculus:24819",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "polymarket:0x30d4a64f70d80faee66508a797b347ef65e63913e4200bca954718fc824ea10e",
+        "original byte hash differs"
+      ],
+      [
+        "polymarket:0xc7bc5d759ecbd05cfbf3b41ec98f1cd7ab306234bf76fd6c1768d3be1d6b9e76",
+        "original byte hash differs"
+      ],
+      [
+        "polymarket:0x9b609d94cd0e303bf36f68a422a93f7dad9f58a2f8e4212eef51eed93480f323",
+        "original byte hash differs"
+      ],
+      [
+        "kalshi:KXQUEBECASSEMBLY-26OCT05-PQ",
+        "original byte hash differs"
+      ],
+      [
+        "polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825",
+        "original byte hash differs"
+      ],
+      [
+        "polymarket:0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "kalshi:KXTORONTOMAYOR-26OCT26-OCHO",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "polymarket:0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "metaculus:43637",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "kalshi:KXALBERTASEPREF-26",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      [
+        "metaculus:44193",
+        "HTTP Error 429: Too Many Requests"
+      ]
+    ],
+    "source_recovery": {
+      "attempted": 32,
+      "downloaded": 23,
+      "errors": {
+        "a6b34a7dcc7f7cf8bdc9.bin": "HTTP Error 503: Service Unavailable",
+        "7dc112976244ebf343cd.bin": "HTTP Error 503: Service Unavailable",
+        "b408f7c6b6d8e31abeee43ada80a36f9975851ec7a45497016157facbdda0218.bin": "original byte hash differs",
+        "3c582b6d58b1d054efcecf546e46d0ed7e693536095ff29f0bde7090f2f71d8e.bin": "HTTP Error 429: Too Many Requests",
+        "b5c2520f87d6891d33c06f66fee932cb98212fefc1591ba43191a080c3bfe073.bin": "HTTP Error 429: Too Many Requests",
+        "d547cd2dd372a858260938f8fc5c533fa2104eebe5b56fdcdb65d4e3855b6ce1.bin": "HTTP Error 429: Too Many Requests",
+        "6d8961049fc4ae9942d9538f7c19e69a4ab5c9e9698488e5b1ee11210b077662.bin": "HTTP Error 429: Too Many Requests",
+        "852ba58a3a88628b41f0870532879b870012d2ea4d3cc81fae0d6245b1ca8849.bin": "HTTP Error 429: Too Many Requests",
+        "383d7af9adc88ae04670f2884b078ae104027db0fa79ee71bd63527b4323692b.bin": "HTTP Error 429: Too Many Requests"
+      }
+    },
+    "sha256": {
+      "packets.jsonl": "fa2ec1803bef4f67ab9f2ab0017ffa79289d7e6ae7a9f69df9f4541060dc3599",
+      "scores.jsonl": "e10e5ecb8271d43afd271eec5f567bffa16f94f8e51af57eeab0d6c542fca8e8"
+    }
+  },
+  "paired_brier_differences": {
+    "original_minus_crowd": {
+      "mean_delta": 0.004877532891470259,
+      "family_bootstrap_95_interval": [
+        -0.03569417366322564,
+        0.03263777098319405
+      ]
+    },
+    "expanded_minus_crowd": {
+      "mean_delta": -0.00569247749787895,
+      "family_bootstrap_95_interval": [
+        -0.03872104092684206,
+        0.026391755008992334
+      ]
+    },
+    "expanded_matched_minus_crowd": {
+      "mean_delta": -0.004472844577744382,
+      "family_bootstrap_95_interval": [
+        -0.03746309156415033,
+        0.027612758457775038
+      ]
+    },
+    "expanded_matched_minus_original": {
+      "mean_delta": -0.009350377469214641,
+      "family_bootstrap_95_interval": [
+        -0.028737492451141138,
+        0.01065022075782893
+      ]
+    }
+  }
+}
