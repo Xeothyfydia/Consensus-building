@@ -43879,5 +43879,140 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXEHSALES-26AUG11-T4.10",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "55e2639d70127b8078565cf8d187dca388313279d1e115fc9ec78b0c7853d6c8",
+    "criteria_sha256": "a1ef7662cad1ccc437302199787329c2de91dfc5897ce5145e731fcf5363fa08",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-11T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Kalshi finalized No. Contemporaneous Reuters coverage reported the NAR figure of 4.06 million, below 4.10 million.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2cdd137a0b4e",
+        "source_url": "https://www.investing.com/news/economy-news/us-weekly-jobless-claims-fall-amid-stable-labor-market-conditions-4784125?ampMode=1",
+        "payload_file": "work/simple_forecasting/verification_sources/2cdd137a0b4e3cb88720ae38bbe4cb2d8a248507b161902be0d6bbeeb81db9ec.bin",
+        "payload_sha256": "2cdd137a0b4e3cb88720ae38bbe4cb2d8a248507b161902be0d6bbeeb81db9ec",
+        "retrieved_at_utc": "2026-11-26T07:45:04.825527+00:00",
+        "support_quotes": [
+          "Jul 09, 2026",
+          "annual rate of 4.09 million"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated Jul 09, 2026",
+        "publication_date_quote": "Jul 09, 2026",
+        "available_at_utc": "2026-07-10T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Reuters reported the initial June existing-home sales figure at a 4.09 million seasonally adjusted annual rate. The contract concerns July.",
+        "source_ids": [
+          "fetched-2cdd137a0b4e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-df5dff6c1fa8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXEHSALES-26AUG11-T4.10",
+        "payload_file": "work/simple_forecasting/verification_sources/df5dff6c1fa8464f9131443a863bf2bfebd2c43e452718bd508afa6464eba9c7.bin",
+        "payload_sha256": "df5dff6c1fa8464f9131443a863bf2bfebd2c43e452718bd508afa6464eba9c7",
+        "retrieved_at_utc": "2026-11-26T07:45:03.540344+00:00",
+        "support_quotes": [
+          "KXEHSALES-26AUG11-T4.10",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-6be5e055a3ee",
+        "source_url": "https://www.investing.com/news/economic-indicators/us-existing-home-sales-post-second-straight-monthly-decline-in-july-4851999",
+        "payload_file": "work/simple_forecasting/verification_sources/6be5e055a3ee3177c451f8109ef6440fe8ea63f2ca5d5e83aaa1ba93ade9d8a9.bin",
+        "payload_sha256": "6be5e055a3ee3177c451f8109ef6440fe8ea63f2ca5d5e83aaa1ba93ade9d8a9",
+        "retrieved_at_utc": "2026-11-26T07:45:05.492983+00:00",
+        "support_quotes": [
+          "Aug 11, 2026",
+          "annual rate of 4.06 million"
+        ]
+      }
+    ],
+    "verified_background": "Reuters reported the initial June existing-home sales figure at a 4.09 million seasonally adjusted annual rate. The contract concerns July. [fetched-2cdd137a0b4e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXEHSALES-26SEP10-T4.00",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f8bacadde5eba443ff332eb95a692cc6d09a91f122f667b28d5361276f3f1e33",
+    "criteria_sha256": "93813bdb4e8873a718e8e5b75d473f36b7636b3da3aef156b6feff32e6fb4cc6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-10T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Kalshi finalized No. Contemporaneous Associated Press coverage reported the NAR figure of 3.98 million, below 4.00 million.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-6be5e055a3ee",
+        "source_url": "https://www.investing.com/news/economic-indicators/us-existing-home-sales-post-second-straight-monthly-decline-in-july-4851999",
+        "payload_file": "work/simple_forecasting/verification_sources/6be5e055a3ee3177c451f8109ef6440fe8ea63f2ca5d5e83aaa1ba93ade9d8a9.bin",
+        "payload_sha256": "6be5e055a3ee3177c451f8109ef6440fe8ea63f2ca5d5e83aaa1ba93ade9d8a9",
+        "retrieved_at_utc": "2026-11-26T07:45:05.492983+00:00",
+        "support_quotes": [
+          "Aug 11, 2026",
+          "annual rate of 4.06 million"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "aug release dated Aug 11, 2026",
+        "publication_date_quote": "Aug 11, 2026",
+        "available_at_utc": "2026-08-12T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Reuters reported the initial July existing-home sales figure at a 4.06 million seasonally adjusted annual rate. The contract concerns August.",
+        "source_ids": [
+          "fetched-6be5e055a3ee"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-aeee580b002a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXEHSALES-26SEP10-T4.00",
+        "payload_file": "work/simple_forecasting/verification_sources/aeee580b002af62b88d2d776fa48e00a98afe825a74e9882896c41551c0c45b8.bin",
+        "payload_sha256": "aeee580b002af62b88d2d776fa48e00a98afe825a74e9882896c41551c0c45b8",
+        "retrieved_at_utc": "2026-11-26T07:45:30.125969+00:00",
+        "support_quotes": [
+          "KXEHSALES-26SEP10-T4.00",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-cb90df5ecff8",
+        "source_url": "https://apnews.com/article/f6805f57c7e0f147592357f8e378030d",
+        "payload_file": "work/simple_forecasting/verification_sources/cb90df5ecff879d94a80cfd517ce6885959a218322c08a4ddbe027c87751e18b.bin",
+        "payload_sha256": "cb90df5ecff879d94a80cfd517ce6885959a218322c08a4ddbe027c87751e18b",
+        "retrieved_at_utc": "2026-11-26T07:45:44.412321+00:00",
+        "support_quotes": [
+          "annual rate of 3.98 million"
+        ]
+      }
+    ],
+    "verified_background": "Reuters reported the initial July existing-home sales figure at a 4.06 million seasonally adjusted annual rate. The contract concerns August. [fetched-6be5e055a3ee]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
