@@ -44694,5 +44694,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXPAYROLLS-26MAR-T125000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6a468a20c1311cde8f69286a466f177670975592b77149bd4dcfed996da5bb06",
+    "criteria_sha256": "eb45dd606954a824bbd5144c6624c9809fdef5b143933d4e0c8c69a46401e55e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-04-03T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The initial March estimate showed a gain of 178,000, above 125,000. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e11b52e7b9b0",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_03062026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/e11b52e7b9b03f5208aefe2e3ca4813a51a1475ced4d3ce7c8721e20f78d1e9d.bin",
+        "payload_sha256": "e11b52e7b9b03f5208aefe2e3ca4813a51a1475ced4d3ce7c8721e20f78d1e9d",
+        "retrieved_at_utc": "2026-11-26T08:12:57.767840+00:00",
+        "support_quotes": [
+          "March 6, 2026",
+          "edged down by 92,000 in February"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "pay release dated March 6, 2026",
+        "publication_date_quote": "March 6, 2026",
+        "available_at_utc": "2026-03-06T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The first February report put nonfarm payrolls down by 92,000. This contract concerns the next monthly report.",
+        "source_ids": [
+          "fetched-e11b52e7b9b0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b7924bef73c5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPAYROLLS-26MAR-T125000",
+        "payload_file": "work/simple_forecasting/verification_sources/b7924bef73c524c9a45a9c4981a342272e1b3700d01250c078608a702cae37d9.bin",
+        "payload_sha256": "b7924bef73c524c9a45a9c4981a342272e1b3700d01250c078608a702cae37d9",
+        "retrieved_at_utc": "2026-11-26T08:12:56.860476+00:00",
+        "support_quotes": [
+          "KXPAYROLLS-26MAR-T125000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a4b87c38cb0f",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b.bin",
+        "payload_sha256": "a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b",
+        "retrieved_at_utc": "2026-11-26T08:09:58.003494+00:00",
+        "support_quotes": [
+          "April 3, 2026",
+          "increased by 178,000 in March"
+        ]
+      }
+    ],
+    "verified_background": "The first February report put nonfarm payrolls down by 92,000. This contract concerns the next monthly report. [fetched-e11b52e7b9b0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXU3-26MAR-T4.3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6cbce4ff07903440a99c707cd40e2c323fe2b6aee8843f8ab207811aa5cfb1d3",
+    "criteria_sha256": "b7f82e5223529628e43948739bb017b415b31acd7f144233f2f0a6402d452a90",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-04-03T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first March release reported 4.3%, equal to the threshold. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e11b52e7b9b0",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_03062026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/e11b52e7b9b03f5208aefe2e3ca4813a51a1475ced4d3ce7c8721e20f78d1e9d.bin",
+        "payload_sha256": "e11b52e7b9b03f5208aefe2e3ca4813a51a1475ced4d3ce7c8721e20f78d1e9d",
+        "retrieved_at_utc": "2026-11-26T08:12:57.767840+00:00",
+        "support_quotes": [
+          "March 6, 2026",
+          "changed little at 4.4 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "u3 release dated March 6, 2026",
+        "publication_date_quote": "March 6, 2026",
+        "available_at_utc": "2026-03-06T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "BLS reported a 4.4% unemployment rate for February in its initial release. The contract concerns March.",
+        "source_ids": [
+          "fetched-e11b52e7b9b0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-35262337fb51",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXU3-26MAR-T4.3",
+        "payload_file": "work/simple_forecasting/verification_sources/35262337fb516f87d12e589a2ef0f0a3468959f93c2c88f21d8ea411e49285e7.bin",
+        "payload_sha256": "35262337fb516f87d12e589a2ef0f0a3468959f93c2c88f21d8ea411e49285e7",
+        "retrieved_at_utc": "2026-11-26T08:12:58.965172+00:00",
+        "support_quotes": [
+          "KXU3-26MAR-T4.3",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a4b87c38cb0f",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b.bin",
+        "payload_sha256": "a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b",
+        "retrieved_at_utc": "2026-11-26T08:09:58.003494+00:00",
+        "support_quotes": [
+          "April 3, 2026",
+          "changed little at 4.3 percent"
+        ]
+      }
+    ],
+    "verified_background": "BLS reported a 4.4% unemployment rate for February in its initial release. The contract concerns March. [fetched-e11b52e7b9b0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
