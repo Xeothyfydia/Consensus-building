@@ -191,3 +191,9 @@ Pending candidates still include Waymo's service area, which requires a historic
 ### Two further Metaculus evaluation families
 
 Added Nigeria's headline inflation threshold (`metaculus:44553`) and the mainly AI-generated Billboard Hot 100 song question (`metaculus:40701`). Nigeria uses a 45% community estimate active at the October 1 cutoff, before the September inflation report. That report's 14.63% figure qualifies for Yes. The July and August readings in the dated background remain above 15%. The music question uses a 50% native estimate at the June 1 cutoff. The August reporting and native settlement support Yes. The later CSV observations were unsuitable for the reconstructed forecast chronology. The test export now contains 82 questions, including six new unscored families. With the 39 previously scored follow-up families, tracked coverage is 45 toward 150.
+
+### Bank of Canada rate decision
+
+Added the October 28 Bank of Canada policy decision as a new unscored evaluation family. The native Kalshi Yes bid/ask midpoint was 86.5% at the October 27 16:00 UTC candle close. The bank's September release records the earlier 2.25% policy target. Its October 28 release confirms a 25 basis point increase to 2.50%, matching the finalized Yes contract. This brings the general test to 83 questions and cumulative tracked evaluation coverage to 46 families, including seven new unscored families and 39 previously scored epoch-2 families.
+
+Rechecked Metaculus 39886, the trilateral Russia–India–China meeting. The frozen 39.2% and the native end-of-day 36% disagree for April 30, so the question stays pending. Its fine print also needs to be retained if the quote is reconstructed and admitted.

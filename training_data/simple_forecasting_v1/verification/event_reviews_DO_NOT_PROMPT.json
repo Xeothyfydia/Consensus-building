@@ -37691,5 +37691,73 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONCANADA-26OCT-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "60adf7b1242411c0ed6e4dc7e5aebec66d34e8507f74507f69e8a2f2002fd32c",
+    "criteria_sha256": "854bc71dd88021eb8b6d7957a2b62f9a6dad91d9153cf061a93795fd784e066f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-28T00:00:00Z",
+    "target_match_explanation": "The exact 25 basis point outcome and dated meeting come from the native ticker and full operative rules.",
+    "outcome_explanation": "The Bank of Canada announced a 25 basis point increase to 2.50% on October 28. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The dated primary release supplies the prior overnight target and distinguishes it from any future action.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ce351169696b",
+        "source_url": "https://www.bankofcanada.ca/2026/09/fad-press-release-2026-09-02/",
+        "payload_file": "work/simple_forecasting/verification_sources/ce351169696b0c204f9040f0ed673c96f5c6bbeb2594d02bc77f5a0805b0ad80.bin",
+        "payload_sha256": "ce351169696b0c204f9040f0ed673c96f5c6bbeb2594d02bc77f5a0805b0ad80",
+        "retrieved_at_utc": "2026-11-26T00:59:52.177746+00:00",
+        "support_quotes": [
+          "September 2, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "Bank of Canada September 2 fixed-date decision",
+        "publication_date_quote": "September 2, 2026",
+        "available_at_utc": "2026-09-03T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Canada held its overnight target at 2.25% on September 2. The October contract measures a 25 basis point increase at the specified meeting.",
+        "source_ids": [
+          "fetched-ce351169696b"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0b63ab87e1d5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONCANADA-26OCT-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/0b63ab87e1d53acc40f4057e7a699cbd19b90e6e5416d168de7a20cf50c43234.bin",
+        "payload_sha256": "0b63ab87e1d53acc40f4057e7a699cbd19b90e6e5416d168de7a20cf50c43234",
+        "retrieved_at_utc": "2026-11-26T00:59:50.886519+00:00",
+        "support_quotes": [
+          "KXCBDECISIONCANADA-26OCT-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-18ce41275d7d",
+        "source_url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+        "payload_file": "work/simple_forecasting/verification_sources/18ce41275d7d9ebccd3ec85995803ff6b537dee1df0e5c1123278fa0bc9cd16d.bin",
+        "payload_sha256": "18ce41275d7d9ebccd3ec85995803ff6b537dee1df0e5c1123278fa0bc9cd16d",
+        "retrieved_at_utc": "2026-11-26T00:59:52.595225+00:00",
+        "support_quotes": [
+          "October 28, 2026",
+          "increased its target for the overnight rate by 25 basis points to 2.5%"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Canada held its overnight target at 2.25% on September 2. The October contract measures a 25 basis point increase at the specified meeting. [fetched-ce351169696b]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
