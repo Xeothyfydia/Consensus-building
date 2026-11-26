@@ -1,0 +1,91 @@
+{
+  "training_global_log_odds_shift": 0.23,
+  "validation_selected_constant_weights": [
+    1,
+    1,
+    1
+  ],
+  "validation_selected_grade_weights_0_3_4_6_7_8": [
+    1,
+    1,
+    1
+  ],
+  "validation": {
+    "questions": 73,
+    "brier": {
+      "crowd": 0.19338834888252127,
+      "global_shift": 0.19973606432419405,
+      "qwen": 0.1909333148583646,
+      "constant_blend": 0.19457134520064076,
+      "grade_weighted": 0.19457134520064076
+    },
+    "qwen_minus_global_shift_by_grade_band": {
+      "0-3": {
+        "n": 73,
+        "mean_delta": -0.00880274946582947
+      },
+      "4-6": {
+        "n": 0,
+        "mean_delta": null
+      },
+      "7-8": {
+        "n": 0,
+        "mean_delta": null
+      }
+    }
+  },
+  "test": {
+    "questions": 40,
+    "brier": {
+      "crowd": 0.13191511875,
+      "global_shift": 0.1362063503164448,
+      "qwen": 0.12242920973408356,
+      "constant_blend": 0.13561480330281311,
+      "grade_weighted": 0.13561480330281311
+    },
+    "qwen_minus_global_shift_by_grade_band": {
+      "0-3": {
+        "n": 39,
+        "mean_delta": -0.01240322607694242
+      },
+      "4-6": {
+        "n": 1,
+        "mean_delta": -0.06735980629369481
+      },
+      "7-8": {
+        "n": 0,
+        "mean_delta": null
+      }
+    }
+  },
+  "test_grade_weighted_minus_baseline": {
+    "crowd": {
+      "mean_delta": 0.0036996845528131264,
+      "family_bootstrap_95_percent_interval": [
+        4.200154975951176e-05,
+        0.00816346606985808
+      ]
+    },
+    "global_shift": {
+      "mean_delta": -0.0005915470136316598,
+      "family_bootstrap_95_percent_interval": [
+        -0.009264974174727122,
+        0.008187873932777564
+      ]
+    },
+    "qwen": {
+      "mean_delta": 0.01318559356872957,
+      "family_bootstrap_95_percent_interval": [
+        0.00020609391579313888,
+        0.02906285518566414
+      ]
+    },
+    "constant_blend": {
+      "mean_delta": 0.0,
+      "family_bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
