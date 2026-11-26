@@ -38099,5 +38099,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXJOLTSOPEN-26SEP29-T7.10",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "30bbe9d5722ec473401222e4dbb74d0a10efd65892b35aa45314833ecef3dff8",
+    "criteria_sha256": "73fbc353ce238771a49a55c936061cd630689d473b0984bd36ec65f8df5e652d",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-29T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first August release recorded 7,079 thousand job openings, below 7.10 million. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-671ef449745e",
+        "source_url": "https://www.bls.gov/news.release/archives/jolts_09012026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/671ef449745e6ff7952cb23fba4a778950bf7045211ce18f25dda01a2c6e582c.bin",
+        "payload_sha256": "671ef449745e6ff7952cb23fba4a778950bf7045211ce18f25dda01a2c6e582c",
+        "retrieved_at_utc": "2026-11-26T04:39:21.883901+00:00",
+        "support_quotes": [
+          "September 1, 2026",
+          "7.3 million in July"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jolts release dated September 1, 2026",
+        "publication_date_quote": "September 1, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The September 1 release reported about 7.3 million job openings for July. The August contract uses a separate observation and resolves on the exact total nonfarm seasonally adjusted value as reported in thousands.",
+        "source_ids": [
+          "fetched-671ef449745e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f22b89c19854",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJOLTSOPEN-26SEP29-T7.10",
+        "payload_file": "work/simple_forecasting/verification_sources/f22b89c1985451d179b5f9ebd58f864f2fbf6fc838db7d9935dcf93b7eabb57b.bin",
+        "payload_sha256": "f22b89c1985451d179b5f9ebd58f864f2fbf6fc838db7d9935dcf93b7eabb57b",
+        "retrieved_at_utc": "2026-11-26T04:39:21.142838+00:00",
+        "support_quotes": [
+          "KXJOLTSOPEN-26SEP29-T7.10",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-39c00d344de4",
+        "source_url": "https://www.bls.gov/news.release/archives/jolts_09292026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/39c00d344de464b2db4957532b4a06ea2e36fec804d2fda390c259ed8ced2978.bin",
+        "payload_sha256": "39c00d344de464b2db4957532b4a06ea2e36fec804d2fda390c259ed8ced2978",
+        "retrieved_at_utc": "2026-11-26T01:08:14.097079+00:00",
+        "support_quotes": [
+          "September 29, 2026",
+          "7,079"
+        ]
+      }
+    ],
+    "verified_background": "The September 1 release reported about 7.3 million job openings for July. The August contract uses a separate observation and resolves on the exact total nonfarm seasonally adjusted value as reported in thousands. [fetched-671ef449745e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONCANADA-26SEP-H0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "606767a957f6e319259191c410b91c09898af9f3341b854086aae72726999611",
+    "criteria_sha256": "f69c5df6a6f4930fd43074363ac2f9dda60aacf6431760b8476f297157410b33",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-02T13:45:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Bank of Canada maintained the 2.25% target on September 2, and Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bc028d4f697f",
+        "source_url": "https://www.bankofcanada.ca/2026/07/fad-press-release-2026-07-15/",
+        "payload_file": "work/simple_forecasting/verification_sources/bc028d4f697fb2c5638e7621f4d08adb353385d95e240b4f4cdc54412cb02334.bin",
+        "payload_sha256": "bc028d4f697fb2c5638e7621f4d08adb353385d95e240b4f4cdc54412cb02334",
+        "retrieved_at_utc": "2026-11-26T04:40:21.101742+00:00",
+        "support_quotes": [
+          "July 15, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "canada release dated July 15, 2026",
+        "publication_date_quote": "July 15, 2026",
+        "available_at_utc": "2026-07-16T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Canada held its overnight target at 2.25% on July 15. The September contract tests whether the target is unchanged at the next decision.",
+        "source_ids": [
+          "fetched-bc028d4f697f"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f2eca2cc579a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONCANADA-26SEP-H0",
+        "payload_file": "work/simple_forecasting/verification_sources/f2eca2cc579a070b303574380b81b9f4cc6414c191f66f3c49059eb32fbcb3c6.bin",
+        "payload_sha256": "f2eca2cc579a070b303574380b81b9f4cc6414c191f66f3c49059eb32fbcb3c6",
+        "retrieved_at_utc": "2026-11-26T04:39:19.498624+00:00",
+        "support_quotes": [
+          "KXCBDECISIONCANADA-26SEP-H0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ce351169696b",
+        "source_url": "https://www.bankofcanada.ca/2026/09/fad-press-release-2026-09-02/",
+        "payload_file": "work/simple_forecasting/verification_sources/ce351169696b0c204f9040f0ed673c96f5c6bbeb2594d02bc77f5a0805b0ad80.bin",
+        "payload_sha256": "ce351169696b0c204f9040f0ed673c96f5c6bbeb2594d02bc77f5a0805b0ad80",
+        "retrieved_at_utc": "2026-11-26T00:59:52.177746+00:00",
+        "support_quotes": [
+          "September 2, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Canada held its overnight target at 2.25% on July 15. The September contract tests whether the target is unchanged at the next decision. [fetched-bc028d4f697f]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONENGLAND-26SEP17-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6c9c1f4b3713e4ced78150e2ff004dbdbfbc2923976b6ef3895ce7038bf3b695",
+    "criteria_sha256": "dbcf8e5b68e12e3d36c3a458b9fb049019ee0276739d90d5d9278372737c2ad9",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-17T11:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The September Monetary Policy Committee decision kept Bank Rate at 3.75%, and Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-98cdeb21d5c1",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/july-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/98cdeb21d5c144b78352bd0a8bec9166657b7e76b5ca1fd9da8d5245eed49d1e.bin",
+        "payload_sha256": "98cdeb21d5c144b78352bd0a8bec9166657b7e76b5ca1fd9da8d5245eed49d1e",
+        "retrieved_at_utc": "2026-11-26T04:40:37.473021+00:00",
+        "support_quotes": [
+          "July 2026",
+          "maintain Bank Rate at 3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "england release dated July 2026",
+        "publication_date_quote": "July 2026",
+        "available_at_utc": "2026-07-31T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of England maintained Bank Rate at 3.75% in July. The contract tests whether the Monetary Policy Committee keeps that rate at its September decision.",
+        "source_ids": [
+          "fetched-98cdeb21d5c1"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-acbe154030df",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONENGLAND-26SEP17-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/acbe154030dfe7e3f5824b11ce5d5ac29992261e15d69497c33536f1870a38c0.bin",
+        "payload_sha256": "acbe154030dfe7e3f5824b11ce5d5ac29992261e15d69497c33536f1870a38c0",
+        "retrieved_at_utc": "2026-11-26T04:39:20.423217+00:00",
+        "support_quotes": [
+          "KXCBDECISIONENGLAND-26SEP17-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-79d04013d2ed",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/79d04013d2ed0288e15b2b168131a74ccdfc3e149aad086018cba0cb01394f42.bin",
+        "payload_sha256": "79d04013d2ed0288e15b2b168131a74ccdfc3e149aad086018cba0cb01394f42",
+        "retrieved_at_utc": "2026-11-26T01:02:54.570135+00:00",
+        "support_quotes": [
+          "September 2026",
+          "maintain Bank Rate at 3.75%"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of England maintained Bank Rate at 3.75% in July. The contract tests whether the Monetary Policy Committee keeps that rate at its September decision. [fetched-98cdeb21d5c1]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
