@@ -40955,5 +40955,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCONTCLAIMS-26NOV25-T1760",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c8427e91e0517a733fedc81fc331ddca4e82d6940f92f2cea9c3cea07034c4db",
+    "criteria_sha256": "0536a8f3e28cf16711bdaeab91a34d2a620fad65c50d14705ed82a46850f24e6",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-25T13:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 1,697,000 seasonally adjusted continuing claims for the week ending November 14. Kalshi finalized No against the inclusive 1,760,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a11a33cbd300",
+        "source_url": "https://oui.doleta.gov/press/2026/111926.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec.bin",
+        "payload_sha256": "a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec",
+        "retrieved_at_utc": "2026-11-26T05:05:21.482916+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "was 1,763,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXCONTCLAIMS-26NOV25-T1760\", \"2026-11-24T16:00:00+00:00\", \"2026-11-25T13:30:00+00:00\", \"https://oui.doleta.gov/press/2026/111926.pdf\", \"https://oui.doleta.gov/press/2026/112526.pdf\", \"November 19, 2026\", \"November 25, 2026\", \"November 7\", \"November 14\", \"1,763,000\", \"1,697,000\", 1760000, 0] release dated November 19, 2026",
+        "publication_date_quote": "November 19, 2026",
+        "available_at_utc": "2026-11-19T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 1,763,000 seasonally adjusted continuing unemployment insurance claims for the week ending November 7. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-a11a33cbd300"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ab91bf303a89",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCONTCLAIMS-26NOV25-T1760",
+        "payload_file": "work/simple_forecasting/verification_sources/ab91bf303a894756d9e45cd439c877ca0f8b7cd774ba9fc53da8db7abf4aabe9.bin",
+        "payload_sha256": "ab91bf303a894756d9e45cd439c877ca0f8b7cd774ba9fc53da8db7abf4aabe9",
+        "retrieved_at_utc": "2026-11-26T05:36:25.115765+00:00",
+        "support_quotes": [
+          "KXCONTCLAIMS-26NOV25-T1760",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-c26ef0b40758",
+        "source_url": "https://oui.doleta.gov/press/2026/112526.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c26ef0b407589af8edf91d207a0cd0a546a83839d094e56069469f335e2e3380.bin",
+        "payload_sha256": "c26ef0b407589af8edf91d207a0cd0a546a83839d094e56069469f335e2e3380",
+        "retrieved_at_utc": "2026-11-26T05:05:38.501450+00:00",
+        "support_quotes": [
+          "November 25, 2026",
+          "was 1,697,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 1,763,000 seasonally adjusted continuing unemployment insurance claims for the week ending November 7. The contract concerns the following reporting week. [fetched-a11a33cbd300]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCONTCLAIMS-26NOV19-T1700",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6af7e48b6d3f2413df758005ddb41de3a64c21866466846891ba5daeb1ab7776",
+    "criteria_sha256": "e73fdf8a69b5a88347c7df1565d853d825a7903d171aa2c57abc87b8ba70e111",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-19T13:30:00+00:00",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 1,763,000 seasonally adjusted continuing claims for the week ending November 7. Kalshi finalized Yes against the inclusive 1,700,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-28b7ce89fb1b",
+        "source_url": "https://oui.doleta.gov/press/2026/111226.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/28b7ce89fb1b954ab18cc7a13d59872357134084c4ead50b7bac1beab70127b3.bin",
+        "payload_sha256": "28b7ce89fb1b954ab18cc7a13d59872357134084c4ead50b7bac1beab70127b3",
+        "retrieved_at_utc": "2026-11-26T05:05:20.785781+00:00",
+        "support_quotes": [
+          "November 12, 2026",
+          "was 1,697,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "[\"KXCONTCLAIMS-26NOV19-T1700\", \"2026-11-18T16:00:00+00:00\", \"2026-11-19T13:30:00+00:00\", \"https://oui.doleta.gov/press/2026/111226.pdf\", \"https://oui.doleta.gov/press/2026/111926.pdf\", \"November 12, 2026\", \"November 19, 2026\", \"October 31\", \"November 7\", \"1,697,000\", \"1,763,000\", 1700000, 1] release dated November 12, 2026",
+        "publication_date_quote": "November 12, 2026",
+        "available_at_utc": "2026-11-12T23:00:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 1,697,000 seasonally adjusted continuing unemployment insurance claims for the week ending October 31. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-28b7ce89fb1b"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dda5e1fe6660",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCONTCLAIMS-26NOV19-T1700",
+        "payload_file": "work/simple_forecasting/verification_sources/dda5e1fe666030bedb7f1d84ffbe135b3813ab9ae0501ac29a903dab2459eecd.bin",
+        "payload_sha256": "dda5e1fe666030bedb7f1d84ffbe135b3813ab9ae0501ac29a903dab2459eecd",
+        "retrieved_at_utc": "2026-11-26T05:36:26.194503+00:00",
+        "support_quotes": [
+          "KXCONTCLAIMS-26NOV19-T1700",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a11a33cbd300",
+        "source_url": "https://oui.doleta.gov/press/2026/111926.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec.bin",
+        "payload_sha256": "a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec",
+        "retrieved_at_utc": "2026-11-26T05:05:21.482916+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "was 1,763,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 1,697,000 seasonally adjusted continuing unemployment insurance claims for the week ending October 31. The contract concerns the following reporting week. [fetched-28b7ce89fb1b]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
