@@ -41363,5 +41363,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXJOLTSOPEN-26SEP01-T7.25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "611381a906a657b38f80a0ed81d3d5d6cf99f146b70c83d22a4f32a217a4f47d",
+    "criteria_sha256": "f9fbad11aaaf16c2f62960939eb2d6ec5b39084e471a27b93d9c5f76ed91a612",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-01T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "BLS first published July openings at 7,271 thousand, above 7.25 million. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-59627622e81a",
+        "source_url": "https://www.bls.gov/news.release/archives/jolts_08042026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/59627622e81aa8d382f0744047873b0a8bbe2f07760f537dc83d843f4888b4f7.bin",
+        "payload_sha256": "59627622e81aa8d382f0744047873b0a8bbe2f07760f537dc83d843f4888b4f7",
+        "retrieved_at_utc": "2026-11-26T05:42:44.914384+00:00",
+        "support_quotes": [
+          "August 4, 2026",
+          "7.4 million in June"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jolts release dated August 4, 2026",
+        "publication_date_quote": "August 4, 2026",
+        "available_at_utc": "2026-08-04T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported about 7.4 million job openings in June. This contract concerns seasonally adjusted U.S. nonfarm job openings in July.",
+        "source_ids": [
+          "fetched-59627622e81a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d153605d6d7e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXJOLTSOPEN-26SEP01-T7.25",
+        "payload_file": "work/simple_forecasting/verification_sources/d153605d6d7e8883b9c67b4b870877297fe462541b7ec95297d684593ff5ea4b.bin",
+        "payload_sha256": "d153605d6d7e8883b9c67b4b870877297fe462541b7ec95297d684593ff5ea4b",
+        "retrieved_at_utc": "2026-11-26T05:42:44.479470+00:00",
+        "support_quotes": [
+          "KXJOLTSOPEN-26SEP01-T7.25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-671ef449745e",
+        "source_url": "https://www.bls.gov/news.release/archives/jolts_09012026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/671ef449745e6ff7952cb23fba4a778950bf7045211ce18f25dda01a2c6e582c.bin",
+        "payload_sha256": "671ef449745e6ff7952cb23fba4a778950bf7045211ce18f25dda01a2c6e582c",
+        "retrieved_at_utc": "2026-11-26T04:39:21.883901+00:00",
+        "support_quotes": [
+          "September 1, 2026",
+          "7,271"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported about 7.4 million job openings in June. This contract concerns seasonally adjusted U.S. nonfarm job openings in July. [fetched-59627622e81a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPICORE-26MAY-T0.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b12165a194fd98227faacdfcfbcf339027ab7739dfa51a08db9e7f9a2105c438",
+    "criteria_sha256": "79acff739372de3ae7820413e614de80fa1a08f38df185b4ac23e2bf1c2ae344",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-10T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The BLS reported core CPI-U rose 0.2 percent in May. Kalshi finalized No under the strict above-0.2% threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-026b4acef58e",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011.bin",
+        "payload_sha256": "026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011",
+        "retrieved_at_utc": "2026-11-25T08:41:27.556298+00:00",
+        "support_quotes": [
+          "May 12, 2026",
+          "rose 0.4 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "may release dated May 12, 2026",
+        "publication_date_quote": "May 12, 2026",
+        "available_at_utc": "2026-05-12T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported that CPI-U excluding food and energy rose 0.4% month over month in April after seasonal adjustment. The contract concerns the following monthly reading.",
+        "source_ids": [
+          "fetched-026b4acef58e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-566adce18079",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26MAY-T0.2",
+        "payload_file": "work/simple_forecasting/verification_sources/566adce18079229912858b31a31330dbe6385eaa1829081b8522ef50631e959b.bin",
+        "payload_sha256": "566adce18079229912858b31a31330dbe6385eaa1829081b8522ef50631e959b",
+        "retrieved_at_utc": "2026-11-26T05:42:46.071776+00:00",
+        "support_quotes": [
+          "KXCPICORE-26MAY-T0.2",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1cec624db733",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_06102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c.bin",
+        "payload_sha256": "1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c",
+        "retrieved_at_utc": "2026-11-25T08:41:27.799459+00:00",
+        "support_quotes": [
+          "June 10, 2026",
+          "rose 0.2 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported that CPI-U excluding food and energy rose 0.4% month over month in April after seasonal adjustment. The contract concerns the following monthly reading. [fetched-026b4acef58e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPICORE-26JUL-T0.1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d7caf2d1cd6391467801dc22a5c27b533e0b1117201d8308e0ab21b371c796ed",
+    "criteria_sha256": "97fc95169b2f7d38f3ba3cc7053a84a741134f316c7a65e4910b896d605086f3",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-12T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The BLS reported core CPI-U rose 0.2 percent in July. Kalshi finalized Yes under the strict above-0.1% threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-54d58b09eb70",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/54d58b09eb70821c022b2a8b94535623525a1d110c794610dd4989b9764ba548.bin",
+        "payload_sha256": "54d58b09eb70821c022b2a8b94535623525a1d110c794610dd4989b9764ba548",
+        "retrieved_at_utc": "2026-11-26T05:39:17.724393+00:00",
+        "support_quotes": [
+          "July 14, 2026",
+          "was unchanged"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated July 14, 2026",
+        "publication_date_quote": "July 14, 2026",
+        "available_at_utc": "2026-07-14T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported that CPI-U excluding food and energy was unchanged month over month in June after seasonal adjustment. The contract concerns the following monthly reading.",
+        "source_ids": [
+          "fetched-54d58b09eb70"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9d7eb087e751",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26JUL-T0.1",
+        "payload_file": "work/simple_forecasting/verification_sources/9d7eb087e751c807edfc7f4365a59b4e0e38eb6bf250a804593757b4fcb813f0.bin",
+        "payload_sha256": "9d7eb087e751c807edfc7f4365a59b4e0e38eb6bf250a804593757b4fcb813f0",
+        "retrieved_at_utc": "2026-11-26T05:42:47.335848+00:00",
+        "support_quotes": [
+          "KXCPICORE-26JUL-T0.1",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-162cea714a48",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_08122026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/162cea714a48e4fb0d763d5b9b969a3c4161306a481c92bc43cdcfbfe1ada4e8.bin",
+        "payload_sha256": "162cea714a48e4fb0d763d5b9b969a3c4161306a481c92bc43cdcfbfe1ada4e8",
+        "retrieved_at_utc": "2026-11-26T05:39:17.847516+00:00",
+        "support_quotes": [
+          "August 12, 2026",
+          "rose 0.2 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported that CPI-U excluding food and energy was unchanged month over month in June after seasonal adjustment. The contract concerns the following monthly reading. [fetched-54d58b09eb70]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPICORE-26SEP-T0.3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "72cdd1057a0a89ccb18a5fa60a6fed5db3ab2fc70fc2c134a5098a4edb13861d",
+    "criteria_sha256": "838d3bc209e00ddb94f689a896c21a9a35e18883c502c826fd7a45495ada5be0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-14T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The BLS reported core CPI-U rose 0.3 percent in September. Kalshi finalized No under the strict above-0.3% threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f99c9c508daa",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/f99c9c508daaf3771623a8c1c3aa46c317635096c13f66eface035bdaeba3de3.bin",
+        "payload_sha256": "f99c9c508daaf3771623a8c1c3aa46c317635096c13f66eface035bdaeba3de3",
+        "retrieved_at_utc": "2026-11-26T05:39:19.616474+00:00",
+        "support_quotes": [
+          "September 11, 2026",
+          "rose 0.3 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 11, 2026",
+        "publication_date_quote": "September 11, 2026",
+        "available_at_utc": "2026-09-11T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported that CPI-U excluding food and energy rose 0.3% month over month in August after seasonal adjustment. The contract concerns the following monthly reading.",
+        "source_ids": [
+          "fetched-f99c9c508daa"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-90bc0ac73c17",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPICORE-26SEP-T0.3",
+        "payload_file": "work/simple_forecasting/verification_sources/90bc0ac73c173d79e4d22257859bd8fdff0bd9dc872c9570587b09a070e52179.bin",
+        "payload_sha256": "90bc0ac73c173d79e4d22257859bd8fdff0bd9dc872c9570587b09a070e52179",
+        "retrieved_at_utc": "2026-11-26T05:42:48.348228+00:00",
+        "support_quotes": [
+          "KXCPICORE-26SEP-T0.3",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-59b3b9a859f0",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/59b3b9a859f0788d4e1e43c2c3bf225aa5b686346f9123ec9ea697e1a460f034.bin",
+        "payload_sha256": "59b3b9a859f0788d4e1e43c2c3bf225aa5b686346f9123ec9ea697e1a460f034",
+        "retrieved_at_utc": "2026-11-26T05:39:19.748160+00:00",
+        "support_quotes": [
+          "October 14, 2026",
+          "rose 0.3 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported that CPI-U excluding food and energy rose 0.3% month over month in August after seasonal adjustment. The contract concerns the following monthly reading. [fetched-f99c9c508daa]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
