@@ -41635,5 +41635,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXPAYROLLS-26JUN-T90000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c712d53b821750cf6c584e58cd534e12a27999c265f5b36a091586e685ea617d",
+    "criteria_sha256": "64390f021ebc47f4d7013aa3e141ed4df71b88df6c3dbc8ed89175a730459b6e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-02T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The initial June payroll estimate was a gain of 57,000, below 90,000. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bc3efb97c4ec",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_06052026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/bc3efb97c4ec9960e3ca30371220059697160e203985614b9246cc555570eca7.bin",
+        "payload_sha256": "bc3efb97c4ec9960e3ca30371220059697160e203985614b9246cc555570eca7",
+        "retrieved_at_utc": "2026-11-25T08:23:02.655103+00:00",
+        "support_quotes": [
+          "June 5, 2026",
+          "increased by 172,000 in May"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jun release dated June 5, 2026",
+        "publication_date_quote": "June 5, 2026",
+        "available_at_utc": "2026-06-05T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported a May nonfarm payroll gain of 172,000. This contract concerns the separate June release.",
+        "source_ids": [
+          "fetched-bc3efb97c4ec"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-062b3854be37",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPAYROLLS-26JUN-T90000",
+        "payload_file": "work/simple_forecasting/verification_sources/062b3854be375fba1e8b225ad47fc443ebb5dcce70fdcbd2210c043b30585d95.bin",
+        "payload_sha256": "062b3854be375fba1e8b225ad47fc443ebb5dcce70fdcbd2210c043b30585d95",
+        "retrieved_at_utc": "2026-11-26T05:50:21.629887+00:00",
+        "support_quotes": [
+          "KXPAYROLLS-26JUN-T90000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1f0cb0a13171",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1.bin",
+        "payload_sha256": "1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1",
+        "retrieved_at_utc": "2026-11-26T05:50:22.575672+00:00",
+        "support_quotes": [
+          "July 2, 2026",
+          "(+57,000)"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported a May nonfarm payroll gain of 172,000. This contract concerns the separate June release. [fetched-bc3efb97c4ec]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXPAYROLLS-26JUL-T30000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e6d13b7815047998b3fd85f1bdcd0fd678ca20083d5b2cd50a56781c8df74194",
+    "criteria_sha256": "2902353dd69adb1138aa73661ebdc38d16aa087d34ff787de54f91c0e90e74c0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-07T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The initial July payroll estimate was a decline of 23,000, below 30,000. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1f0cb0a13171",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1.bin",
+        "payload_sha256": "1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1",
+        "retrieved_at_utc": "2026-11-26T05:50:22.575672+00:00",
+        "support_quotes": [
+          "July 2, 2026",
+          "(+57,000)"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated July 2, 2026",
+        "publication_date_quote": "July 2, 2026",
+        "available_at_utc": "2026-07-02T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported a June nonfarm payroll gain of 57,000. This contract concerns the separate July release.",
+        "source_ids": [
+          "fetched-1f0cb0a13171"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-573b4b7f9a1e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPAYROLLS-26JUL-T30000",
+        "payload_file": "work/simple_forecasting/verification_sources/573b4b7f9a1e47bb5694a8e79c55f03d157a4118fe9786fd44ca4e571390a36a.bin",
+        "payload_sha256": "573b4b7f9a1e47bb5694a8e79c55f03d157a4118fe9786fd44ca4e571390a36a",
+        "retrieved_at_utc": "2026-11-26T05:50:44.011149+00:00",
+        "support_quotes": [
+          "KXPAYROLLS-26JUL-T30000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-501f72421420",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_08072026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/501f72421420ca92a7c7a6aa1c0f8651a651d7ed5f16550e2db0c37bf190e7e2.bin",
+        "payload_sha256": "501f72421420ca92a7c7a6aa1c0f8651a651d7ed5f16550e2db0c37bf190e7e2",
+        "retrieved_at_utc": "2026-11-25T01:58:04.212074+00:00",
+        "support_quotes": [
+          "August 7, 2026",
+          "(-23,000)"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported a June nonfarm payroll gain of 57,000. This contract concerns the separate July release. [fetched-1f0cb0a13171]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXPCECORE-26JUL-T0.1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d1c338bd8eeed537d86f4f1d0e93e6738e4b43305d882b14c20ecf76129ea9e1",
+    "criteria_sha256": "1f58cd863c88db86b3af13122c0a961361365d6750b4f4ae0cb0e464f1f1605b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-26T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "July core PCE rose by 0.2% month over month, above 0.1%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-b0c1c9e653e2",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-june-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/b0c1c9e653e29527c3a39480083395b504734b7cd70a50a966fdac8eae952d49.bin",
+        "payload_sha256": "b0c1c9e653e29527c3a39480083395b504734b7cd70a50a966fdac8eae952d49",
+        "retrieved_at_utc": "2026-11-26T05:51:48.468296+00:00",
+        "support_quotes": [
+          "July 30, 2026",
+          "Excluding food and energy, the PCE price index increased 0.1 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated July 30, 2026",
+        "publication_date_quote": "July 30, 2026",
+        "available_at_utc": "2026-07-30T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BEA first reported a 0.1% monthly rise in June PCE prices excluding food and energy. The contract concerns the July reading for the same measure.",
+        "source_ids": [
+          "fetched-b0c1c9e653e2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d5fe1a620bff",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26JUL-T0.1",
+        "payload_file": "work/simple_forecasting/verification_sources/d5fe1a620bff8cf3732f41373e6b7a4cf132914e11097715b2014d9434cb1986.bin",
+        "payload_sha256": "d5fe1a620bff8cf3732f41373e6b7a4cf132914e11097715b2014d9434cb1986",
+        "retrieved_at_utc": "2026-11-26T05:51:47.612908+00:00",
+        "support_quotes": [
+          "KXPCECORE-26JUL-T0.1",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-405e135440d5",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-july-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/405e135440d50ef05c1d81718192806cf2bb0930df2be582611ed8be97f0d9a5.bin",
+        "payload_sha256": "405e135440d50ef05c1d81718192806cf2bb0930df2be582611ed8be97f0d9a5",
+        "retrieved_at_utc": "2026-11-26T05:51:49.020930+00:00",
+        "support_quotes": [
+          "August 26, 2026",
+          "Excluding food and energy, the PCE price index also increased 0.2 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BEA first reported a 0.1% monthly rise in June PCE prices excluding food and energy. The contract concerns the July reading for the same measure. [fetched-b0c1c9e653e2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXPCEHEAD-26SEP30-T0.3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7554dffd71c4f14e82aa5f2df66dc49d705064e4592706a72d8c2abbfcc75d55",
+    "criteria_sha256": "5b51561fa3d7046569229c283b970b874609be7f44b48ba4014019b18ec6e53d",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-30T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first August estimate was exactly 0.3%, which did not satisfy the strict above-0.3% threshold. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-405e135440d5",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-july-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/405e135440d50ef05c1d81718192806cf2bb0930df2be582611ed8be97f0d9a5.bin",
+        "payload_sha256": "405e135440d50ef05c1d81718192806cf2bb0930df2be582611ed8be97f0d9a5",
+        "retrieved_at_utc": "2026-11-26T05:51:49.020930+00:00",
+        "support_quotes": [
+          "August 26, 2026",
+          "PCE price index for July increased 0.2 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "aug release dated August 26, 2026",
+        "publication_date_quote": "August 26, 2026",
+        "available_at_utc": "2026-08-26T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BEA first reported a 0.2% monthly rise in headline PCE prices for July. The question concerns the August release and includes food and energy.",
+        "source_ids": [
+          "fetched-405e135440d5"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a353aba4724e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCEHEAD-26SEP30-T0.3",
+        "payload_file": "work/simple_forecasting/verification_sources/a353aba4724eec00b8930eed59cc4be3cdd4e5a7abf0636e8ab1c94e6e415c87.bin",
+        "payload_sha256": "a353aba4724eec00b8930eed59cc4be3cdd4e5a7abf0636e8ab1c94e6e415c87",
+        "retrieved_at_utc": "2026-11-26T05:52:10.876243+00:00",
+        "support_quotes": [
+          "KXPCEHEAD-26SEP30-T0.3",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-79d772c423f2",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/79d772c423f23472286cfe97bb7ea98df4b4d190095f1d4fcbc2d2eb1b40117b.bin",
+        "payload_sha256": "79d772c423f23472286cfe97bb7ea98df4b4d190095f1d4fcbc2d2eb1b40117b",
+        "retrieved_at_utc": "2026-11-26T05:52:12.317479+00:00",
+        "support_quotes": [
+          "September 30, 2026",
+          "PCE price index for August increased 0.3 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BEA first reported a 0.2% monthly rise in headline PCE prices for July. The question concerns the August release and includes food and energy. [fetched-405e135440d5]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
