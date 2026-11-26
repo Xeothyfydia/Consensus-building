@@ -41091,5 +41091,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCPI-26MAY-T0.4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "45accca9c168634f2ccb26bdf99c033b323f1be7ba8c409254cf9f8f7f067b99",
+    "criteria_sha256": "5119ae47ebf1f575442ab4123d2fd90b09e011778ff83fa50d28491ec34ef1f0",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-10T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Headline CPI-U increased 0.5 percent month over month in May. The native contract uses the single-decimal release value against the strict threshold of 0.4%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-026b4acef58e",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011.bin",
+        "payload_sha256": "026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011",
+        "retrieved_at_utc": "2026-11-25T08:41:27.556298+00:00",
+        "support_quotes": [
+          "May 12, 2026",
+          "increased 0.6 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "may release dated May 12, 2026",
+        "publication_date_quote": "May 12, 2026",
+        "available_at_utc": "2026-05-12T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported that headline CPI-U rose 0.6% month over month in April, after seasonal adjustment. This question concerns the following monthly observation.",
+        "source_ids": [
+          "fetched-026b4acef58e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3ba02b7b9c31",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPI-26MAY-T0.4",
+        "payload_file": "work/simple_forecasting/verification_sources/3ba02b7b9c316225cfb1db18644415aa022215a1ba1c82553b8556b05729754a.bin",
+        "payload_sha256": "3ba02b7b9c316225cfb1db18644415aa022215a1ba1c82553b8556b05729754a",
+        "retrieved_at_utc": "2026-11-26T05:39:15.057954+00:00",
+        "support_quotes": [
+          "KXCPI-26MAY-T0.4",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1cec624db733",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_06102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c.bin",
+        "payload_sha256": "1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c",
+        "retrieved_at_utc": "2026-11-25T08:41:27.799459+00:00",
+        "support_quotes": [
+          "June 10, 2026",
+          "increased 0.5 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported that headline CPI-U rose 0.6% month over month in April, after seasonal adjustment. This question concerns the following monthly observation. [fetched-026b4acef58e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPI-26JUL-T0.0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e33d6a8558d76574e2bc446923844ccb8104c4d5e82a2a1e2020689541b77196",
+    "criteria_sha256": "f9b764b4e7cee9870370a29c21e75f9846c01295ff5a56773fd488418b5af830",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-12T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Headline CPI-U increased 0.1 percent month over month in July. The native contract uses the single-decimal release value against the strict threshold of 0.0%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-54d58b09eb70",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/54d58b09eb70821c022b2a8b94535623525a1d110c794610dd4989b9764ba548.bin",
+        "payload_sha256": "54d58b09eb70821c022b2a8b94535623525a1d110c794610dd4989b9764ba548",
+        "retrieved_at_utc": "2026-11-26T05:39:17.724393+00:00",
+        "support_quotes": [
+          "July 14, 2026",
+          "decreased 0.4 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated July 14, 2026",
+        "publication_date_quote": "July 14, 2026",
+        "available_at_utc": "2026-07-14T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported that headline CPI-U fell 0.4% month over month in June, after seasonal adjustment. This question concerns the following monthly observation.",
+        "source_ids": [
+          "fetched-54d58b09eb70"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-89aa51bc3d23",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPI-26JUL-T0.0",
+        "payload_file": "work/simple_forecasting/verification_sources/89aa51bc3d23ffe6806edd37e20b275c93a0f0c9b51ed11a3671eea8ce7ad726.bin",
+        "payload_sha256": "89aa51bc3d23ffe6806edd37e20b275c93a0f0c9b51ed11a3671eea8ce7ad726",
+        "retrieved_at_utc": "2026-11-26T05:39:17.312054+00:00",
+        "support_quotes": [
+          "KXCPI-26JUL-T0.0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-162cea714a48",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_08122026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/162cea714a48e4fb0d763d5b9b969a3c4161306a481c92bc43cdcfbfe1ada4e8.bin",
+        "payload_sha256": "162cea714a48e4fb0d763d5b9b969a3c4161306a481c92bc43cdcfbfe1ada4e8",
+        "retrieved_at_utc": "2026-11-26T05:39:17.847516+00:00",
+        "support_quotes": [
+          "August 12, 2026",
+          "increased 0.1 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported that headline CPI-U fell 0.4% month over month in June, after seasonal adjustment. This question concerns the following monthly observation. [fetched-54d58b09eb70]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPI-26SEP-T0.4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "06b8200c92b7e0bb9571ae2ffafd06e585cf5e7a27aaf541466ee796fe7e7e23",
+    "criteria_sha256": "a2f13655982a1f5e80f0ac1e68902c5cb2b8de185422d2a3a791929610572eac",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-14T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Headline CPI-U increased 0.6 percent month over month in September. The native contract uses the single-decimal release value against the strict threshold of 0.4%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f99c9c508daa",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/f99c9c508daaf3771623a8c1c3aa46c317635096c13f66eface035bdaeba3de3.bin",
+        "payload_sha256": "f99c9c508daaf3771623a8c1c3aa46c317635096c13f66eface035bdaeba3de3",
+        "retrieved_at_utc": "2026-11-26T05:39:19.616474+00:00",
+        "support_quotes": [
+          "September 11, 2026",
+          "increased 0.4 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 11, 2026",
+        "publication_date_quote": "September 11, 2026",
+        "available_at_utc": "2026-09-11T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported that headline CPI-U rose 0.4% month over month in August, after seasonal adjustment. This question concerns the following monthly observation.",
+        "source_ids": [
+          "fetched-f99c9c508daa"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e709e2e01ebd",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPI-26SEP-T0.4",
+        "payload_file": "work/simple_forecasting/verification_sources/e709e2e01ebda02d99deb2a08bea96c67ec5790f863dd00ec809e79aeaede62d.bin",
+        "payload_sha256": "e709e2e01ebda02d99deb2a08bea96c67ec5790f863dd00ec809e79aeaede62d",
+        "retrieved_at_utc": "2026-11-26T05:39:18.676402+00:00",
+        "support_quotes": [
+          "KXCPI-26SEP-T0.4",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-59b3b9a859f0",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/59b3b9a859f0788d4e1e43c2c3bf225aa5b686346f9123ec9ea697e1a460f034.bin",
+        "payload_sha256": "59b3b9a859f0788d4e1e43c2c3bf225aa5b686346f9123ec9ea697e1a460f034",
+        "retrieved_at_utc": "2026-11-26T05:39:19.748160+00:00",
+        "support_quotes": [
+          "October 14, 2026",
+          "increased 0.6 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported that headline CPI-U rose 0.4% month over month in August, after seasonal adjustment. This question concerns the following monthly observation. [fetched-f99c9c508daa]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPI-26JUN-T0.0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b4ac0ce4aa1503acfacc085b45603c5092cbd0606f5c7487af65db67baf47f53",
+    "criteria_sha256": "ef19ab915502d7ac132d6a2215d0b721528c76eacbc28d9a7b8ab4249906811c",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-14T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Headline CPI-U decreased 0.4 percent month over month in June. The native contract uses the single-decimal release value against the strict threshold of 0.0%. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1cec624db733",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_06102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c.bin",
+        "payload_sha256": "1cec624db73352474176b0010e605ff64e23831f34106f57d37f731d9f06013c",
+        "retrieved_at_utc": "2026-11-25T08:41:27.799459+00:00",
+        "support_quotes": [
+          "June 10, 2026",
+          "increased 0.5 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jun release dated June 10, 2026",
+        "publication_date_quote": "June 10, 2026",
+        "available_at_utc": "2026-06-10T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported that headline CPI-U rose 0.5% month over month in May, after seasonal adjustment. This question concerns the following monthly observation.",
+        "source_ids": [
+          "fetched-1cec624db733"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-40daedceef62",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPI-26JUN-T0.0",
+        "payload_file": "work/simple_forecasting/verification_sources/40daedceef624de0d1d43e5181cae4eaec30df9cd4fca9956547f5c45a6761b4.bin",
+        "payload_sha256": "40daedceef624de0d1d43e5181cae4eaec30df9cd4fca9956547f5c45a6761b4",
+        "retrieved_at_utc": "2026-11-26T05:40:09.032443+00:00",
+        "support_quotes": [
+          "KXCPI-26JUN-T0.0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-54d58b09eb70",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/54d58b09eb70821c022b2a8b94535623525a1d110c794610dd4989b9764ba548.bin",
+        "payload_sha256": "54d58b09eb70821c022b2a8b94535623525a1d110c794610dd4989b9764ba548",
+        "retrieved_at_utc": "2026-11-26T05:39:17.724393+00:00",
+        "support_quotes": [
+          "July 14, 2026",
+          "decreased 0.4 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported that headline CPI-U rose 0.5% month over month in May, after seasonal adjustment. This question concerns the following monthly observation. [fetched-1cec624db733]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
