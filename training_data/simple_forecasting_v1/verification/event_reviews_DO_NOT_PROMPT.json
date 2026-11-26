@@ -43607,5 +43607,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXEHSALES-26OCT13-T4.00",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9ec30cdb5d8e4e0efb758eca586617d3910eebeb520342f90b130b21bea6c821",
+    "criteria_sha256": "14db5d045ebfa773030c7cedbfa7fe7e518631ade3622a25d5d1cfd213711e05",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-13T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Kalshi finalized No under the strict 4 million threshold. Dated Reuters reporting corroborates the original NAR figure of 3.99 million.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-aa908eaf4204",
+        "source_url": "https://www.nar.realtor/news/real-estate-news/after-a-cooler-summer-market-will-sales-pick-up-for-fall",
+        "payload_file": "work/simple_forecasting/verification_sources/aa908eaf42047337a7f83eb46663ead4bbc13926002f7bac4c054597ee436449.bin",
+        "payload_sha256": "aa908eaf42047337a7f83eb46663ead4bbc13926002f7bac4c054597ee436449",
+        "retrieved_at_utc": "2026-11-26T07:36:44.792565+00:00",
+        "support_quotes": [
+          "September 10, 2026",
+          "fell 2% in August"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 10, 2026",
+        "publication_date_quote": "September 10, 2026",
+        "available_at_utc": "2026-09-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "NAR reported August existing-home sales fell 2% from July. The September contract measures the seasonally adjusted annual sales rate for the following month.",
+        "source_ids": [
+          "fetched-aa908eaf4204"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f95b5ebc1260",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXEHSALES-26OCT13-T4.00",
+        "payload_file": "work/simple_forecasting/verification_sources/f95b5ebc126092e461f1627825e5bfd5a573b4de64b8840f8dadbbcaa7c24bc3.bin",
+        "payload_sha256": "f95b5ebc126092e461f1627825e5bfd5a573b4de64b8840f8dadbbcaa7c24bc3",
+        "retrieved_at_utc": "2026-11-26T07:36:43.237065+00:00",
+        "support_quotes": [
+          "KXEHSALES-26OCT13-T4.00",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-0de7b0a0434e",
+        "source_url": "https://www.investing.com/news/economic-indicators/us-existing-home-sales-rise-in-september-higher-mortgage-rates-dim-outlook-4947067",
+        "payload_file": "work/simple_forecasting/verification_sources/0de7b0a0434ef3377fd515885b9a4d4447c156606512c0a999eb71e8cbfdb40d.bin",
+        "payload_sha256": "0de7b0a0434ef3377fd515885b9a4d4447c156606512c0a999eb71e8cbfdb40d",
+        "retrieved_at_utc": "2026-11-26T07:39:49.265916+00:00",
+        "support_quotes": [
+          "Oct 13, 2026",
+          "annual rate of 3.99 million"
+        ]
+      }
+    ],
+    "verified_background": "NAR reported August existing-home sales fell 2% from July. The September contract measures the seasonally adjusted annual sales rate for the following month. [fetched-aa908eaf4204]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXPCEHEAD-26OCT29-T0.4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cc5281d0a110d01e3fa29a1dbdd70acacad6b42cb1806a18ffd7b2d4a3cd7eed",
+    "criteria_sha256": "fe4cae2e942879ed4b1a6aa2fa45c3ecde9c11a9f288b88d2f4782bef17d19bf",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-29T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The BEA first reported 0.5% month-over-month headline PCE inflation for September, above 0.4%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-79d772c423f2",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/79d772c423f23472286cfe97bb7ea98df4b4d190095f1d4fcbc2d2eb1b40117b.bin",
+        "payload_sha256": "79d772c423f23472286cfe97bb7ea98df4b4d190095f1d4fcbc2d2eb1b40117b",
+        "retrieved_at_utc": "2026-11-26T05:52:12.317479+00:00",
+        "support_quotes": [
+          "September 30, 2026",
+          "PCE price index for August increased 0.3 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 30, 2026",
+        "publication_date_quote": "September 30, 2026",
+        "available_at_utc": "2026-09-30T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BEA first reported headline PCE inflation of 0.3% month over month in August. This contract uses the first September Personal Income and Outlays release.",
+        "source_ids": [
+          "fetched-79d772c423f2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-73047639de8c",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCEHEAD-26OCT29-T0.4",
+        "payload_file": "work/simple_forecasting/verification_sources/73047639de8c0cc29cbf2915e278dbb7839e41ce402c9d71cc29b9ccdbbdb2c8.bin",
+        "payload_sha256": "73047639de8c0cc29cbf2915e278dbb7839e41ce402c9d71cc29b9ccdbbdb2c8",
+        "retrieved_at_utc": "2026-11-26T07:40:29.186494+00:00",
+        "support_quotes": [
+          "KXPCEHEAD-26OCT29-T0.4",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-d03882ad17d3",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/d03882ad17d3ecb22af546bb759074f02eac5a55d46547ab5b45c6ee0087b75a.bin",
+        "payload_sha256": "d03882ad17d3ecb22af546bb759074f02eac5a55d46547ab5b45c6ee0087b75a",
+        "retrieved_at_utc": "2026-11-26T06:00:54.638920+00:00",
+        "support_quotes": [
+          "October 29, 2026",
+          "PCE price index for September increased 0.5 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BEA first reported headline PCE inflation of 0.3% month over month in August. This contract uses the first September Personal Income and Outlays release. [fetched-79d772c423f2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

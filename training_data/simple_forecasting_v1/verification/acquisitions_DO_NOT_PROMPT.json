@@ -23063,5 +23063,52 @@
     "status": "retrieval_failed",
     "error": "HTTP Error 404: Not Found",
     "retrieved_at_utc": "2026-11-26T07:38:07.885905+00:00"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXEHSALES-26OCT13-T4.00/candlesticks?start_ts=1791734400&end_ts=1791820800&period_interval=60",
+    "purpose": "historical_market_quote",
+    "status": "retrieval_failed",
+    "error": "HTTP Error 404: Not Found",
+    "retrieved_at_utc": "2026-11-26T07:39:48.853991+00:00"
+  },
+  {
+    "source_url": "https://www.investing.com/news/economic-indicators/us-existing-home-sales-rise-in-september-higher-mortgage-rates-dim-outlook-4947067",
+    "final_url": "https://www.investing.com/news/economic-indicators/us-existing-home-sales-rise-in-september-higher-mortgage-rates-dim-outlook-4947067",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/0de7b0a0434ef3377fd515885b9a4d4447c156606512c0a999eb71e8cbfdb40d.bin",
+    "payload_sha256": "0de7b0a0434ef3377fd515885b9a4d4447c156606512c0a999eb71e8cbfdb40d",
+    "retrieved_at_utc": "2026-11-26T07:39:49.265916+00:00",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCEHEAD-26OCT29-T0.4",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCEHEAD-26OCT29-T0.4",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/73047639de8c0cc29cbf2915e278dbb7839e41ce402c9d71cc29b9ccdbbdb2c8.bin",
+    "payload_sha256": "73047639de8c0cc29cbf2915e278dbb7839e41ce402c9d71cc29b9ccdbbdb2c8",
+    "retrieved_at_utc": "2026-11-26T07:40:29.186494+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCEHEAD-26OCT29-T0.4/candlesticks?start_ts=1793116800&end_ts=1793203200&period_interval=60",
+    "purpose": "historical_market_quote",
+    "status": "retrieval_failed",
+    "error": "HTTP Error 404: Not Found",
+    "retrieved_at_utc": "2026-11-26T07:40:29.628890+00:00"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/series/KXPCEHEAD/markets/KXPCEHEAD-26OCT29-T0.4/candlesticks?start_ts=1793116800&end_ts=1793203200&period_interval=60",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/series/KXPCEHEAD/markets/KXPCEHEAD-26OCT29-T0.4/candlesticks?start_ts=1793116800&end_ts=1793203200&period_interval=60",
+    "purpose": "historical_market_quote",
+    "payload_file": "work/simple_forecasting/verification_sources/763d560d32c2dcc83c687f705411dcf9db5cf0da521f444482c66c604a74d964.bin",
+    "payload_sha256": "763d560d32c2dcc83c687f705411dcf9db5cf0da521f444482c66c604a74d964",
+    "retrieved_at_utc": "2026-11-26T07:40:30.132921+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
   }
 ]
