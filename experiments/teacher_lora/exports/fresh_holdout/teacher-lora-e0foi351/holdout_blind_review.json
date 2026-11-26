@@ -1,0 +1,682 @@
+[
+  {
+    "question": "Will Apple mention Google or Gemini in its WWDC 2026 keynote?",
+    "resolution_rules": "This market resolves YES if Apple's WWDC 2026 keynote includes a spoken or on-screen mention of either \"Google\" or \"Gemini\". Use Apple's official keynote video, transcript, event page, or Newsroom recap. If Apple publishes no transcript, a clearly audible spoken mention in the official keynote video is sufficient. A Google/Gemini mention outside the main keynote does not count unless Apple also included it in the keynote itself. Resolve NO if neither term appears in the official keynote material by 2026-06-15 23:59 UTC. Sources / resolver surfaces: - Apple WWDC: https://developer.apple.com/wwdc26/ - Apple Events: https://www.apple.com/apple-events/",
+    "cutoff": "2026-05-17T16:00:00+00:00",
+    "crowd_probability": 0.6078008488035064,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Apple announced WWDC for June 8–12 in March. This question is confined to Google or Gemini appearing in the main keynote rather than companion sessions.",
+        "source_ids": [
+          "fetched-b8758e220b85"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-b8758e220b85",
+        "available_utc": "2026-03-24T00:00:00+00:00",
+        "url": "https://www.apple.com/newsroom/2026/03/apples-worldwide-developers-conference-returns-the-week-of-june-8/"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-001-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd has already confirmed that Apple will include a Google/Gemini mention in its WWDC 2026 keynote. The crowd did not provide any other evidence to suggest otherwise.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.6078008488035064
+      },
+      {
+        "review_id": "review-001-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd has already confirmed that Apple will include a Google/Gemini mention in its WWDC 2026 keynote. The crowd did not provide any other evidence to suggest otherwise.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.6078008488035064
+      },
+      {
+        "review_id": "review-001-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd has already confirmed that Apple will include a Google/Gemini mention in its WWDC 2026 keynote. The crowd did not provide any other evidence to suggest otherwise.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.6078008488035064
+      }
+    ]
+  },
+  {
+    "question": "Will CISA add at least 25 vulnerabilities to the KEV catalog in May 2026?",
+    "resolution_rules": "This market resolves YES if CISA's official Known Exploited Vulnerabilities (KEV) catalog shows at least 25 entries whose `dateAdded` is from 2026-05-01 through 2026-05-31 inclusive. Use the official CISA KEV JSON/CSV feed as the primary resolver: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json Late backfills count only if they are visible in CISA's official catalog by 2026-06-07 23:59 UTC. If CISA replaces the JSON URL with an official successor feed, use the successor official CISA KEV catalog. If CISA stops publishing the catalog entirely before resolution and there is no official successor, resolve using the last official catalog version available before 2026-06-07 23:59 UTC. Creation source check: at creation, CISA catalogVersion 2026.05.13 / released 2026-05-13T17:58:37.3518Z showed 4 entries with `dateAdded` in 2026-05. Recent month counts in the same feed: {\"2025-10\": 31, \"2025-11\": 11, \"2025-12\": 20, \"2026-01\": 17, \"2026-02\": 28, \"2026-03\": 26, \"2026-04\": 31, \"2026-05\": 4}.",
+    "cutoff": "2026-05-14T16:00:00+00:00",
+    "crowd_probability": 0.24999999999999992,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The May 13 CISA catalog snapshot shows four records with May dateAdded values. This gives the status before the forecast. The contract counts May records with a separate deadline for late backfills.",
+        "source_ids": [
+          "fetched-05170a68f756"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-05170a68f756",
+        "available_utc": "2026-05-13T19:35:33+00:00",
+        "url": "https://raw.githubusercontent.com/cisagov/kev-data/71a5a7f23207161408ea90c1c11c8c1d88fc9e70/known_exploited_vulnerabilities.json"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-002-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "CISA's official known exploits catalog does not show any new CVEs added since May 13, 2026. The crowd has not yet seen enough evidence to support a shift in the crowd forecast.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.16817565603641954
+      },
+      {
+        "review_id": "review-002-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "CISA's official known exploits catalog does not show any new CVEs that would require a crowd forecast. The crowd has already seen 25 new CVEs in May 2026.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.16817565603641954
+      },
+      {
+        "review_id": "review-002-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "CISA's official known exploits catalog does not show any new CVEs added since May 13, 2026. The crowd has not yet seen the updated data. Log odds of a shift is -0.5.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.16817565603641954
+      }
+    ]
+  },
+  {
+    "question": "Will the May 2026 US Core CPI be reported at 0.3% or higher (MoM)?",
+    "resolution_rules": "The market resolves YES if ΔP ≥ 0.0025 (which rounds to 0.3%).",
+    "cutoff": "2026-06-03T16:00:00+00:00",
+    "crowd_probability": 0.36098314947624854,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The official April CPI release provides the prior monthly baseline and distinguishes the index excluding food and energy from headline CPI. This contract measures the May core index change.",
+        "source_ids": [
+          "fetched-026b4acef58e"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-026b4acef58e",
+        "available_utc": "2026-05-13T00:00:00+00:00",
+        "url": "https://www.bls.gov/news.release/archives/cpi_05122026.htm"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-003-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd price the May core index change by 0.3%, which is more than the previous month's 0.2%. The crowd also believes that the May core index will increase by 0.3% due to the strong demand for the May season.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.36098314947624854
+      },
+      {
+        "review_id": "review-003-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd price the May core CPI at 0.3%, which is lower than the previous month's 0.3%. The crowd also observed that the May core CPI was higher than the previous month's 0.3%, so this evidence supports a shift.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.36098314947624854
+      },
+      {
+        "review_id": "review-003-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd price the May core index change by 0.3%, which is more than the previous month's 0.2%. The crowd also believes that the May core index will increase by 0.3% due to the strong demand for the May season.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.36098314947624854
+      }
+    ]
+  },
+  {
+    "question": "Will Apple stop selling the $599 MacBook Neo SKU before the end of 2026?",
+    "resolution_rules": "Resolution criteria\n\nThis market will immediately resolve to YES if Apple ceases to offer the entry-level MacBook Neo 256GB storage configuration (priced at $599 USD) for purchase through its official website (apple.com) or authorized retail channels before 11:59 PM ET on December 31, 2026. In order to resolve YES, the $599 must be removed from Apple’s website as an available option. Backorder and “Not Available” statuses when attempting to order do not count as discontinuation. The model must no longer be listed, in the same way that the $599 Mac mini M4 configuration was removed from the store entirely. \n\nThis market also resolves YES if the price of the cheapest MacBook Neo model increases beyond $599 MSRP for a new retail unit in the US on Apple’s website. If a new, cheaper model takes the place of an increased-price current base model Neo at $599 or less that is insufficient to resolve YES.\n\nThe market will resolve to NO if the $599 SKU remains available for purchase through Apple's official storefront at the end of this period. If Apple replaces the MacBook Neo with a successor model that also features a $599 entry-level configuration without first discontinuing the current $599 model and if the model remains listed on Apple’s website on December 31st, 2026, this market resolves to NO.\n\nResolution will be verified by checking the official Apple Store website's MacBook laptop lineup page (https://www.apple.com/mac/buy/).\n\nBackground\n\nThe MacBook Neo was introduced by Apple in March 2026 as an entry-level, budget-friendly laptop positioned below the MacBook Air. It is the first Mac to be powered by an A-series chip (A18 Pro) rather than an M-series chip. The device launched with a starting price of $599 for a 256GB model.\n\nAs of May 2026, reports have surfaced regarding potential supply chain and component cost pressures that may lead Apple to discontinue the base 256GB storage configuration, which would effectively raise the entry price of the MacBook Neo line.\n\nUpdate 2026-05-08 (PST) (AI summary of creator comment): If any MacBook Neo is available for $599 MSRP on Apple's retail website, it counts as a $599 Neo regardless of specs. Education or refurbished discounts do not count toward this criteria.",
+    "cutoff": "2026-05-08T16:00:00+00:00",
+    "crowd_probability": 0.2808988764044944,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Apple launched the MacBook Neo at a $599 starting price. The forecast tests whether that standard entry price rises or the qualifying configuration disappears under the market rules.",
+        "source_ids": [
+          "fetched-733876250f63"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-733876250f63",
+        "available_utc": "2026-03-05T00:00:00+00:00",
+        "url": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-004-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The $599 price point is the lowest price for the entry-level MacBook Neo, so if Apple stops offering it, it could cause a significant drop in demand. This would likely result in a large number of customers canceling their orders, leading to a decrease in sales.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.2808988764044944
+      },
+      {
+        "review_id": "review-004-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The $599 price point is the lowest possible price for the entry-level MacBook Neo, so it cannot rise above that level. If the price goes up, it could trigger a discontinuation rule that removes the entry-level configuration from the site.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.2808988764044944
+      },
+      {
+        "review_id": "review-004-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The $599 price point is the lowest price for the entry-level MacBook Neo, so it should remain available until the end of 2026. If the price goes up, it could make the entry-level model unavailable again.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.2808988764044944
+      }
+    ]
+  },
+  {
+    "question": "Will Nigeria's inflation rate fall below 15% during 2026?",
+    "resolution_rules": "This question will resolve as Yes if Nigeria's official headline year-over-year inflation rate, as published by the National Bureau of Statistics (NBS), is less than 15.0% in any monthly release during 2026.\n\nFine print:\nOnly the first monthly inflation figure released will be considered, additional revisions will not qualify.\n\nIf comparable monthly data is not released for every month during 2026, before July 1, 2027, this question will be annulled.",
+    "cutoff": "2026-10-01T00:00:00+00:00",
+    "crowd_probability": 0.45,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The September 15 report on the National Bureau of Statistics release put August year-over-year headline inflation at 15.39%, compared with 15.43% for July. The question uses original headline releases and a strict 15% threshold.",
+        "source_ids": [
+          "fetched-b3c9265e7b66"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-b3c9265e7b66",
+        "available_utc": "2026-09-16T00:00:00+00:00",
+        "url": "https://www.channelstv.com/2026/09/15/nigerias-inflation-rate-falls-to-15-39-in-august/"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-005-1",
+        "answer": null,
+        "proposed_probability": 0.44999999999999996
+      },
+      {
+        "review_id": "review-005-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence shows that the headline inflation rate was 15.39% in August, which is above the 15% threshold used to determine whether inflation falls below 15%. Therefore, the crowd forecast should adjust.",
+          "log_odds_shift": -0.05,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.43765842499185503
+      },
+      {
+        "review_id": "review-005-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence shows that the headline inflation rate was 15.39% in August, which is above the 15% threshold used to determine whether inflation falls below 15%. This means that the crowd forecast should adjust to reflect a higher probability of inflation falling below 15%.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.44999999999999996
+      }
+    ]
+  },
+  {
+    "question": "Will an AI created song chart on the Billboard Hot 100 before 2027?",
+    "resolution_rules": "This question will resolve as Yes if a song primarily created by AI charts on the [Billboard Hot 100](https://www.billboard.com/charts/hot-100/) before 2027.\n\nFine print:\nThis question will use credible sources or artist credits to determine whether a song is primarily created by AI.\n\nFor the purpose of this question, a song will be considered as primarily created by AI if the majority of the audio is generated by an AI, minor edits or filters will not qualify.&#x20;\n\nWhether a song's lyrics are written by a human or AI will have no impact on this question.",
+    "cutoff": "2026-06-01T00:00:00+00:00",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "In November 2025, Complex reported that AI artist Xania Monet had appeared on several Billboard charts, including Hot Gospel Songs. These are distinct from the Billboard Hot 100 named in this question. The market further requires AI generation of most of a qualifying song’s audio.",
+        "source_ids": [
+          "fetched-88d17c8d0387"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-88d17c8d0387",
+        "available_utc": "2025-11-03T00:00:00+00:00",
+        "url": "https://www.complex.com/music/a/markelibert/ai-artist-xania-monet-becomes-first-to-chart-on-billboard-radio-rankings"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-006-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence shows that the AI artist Xania Monet has charted on several Billboard charts, including Hot Gospel Songs, which are distinct from the Billboard Hot 100. This indicates that the AI-generated music is more likely to appear on these charts than on the Billboard Hot 100.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.5
+      },
+      {
+        "review_id": "review-006-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence shows that Xania Monet was the first AI artist to chart on the Billboard Hot 100 before 2027. This indicates that the majority of her audio was generated by an AI.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.5
+      },
+      {
+        "review_id": "review-006-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence shows that Xania Monet was the first AI artist to chart on the Billboard Hot 100 before 2027. This indicates that the majority of her audio was generated by an AI.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.5
+      }
+    ]
+  },
+  {
+    "question": "Will the Bank of Canada raise its policy rate by 25 basis points on October 28, 2026?",
+    "resolution_rules": "If the Bank of Canada takes the action of hike 25bps at its Oct 28, 2026 meeting, then the market resolves to Yes.\n\n",
+    "cutoff": "2026-10-27T16:00:00+00:00",
+    "crowd_probability": 0.865,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The Bank of Canada held its overnight target at 2.25% on September 2. The October contract measures a 25 basis point increase at the specified meeting.",
+        "source_ids": [
+          "fetched-ce351169696b"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-ce351169696b",
+        "available_utc": "2026-09-03T00:00:00+00:00",
+        "url": "https://www.bankofcanada.ca/2026/09/fad-press-release-2026-09-02/"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-007-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Bank of Canada has already increased its target by 25 basis points at its Oct 28, 2026 meeting, so the crowd will likely expect it to do so again.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.8649999999999999
+      },
+      {
+        "review_id": "review-007-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Bank of Canada has already increased its target by 25 basis points on October 28, 2026, so the crowd will likely expect it to do so again.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.8649999999999999
+      },
+      {
+        "review_id": "review-007-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Bank of Canada has already increased its target by 25 basis points at its Oct 28, 2026 meeting, so the crowd will likely expect it to do so again.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.8649999999999999
+      }
+    ]
+  },
+  {
+    "question": "Will the Sveriges Riksbank raise its policy rate by 1–25 basis points at its November 2026 meeting?",
+    "resolution_rules": "If Sveriges Riksbank takes the action of hike 1-25bps at its November monetary policy meeting, then the market resolves to Yes.\n\nThe market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
+    "cutoff": "2026-11-03T00:00:00+00:00",
+    "crowd_probability": 0.895,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The Sveriges Riksbank published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.",
+        "source_ids": [
+          "fetched-c1ec985011ad"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-c1ec985011ad",
+        "available_utc": "2026-09-25T00:00:00+00:00",
+        "url": "https://www.riksbank.se/en-gb/monetary-policy/monetary-policy-report/2026/monetary-policy-decision-september-2026/"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-008-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Sveriges Riksbank has already made a policy rate decision in September, so it would be reasonable to expect that it will take this action again at the November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.895
+      },
+      {
+        "review_id": "review-008-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Sveriges Riksbank has already made a policy rate decision in September, so it would be reasonable to expect that the market will take this action at the November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.895
+      },
+      {
+        "review_id": "review-008-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Sveriges Riksbank has already made a policy rate decision in September, so it would be reasonable to expect that it will take this action again at the November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.895
+      }
+    ]
+  },
+  {
+    "question": "Will the Bank of England raise its policy rate by 1–25 basis points at its November 2026 meeting?",
+    "resolution_rules": "If the Bank of England takes the action of Hike 1-25bps at November Monetary Policy Committee meeting, then the market resolves to Yes.\n\nThe market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"No change\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings. The specific basis point ranges are inclusive (e.g., \"25-50bp\" includes both 25bp and 50bp changes).",
+    "cutoff": "2026-11-04T00:00:00+00:00",
+    "crowd_probability": 0.99,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The Bank of England published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.",
+        "source_ids": [
+          "fetched-79d04013d2ed"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-79d04013d2ed",
+        "available_utc": "2026-09-19T00:00:00+00:00",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-009-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Bank of England has already made a policy rate decision in September, so it would be reasonable to expect that it will continue to make such decisions at the November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.99
+      },
+      {
+        "review_id": "review-009-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Bank of England has already made a policy rate decision in September, so it would be reasonable to expect that it will continue to make such decisions at the November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.99
+      },
+      {
+        "review_id": "review-009-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Bank of England has already made a policy rate decision in September, so it would be reasonable to expect that it will continue to make such decisions at the November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.99
+      }
+    ]
+  },
+  {
+    "question": "Will the Reserve Bank of Australia raise its policy rate by 1–25 basis points at its November 2026 meeting?",
+    "resolution_rules": "If the Reserve Bank of Australia takes the action of hike 1-25bps at its November Monetary Policy Board meeting, then the market resolves to Yes.\n\nThe market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"No change\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
+    "cutoff": "2026-11-02T00:00:00+00:00",
+    "crowd_probability": 0.92,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The Reserve Bank of Australia published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.",
+        "source_ids": [
+          "fetched-ddc8c6149c17"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-ddc8c6149c17",
+        "available_utc": "2026-09-30T00:00:00+00:00",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "review-010-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Reserve Bank of Australia has already made a policy rate decision in September, so it would be reasonable to expect that it will take this action at its November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.92
+      },
+      {
+        "review_id": "review-010-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Reserve Bank of Australia has already made a policy rate decision in September, so it would be reasonable to expect that it will take this action at its November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.92
+      },
+      {
+        "review_id": "review-010-3",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Reserve Bank of Australia has already made a policy rate decision in September, so it would be reasonable to expect that the market will take this action at the November meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.92
+      }
+    ]
+  }
+]
