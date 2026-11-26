@@ -43063,5 +43063,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONAUSTRALIA-26JUN16-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "856454ef53ab96f6ff1d5c39c06ee2abeb8a4287a8062925823e7289606a32f6",
+    "criteria_sha256": "8ee7ccd645f4d75e5d807d3fa0d6e4d79aaa4ce3d137726a1315522d06a78011",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-16T04:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Reserve Bank of Australia held the cash rate at 4.35%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-98ad4a9e8ed4",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-12.html",
+        "payload_file": "work/simple_forecasting/verification_sources/98ad4a9e8ed4b2c7cca43c2f46898ec26649b17feb8e27fbe7d7f1961e44ec3b.bin",
+        "payload_sha256": "98ad4a9e8ed4b2c7cca43c2f46898ec26649b17feb8e27fbe7d7f1961e44ec3b",
+        "retrieved_at_utc": "2026-11-26T07:11:01.514194+00:00",
+        "support_quotes": [
+          "5 May 2026",
+          "4.35 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jun release dated 5 May 2026",
+        "publication_date_quote": "5 May 2026",
+        "available_at_utc": "2026-05-06T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The preceding Reserve Bank of Australia decision set the cash rate target at 4.35%. This contract concerns the June Monetary Policy Board meeting.",
+        "source_ids": [
+          "fetched-98ad4a9e8ed4"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-08cad45a7f45",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26JUN16-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/08cad45a7f4533e8b7f34b4e4116767679113f67f9426c5f7dad0368fb4d4da0.bin",
+        "payload_sha256": "08cad45a7f4533e8b7f34b4e4116767679113f67f9426c5f7dad0368fb4d4da0",
+        "retrieved_at_utc": "2026-11-26T07:11:00.011199+00:00",
+        "support_quotes": [
+          "KXCBDECISIONAUSTRALIA-26JUN16-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-78654e1a9bd3",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-15.html",
+        "payload_file": "work/simple_forecasting/verification_sources/78654e1a9bd30120ee325d341c6731e4b9b1845c3b4872aaa73e039562dcbaa4.bin",
+        "payload_sha256": "78654e1a9bd30120ee325d341c6731e4b9b1845c3b4872aaa73e039562dcbaa4",
+        "retrieved_at_utc": "2026-11-26T07:11:02.614198+00:00",
+        "support_quotes": [
+          "16 June 2026",
+          "4.35 per cent"
+        ]
+      }
+    ],
+    "verified_background": "The preceding Reserve Bank of Australia decision set the cash rate target at 4.35%. This contract concerns the June Monetary Policy Board meeting. [fetched-98ad4a9e8ed4]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONAUSTRALIA-26AUG11-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9a0d84df2816b836f34314942d89e21747bd4d831e5cdacf83f7fbf1a7ecfff6",
+    "criteria_sha256": "7efe24d8116b6badc769e41cb85884337c4ffb8f0be7977d74c3a096cd0324ff",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-11T04:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Reserve Bank of Australia held the cash rate at 4.35%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-78654e1a9bd3",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-15.html",
+        "payload_file": "work/simple_forecasting/verification_sources/78654e1a9bd30120ee325d341c6731e4b9b1845c3b4872aaa73e039562dcbaa4.bin",
+        "payload_sha256": "78654e1a9bd30120ee325d341c6731e4b9b1845c3b4872aaa73e039562dcbaa4",
+        "retrieved_at_utc": "2026-11-26T07:11:02.614198+00:00",
+        "support_quotes": [
+          "16 June 2026",
+          "4.35 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "aug release dated 16 June 2026",
+        "publication_date_quote": "16 June 2026",
+        "available_at_utc": "2026-06-17T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The preceding Reserve Bank of Australia decision set the cash rate target at 4.35%. This contract concerns the August Monetary Policy Board meeting.",
+        "source_ids": [
+          "fetched-78654e1a9bd3"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-bd751d071404",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26AUG11-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/bd751d07140494cfb06444ec01561810ca3d3f07a9ecb4ba53bb18b273292fed.bin",
+        "payload_sha256": "bd751d07140494cfb06444ec01561810ca3d3f07a9ecb4ba53bb18b273292fed",
+        "retrieved_at_utc": "2026-11-26T07:11:03.471142+00:00",
+        "support_quotes": [
+          "KXCBDECISIONAUSTRALIA-26AUG11-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-6810e3ad651e",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-19.html",
+        "payload_file": "work/simple_forecasting/verification_sources/6810e3ad651ef0c3b200310ec58cf5e6166cb2475285c6358e23fa1d7bb8743a.bin",
+        "payload_sha256": "6810e3ad651ef0c3b200310ec58cf5e6166cb2475285c6358e23fa1d7bb8743a",
+        "retrieved_at_utc": "2026-11-26T07:11:04.679076+00:00",
+        "support_quotes": [
+          "11 August 2026",
+          "4.35 per cent"
+        ]
+      }
+    ],
+    "verified_background": "The preceding Reserve Bank of Australia decision set the cash rate target at 4.35%. This contract concerns the August Monetary Policy Board meeting. [fetched-78654e1a9bd3]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONAUSTRALIA-26SEP28-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b43bc885f38372c07a66ffadc82a29590f17c90c77e85d556c24b2ff43cc8ef4",
+    "criteria_sha256": "90bffd08c25881ffeaf38307f8cc4f3b9337ba3975d660b61b877ab2acfe989b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-29T04:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Reserve Bank of Australia raised the cash rate by 25 basis points at 4.60%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-6810e3ad651e",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-19.html",
+        "payload_file": "work/simple_forecasting/verification_sources/6810e3ad651ef0c3b200310ec58cf5e6166cb2475285c6358e23fa1d7bb8743a.bin",
+        "payload_sha256": "6810e3ad651ef0c3b200310ec58cf5e6166cb2475285c6358e23fa1d7bb8743a",
+        "retrieved_at_utc": "2026-11-26T07:11:04.679076+00:00",
+        "support_quotes": [
+          "11 August 2026",
+          "4.35 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated 11 August 2026",
+        "publication_date_quote": "11 August 2026",
+        "available_at_utc": "2026-08-12T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The preceding Reserve Bank of Australia decision set the cash rate target at 4.35%. This contract concerns the September Monetary Policy Board meeting.",
+        "source_ids": [
+          "fetched-6810e3ad651e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-42e8937bf2d9",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONAUSTRALIA-26SEP28-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/42e8937bf2d976dbf724134cc312ccbe7ed0f8280cd716edb31bb067d504d805.bin",
+        "payload_sha256": "42e8937bf2d976dbf724134cc312ccbe7ed0f8280cd716edb31bb067d504d805",
+        "retrieved_at_utc": "2026-11-26T07:11:05.283056+00:00",
+        "support_quotes": [
+          "KXCBDECISIONAUSTRALIA-26SEP28-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ddc8c6149c17",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+        "payload_file": "work/simple_forecasting/verification_sources/ddc8c6149c172c8c5b254a2742a5c208da21f1d67bdf3f0ce50b596e4688e691.bin",
+        "payload_sha256": "ddc8c6149c172c8c5b254a2742a5c208da21f1d67bdf3f0ce50b596e4688e691",
+        "retrieved_at_utc": "2026-11-26T01:03:21.012803+00:00",
+        "support_quotes": [
+          "29 September 2026",
+          "4.60 per cent"
+        ]
+      }
+    ],
+    "verified_background": "The preceding Reserve Bank of Australia decision set the cash rate target at 4.35%. This contract concerns the September Monetary Policy Board meeting. [fetched-6810e3ad651e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
