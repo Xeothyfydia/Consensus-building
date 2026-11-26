@@ -44558,5 +44558,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXPAYROLLS-26APR-T125000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "626872c2eab91b256857868de24a1032df159b02e3018c97c770492f23e24523",
+    "criteria_sha256": "2954f444540e3764ea4165679ce60e4594573a6c3a8592330656b9d1cf983966",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-08T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first April estimate was an increase of 115,000, below 125,000. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a4b87c38cb0f",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b.bin",
+        "payload_sha256": "a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b",
+        "retrieved_at_utc": "2026-11-26T08:09:58.003494+00:00",
+        "support_quotes": [
+          "April 3, 2026",
+          "increased by 178,000 in March"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "pay release dated April 3, 2026",
+        "publication_date_quote": "April 3, 2026",
+        "available_at_utc": "2026-04-03T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported an increase of 178,000 in March nonfarm payrolls. The question concerns the following monthly release.",
+        "source_ids": [
+          "fetched-a4b87c38cb0f"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a075e21562cc",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPAYROLLS-26APR-T125000",
+        "payload_file": "work/simple_forecasting/verification_sources/a075e21562ccc35b04b5d3664fb68f0206f6e1a2e40d4d1c3a0ace0f6f241c7a.bin",
+        "payload_sha256": "a075e21562ccc35b04b5d3664fb68f0206f6e1a2e40d4d1c3a0ace0f6f241c7a",
+        "retrieved_at_utc": "2026-11-26T08:09:57.418388+00:00",
+        "support_quotes": [
+          "KXPAYROLLS-26APR-T125000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-6c62acb1d9ac",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_05082026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/6c62acb1d9acf6a46b1f2f3b27d872626682a1c9d0f0c9f595bf3c611c30ec6e.bin",
+        "payload_sha256": "6c62acb1d9acf6a46b1f2f3b27d872626682a1c9d0f0c9f595bf3c611c30ec6e",
+        "retrieved_at_utc": "2026-11-25T08:23:02.093564+00:00",
+        "support_quotes": [
+          "May 8, 2026",
+          "edged up by 115,000 in April"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported an increase of 178,000 in March nonfarm payrolls. The question concerns the following monthly release. [fetched-a4b87c38cb0f]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXU3-26APR-T4.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e9a7a6577d63ea352a64220d7f4de53a7ecc01fa96802f5bfdf586b8bb5567a8",
+    "criteria_sha256": "597cf514df9ee60ecceb4878e64a6d5fd26b48379e000c5593d924654fab93f7",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-08T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first April release reported a 4.3% unemployment rate, above 4.2%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a4b87c38cb0f",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b.bin",
+        "payload_sha256": "a4b87c38cb0fe5988a172b8dc65360dae8b2a814d75bfd6b5dbfe2d0cc05a44b",
+        "retrieved_at_utc": "2026-11-26T08:09:58.003494+00:00",
+        "support_quotes": [
+          "April 3, 2026",
+          "changed little at 4.3 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "u3 release dated April 3, 2026",
+        "publication_date_quote": "April 3, 2026",
+        "available_at_utc": "2026-04-03T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The March Employment Situation release reported U.S. unemployment at 4.3%. The question concerns the following monthly observation.",
+        "source_ids": [
+          "fetched-a4b87c38cb0f"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b6a5f69a9bdf",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXU3-26APR-T4.2",
+        "payload_file": "work/simple_forecasting/verification_sources/b6a5f69a9bdf7f0563d8da6ae69b503417755ea66a2e23e0b624e61f9e7a636c.bin",
+        "payload_sha256": "b6a5f69a9bdf7f0563d8da6ae69b503417755ea66a2e23e0b624e61f9e7a636c",
+        "retrieved_at_utc": "2026-11-26T08:09:59.022222+00:00",
+        "support_quotes": [
+          "KXU3-26APR-T4.2",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-6c62acb1d9ac",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_05082026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/6c62acb1d9acf6a46b1f2f3b27d872626682a1c9d0f0c9f595bf3c611c30ec6e.bin",
+        "payload_sha256": "6c62acb1d9acf6a46b1f2f3b27d872626682a1c9d0f0c9f595bf3c611c30ec6e",
+        "retrieved_at_utc": "2026-11-25T08:23:02.093564+00:00",
+        "support_quotes": [
+          "May 8, 2026",
+          "unchanged at 4.3 percent"
+        ]
+      }
+    ],
+    "verified_background": "The March Employment Situation release reported U.S. unemployment at 4.3%. The question concerns the following monthly observation. [fetched-a4b87c38cb0f]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
