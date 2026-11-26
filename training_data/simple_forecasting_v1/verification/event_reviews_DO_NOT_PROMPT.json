@@ -43743,5 +43743,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXPCECORE-26SEP-T0.3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0802ad87f00047db55b19e4a7e556c2aa0c231f1aef20138efe32b7f705c4859",
+    "criteria_sha256": "80121d59c325fcc412b0b2fc7e5a0f5a5da060b50679096ed0b733fca8213085",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-29T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The BEA first reported September core PCE at exactly 0.3% month over month. Kalshi finalized No under the strict above-0.3% rule.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-79d772c423f2",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/79d772c423f23472286cfe97bb7ea98df4b4d190095f1d4fcbc2d2eb1b40117b.bin",
+        "payload_sha256": "79d772c423f23472286cfe97bb7ea98df4b4d190095f1d4fcbc2d2eb1b40117b",
+        "retrieved_at_utc": "2026-11-26T05:52:12.317479+00:00",
+        "support_quotes": [
+          "September 30, 2026",
+          "Excluding food and energy, the PCE price index increased 0.2 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 30, 2026",
+        "publication_date_quote": "September 30, 2026",
+        "available_at_utc": "2026-09-30T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BEA first reported core PCE inflation at 0.2% in August. This contract measures the following month.",
+        "source_ids": [
+          "fetched-79d772c423f2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-67ae20d3243b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCECORE-26SEP-T0.3",
+        "payload_file": "work/simple_forecasting/verification_sources/67ae20d3243b56fcc5cfcaa47c1e1785726564c56d628f0c065c229403aa3389.bin",
+        "payload_sha256": "67ae20d3243b56fcc5cfcaa47c1e1785726564c56d628f0c065c229403aa3389",
+        "retrieved_at_utc": "2026-11-26T07:42:20.734351+00:00",
+        "support_quotes": [
+          "KXPCECORE-26SEP-T0.3",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-d03882ad17d3",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/d03882ad17d3ecb22af546bb759074f02eac5a55d46547ab5b45c6ee0087b75a.bin",
+        "payload_sha256": "d03882ad17d3ecb22af546bb759074f02eac5a55d46547ab5b45c6ee0087b75a",
+        "retrieved_at_utc": "2026-11-26T06:00:54.638920+00:00",
+        "support_quotes": [
+          "October 29, 2026",
+          "Excluding food and energy, the PCE price index increased 0.3 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BEA first reported core PCE inflation at 0.2% in August. This contract measures the following month. [fetched-79d772c423f2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPICORE-26APR-T0.4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d6707dd7973dfee1654f9cf448bc8d133c42efba106f554dfb333ab4baa088cf",
+    "criteria_sha256": "b752376eeebfbdce424e018afcaac374b63670fd8ee51694fb9a51bce71df89d",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-05-12T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first April release put monthly core CPI inflation at exactly 0.4%, so the threshold was not exceeded. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f5707f614e27",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_04102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/f5707f614e27f2482a07953f18fb16ff61ec477f7ecd52a1407b6ccd5653a9f7.bin",
+        "payload_sha256": "f5707f614e27f2482a07953f18fb16ff61ec477f7ecd52a1407b6ccd5653a9f7",
+        "retrieved_at_utc": "2026-11-26T06:08:34.507991+00:00",
+        "support_quotes": [
+          "April 10, 2026",
+          "index for all items less food and energy rose 0.2 percent in March"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "apr release dated April 10, 2026",
+        "publication_date_quote": "April 10, 2026",
+        "available_at_utc": "2026-04-10T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS first reported monthly core CPI inflation at 0.2% in March. This contract concerns the April reading.",
+        "source_ids": [
+          "fetched-f5707f614e27"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dfde0c1551e2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26APR-T0.4",
+        "payload_file": "work/simple_forecasting/verification_sources/dfde0c1551e209d16575bafd32f67565feedaf214809a40d467ef4de9f8c7bbf.bin",
+        "payload_sha256": "dfde0c1551e209d16575bafd32f67565feedaf214809a40d467ef4de9f8c7bbf",
+        "retrieved_at_utc": "2026-11-26T07:42:21.969212+00:00",
+        "support_quotes": [
+          "KXCPICORE-26APR-T0.4",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-026b4acef58e",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011.bin",
+        "payload_sha256": "026b4acef58ee7ef986493b47a6e1c301ee6bc6759172fe0d7c995f9c42ec011",
+        "retrieved_at_utc": "2026-11-25T08:41:27.556298+00:00",
+        "support_quotes": [
+          "May 12, 2026",
+          "index for all items less food and energy rose 0.4 percent in April"
+        ]
+      }
+    ],
+    "verified_background": "The BLS first reported monthly core CPI inflation at 0.2% in March. This contract concerns the April reading. [fetched-f5707f614e27]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

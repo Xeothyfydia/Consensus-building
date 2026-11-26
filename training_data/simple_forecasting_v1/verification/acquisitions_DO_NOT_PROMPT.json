@@ -23110,5 +23110,63 @@
     "content_type": "application/json; charset=utf-8",
     "last_modified_claim": null,
     "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCECORE-26SEP-T0.3",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCECORE-26SEP-T0.3",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/67ae20d3243b56fcc5cfcaa47c1e1785726564c56d628f0c065c229403aa3389.bin",
+    "payload_sha256": "67ae20d3243b56fcc5cfcaa47c1e1785726564c56d628f0c065c229403aa3389",
+    "retrieved_at_utc": "2026-11-26T07:42:20.734351+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26SEP-T0.3/candlesticks?start_ts=1793116800&end_ts=1793203200&period_interval=60",
+    "purpose": "historical_market_quote",
+    "status": "retrieval_failed",
+    "error": "HTTP Error 404: Not Found",
+    "retrieved_at_utc": "2026-11-26T07:42:20.971878+00:00"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/series/KXPCECORE/markets/KXPCECORE-26SEP-T0.3/candlesticks?start_ts=1793116800&end_ts=1793203200&period_interval=60",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/series/KXPCECORE/markets/KXPCECORE-26SEP-T0.3/candlesticks?start_ts=1793116800&end_ts=1793203200&period_interval=60",
+    "purpose": "historical_market_quote",
+    "payload_file": "work/simple_forecasting/verification_sources/0bee8f45e907d603b10fdaf98118d9b35c6f7e6b7f7781ff77b4a4154c52b03a.bin",
+    "payload_sha256": "0bee8f45e907d603b10fdaf98118d9b35c6f7e6b7f7781ff77b4a4154c52b03a",
+    "retrieved_at_utc": "2026-11-26T07:42:21.201126+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCPICORE-26APR-T0.4",
+    "purpose": "outcome",
+    "status": "retrieval_failed",
+    "error": "HTTP Error 404: Not Found",
+    "retrieved_at_utc": "2026-11-26T07:42:21.745959+00:00"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26APR-T0.4",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26APR-T0.4",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/dfde0c1551e209d16575bafd32f67565feedaf214809a40d467ef4de9f8c7bbf.bin",
+    "payload_sha256": "dfde0c1551e209d16575bafd32f67565feedaf214809a40d467ef4de9f8c7bbf",
+    "retrieved_at_utc": "2026-11-26T07:42:21.969212+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26APR-T0.4/candlesticks?start_ts=1778428800&end_ts=1778515200&period_interval=60",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26APR-T0.4/candlesticks?start_ts=1778428800&end_ts=1778515200&period_interval=60",
+    "purpose": "historical_market_quote",
+    "payload_file": "work/simple_forecasting/verification_sources/426057264c99ead8d57c7bc1404be9f388038e131c2b5be7bfa974a77638ffe8.bin",
+    "payload_sha256": "426057264c99ead8d57c7bc1404be9f388038e131c2b5be7bfa974a77638ffe8",
+    "retrieved_at_utc": "2026-11-26T07:42:22.260029+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
   }
 ]
