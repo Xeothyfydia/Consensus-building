@@ -40479,5 +40479,481 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26JUN24-T620000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "732ae7bf26b1a4b6a6bb0d269c0f44176aefb1a16899d99b112dc2d527c978f0",
+    "criteria_sha256": "fcb556fb27202cc42af87a7a9d8aa93dba6947794ee2f658c165b1f36f252632",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-24T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first May release reported 580,000, against a strict above-620,000 cutoff. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-5a85f3f03f13",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202604.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/5a85f3f03f136964f8a031aae0b255b8a722f36ec6bc8e892387701f9cee41ed.bin",
+        "payload_sha256": "5a85f3f03f136964f8a031aae0b255b8a722f36ec6bc8e892387701f9cee41ed",
+        "retrieved_at_utc": "2026-11-26T05:27:08.025270+00:00",
+        "support_quotes": [
+          "May 28, 2026",
+          "annual rate of 622,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "may release dated May 28, 2026",
+        "publication_date_quote": "May 28, 2026",
+        "available_at_utc": "2026-05-28T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported April new single-family home sales at a seasonally adjusted annual rate of 622,000. This contract measures the first official estimate for May.",
+        "source_ids": [
+          "fetched-5a85f3f03f13"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0f3cba02c4f0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNHSALES-26JUN24-T620000",
+        "payload_file": "work/simple_forecasting/verification_sources/0f3cba02c4f098e457caafd621ea268de6db90f630cf5c69f074ff5ce3b6b492.bin",
+        "payload_sha256": "0f3cba02c4f098e457caafd621ea268de6db90f630cf5c69f074ff5ce3b6b492",
+        "retrieved_at_utc": "2026-11-26T05:27:07.372611+00:00",
+        "support_quotes": [
+          "KXNHSALES-26JUN24-T620000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-56a0126f2da0",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202605.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/56a0126f2da0ba6d552d59bc0eceddda351c53757676d6244772451b1774789a.bin",
+        "payload_sha256": "56a0126f2da0ba6d552d59bc0eceddda351c53757676d6244772451b1774789a",
+        "retrieved_at_utc": "2026-11-26T05:27:08.200629+00:00",
+        "support_quotes": [
+          "June 24, 2026",
+          "annual rate of 580,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported April new single-family home sales at a seasonally adjusted annual rate of 622,000. This contract measures the first official estimate for May. [fetched-5a85f3f03f13]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26JUL24-T580000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "dee61fd9267845721a7f5581784a01582e222ff42cca350d66da926f89e2be7a",
+    "criteria_sha256": "537254087fa08f97a1cf6c658ea733d6be166f135fac92ceb9e60511ec3b753e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-24T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first June release reported 628,000, against a strict above-580,000 cutoff. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-56a0126f2da0",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202605.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/56a0126f2da0ba6d552d59bc0eceddda351c53757676d6244772451b1774789a.bin",
+        "payload_sha256": "56a0126f2da0ba6d552d59bc0eceddda351c53757676d6244772451b1774789a",
+        "retrieved_at_utc": "2026-11-26T05:27:08.200629+00:00",
+        "support_quotes": [
+          "June 24, 2026",
+          "annual rate of 580,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jun release dated June 24, 2026",
+        "publication_date_quote": "June 24, 2026",
+        "available_at_utc": "2026-06-24T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported May new single-family home sales at a seasonally adjusted annual rate of 580,000. This contract measures the first official estimate for June.",
+        "source_ids": [
+          "fetched-56a0126f2da0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ec51f5874c5f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNHSALES-26JUL24-T580000",
+        "payload_file": "work/simple_forecasting/verification_sources/ec51f5874c5f6230952fa8b9d51694c8da9451eeae41ba792fb60039f85c7023.bin",
+        "payload_sha256": "ec51f5874c5f6230952fa8b9d51694c8da9451eeae41ba792fb60039f85c7023",
+        "retrieved_at_utc": "2026-11-26T05:27:27.624257+00:00",
+        "support_quotes": [
+          "KXNHSALES-26JUL24-T580000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b0f3b0cc6ed6",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202606.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b0f3b0cc6ed6cfe169e75d3bb847c5bf58d11320b36dc2daebdf044751c09952.bin",
+        "payload_sha256": "b0f3b0cc6ed6cfe169e75d3bb847c5bf58d11320b36dc2daebdf044751c09952",
+        "retrieved_at_utc": "2026-11-26T05:27:27.983313+00:00",
+        "support_quotes": [
+          "July 24, 2026",
+          "annual rate of 628,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported May new single-family home sales at a seasonally adjusted annual rate of 580,000. This contract measures the first official estimate for June. [fetched-56a0126f2da0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26AUG25-T620000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4b4d2ad75713f2522ccaa4861a1ec353f1912635413c674006d3da9f9f7e4370",
+    "criteria_sha256": "c0edb90b949f75950040d5cc5156d4a4c0137e60fbb7f6b1eacdba0262a575bc",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-25T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first July release reported 607,000, against a strict above-620,000 cutoff. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-b0f3b0cc6ed6",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202606.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b0f3b0cc6ed6cfe169e75d3bb847c5bf58d11320b36dc2daebdf044751c09952.bin",
+        "payload_sha256": "b0f3b0cc6ed6cfe169e75d3bb847c5bf58d11320b36dc2daebdf044751c09952",
+        "retrieved_at_utc": "2026-11-26T05:27:27.983313+00:00",
+        "support_quotes": [
+          "July 24, 2026",
+          "annual rate of 628,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated July 24, 2026",
+        "publication_date_quote": "July 24, 2026",
+        "available_at_utc": "2026-07-24T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported June new single-family home sales at a seasonally adjusted annual rate of 628,000. This contract measures the first official estimate for July.",
+        "source_ids": [
+          "fetched-b0f3b0cc6ed6"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-226fcca7b974",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNHSALES-26AUG25-T620000",
+        "payload_file": "work/simple_forecasting/verification_sources/226fcca7b97499b43f0cc2540acc2f384ad3ed0e97cf0755495d12e873eceee7.bin",
+        "payload_sha256": "226fcca7b97499b43f0cc2540acc2f384ad3ed0e97cf0755495d12e873eceee7",
+        "retrieved_at_utc": "2026-11-26T05:27:46.415769+00:00",
+        "support_quotes": [
+          "KXNHSALES-26AUG25-T620000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-4331afcbd4a2",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202607.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4331afcbd4a24741b3d34706327aa22dc1e13d21539c655bbc6f06bc7a41129d.bin",
+        "payload_sha256": "4331afcbd4a24741b3d34706327aa22dc1e13d21539c655bbc6f06bc7a41129d",
+        "retrieved_at_utc": "2026-11-26T05:04:11.136733+00:00",
+        "support_quotes": [
+          "August 25, 2026",
+          "annual rate of 607,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported June new single-family home sales at a seasonally adjusted annual rate of 628,000. This contract measures the first official estimate for July. [fetched-b0f3b0cc6ed6]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26SEP17-T1.250",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4525f1c46b02ed84605475793be79ac2a5414321fff58cf97e8e5fda5b061d00",
+    "criteria_sha256": "84f73328f143fba678a0c8216adde8c9598d17d2d7f6719449178007d8a557c9",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-17T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first August release reported 1,275,000, against a strict above-1.250-million cutoff. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-cd58e3635cea",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202607.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/cd58e3635cea67f91ee594ac0505ce890555da310675312c98c57fb18e58b010.bin",
+        "payload_sha256": "cd58e3635cea67f91ee594ac0505ce890555da310675312c98c57fb18e58b010",
+        "retrieved_at_utc": "2026-11-26T05:28:21.328312+00:00",
+        "support_quotes": [
+          "August 18, 2026",
+          "annual rate of 1,239,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "aug release dated August 18, 2026",
+        "publication_date_quote": "August 18, 2026",
+        "available_at_utc": "2026-08-18T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported July housing starts at a seasonally adjusted annual rate of 1,239,000. This contract measures the first official estimate for August.",
+        "source_ids": [
+          "fetched-cd58e3635cea"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0ff2bfee446e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHOUSINGSTART-26SEP17-T1.250",
+        "payload_file": "work/simple_forecasting/verification_sources/0ff2bfee446e6f37954bd384e33adea3cdc88d62814bfc4a410186029e1141a0.bin",
+        "payload_sha256": "0ff2bfee446e6f37954bd384e33adea3cdc88d62814bfc4a410186029e1141a0",
+        "retrieved_at_utc": "2026-11-26T05:28:20.849556+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26SEP17-T1.250",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-2d555951cdb0",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202608.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/2d555951cdb0e8c3737ad814534e8d855f1eb493598a1aa27f27552ece34fdce.bin",
+        "payload_sha256": "2d555951cdb0e8c3737ad814534e8d855f1eb493598a1aa27f27552ece34fdce",
+        "retrieved_at_utc": "2026-11-26T04:54:47.512922+00:00",
+        "support_quotes": [
+          "September 17, 2026",
+          "annual rate of 1,275,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported July housing starts at a seasonally adjusted annual rate of 1,239,000. This contract measures the first official estimate for August. [fetched-cd58e3635cea]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26AUG18-T1.420",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0aad9ccfd21bbd11e978e95086efdcf55c2d0432cb28c4c2a3732d2e22f9b3ba",
+    "criteria_sha256": "2851d28ac9a18fa2812a64d30af691b8ba7ca2aeb18c2f05b8b21a6ca298ea89",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-18T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first July release reported 1,239,000, against a strict above-1.420-million cutoff. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-4392a63766aa",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202606.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4392a63766aaeec301f775104fe993ac94ccfb35e54caf798f26087fa887af52.bin",
+        "payload_sha256": "4392a63766aaeec301f775104fe993ac94ccfb35e54caf798f26087fa887af52",
+        "retrieved_at_utc": "2026-11-26T05:28:22.734049+00:00",
+        "support_quotes": [
+          "July 17, 2026",
+          "annual rate of 1,427,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated July 17, 2026",
+        "publication_date_quote": "July 17, 2026",
+        "available_at_utc": "2026-07-17T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported June housing starts at a seasonally adjusted annual rate of 1,427,000. This contract measures the first official estimate for July.",
+        "source_ids": [
+          "fetched-4392a63766aa"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-90c29066d343",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHOUSINGSTART-26AUG18-T1.420",
+        "payload_file": "work/simple_forecasting/verification_sources/90c29066d3439baebf6784c47973bfc30d28ea668d0b7a3900a6512f0ae47e6c.bin",
+        "payload_sha256": "90c29066d3439baebf6784c47973bfc30d28ea668d0b7a3900a6512f0ae47e6c",
+        "retrieved_at_utc": "2026-11-26T05:28:22.191620+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26AUG18-T1.420",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-cd58e3635cea",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202607.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/cd58e3635cea67f91ee594ac0505ce890555da310675312c98c57fb18e58b010.bin",
+        "payload_sha256": "cd58e3635cea67f91ee594ac0505ce890555da310675312c98c57fb18e58b010",
+        "retrieved_at_utc": "2026-11-26T05:28:21.328312+00:00",
+        "support_quotes": [
+          "August 18, 2026",
+          "annual rate of 1,239,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported June housing starts at a seasonally adjusted annual rate of 1,427,000. This contract measures the first official estimate for July. [fetched-4392a63766aa]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26JUL17-T1.175",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "52b0833e3bd2ac10761f84fb264990096cfd8e6d7edbaac099677a2ca929808e",
+    "criteria_sha256": "dda950bca4d8ab071d52169fa03c4cfef88fe947df15c312c349aaab2ec17d1c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-17T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first June release reported 1,427,000, against a strict above-1.175-million cutoff. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-b030face1d22",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202605.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b030face1d22b104e3965e07d8459063b467abe6e04b4ca04962ff7f53c187bb.bin",
+        "payload_sha256": "b030face1d22b104e3965e07d8459063b467abe6e04b4ca04962ff7f53c187bb",
+        "retrieved_at_utc": "2026-11-26T05:28:23.988123+00:00",
+        "support_quotes": [
+          "June 16, 2026",
+          "annual rate of 1,177,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jun release dated June 16, 2026",
+        "publication_date_quote": "June 16, 2026",
+        "available_at_utc": "2026-06-16T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported May housing starts at a seasonally adjusted annual rate of 1,177,000. This contract measures the first official estimate for June.",
+        "source_ids": [
+          "fetched-b030face1d22"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-45d221b92774",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHOUSINGSTART-26JUL17-T1.175",
+        "payload_file": "work/simple_forecasting/verification_sources/45d221b927744ed18c7cc5d3fc88d37d78f2cc368e1b95cf9952823a867e436f.bin",
+        "payload_sha256": "45d221b927744ed18c7cc5d3fc88d37d78f2cc368e1b95cf9952823a867e436f",
+        "retrieved_at_utc": "2026-11-26T05:28:23.472972+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26JUL17-T1.175",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-4392a63766aa",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202606.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4392a63766aaeec301f775104fe993ac94ccfb35e54caf798f26087fa887af52.bin",
+        "payload_sha256": "4392a63766aaeec301f775104fe993ac94ccfb35e54caf798f26087fa887af52",
+        "retrieved_at_utc": "2026-11-26T05:28:22.734049+00:00",
+        "support_quotes": [
+          "July 17, 2026",
+          "annual rate of 1,427,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported May housing starts at a seasonally adjusted annual rate of 1,177,000. This contract measures the first official estimate for June. [fetched-b030face1d22]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26JUN16-T1.475",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cef9c3687241c5b44b2c9cbd2a570d442dfa44aff650b6ec793a5f09578165e2",
+    "criteria_sha256": "0107a1e87eb7ae0866054f73e57d251ffafedce0f2300c865c1e167ad1d84de0",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-06-16T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first May release reported 1,177,000, against a strict above-1.475-million cutoff. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-68df036aaa80",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202604.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/68df036aaa80bfb104d3a85678ad70743a95e769b24cddafb4c3697fbb2924e1.bin",
+        "payload_sha256": "68df036aaa80bfb104d3a85678ad70743a95e769b24cddafb4c3697fbb2924e1",
+        "retrieved_at_utc": "2026-11-26T05:28:25.098376+00:00",
+        "support_quotes": [
+          "May 21, 2026",
+          "annual rate of 1,465,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "may release dated May 21, 2026",
+        "publication_date_quote": "May 21, 2026",
+        "available_at_utc": "2026-05-21T12:30:00+00:00"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported April housing starts at a seasonally adjusted annual rate of 1,465,000. This contract measures the first official estimate for May.",
+        "source_ids": [
+          "fetched-68df036aaa80"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-fe4959f491e3",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHOUSINGSTART-26JUN16-T1.475",
+        "payload_file": "work/simple_forecasting/verification_sources/fe4959f491e38f03ce29eb7436a2d39e36fba42179587c932e77e3bf9110b4d1.bin",
+        "payload_sha256": "fe4959f491e38f03ce29eb7436a2d39e36fba42179587c932e77e3bf9110b4d1",
+        "retrieved_at_utc": "2026-11-26T05:28:24.698483+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26JUN16-T1.475",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b030face1d22",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202605.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/b030face1d22b104e3965e07d8459063b467abe6e04b4ca04962ff7f53c187bb.bin",
+        "payload_sha256": "b030face1d22b104e3965e07d8459063b467abe6e04b4ca04962ff7f53c187bb",
+        "retrieved_at_utc": "2026-11-26T05:28:23.988123+00:00",
+        "support_quotes": [
+          "June 16, 2026",
+          "annual rate of 1,177,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported April housing starts at a seasonally adjusted annual rate of 1,465,000. This contract measures the first official estimate for May. [fetched-68df036aaa80]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
