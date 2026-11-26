@@ -41907,5 +41907,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXPCECORE-26MAY-T0.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "33ab8defba89842a4ca069a244d965a97c26642bad7f000e3043113325fa6a26",
+    "criteria_sha256": "17fe024de2d2e7816ff85faf9f63e541a2fe9170e8dc1df3ab04717c05528383",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-25T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Core PCE prices rose 0.3% in May, above 0.2%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ed6bd36fb546",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-april-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/ed6bd36fb5461d856e3f1ae7de83735dab93e27dd9b8f7cea7097b88b7fc6c8f.bin",
+        "payload_sha256": "ed6bd36fb5461d856e3f1ae7de83735dab93e27dd9b8f7cea7097b88b7fc6c8f",
+        "retrieved_at_utc": "2026-11-26T05:57:33.702622+00:00",
+        "support_quotes": [
+          "May 28, 2026",
+          "Excluding food and energy, the PCE price index increased 0.2 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "pce-may release dated May 28, 2026",
+        "publication_date_quote": "May 28, 2026",
+        "available_at_utc": "2026-05-28T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "April core PCE prices rose 0.2% from March. The question concerns the next monthly BEA estimate.",
+        "source_ids": [
+          "fetched-ed6bd36fb546"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2c88deed3c58",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26MAY-T0.2",
+        "payload_file": "work/simple_forecasting/verification_sources/2c88deed3c581eff0da5a40ef2fefff0d1ebd30846c2dbe9a3b02dc0e77658df.bin",
+        "payload_sha256": "2c88deed3c581eff0da5a40ef2fefff0d1ebd30846c2dbe9a3b02dc0e77658df",
+        "retrieved_at_utc": "2026-11-26T05:57:32.557385+00:00",
+        "support_quotes": [
+          "KXPCECORE-26MAY-T0.2",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-89965c2dce51",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-may-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/89965c2dce51e5d06a167296c0eeb3476dd8dbbc4ab3e611911af9a1e4b0dc4a.bin",
+        "payload_sha256": "89965c2dce51e5d06a167296c0eeb3476dd8dbbc4ab3e611911af9a1e4b0dc4a",
+        "retrieved_at_utc": "2026-11-26T05:57:34.274880+00:00",
+        "support_quotes": [
+          "June 25, 2026",
+          "Excluding food and energy, the PCE price index increased 0.3 percent"
+        ]
+      }
+    ],
+    "verified_background": "April core PCE prices rose 0.2% from March. The question concerns the next monthly BEA estimate. [fetched-ed6bd36fb546]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXPCECORE-26JUN-T0.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5d718ae9c1e0b8b4d3ec71825b9c7d6fc3cd6e4fb6e4847594c17549076f62d8",
+    "criteria_sha256": "a635717e01b37efbbddddcd224bf4ae28f9002806ec22a11a3313f25c7131c78",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-30T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "June monthly core PCE inflation was 0.1%, below 0.2%. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-89965c2dce51",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-may-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/89965c2dce51e5d06a167296c0eeb3476dd8dbbc4ab3e611911af9a1e4b0dc4a.bin",
+        "payload_sha256": "89965c2dce51e5d06a167296c0eeb3476dd8dbbc4ab3e611911af9a1e4b0dc4a",
+        "retrieved_at_utc": "2026-11-26T05:57:34.274880+00:00",
+        "support_quotes": [
+          "June 25, 2026",
+          "Excluding food and energy, the PCE price index increased 0.3 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "pce-jun release dated June 25, 2026",
+        "publication_date_quote": "June 25, 2026",
+        "available_at_utc": "2026-06-25T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The first BEA estimate put May monthly core PCE inflation at 0.3%. The question concerns the first June estimate.",
+        "source_ids": [
+          "fetched-89965c2dce51"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4779d58a9cec",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26JUN-T0.2",
+        "payload_file": "work/simple_forecasting/verification_sources/4779d58a9cec72bcd9328d83c81147b3c8745690c719e23a240ebaee11318697.bin",
+        "payload_sha256": "4779d58a9cec72bcd9328d83c81147b3c8745690c719e23a240ebaee11318697",
+        "retrieved_at_utc": "2026-11-26T05:57:34.887627+00:00",
+        "support_quotes": [
+          "KXPCECORE-26JUN-T0.2",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b0c1c9e653e2",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-june-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/b0c1c9e653e29527c3a39480083395b504734b7cd70a50a966fdac8eae952d49.bin",
+        "payload_sha256": "b0c1c9e653e29527c3a39480083395b504734b7cd70a50a966fdac8eae952d49",
+        "retrieved_at_utc": "2026-11-26T05:51:48.468296+00:00",
+        "support_quotes": [
+          "July 30, 2026",
+          "Excluding food and energy, the PCE price index increased 0.1 percent"
+        ]
+      }
+    ],
+    "verified_background": "The first BEA estimate put May monthly core PCE inflation at 0.3%. The question concerns the first June estimate. [fetched-89965c2dce51]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXU3-26JUL-T4.1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c5b9b94988e607ff009e0a6dd8e4bedd263573ea756bf56bdb2a916d200f643c",
+    "criteria_sha256": "a6fc5eefd1ed6af0841ca832aa6e78dce6144299cec638a8e3ae4e6afd083cb4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-08-07T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first July report put U-3 at 4.1%, equal to the threshold. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1f0cb0a13171",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1.bin",
+        "payload_sha256": "1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1",
+        "retrieved_at_utc": "2026-11-26T05:50:22.575672+00:00",
+        "support_quotes": [
+          "July 2, 2026",
+          "unemployment rate, at 4.2 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "u3-jul release dated July 2, 2026",
+        "publication_date_quote": "July 2, 2026",
+        "available_at_utc": "2026-07-02T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The June Employment Situation release reported U.S. unemployment at 4.2%. The question measures the July rate.",
+        "source_ids": [
+          "fetched-1f0cb0a13171"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8c27ce3e17c1",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXU3-26JUL-T4.1",
+        "payload_file": "work/simple_forecasting/verification_sources/8c27ce3e17c18e9b087a4fc30a25c67a59237959206a1c7a0c80681fab701333.bin",
+        "payload_sha256": "8c27ce3e17c18e9b087a4fc30a25c67a59237959206a1c7a0c80681fab701333",
+        "retrieved_at_utc": "2026-11-26T05:57:36.629278+00:00",
+        "support_quotes": [
+          "KXU3-26JUL-T4.1",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-501f72421420",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_08072026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/501f72421420ca92a7c7a6aa1c0f8651a651d7ed5f16550e2db0c37bf190e7e2.bin",
+        "payload_sha256": "501f72421420ca92a7c7a6aa1c0f8651a651d7ed5f16550e2db0c37bf190e7e2",
+        "retrieved_at_utc": "2026-11-25T01:58:04.212074+00:00",
+        "support_quotes": [
+          "August 7, 2026",
+          "unemployment rate, at 4.1 percent"
+        ]
+      }
+    ],
+    "verified_background": "The June Employment Situation release reported U.S. unemployment at 4.2%. The question measures the July rate. [fetched-1f0cb0a13171]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXU3-26JUN-T4.1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d8fee32792a985c26bfbe3a4e2ca44650584a31048da701fc8f9235994fd653c",
+    "criteria_sha256": "c774b4f86990642d7253c54c9ae3d5b62d06b5fca357a51450355513cd556998",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-02T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first June report put U-3 at 4.2%, above 4.1%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bc3efb97c4ec",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_06052026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/bc3efb97c4ec9960e3ca30371220059697160e203985614b9246cc555570eca7.bin",
+        "payload_sha256": "bc3efb97c4ec9960e3ca30371220059697160e203985614b9246cc555570eca7",
+        "retrieved_at_utc": "2026-11-25T08:23:02.655103+00:00",
+        "support_quotes": [
+          "June 5, 2026",
+          "unchanged at 4.3 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "u3-jun release dated June 5, 2026",
+        "publication_date_quote": "June 5, 2026",
+        "available_at_utc": "2026-06-05T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The May Employment Situation release reported U.S. unemployment at 4.3%. The question measures the June rate.",
+        "source_ids": [
+          "fetched-bc3efb97c4ec"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b01b458d1303",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXU3-26JUN-T4.1",
+        "payload_file": "work/simple_forecasting/verification_sources/b01b458d1303d018396bb7f23b96b02b6ecab8eeef2e2653ed598ca0593636a2.bin",
+        "payload_sha256": "b01b458d1303d018396bb7f23b96b02b6ecab8eeef2e2653ed598ca0593636a2",
+        "retrieved_at_utc": "2026-11-26T05:57:35.792374+00:00",
+        "support_quotes": [
+          "KXU3-26JUN-T4.1",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1f0cb0a13171",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_07022026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1.bin",
+        "payload_sha256": "1f0cb0a13171b506ee5a03ba2c35a585dfd4f2807f32fd710831bef6799241a1",
+        "retrieved_at_utc": "2026-11-26T05:50:22.575672+00:00",
+        "support_quotes": [
+          "July 2, 2026",
+          "unemployment rate, at 4.2 percent"
+        ]
+      }
+    ],
+    "verified_background": "The May Employment Situation release reported U.S. unemployment at 4.3%. The question measures the June rate. [fetched-bc3efb97c4ec]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
