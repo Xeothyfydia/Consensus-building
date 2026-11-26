@@ -37759,5 +37759,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDSWEDEN-26NOV04-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "524866c65977063abb20940faab4fe399c71eece53a6a6165d3a27468debd9e3",
+    "criteria_sha256": "eefdd0433f953ca112fe53bb04caae8e62f999eb3b9fe84f76f85c4bc768c8b6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-04T00:00:00Z",
+    "target_match_explanation": "The exact 25 basis point outcome and dated meeting come from the native ticker and full operative rules.",
+    "outcome_explanation": "The Sveriges Riksbank announced a 25 basis point increase at the November meeting. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The dated primary release supplies the prior overnight target and distinguishes it from any future action.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c1ec985011ad",
+        "source_url": "https://www.riksbank.se/en-gb/monetary-policy/monetary-policy-report/2026/monetary-policy-decision-september-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/c1ec985011ad21f32abf2e978dd31ebac775c3e57a01f150ffc58f2bae0dff3d.bin",
+        "payload_sha256": "c1ec985011ad21f32abf2e978dd31ebac775c3e57a01f150ffc58f2bae0dff3d",
+        "retrieved_at_utc": "2026-11-26T01:02:21.559640+00:00",
+        "support_quotes": [
+          "24 September 2026",
+          "1.75 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.riksbank.se/en-gb/monetary-policy/monetary-policy-report/2026/monetary-policy-decision-september-2026/",
+        "publication_date_quote": "24 September 2026",
+        "available_at_utc": "2026-09-25T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Sveriges Riksbank published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.",
+        "source_ids": [
+          "fetched-c1ec985011ad"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-00ed2f82b9c0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDSWEDEN-26NOV04-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/00ed2f82b9c0d02bed7a819d7d9a37602f9ecc1294ef0deac96f04fd5ac42da8.bin",
+        "payload_sha256": "00ed2f82b9c0d02bed7a819d7d9a37602f9ecc1294ef0deac96f04fd5ac42da8",
+        "retrieved_at_utc": "2026-11-26T01:02:19.388205+00:00",
+        "support_quotes": [
+          "KXCBDSWEDEN-26NOV04-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-34ac5c62aa43",
+        "source_url": "https://www.riksbank.se/globalassets/media/nyheter--pressmeddelanden/pressmeddelanden/2026/261104_nr1-upp/prm-4-november-2026-policy-rate-raised-to-2-per-cent.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/34ac5c62aa43da61c5a81ad3c971e3c281f7e73ff57491a28935a87e61d379b3.bin",
+        "payload_sha256": "34ac5c62aa43da61c5a81ad3c971e3c281f7e73ff57491a28935a87e61d379b3",
+        "retrieved_at_utc": "2026-11-26T01:02:22.588026+00:00",
+        "support_quotes": [
+          "4 November 2026",
+          "2 per cent"
+        ]
+      }
+    ],
+    "verified_background": "The Sveriges Riksbank published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting. [fetched-c1ec985011ad]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONENGLAND-26NOV05-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "058e17dfc2a7b429941e06ce9a442c850a272134fa8e636de1c69f9617e76a50",
+    "criteria_sha256": "c164b75c2d38d333a0da4d85ecf3cde9d080d62b14e18a3c2e70851f61d1c8ad",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-05T00:00:00Z",
+    "target_match_explanation": "The exact 25 basis point outcome and dated meeting come from the native ticker and full operative rules.",
+    "outcome_explanation": "The Bank of England announced a 25 basis point increase at the November meeting. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The dated primary release supplies the prior overnight target and distinguishes it from any future action.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-79d04013d2ed",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/79d04013d2ed0288e15b2b168131a74ccdfc3e149aad086018cba0cb01394f42.bin",
+        "payload_sha256": "79d04013d2ed0288e15b2b168131a74ccdfc3e149aad086018cba0cb01394f42",
+        "retrieved_at_utc": "2026-11-26T01:02:54.570135+00:00",
+        "support_quotes": [
+          "September 2026",
+          "maintain Bank Rate at 3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026",
+        "publication_date_quote": "September 2026",
+        "available_at_utc": "2026-09-19T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of England published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.",
+        "source_ids": [
+          "fetched-79d04013d2ed"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-567f5e172806",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONENGLAND-26NOV05-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/567f5e1728065c664b4d3f2cc24b6465ebb080768fc30efd59327cf7837d65fe.bin",
+        "payload_sha256": "567f5e1728065c664b4d3f2cc24b6465ebb080768fc30efd59327cf7837d65fe",
+        "retrieved_at_utc": "2026-11-26T01:02:18.419362+00:00",
+        "support_quotes": [
+          "KXCBDECISIONENGLAND-26NOV05-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b61e07f3d4f2",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/b61e07f3d4f2d61a6327c9c5aef015f08ac3eb363fb935c8f76d9a2812bf2eec.bin",
+        "payload_sha256": "b61e07f3d4f2d61a6327c9c5aef015f08ac3eb363fb935c8f76d9a2812bf2eec",
+        "retrieved_at_utc": "2026-11-26T01:02:55.271731+00:00",
+        "support_quotes": [
+          "November 2026",
+          "increase Bank Rate by 0.25 percentage points"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of England published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting. [fetched-79d04013d2ed]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONAUSTRALIA-26NOV02-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fc0224769debb63e7dcc8b6fd7b32f7606428455783bb875792a8a32743c7ee0",
+    "criteria_sha256": "f79e1647ddc76dadf975425c81eb913da3f5dc9c4491c2e58e6aacc7075ed344",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The exact 25 basis point outcome and dated meeting come from the native ticker and full operative rules.",
+    "outcome_explanation": "The Reserve Bank of Australia announced a 25 basis point increase at the November meeting. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The dated primary release supplies the prior overnight target and distinguishes it from any future action.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ddc8c6149c17",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+        "payload_file": "work/simple_forecasting/verification_sources/ddc8c6149c172c8c5b254a2742a5c208da21f1d67bdf3f0ce50b596e4688e691.bin",
+        "payload_sha256": "ddc8c6149c172c8c5b254a2742a5c208da21f1d67bdf3f0ce50b596e4688e691",
+        "retrieved_at_utc": "2026-11-26T01:03:21.012803+00:00",
+        "support_quotes": [
+          "29 September 2026",
+          "4.60"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+        "publication_date_quote": "29 September 2026",
+        "available_at_utc": "2026-09-30T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Reserve Bank of Australia published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.",
+        "source_ids": [
+          "fetched-ddc8c6149c17"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-070e675f7f95",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONAUSTRALIA-26NOV02-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/070e675f7f953c5996f0f7150869c9a90dad7adaeb4afa6bedb03e0d4aab4538.bin",
+        "payload_sha256": "070e675f7f953c5996f0f7150869c9a90dad7adaeb4afa6bedb03e0d4aab4538",
+        "retrieved_at_utc": "2026-11-26T01:03:19.665321+00:00",
+        "support_quotes": [
+          "KXCBDECISIONAUSTRALIA-26NOV02-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-afa9ba48f152",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
+        "payload_file": "work/simple_forecasting/verification_sources/afa9ba48f1524f815abbad0ccac7093892f9b20597c781b145690a9a085944df.bin",
+        "payload_sha256": "afa9ba48f1524f815abbad0ccac7093892f9b20597c781b145690a9a085944df",
+        "retrieved_at_utc": "2026-11-26T01:03:22.482417+00:00",
+        "support_quotes": [
+          "3 November 2026",
+          "4.85"
+        ]
+      }
+    ],
+    "verified_background": "The Reserve Bank of Australia published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting. [fetched-ddc8c6149c17]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
