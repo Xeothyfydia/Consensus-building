@@ -44014,5 +44014,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXEHSALES-26JUN09-T4.00",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9ebde1e5e4018c6e0bacfcd7812cdac923b9d7908e6635d22196211aa4e7ec92",
+    "criteria_sha256": "a468babe5da4ba250587d8a48484d46b50b23a364524af8d870130ff8a24e796",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-09T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Kalshi finalized Yes. The contemporaneous PNC release review reports the initial NAR rate of 4.17 million.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2708c4496238",
+        "source_url": "https://www.investing.com/news/economic-indicators/us-existing-home-sales-increase-less-than-expected-in-april-4676934",
+        "payload_file": "work/simple_forecasting/verification_sources/2708c4496238493d1d33303b940d763bdd1c6957430c6787d83e8649fedaa7a9.bin",
+        "payload_sha256": "2708c4496238493d1d33303b940d763bdd1c6957430c6787d83e8649fedaa7a9",
+        "retrieved_at_utc": "2026-11-26T07:49:32.307265+00:00",
+        "support_quotes": [
+          "May 11, 2026",
+          "annual rate of 4.02 million"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "may release dated May 11, 2026",
+        "publication_date_quote": "May 11, 2026",
+        "available_at_utc": "2026-05-12T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Reuters reported the initial April existing-home sales estimate at a seasonally adjusted annual rate of 4.02 million. The next release covers May.",
+        "source_ids": [
+          "fetched-2708c4496238"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ef5566109af9",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXEHSALES-26JUN09-T4.00",
+        "payload_file": "work/simple_forecasting/verification_sources/ef5566109af9c9458a7ab9a5348024192c77d50094b830970562f2fd585726b3.bin",
+        "payload_sha256": "ef5566109af9c9458a7ab9a5348024192c77d50094b830970562f2fd585726b3",
+        "retrieved_at_utc": "2026-11-26T07:49:31.391494+00:00",
+        "support_quotes": [
+          "KXEHSALES-26JUN09-T4.00",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-996dd85a71bb",
+        "source_url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Economics_Research_Existing_Home_Sales_9_June_2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/996dd85a71bbd5ccc780236c9d0a30aef4e81c85c8fef9f449c4711b5cd2848c.bin",
+        "payload_sha256": "996dd85a71bbd5ccc780236c9d0a30aef4e81c85c8fef9f449c4711b5cd2848c",
+        "retrieved_at_utc": "2026-11-26T07:49:32.796090+00:00",
+        "support_quotes": [
+          "09 June 2026",
+          "4.17 million"
+        ]
+      }
+    ],
+    "verified_background": "Reuters reported the initial April existing-home sales estimate at a seasonally adjusted annual rate of 4.02 million. The next release covers May. [fetched-2708c4496238]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXEHSALES-26JUL09-T4.20",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e2670f50d6f23698f40042f814b3dab54f07d2ab8fb82bfbe910ed35b2aa194d",
+    "criteria_sha256": "fd7e2874e8efd10ae778a04af76486393b7588eb4bf63f6749ac248e74c4afe4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-07-09T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Kalshi finalized No. Reuters reports the initial NAR June figure of 4.09 million.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-996dd85a71bb",
+        "source_url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Economics_Research_Existing_Home_Sales_9_June_2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/996dd85a71bbd5ccc780236c9d0a30aef4e81c85c8fef9f449c4711b5cd2848c.bin",
+        "payload_sha256": "996dd85a71bbd5ccc780236c9d0a30aef4e81c85c8fef9f449c4711b5cd2848c",
+        "retrieved_at_utc": "2026-11-26T07:49:32.796090+00:00",
+        "support_quotes": [
+          "09 June 2026",
+          "4.17 million"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jun release dated 09 June 2026",
+        "publication_date_quote": "09 June 2026",
+        "available_at_utc": "2026-06-10T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The first May estimate was a seasonally adjusted annual rate of 4.17 million. The contract concerns June.",
+        "source_ids": [
+          "fetched-996dd85a71bb"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f7482845afbf",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXEHSALES-26JUL09-T4.20",
+        "payload_file": "work/simple_forecasting/verification_sources/f7482845afbfeb044f363173c042f0544f42fd5bf3b6d0768a13e45908a1413f.bin",
+        "payload_sha256": "f7482845afbfeb044f363173c042f0544f42fd5bf3b6d0768a13e45908a1413f",
+        "retrieved_at_utc": "2026-11-26T07:49:56.305167+00:00",
+        "support_quotes": [
+          "KXEHSALES-26JUL09-T4.20",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-2cdd137a0b4e",
+        "source_url": "https://www.investing.com/news/economy-news/us-weekly-jobless-claims-fall-amid-stable-labor-market-conditions-4784125?ampMode=1",
+        "payload_file": "work/simple_forecasting/verification_sources/2cdd137a0b4e3cb88720ae38bbe4cb2d8a248507b161902be0d6bbeeb81db9ec.bin",
+        "payload_sha256": "2cdd137a0b4e3cb88720ae38bbe4cb2d8a248507b161902be0d6bbeeb81db9ec",
+        "retrieved_at_utc": "2026-11-26T07:45:04.825527+00:00",
+        "support_quotes": [
+          "Jul 09, 2026",
+          "annual rate of 4.09 million"
+        ]
+      }
+    ],
+    "verified_background": "The first May estimate was a seasonally adjusted annual rate of 4.17 million. The contract concerns June. [fetched-996dd85a71bb]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
