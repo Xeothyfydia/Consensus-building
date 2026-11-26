@@ -42927,5 +42927,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONEU-26JUL23-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "83cae42cbec93e9ffcd78532a56e95746b51a66a07c982ba5338362d33f23440",
+    "criteria_sha256": "780a5564a4da90ac05e7e48880e512ca87cc89cf77d4664f52f6c95604ffabf6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-23T12:15:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The July decision left those rates unchanged. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-75a0d9571499",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/75a0d9571499fe3d5a7f8973f7586eba5b5aa97ea182539ccd57c19139d36db5.bin",
+        "payload_sha256": "75a0d9571499fe3d5a7f8973f7586eba5b5aa97ea182539ccd57c19139d36db5",
+        "retrieved_at_utc": "2026-11-25T08:22:30.106908+00:00",
+        "support_quotes": [
+          "11 June 2026",
+          "2.25%, 2.40% and 2.65%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "jul release dated 11 June 2026",
+        "publication_date_quote": "11 June 2026",
+        "available_at_utc": "2026-06-12T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The June ECB decision increased the deposit facility, refinancing and marginal lending rates to 2.25%, 2.40% and 2.65%. The contract concerns the separate July decision.",
+        "source_ids": [
+          "fetched-75a0d9571499"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-721948dce07b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONEU-26JUL23-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/721948dce07b62df8af60e47ab87569dcce04f510f54e0c08c52c3cfa78180cc.bin",
+        "payload_sha256": "721948dce07b62df8af60e47ab87569dcce04f510f54e0c08c52c3cfa78180cc",
+        "retrieved_at_utc": "2026-11-26T07:07:40.609600+00:00",
+        "support_quotes": [
+          "KXCBDECISIONEU-26JUL23-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-98bdb6c6513a",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260723~29f24d99bc.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/98bdb6c6513a69ef41d249db181feefa097fed9e190eda141be3679b635bc4ed.bin",
+        "payload_sha256": "98bdb6c6513a69ef41d249db181feefa097fed9e190eda141be3679b635bc4ed",
+        "retrieved_at_utc": "2026-11-26T07:07:42.350473+00:00",
+        "support_quotes": [
+          "23 July 2026",
+          "2.25%, 2.40% and 2.65%"
+        ]
+      }
+    ],
+    "verified_background": "The June ECB decision increased the deposit facility, refinancing and marginal lending rates to 2.25%, 2.40% and 2.65%. The contract concerns the separate July decision. [fetched-75a0d9571499]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONEU-26SEP10-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "88a3493977535680e3f3f742b79467ea48779b94374ba676cddbe5b89c13b063",
+    "criteria_sha256": "db9b503876d14d2499cd50ad779b5f3b40b4d8c5190a96e4b9a29c3186107a1f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-10T12:15:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The September decision increased each of the three rates by 25 basis points. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-98bdb6c6513a",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260723~29f24d99bc.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/98bdb6c6513a69ef41d249db181feefa097fed9e190eda141be3679b635bc4ed.bin",
+        "payload_sha256": "98bdb6c6513a69ef41d249db181feefa097fed9e190eda141be3679b635bc4ed",
+        "retrieved_at_utc": "2026-11-26T07:07:42.350473+00:00",
+        "support_quotes": [
+          "23 July 2026",
+          "2.25%, 2.40% and 2.65%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated 23 July 2026",
+        "publication_date_quote": "23 July 2026",
+        "available_at_utc": "2026-07-24T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The July decision left the deposit facility rate at 2.25%, the main refinancing rate at 2.40%, and the marginal lending rate at 2.65%. The September contract measures the next decision.",
+        "source_ids": [
+          "fetched-98bdb6c6513a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4191b2e2a07e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONEU-26SEP10-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/4191b2e2a07e749faa4883c44111de8b109399d6cd6fd6e5b9b4a1f332d15aab.bin",
+        "payload_sha256": "4191b2e2a07e749faa4883c44111de8b109399d6cd6fd6e5b9b4a1f332d15aab",
+        "retrieved_at_utc": "2026-11-26T07:08:05.460507+00:00",
+        "support_quotes": [
+          "KXCBDECISIONEU-26SEP10-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-794c710d65e5",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html",
+        "payload_file": "work/simple_forecasting/verification_sources/794c710d65e5ff1d293e1f8e3877f33efe17423f0956fd92d461c7bbc47edfbd.bin",
+        "payload_sha256": "794c710d65e5ff1d293e1f8e3877f33efe17423f0956fd92d461c7bbc47edfbd",
+        "retrieved_at_utc": "2026-11-20T06:47:12.040100+00:00",
+        "support_quotes": [
+          "10 September 2026",
+          "2.50%, 2.65% and 2.90%"
+        ]
+      }
+    ],
+    "verified_background": "The July decision left the deposit facility rate at 2.25%, the main refinancing rate at 2.40%, and the marginal lending rate at 2.65%. The September contract measures the next decision. [fetched-98bdb6c6513a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
