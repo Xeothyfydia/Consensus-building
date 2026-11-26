@@ -37987,7 +37987,7 @@
         "retrieved_at_utc": "2026-11-26T01:08:12.198217+00:00",
         "support_quotes": [
           "July 2, 2026",
-          "451,758"
+          "480,126"
         ],
         "availability_kind": "versioned_public_document",
         "document_identity": "tesla release dated July 2, 2026",
@@ -37997,7 +37997,7 @@
     ],
     "background_claims": [
       {
-        "text": "Tesla’s July 2 release reported 451,758 total vehicle deliveries for Q2 2026. This is a prior-quarter comparison for the contract’s threshold of 485,000 deliveries in Q3.",
+        "text": "Tesla’s July 2 release reported 480,126 total vehicle deliveries for Q2 2026. This is a prior-quarter comparison for the contract’s threshold of 485,000 deliveries in Q3.",
         "source_ids": [
           "fetched-b8995d1c0acc"
         ]
@@ -38027,7 +38027,7 @@
         ]
       }
     ],
-    "verified_background": "Tesla’s July 2 release reported 451,758 total vehicle deliveries for Q2 2026. This is a prior-quarter comparison for the contract’s threshold of 485,000 deliveries in Q3. [fetched-b8995d1c0acc]",
+    "verified_background": "Tesla’s July 2 release reported 480,126 total vehicle deliveries for Q2 2026. This is a prior-quarter comparison for the contract’s threshold of 485,000 deliveries in Q3. [fetched-b8995d1c0acc]",
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
@@ -38436,6 +38436,210 @@
       }
     ],
     "verified_background": "The Census Bureau and HUD published their August new residential construction estimates on September 17. This contract concerns the following month and uses the seasonally adjusted annual rate for total housing starts. [fetched-2d555951cdb0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSLA-26OCTPROD-460000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "128eeb0a0896f86b90382a715d4100dc001edeee5609489dd8adeca2681b4e7d",
+    "criteria_sha256": "0874344c4d0f37a4e6d34630650e1eb63419cfcc6a7ab09e26fa8cc03989be86",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-02T00:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Tesla reported 464,391 vehicles produced on October 2, exceeding 460,000. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-b8995d1c0acc",
+        "source_url": "https://ir.tesla.com/press-release/tesla-second-quarter-2026-production-deliveries-and-deployments",
+        "payload_file": "work/simple_forecasting/verification_sources/b8995d1c0acc2f05043fd550271c209a1411e5aeefaf6a1ca7754c8c8cffd7cc.bin",
+        "payload_sha256": "b8995d1c0acc2f05043fd550271c209a1411e5aeefaf6a1ca7754c8c8cffd7cc",
+        "retrieved_at_utc": "2026-11-26T01:08:12.198217+00:00",
+        "support_quotes": [
+          "July 2, 2026",
+          "451,758"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "tesla release dated July 2, 2026",
+        "publication_date_quote": "July 2, 2026",
+        "available_at_utc": "2026-07-03T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Tesla’s July 2 release reported 451,758 total vehicle production for Q2 2026. This is a prior-quarter comparison for the contract’s threshold of 460,000 vehicles produced in Q3.",
+        "source_ids": [
+          "fetched-b8995d1c0acc"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9a4c5b3ca14a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSLA-26OCTPROD-460000",
+        "payload_file": "work/simple_forecasting/verification_sources/9a4c5b3ca14ae131584af75dbe1e91e8ac4ccdd71303d605414119fb9b042f55.bin",
+        "payload_sha256": "9a4c5b3ca14ae131584af75dbe1e91e8ac4ccdd71303d605414119fb9b042f55",
+        "retrieved_at_utc": "2026-11-26T04:57:27.063964+00:00",
+        "support_quotes": [
+          "KXTSLA-26OCTPROD-460000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-73adf4b20ba6",
+        "source_url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+        "payload_file": "work/simple_forecasting/verification_sources/73adf4b20ba66510f5ba96b8efa6af7f03a4f8fc9d0106276ae625502738cfea.bin",
+        "payload_sha256": "73adf4b20ba66510f5ba96b8efa6af7f03a4f8fc9d0106276ae625502738cfea",
+        "retrieved_at_utc": "2026-11-26T01:08:12.544602+00:00",
+        "support_quotes": [
+          "October 2, 2026",
+          "464,391"
+        ]
+      }
+    ],
+    "verified_background": "Tesla’s July 2 release reported 451,758 total vehicle production for Q2 2026. This is a prior-quarter comparison for the contract’s threshold of 460,000 vehicles produced in Q3. [fetched-b8995d1c0acc]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXU3-26SEP-T4.1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b2ed964ed15068ec258ae2092d09a60bdd5c5df9129b931a1e44eec8490a1e44",
+    "criteria_sha256": "1f399f1306ff3bcfa6cedf7bcfccb6f8f4b3b208e67684074dfcd35500a5b838",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-02T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The October 2 Employment Situation release reported September unemployment at 4.2%, exceeding 4.1%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-492147406054",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/4921474060541f83c53dc9bc7efb26e6cd344dea55af06ec7a32106de2746980.bin",
+        "payload_sha256": "4921474060541f83c53dc9bc7efb26e6cd344dea55af06ec7a32106de2746980",
+        "retrieved_at_utc": "2026-11-26T04:58:12.112718+00:00",
+        "support_quotes": [
+          "September 4, 2026",
+          "4.1 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 4, 2026",
+        "publication_date_quote": "September 4, 2026",
+        "available_at_utc": "2026-09-04T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The September 4 Employment Situation release put August unemployment at 4.1%. The September question concerns the national U-3 unemployment rate, which is a separate measure from payroll changes.",
+        "source_ids": [
+          "fetched-492147406054"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-266503247b07",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXU3-26SEP-T4.1",
+        "payload_file": "work/simple_forecasting/verification_sources/266503247b079ded59b0cad3be331a5acb945b36ddc62cdf458a8da965c7d59a.bin",
+        "payload_sha256": "266503247b079ded59b0cad3be331a5acb945b36ddc62cdf458a8da965c7d59a",
+        "retrieved_at_utc": "2026-11-26T04:58:10.821879+00:00",
+        "support_quotes": [
+          "KXU3-26SEP-T4.1",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ad54da46c937",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/ad54da46c9379120e7e3f7fb3d1b0e11a344b4be95f57b656242de13c475f47d.bin",
+        "payload_sha256": "ad54da46c9379120e7e3f7fb3d1b0e11a344b4be95f57b656242de13c475f47d",
+        "retrieved_at_utc": "2026-11-26T04:58:13.086327+00:00",
+        "support_quotes": [
+          "October 2, 2026",
+          "4.2 percent"
+        ]
+      }
+    ],
+    "verified_background": "The September 4 Employment Situation release put August unemployment at 4.1%. The September question concerns the national U-3 unemployment rate, which is a separate measure from payroll changes. [fetched-492147406054]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXU3-26OCT-T4.1",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "eb6261486cf29036338c127f10885efbd006ae296055e40f6a5c70037be4ed41",
+    "criteria_sha256": "b55877663f9d0db7c3af32b21230b0290fbcc567c7205194bcb9f4c1854d154b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-06T13:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The November 6 Employment Situation release reported October unemployment at 4.1%, equal to the threshold. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ad54da46c937",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/ad54da46c9379120e7e3f7fb3d1b0e11a344b4be95f57b656242de13c475f47d.bin",
+        "payload_sha256": "ad54da46c9379120e7e3f7fb3d1b0e11a344b4be95f57b656242de13c475f47d",
+        "retrieved_at_utc": "2026-11-26T04:58:13.086327+00:00",
+        "support_quotes": [
+          "October 2, 2026",
+          "4.2 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "oct release dated October 2, 2026",
+        "publication_date_quote": "October 2, 2026",
+        "available_at_utc": "2026-10-02T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The October 2 Employment Situation release put September unemployment at 4.2%. The October question concerns the national U-3 unemployment rate.",
+        "source_ids": [
+          "fetched-ad54da46c937"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-43776de4b00b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXU3-26OCT-T4.1",
+        "payload_file": "work/simple_forecasting/verification_sources/43776de4b00b4caff7b5c6356c09bec275e9440b443e2512661c9df525ebe102.bin",
+        "payload_sha256": "43776de4b00b4caff7b5c6356c09bec275e9440b443e2512661c9df525ebe102",
+        "retrieved_at_utc": "2026-11-26T04:58:28.413642+00:00",
+        "support_quotes": [
+          "KXU3-26OCT-T4.1",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ca6ae3e9d590",
+        "source_url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/ca6ae3e9d590183c56ab6040076f0f12c6cd712f8c5416f47c4cbd96df292346.bin",
+        "payload_sha256": "ca6ae3e9d590183c56ab6040076f0f12c6cd712f8c5416f47c4cbd96df292346",
+        "retrieved_at_utc": "2026-11-26T04:58:29.269671+00:00",
+        "support_quotes": [
+          "November 6, 2026",
+          "4.1 percent"
+        ]
+      }
+    ],
+    "verified_background": "The October 2 Employment Situation release put September unemployment at 4.2%. The October question concerns the national U-3 unemployment rate. [fetched-ad54da46c937]",
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
