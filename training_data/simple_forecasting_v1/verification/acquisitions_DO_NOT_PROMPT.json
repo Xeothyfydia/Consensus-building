@@ -23974,5 +23974,85 @@
     "status": "retrieval_failed",
     "error": "HTTP Error 500: Internal Server Error",
     "retrieved_at_utc": "2026-11-26T08:19:36.432045+00:00"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPCECORE-26FEB-T0.4",
+    "purpose": "outcome",
+    "status": "retrieval_failed",
+    "error": "HTTP Error 500: Internal Server Error",
+    "retrieved_at_utc": "2026-11-26T08:22:57.494680+00:00"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26FEB-T0.4",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26FEB-T0.4",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/6e0963f74b816973ce4bd819f2d3d75eda9d88619a38c4dde9abcbb1fcf3e736.bin",
+    "payload_sha256": "6e0963f74b816973ce4bd819f2d3d75eda9d88619a38c4dde9abcbb1fcf3e736",
+    "retrieved_at_utc": "2026-11-26T08:22:57.890757+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26FEB-T0.4/candlesticks?start_ts=1775577600&end_ts=1775664000&period_interval=60",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26FEB-T0.4/candlesticks?start_ts=1775577600&end_ts=1775664000&period_interval=60",
+    "purpose": "historical_market_quote",
+    "payload_file": "work/simple_forecasting/verification_sources/384108a6308f88a4c791da33c8a9737bba010b359f2688c1ba046bee7e89d579.bin",
+    "payload_sha256": "384108a6308f88a4c791da33c8a9737bba010b359f2688c1ba046bee7e89d579",
+    "retrieved_at_utc": "2026-11-26T08:22:58.113569+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-january-2026",
+    "final_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-january-2026",
+    "purpose": "pre_forecast_background",
+    "payload_file": "work/simple_forecasting/verification_sources/17692cae729144b407654e95981f84b0dbad47d9f28f65d43ea7c8418a248f6b.bin",
+    "payload_sha256": "17692cae729144b407654e95981f84b0dbad47d9f28f65d43ea7c8418a248f6b",
+    "retrieved_at_utc": "2026-11-26T08:22:58.814862+00:00",
+    "content_type": "text/html; charset=utf-8",
+    "last_modified_claim": "Thu, 26 Nov 2026 04:36:37 GMT",
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONAUSTRALIA-26MAR16-H25",
+    "purpose": "outcome",
+    "status": "retrieval_failed",
+    "error": "HTTP Error 500: Internal Server Error",
+    "retrieved_at_utc": "2026-11-26T08:22:59.241104+00:00"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26MAR16-H25",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26MAR16-H25",
+    "purpose": "outcome",
+    "payload_file": "work/simple_forecasting/verification_sources/9e9f84efd74699b345295635e09ecc4ecdf5101f47b815d3d0b0de16e48fd653.bin",
+    "payload_sha256": "9e9f84efd74699b345295635e09ecc4ecdf5101f47b815d3d0b0de16e48fd653",
+    "retrieved_at_utc": "2026-11-26T08:22:59.574380+00:00",
+    "content_type": "application/json",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26MAR16-H25/candlesticks?start_ts=1773545400&end_ts=1773631800&period_interval=60",
+    "final_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26MAR16-H25/candlesticks?start_ts=1773545400&end_ts=1773631800&period_interval=60",
+    "purpose": "historical_market_quote",
+    "payload_file": "work/simple_forecasting/verification_sources/c110e6b3692f2440fd93c26f94f78c94ad1585bbc75b92d9a85ae6bff01bb9ca.bin",
+    "payload_sha256": "c110e6b3692f2440fd93c26f94f78c94ad1585bbc75b92d9a85ae6bff01bb9ca",
+    "retrieved_at_utc": "2026-11-26T08:22:59.831553+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
+  },
+  {
+    "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-03.html",
+    "final_url": "https://www.rba.gov.au/media-releases/2026/mr-26-03.html",
+    "purpose": "pre_forecast_background",
+    "payload_file": "work/simple_forecasting/verification_sources/8529069a5760a148020eb2aa78a948e1ad17e3153f37a0a6c7ed33c8b9646311.bin",
+    "payload_sha256": "8529069a5760a148020eb2aa78a948e1ad17e3153f37a0a6c7ed33c8b9646311",
+    "retrieved_at_utc": "2026-11-26T08:23:00.757331+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "last_modified_claim": null,
+    "status": "retrieved_pending_body_review"
   }
 ]

@@ -45238,5 +45238,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXPCECORE-26FEB-T0.4",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1a61760b7a46591f918dcc084f0dc2f55725633cc73658bb1619846e23e877ad",
+    "criteria_sha256": "66453f27ccd3c0c86b465ac42731e4a0c4050f528d4f6a58d79884abb18bc44e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-04-09T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "February core PCE rose exactly 0.4% from January. Kalshi finalized No because the question required a value above 0.4%.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-17692cae7291",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-january-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/17692cae729144b407654e95981f84b0dbad47d9f28f65d43ea7c8418a248f6b.bin",
+        "payload_sha256": "17692cae729144b407654e95981f84b0dbad47d9f28f65d43ea7c8418a248f6b",
+        "retrieved_at_utc": "2026-11-26T08:22:58.814862+00:00",
+        "support_quotes": [
+          "March 13, 2026",
+          "Excluding food and energy, the PCE price index increased 0.4 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "pce release dated March 13, 2026",
+        "publication_date_quote": "March 13, 2026",
+        "available_at_utc": "2026-03-13T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BEA first reported monthly core PCE inflation at 0.4% for January. The contract concerns the February estimate.",
+        "source_ids": [
+          "fetched-17692cae7291"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6e0963f74b81",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26FEB-T0.4",
+        "payload_file": "work/simple_forecasting/verification_sources/6e0963f74b816973ce4bd819f2d3d75eda9d88619a38c4dde9abcbb1fcf3e736.bin",
+        "payload_sha256": "6e0963f74b816973ce4bd819f2d3d75eda9d88619a38c4dde9abcbb1fcf3e736",
+        "retrieved_at_utc": "2026-11-26T08:22:57.890757+00:00",
+        "support_quotes": [
+          "KXPCECORE-26FEB-T0.4",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-0b850325b8f5",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-february-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/0b850325b8f5516bc7e0c403d0fec372c19fa782a3bcd7b7d8de7198f52c4eb4.bin",
+        "payload_sha256": "0b850325b8f5516bc7e0c403d0fec372c19fa782a3bcd7b7d8de7198f52c4eb4",
+        "retrieved_at_utc": "2026-11-26T08:18:39.077303+00:00",
+        "support_quotes": [
+          "April 9, 2026",
+          "Excluding food and energy, the PCE price index also increased 0.4 percent"
+        ]
+      }
+    ],
+    "verified_background": "The BEA first reported monthly core PCE inflation at 0.4% for January. The contract concerns the February estimate. [fetched-17692cae7291]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONAUSTRALIA-26MAR16-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "277787c4ac4e45e8d8bceb18e740b513ade51fa27a400e5915e8b63485ac567d",
+    "criteria_sha256": "9fa3c1a43847e467bdf1e1d5ca95dd6e3f1d58859b4d72dd24bbcbf03c187f4d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-03-17T03:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The March decision raised the cash rate by 25 basis points to 4.10%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-8529069a5760",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-03.html",
+        "payload_file": "work/simple_forecasting/verification_sources/8529069a5760a148020eb2aa78a948e1ad17e3153f37a0a6c7ed33c8b9646311.bin",
+        "payload_sha256": "8529069a5760a148020eb2aa78a948e1ad17e3153f37a0a6c7ed33c8b9646311",
+        "retrieved_at_utc": "2026-11-26T08:23:00.757331+00:00",
+        "support_quotes": [
+          "3 February 2026",
+          "3.85 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "rba release dated 3 February 2026",
+        "publication_date_quote": "3 February 2026",
+        "available_at_utc": "2026-02-04T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The February RBA release set the Australian cash rate at 3.85%. The contract concerns the March decision.",
+        "source_ids": [
+          "fetched-8529069a5760"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9e9f84efd746",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26MAR16-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/9e9f84efd74699b345295635e09ecc4ecdf5101f47b815d3d0b0de16e48fd653.bin",
+        "payload_sha256": "9e9f84efd74699b345295635e09ecc4ecdf5101f47b815d3d0b0de16e48fd653",
+        "retrieved_at_utc": "2026-11-26T08:22:59.574380+00:00",
+        "support_quotes": [
+          "KXCBDECISIONAUSTRALIA-26MAR16-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-52bb8c0023dc",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-08.html",
+        "payload_file": "work/simple_forecasting/verification_sources/52bb8c0023dc6205ef5cf992852cd1daa38c4dc8f0fe0b5efa444fb99b99c987.bin",
+        "payload_sha256": "52bb8c0023dc6205ef5cf992852cd1daa38c4dc8f0fe0b5efa444fb99b99c987",
+        "retrieved_at_utc": "2026-11-26T07:16:03.114229+00:00",
+        "support_quotes": [
+          "17 March 2026",
+          "cash rate target by 25 basis points to 4.10 per cent"
+        ]
+      }
+    ],
+    "verified_background": "The February RBA release set the Australian cash rate at 3.85%. The contract concerns the March decision. [fetched-8529069a5760]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
