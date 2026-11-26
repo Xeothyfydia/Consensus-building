@@ -1,0 +1,607 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime_sha256": "c96349e31c2640fa13b129aa63038737c776bd144a269ccbf58809d5bcee3d95",
+  "protocol": "shift_only",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 224,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151645,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.51.3"
+  },
+  "records": [
+    {
+      "question_id": "polymarket:0xe5acfef8707df2e25a99a6e4d9568d033fa063b006022f68375ab3bbcf376818",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The Swedish Social Democratic Party has the largest number of seats in the parliament, so it would have the highest chance of winning the most seats in the election.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Swedish Social Democratic Party has the largest number of seats in the parliament, so it would have the highest chance of winning the most seats in the election.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 66,
+      "reached_token_cap": false,
+      "final_probability": 0.9617002788895416,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The left party has been the dominant party in Swedish politics since 2019, and it would be highly unlikely for them to lose seats in the upcoming election. The other options do not provide any information relevant to the question.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The left party has been the dominant party in Swedish politics since 2019, and it would be highly unlikely for them to lose seats in the upcoming election. The other options do not provide any information relevant to the question.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 82,
+      "reached_token_cap": false,
+      "final_probability": 0.34363600635397,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"CDU has the largest share of seats in the 2026 election, so it would have the highest chance of winning the most seats.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "CDU has the largest share of seats in the 2026 election, so it would have the highest chance of winning the most seats.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 64,
+      "reached_token_cap": false,
+      "final_probability": 0.26506765298233853,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed the outcome of the 2026 Berlin election. This means the crowd cannot adjust the forecast.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed the outcome of the 2026 Berlin election. This means the crowd cannot adjust the forecast.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 60,
+      "reached_token_cap": false,
+      "final_probability": 0.27520373303252055,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x8aaaca6ea5c037d3cdfe85272ab9029b7165694dcae8af0de5071f01a1a944f0",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed the outcome of the 2023 election, which was a close contest between the CDU and SPD. This means that the crowd is confident that the CDU–SPD coalition will win the most seats in the 2026 election. Therefore, the crowd forecast should remain unchanged.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed the outcome of the 2023 election, which was a close contest between the CDU and SPD. This means that the crowd is confident that the CDU–SPD coalition will win the most seats in the 2026 election. Therefore, the crowd forecast should remain unchanged.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.16149611889815263,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xbb333a67a021476c97c9ac368e9d280ca43fe09782042d3ada92e48955c6a90c",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"CDU has been the incumbent since 2013 and has won every election since. The coalition has also held power since 2013. The coalition has won 20 consecutive elections since 2013, including the last three elections. The coalition has won 20 consecutive elections since 2013, including the last three elections.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "CDU has been the incumbent since 2013 and has won every election since. The coalition has also held power since 2013. The coalition has won 20 consecutive elections since 2013, including the last three elections. The coalition has won 20 consecutive elections since 2013, including the last three elections.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 111,
+      "reached_token_cap": false,
+      "final_probability": 0.9214566928819686,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x2df4a16c84f992f8406eff2e8485ba4ec066e1f28826eeb39854c7f9f2af773c",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed the number of seats won by the AfD party in the 2026 Mecklenburg-Vorpommern parliamentary elections. Therefore, we can use the crowd forecast to determine the expected number of seats for the AfD party.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed the number of seats won by the AfD party in the 2026 Mecklenburg-Vorpommern parliamentary elections. Therefore, we can use the crowd forecast to determine the expected number of seats for the AfD party.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.2461895440134368,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x1b1a75d6305f5edee255b3f368cca945bde401fea4b2a7e34f2fcca3b3e56cf0",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd's forecast is based on the expected date of the election, which is currently unknown. The crowd has not seen any evidence supporting a shift in the crowd's forecast since the last update. Therefore, we must adjust the crowd forecast only when dated evidence supports a shift.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's forecast is based on the expected date of the election, which is currently unknown. The crowd has not seen any evidence supporting a shift in the crowd's forecast since the last update. Therefore, we must adjust the crowd forecast only when dated evidence supports a shift.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 89,
+      "reached_token_cap": false,
+      "final_probability": 0.8093682037961362,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc587bda904f031a973ad3cb57128ca011bfab0f45e6cb3734ed2227c4d4be419",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd's forecast is based on the expected outcome of the election, which is not supported by any evidence provided. The crowd has already made their decision based on the information they have been given, so it would be unfair to suggest they adjust their forecast further without additional evidence.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's forecast is based on the expected outcome of the election, which is not supported by any evidence provided. The crowd has already made their decision based on the information they have been given, so it would be unfair to suggest they adjust their forecast further without additional evidence.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 90,
+      "reached_token_cap": false,
+      "final_probability": 0.14856361843888638,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xda4a7d85a3c1abaf52bb4dd561d45c1cb33e7f76f76a21069a0d10d4668aefa6",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The evidence shows that Aleksandar Vučić – United Serbia has been the leading candidate since the last election, and the list has been the strongest contender. The evidence also indicates that the list has already secured 18 seats, making it the top-ranked list in terms of seats won.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The evidence shows that Aleksandar Vučić – United Serbia has been the leading candidate since the last election, and the list has been the strongest contender. The evidence also indicates that the list has already secured 18 seats, making it the top-ranked list in terms of seats won.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 93,
+      "reached_token_cap": false,
+      "final_probability": 0.4815939941902926,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The 2024 vote count was based on the same data used for the 2026 election, so it would be reasonable to use the same threshold for the 2026 election's turnout.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The 2024 vote count was based on the same data used for the 2026 election, so it would be reasonable to use the same threshold for the 2026 election's turnout.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 80,
+      "reached_token_cap": false,
+      "final_probability": 0.412829425086724,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7441be9aee85e1c6d85961ca75a9439c0c377f721069e0a93db018cd0220fc14",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced Kim Doo-kyum's likely outcome at 2026 Ulsan mayoral election. The crowd did not observe the actual voting process, so it cannot be used to predict the outcome.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already priced Kim Doo-kyum's likely outcome at 2026 Ulsan mayoral election. The crowd did not observe the actual voting process, so it cannot be used to predict the outcome.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 81,
+      "reached_token_cap": false,
+      "final_probability": 0.35892276668926865,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xdeb647fdf84101019b915355e56168e6f629e2399763b2c32f86ce63476d8252",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Kim Sang-wook's biography establishes him as a lawyer and member of the National Assembly, which are important qualifications for mayoral office. He has been a member of the Democratic Party since May 18, 2025, so he would have been eligible to run for mayor. His previous party affiliation cannot be used to determine whether he will win the election.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Kim Sang-wook's biography establishes him as a lawyer and member of the National Assembly, which are important qualifications for mayoral office. He has been a member of the Democratic Party since May 18, 2025, so he would have been eligible to run for mayor. His previous party affiliation cannot be used to determine whether he will win the election.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 111,
+      "reached_token_cap": false,
+      "final_probability": 0.5677736416183443,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xdade564249db4b9daad8e06c21e06e2760c7c640b2be1c7016baa48bbfef83d9",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd's forecast is based on the biographies of candidates, which do not include any information about the 2026 gubernatorial election.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's forecast is based on the biographies of candidates, which do not include any information about the 2026 gubernatorial election.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 65,
+      "reached_token_cap": false,
+      "final_probability": 0.9006133338613956,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x5418339990df624d3dab616d24b999b1b2adc81d5188c3291c4abcba3edd3e52",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed that Istiqlal will win the second-most seats in the House of Representatives of Morocco. Therefore, the forecast should be adjusted to reflect this.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed that Istiqlal will win the second-most seats in the House of Representatives of Morocco. Therefore, the forecast should be adjusted to reflect this.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 69,
+      "reached_token_cap": false,
+      "final_probability": 0.3051752630350433,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x6b2696a265decb06d8b9cd4c2316f8d19e20b0faaebdfbf89008d79443e42898",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Noboa has been in office since November 23, 2023, so his term ends on June 30, which is within the timeframe of the forecast. The contract specifies that a qualifying resignation/removal announcement before the deadline is sufficient, but it doesn't specify when such an announcement would take place. Therefore, the forecast resolves to 'Yes' because the contract allows for a qualifying resignation/removal announcement before the deadline.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Noboa has been in office since November 23, 2023, so his term ends on June 30, which is within the timeframe of the forecast. The contract specifies that a qualifying resignation/removal announcement before the deadline is sufficient, but it doesn't specify when such an announcement would take place. Therefore, the forecast resolves to 'Yes' because the contract allows for a qualifying resignation/removal announcement before the deadline.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 126,
+      "reached_token_cap": false,
+      "final_probability": 0.042899474545330815,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x403a2992ce3adb0df0af7054074191b5dffe20fbd3bdcd4b993224529f6d4e4b",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The evidence shows that the Romanian Parliament has already been dissolved by July 31, 2026, so there's no reason to expect it to re-sit again.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The evidence shows that the Romanian Parliament has already been dissolved by July 31, 2026, so there's no reason to expect it to re-sit again.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 71,
+      "reached_token_cap": false,
+      "final_probability": 0.010073153255196388,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [1], \"rationale\": \"The evidence shows that the Mayoral race is still open, even though the election has been postponed until after the end of the year. This means that the crowd can adjust its forecast accordingly.\", \"log_odds_shift\": -0.05}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 76,
+      "reached_token_cap": false,
+      "final_probability": 0.515,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [1], \"rationale\": \"The evidence shows that Ken Sim was elected as mayor in 2022, so his current status as mayor is likely to remain unchanged. The other candidates are either temporary or placeholder mayors, so they cannot become mayor in 2026. The election date is set for October 17, 2026, so the election has already taken place. Therefore, the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": -0.5}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 124,
+      "reached_token_cap": false,
+      "final_probability": 0.23499999999999996,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [1], \"rationale\": \"The evidence shows that the current election outcome is unlikely to change the outcome of the 2026 mayoral election. The evidence also indicates that the election date has already passed, so it's unlikely that the crowd will adjust its forecast based on the election outcome.\", \"log_odds_shift\": -0.05}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.284,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXVANCOUVERMAYOR-26OCT17-JCOU",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"John Coupar's resignation as NPA mayoral candidate on August 5, 2022 and replacement by Fred Harding are prior-cycle events that do not affect the 2026 election outcome. The 2026 election will be held on October 17, which is not related to any previous mayoral elections.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "John Coupar's resignation as NPA mayoral candidate on August 5, 2022 and replacement by Fred Harding are prior-cycle events that do not affect the 2026 election outcome. The 2026 election will be held on October 17, which is not related to any previous mayoral elections.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 105,
+      "reached_token_cap": false,
+      "final_probability": 0.009516935709322476,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43987",
+      "split": "additional_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The United States has already provided written notice of withdrawal from the USMCA by announcing it will not renew the agreement in its current form. Therefore, there is no need to adjust the crowd forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The United States has already provided written notice of withdrawal from the USMCA by announcing it will not renew the agreement in its current form. Therefore, there is no need to adjust the crowd forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 70,
+      "reached_token_cap": false,
+      "final_probability": 0.03,
+      "crowd_fallback": false
+    }
+  ]
+}
