@@ -1,0 +1,1416 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime_sha256": "c96349e31c2640fa13b129aa63038737c776bd144a269ccbf58809d5bcee3d95",
+  "protocol": "shift_only",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 224,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151645,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.51.3"
+  },
+  "records": [
+    {
+      "question_id": "metaculus:22310",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Brazil’s presidential election was scheduled for October 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The crowd forecast only considers the date of the election, not the specific timing.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The May 19 report described an AtlasIntel/Bloomberg survey of 5,032 people conducted May 13–18.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The crowd forecast does not consider the number of days between the election and the forecast date.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-05-24T00:05:05+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 212,
+      "reached_token_cap": false,
+      "final_probability": 0.5,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xdf8e2dc5860027decbe6164555c3c1c9645c3bd33e16b9dc57ca87125047d4a8",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Brazil's presidential election was scheduled for October 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The market resolves based on the election schedule, which is set for October 2026.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The May 19 report described an AtlasIntel/Bloomberg survey of 5,032 people conducted May 13–18.\",\n      \"counterpoint\": \"The report did not provide specific details about the number of voters who participated in the survey.\",\n      \"rationale\": \"The market resolves based on the information provided in the report, without making assumptions about the number of participants.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-05-24T00:05:05+0",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.385,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONJAPAN-26SEP17-H25",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The Bank of Japan's July 31, 2026 policy statement set its uncollateralized overnight call-rate guideline at around 1.0%, by an 8–1 vote. A proposal for 1.25% was defeated. The dissent was a proposal, not the adopted policy.\",\n  \"log_odds_shift\": -0.1,\n  \"sources\": []\n}",
+      "error": {
+        "category": "invalid_fields",
+        "message": "Invalid answer fields"
+      },
+      "answer": null,
+      "generated_tokens": 113,
+      "reached_token_cap": false,
+      "final_probability": 0.8700000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n[\n    {\n        \"evidence\": [\n            1,\n            \"New Unity (Jaunā Vienotība)\",\n            \"United List (Apvienotais saraksts)\"\n        ],\n        \"counterpoint\": [],\n        \"rationale\": \"-\",\n        \"log_odds_shift\": -0.5\n    }\n]\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 76,
+      "reached_token_cap": false,
+      "final_probability": 0.010999999999999998,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": null,\n  \"rationale\": \"The key information provided in the crowd forecast is that it resolves based on the number of seats won by the named party or coalition in the Latvian Parliament. This aligns with the stated assumption that the outcome will be determined by the number of seats won.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.5405,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x023a8c2fd2a78c29c9748a44205e2cbe624d86c11ee41b81d4067ddbbf2a135f",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reuters reporting archived on May 19, 2026 discussed President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro as leading candidates for the October presidential election. It explained that if no candidate receives more than 50% of valid votes, the top two proceed to a runoff.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Reuters article discusses the possibility of a runoff, which aligns with the general election schedule and electoral mechanism context provided in the crowd forecast.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The archived report described an AtlasIntel/Bloomberg survey of 5,032 people conducted May 13–18, with potential-runoff voting intention of 48.9% for Lula and 41.8% for Flávio Bolsonaro and a reported one-percentage",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.81,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x7b22caeed454d3c7dbd07b83d8255c74e1482c4f958b4ba4dd0c27b864cd47a2",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reuters reporting archived on May 19, 2026 discussed President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro as leading candidates for the October presidential election. It explained that if no candidate receives more than 50% of valid votes, the top two proceed to a runoff.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Reuters article discusses the possibility of a runoff, which aligns with the general election schedule and electoral mechanism context provided in the crowd forecast.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The archived report described an AtlasIntel/Bloomberg survey of 5,032 people conducted May 13–18, with potential-runoff voting intention of 48.9% for Lula and 41.8% for Flávio Bolsonaro and a reported one-percentage",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.955,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x6114306f724135bd1db2f5f3169386decf18f618653c196ef0a6c1afd27f4c73",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reuters reporting archived on May 19, 2026 discussed President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro as leading candidates for the October presidential election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Reuters article discusses the lead candidates for the October presidential election, which is relevant to the crowd's forecast but does not provide any information about the specific outcome.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"AtlasIntel/Bloomberg survey data indicates that the top two candidates receive approximately 48.9% and 41.8% of the total valid votes, respectively.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The AtlasIntel/Bloomberg survey provides a detailed breakdown of the vote share distribution, including the top two candidates, which can help determine the winner in a runoff election.\",\n      \"log_od",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.875,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x8ee27c276a1bee094293751285d8a6697674b023196cb21fdd14bf3ca12f6ec0",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reuters reporting archived on May 19, 2026 discussed President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro as leading candidates for the October presidential election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Reuters article discusses the lead candidates for the October presidential election, which is relevant to the crowd's forecast but does not provide any information about the specific outcome.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"AtlasIntel/Bloomberg survey data indicates that the top two candidates receive approximately 48.9% and 41.8% of the total valid votes, respectively.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The AtlasIntel/Bloomberg survey provides a detailed breakdown of the vote share distribution, including the top two candidates, which can help determine the winner in a runoff election.\",\n      \"log_od",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.0525,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x1a01bf78f56a507fcb666d564d8c8b91b0750679163ed6e96746102c9b7d285d",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reuters reporting archived on May 19, 2026 discussed President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro as leading candidates for the October presidential election. It explained that if no candidate receives more than 50% of valid votes, the top two proceed to a runoff. This is dated campaign and election-mechanism context, not an outcome declaration.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Reuters article discusses the possibility of a runoff, which could lead to a third round of elections if no candidate receives more than 50% of valid votes. However, it does not provide specific information about the likelihood of a runoff or the outcome of such a scenario.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The archived report described an AtlasIntel/Bloomberg survey of 5,032 people conducted May 13",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 12 column 15 (char 834)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.4075,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2,\n    3\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 48,
+      "reached_token_cap": false,
+      "final_probability": 0.30499999999999994,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xf19d6b617a3c6382448444824b42ba172be2d88b8a1491f7dfc7be6327e510a1",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reuters reporting archived on May 19, 2026 discussed President Luiz Inácio Lula da Silva and Senator Flávio Bolsonaro as leading candidates for the October presidential election. It explained that if no candidate receives more than 50% of valid votes, the top two proceed to a runoff. This is dated campaign and election-mechanism context, not an outcome declaration.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The Reuters article discusses the lead candidates but does not provide a definitive outcome resolution. The key point here is that the winner depends on the number of valid votes received by each candidate, which is not explicitly stated in the article.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The archived report described an AtlasIntel/Bloomberg survey of 5,032 people conducted May 13–18, with potential-run",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.6950000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:UynZghygcA",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-May-10 referendum overview scheduled two national Swiss votes for June 14, 2026. It identified the ‘No to ten million Switzerland’ initiative as promoted by the Swiss People’s Party and seeking a permanent-resident population cap of ten million by 2050.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The crowd has already voted in favor of the initiative, so it cannot influence the market's decision.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical overview cited a December 2025 survey with 48% in favor of the population initiative and 41% against. These are an old survey’s support proportions, not win probabilities or current polling. The contract asks whether the initiative passes the vote, not whether a vote is held, and retains its delay/no-vote and later-disqualification clauses",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.3892131091799631,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:ghI9lZO0CP",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [], \"rationale\": \"The crowd's forecast relies on specific dates and timelines without supporting evidence. The provided evidence includes historical military/diplomatic developments but does not address the timing of a permanent peace deal. Therefore, it cannot be relied upon to predict whether a permanent peace deal will be signed by May 31.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd's forecast relies on specific dates and timelines without supporting evidence. The provided evidence includes historical military/diplomatic developments but does not address the timing of a permanent peace deal. Therefore, it cannot be relied upon to predict whether a permanent peace deal will be signed by May 31.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 91,
+      "reached_token_cap": false,
+      "final_probability": 0.1886162370689535,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:pLOp6I9sCg",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "-",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 44,
+      "reached_token_cap": false,
+      "final_probability": 0.23819706835870932,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xcba20965509d04b5f3ae2c51a221747317aff9387c197ca6d5919e85e5a20ee9",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd has already observed the outcome of the previous election, which was held on October 4, 2026, and confirmed that Renan Santos won the first round with 51% of the valid votes.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has already observed the outcome of the previous election, which was held on October 4, 2026, and confirmed that Renan Santos won the first round with 51% of the valid votes.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 89,
+      "reached_token_cap": false,
+      "final_probability": 0.5687728587288815,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x05297f854d3b757d5e51a1a29c7f225a80b14b2a161d6b7f9a61677da7a80ced",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information does not contain any details about the likelihood of Renan Santos winning the election, which is the primary focus of the question.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The target is overall presidential victory including a required second round, not first-round vote rank.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information does not indicate whether the election will be held in a single round or require a second round, which is crucial for determining the winner.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 18 column 25 (char 938)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.072,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x3dbbbe0f8e69b1aee0092e1eca397b24c954c00ecc54995035a8683201ad26aa",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd has already observed the outcome of the previous election, which was a run-off between Ronaldo Caiado and other candidates. Therefore, it would be reasonable to predict that Ronaldo Caiado will finish in third place in the first round of the 2026 Brazilian presidential election.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has already observed the outcome of the previous election, which was a run-off between Ronaldo Caiado and other candidates. Therefore, it would be reasonable to predict that Ronaldo Caiado will finish in third place in the first round of the 2026 Brazilian presidential election.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 102,
+      "reached_token_cap": false,
+      "final_probability": 0.21808754840518027,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd has provided a detailed timeline of the upcoming election, including the specific candidate and their expected outcomes. However, it does not provide any information about the actual voting patterns or the likelihood of each candidate winning. Therefore, we cannot determine the exact probability of each candidate finishing in third place.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has provided a detailed timeline of the upcoming election, including the specific candidate and their expected outcomes. However, it does not provide any information about the actual voting patterns or the likelihood of each candidate winning. Therefore, we cannot determine the exact probability of each candidate finishing in third place.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.028414704844585466,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x83030b249525db4c0bcd83a915776442f4ea32d2fba10825fca4abeb51512d8f",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd has already observed the outcome of the previous election, which was won by Renan Santos with Mission Party (Brazil). Therefore, it is unlikely that the crowd will predict Renan Santos's victory.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has already observed the outcome of the previous election, which was won by Renan Santos with Mission Party (Brazil). Therefore, it is unlikely that the crowd will predict Renan Santos's victory.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.038226658177764584,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xbca3d70ec52a5a441ccc365a3b1b48b9cd0f08dfff4bc5871e2cd92d0d92caa1",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast July election overview scheduled Brazil’s general election for October 4, 2026, with an October 25 runoff if no presidential candidate receives a majority of valid first-round votes.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information does not include any details about the expected outcome of the election, such as whether Ronaldo Caiado won or lost. Therefore, we cannot determine the likelihood of Ronaldo Caiado winning the 2026 Brazilian presidential election based on this data.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The target is overall presidential victory including a required second round, not first-round vote rank.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information does not specify the number of votes needed to win the presidency or the requirement for a second round. Therefore, it is impossible to determine",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.0155,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x7b2fbaa6995a068aae8fb08a44f406297f50ce738b34afb3d18fda96ae23643a",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd has already observed the outcome of the previous election, which was held on September 3rd, 2026. Therefore, it would be reasonable to assume that the same outcome will occur again.\",\n  \"log_odds_shift\": -0.05\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has already observed the outcome of the previous election, which was held on September 3rd, 2026. Therefore, it would be reasonable to assume that the same outcome will occur again.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 87,
+      "reached_token_cap": false,
+      "final_probability": 0.018566631130827925,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x2cd4df599867b14e835436e67e524cd04bbd67eaa6454c07b294d9dd0470e6b7",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [], \"rationale\": \"Hamas' official position is that it will disband in June 2026, but there are no credible reports of such a declaration. The market resolves to 'No' because Hamas has never publicly announced its intention to disarm.\", \"log_odds_shift\": -0.05}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.09850000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x0fe474e15375c731a7daa6647f456a387bfd65bf8284cd29aaddfb5372557585",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2,\n    3\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The evidence shows that there has been no official acknowledgment of any ground operation in Gaza by either Israel or a Palestinian entity since November 17, 2025. Therefore, it is unlikely that any foreign personnel would begin such an operation.\",\n  \"log_odds_shift\": -0.05\n}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 98,
+      "reached_token_cap": false,
+      "final_probability": 0.06499999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x654ecf1f582c46cd3d1df3bf0e62b20cfe958244bdbc8446c46683f07df6040a",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast biography identifies Marco Rubio as US Secretary of State beginning January 21, 2025 and acting National Security Advisor beginning May 1, 2025. It records his Senate service ending January 20, 2025.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The biography provides specific dates and roles, making it easier to verify the timeline.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen target requires Rubio, acting in an official capacity, to sign a written agreement to which both the United States and Iran are parties by July 31, 2026 at 11:59 PM Eastern time. The agreement need not be a permanent peace or nuclear treaty. Official electronic signatures count, and Rubio may sign for a party other than the US or Iran. Representatives of both countries need not",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 12 column 15 (char 502)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.0185,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc11f41372087c4d934ae7adb869ff08272b2bcb3e242d4e628330353c130e480",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [], \"rationale\": \"The evidence shows that Iran has already agreed to surrender its enriched uranium stockpile by July 31, 2026, which qualifies for a Yes resolution. The other claims do not provide enough information to determine the outcome.\", \"log_odds_shift\": -0.05}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 83,
+      "reached_token_cap": false,
+      "final_probability": 0.0125,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x0d3ad3afe0e01075d00e6869a09f1982742fba950b4cae8fff452b282b5a80fc",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast biography records Mojtaba Khamenei becoming Supreme Leader on March 8, 2026, following Ali Khamenei’s February 28 death and an interim leadership council.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The timeline provided aligns with the historical record of Mojtaba Khamenei assuming the role of Supreme Leader after Ali Khamenei’s death.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen target is Mojtaba ceasing to be Iran’s de facto leader during the specified window ending July 31. Removal, detention, loss of position or prevention from exercising de facto leadership can qualify; an official resignation/removal announcement can count before its effective date. A formal title alone does not prove actual exercise of power, while rumors or the prior Ali-to-Mojtaba succession",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.031999999999999994,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-August-30 election overview scheduled the Israeli legislative election for October 27, 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The timeline provided indicates an election scheduled for October 27, 2026, aligning with the stated timeframe.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The same historical version cites March and August 2025 reports of New Hope agreeing to rejoin Likud and Likud approving that merger.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"These reports suggest a potential merger between Likud and New Hope, which could influence the outcome of the election.\",\n      \"log_odds_shift\": 0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-08-30T00:12:",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.32499999999999996,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x7906968a07f6e8d52400965cda542cbf7eecad2a01491a70163ee5d8def0a2e0",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-October-11 election overview schedules the Israeli vote for October 27, 2026, for all 120 Knesset seats.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The overview provides a clear timeline of the Knesset election, including the date of the vote and the specific seats involved.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical version cites Otzma leaving the governing coalition over the Gaza ceasefire agreement in January 2025 and returning to government in March 2025. Coalition participation is background rather than this question’s target: the frozen contract counts eight or nine seats inclusive for Otzma or a qualifying joint/merged list, regardless of government formation. No historical/current Otzma seat total is asserted from the overview’s differently numbered fields.\",\n      \"counterpoint\": [],\n      \"ration",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 14 column 7 (char 942)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.35500000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    1,\n    \"The pinned pre-October-11 overview schedules the election for October 27, 2026, with 120 Knesset seats, national closed-list proportional representation and a 3.25% threshold. It identifies Ra'am with Mansour Abbas and records five seats in the prior 2022 election.\",\n    \"The historical overview records the Central Elections Committee barring Ra'am and the Joint List on September 23, their Supreme Court appeal on September 29, and the Supreme Court overturning their disqualifications on October 2. The final cited report is dated October 2. Thus the earlier ban must not be treated as still in force at the October 11 forecast. These are pre-election eligibility developments, not the later election outcome or a win probability.\"\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 212,
+      "reached_token_cap": false,
+      "final_probability": 0.25,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-October-11 election overview schedules Israel’s legislative election for October 27, 2026. The Knesset has 120 seats allocated by national closed-list proportional representation, with a 3.25% threshold. Its submitted-party list explicitly includes the Reservists together with the Economic Party, linked there to the New Economic Party.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that the Reservists and the New Economic Party have been included in the submitted-party list, which aligns with their stated preferences and positions.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The same historical overview records the earlier Zionist Home–Reservists alliance splitting on September 5, with Hili Tropper joining Yashar and Yoaz Hendel allying with the New Economic Party. This distinguishes the",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.44000000000000006,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [1],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 40,
+      "reached_token_cap": false,
+      "final_probability": 0.535,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x3f0bc2757babb8bb9971c9f782fe81f9db734c12d84822f1120a90681c991ff8",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-June-7 overview identifies the Knesset as a 120-seat legislature, with the next election scheduled by October 27, 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The timeline provided suggests that the Knesset was dissolved on June 30, 2026, which aligns with the given timeframe.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The same historical version records the government-backed dissolution bill passing a preliminary reading on May 20 by 110 votes with none opposed, a House Committee stage on June 1 by nine votes with none opposed, and its first reading the next morning by 106 votes.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The timeline indicates that the Knesset was dissolved on June 30, 2",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.595,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x34e779bcb09867f7a5e1a90f69e469dd18bc8e8050a50bc71a174125eec569da",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The Goiás gubernatorial election is scheduled to take place in Brazil on October 4, 2026, with a runoff on October 25, 2026, if no candidate receives a majority of the valid votes in the first round.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "- The Goiás gubernatorial election is scheduled to take place in Brazil on October 4, 2026, with a runoff on October 25, 2026, if no candidate receives a majority of the valid votes in the first round.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 98,
+      "reached_token_cap": false,
+      "final_probability": 0.942000551390854,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-September-13 biography identifies Éder Mauro Cardoso Barra, also known as Delegado Éder Mauro, as a politician representing Pará in the federal Chamber of Deputies since 2015 and affiliated with PL since 2022.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"Éder Mauro Cardoso Barra was elected as a member of the National Assembly in 2015 and has been affiliated with the People's Democratic Party (PPD) since 2022.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The dated general-election overview schedules governor elections for October 4, 2026, with an October 25 runoff if no candidate receives a majority of valid votes. The supplied Pará contract resolves on the election winner, including any runoff, rather than federal",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.0155,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Hana Ghassan was previously a member of the MDB party and served as Pará's Vice-Governor from January 2023 to April 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The pinned biography provides clear information about Ghassan's political career and previous positions, which can be used to predict her future role in the Pará gubernatorial election.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Pará's governor elections are scheduled for October 4, 2026, with a runoff on October 25, 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The pinned general-election overview outlines the specific dates and outcomes of the upcoming governor elections, providing a clear indication of the outcome.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.65,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x826627a9999b7cd394a6f87eda719c0cdc9ded29704cb63e3929c24b2f20240f",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Eduardo Paes has been identified as a PSD politician and former mayor of Rio de Janeiro city.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The pinned pre-September-27 biography provides information about Eduardo Paes' political affiliation and previous positions, while the pinned general-election overview schedules state governor elections for October 4, 2026 and a potential October 25 runoff.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"No other candidates have been named for the Rio de Janeiro gubernatorial election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The pinned general-election overview explicitly states that no candidate wins a majority of valid votes, excluding temporary/interim appointments.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-09-27T00",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.8605,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x4ba91369e8319cd3a3d54681eb07ff19a9afd5ebcdb179867f560866e736fe67",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-August-30 biography identifies Douglas Ruas as a PL politician, president of the Rio de Janeiro state Legislative Assembly since April 17, 2026, and formerly the state’s cities secretary under Cláudio Castro in 2023–2026. It identifies him as PL’s candidate for the 2026 governor election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The pinned biography provides information about Douglas Ruas' political career and his role as a state legislator, which can influence the outcome of the upcoming governor election.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The pinned general-election overview sets October 4, 2026 for governor elections and October 25 for a runoff if no candidate wins a majority of valid votes. This Rio de Janeiro contract asks for the elected state governor,",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 12 column 15 (char 675)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.015000000000000005,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "-",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 44,
+      "reached_token_cap": false,
+      "final_probability": 0.5859621640973676,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The pinned pre-September-13 biography identifies Mateus Simões as a PSD politician since 2025, previously affiliated with NOVO. It records service as Minas Gerais secretary general in 2020–2022 and vice governor from January 2023 to March 2026, followed by succession to Romeu Zema as governor on March 22, 2026.\",\n  \"log_odds_shift\": -0.05\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The pinned pre-September-13 biography identifies Mateus Simões as a PSD politician since 2025, previously affiliated with NOVO. It records service as Minas Gerais secretary general in 2020–2022 and vice governor from January 2023 to March 2026, followed by succession to Romeu Zema as governor on March 22, 2026.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 136,
+      "reached_token_cap": false,
+      "final_probability": 0.021426173804878323,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x8cf6dcc31f5f65f4fb329fe4d24fcac0ae56e824253937fa4861c450a0c0f1e6",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned Portuguese-language state-election overview, published before the August 30 forecast, identifies Gabriel Azevedo as Gabriel Sousa Marques de Azevedo, an MDB candidate for Minas Gerais governor.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The pinned overview provides the correct information about Gabriel Azevedo's political affiliation and position within the MDB party.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The state overview schedules the first round for October 4, 2026. The separately pinned national overview explains the potential October 25 governor runoff if no candidate wins a majority of valid votes.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The separate overview does not provide any information that contradicts the timeline given in the pinned overview.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.075,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-September-13 negotiations overview records the April 11–12 Islamabad talks, a June 17 memorandum and sessions it labels first and second technical talks on June 21 and 28. It identifies Steve Witkoff as a US special envoy and Abbas Araghchi as Iran’s foreign minister. Those earlier rounds provide background; their dates are not evidence that a new round has already happened after the market’s August creation.\",\n      \"source_ids\": [\"wiki-79685207-1372384357\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen target requires a new formal senior-level in-person US–Iran peace-talks round by March 31, 2027 at 11:59 PM Eastern. Authorized indirect diplomacy via mediators can qualify even when the two delegations are not in one room. Follow",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.605,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x7e5228c4aa228752fb75ec1ffcb315a5f2fef812d746ceb6601cee285366d1a8",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [], \"rationale\": \"The crowd has provided a clear timeline of events leading up to the next diplomatic meeting between representatives of the United States and Iran. The evidence shows that Vance was present and actively involved in negotiating at the previous meetings, which aligns with the conditions set forth in the market's description.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has provided a clear timeline of events leading up to the next diplomatic meeting between representatives of the United States and Iran. The evidence shows that Vance was present and actively involved in negotiating at the previous meetings, which aligns with the conditions set forth in the market's description.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.23242875475361427,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7e591fb31786d46761d906abbffbcec8eba519b649909bfb2d7833609a960782",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-June-7 overview identifies Steve Witkoff as a US special envoy and records him joining Vance and Kushner for Islamabad talks on April 11, 2026, with Araghchi and Ghalibaf in Iran’s delegation. It records Vance leaving the next day without an agreement and earlier indirect diplomacy through Pakistani intermediaries.\",\n      \"counterpoint\": [],\n      \"rationale\": \"Witkoff's attendance at the previous meeting was recorded but not explicitly stated in the timeline.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen question requires Witkoff to be physically present and actively participating in the next qualifying official US–Iran diplomatic meeting by June 30 at 11:59 PM Eastern, including authorized indirect in-person diplomacy. Prior participation, a prospective delegation list, calls, remote participation or mere greetings do not suffice.",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.6785,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43984",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-July-5 biography identifies Flávio Bolsonaro as a Rio de Janeiro senator since February 2019 and a PL politician since 2021. It records his December 2025 announcement of a presidential bid with his father’s endorsement.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The biography provides information on Bolsonaro's political career and endorsements, which aligns with the official nomination timeline.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Personal intention, family endorsement, a campaign launch plan, later electoral registration and winning the presidential election are different conditions. The historical declaration is context for the still-future formal party-selection target; no later convention date or outcome is included in this input.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information does not contradict any of these conditions, so it can be considered valid",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 14 column 20 (char 917)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.7599999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44230",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The IAEA’s version-specific report GOV/2026/33 was dated June 4, 2026 and explicitly made public on June 10, before the July 19 forecast. It records an agency inspection and design-information verification at Bushehr on June 1–3, while reporting no in-field verification access to the other declared facilities during that reporting period. Bushehr is not one of the three sites named in this question.\",\n      \"source_ids\": [\"fetched-d07baba36bf8\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The target requires an actual IAEA on-site inspection after June 30 and before September 1 at Fordow, Natanz or the Isfahan Nuclear Technology/Research Center. Satellite observation, promised access, negotiations about inspections, document exchanges and a visit to Bushehr alone do not qualify. The older June access situation is background for",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 10 column 15 (char 558)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.2,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xf5ecb2721c35e4f94fdeab3a4c79fce590a2275301c35843f83cfb14cbb57f14",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    1,\n    \"The pinned pre-August-30 election overview schedules the federal election for October 4, 2026 and describes all 513 Chamber of Deputies seats being contested in 27 multi-member constituencies for the states and Federal District, using open-list proportional representation. It lists the Liberal Party and Progressive Union among competing parliamentary entities.\",\n    \"A separately pinned historical profile identifies UPB as the Progressive Union federation of Brazil Union and Progressistas, founded in April 2025 and registered in March 2026. A named electoral federation is a different counting unit from a broader governing coalition. This PL contract asks for the greatest seat total held by a party or electoral federation as a result of the new election; it excludes adding seats of a coalition merely allied to that entity and uses abbreviation order to break a tie. Existing-seat counters, which differ between the two historical pages, are not copied or treated as election results.\"\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.615,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xf2370dfdc94d70a4e503ac3e2cf2f4c0e8de1aeebf98e872a55200cdddfe8dfc",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-August-30 overview schedules the federal Chamber election for October 4, 2026. It describes 513 federal deputies elected across 27 multi-member constituencies under open-list proportional representation and lists PL and Progressive Union among the parliamentary entities.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The pinned overview indicates that the Federal Union Progressist (UPB) has the highest number of seats in the upcoming federal chamber elections, which aligns with the prediction that the UPB will hold the most seats in the Brazilian Chamber of Deputies after the 2026 election.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The pinned federation profile identifies Federação União Progressista, abbreviated UPB, as an electoral/parliamentary grouping of Brazil Union and Progressistas, founded April 29, 2025",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.37499999999999994,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x1572a7888f388ba02102e118f7829cf151f5e961d63e8ed9be8ce55d882512a4",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd's forecast relies on the number of valid votes each candidate received, which is determined by the TSE's electoral process. The current market resolves based on the outcome of the election, which is subject to uncertainty due to ongoing reporting and analysis.\",\n  \"log_odds_shift\": -0.1\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 97,
+      "reached_token_cap": false,
+      "final_probability": 0.3475,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xb3891d3b59557cedde1dad5c365db1cff8dffb7aa189cf49ac87639af95a2468",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n[\n    {\n        \"evidence\": [\n            1,\n            2\n        ],\n        \"counterpoint\": null,\n        \"rationale\": \"The crowd has already observed the current state of the Maranhão Senate election, which was held on September 3, 2026.\",\n        \"log_odds_shift\": -0.5\n    }\n]\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 82,
+      "reached_token_cap": false,
+      "final_probability": 0.685,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd has already observed that André did not win the second-most valid votes, so the crowd's forecast should remain unchanged.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has already observed that André did not win the second-most valid votes, so the crowd's forecast should remain unchanged.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 68,
+      "reached_token_cap": false,
+      "final_probability": 0.31216527776309133,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x5f6dd73dbfb47119fbbd86be3e5bade018e6f5b6b6212839c948e4febe2e6020",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"André Moura represented Sergipe in the Chamber of Deputies from 2011 to 2019.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence provided suggests that André Moura was elected to represent Sergipe in the Chamber of Deputies from 2011 to 2019, which aligns with the timeframe mentioned in the question.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The pre-forecast national election overview lists 54 of 81 Federal Senate seats for election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence does not provide specific information about the number of seats in the Federal Senate, but it indicates that the election took place before the current year, so we can assume it's still open.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.2145,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The crowd has already observed the first-place finisher, Renan Barbosa Contar, who was elected as a state deputy in 2019.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd has already observed the first-place finisher, Renan Barbosa Contar, who was elected as a state deputy in 2019.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 75,
+      "reached_token_cap": false,
+      "final_probability": 0.4660436927968811,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x35fc6fb38021d969a3e0987a7eb51517acfc3b1a3faf3ebfd31afc3874a876d7",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 44,
+      "reached_token_cap": false,
+      "final_probability": 0.81,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x707ca13ce9038662dcea98e2b87ffceb55c7dbe6c73a864a3ad04c1d6716f5ee",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    {\"text\": \"Antônio Carlos Peixoto de Magalhães Neto was identified as ACM Neto in his unsuccessful 2022 Bahia gubernatorial campaign.\", \"source_id\": \"wiki-56469763-1348754605\"}\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 107,
+      "reached_token_cap": false,
+      "final_probability": 0.33000000000000007,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x003e6ffdf25f45a8d5679831551658e1b54094187f552fc6ef4b26bca404c971",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    []\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.0000\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 45,
+      "reached_token_cap": false,
+      "final_probability": 0.023499999999999997,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xcfeec50a34d9429bfdc60d180f391b828924b88bd40c5b2361a43b7375b7a533",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    {\"text\": \"Reza Pahlavi visited Iran between market creation and May 31, 2026, 11:59 PM ET\", \"source_ids\": [\"wiki-613947-1353259345\"]}\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.025500000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x93897d7b3c157488d634a23c538b6540a181a91e249c863df9b0b0a8fab65405",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    []\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The pinned pre-forecast overview mentions legal and campaigning restrictions prior to the forecast, which could indicate a shift towards a different outcome.\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 67,
+      "reached_token_cap": false,
+      "final_probability": 0.03,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x619165fe3568255c0a048d9350b5011c19f17bcec0474e867a1a983e6411ceff",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [1],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 40,
+      "reached_token_cap": false,
+      "final_probability": 0.8855000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x0fd58b8cc096471f4b61488308ac5532ed360971af2ed98b20edca6375beda59",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    1,\n    1,\n    \"The pinned election overview schedules the October 4 vote, names Progressistas, and records that 54 of the Federal Senate’s 81 seats are contested.\",\n    -0.5\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"Progressistas has the largest number of seats in the next Brazilian Senate election, so they will have the most seats in the upcoming election.\",\n  \"log_odds_shift\": 0\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 113,
+      "reached_token_cap": false,
+      "final_probability": 0.0335,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc45a4c5c01082f8c727add1be91ab92d6c4fb782dddc6ec0e92b7b992fa62202",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"JD Vance's biography provides context for the upcoming diplomatic meeting but does not specify whether he was physically present at the meeting or actively participating as a negotiator. The presence of a physical presence would be necessary for the meeting to qualify as a diplomatic meeting.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [],
+        "rationale": "JD Vance's biography provides context for the upcoming diplomatic meeting but does not specify whether he was physically present at the meeting or actively participating as a negotiator. The presence of a physical presence would be necessary for the meeting to qualify as a diplomatic meeting.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.1985496152990068,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xcee04ba47d02f6c64642369b34193c355f64de1b9ae425c71ea4efef1989d271",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [1],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 40,
+      "reached_token_cap": false,
+      "final_probability": 0.36499999999999994,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x1a8808d7a309a210b3e413331005c3d7e8cd27d2da4a4acd4ff04b4072d2ed81",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"\", \"log_odds_shift\": -0.05}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 30,
+      "reached_token_cap": false,
+      "final_probability": 0.06499999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x524ce344b80a160c237d91a33efdd8b82468b0dc0d33f60d500f8bf69b80b8bb",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"The market will continue to evaluate the current situation because there is no indication that a new ceasefire will be established between Israel and Iran after the specified date.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [],
+        "rationale": "The market will continue to evaluate the current situation because there is no indication that a new ceasefire will be established between Israel and Iran after the specified date.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 59,
+      "reached_token_cap": false,
+      "final_probability": 0.7408896022603066,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc3d5708780de5528998aeb53ca90e7ade64804f9f2386392a681435d5c42b44d",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"The market will continue to evaluate the current situation as long as there is a temporary ceasefire between Israel and Iran. This is because the market considers a state of ceasefire to remain effective if both sides have taken military actions against each other after the specified date.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [],
+        "rationale": "The market will continue to evaluate the current situation as long as there is a temporary ceasefire between Israel and Iran. This is because the market considers a state of ceasefire to remain effective if both sides have taken military actions against each other after the specified date.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 80,
+      "reached_token_cap": false,
+      "final_probability": 0.7302652105229177,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x182390641d3b1b47cc64274b9da290efd04221c586651ba190880713da6347d9",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    []\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 42,
+      "reached_token_cap": false,
+      "final_probability": 0.53,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc83347e2b7a1d1341cba0fc6d03696c3be31c783b732355a04c8f8621ef4df09",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"\", \"log_odds_shift\": -0.5}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 29,
+      "reached_token_cap": false,
+      "final_probability": 0.57,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x3fe18d2b6303ee3a7e406aab679dbc0b0f7504dc6b477a31c69c6ffb04e9e11c",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    []\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 42,
+      "reached_token_cap": false,
+      "final_probability": 0.22000000000000003,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBRPRES1R-26OCT04-LSIL",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The evidence shows that the TSE has already recorded Lula's intention to seek reelection, which aligns with the prediction that he will win the first round of the 2026 Brazilian presidential election.\",\n  \"log_odds_shift\": 0\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 83,
+      "reached_token_cap": false,
+      "final_probability": 0.86,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc3e3cdca0347d289129169eb6b030784dfce7dec02e08bf836e530c12a055141",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n[\n    {\n        \"evidence\": [\n            1,\n            []\n        ],\n        \"counterpoint\": [],\n        \"rationale\": \"- The evidence suggests that Delegado André David has already been nominated by Republicanos for one of the two Federal Senate seats in Sergipe.\",\n        \"log_odds_shift\": -0.5\n    }\n]\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 77,
+      "reached_token_cap": false,
+      "final_probability": 0.1785,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n[\n    {\n        \"evidence\": [\n            1,\n            2,\n            \"The Trump administration has a clear preference for maintaining the status quo, which means that no new members will join the Cabinet until after 2027.\"\n        ],\n        \"counterpoint\": [],\n        \"rationale\": \"-\",\n        \"log_odds_shift\": -0.5\n    }\n]\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 85,
+      "reached_token_cap": false,
+      "final_probability": 0.5835,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:37523",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "{\n  \"evidence\": [\n    1,\n    []\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 42,
+      "reached_token_cap": false,
+      "final_probability": 0.4,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:cnlR6p5sZl",
+      "split": "validation",
+      "arm": "original",
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    1,\n    \"wikia/United_States_Nuclear_Agreement\",\n    \"The US and Iran have been negotiating a new nuclear agreement since May 2019.\",\n    -0.5\n  ],\n  \"counterpoint\": null,\n  \"rationale\": \"The US and Iran have been actively working towards reaching a new nuclear agreement, even before the JCPOA was signed. This evidence suggests that there may be a shift in the crowd's forecast.\",\n  \"log_odds_shift\": 0\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 122,
+      "reached_token_cap": false,
+      "final_probability": 0.264578136710006,
+      "crowd_fallback": true
+    }
+  ]
+}
