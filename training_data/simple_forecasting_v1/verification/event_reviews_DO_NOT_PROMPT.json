@@ -45850,5 +45850,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONMEXICO-26MAR26-C25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "48202e779471b8747ebf95e1040e4dbde51a8043af9e097d0e6cf4f72d8338f5",
+    "criteria_sha256": "a4a496bc1766e4ceae528bbf82fab9abe0da5c0fdba5348193ae3b6032e960c2",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-03-26T00:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The March decision cut the overnight target by 25 basis points to 6.75%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2c319e806c79",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7BA09BC2E1-83D7-6E38-2C95-1E9D6B4D3D5F%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/2c319e806c79df84eceef7b65eecd3f02e619ea457f3062962155384b082f27b.bin",
+        "payload_sha256": "2c319e806c79df84eceef7b65eecd3f02e619ea457f3062962155384b082f27b",
+        "retrieved_at_utc": "2026-11-26T08:57:54.941696+00:00",
+        "support_quotes": [
+          "February 5, 2026",
+          "interest rate at 7.00%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "mar release dated February 5, 2026",
+        "publication_date_quote": "February 5, 2026",
+        "available_at_utc": "2026-02-06T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The February Banco de México decision held the overnight target at 7.00%. The contract concerns March.",
+        "source_ids": [
+          "fetched-2c319e806c79"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b36e6de2f3e4",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONMEXICO-26MAR26-C25",
+        "payload_file": "work/simple_forecasting/verification_sources/b36e6de2f3e49de70b9f910474247622b3f14a9413ebd461353948cf314d48b4.bin",
+        "payload_sha256": "b36e6de2f3e49de70b9f910474247622b3f14a9413ebd461353948cf314d48b4",
+        "retrieved_at_utc": "2026-11-26T08:57:53.918123+00:00",
+        "support_quotes": [
+          "KXCBDECISIONMEXICO-26MAR26-C25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-e0bfb8d03be7",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B0C0B38DB-88E4-DBA0-F925-550450052746%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e0bfb8d03be7fa3929b946f2448901c4640b7ebcf96ecfca5a8ab90c163e5f90.bin",
+        "payload_sha256": "e0bfb8d03be7fa3929b946f2448901c4640b7ebcf96ecfca5a8ab90c163e5f90",
+        "retrieved_at_utc": "2026-11-26T08:57:55.483270+00:00",
+        "support_quotes": [
+          "March 26, 2026",
+          "interest rate by 25 basis points to 6.75%"
+        ]
+      }
+    ],
+    "verified_background": "The February Banco de México decision held the overnight target at 7.00%. The contract concerns March. [fetched-2c319e806c79]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONMEXICO-26MAY07-C25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c1f2ef32e7308f472753af4675915aaf68049b60bf981f69aa292cbfdaa561df",
+    "criteria_sha256": "ea77a8723101bff4c54c5c84dded27a98ba81921d74b510d64806205cc601ca8",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-07T00:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The May decision cut the overnight target by 25 basis points to 6.50%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e0bfb8d03be7",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B0C0B38DB-88E4-DBA0-F925-550450052746%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e0bfb8d03be7fa3929b946f2448901c4640b7ebcf96ecfca5a8ab90c163e5f90.bin",
+        "payload_sha256": "e0bfb8d03be7fa3929b946f2448901c4640b7ebcf96ecfca5a8ab90c163e5f90",
+        "retrieved_at_utc": "2026-11-26T08:57:55.483270+00:00",
+        "support_quotes": [
+          "March 26, 2026",
+          "interest rate by 25 basis points to 6.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "may release dated March 26, 2026",
+        "publication_date_quote": "March 26, 2026",
+        "available_at_utc": "2026-03-27T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The March decision set Banco de México’s overnight target at 6.75%. The contract concerns May.",
+        "source_ids": [
+          "fetched-e0bfb8d03be7"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1a3277c2636c",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONMEXICO-26MAY07-C25",
+        "payload_file": "work/simple_forecasting/verification_sources/1a3277c2636c41ce00847ca083a1163e4dd9ae92c67ff06bdd16403531bf573a.bin",
+        "payload_sha256": "1a3277c2636c41ce00847ca083a1163e4dd9ae92c67ff06bdd16403531bf573a",
+        "retrieved_at_utc": "2026-11-26T08:57:56.418257+00:00",
+        "support_quotes": [
+          "KXCBDECISIONMEXICO-26MAY07-C25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-bb95e5c9bcde",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7BCA5BAB07-D1DB-8A20-747A-642EB163A599%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/bb95e5c9bcde14a3b7dd8fd2d1f7d1a8d7c22cefdd523eb54778ecfcf2a4d08b.bin",
+        "payload_sha256": "bb95e5c9bcde14a3b7dd8fd2d1f7d1a8d7c22cefdd523eb54778ecfcf2a4d08b",
+        "retrieved_at_utc": "2026-11-26T08:29:52.085950+00:00",
+        "support_quotes": [
+          "May 7, 2026",
+          "interest rate by 25 basis points to 6.50%"
+        ]
+      }
+    ],
+    "verified_background": "The March decision set Banco de México’s overnight target at 6.75%. The contract concerns May. [fetched-e0bfb8d03be7]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
