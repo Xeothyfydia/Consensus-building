@@ -38643,5 +38643,345 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26SEP24-T600000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "63525541e26dc44ec3a9589c9a102cacff9d71e71c7d1e9600e116b7e32ee22f",
+    "criteria_sha256": "5754d12f5ce958f48b87971a58571438cedd6c777f904c4d4341f8a56541556a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-24T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first August release reported 684,000, against a strict above-600,000 cutoff. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-4331afcbd4a2",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202607.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/4331afcbd4a24741b3d34706327aa22dc1e13d21539c655bbc6f06bc7a41129d.bin",
+        "payload_sha256": "4331afcbd4a24741b3d34706327aa22dc1e13d21539c655bbc6f06bc7a41129d",
+        "retrieved_at_utc": "2026-11-26T05:04:11.136733+00:00",
+        "support_quotes": [
+          "August 25, 2026",
+          "annual rate of 607,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "aug release dated August 25, 2026",
+        "publication_date_quote": "August 25, 2026",
+        "available_at_utc": "2026-08-25T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported July new single-family home sales at a seasonally adjusted annual rate of 607,000. This contract measures the first official estimate for August.",
+        "source_ids": [
+          "fetched-4331afcbd4a2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2fd9e44af410",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNHSALES-26SEP24-T600000",
+        "payload_file": "work/simple_forecasting/verification_sources/2fd9e44af4103d60faf6376f7eb29144230e03ef99abe19ccc23f9f0e83f2564.bin",
+        "payload_sha256": "2fd9e44af4103d60faf6376f7eb29144230e03ef99abe19ccc23f9f0e83f2564",
+        "retrieved_at_utc": "2026-11-26T05:04:10.814067+00:00",
+        "support_quotes": [
+          "KXNHSALES-26SEP24-T600000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1e15beec33de",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202608.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/1e15beec33dee1f0fa16fef539c8c820b786460cfae5768facae362edc9a0793.bin",
+        "payload_sha256": "1e15beec33dee1f0fa16fef539c8c820b786460cfae5768facae362edc9a0793",
+        "retrieved_at_utc": "2026-11-26T05:04:11.222186+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "annual rate of 684,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported July new single-family home sales at a seasonally adjusted annual rate of 607,000. This contract measures the first official estimate for August. [fetched-4331afcbd4a2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26OCT27-T680000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ff0fc952a8199b6001995fab42090f1901e5c2ed0463f03c7f9ef3b0d0881ea8",
+    "criteria_sha256": "4d5c94090f00bbddc7e51274010aeec2e49c7677a95e7be54d75c39c2bce8cf5",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-27T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first September release reported 676,000, against a strict above-680,000 cutoff. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1e15beec33de",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202608.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/1e15beec33dee1f0fa16fef539c8c820b786460cfae5768facae362edc9a0793.bin",
+        "payload_sha256": "1e15beec33dee1f0fa16fef539c8c820b786460cfae5768facae362edc9a0793",
+        "retrieved_at_utc": "2026-11-26T05:04:11.222186+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "annual rate of 684,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sep release dated September 24, 2026",
+        "publication_date_quote": "September 24, 2026",
+        "available_at_utc": "2026-09-24T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported August new single-family home sales at a seasonally adjusted annual rate of 684,000. This contract measures the first official estimate for September.",
+        "source_ids": [
+          "fetched-1e15beec33de"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c7f9b475c4ba",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNHSALES-26OCT27-T680000",
+        "payload_file": "work/simple_forecasting/verification_sources/c7f9b475c4baaa4a638f4d9e1ac02ea91a3b6902014b1b4cb70ad8a23a98416c.bin",
+        "payload_sha256": "c7f9b475c4baaa4a638f4d9e1ac02ea91a3b6902014b1b4cb70ad8a23a98416c",
+        "retrieved_at_utc": "2026-11-26T05:04:27.341726+00:00",
+        "support_quotes": [
+          "KXNHSALES-26OCT27-T680000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-939dff48efbc",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202609.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/939dff48efbcbbb5cbac089f438c3e5c1378f7a47d0e4aad496db01e0d7e1b4b.bin",
+        "payload_sha256": "939dff48efbcbbb5cbac089f438c3e5c1378f7a47d0e4aad496db01e0d7e1b4b",
+        "retrieved_at_utc": "2026-11-26T05:04:28.082928+00:00",
+        "support_quotes": [
+          "October 27, 2026",
+          "annual rate of 676,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported August new single-family home sales at a seasonally adjusted annual rate of 684,000. This contract measures the first official estimate for September. [fetched-1e15beec33de]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26NOV25-T680000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3e1320b6d194888f7c85daedf57451faa17dfbde66f95859403100af2ff482b8",
+    "criteria_sha256": "ea2dce33b0655bf991f5aee6730e22db0b92afed132e37c3ad481025622cb2b1",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-25T15:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The first October release reported 701,000, against a strict above-680,000 cutoff. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-939dff48efbc",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202609.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/939dff48efbcbbb5cbac089f438c3e5c1378f7a47d0e4aad496db01e0d7e1b4b.bin",
+        "payload_sha256": "939dff48efbcbbb5cbac089f438c3e5c1378f7a47d0e4aad496db01e0d7e1b4b",
+        "retrieved_at_utc": "2026-11-26T05:04:28.082928+00:00",
+        "support_quotes": [
+          "October 27, 2026",
+          "annual rate of 676,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "oct release dated October 27, 2026",
+        "publication_date_quote": "October 27, 2026",
+        "available_at_utc": "2026-10-27T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau and HUD first reported September new single-family home sales at a seasonally adjusted annual rate of 676,000. This contract measures the first official estimate for October.",
+        "source_ids": [
+          "fetched-939dff48efbc"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-981acd11c6c3",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNHSALES-26NOV25-T680000",
+        "payload_file": "work/simple_forecasting/verification_sources/981acd11c6c345d7a807510f06b5481ca6a775568025e8d4e30e37d4ee1e1585.bin",
+        "payload_sha256": "981acd11c6c345d7a807510f06b5481ca6a775568025e8d4e30e37d4ee1e1585",
+        "retrieved_at_utc": "2026-11-26T05:04:43.462315+00:00",
+        "support_quotes": [
+          "KXNHSALES-26NOV25-T680000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-63683962d751",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202610.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/63683962d751826d8cd6ad3c3f4551141ed1d2e1ef02268e293fb1a26722decf.bin",
+        "payload_sha256": "63683962d751826d8cd6ad3c3f4551141ed1d2e1ef02268e293fb1a26722decf",
+        "retrieved_at_utc": "2026-11-26T05:04:44.009393+00:00",
+        "support_quotes": [
+          "November 25, 2026",
+          "annual rate of 701,000"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau and HUD first reported September new single-family home sales at a seasonally adjusted annual rate of 676,000. This contract measures the first official estimate for October. [fetched-939dff48efbc]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26NOV19-195000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "475e3775da3caeedb956f337f87ad39da464efd811fd1977ba7b40ae06bc0cb3",
+    "criteria_sha256": "68e552e4c995e14ae9ae0104d2a6ea27767c4412fc4b66bfa1ddc604b40b1f74",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-19T13:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 203,000 seasonally adjusted initial claims for the week ending November 14. Kalshi finalized Yes against the inclusive 195,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-28b7ce89fb1b",
+        "source_url": "https://oui.doleta.gov/press/2026/111226.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/28b7ce89fb1b954ab18cc7a13d59872357134084c4ead50b7bac1beab70127b3.bin",
+        "payload_sha256": "28b7ce89fb1b954ab18cc7a13d59872357134084c4ead50b7bac1beab70127b3",
+        "retrieved_at_utc": "2026-11-26T05:05:20.785781+00:00",
+        "support_quotes": [
+          "November 12, 2026",
+          "initial claims was 200,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "nov14 release dated November 12, 2026",
+        "publication_date_quote": "November 12, 2026",
+        "available_at_utc": "2026-11-12T13:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 200,000 seasonally adjusted initial jobless claims for the week ending November 7. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-28b7ce89fb1b"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-db9e65871fd8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJOBLESSCLAIMS-26NOV19-195000",
+        "payload_file": "work/simple_forecasting/verification_sources/db9e65871fd8a90857c89906e70745c8d21deaf5f63163d1397a77aa7ebf6bff.bin",
+        "payload_sha256": "db9e65871fd8a90857c89906e70745c8d21deaf5f63163d1397a77aa7ebf6bff",
+        "retrieved_at_utc": "2026-11-26T05:05:19.795488+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26NOV19-195000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a11a33cbd300",
+        "source_url": "https://oui.doleta.gov/press/2026/111926.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec.bin",
+        "payload_sha256": "a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec",
+        "retrieved_at_utc": "2026-11-26T05:05:21.482916+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "initial claims was 203,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 200,000 seasonally adjusted initial jobless claims for the week ending November 7. The contract concerns the following reporting week. [fetched-28b7ce89fb1b]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXJOBLESSCLAIMS-26NOV25-195000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "38226d261b91d395d4d04269668176168160a7d2b79c3da3d1f8cedc65e14b39",
+    "criteria_sha256": "b6a7cb2477569c6bb9018fa253ec80709205f02560d15a4e59d3228d77a4ed36",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-25T13:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Department of Labor first reported 189,000 seasonally adjusted initial claims for the week ending November 21. Kalshi finalized No against the inclusive 195,000 threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a11a33cbd300",
+        "source_url": "https://oui.doleta.gov/press/2026/111926.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec.bin",
+        "payload_sha256": "a11a33cbd30081e869f2cad4cc4a6ccb6b19feeb20731d233ef83d29d15995ec",
+        "retrieved_at_utc": "2026-11-26T05:05:21.482916+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "initial claims was 203,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "nov21 release dated November 19, 2026",
+        "publication_date_quote": "November 19, 2026",
+        "available_at_utc": "2026-11-19T13:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous Department of Labor release first reported 203,000 seasonally adjusted initial jobless claims for the week ending November 14. The contract concerns the following reporting week.",
+        "source_ids": [
+          "fetched-a11a33cbd300"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ca7eb0f91a81",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJOBLESSCLAIMS-26NOV25-195000",
+        "payload_file": "work/simple_forecasting/verification_sources/ca7eb0f91a81db95e57413b75aed26fd6fcb00df1d4af003644269d1b006b21c.bin",
+        "payload_sha256": "ca7eb0f91a81db95e57413b75aed26fd6fcb00df1d4af003644269d1b006b21c",
+        "retrieved_at_utc": "2026-11-26T05:05:37.368476+00:00",
+        "support_quotes": [
+          "KXJOBLESSCLAIMS-26NOV25-195000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-c26ef0b40758",
+        "source_url": "https://oui.doleta.gov/press/2026/112526.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c26ef0b407589af8edf91d207a0cd0a546a83839d094e56069469f335e2e3380.bin",
+        "payload_sha256": "c26ef0b407589af8edf91d207a0cd0a546a83839d094e56069469f335e2e3380",
+        "retrieved_at_utc": "2026-11-26T05:05:38.501450+00:00",
+        "support_quotes": [
+          "November 25, 2026",
+          "initial claims was 189,000"
+        ]
+      }
+    ],
+    "verified_background": "The previous Department of Labor release first reported 203,000 seasonally adjusted initial jobless claims for the week ending November 14. The contract concerns the following reporting week. [fetched-a11a33cbd300]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]

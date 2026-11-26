@@ -103,7 +103,7 @@ class IndividualEventVerificationTests(unittest.TestCase):
    with self.assertRaisesRegex(ValueError,'disagrees with dataset'):native_outcome(bad)
    bad['outcome_sources']=[x for x in review['outcome_sources'] if not x['source_url'].startswith('https://api.elections.kalshi.com/')]
    with self.assertRaisesRegex(ValueError,'disagrees with dataset'):native_outcome(bad)
-   with self.assertRaisesRegex(ValueError,'not after forecast'):native_outcome(review,'2026-11-20T00:00:00Z')
+   with self.assertRaisesRegex(ValueError,'not after forecast'):native_outcome(review,'9999-01-01T00:00:00Z')
  def test_unresolved_market_price_is_not_an_outcome(self):
   from verify_simple_forecasting_events import digest
   r=copy.deepcopy(next(r for r in self.reviews if r['event_key'].startswith('polymarket:') and r.get('label_evidence_kind')=='native_platform_settlement'))
