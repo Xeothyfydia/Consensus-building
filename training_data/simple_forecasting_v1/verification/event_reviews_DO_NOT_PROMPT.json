@@ -44830,5 +44830,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCPI-26MAR-T0.9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "57264d9f9290ed435001ad4899ee8366c46ab542df605e01a6dafcaf719b78ad",
+    "criteria_sha256": "c1ed942deb91974213906f1399ec0172dad4563cd0dba22dd56b0eee5fe791c7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-04-10T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The March release reported exactly 0.9%, which did not exceed the threshold. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-d3b5471b134d",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_03112026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/d3b5471b134dae4c6bac5899c820a84e7e9aa319c46a76c1fa5b7fc4fb83e576.bin",
+        "payload_sha256": "d3b5471b134dae4c6bac5899c820a84e7e9aa319c46a76c1fa5b7fc4fb83e576",
+        "retrieved_at_utc": "2026-11-26T08:15:15.628278+00:00",
+        "support_quotes": [
+          "March 11, 2026",
+          "increased 0.3 percent on a seasonally adjusted basis"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "head release dated March 11, 2026",
+        "publication_date_quote": "March 11, 2026",
+        "available_at_utc": "2026-03-11T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "BLS first reported a 0.3% seasonally adjusted monthly increase in February headline CPI-U. This question concerns the March reading.",
+        "source_ids": [
+          "fetched-d3b5471b134d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2c0ef8a7bf60",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPI-26MAR-T0.9",
+        "payload_file": "work/simple_forecasting/verification_sources/2c0ef8a7bf60dacccb7e248ad37ea5659b0b0cbc55b6ba0c829a5e6d9f101730.bin",
+        "payload_sha256": "2c0ef8a7bf60dacccb7e248ad37ea5659b0b0cbc55b6ba0c829a5e6d9f101730",
+        "retrieved_at_utc": "2026-11-26T08:15:14.503101+00:00",
+        "support_quotes": [
+          "KXCPI-26MAR-T0.9",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f5707f614e27",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_04102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/f5707f614e27f2482a07953f18fb16ff61ec477f7ecd52a1407b6ccd5653a9f7.bin",
+        "payload_sha256": "f5707f614e27f2482a07953f18fb16ff61ec477f7ecd52a1407b6ccd5653a9f7",
+        "retrieved_at_utc": "2026-11-26T06:08:34.507991+00:00",
+        "support_quotes": [
+          "April 10, 2026",
+          "increased 0.9 percent on a seasonally adjusted basis in March"
+        ]
+      }
+    ],
+    "verified_background": "BLS first reported a 0.3% seasonally adjusted monthly increase in February headline CPI-U. This question concerns the March reading. [fetched-d3b5471b134d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCPICORE-26MAR-T0.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "bf2c5ee7800ca46dba26082e322107f613418f41fea55655967b5411d7becbca",
+    "criteria_sha256": "6e7963c38e1d1fabca1e57b988367f79be10da3f37cf0e779f2b242b8a717092",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-04-10T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The March release reported exactly 0.2%, which did not exceed the threshold. Kalshi finalized No.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-d3b5471b134d",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_03112026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/d3b5471b134dae4c6bac5899c820a84e7e9aa319c46a76c1fa5b7fc4fb83e576.bin",
+        "payload_sha256": "d3b5471b134dae4c6bac5899c820a84e7e9aa319c46a76c1fa5b7fc4fb83e576",
+        "retrieved_at_utc": "2026-11-26T08:15:15.628278+00:00",
+        "support_quotes": [
+          "March 11, 2026",
+          "index for all items less food and energy rose 0.2 percent in February"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "core release dated March 11, 2026",
+        "publication_date_quote": "March 11, 2026",
+        "available_at_utc": "2026-03-11T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "BLS first reported that core CPI-U rose 0.2% from January to February. This question concerns the March reading.",
+        "source_ids": [
+          "fetched-d3b5471b134d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-09c3b5b56c38",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCPICORE-26MAR-T0.2",
+        "payload_file": "work/simple_forecasting/verification_sources/09c3b5b56c3832cbbd8814ca606536ed20b03fcf7a4a60da007177896599825e.bin",
+        "payload_sha256": "09c3b5b56c3832cbbd8814ca606536ed20b03fcf7a4a60da007177896599825e",
+        "retrieved_at_utc": "2026-11-26T08:15:17.094342+00:00",
+        "support_quotes": [
+          "KXCPICORE-26MAR-T0.2",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f5707f614e27",
+        "source_url": "https://www.bls.gov/news.release/archives/cpi_04102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/f5707f614e27f2482a07953f18fb16ff61ec477f7ecd52a1407b6ccd5653a9f7.bin",
+        "payload_sha256": "f5707f614e27f2482a07953f18fb16ff61ec477f7ecd52a1407b6ccd5653a9f7",
+        "retrieved_at_utc": "2026-11-26T06:08:34.507991+00:00",
+        "support_quotes": [
+          "April 10, 2026",
+          "index for all items less food and energy rose 0.2 percent in March"
+        ]
+      }
+    ],
+    "verified_background": "BLS first reported that core CPI-U rose 0.2% from January to February. This question concerns the March reading. [fetched-d3b5471b134d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNHSALES-26APR23-T680",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fb602e0d14762c6b70291877ba4ac50b7a1a5ad171b15653a1a72f73e8c1cccc",
+    "criteria_sha256": "87c07b572651b0182efb2c52cdadb6f7762afbf2e087ac24475aecc6112fb833",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-05T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The May 5 first release reported March sales at 682,000, above 680,000. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e8f437ef887d",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202601.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e8f437ef887d9eeb5de9e450e32fd9973ed81a6c428710f5cca549f1bf89d3fe.bin",
+        "payload_sha256": "e8f437ef887d9eeb5de9e450e32fd9973ed81a6c428710f5cca549f1bf89d3fe",
+        "retrieved_at_utc": "2026-11-26T08:16:09.302799+00:00",
+        "support_quotes": [
+          "March 19, 2026",
+          "annual rate of 587,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "sales release dated March 19, 2026",
+        "publication_date_quote": "March 19, 2026",
+        "available_at_utc": "2026-03-19T14:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The March 19 Census release put January new single-family home sales at a seasonally adjusted annual rate of 587,000. The contract concerns March sales.",
+        "source_ids": [
+          "fetched-e8f437ef887d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-12ecbd30fdb5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNHSALES-26APR23-T680",
+        "payload_file": "work/simple_forecasting/verification_sources/12ecbd30fdb53aa9af07ec0b81de7d07e866307ba3a87ee8c9f3363662b1bce1.bin",
+        "payload_sha256": "12ecbd30fdb53aa9af07ec0b81de7d07e866307ba3a87ee8c9f3363662b1bce1",
+        "retrieved_at_utc": "2026-11-26T08:16:08.078022+00:00",
+        "support_quotes": [
+          "KXNHSALES-26APR23-T680",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-10eeb112260a",
+        "source_url": "https://www.census.gov/construction/nrs/pdf/newressales_202603.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/10eeb112260a03ec04e0a28cef1580f2ba224c20a9315f6b80e10eb3d775a5b7.bin",
+        "payload_sha256": "10eeb112260a03ec04e0a28cef1580f2ba224c20a9315f6b80e10eb3d775a5b7",
+        "retrieved_at_utc": "2026-11-26T07:52:26.106278+00:00",
+        "support_quotes": [
+          "May 05, 2026",
+          "annual rate of 682,000"
+        ]
+      }
+    ],
+    "verified_background": "The March 19 Census release put January new single-family home sales at a seasonally adjusted annual rate of 587,000. The contract concerns March sales. [fetched-e8f437ef887d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHOUSINGSTART-26APR17-T1.500",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "bd7d99d6ebb6bdf71c90544ecdca7284b78f35ee9f1b6a848723fd00905b1ed2",
+    "criteria_sha256": "bd1b2a5da8f9617b37cdfa38abe2a573a9000fa92db42a39d1ac6ab5a572a9db",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-04-29T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The April 29 first release reported March starts at 1.502 million, above 1.500 million. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c4be0b7f2455",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202601.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c4be0b7f2455bf82662362c255bade9d685e0eccb55d107e7f10871722ed5a20.bin",
+        "payload_sha256": "c4be0b7f2455bf82662362c255bade9d685e0eccb55d107e7f10871722ed5a20",
+        "retrieved_at_utc": "2026-11-26T08:16:35.375571+00:00",
+        "support_quotes": [
+          "March 12, 2026",
+          "annual rate of 1,487,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "starts release dated March 12, 2026",
+        "publication_date_quote": "March 12, 2026",
+        "available_at_utc": "2026-03-12T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The March 12 Census release put January housing starts at a seasonally adjusted annual rate of 1.487 million. The contract concerns March starts.",
+        "source_ids": [
+          "fetched-c4be0b7f2455"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b5dd9ce3146a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHOUSINGSTART-26APR17-T1.500",
+        "payload_file": "work/simple_forecasting/verification_sources/b5dd9ce3146a0e34cdf81b86dffc7c5468fd3f2fef0f541efa86466068372ed6.bin",
+        "payload_sha256": "b5dd9ce3146a0e34cdf81b86dffc7c5468fd3f2fef0f541efa86466068372ed6",
+        "retrieved_at_utc": "2026-11-26T08:16:34.744320+00:00",
+        "support_quotes": [
+          "KXHOUSINGSTART-26APR17-T1.500",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-495ee39b847d",
+        "source_url": "https://www.census.gov/construction/nrc/pdf/newresconst_202603.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/495ee39b847dbf992e11c0759b9f8d62104d59a75b71e6fcc0efed5d36abf0fc.bin",
+        "payload_sha256": "495ee39b847dbf992e11c0759b9f8d62104d59a75b71e6fcc0efed5d36abf0fc",
+        "retrieved_at_utc": "2026-11-26T07:52:50.790347+00:00",
+        "support_quotes": [
+          "April 29, 2026",
+          "annual rate of 1,502,000"
+        ]
+      }
+    ],
+    "verified_background": "The March 12 Census release put January housing starts at a seasonally adjusted annual rate of 1.487 million. The contract concerns March starts. [fetched-c4be0b7f2455]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
