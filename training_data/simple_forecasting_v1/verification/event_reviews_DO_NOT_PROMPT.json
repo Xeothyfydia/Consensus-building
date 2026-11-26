@@ -45578,5 +45578,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONMEXICO-26JUN25-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "569f1d03e4e51fb438ed542211f84dcc29c568cd8807addaa2ab0ab07c63ed4c",
+    "criteria_sha256": "d6294149933764fdf9dec339b256b10cb7109f1985d0e5bb8fe10ac6a46b3042",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-25T00:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Banco de México held its overnight target at 6.50%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bb95e5c9bcde",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7BCA5BAB07-D1DB-8A20-747A-642EB163A599%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/bb95e5c9bcde14a3b7dd8fd2d1f7d1a8d7c22cefdd523eb54778ecfcf2a4d08b.bin",
+        "payload_sha256": "bb95e5c9bcde14a3b7dd8fd2d1f7d1a8d7c22cefdd523eb54778ecfcf2a4d08b",
+        "retrieved_at_utc": "2026-11-26T08:29:52.085950+00:00",
+        "support_quotes": [
+          "May 7, 2026",
+          "interest rate by 25 basis points to 6.50%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "26JUN25-HOLD release dated May 7, 2026",
+        "publication_date_quote": "May 7, 2026",
+        "available_at_utc": "2026-05-08T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The May 7, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision.",
+        "source_ids": [
+          "fetched-bb95e5c9bcde"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-cf4391a09aa9",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONMEXICO-26JUN25-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/cf4391a09aa96aac5dfafba2b519afffadec6be13025f65186a16f20413e5562.bin",
+        "payload_sha256": "cf4391a09aa96aac5dfafba2b519afffadec6be13025f65186a16f20413e5562",
+        "retrieved_at_utc": "2026-11-26T08:29:51.517665+00:00",
+        "support_quotes": [
+          "KXCBDECISIONMEXICO-26JUN25-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-062570bf831c",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B1232328B-67C5-6882-B908-B200C19F3E3D%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/062570bf831c904aebf12b19925e097aa8422c976b3e24dcdafcb04040efde79.bin",
+        "payload_sha256": "062570bf831c904aebf12b19925e097aa8422c976b3e24dcdafcb04040efde79",
+        "retrieved_at_utc": "2026-11-26T08:29:52.237873+00:00",
+        "support_quotes": [
+          "June 25, 2026",
+          "interest rate at 6.50%"
+        ]
+      }
+    ],
+    "verified_background": "The May 7, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision. [fetched-bb95e5c9bcde]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONMEXICO-26AUG06-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "69e3a325f73788c7e5d2f93fb0ab2e2d63e63df526ceecea1487cbbfb0611b79",
+    "criteria_sha256": "cfa650095e4a80a89a0f98a57fc84bd293b217c2c5028966f0a585d4a3f7b555",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-06T00:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Banco de México held its overnight target at 6.50%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-062570bf831c",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B1232328B-67C5-6882-B908-B200C19F3E3D%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/062570bf831c904aebf12b19925e097aa8422c976b3e24dcdafcb04040efde79.bin",
+        "payload_sha256": "062570bf831c904aebf12b19925e097aa8422c976b3e24dcdafcb04040efde79",
+        "retrieved_at_utc": "2026-11-26T08:29:52.237873+00:00",
+        "support_quotes": [
+          "June 25, 2026",
+          "interest rate at 6.50%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "26AUG06-HOLD release dated June 25, 2026",
+        "publication_date_quote": "June 25, 2026",
+        "available_at_utc": "2026-06-26T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The June 25, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision.",
+        "source_ids": [
+          "fetched-062570bf831c"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-38324db84958",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONMEXICO-26AUG06-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/38324db84958342bc4af1ce13f652747f4670eedcb87fccca21e7ac2bf74c540.bin",
+        "payload_sha256": "38324db84958342bc4af1ce13f652747f4670eedcb87fccca21e7ac2bf74c540",
+        "retrieved_at_utc": "2026-11-26T08:29:53.031023+00:00",
+        "support_quotes": [
+          "KXCBDECISIONMEXICO-26AUG06-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1d758c52ffb8",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B0445F1AE-9006-A5A9-3CF7-259B1B004046%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/1d758c52ffb83f0ee48559f17e016bc620087a95e3ba87bf56b011da364bb65b.bin",
+        "payload_sha256": "1d758c52ffb83f0ee48559f17e016bc620087a95e3ba87bf56b011da364bb65b",
+        "retrieved_at_utc": "2026-11-26T08:29:53.417466+00:00",
+        "support_quotes": [
+          "August 6, 2026",
+          "interest rate at 6.50%"
+        ]
+      }
+    ],
+    "verified_background": "The June 25, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision. [fetched-062570bf831c]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONMEXICO-26SEP24-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0c9e951f62c08a14414872383e7adf01e310316168b28fa295e59332b65e630a",
+    "criteria_sha256": "75c0579fb2010bb6aba983f8af2b3b7e4f8d283ae73d4d5e59ed822013f37da6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-24T00:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Banco de México held its overnight target at 6.50%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1d758c52ffb8",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B0445F1AE-9006-A5A9-3CF7-259B1B004046%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/1d758c52ffb83f0ee48559f17e016bc620087a95e3ba87bf56b011da364bb65b.bin",
+        "payload_sha256": "1d758c52ffb83f0ee48559f17e016bc620087a95e3ba87bf56b011da364bb65b",
+        "retrieved_at_utc": "2026-11-26T08:29:53.417466+00:00",
+        "support_quotes": [
+          "August 6, 2026",
+          "interest rate at 6.50%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "26SEP24-HOLD release dated August 6, 2026",
+        "publication_date_quote": "August 6, 2026",
+        "available_at_utc": "2026-08-07T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The August 6, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision.",
+        "source_ids": [
+          "fetched-1d758c52ffb8"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-615182693146",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONMEXICO-26SEP24-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/61518269314681867bd26f61c74de787baaf741b12797c4ce139d22ac35beaad.bin",
+        "payload_sha256": "61518269314681867bd26f61c74de787baaf741b12797c4ce139d22ac35beaad",
+        "retrieved_at_utc": "2026-11-26T08:29:54.012519+00:00",
+        "support_quotes": [
+          "KXCBDECISIONMEXICO-26SEP24-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-166729166d79",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B90CDFE48-95B1-290A-F51C-3FAD143B97F2%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/166729166d79896b196a43d5dcc97fa0406caa3c23da4bdb78c0391abcbb7a3b.bin",
+        "payload_sha256": "166729166d79896b196a43d5dcc97fa0406caa3c23da4bdb78c0391abcbb7a3b",
+        "retrieved_at_utc": "2026-11-26T08:29:54.386911+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "interest rate at 6.50%"
+        ]
+      }
+    ],
+    "verified_background": "The August 6, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision. [fetched-1d758c52ffb8]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONMEXICO-26NOV05-C25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c072094a3ee4fe70fbe20c548d22161166b5e39b324cfe4a8b1a6a7fc25c9018",
+    "criteria_sha256": "1fc2f3a10e07d104e7537b82676e79dc31d57bbbe5af6dbf198a189439a0496c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-05T00:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Banco de México reduced its overnight target by 25 basis points to 6.25%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-166729166d79",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B90CDFE48-95B1-290A-F51C-3FAD143B97F2%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/166729166d79896b196a43d5dcc97fa0406caa3c23da4bdb78c0391abcbb7a3b.bin",
+        "payload_sha256": "166729166d79896b196a43d5dcc97fa0406caa3c23da4bdb78c0391abcbb7a3b",
+        "retrieved_at_utc": "2026-11-26T08:29:54.386911+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "interest rate at 6.50%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "26NOV05-C25 release dated September 24, 2026",
+        "publication_date_quote": "September 24, 2026",
+        "available_at_utc": "2026-09-25T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The September 24, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision.",
+        "source_ids": [
+          "fetched-166729166d79"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3f2b140f60c0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONMEXICO-26NOV05-C25",
+        "payload_file": "work/simple_forecasting/verification_sources/3f2b140f60c0d3f8f8c8882f5e9300ed5bc2f1eab4bb4df46b7428888ee2369d.bin",
+        "payload_sha256": "3f2b140f60c0d3f8f8c8882f5e9300ed5bc2f1eab4bb4df46b7428888ee2369d",
+        "retrieved_at_utc": "2026-11-26T08:29:55.085919+00:00",
+        "support_quotes": [
+          "KXCBDECISIONMEXICO-26NOV05-C25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f50959e1cf5f",
+        "source_url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B2E04D4F1-397A-2B77-F666-252D80D8EC69%7D.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f50959e1cf5fae6747dba69ef8b56b1393b33bd322cf35416a4966e9874a37e4.bin",
+        "payload_sha256": "f50959e1cf5fae6747dba69ef8b56b1393b33bd322cf35416a4966e9874a37e4",
+        "retrieved_at_utc": "2026-11-26T08:29:55.862836+00:00",
+        "support_quotes": [
+          "November 5, 2026",
+          "interest rate by 25 basis points to 6.25%"
+        ]
+      }
+    ],
+    "verified_background": "The September 24, 2026 Banco de México decision set the overnight interbank target at 6.50%. The question concerns the following decision. [fetched-166729166d79]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
