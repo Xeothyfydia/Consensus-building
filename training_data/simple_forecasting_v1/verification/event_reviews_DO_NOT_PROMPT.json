@@ -43267,5 +43267,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONAUSTRALIA-26MAY05-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "838921d223ba58b636824318ab80d73977521f867785bfc823b3cce564b5e07f",
+    "criteria_sha256": "0748817653273af1c35c8564e2f80f6e69fc9b1be07041454a1634dfb2cb9d9b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-05-05T04:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The RBA raised the rate by 25 basis points to 4.35%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-52bb8c0023dc",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-08.html",
+        "payload_file": "work/simple_forecasting/verification_sources/52bb8c0023dc6205ef5cf992852cd1daa38c4dc8f0fe0b5efa444fb99b99c987.bin",
+        "payload_sha256": "52bb8c0023dc6205ef5cf992852cd1daa38c4dc8f0fe0b5efa444fb99b99c987",
+        "retrieved_at_utc": "2026-11-26T07:16:03.114229+00:00",
+        "support_quotes": [
+          "17 March 2026",
+          "4.10 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "au release dated 17 March 2026",
+        "publication_date_quote": "17 March 2026",
+        "available_at_utc": "2026-03-18T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The March decision set the Australian cash rate target at 4.10%. This contract concerns May.",
+        "source_ids": [
+          "fetched-52bb8c0023dc"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a948fa7d2ca9",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONAUSTRALIA-26MAY05-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/a948fa7d2ca946d778bf64634a52e8fc74108dad0dae7529593f3db6a29147a8.bin",
+        "payload_sha256": "a948fa7d2ca946d778bf64634a52e8fc74108dad0dae7529593f3db6a29147a8",
+        "retrieved_at_utc": "2026-11-26T07:16:01.725785+00:00",
+        "support_quotes": [
+          "KXCBDECISIONAUSTRALIA-26MAY05-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-98ad4a9e8ed4",
+        "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-12.html",
+        "payload_file": "work/simple_forecasting/verification_sources/98ad4a9e8ed4b2c7cca43c2f46898ec26649b17feb8e27fbe7d7f1961e44ec3b.bin",
+        "payload_sha256": "98ad4a9e8ed4b2c7cca43c2f46898ec26649b17feb8e27fbe7d7f1961e44ec3b",
+        "retrieved_at_utc": "2026-11-26T07:11:01.514194+00:00",
+        "support_quotes": [
+          "5 May 2026",
+          "4.35 per cent"
+        ]
+      }
+    ],
+    "verified_background": "The March decision set the Australian cash rate target at 4.10%. This contract concerns May. [fetched-52bb8c0023dc]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDSWEDEN-26SEP24-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5a61d10eaa06c9b7436363626048173d096ed03107e21ab2fff6fa1b9f02f975",
+    "criteria_sha256": "7a0f305b021ecd525f4e6d6251a0a339e1a8b8ce91087f9a878578eb49729d09",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-24T07:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The Riksbank held its policy rate at 1.75% in September. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e5529bcdcab1",
+        "source_url": "https://www.riksbank.se/en-gb/monetary-policy/monetary-policy-report/2026/monetary-policy-decision-august-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/e5529bcdcab10a62b8137ee8c399794cfef363d97e09e7281a9aad4d7580e15d.bin",
+        "payload_sha256": "e5529bcdcab10a62b8137ee8c399794cfef363d97e09e7281a9aad4d7580e15d",
+        "retrieved_at_utc": "2026-11-26T07:16:06.127315+00:00",
+        "support_quotes": [
+          "20 August 2026",
+          "unchanged at 1.75 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "se release dated 20 August 2026",
+        "publication_date_quote": "20 August 2026",
+        "available_at_utc": "2026-08-21T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Sveriges Riksbank left its policy rate at 1.75% in August. This contract concerns September.",
+        "source_ids": [
+          "fetched-e5529bcdcab1"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e83947c6b2c5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDSWEDEN-26SEP24-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/e83947c6b2c5ee8b421d18bce64195e74c36423043f0fa80daf4477ada9dc2ed.bin",
+        "payload_sha256": "e83947c6b2c5ee8b421d18bce64195e74c36423043f0fa80daf4477ada9dc2ed",
+        "retrieved_at_utc": "2026-11-26T07:16:03.607876+00:00",
+        "support_quotes": [
+          "KXCBDSWEDEN-26SEP24-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-c1ec985011ad",
+        "source_url": "https://www.riksbank.se/en-gb/monetary-policy/monetary-policy-report/2026/monetary-policy-decision-september-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/c1ec985011ad21f32abf2e978dd31ebac775c3e57a01f150ffc58f2bae0dff3d.bin",
+        "payload_sha256": "c1ec985011ad21f32abf2e978dd31ebac775c3e57a01f150ffc58f2bae0dff3d",
+        "retrieved_at_utc": "2026-11-26T01:02:21.559640+00:00",
+        "support_quotes": [
+          "24 September 2026",
+          "unchanged at 1.75 per cent"
+        ]
+      }
+    ],
+    "verified_background": "Sveriges Riksbank left its policy rate at 1.75% in August. This contract concerns September. [fetched-e5529bcdcab1]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONNZ-26SEP01-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "53728f7096ddba215fbe65a826a99dd95ec7d704a8f1ceaa7c8a934cffa67e6d",
+    "criteria_sha256": "c02ba6f8ea06cd67ada8af68a928ed403dcf50efb960e5756fe06231fc395648",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-02T02:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The September decision raised the cash rate by 25 basis points to 2.75%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-8cee31f66f09",
+        "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2026/07/ocr-increased-to-2-50-to-return-inflation-to-2-percent",
+        "payload_file": "work/simple_forecasting/verification_sources/8cee31f66f09f7ce00a83f18916975bc54c09b5cd037a3b5619a2ed6eee4e783.bin",
+        "payload_sha256": "8cee31f66f09f7ce00a83f18916975bc54c09b5cd037a3b5619a2ed6eee4e783",
+        "retrieved_at_utc": "2026-11-26T07:16:07.991901+00:00",
+        "support_quotes": [
+          "8 July 2026",
+          "2.50"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "nzs release dated 8 July 2026",
+        "publication_date_quote": "8 July 2026",
+        "available_at_utc": "2026-07-09T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In July the Reserve Bank of New Zealand set the Official Cash Rate at 2.50%. The contract concerns the next policy decision.",
+        "source_ids": [
+          "fetched-8cee31f66f09"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5c501dd2a569",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONNZ-26SEP01-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/5c501dd2a569e43be367439d316d8421df8d3d53c50a2418929a5584fc5fc533.bin",
+        "payload_sha256": "5c501dd2a569e43be367439d316d8421df8d3d53c50a2418929a5584fc5fc533",
+        "retrieved_at_utc": "2026-11-26T07:16:06.971286+00:00",
+        "support_quotes": [
+          "KXCBDECISIONNZ-26SEP01-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-de8bc56bc494",
+        "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/ocr-increased-by-25-basis-points-to-2-75",
+        "payload_file": "work/simple_forecasting/verification_sources/de8bc56bc494095fd865902ec6174b0798e57070b26b89cae77372bda5ffd03b.bin",
+        "payload_sha256": "de8bc56bc494095fd865902ec6174b0798e57070b26b89cae77372bda5ffd03b",
+        "retrieved_at_utc": "2026-11-26T07:16:08.943413+00:00",
+        "support_quotes": [
+          "2 September 2026",
+          "2.75"
+        ]
+      }
+    ],
+    "verified_background": "In July the Reserve Bank of New Zealand set the Official Cash Rate at 2.50%. The contract concerns the next policy decision. [fetched-8cee31f66f09]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONNZ-26OCT27-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a7c771aed1e1d617ac68e1106b81d3558cc60119f09e4ac4b28aa6a9c78b3e64",
+    "criteria_sha256": "ff703826c9491115c1d59cf7e2e303ddd8d9307196b95535727cf00dabb97e69",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-28T01:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The October decision kept the rate at 2.75%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-de8bc56bc494",
+        "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2026/09/ocr-increased-by-25-basis-points-to-2-75",
+        "payload_file": "work/simple_forecasting/verification_sources/de8bc56bc494095fd865902ec6174b0798e57070b26b89cae77372bda5ffd03b.bin",
+        "payload_sha256": "de8bc56bc494095fd865902ec6174b0798e57070b26b89cae77372bda5ffd03b",
+        "retrieved_at_utc": "2026-11-26T07:16:08.943413+00:00",
+        "support_quotes": [
+          "2 September 2026",
+          "2.75"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "nzo release dated 2 September 2026",
+        "publication_date_quote": "2 September 2026",
+        "available_at_utc": "2026-09-03T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The September decision set New Zealand’s Official Cash Rate at 2.75%. The contract concerns the October decision.",
+        "source_ids": [
+          "fetched-de8bc56bc494"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-38bf0d0fcd04",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONNZ-26OCT27-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/38bf0d0fcd0473afaf08aa994534e758abb4a523d85ea5fb5805fa07c0fa6f58.bin",
+        "payload_sha256": "38bf0d0fcd0473afaf08aa994534e758abb4a523d85ea5fb5805fa07c0fa6f58",
+        "retrieved_at_utc": "2026-11-26T07:16:09.633428+00:00",
+        "support_quotes": [
+          "KXCBDECISIONNZ-26OCT27-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-935730c6e080",
+        "source_url": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/ocr-held-at-2-75-percent",
+        "payload_file": "work/simple_forecasting/verification_sources/935730c6e0801546cd8c23e94a652f586561be0e4ab343d8d768d6306b531151.bin",
+        "payload_sha256": "935730c6e0801546cd8c23e94a652f586561be0e4ab343d8d768d6306b531151",
+        "retrieved_at_utc": "2026-11-26T07:16:10.491966+00:00",
+        "support_quotes": [
+          "28 October",
+          "hold the OCR at 2.75 percent"
+        ]
+      }
+    ],
+    "verified_background": "The September decision set New Zealand’s Official Cash Rate at 2.75%. The contract concerns the October decision. [fetched-de8bc56bc494]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
