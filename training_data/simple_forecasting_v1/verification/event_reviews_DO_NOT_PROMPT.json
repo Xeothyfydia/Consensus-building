@@ -42723,5 +42723,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONCANADA-26JUN-H0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "12ab0e3990646ba8c633573f6f71bac648139e9fb4dc8517eaa4c62b08b51c13",
+    "criteria_sha256": "c8419102cc11fec3110b9b155d17fe2c3e5a3f96ea5ec49a03b30b82dda16994",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-10T13:45:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The June 10 decision kept the overnight target at 2.25%, and Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c773e14d6935",
+        "source_url": "https://www.bankofcanada.ca/2026/04/fad-press-release-2026-04-29/",
+        "payload_file": "work/simple_forecasting/verification_sources/c773e14d6935b0b240a1a5346bd33032351901496a6fe77a04b495afff27b448.bin",
+        "payload_sha256": "c773e14d6935b0b240a1a5346bd33032351901496a6fe77a04b495afff27b448",
+        "retrieved_at_utc": "2026-11-26T06:12:36.329372+00:00",
+        "support_quotes": [
+          "April 29, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "ca-jun release dated April 29, 2026",
+        "publication_date_quote": "April 29, 2026",
+        "available_at_utc": "2026-04-30T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On April 29 the Bank of Canada kept the overnight target at 2.25%. The June contract tests whether the target is held at the next scheduled decision.",
+        "source_ids": [
+          "fetched-c773e14d6935"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-940dcc03e5bd",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONCANADA-26JUN-H0",
+        "payload_file": "work/simple_forecasting/verification_sources/940dcc03e5bdf4eb13113ce8ec88126707b3a722c9d279618018ff5dae8213da.bin",
+        "payload_sha256": "940dcc03e5bdf4eb13113ce8ec88126707b3a722c9d279618018ff5dae8213da",
+        "retrieved_at_utc": "2026-11-26T06:12:35.885502+00:00",
+        "support_quotes": [
+          "KXCBDECISIONCANADA-26JUN-H0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-726d388b1a2a",
+        "source_url": "https://www.bankofcanada.ca/2026/06/fad-press-release-2026-06-10/",
+        "payload_file": "work/simple_forecasting/verification_sources/726d388b1a2a2b88bdecfed1da01c2b2ec31c9569cc08ef452db1790eff1087e.bin",
+        "payload_sha256": "726d388b1a2a2b88bdecfed1da01c2b2ec31c9569cc08ef452db1790eff1087e",
+        "retrieved_at_utc": "2026-11-26T06:12:36.520135+00:00",
+        "support_quotes": [
+          "June 10, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ]
+      }
+    ],
+    "verified_background": "On April 29 the Bank of Canada kept the overnight target at 2.25%. The June contract tests whether the target is held at the next scheduled decision. [fetched-c773e14d6935]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONCANADA-26JUL-H0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fc1b89238d0ef2cc6b1417809d187e37756c8073a3182fc67fe494f804d914f0",
+    "criteria_sha256": "a39982badb16b51614e61fead3ffbbf7e95dab7ad6ced8653bd7a72cdf4bfc3b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-15T13:45:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The July 15 decision kept the overnight target at 2.25%, and Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-726d388b1a2a",
+        "source_url": "https://www.bankofcanada.ca/2026/06/fad-press-release-2026-06-10/",
+        "payload_file": "work/simple_forecasting/verification_sources/726d388b1a2a2b88bdecfed1da01c2b2ec31c9569cc08ef452db1790eff1087e.bin",
+        "payload_sha256": "726d388b1a2a2b88bdecfed1da01c2b2ec31c9569cc08ef452db1790eff1087e",
+        "retrieved_at_utc": "2026-11-26T06:12:36.520135+00:00",
+        "support_quotes": [
+          "June 10, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "ca-jul release dated June 10, 2026",
+        "publication_date_quote": "June 10, 2026",
+        "available_at_utc": "2026-06-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On June 10 the Bank of Canada kept the overnight target at 2.25%. The July contract concerns the next scheduled decision.",
+        "source_ids": [
+          "fetched-726d388b1a2a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-566528c1b9a3",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONCANADA-26JUL-H0",
+        "payload_file": "work/simple_forecasting/verification_sources/566528c1b9a3d70ddd8e2527b200f4dda7dd7bbb434640ee2efb22a91143492c.bin",
+        "payload_sha256": "566528c1b9a3d70ddd8e2527b200f4dda7dd7bbb434640ee2efb22a91143492c",
+        "retrieved_at_utc": "2026-11-26T06:12:37.198946+00:00",
+        "support_quotes": [
+          "KXCBDECISIONCANADA-26JUL-H0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-bc028d4f697f",
+        "source_url": "https://www.bankofcanada.ca/2026/07/fad-press-release-2026-07-15/",
+        "payload_file": "work/simple_forecasting/verification_sources/bc028d4f697fb2c5638e7621f4d08adb353385d95e240b4f4cdc54412cb02334.bin",
+        "payload_sha256": "bc028d4f697fb2c5638e7621f4d08adb353385d95e240b4f4cdc54412cb02334",
+        "retrieved_at_utc": "2026-11-26T04:40:21.101742+00:00",
+        "support_quotes": [
+          "July 15, 2026",
+          "held its target for the overnight rate at 2.25%"
+        ]
+      }
+    ],
+    "verified_background": "On June 10 the Bank of Canada kept the overnight target at 2.25%. The July contract concerns the next scheduled decision. [fetched-726d388b1a2a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONENGLAND-26JUN18-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "bbf613a22f8857da15063c952aa628ea8bb436f525c781c4bd1d95306e062c28",
+    "criteria_sha256": "7fcb9a80f82bdf8fec7d5beecf990aa2b5ae836bd4778ebcf17342aceaa2bba0",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-18T11:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The June decision kept Bank Rate at 3.75%. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1f2c93be2b4a",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/april-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/1f2c93be2b4a6fb41e21bfe7c51881ff2c33bcac9fd317ed43068ac72cbe865c.bin",
+        "payload_sha256": "1f2c93be2b4a6fb41e21bfe7c51881ff2c33bcac9fd317ed43068ac72cbe865c",
+        "retrieved_at_utc": "2026-11-26T06:12:38.993293+00:00",
+        "support_quotes": [
+          "30 April 2026",
+          "maintain Bank Rate at 3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "uk-jun release dated 30 April 2026",
+        "publication_date_quote": "30 April 2026",
+        "available_at_utc": "2026-05-01T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The April Monetary Policy Committee decision kept Bank Rate at 3.75%. The contract concerns the separate June decision.",
+        "source_ids": [
+          "fetched-1f2c93be2b4a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-332e8aca7f8d",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONENGLAND-26JUN18-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/332e8aca7f8d123edc64c00a884414ec524aa7af06a17a983611e889af046ad2.bin",
+        "payload_sha256": "332e8aca7f8d123edc64c00a884414ec524aa7af06a17a983611e889af046ad2",
+        "retrieved_at_utc": "2026-11-26T06:12:38.085300+00:00",
+        "support_quotes": [
+          "KXCBDECISIONENGLAND-26JUN18-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-3957e80a5714",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/june-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/3957e80a5714f56e2ed787c78b951557ebc1aa73c5fe443622068146ede4536f.bin",
+        "payload_sha256": "3957e80a5714f56e2ed787c78b951557ebc1aa73c5fe443622068146ede4536f",
+        "retrieved_at_utc": "2026-11-26T06:08:38.921621+00:00",
+        "support_quotes": [
+          "18 June 2026",
+          "maintain Bank Rate at 3.75%"
+        ]
+      }
+    ],
+    "verified_background": "The April Monetary Policy Committee decision kept Bank Rate at 3.75%. The contract concerns the separate June decision. [fetched-1f2c93be2b4a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
