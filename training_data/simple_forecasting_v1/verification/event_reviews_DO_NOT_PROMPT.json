@@ -45102,5 +45102,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXPCECORE-26MAR-T0.3",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e87b2e1721ae76cdff7fc30823edf7ed5e7c5e29728057a0dc43f77f952a565f",
+    "criteria_sha256": "f7bf8d4bf36040141a77a8268978fa6bf16ab1f2cbaf718348a966038f42665a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-04-30T12:30:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "The BEA first reported March core PCE inflation at exactly 0.3%. Kalshi finalized No under the strict above-0.3% threshold.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-0b850325b8f5",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-february-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/0b850325b8f5516bc7e0c403d0fec372c19fa782a3bcd7b7d8de7198f52c4eb4.bin",
+        "payload_sha256": "0b850325b8f5516bc7e0c403d0fec372c19fa782a3bcd7b7d8de7198f52c4eb4",
+        "retrieved_at_utc": "2026-11-26T08:18:39.077303+00:00",
+        "support_quotes": [
+          "April 9, 2026",
+          "Excluding food and energy, the PCE price index also increased 0.4 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "pce release dated April 9, 2026",
+        "publication_date_quote": "April 9, 2026",
+        "available_at_utc": "2026-04-09T12:30:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The first February BEA estimate reported a 0.4% monthly rise in core PCE prices. The contract concerns March.",
+        "source_ids": [
+          "fetched-0b850325b8f5"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dd42483b1e46",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXPCECORE-26MAR-T0.3",
+        "payload_file": "work/simple_forecasting/verification_sources/dd42483b1e46d49aacbe475110401ac62cbfc2fab76482cc2998aaf231ece2c8.bin",
+        "payload_sha256": "dd42483b1e46d49aacbe475110401ac62cbfc2fab76482cc2998aaf231ece2c8",
+        "retrieved_at_utc": "2026-11-26T08:18:38.124565+00:00",
+        "support_quotes": [
+          "KXPCECORE-26MAR-T0.3",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-fadd83983606",
+        "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-march-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/fadd8398360616d0773c05789cf5d351f5f9fe1e532100d4e6b1ecef8df79636.bin",
+        "payload_sha256": "fadd8398360616d0773c05789cf5d351f5f9fe1e532100d4e6b1ecef8df79636",
+        "retrieved_at_utc": "2026-11-26T06:00:52.028527+00:00",
+        "support_quotes": [
+          "April 30, 2026",
+          "Excluding food and energy, the PCE price index increased 0.3 percent"
+        ]
+      }
+    ],
+    "verified_background": "The first February BEA estimate reported a 0.4% monthly rise in core PCE prices. The contract concerns March. [fetched-0b850325b8f5]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXEHSALES-26APR13-T4.00",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-26",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cce5ac800552dc29a8c4439fac9da2b78f04a6ab220cbaf76ac001972d9855c0",
+    "criteria_sha256": "893a307914ef9e613ce1c45bd7ddca3376f14d12cee74c245f100e82d6be6ac3",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-04-13T14:00:00Z",
+    "target_match_explanation": "Exact native market ID and payout conditions match the question and reporting period.",
+    "outcome_explanation": "Kalshi finalized No. The contemporaneous PNC report records the first March NAR estimate of 3.98 million, below 4 million.",
+    "background_sufficiency_explanation": "The primary release establishes a dated prior-period comparison for the forecast.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-dd6221765986",
+        "source_url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Economics_Research_Existing_Home_Sales_10_March_2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/dd6221765986a7adc331a88704d76a5b03e9dd7692b3b1e40c4032e0c472d10c.bin",
+        "payload_sha256": "dd6221765986a7adc331a88704d76a5b03e9dd7692b3b1e40c4032e0c472d10c",
+        "retrieved_at_utc": "2026-11-26T08:18:41.160895+00:00",
+        "support_quotes": [
+          "10 March 202 6",
+          "4.09 million"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "home release dated 10 March 202 6",
+        "publication_date_quote": "10 March 202 6",
+        "available_at_utc": "2026-03-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A dated PNC report of the February NAR release puts existing-home sales at a seasonally adjusted annual rate of 4.09 million. This contract concerns the March rate.",
+        "source_ids": [
+          "fetched-dd6221765986"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4762a5237377",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXEHSALES-26APR13-T4.00",
+        "payload_file": "work/simple_forecasting/verification_sources/4762a5237377079c15530d751ca05a5ab6f2098790b368c2afdfd1cc48cbbf88.bin",
+        "payload_sha256": "4762a5237377079c15530d751ca05a5ab6f2098790b368c2afdfd1cc48cbbf88",
+        "retrieved_at_utc": "2026-11-26T08:18:40.022082+00:00",
+        "support_quotes": [
+          "KXEHSALES-26APR13-T4.00",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-aad87dddfac4",
+        "source_url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/EconomicReports/EconomicUpdates/2026/PNC_Economics_Research_Existing_Home_Sales_13_April_2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/aad87dddfac46eb1dab1f9b750238a812860497cd5b6b901cee2f5822acbe3a4.bin",
+        "payload_sha256": "aad87dddfac46eb1dab1f9b750238a812860497cd5b6b901cee2f5822acbe3a4",
+        "retrieved_at_utc": "2026-11-26T07:53:29.546105+00:00",
+        "support_quotes": [
+          "13 April 2026",
+          "3.98 million"
+        ]
+      }
+    ],
+    "verified_background": "A dated PNC report of the February NAR release puts existing-home sales at a seasonally adjusted annual rate of 4.09 million. This contract concerns the March rate. [fetched-dd6221765986]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
