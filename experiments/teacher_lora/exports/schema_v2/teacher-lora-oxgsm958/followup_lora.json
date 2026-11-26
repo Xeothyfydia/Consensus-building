@@ -1,0 +1,967 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime_sha256": "c96349e31c2640fa13b129aa63038737c776bd144a269ccbf58809d5bcee3d95",
+  "protocol": "shift_only",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 224,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151645,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.51.3"
+  },
+  "records": [
+    {
+      "question_id": "kalshi:KXCAWEALTHTAX-26",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Proposition 40 was passed by the California legislature in 2020, so it's unlikely that this will happen again. The crowd likely believes that the proposal will be approved by the voters.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Proposition 40 was passed by the California legislature in 2020, so it's unlikely that this will happen again. The crowd likely believes that the proposal will be approved by the voters.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 71,
+      "reached_token_cap": false,
+      "final_probability": 0.31,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed the number of signatures needed for certification, so we can use that data to adjust our forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed the number of signatures needed for certification, so we can use that data to adjust our forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 54,
+      "reached_token_cap": false,
+      "final_probability": 0.885,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43527",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The court's denial of preliminary relief was based on an argument that the USPS had yet to adopt a final rule, but this does not support a shift in the crowd forecast. The court's decision is likely due to the fact that the USPS has already adopted a final rule, so there is no reason to expect it would be challenged again.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The court's denial of preliminary relief was based on an argument that the USPS had yet to adopt a final rule, but this does not support a shift in the crowd forecast. The court's decision is likely due to the fact that the USPS has already adopted a final rule, so there is no reason to expect it would be challenged again.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.4868311007779297,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44512",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Pinning of the Flamingo protests by the government of Albania and the Prime Minister Edi Rama as well as the resignation of both parties are all plausible reasons for the government to be seen as having lost support during the protests. However, the Pinning of the protests does not necessarily mean that the government will lose its mandate; it could simply be a result of the protests themselves,\" \"log_odds_shift\": -0.5}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting ',' delimiter: line 1 column 458 (char 457)"
+      },
+      "answer": null,
+      "generated_tokens": 110,
+      "reached_token_cap": false,
+      "final_probability": 0.06000000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43985",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence shows that Erdoğan was term-limited under the ordinary schedule prior to September 1, 2026. The crowd's forecast does not support a shift in his eligibility for another term.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The evidence shows that Erdoğan was term-limited under the ordinary schedule prior to September 1, 2026. The crowd's forecast does not support a shift in his eligibility for another term.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 72,
+      "reached_token_cap": false,
+      "final_probability": 0.026529678822285574,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43609",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's evidence suggests a shift in the forecast, but it does not support a shift in the crowd's probability of making such a prediction.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's evidence suggests a shift in the forecast, but it does not support a shift in the crowd's probability of making such a prediction.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 60,
+      "reached_token_cap": false,
+      "final_probability": 0.28792871203468484,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44414",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The forecast assumes that a Tucker Carlson-founded political party will file a Statement of Organization with the FEC during the specified period. The evidence shows that Tucker Carlson founded a political party in 2014, so it's unlikely that he would have been involved in filing a Statement of Organization with the FEC prior to September 2026.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The forecast assumes that a Tucker Carlson-founded political party will file a Statement of Organization with the FEC during the specified period. The evidence shows that Tucker Carlson founded a political party in 2014, so it's unlikely that he would have been involved in filing a Statement of Organization with the FEC prior to September 2026.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 98,
+      "reached_token_cap": false,
+      "final_probability": 0.010000000000000002,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43437",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The 2025 military takeover in Madagascar and a separate 2025 coup attempt in Benin are examples of successful coups that occurred prior to the date of the crowd forecast. These events were recorded by the pinned pre-forecast chronology, which suggests they would have been included in the crowd forecast.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The 2025 military takeover in Madagascar and a separate 2025 coup attempt in Benin are examples of successful coups that occurred prior to the date of the crowd forecast. These events were recorded by the pinned pre-forecast chronology, which suggests they would have been included in the crowd forecast.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 96,
+      "reached_token_cap": false,
+      "final_probability": 0.28792871203468484,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:38783",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's statement is based on public discussion of deportations and investigations into Musk, which are not enough to support filing a lawsuit by the US Department of Justice.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's statement is based on public discussion of deportations and investigations into Musk, which are not enough to support filing a lawsuit by the US Department of Justice.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 64,
+      "reached_token_cap": false,
+      "final_probability": 0.000606769404870074,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc00920db6f5e84821a61bd31578499bbc9bd125949572b589b7a9e4b0f13bad3",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's prediction was based on the first round vote count, which is likely to be close to the actual result. The crowd did not provide any information about the second round vote count, so we cannot determine whether Iván Cepeda received the most votes in the second round.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's prediction was based on the first round vote count, which is likely to be close to the actual result. The crowd did not provide any information about the second round vote count, so we cannot determine whether Iván Cepeda received the most votes in the second round.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.8093682037961362,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x02031465497d820bbdcc2a75d3c93d39e0ff7cbfa50d314707d71c6952f2db3a",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed that Andrea Martella will be the winner of the 2026 Venice mayoral election. This means the crowd's forecast is correct.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed that Andrea Martella will be the winner of the 2026 Venice mayoral election. This means the crowd's forecast is correct.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 63,
+      "reached_token_cap": false,
+      "final_probability": 0.86,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x5d861bb608d5f9e41dee2ec7180d6c6f1d115182d3e3092a9173f6051872e6c1",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed that Caroline Elliott is the leading contender to lead the BC Conservatives. If there were any changes to the crowd's forecast, it would be based on the timing of the election rather than the outcome of the competition.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed that Caroline Elliott is the leading contender to lead the BC Conservatives. If there were any changes to the crowd's forecast, it would be based on the timing of the election rather than the outcome of the competition.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 76,
+      "reached_token_cap": false,
+      "final_probability": 0.7599999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Bank of Israel has already made a decision to maintain the policy rate at 4%, so there is no need to adjust the crowd forecast.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Bank of Israel has already made a decision to maintain the policy rate at 4%, so there is no need to adjust the crowd forecast.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 60,
+      "reached_token_cap": false,
+      "final_probability": 0.6889137098849497,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The US House voted 219–211 in February 2026 to repeal the Canadian tariffs, so there was no agreement to lower tariffs. The US Senate voted 219–211 in February 2026 to repeal the Canadian tariffs, so there was no agreement to lower tariffs.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The US House voted 219–211 in February 2026 to repeal the Canadian tariffs, so there was no agreement to lower tariffs. The US Senate voted 219–211 in February 2026 to repeal the Canadian tariffs, so there was no agreement to lower tariffs.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.02308552903470387,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBULGARIAPRES-26NOV15-IYOT",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Iliana Yotova's candidacy was supported by Progressive Bulgaria, which would be a strong indication she will win the election.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Iliana Yotova's candidacy was supported by Progressive Bulgaria, which would be a strong indication she will win the election.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 55,
+      "reached_token_cap": false,
+      "final_probability": 0.9095,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44986",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced the bond at $1.00 per share, which is below the 5% risk level. If it were to move above this level, it would be considered an overpriced security,\" \"log_odds_shift\": 0}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting ',' delimiter: line 1 column 231 (char 230)"
+      },
+      "answer": null,
+      "generated_tokens": 74,
+      "reached_token_cap": false,
+      "final_probability": 0.8,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43682",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has cited the pre-cutoff case overview to support its claim that the U.S. Supreme Court will reverse the Missouri judgment against Monsanto. The crowd also cites the fact that the pre-cutoff case overview identified the correct docket number and described the question as whether federal pesticide law preempts a Missouri failure-to-warn claim. The crowd's evidence is strong enough to support the crowd's prediction.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has cited the pre-cutoff case overview to support its claim that the U.S. Supreme Court will reverse the Missouri judgment against Monsanto. The crowd also cites the fact that the pre-cutoff case overview identified the correct docket number and described the question as whether federal pesticide law preempts a Missouri failure-to-warn claim. The crowd's evidence is strong enough to support the crowd's prediction.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 111,
+      "reached_token_cap": false,
+      "final_probability": 0.6,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that NVIDIA is an American technology company is strong enough to support a shift in the crowd's forecast. The crowd has already priced it in at $1 trillion, so shifting their forecast would likely result in a larger shift than they have observed.\", \"log_odds_shift\": 1}",
+      "error": {
+        "category": "invalid_shift",
+        "message": "Invalid shift"
+      },
+      "answer": null,
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.895,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The historical record shows that the U.S. Defense Department has required a qualifying commercial agreement for department use since at least 2018. This evidence suggests that a qualifying agreement is necessary to resolve the market.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The historical record shows that the U.S. Defense Department has required a qualifying commercial agreement for department use since at least 2018. This evidence suggests that a qualifying agreement is necessary to resolve the market.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 74,
+      "reached_token_cap": false,
+      "final_probability": 0.1607471349224798,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that the market requires an IPO by December 31, 2026, 11:59 PM ET, confirms that the crowd has priced in a shift towards an IPO. This aligns with the crowd's expectation that the market will resolve to 'Yes' if the listed company completes an IPO by December 31, 2026, 11:59 PM ET.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The evidence that the market requires an IPO by December 31, 2026, 11:59 PM ET, confirms that the crowd has priced in a shift towards an IPO. This aligns with the crowd's expectation that the market will resolve to 'Yes' if the listed company completes an IPO by December 31, 2026, 11:59 PM ET.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 116,
+      "reached_token_cap": false,
+      "final_probability": 0.9739999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Apple has a history of releasing products that are intended for mass consumption, such as the iPhone. A qualifying release would meet these criteria.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Apple has a history of releasing products that are intended for mass consumption, such as the iPhone. A qualifying release would meet these criteria.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 56,
+      "reached_token_cap": false,
+      "final_probability": 0.8550000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd observed the pre-cutoff source identifying Solana as a blockchain platform and the market confirmed it was a new block chain platform. This indicates a shift in the crowd's pricing of Solana.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd observed the pre-cutoff source identifying Solana as a blockchain platform and the market confirmed it was a new block chain platform. This indicates a shift in the crowd's pricing of Solana.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 69,
+      "reached_token_cap": false,
+      "final_probability": 0.037500000000000006,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:41206",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The dated company overview states Anthropic is a developer of the Claude model family, which would support filing a public registration statement with the SEC. The crowd did not provide any other information that could be used to determine whether Anthropic will file a public registration statement with the SEC.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The dated company overview states Anthropic is a developer of the Claude model family, which would support filing a public registration statement with the SEC. The crowd did not provide any other information that could be used to determine whether Anthropic will file a public registration statement with the SEC.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.22000000000000003,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43841",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"OpenAI is a private entity and therefore cannot file a public S-1 on its own. However, it can be considered as a subsidiary of another entity that has already filed a public S-1. Therefore, the filing date should be taken into account.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "OpenAI is a private entity and therefore cannot file a public S-1 on its own. However, it can be considered as a subsidiary of another entity that has already filed a public S-1. Therefore, the filing date should be taken into account.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 81,
+      "reached_token_cap": false,
+      "final_probability": 0.177,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43525",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"OpenAI has explicitly stated that they are developing an open-source web browser called ChatGPT Atlas which will be released on Windows prior to September 1, 2026.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "OpenAI has explicitly stated that they are developing an open-source web browser called ChatGPT Atlas which will be released on Windows prior to September 1, 2026.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 66,
+      "reached_token_cap": false,
+      "final_probability": 0.040000000000000015,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44244",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The pre-cutoff index overview identifies the Dow as a stock index of 30 companies. The target is an announced removal of a specified component during July or August. If no such announcement or reporting occurs before September 1, 2026, this question resolves as **No**.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The pre-cutoff index overview identifies the Dow as a stock index of 30 companies. The target is an announced removal of a specified component during July or August. If no such announcement or reporting occurs before September 1, 2026, this question resolves as **No**.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 91,
+      "reached_token_cap": false,
+      "final_probability": 0.06313732617918665,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43991",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Marine Le Pen is a French politician who has been elected to public office multiple times. The crowd's focus should be on the likelihood of her choosing to run rather than her eligibility.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Marine Le Pen is a French politician who has been elected to public office multiple times. The crowd's focus should be on the likelihood of her choosing to run rather than her eligibility.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 66,
+      "reached_token_cap": false,
+      "final_probability": 0.7,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43502",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced Bitcoin at <$120,000 USD on August 1, 2026. This means that the crowd's forecast is based on an existing price level.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already priced Bitcoin at <$120,000 USD on August 1, 2026. This means that the crowd's forecast is based on an existing price level.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 72,
+      "reached_token_cap": false,
+      "final_probability": 0.016000000000000007,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:36871",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The forecast asks about the combined market capitalization of two specified stablecoins, which are not described in the crowd's summary. Therefore, it would be reasonable to assume that the combined market capitalization of USDT and USDC stablecoins will exceed $300 billion USD by June 30, 2026.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The forecast asks about the combined market capitalization of two specified stablecoins, which are not described in the crowd's summary. Therefore, it would be reasonable to assume that the combined market capitalization of USDT and USDC stablecoins will exceed $300 billion USD by June 30, 2026.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 96,
+      "reached_token_cap": false,
+      "final_probability": 0.6,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:38940",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has provided evidence that at least 19 EU member states have recognized Palestinian statehood by their deadline. This implies that the crowd's forecast will be accurate.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has provided evidence that at least 19 EU member states have recognized Palestinian statehood by their deadline. This implies that the crowd's forecast will be accurate.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 63,
+      "reached_token_cap": false,
+      "final_probability": 0.02900000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43490",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed that Missouri's Amendment 3 passed in the November 3, 2026 vote, so this crowd forecast should be adjusted only when dated evidence supports a shift.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed that Missouri's Amendment 3 passed in the November 3, 2026 vote, so this crowd forecast should be adjusted only when dated evidence supports a shift.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 69,
+      "reached_token_cap": false,
+      "final_probability": 0.32,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSPACEXCOUNT-26AUG-14",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price in the reference text that SpaceX had 14 launches in August, so it would be reasonable to assume they'll have more than 14 launches in Aug 2026.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd price in the reference text that SpaceX had 14 launches in August, so it would be reasonable to assume they'll have more than 14 launches in Aug 2026.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 70,
+      "reached_token_cap": false,
+      "final_probability": 0.05499999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXU3-26AUG-T4.0",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced in an increase in the unemployment rate, so it will likely adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already priced in an increase in the unemployment rate, so it will likely adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 51,
+      "reached_token_cap": false,
+      "final_probability": 0.85,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXWTI-26NOV03-T79.99",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced the front-month futures settlement at $79.99, so it would be reasonable to assume that the settled price will also exceed this level.\", \"log_odds_shift\": 1}",
+      "error": {
+        "category": "invalid_shift",
+        "message": "Invalid shift"
+      },
+      "answer": null,
+      "generated_tokens": 64,
+      "reached_token_cap": false,
+      "final_probability": 0.41999999999999993,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSP500ADDQ-26SEP30-BE",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Bloom Energy was identified as a company in the dated overview and thus should be included in the market's forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Bloom Energy was identified as a company in the dated overview and thus should be included in the market's forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 52,
+      "reached_token_cap": false,
+      "final_probability": 0.545,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBRENTMON-26AUG3117-T84.99",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The historical overview identifies Brent as an international crude-oil benchmark. The market uses the exact settlement definition and August endpoint.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The historical overview identifies Brent as an international crude-oil benchmark. The market uses the exact settlement definition and August endpoint.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 53,
+      "reached_token_cap": false,
+      "final_probability": 0.8550000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXGDP-26OCT30-T3.0",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd forecasts the economic outlook based on the latest data, which includes the actual GDP growth rate. If the forecast predicts an increase above 3%, it would be reasonable to expect this to happen in Q3 2026.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd forecasts the economic outlook based on the latest data, which includes the actual GDP growth rate. If the forecast predicts an increase above 3%, it would be reasonable to expect this to happen in Q3 2026.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 77,
+      "reached_token_cap": false,
+      "final_probability": 0.68,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCPI-26OCT-T0.3",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced the CPI increase above 0.3%, so it would be reasonable to adjust the forecast accordingly.\", \"log_odds_shift\": 1}",
+      "error": {
+        "category": "invalid_shift",
+        "message": "Invalid shift"
+      },
+      "answer": null,
+      "generated_tokens": 54,
+      "reached_token_cap": false,
+      "final_probability": 0.2800000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCPICOREYOY-26AUG-T2.1",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Core inflation excludes volatile prices such as gasoline and food, which are included in the headline CPI. The headline CPI includes these items but does not include them in its calculation. If the headline CPI were to increase, it would likely push up the core inflation number.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Core inflation excludes volatile prices such as gasoline and food, which are included in the headline CPI. The headline CPI includes these items but does not include them in its calculation. If the headline CPI were to increase, it would likely push up the core inflation number.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 81,
+      "reached_token_cap": false,
+      "final_probability": 0.9749999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2",
+      "split": "followup",
+      "arm": "lora",
+      "epoch": 3,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Google has confirmed that Gemini 4.0 is made available to the general public by the listed date. This makes it clear that the crowd price was based on the expected release date.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Google has confirmed that Gemini 4.0 is made available to the general public by the listed date. This makes it clear that the crowd price was based on the expected release date.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 66,
+      "reached_token_cap": false,
+      "final_probability": 0.9450000000000001,
+      "crowd_fallback": false
+    }
+  ]
+}
