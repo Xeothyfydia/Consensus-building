@@ -47482,5 +47482,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDTHAILAND-26OCT28-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b9f40e84a42d4dc34766079b943c129924e13dc0c1e0886406631b6b2dec4563",
+    "criteria_sha256": "e44635959a30286dc1dea49cbf8d7d63abfc09f57539498e52a7b3880ff0641f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-28T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The Bank of Thailand kept its policy rate at 1.00% at the October meeting. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-de276b7a930d",
+        "source_url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20260826-KsecaE98.html",
+        "payload_file": "work/simple_forecasting/verification_sources/de276b7a930ddc9d24068fc0a678929ad4039ddabf0ed720e4c09e698f3cadd0.bin",
+        "payload_sha256": "de276b7a930ddc9d24068fc0a678929ad4039ddabf0ed720e4c09e698f3cadd0",
+        "retrieved_at_utc": "2026-11-27T02:21:05.169082+00:00",
+        "support_quotes": [
+          "26 August 2026",
+          "policy rate at 1.00 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20260826-KsecaE98.html",
+        "publication_date_quote": "26 August 2026",
+        "available_at_utc": "2026-08-27T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The August Bank of Thailand decision maintained the policy rate at 1.00%.",
+        "source_ids": [
+          "fetched-de276b7a930d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c3c18f49cd42",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDTHAILAND-26OCT28-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/c3c18f49cd429c1eb3721eb986a03ffb471acef0d4726fa997f93fd40353670e.bin",
+        "payload_sha256": "c3c18f49cd429c1eb3721eb986a03ffb471acef0d4726fa997f93fd40353670e",
+        "retrieved_at_utc": "2026-11-27T02:21:03.796218+00:00",
+        "support_quotes": [
+          "KXCBDTHAILAND-26OCT28-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-5140f151023e",
+        "source_url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261028-5FWvBPSf.html",
+        "payload_file": "work/simple_forecasting/verification_sources/5140f151023e8a5f707ec99b9efbdf42add1dbbc2c078029a5d72057f79bbbdb.bin",
+        "payload_sha256": "5140f151023e8a5f707ec99b9efbdf42add1dbbc2c078029a5d72057f79bbbdb",
+        "retrieved_at_utc": "2026-11-27T02:21:07.343237+00:00",
+        "support_quotes": [
+          "28 October 2026",
+          "policy rate at 1.00 percent"
+        ]
+      }
+    ],
+    "verified_background": "The August Bank of Thailand decision maintained the policy rate at 1.00%. [fetched-de276b7a930d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDPHILIPPINES-26OCT22-H25P",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d94b3c5407eaf31ac3b5bc01b830cc7b52fb22026eda6418eff3315e47056230",
+    "criteria_sha256": "52a61c05041d17a7d1707e1b8cc94729f1f0945c0fe205b36c27d0fe0acd35ff",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-22T06:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "Kalshi finalized Yes under the above-25-basis-point rule. The UOB report confirms the BSP raised the rate by 50 basis points to 5.50%.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-b4b62f747585",
+        "source_url": "https://www.bsp.gov.ph/SitePages/PriceStability/FullReportMPR/MonetaryPolicyReport-Full-Aug2026.aspx",
+        "payload_file": "work/simple_forecasting/verification_sources/b4b62f747585413b5f21f387c5db15a798dcf4fb6cbe341fa584e2b8e7f97d44.bin",
+        "payload_sha256": "b4b62f747585413b5f21f387c5db15a798dcf4fb6cbe341fa584e2b8e7f97d44",
+        "retrieved_at_utc": "2026-11-27T02:21:49.621524+00:00",
+        "support_quotes": [
+          "27 August 2026",
+          "to 5.0 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bsp.gov.ph/SitePages/PriceStability/FullReportMPR/MonetaryPolicyReport-Full-Aug2026.aspx",
+        "publication_date_quote": "27 August 2026",
+        "available_at_utc": "2026-09-16T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BSP monetary policy report records that the August decision raised the target reverse repurchase rate to 5.0%.",
+        "source_ids": [
+          "fetched-b4b62f747585"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5ab00065b8f2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDPHILIPPINES-26OCT22-H25P",
+        "payload_file": "work/simple_forecasting/verification_sources/5ab00065b8f258a48a4ff63f4b49adc924c261f72f65c28ba5b2b92853b79548.bin",
+        "payload_sha256": "5ab00065b8f258a48a4ff63f4b49adc924c261f72f65c28ba5b2b92853b79548",
+        "retrieved_at_utc": "2026-11-27T02:21:07.795974+00:00",
+        "support_quotes": [
+          "KXCBDPHILIPPINES-26OCT22-H25P",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a8f0af8be41d",
+        "source_url": "https://www.uobgroup.com/assets/web-resources/research/pdf/MN_261023.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a8f0af8be41defd91fa78fc68be5dc6ce1c10fcba5dec42c79bba236bee9a5ba.bin",
+        "payload_sha256": "a8f0af8be41defd91fa78fc68be5dc6ce1c10fcba5dec42c79bba236bee9a5ba",
+        "retrieved_at_utc": "2026-11-27T02:21:53.069289+00:00",
+        "support_quotes": [
+          "22 Oct 2026",
+          "5.50"
+        ]
+      }
+    ],
+    "verified_background": "The BSP monetary policy report records that the August decision raised the target reverse repurchase rate to 5.0%. [fetched-b4b62f747585]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
