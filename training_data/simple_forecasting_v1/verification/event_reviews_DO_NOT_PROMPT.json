@@ -46734,5 +46734,73 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDCHILE-26OCT27-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d160c9a88085f384204b8c01dfb598b2446ad6c68f5f8488d998d326256a5672",
+    "criteria_sha256": "ae2336d578cef1ceb35cd802ad3a35116d858bac471cc4438e21bf033ffe7891",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-27T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The bank announced a policy rate of 4,5% on 27 de octubre de 2026. Against the preceding rate of at 4.5%, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-0e8d65725bf0",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/19957/000110465926112319/tm2624607d1_ex99-d.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/0e8d65725bf01c82e79d3ade2e058f60c1fb4e444677a95b7a4011f550e36dee.bin",
+        "payload_sha256": "0e8d65725bf01c82e79d3ade2e058f60c1fb4e444677a95b7a4011f550e36dee",
+        "retrieved_at_utc": "2026-11-27T01:19:13.950998+00:00",
+        "support_quotes": [
+          "September 8, 2026",
+          "at 4.5%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.sec.gov/Archives/edgar/data/19957/000110465926112319/tm2624607d1_ex99-d.htm",
+        "publication_date_quote": "September 8, 2026",
+        "available_at_utc": "2026-09-30T21:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A public SEC filing dated September 30 recorded that the Central Bank of Chile held its policy rate at 4.5% on September 8.",
+        "source_ids": [
+          "fetched-0e8d65725bf0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-95498b4f5bb3",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDCHILE-26OCT27-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/95498b4f5bb382e61e0ac94bf3f4da91c856c34b01b20140b8af20c6acf76eab.bin",
+        "payload_sha256": "95498b4f5bb382e61e0ac94bf3f4da91c856c34b01b20140b8af20c6acf76eab",
+        "retrieved_at_utc": "2026-11-27T01:12:32.769163+00:00",
+        "support_quotes": [
+          "KXCBDCHILE-26OCT27-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-6cf56833ecb8",
+        "source_url": "https://www.gslb.cndp.cl/web/banco-central/contenido/-/details/prensa/comunicados-rpm/comunicado-reunion-de-politica-monetaria-octubre-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/6cf56833ecb8b64c78f4fec02cec4fb6c56aa23cb1add3c2236148c3f643b634.bin",
+        "payload_sha256": "6cf56833ecb8b64c78f4fec02cec4fb6c56aa23cb1add3c2236148c3f643b634",
+        "retrieved_at_utc": "2026-11-27T01:20:34.281989+00:00",
+        "support_quotes": [
+          "27 de octubre de 2026",
+          "4,5%"
+        ]
+      }
+    ],
+    "verified_background": "A public SEC filing dated September 30 recorded that the Central Bank of Chile held its policy rate at 4.5% on September 8. [fetched-0e8d65725bf0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
