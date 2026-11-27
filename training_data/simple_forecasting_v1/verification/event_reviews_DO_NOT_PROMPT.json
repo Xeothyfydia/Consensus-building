@@ -47822,5 +47822,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXMBAAPPS-26NOV11-T0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b7f1492ed5056063844958e161b08487367efbe7e12799b14ff77b6eadb096f7",
+    "criteria_sha256": "b47e0b8fde28f5ad16728d9b951747926884706413c4dae3587a9c224a6f7099",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-11T12:00:00Z",
+    "target_match_explanation": "The immediately preceding MBA release predates issuance. The first qualifying release uses the published seasonally adjusted weekly change and a strict zero threshold.",
+    "outcome_explanation": "The index rose 6.2% in the qualifying weekly release. The native settlement matches.",
+    "background_sufficiency_explanation": "The dated Realtor.com report documents the previous comparable survey reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-49f57108b8ab",
+        "source_url": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-november-4-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/49f57108b8abe945899c045602e9e4db7952fbacb289802d7aec59a389f53af4.bin",
+        "payload_sha256": "49f57108b8abe945899c045602e9e4db7952fbacb289802d7aec59a389f53af4",
+        "retrieved_at_utc": "2026-11-27T04:17:42.859245+00:00",
+        "support_quotes": [
+          "November 4, 2026",
+          "decreased 1.2% on a seasonally adjusted basis"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-november-4-2026/",
+        "publication_date_quote": "November 4, 2026",
+        "available_at_utc": "2026-11-05T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In the preceding MBA Weekly Applications Survey release, the seasonally adjusted Market Composite Index fell 1.2%, according to Realtor.com’s dated coverage.",
+        "source_ids": [
+          "fetched-49f57108b8ab"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-12f776b7a7b0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMBAAPPS-26NOV11-T0",
+        "payload_file": "work/simple_forecasting/verification_sources/12f776b7a7b089f324e0ac98839bb8f54d42d78013d7e9670daf58be7307e39f.bin",
+        "payload_sha256": "12f776b7a7b089f324e0ac98839bb8f54d42d78013d7e9670daf58be7307e39f",
+        "retrieved_at_utc": "2026-11-27T04:17:41.618415+00:00",
+        "support_quotes": [
+          "KXMBAAPPS-26NOV11-T0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-3b1dba833640",
+        "source_url": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-november-11-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/3b1dba833640dc4cfb73ddd55f270f0be47fa36539cb30460ae62244e2e590c4.bin",
+        "payload_sha256": "3b1dba833640dc4cfb73ddd55f270f0be47fa36539cb30460ae62244e2e590c4",
+        "retrieved_at_utc": "2026-11-27T04:17:44.084666+00:00",
+        "support_quotes": [
+          "November 11, 2026",
+          "increased 6.2% on a seasonally adjusted basis"
+        ]
+      }
+    ],
+    "verified_background": "In the preceding MBA Weekly Applications Survey release, the seasonally adjusted Market Composite Index fell 1.2%, according to Realtor.com’s dated coverage. [fetched-49f57108b8ab]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXMBAAPPS-26NOV18-T0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "211c09cfb7114da60dd4f842d389e7f973b8dcda254fc59f589ca0deabc5d4c6",
+    "criteria_sha256": "904e36ebe1c22beb6c0991d2ef85cf6a335538e4db67cb87a0fcfd0d127d9e6c",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-18T12:00:00Z",
+    "target_match_explanation": "The immediately preceding MBA release predates issuance. The first qualifying release uses the published seasonally adjusted weekly change and a strict zero threshold.",
+    "outcome_explanation": "The index fell 2.3% in the qualifying weekly release. The native settlement matches.",
+    "background_sufficiency_explanation": "The dated Realtor.com report documents the previous comparable survey reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-3b1dba833640",
+        "source_url": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-november-11-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/3b1dba833640dc4cfb73ddd55f270f0be47fa36539cb30460ae62244e2e590c4.bin",
+        "payload_sha256": "3b1dba833640dc4cfb73ddd55f270f0be47fa36539cb30460ae62244e2e590c4",
+        "retrieved_at_utc": "2026-11-27T04:17:44.084666+00:00",
+        "support_quotes": [
+          "November 11, 2026",
+          "increased 6.2% on a seasonally adjusted basis"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-november-11-2026/",
+        "publication_date_quote": "November 11, 2026",
+        "available_at_utc": "2026-11-12T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In the preceding MBA Weekly Applications Survey release, the seasonally adjusted Market Composite Index rose 6.2%, according to Realtor.com’s dated coverage.",
+        "source_ids": [
+          "fetched-3b1dba833640"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3f30f3db7a0a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMBAAPPS-26NOV18-T0",
+        "payload_file": "work/simple_forecasting/verification_sources/3f30f3db7a0a25ba56bad0dbad6c675ff18eeab44a820ce39dfcfd75dc3b2072.bin",
+        "payload_sha256": "3f30f3db7a0a25ba56bad0dbad6c675ff18eeab44a820ce39dfcfd75dc3b2072",
+        "retrieved_at_utc": "2026-11-27T04:17:44.388378+00:00",
+        "support_quotes": [
+          "KXMBAAPPS-26NOV18-T0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-0c24d9c9d384",
+        "source_url": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-movember-18-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/0c24d9c9d3842ca5a5bf622dc9d0b1afc05d95315a083e44fd1373227c9d7866.bin",
+        "payload_sha256": "0c24d9c9d3842ca5a5bf622dc9d0b1afc05d95315a083e44fd1373227c9d7866",
+        "retrieved_at_utc": "2026-11-27T04:17:45.331352+00:00",
+        "support_quotes": [
+          "November 18, 2026",
+          "decreased 2.3% on a seasonally adjusted basis"
+        ]
+      }
+    ],
+    "verified_background": "In the preceding MBA Weekly Applications Survey release, the seasonally adjusted Market Composite Index rose 6.2%, according to Realtor.com’s dated coverage. [fetched-3b1dba833640]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXMBAAPPS-26NOV25-T0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "57b01f57cb8ce6d0e08dc955fae84e85a0d9f55ddca8f6c03a963e2fd3799007",
+    "criteria_sha256": "904e36ebe1c22beb6c0991d2ef85cf6a335538e4db67cb87a0fcfd0d127d9e6c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-25T12:00:00Z",
+    "target_match_explanation": "The immediately preceding MBA release predates issuance. The first qualifying release uses the published seasonally adjusted weekly change and a strict zero threshold.",
+    "outcome_explanation": "The index rose 6.1% in the qualifying weekly release. The native settlement matches.",
+    "background_sufficiency_explanation": "The dated Realtor.com report documents the previous comparable survey reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-0c24d9c9d384",
+        "source_url": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-movember-18-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/0c24d9c9d3842ca5a5bf622dc9d0b1afc05d95315a083e44fd1373227c9d7866.bin",
+        "payload_sha256": "0c24d9c9d3842ca5a5bf622dc9d0b1afc05d95315a083e44fd1373227c9d7866",
+        "retrieved_at_utc": "2026-11-27T04:17:45.331352+00:00",
+        "support_quotes": [
+          "November 18, 2026",
+          "decreased 2.3% on a seasonally adjusted basis"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-movember-18-2026/",
+        "publication_date_quote": "November 18, 2026",
+        "available_at_utc": "2026-11-19T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In the preceding MBA Weekly Applications Survey release, the seasonally adjusted Market Composite Index fell 2.3%, according to Realtor.com’s dated coverage.",
+        "source_ids": [
+          "fetched-0c24d9c9d384"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b6241195b581",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMBAAPPS-26NOV25-T0",
+        "payload_file": "work/simple_forecasting/verification_sources/b6241195b581bfa2911d97e6f92a625821cc7e52cb1f413d75d6f84bf94bfef1.bin",
+        "payload_sha256": "b6241195b581bfa2911d97e6f92a625821cc7e52cb1f413d75d6f84bf94bfef1",
+        "retrieved_at_utc": "2026-11-27T04:17:45.842134+00:00",
+        "support_quotes": [
+          "KXMBAAPPS-26NOV25-T0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b16030e5586b",
+        "source_url": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-november-25-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/b16030e5586b03102275ccaca3c2fd185414093b0b39d06f3a804948db96fb93.bin",
+        "payload_sha256": "b16030e5586b03102275ccaca3c2fd185414093b0b39d06f3a804948db96fb93",
+        "retrieved_at_utc": "2026-11-27T04:17:46.788975+00:00",
+        "support_quotes": [
+          "November 25, 2026",
+          "increased 6.1% on a seasonally adjusted basis"
+        ]
+      }
+    ],
+    "verified_background": "In the preceding MBA Weekly Applications Survey release, the seasonally adjusted Market Composite Index fell 2.3%, according to Realtor.com’s dated coverage. [fetched-0c24d9c9d384]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
