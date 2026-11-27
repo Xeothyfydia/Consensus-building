@@ -47006,5 +47006,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDPOLAND-26OCT07-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b69c206795a884659ba3b6cf9fa5471c11ace2d6c99b40e59ee9d31d625350b8",
+    "criteria_sha256": "205631895c23b7bbea101abbb609f01b395f7ae0f11a60345ccb890a6e2744b5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-07T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "Kalshi finalized Yes under the hold rule. Dated ING coverage corroborates the unchanged reference rate at 3.75%.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-65b1897ace1f",
+        "source_url": "https://think.ing.com/downloads/pdf/article/cee-cca-week-ahead-polish-rate-decision-and-inflation-data-from-hungary-and-turkey",
+        "payload_file": "work/simple_forecasting/verification_sources/65b1897ace1fddf9226954d22976478f71d23268f7e3eef86bd1fbe09eae9de0.bin",
+        "payload_sha256": "65b1897ace1fddf9226954d22976478f71d23268f7e3eef86bd1fbe09eae9de0",
+        "retrieved_at_utc": "2026-11-27T01:59:24.361625+00:00",
+        "support_quotes": [
+          "2 October 2026",
+          "3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://think.ing.com/downloads/pdf/article/cee-cca-week-ahead-polish-rate-decision-and-inflation-data-from-hungary-and-turkey",
+        "publication_date_quote": "2 October 2026",
+        "available_at_utc": "2026-10-03T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Contemporaneous ING coverage put the National Bank of Poland reference rate at 3.75% before the decision.",
+        "source_ids": [
+          "fetched-65b1897ace1f"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d5e1459d951e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDPOLAND-26OCT07-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/d5e1459d951e7f5c4cd8154ebccac79ac3f87ec3fa72069b86308c2784f1c095.bin",
+        "payload_sha256": "d5e1459d951e7f5c4cd8154ebccac79ac3f87ec3fa72069b86308c2784f1c095",
+        "retrieved_at_utc": "2026-11-27T01:59:22.036695+00:00",
+        "support_quotes": [
+          "KXCBDPOLAND-26OCT07-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-659c40df6ef8",
+        "source_url": "https://think.ing.com/downloads/pdf/article/polish-mpc-remains-patient-and-keeps-policy-rates-on-hold-in-october",
+        "payload_file": "work/simple_forecasting/verification_sources/659c40df6ef81a97d03e97fe9758ad20763bd8b2088bf895adc7c4b169ab905c.bin",
+        "payload_sha256": "659c40df6ef81a97d03e97fe9758ad20763bd8b2088bf895adc7c4b169ab905c",
+        "retrieved_at_utc": "2026-11-27T01:59:25.351010+00:00",
+        "support_quotes": [
+          "7 October 2026",
+          "3.75%"
+        ]
+      }
+    ],
+    "verified_background": "Contemporaneous ING coverage put the National Bank of Poland reference rate at 3.75% before the decision. [fetched-65b1897ace1f]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDPOLAND-26NOV04-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "98d8792a897befdaae79a1a98812088b3a1180bb38bace21bc158c4dbbb8214d",
+    "criteria_sha256": "191f8b4b4a267c4b4323f0287a9922aec017b5fa857776ecdc2b69d852602175",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-04T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "Kalshi finalized Yes under the hold rule. Dated ING coverage corroborates the unchanged reference rate at 3.75%.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-659c40df6ef8",
+        "source_url": "https://think.ing.com/downloads/pdf/article/polish-mpc-remains-patient-and-keeps-policy-rates-on-hold-in-october",
+        "payload_file": "work/simple_forecasting/verification_sources/659c40df6ef81a97d03e97fe9758ad20763bd8b2088bf895adc7c4b169ab905c.bin",
+        "payload_sha256": "659c40df6ef81a97d03e97fe9758ad20763bd8b2088bf895adc7c4b169ab905c",
+        "retrieved_at_utc": "2026-11-27T01:59:25.351010+00:00",
+        "support_quotes": [
+          "7 October 2026",
+          "3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://think.ing.com/downloads/pdf/article/polish-mpc-remains-patient-and-keeps-policy-rates-on-hold-in-october",
+        "publication_date_quote": "7 October 2026",
+        "available_at_utc": "2026-10-08T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Contemporaneous ING coverage put the National Bank of Poland reference rate at 3.75% before the decision.",
+        "source_ids": [
+          "fetched-659c40df6ef8"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6bca562fc0cc",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDPOLAND-26NOV04-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/6bca562fc0cc0ccc0eac4b7f74f5d5e79edc912d79f194d7b262d8ce5c8113f5.bin",
+        "payload_sha256": "6bca562fc0cc0ccc0eac4b7f74f5d5e79edc912d79f194d7b262d8ce5c8113f5",
+        "retrieved_at_utc": "2026-11-27T01:59:51.853847+00:00",
+        "support_quotes": [
+          "KXCBDPOLAND-26NOV04-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-07620ca0943c",
+        "source_url": "https://think.ing.com/downloads/pdf/article/national-bank-of-poland-holds-rates-despite-higher-2027-inflation-forecast",
+        "payload_file": "work/simple_forecasting/verification_sources/07620ca0943c34c6ed22ded77491161381536584aaeaa9b87f4a782457f51b44.bin",
+        "payload_sha256": "07620ca0943c34c6ed22ded77491161381536584aaeaa9b87f4a782457f51b44",
+        "retrieved_at_utc": "2026-11-27T01:59:53.854041+00:00",
+        "support_quotes": [
+          "4 November 2026",
+          "3.75%"
+        ]
+      }
+    ],
+    "verified_background": "Contemporaneous ING coverage put the National Bank of Poland reference rate at 3.75% before the decision. [fetched-659c40df6ef8]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
