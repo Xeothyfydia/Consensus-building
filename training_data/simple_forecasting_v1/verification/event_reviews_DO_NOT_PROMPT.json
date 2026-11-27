@@ -48706,5 +48706,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26NOV22-A2.45",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "27857143ba493bbf4fe9702015cb1c5e8d66dfea7df72d7422986882862692e7",
+    "criteria_sha256": "06ecafed775f2f0ff81b40d1029b5e41012be7c8620c3020c7fdc4da1b54fda0",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-22T00:00:00Z",
+    "target_match_explanation": "The native contract names the statistic, reference week and strict threshold; the supporting source matches those terms.",
+    "outcome_explanation": "The seven TSA counts mirrored by Passenger Index sum to 17,190,250, or 2,455,750 per day. That exceeds 2.45 million and agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "Dated reporting supplies relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-dd65831001e8",
+        "source_url": "https://travelmarketnews.com/thanksgiving-2026-travel-forecast-aaa-airlines-tsa-november-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/dd65831001e8ef99bda15bb0f8f881c3a33f53aafdd15209733ce61f2b55c301.bin",
+        "payload_sha256": "dd65831001e8ef99bda15bb0f8f881c3a33f53aafdd15209733ce61f2b55c301",
+        "retrieved_at_utc": "2026-11-27T06:07:26.016153+00:00",
+        "support_quotes": [
+          "20 Nov 2026",
+          "TSA screenings to 18 November are 0.8% below 2025"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://travelmarketnews.com/thanksgiving-2026-travel-forecast-aaa-airlines-tsa-november-2026",
+        "publication_date_quote": "20 Nov 2026",
+        "available_at_utc": "2026-11-20T01:22:23Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On November 20, Travel Market News reported that nationwide TSA screenings for 2026 through November 18 were 0.8% below the comparable 2025 period.",
+        "source_ids": [
+          "fetched-dd65831001e8"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f19c24d6eb91",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26NOV22-A2.45",
+        "payload_file": "work/simple_forecasting/verification_sources/f19c24d6eb910f459bc9e05660090b89c46bc1c5677010f4ccc8f4786488577a.bin",
+        "payload_sha256": "f19c24d6eb910f459bc9e05660090b89c46bc1c5677010f4ccc8f4786488577a",
+        "retrieved_at_utc": "2026-11-27T06:07:23.731469+00:00",
+        "support_quotes": [
+          "KXTSAW-26NOV22-A2.45",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2570924,1956731,2126817,2609107,2778663,2516596,2631412"
+        ]
+      }
+    ],
+    "verified_background": "On November 20, Travel Market News reported that nationwide TSA screenings for 2026 through November 18 were 0.8% below the comparable 2025 period. [fetched-dd65831001e8]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNFCI-26NOV25-T-0.46",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fefba7b9d6fdc65ab9555e4d165ee4c70c75e498f4a28ba9de15c0a160076e0c",
+    "criteria_sha256": "5942c33dacb24f7f3a3011a0303444bcb1e6a0dfca77bee4b8f11001b29d2fc2",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-25T13:30:00Z",
+    "target_match_explanation": "The native contract names the statistic, reference week and strict threshold; the supporting source matches those terms.",
+    "outcome_explanation": "A November 25 data summary reports the headline November 20 reading at approximately −0.44, above −0.46. The native first-release market settled Yes.",
+    "background_sufficiency_explanation": "Dated reporting supplies relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-4bd772612c66",
+        "source_url": "https://www.marketreview.com/news/chicago-fed-financial-conditions-index/",
+        "payload_file": "work/simple_forecasting/verification_sources/4bd772612c66316c6bedf31a5be7b239388ab225a415717f4689e34e5de21a15.bin",
+        "payload_sha256": "4bd772612c66316c6bedf31a5be7b239388ab225a415717f4689e34e5de21a15",
+        "retrieved_at_utc": "2026-11-27T06:07:56.106558+00:00",
+        "support_quotes": [
+          "November 12, 2026",
+          "at about minus 0.46 for the week ended November 6"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.marketreview.com/news/chicago-fed-financial-conditions-index/",
+        "publication_date_quote": "November 12, 2026",
+        "available_at_utc": "2026-11-13T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On November 12, MarketReview reported that the Chicago Fed headline NFCI was about −0.46 for the week ending November 6. A reading below zero denotes looser-than-average financial conditions.",
+        "source_ids": [
+          "fetched-4bd772612c66"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a54d24644a3e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFCI-26NOV25-T-0.46",
+        "payload_file": "work/simple_forecasting/verification_sources/a54d24644a3e05f79b0fa19ea42a5a285b787c91155ec9ae8467eed86f216697.bin",
+        "payload_sha256": "a54d24644a3e05f79b0fa19ea42a5a285b787c91155ec9ae8467eed86f216697",
+        "retrieved_at_utc": "2026-11-27T06:07:55.147662+00:00",
+        "support_quotes": [
+          "KXNFCI-26NOV25-T-0.46",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ee1a17f6efa1",
+        "source_url": "https://plainvitals.com/economy/pillar/financial_conditions",
+        "payload_file": "work/simple_forecasting/verification_sources/ee1a17f6efa141a97f8f1503353e344c685e195dcaedf965eaa672ec3f7abe6f.bin",
+        "payload_sha256": "ee1a17f6efa141a97f8f1503353e344c685e195dcaedf965eaa672ec3f7abe6f",
+        "retrieved_at_utc": "2026-11-27T06:07:57.244418+00:00",
+        "support_quotes": [
+          "National Financial Conditions Index is new and was -0.44 in the week of November 20",
+          "Written November 25, 2026"
+        ]
+      }
+    ],
+    "verified_background": "On November 12, MarketReview reported that the Chicago Fed headline NFCI was about −0.46 for the week ending November 6. A reading below zero denotes looser-than-average financial conditions. [fetched-4bd772612c66]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
