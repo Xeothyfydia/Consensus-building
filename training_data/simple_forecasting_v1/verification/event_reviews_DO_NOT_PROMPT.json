@@ -47618,5 +47618,73 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONCHINA-26MAR19-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3e6abaa0e8b14c22a7aeb6de8e236b0da020a875481124dae2ee287cda0e4113",
+    "criteria_sha256": "03b733eff2a9fbf3c18a8ecd62b422a635fb387f0a6e00f815de796eaa2408be",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-03-20T00:00:00Z",
+    "target_match_explanation": "The native contract concerns the March rate announcement and closed at 00:59 UTC on March 20, one minute before the scheduled LPR release. Both published LPR tenors were unchanged.",
+    "outcome_explanation": "Kalshi finalized the native hold contract Yes. The official March announcement kept the one-year loan prime rate at 3.0% and the over-five-year rate at 3.5%.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-750bfc2dcf52",
+        "source_url": "https://www.chinamoney.com.cn/chinese/rdgz/20260224/3285699.html",
+        "payload_file": "work/simple_forecasting/verification_sources/750bfc2dcf52891998816f824b2e28606153347e1cbb9c500c4d5cb7334029f3.bin",
+        "payload_sha256": "750bfc2dcf52891998816f824b2e28606153347e1cbb9c500c4d5cb7334029f3",
+        "retrieved_at_utc": "2026-11-27T03:13:57.490170+00:00",
+        "support_quotes": [
+          "2026-02-24 09:00",
+          "1年期LPR为 3.0 %"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.chinamoney.com.cn/chinese/rdgz/20260224/3285699.html",
+        "publication_date_quote": "2026-02-24 09:00",
+        "available_at_utc": "2026-02-25T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The February official notice reported the one-year loan prime rate at 3.0% and the over-five-year rate at 3.5%.",
+        "source_ids": [
+          "fetched-750bfc2dcf52"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5ce20e36fb4a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONCHINA-26MAR19-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/5ce20e36fb4ab8f3148bb77abde259f3ff184b183717136c3ce4de8bcf4b28b7.bin",
+        "payload_sha256": "5ce20e36fb4ab8f3148bb77abde259f3ff184b183717136c3ce4de8bcf4b28b7",
+        "retrieved_at_utc": "2026-11-27T03:13:54.730705+00:00",
+        "support_quotes": [
+          "KXCBDECISIONCHINA-26MAR19-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-25b64b21f0df",
+        "source_url": "https://www.chinamoney.com.cn/chinese/rdgz/20260320/3301473.html",
+        "payload_file": "work/simple_forecasting/verification_sources/25b64b21f0df5075f8d83cb98c3ca44791910a27c30df272926d3d6f6be673eb.bin",
+        "payload_sha256": "25b64b21f0df5075f8d83cb98c3ca44791910a27c30df272926d3d6f6be673eb",
+        "retrieved_at_utc": "2026-11-27T03:13:59.924800+00:00",
+        "support_quotes": [
+          "2026-03-20 09:00",
+          "1年期LPR为 3. 0 %"
+        ]
+      }
+    ],
+    "verified_background": "The February official notice reported the one-year loan prime rate at 3.0% and the over-five-year rate at 3.5%. [fetched-750bfc2dcf52]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
