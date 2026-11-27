@@ -48026,5 +48026,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXHEALTHCOST-26OCT30-T7.5",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7aec12b5103bb2bc426f90f4b1c516146401d74f0c8329f2a6bf4312ea65437b",
+    "criteria_sha256": "8aa671db978a01428b1a5c11998aae03ce3e935369e6dee11f3fb7caf2e580bb",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-30T12:30:00Z",
+    "target_match_explanation": "The native contract specifies the first release of the named data series and a strict threshold.",
+    "outcome_explanation": "BLS reported 6.4% in the 12 months ending September, below 7.5%. The native settlement matches.",
+    "background_sufficiency_explanation": "The preceding dated official release supplies related pre-cutoff evidence.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-d4021f331388",
+        "source_url": "https://www.bls.gov/news.release/archives/eci_07312026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/d4021f33138815f15490a41091fb22012306e99b02fd6bf21b99f2e54a531b12.bin",
+        "payload_sha256": "d4021f33138815f15490a41091fb22012306e99b02fd6bf21b99f2e54a531b12",
+        "retrieved_at_utc": "2026-11-27T04:23:30.309929+00:00",
+        "support_quotes": [
+          "July 31, 2026",
+          "Health benefits - - 5.8 5.7 6.0"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bls.gov/news.release/archives/eci_07312026.htm",
+        "publication_date_quote": "July 31, 2026",
+        "available_at_utc": "2026-08-01T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The BLS Employment Cost Index showed that private-industry health-benefit costs rose 6.0% in the year ending June 2026, before seasonal adjustment.",
+        "source_ids": [
+          "fetched-d4021f331388"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b3ecdc862684",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXHEALTHCOST-26OCT30-T7.5",
+        "payload_file": "work/simple_forecasting/verification_sources/b3ecdc862684fc05cf87c7a953032a2c13503bdc1185c11fc7c760f9ad10da96.bin",
+        "payload_sha256": "b3ecdc862684fc05cf87c7a953032a2c13503bdc1185c11fc7c760f9ad10da96",
+        "retrieved_at_utc": "2026-11-27T04:23:29.537333+00:00",
+        "support_quotes": [
+          "KXHEALTHCOST-26OCT30-T7.5",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-d3534aca008f",
+        "source_url": "https://www.bls.gov/news.release/archives/eci_10302026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/d3534aca008fc8a9e88b1bf73b37a362fbcff381cc5ae024ed10204162eb4140.bin",
+        "payload_sha256": "d3534aca008fc8a9e88b1bf73b37a362fbcff381cc5ae024ed10204162eb4140",
+        "retrieved_at_utc": "2026-11-27T04:23:30.446342+00:00",
+        "support_quotes": [
+          "October 30, 2026",
+          "Health benefits - - 6.1 6.0 6.4"
+        ]
+      }
+    ],
+    "verified_background": "The BLS Employment Cost Index showed that private-industry health-benefit costs rose 6.0% in the year ending June 2026, before seasonal adjustment. [fetched-d4021f331388]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAUTODELQ-26NOV03-T6.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b8e89f2a192c7cb69a2aef948de861dd57fc9de87becd9e4b9dad8f236ca232e",
+    "criteria_sha256": "49da1d76afd54efa2a273d9c499f024b8e4b51a501c4b4d5e24b734fbbde13eb",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-10T16:00:00Z",
+    "target_match_explanation": "The native contract specifies the first release of the named data series and a strict threshold.",
+    "outcome_explanation": "The reported Q3 share of auto loan balances at least 90 days delinquent was 5.66%, below 6.2%. The market remained open until the November 10 release despite the original date in its ticker. The native settlement matches.",
+    "background_sufficiency_explanation": "The preceding dated official release supplies related pre-cutoff evidence.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-70d3a04d50c8",
+        "source_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20260811",
+        "payload_file": "work/simple_forecasting/verification_sources/70d3a04d50c87c61fcc826adaf2a95888c5fcb78236c5e418ad6f8da66a787f8.bin",
+        "payload_sha256": "70d3a04d50c87c61fcc826adaf2a95888c5fcb78236c5e418ad6f8da66a787f8",
+        "retrieved_at_utc": "2026-11-27T04:23:31.817030+00:00",
+        "support_quotes": [
+          "August 11, 2026",
+          "Auto Loan Debt 2.93% 3.00%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.newyorkfed.org/newsevents/news/research/2026/20260811",
+        "publication_date_quote": "August 11, 2026",
+        "available_at_utc": "2026-08-12T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The New York Fed reported that the quarterly flow into serious delinquency for auto loan balances increased from 2.93% in Q1 to 3.00% in Q2. The contract concerns the share of balances already seriously delinquent.",
+        "source_ids": [
+          "fetched-70d3a04d50c8"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6a550316d327",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAUTODELQ-26NOV03-T6.2",
+        "payload_file": "work/simple_forecasting/verification_sources/6a550316d32714bd9d11f7c7fdb6ea95e38dff672ee72ddbda3c2f169980ef15.bin",
+        "payload_sha256": "6a550316d32714bd9d11f7c7fdb6ea95e38dff672ee72ddbda3c2f169980ef15",
+        "retrieved_at_utc": "2026-11-27T04:23:31.112222+00:00",
+        "support_quotes": [
+          "KXAUTODELQ-26NOV03-T6.2",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "5.66%",
+          "Auto-loan balances 90+ days delinquent"
+        ]
+      }
+    ],
+    "verified_background": "The New York Fed reported that the quarterly flow into serious delinquency for auto loan balances increased from 2.93% in Q1 to 3.00% in Q2. The contract concerns the share of balances already seriously delinquent. [fetched-70d3a04d50c8]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
