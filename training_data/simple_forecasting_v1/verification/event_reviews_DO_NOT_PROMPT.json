@@ -46666,5 +46666,73 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONINDIA-26JUN05-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1b0d8b24adcb45648dafa6a5e8daa47d3152fdecba10cf79dd18e4bc7ecd511d",
+    "criteria_sha256": "e8e78a684b397ff37aa253a62551b4a09c740f215fa710568f02a51192e213f8",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-05T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The bank announced a policy rate of 5.25 per cent on June 3 to 5, 2026. Against the preceding rate of 5.25 per cent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-6a533026720d",
+        "source_url": "https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/scripts/BS_ViewBulletin.aspx?Id=24104",
+        "payload_file": "work/simple_forecasting/verification_sources/6a533026720d4398f36794d6ab45a3201e802647fb8f5b3d1db5b775662b5076.bin",
+        "payload_sha256": "6a533026720d4398f36794d6ab45a3201e802647fb8f5b3d1db5b775662b5076",
+        "retrieved_at_utc": "2026-11-27T01:12:05.574287+00:00",
+        "support_quotes": [
+          "April 6 to 8, 2026",
+          "5.25 per cent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/scripts/BS_ViewBulletin.aspx?Id=24104",
+        "publication_date_quote": "April 6 to 8, 2026",
+        "available_at_utc": "2026-05-01T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Reserve Bank of India held or set its policy rate at 5.25 per cent in its preceding meeting.",
+        "source_ids": [
+          "fetched-6a533026720d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-36f8d1aebabd",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONINDIA-26JUN05-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/36f8d1aebabd4d549585ef267d2694c5d1fafbc6a5e572c7f7ceb948ea5a469b.bin",
+        "payload_sha256": "36f8d1aebabd4d549585ef267d2694c5d1fafbc6a5e572c7f7ceb948ea5a469b",
+        "retrieved_at_utc": "2026-11-27T01:12:03.603387+00:00",
+        "support_quotes": [
+          "KXCBDECISIONINDIA-26JUN05-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-8ab027cd686f",
+        "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62863",
+        "payload_file": "work/simple_forecasting/verification_sources/8ab027cd686f977854f54d82b98f2cbfe0461e2ddf5e1c4d0c94d38e7237a103.bin",
+        "payload_sha256": "8ab027cd686f977854f54d82b98f2cbfe0461e2ddf5e1c4d0c94d38e7237a103",
+        "retrieved_at_utc": "2026-11-27T01:12:07.307067+00:00",
+        "support_quotes": [
+          "June 3 to 5, 2026",
+          "5.25 per cent"
+        ]
+      }
+    ],
+    "verified_background": "The Reserve Bank of India held or set its policy rate at 5.25 per cent in its preceding meeting. [fetched-6a533026720d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
