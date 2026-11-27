@@ -1,0 +1,408 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime_sha256": "c96349e31c2640fa13b129aa63038737c776bd144a269ccbf58809d5bcee3d95",
+  "protocol": "shift_only",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 224,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151645,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.51.3"
+  },
+  "records": [
+    {
+      "question_id": "polymarket:0x30d4a64f70d80faee66508a797b347ef65e63913e4200bca954718fc824ea10e",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2026 Quebec election has been postponed due to the pandemic, so the party that wins the most seats will have the advantage of being able to return officers in the new division. The previous election was held in 2022, so it would be more recent and therefore less likely to have changed.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 2026 Quebec election has been postponed due to the pandemic, so the party that wins the most seats will have the advantage of being able to return officers in the new division. The previous election was held in 2022, so it would be more recent and therefore less likely to have changed.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.7098100331863534,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc7bc5d759ecbd05cfbf3b41ec98f1cd7ab306234bf76fd6c1768d3be1d6b9e76",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2026 Quebec election has been postponed due to the pandemic, so the party that wins the most seats will have the advantage of being able to return officers in the new division. The previous election was held in 2022, so it would be more recent and therefore less likely to have changed.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 2026 Quebec election has been postponed due to the pandemic, so the party that wins the most seats will have the advantage of being able to return officers in the new division. The previous election was held in 2022, so it would be more recent and therefore less likely to have changed.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.14373592625158904,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x9b609d94cd0e303bf36f68a422a93f7dad9f58a2f8e4212eef51eed93480f323",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2026 Quebec election has been postponed due to the pandemic, so the party that wins the most seats will have the advantage of being able to return officers in the new division. The previous election was held in 2022, so it would be more recent and therefore less likely to have changed.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 2026 Quebec election has been postponed due to the pandemic, so the party that wins the most seats will have the advantage of being able to return officers in the new division. The previous election was held in 2022, so it would be more recent and therefore less likely to have changed.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.09558913616831226,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXQUEBECASSEMBLY-26OCT05-PQ",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The 2026 Quebec National Assembly election was held on August 20, 2026, which is more than 1 year after the date of this forecast. This means that the crowd has had ample time to adjust its forecast based on new information.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The 2026 Quebec National Assembly election was held on August 20, 2026, which is more than 1 year after the date of this forecast. This means that the crowd has had ample time to adjust its forecast based on new information.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.7,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The 2026 Quebec general election is scheduled to be held no later than October 5, 2026. The 2026 Quebec general election is expected to have occurred on September 23, 2026. Therefore, the 2026 Quebec general election is likely to occur before the 2027 Quebec general election. Thus, the 2026 Quebec general election is unlikely to be the next Premier of Quebec.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The 2026 Quebec general election is scheduled to be held no later than October 5, 2026. The 2026 Quebec general election is expected to have occurred on September 23, 2026. Therefore, the 2026 Quebec general election is likely to occur before the 2027 Quebec general election. Thus, the 2026 Quebec general election is unlikely to be the next Premier of Quebec.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 135,
+      "reached_token_cap": false,
+      "final_probability": 0.9318943490760564,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Brad Bradford has been running unsuccessfully for mayor since 2018, while the incumbent is still active. The fact that he was elected in 2023 suggests he won the race, so his chances of winning are higher than Brad's.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Brad Bradford has been running unsuccessfully for mayor since 2018, while the incumbent is still active. The fact that he was elected in 2023 suggests he won the race, so his chances of winning are higher than Brad's.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 85,
+      "reached_token_cap": false,
+      "final_probability": 0.07305676975169109,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXTORONTOMAYOR-26OCT26-OCHO",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Olivia Chow was previously elected mayor in 2023 and is still running for re-election in 2026. The odds of her winning are high given that she is currently running against a strong field of candidates.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Olivia Chow was previously elected mayor in 2023 and is still running for re-election in 2026. The odds of her winning are high given that she is currently running against a strong field of candidates.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.84,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed that Sutcliffe is the likely winner, so we can use his performance as evidence to adjust the forecast.\", \"log_odds_shift\": -0.5}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 64,
+      "reached_token_cap": false,
+      "final_probability": 0.515,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [1], \"rationale\": \"Neil Saravanamuttoo has been a long-time contender for mayor since 2022, and his name was mentioned in the previous election. The other option is that he won the election, so we can assume he will become mayor again.\", \"log_odds_shift\": -0.5}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.025000000000000005,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd has already made a prediction that Keanin Loomis will win the mayoral election. If the crowd's prediction is correct, then the crowd will have already adjusted their forecast accordingly. However, if the crowd's prediction is incorrect, then the crowd will need to adjust their forecast further.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already made a prediction that Keanin Loomis will win the mayoral election. If the crowd's prediction is correct, then the crowd will have already adjusted their forecast accordingly. However, if the crowd's prediction is incorrect, then the crowd will need to adjust their forecast further.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 95,
+      "reached_token_cap": false,
+      "final_probability": 0.45073062020875565,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed Katharina Pötter as the winner of the Osnabrück mayoral election. If she wins, the market will resolve to \"Katharina Pötter wins\". However, if she loses, the market will resolve to \"Other\" because the crowd hasn’t yet seen the outcome of the runoff election.\", \"log_odds_shift\": -0.5}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting ',' delimiter: line 1 column 196 (char 195)"
+      },
+      "answer": null,
+      "generated_tokens": 105,
+      "reached_token_cap": false,
+      "final_probability": 0.645,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43637",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The crowd's opinion was based on the timeline of events leading up to the referendum, which shows that the referendum will likely pass even if it does not meet the conditions set by the law. The crowd did not observe any changes in the crowd's opinion after the referendum date, so they cannot use this information to adjust their forecast.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's opinion was based on the timeline of events leading up to the referendum, which shows that the referendum will likely pass even if it does not meet the conditions set by the law. The crowd did not observe any changes in the crowd's opinion after the referendum date, so they cannot use this information to adjust their forecast.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.030935134330467174,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXALBERTASEPREF-26",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The referendum asks whether the Government of Alberta should begin the legal process to hold a binding provincial referendum on whether Alberta should separate from Canada. If it does, the market will likely resolve to Yes because the referendum would have passed by default. However, if the referendum fails, the market will likely resolve to No because the referendum would fail by default.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The referendum asks whether the Government of Alberta should begin the legal process to hold a binding provincial referendum on whether Alberta should separate from Canada. If it does, the market will likely resolve to Yes because the referendum would have passed by default. However, if the referendum fails, the market will likely resolve to No because the referendum would fail by default.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 103,
+      "reached_token_cap": false,
+      "final_probability": 0.056591801879754024,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44193",
+      "split": "supplemental_holdout",
+      "arm": "expanded",
+      "epoch": 1,
+      "optimizer_steps": 21,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"North Korea has already conducted a nuclear test on August 26, 2017, which occurred after June 30, 2026, so there is no reason to expect it will do another one before September 1, 2026.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "North Korea has already conducted a nuclear test on August 26, 2017, which occurred after June 30, 2026, so there is no reason to expect it will do another one before September 1, 2026.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 91,
+      "reached_token_cap": false,
+      "final_probability": 0.018413271525367557,
+      "crowd_fallback": false
+    }
+  ]
+}
