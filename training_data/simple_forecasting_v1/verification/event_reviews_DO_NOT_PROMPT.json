@@ -47686,5 +47686,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KX30YMORTW-26NOV19-T7.27",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b66cf13351691f7cf5619884fde4dba030fb035da20793356c3537a6bff57089",
+    "criteria_sha256": "fa8ac5b8282246aac03d26a35867247fccfb4afb25aafe188b5c3cbe79464d4d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-19T00:00:00Z",
+    "target_match_explanation": "The native contract specifies the dated Freddie Mac weekly first release and a strict threshold.",
+    "outcome_explanation": "The first Freddie Mac reading was 7.28%, above 7.27%. The native settlement matches.",
+    "background_sufficiency_explanation": "The preceding dated survey release supplies the comparable weekly reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f3aae290e6a0",
+        "source_url": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-decline-fourth-consecutive-week-711",
+        "payload_file": "work/simple_forecasting/verification_sources/f3aae290e6a0dee21a8808c30d595a84d7c3064bb8329fdcb50457d5caea35e2.bin",
+        "payload_sha256": "f3aae290e6a0dee21a8808c30d595a84d7c3064bb8329fdcb50457d5caea35e2",
+        "retrieved_at_utc": "2026-11-27T03:23:24.137341+00:00",
+        "support_quotes": [
+          "November 12, 2026",
+          "7.11%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-decline-fourth-consecutive-week-711",
+        "publication_date_quote": "November 12, 2026",
+        "available_at_utc": "2026-11-13T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Freddie Mac’s previous Primary Mortgage Market Survey reported that the U.S. 30-year fixed-rate mortgage averaged 7.11%. This contract concerns its next weekly reading.",
+        "source_ids": [
+          "fetched-f3aae290e6a0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-78c8dba4192e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KX30YMORTW-26NOV19-T7.27",
+        "payload_file": "work/simple_forecasting/verification_sources/78c8dba4192eec2c9025cb21e7486617f2cb47ecaef893ccdc440cf74fbb24e1.bin",
+        "payload_sha256": "78c8dba4192eec2c9025cb21e7486617f2cb47ecaef893ccdc440cf74fbb24e1",
+        "retrieved_at_utc": "2026-11-27T03:23:22.344740+00:00",
+        "support_quotes": [
+          "KX30YMORTW-26NOV19-T7.27",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f4b502512d29",
+        "source_url": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-average-728-0",
+        "payload_file": "work/simple_forecasting/verification_sources/f4b502512d2948543af575f5b840c23a2bc344e00e9763c31b03de1843d72ee4.bin",
+        "payload_sha256": "f4b502512d2948543af575f5b840c23a2bc344e00e9763c31b03de1843d72ee4",
+        "retrieved_at_utc": "2026-11-27T03:23:24.546103+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "7.28%"
+        ]
+      }
+    ],
+    "verified_background": "Freddie Mac’s previous Primary Mortgage Market Survey reported that the U.S. 30-year fixed-rate mortgage averaged 7.11%. This contract concerns its next weekly reading. [fetched-f3aae290e6a0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KX30YMORTW-26NOV25-T7.23",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "153fc5dae55f548e0f1b0cef074489add6f54b93110dd4a0926aff94464d2a47",
+    "criteria_sha256": "77b355ac058f93b906a515350a0f15ec416727d0e637b3be1ec3bf14a8d6a57b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-25T00:00:00Z",
+    "target_match_explanation": "The native contract specifies the dated Freddie Mac weekly first release and a strict threshold.",
+    "outcome_explanation": "The first Freddie Mac reading was 7.21%, below 7.23%. The native settlement matches.",
+    "background_sufficiency_explanation": "The preceding dated survey release supplies the comparable weekly reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f4b502512d29",
+        "source_url": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-average-728-0",
+        "payload_file": "work/simple_forecasting/verification_sources/f4b502512d2948543af575f5b840c23a2bc344e00e9763c31b03de1843d72ee4.bin",
+        "payload_sha256": "f4b502512d2948543af575f5b840c23a2bc344e00e9763c31b03de1843d72ee4",
+        "retrieved_at_utc": "2026-11-27T03:23:24.546103+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "7.28%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-average-728-0",
+        "publication_date_quote": "November 19, 2026",
+        "available_at_utc": "2026-11-20T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Freddie Mac’s previous Primary Mortgage Market Survey reported that the U.S. 30-year fixed-rate mortgage averaged 7.28%. This contract concerns its next weekly reading.",
+        "source_ids": [
+          "fetched-f4b502512d29"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-748f376e1864",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KX30YMORTW-26NOV25-T7.23",
+        "payload_file": "work/simple_forecasting/verification_sources/748f376e1864296b1cb74848a634e9a29d21b6958590d0febb943995610aae1e.bin",
+        "payload_sha256": "748f376e1864296b1cb74848a634e9a29d21b6958590d0febb943995610aae1e",
+        "retrieved_at_utc": "2026-11-27T03:23:25.002032+00:00",
+        "support_quotes": [
+          "KX30YMORTW-26NOV25-T7.23",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-2699baa482ba",
+        "source_url": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html",
+        "payload_file": "work/simple_forecasting/verification_sources/2699baa482baff84e4fe58edab518850bafbcc75ea5273e84f1153887911e922.bin",
+        "payload_sha256": "2699baa482baff84e4fe58edab518850bafbcc75ea5273e84f1153887911e922",
+        "retrieved_at_utc": "2026-11-27T03:23:26.128412+00:00",
+        "support_quotes": [
+          "November 25, 2026",
+          "7.21%"
+        ]
+      }
+    ],
+    "verified_background": "Freddie Mac’s previous Primary Mortgage Market Survey reported that the U.S. 30-year fixed-rate mortgage averaged 7.28%. This contract concerns its next weekly reading. [fetched-f4b502512d29]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
