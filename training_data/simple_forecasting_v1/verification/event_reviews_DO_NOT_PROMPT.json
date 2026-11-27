@@ -46802,5 +46802,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXUSRETAIL-26SEP16-T0.8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "556c5f80c42fe4dec32a20015666f64941d0c2a46943ce4d2d9db2dfe2eb169e",
+    "criteria_sha256": "b662265bbf36c46d1bb9e764c3cfe69165bffda2b5706aafc8b56d41c6c11da9",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-16T00:00:00Z",
+    "target_match_explanation": "The native contract matches the month and strict threshold of the Census advance retail sales measure.",
+    "outcome_explanation": "August sales rose 1.2%, above 0.8%. The native settlement matches.",
+    "background_sufficiency_explanation": "The dated advance release supplies the previous comparable monthly reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-31129c46b16e",
+        "source_url": "https://www2.census.gov/retail/releases/historical/marts/adv2607.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/31129c46b16e9dda11891f87066f30d9fe035f4173174893d15a518ed7410ee2.bin",
+        "payload_sha256": "31129c46b16e9dda11891f87066f30d9fe035f4173174893d15a518ed7410ee2",
+        "retrieved_at_utc": "2026-11-27T01:25:49.156591+00:00",
+        "support_quotes": [
+          "August 14, 2026",
+          "down 0.6 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www2.census.gov/retail/releases/historical/marts/adv2607.pdf",
+        "publication_date_quote": "August 14, 2026",
+        "available_at_utc": "2026-08-15T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau’s prior advance release reported that July sales fell 0.6% month over month. This contract concerns the next monthly reading.",
+        "source_ids": [
+          "fetched-31129c46b16e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-eb6fe315c9dc",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXUSRETAIL-26SEP16-T0.8",
+        "payload_file": "work/simple_forecasting/verification_sources/eb6fe315c9dc31cf8f962433a5301e3cbd282fcdd501a05df31f21afe53d6b6c.bin",
+        "payload_sha256": "eb6fe315c9dc31cf8f962433a5301e3cbd282fcdd501a05df31f21afe53d6b6c",
+        "retrieved_at_utc": "2026-11-27T01:25:48.437326+00:00",
+        "support_quotes": [
+          "KXUSRETAIL-26SEP16-T0.8",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-a34c6613df9d",
+        "source_url": "https://www2.census.gov/retail/releases/historical/marts/adv2608.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a34c6613df9d573c838ded6113c72688f1562f8452d2d682a4658a5e50921b21.bin",
+        "payload_sha256": "a34c6613df9d573c838ded6113c72688f1562f8452d2d682a4658a5e50921b21",
+        "retrieved_at_utc": "2026-11-27T01:25:49.576998+00:00",
+        "support_quotes": [
+          "September 16, 2026",
+          "up 1.2 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau’s prior advance release reported that July sales fell 0.6% month over month. This contract concerns the next monthly reading. [fetched-31129c46b16e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXUSRETAIL-26OCT15-T0.8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4dea2bdfad9df1fd3f848d485f4886da147ec83b05cf87f20ddadf32c233787b",
+    "criteria_sha256": "a92c852a9b3daf45f70f46486d91ade6256f8e33b7292e336179176ea616dd42",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-15T00:00:00Z",
+    "target_match_explanation": "The native contract matches the month and strict threshold of the Census advance retail sales measure.",
+    "outcome_explanation": "September sales rose exactly 0.8%, equal to the threshold. The native settlement matches.",
+    "background_sufficiency_explanation": "The dated advance release supplies the previous comparable monthly reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a34c6613df9d",
+        "source_url": "https://www2.census.gov/retail/releases/historical/marts/adv2608.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/a34c6613df9d573c838ded6113c72688f1562f8452d2d682a4658a5e50921b21.bin",
+        "payload_sha256": "a34c6613df9d573c838ded6113c72688f1562f8452d2d682a4658a5e50921b21",
+        "retrieved_at_utc": "2026-11-27T01:25:49.576998+00:00",
+        "support_quotes": [
+          "September 16, 2026",
+          "up 1.2 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www2.census.gov/retail/releases/historical/marts/adv2608.pdf",
+        "publication_date_quote": "September 16, 2026",
+        "available_at_utc": "2026-09-17T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau’s prior advance release reported that August sales rose 1.2% month over month. This contract concerns the next monthly reading.",
+        "source_ids": [
+          "fetched-a34c6613df9d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4748dae0aaf3",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUSRETAIL-26OCT15-T0.8",
+        "payload_file": "work/simple_forecasting/verification_sources/4748dae0aaf3db2248c6d3d34e57866f470e53e8d887044e7c11c665b14f6940.bin",
+        "payload_sha256": "4748dae0aaf3db2248c6d3d34e57866f470e53e8d887044e7c11c665b14f6940",
+        "retrieved_at_utc": "2026-11-27T01:25:50.107913+00:00",
+        "support_quotes": [
+          "KXUSRETAIL-26OCT15-T0.8",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-d5d6c33ab8a3",
+        "source_url": "https://www2.census.gov/retail/releases/historical/marts/adv2609.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/d5d6c33ab8a39915bebd82a9e2761d4e916cefde543339db8562595d320de938.bin",
+        "payload_sha256": "d5d6c33ab8a39915bebd82a9e2761d4e916cefde543339db8562595d320de938",
+        "retrieved_at_utc": "2026-11-27T01:25:50.759916+00:00",
+        "support_quotes": [
+          "October 15, 2026",
+          "745.0 billion"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau’s prior advance release reported that August sales rose 1.2% month over month. This contract concerns the next monthly reading. [fetched-a34c6613df9d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXUSRETAIL-26NOV17-T0.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "637502a4b0172b3fae1e671cec2335f15d0229d5c5850885e651c6c342bdcb56",
+    "criteria_sha256": "778e6bad0fdc99efe2acf333d813150339e087679929317b22eaf487b3e13473",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-17T00:00:00Z",
+    "target_match_explanation": "The native contract matches the month and strict threshold of the Census advance retail sales measure.",
+    "outcome_explanation": "October sales rose exactly 0.2%, equal to the threshold. The native settlement matches.",
+    "background_sufficiency_explanation": "The dated advance release supplies the previous comparable monthly reading.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-d5d6c33ab8a3",
+        "source_url": "https://www2.census.gov/retail/releases/historical/marts/adv2609.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/d5d6c33ab8a39915bebd82a9e2761d4e916cefde543339db8562595d320de938.bin",
+        "payload_sha256": "d5d6c33ab8a39915bebd82a9e2761d4e916cefde543339db8562595d320de938",
+        "retrieved_at_utc": "2026-11-27T01:25:50.759916+00:00",
+        "support_quotes": [
+          "October 15, 2026",
+          "745.0 billion"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www2.census.gov/retail/releases/historical/marts/adv2609.pdf",
+        "publication_date_quote": "October 15, 2026",
+        "available_at_utc": "2026-10-16T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Census Bureau’s prior advance release reported that September sales rose 0.8% month over month. This contract concerns the next monthly reading.",
+        "source_ids": [
+          "fetched-d5d6c33ab8a3"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6556aef4e41e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUSRETAIL-26NOV17-T0.2",
+        "payload_file": "work/simple_forecasting/verification_sources/6556aef4e41e09a401be8a9d3c0f2f64f1c742af031b4eac58ef116b048d08a9.bin",
+        "payload_sha256": "6556aef4e41e09a401be8a9d3c0f2f64f1c742af031b4eac58ef116b048d08a9",
+        "retrieved_at_utc": "2026-11-27T01:25:51.248265+00:00",
+        "support_quotes": [
+          "KXUSRETAIL-26NOV17-T0.2",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-c82b44e93a98",
+        "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c82b44e93a987d774c7aaabdcfd0131c5f02e6edcf00a2c421a9522bd5dde730.bin",
+        "payload_sha256": "c82b44e93a987d774c7aaabdcfd0131c5f02e6edcf00a2c421a9522bd5dde730",
+        "retrieved_at_utc": "2026-11-27T01:26:30.417644+00:00",
+        "support_quotes": [
+          "November 17, 2026",
+          "748.2 billion"
+        ]
+      }
+    ],
+    "verified_background": "The Census Bureau’s prior advance release reported that September sales rose 0.8% month over month. This contract concerns the next monthly reading. [fetched-d5d6c33ab8a3]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
