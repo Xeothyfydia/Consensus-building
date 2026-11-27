@@ -46258,5 +46258,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONKOREA-26AUG26-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "ed9f72198af92d7e83cfb20bc2dfb6a4cd60058a5e8aef0b26812d38267f77bb",
+    "criteria_sha256": "1daa907f462c19f2f14bad250683a7a3809db3e5e024659f926f563d413be020",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-08-27T00:00:00Z",
+    "target_match_explanation": "The native contract concerns the scheduled policy meeting. Its ticker uses the prior US date; the official release date is in Korea.",
+    "outcome_explanation": "The bank announced a policy rate of 3.00% on August 27, 2026. Against the preceding rate of 2.75%, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-dc520ab7b689",
+        "source_url": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11062943",
+        "payload_file": "work/simple_forecasting/verification_sources/dc520ab7b689986d6d8932cb2a6e30133c264c7a22f87a040543c368599fdfa8.bin",
+        "payload_sha256": "dc520ab7b689986d6d8932cb2a6e30133c264c7a22f87a040543c368599fdfa8",
+        "retrieved_at_utc": "2026-11-27T01:05:19.157989+00:00",
+        "support_quotes": [
+          "July 16, 2026",
+          "2.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11062943",
+        "publication_date_quote": "July 16, 2026",
+        "available_at_utc": "2026-07-17T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Korea’s July 16, 2026 decision set the policy rate at 2.75%.",
+        "source_ids": [
+          "fetched-dc520ab7b689"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ba23c13030d7",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDECISIONKOREA-26AUG26-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/ba23c13030d7a5d84c419acf166d91c5ec5d733c18874e5ccf7ba48eebc0439c.bin",
+        "payload_sha256": "ba23c13030d7a5d84c419acf166d91c5ec5d733c18874e5ccf7ba48eebc0439c",
+        "retrieved_at_utc": "2026-11-27T01:05:16.947707+00:00",
+        "support_quotes": [
+          "KXCBDECISIONKOREA-26AUG26-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-c27239a40884",
+        "source_url": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11064194",
+        "payload_file": "work/simple_forecasting/verification_sources/c27239a40884b039f884b7dc95ac38edfd8000467e7ffa24c4bf24b94b86217a.bin",
+        "payload_sha256": "c27239a40884b039f884b7dc95ac38edfd8000467e7ffa24c4bf24b94b86217a",
+        "retrieved_at_utc": "2026-11-27T01:05:19.583061+00:00",
+        "support_quotes": [
+          "August 27, 2026",
+          "3.00%"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Korea’s July 16, 2026 decision set the policy rate at 2.75%. [fetched-dc520ab7b689]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONKOREA-26OCT21-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "79fd6d8b5cb6f0a38b2d046bd0cbc3a73920ff1d7a1674d5bec76e22a6529a3d",
+    "criteria_sha256": "2f968b8b71c9509edf37050354357005b3c7cbe7220c2064549e0354003a7e34",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-22T00:00:00Z",
+    "target_match_explanation": "The native contract concerns the scheduled policy meeting. Its ticker uses the prior US date; the official release date is in Korea.",
+    "outcome_explanation": "The bank announced a policy rate of 3.00% on October 22, 2026. Against the preceding rate of 3.00%, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c27239a40884",
+        "source_url": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11064194",
+        "payload_file": "work/simple_forecasting/verification_sources/c27239a40884b039f884b7dc95ac38edfd8000467e7ffa24c4bf24b94b86217a.bin",
+        "payload_sha256": "c27239a40884b039f884b7dc95ac38edfd8000467e7ffa24c4bf24b94b86217a",
+        "retrieved_at_utc": "2026-11-27T01:05:19.583061+00:00",
+        "support_quotes": [
+          "August 27, 2026",
+          "3.00%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11064194",
+        "publication_date_quote": "August 27, 2026",
+        "available_at_utc": "2026-08-28T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Korea’s August 27, 2026 decision set the policy rate at 3.00%.",
+        "source_ids": [
+          "fetched-c27239a40884"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-09b776a6e16e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONKOREA-26OCT21-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/09b776a6e16e411972d13135f77665a4da941ecea79b4cc81349ec64e4ffa809.bin",
+        "payload_sha256": "09b776a6e16e411972d13135f77665a4da941ecea79b4cc81349ec64e4ffa809",
+        "retrieved_at_utc": "2026-11-27T01:05:44.156122+00:00",
+        "support_quotes": [
+          "KXCBDECISIONKOREA-26OCT21-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-63dd50f16428",
+        "source_url": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11065824",
+        "payload_file": "work/simple_forecasting/verification_sources/63dd50f16428c43e598f7670e8a03da3c4b305dc68a2d34c787076259672a2f1.bin",
+        "payload_sha256": "63dd50f16428c43e598f7670e8a03da3c4b305dc68a2d34c787076259672a2f1",
+        "retrieved_at_utc": "2026-11-27T01:05:46.039384+00:00",
+        "support_quotes": [
+          "October 22, 2026",
+          "3.00%"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Korea’s August 27, 2026 decision set the policy rate at 3.00%. [fetched-c27239a40884]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONKOREA-26NOV25-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2567dc0e234dc7877cc8af383f6da49fd0ea51a7d25d432455fc4123b691bf82",
+    "criteria_sha256": "7a16ecdb1489c7b29f26dcce9557b21b64d3cdba70a0f8b42646a7bf0c7da394",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-26T00:00:00Z",
+    "target_match_explanation": "The native contract concerns the scheduled policy meeting. Its ticker uses the prior US date; the official release date is in Korea.",
+    "outcome_explanation": "The bank announced a policy rate of 3.25% on November 26, 2026. Against the preceding rate of 3.00%, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-63dd50f16428",
+        "source_url": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11065824",
+        "payload_file": "work/simple_forecasting/verification_sources/63dd50f16428c43e598f7670e8a03da3c4b305dc68a2d34c787076259672a2f1.bin",
+        "payload_sha256": "63dd50f16428c43e598f7670e8a03da3c4b305dc68a2d34c787076259672a2f1",
+        "retrieved_at_utc": "2026-11-27T01:05:46.039384+00:00",
+        "support_quotes": [
+          "October 22, 2026",
+          "3.00%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?menuNo=400022&nttId=11065824",
+        "publication_date_quote": "October 22, 2026",
+        "available_at_utc": "2026-10-23T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Korea’s October 22, 2026 decision set the policy rate at 3.00%.",
+        "source_ids": [
+          "fetched-63dd50f16428"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1e837e531c37",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONKOREA-26NOV25-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/1e837e531c376adf99a5614b20a5514598101046978c034310c4790fcf159884.bin",
+        "payload_sha256": "1e837e531c376adf99a5614b20a5514598101046978c034310c4790fcf159884",
+        "retrieved_at_utc": "2026-11-27T01:06:10.469319+00:00",
+        "support_quotes": [
+          "KXCBDECISIONKOREA-26NOV25-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-4f5b172d5c65",
+        "source_url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11067086",
+        "payload_file": "work/simple_forecasting/verification_sources/4f5b172d5c6570f66f454bd1d658f842a281e5a2a9525156406e335e76834f7d.bin",
+        "payload_sha256": "4f5b172d5c6570f66f454bd1d658f842a281e5a2a9525156406e335e76834f7d",
+        "retrieved_at_utc": "2026-11-27T01:06:12.448991+00:00",
+        "support_quotes": [
+          "November 26, 2026",
+          "3.25%"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Korea’s October 22, 2026 decision set the policy rate at 3.00%. [fetched-63dd50f16428]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
