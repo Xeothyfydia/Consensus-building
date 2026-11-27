@@ -48298,5 +48298,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCHCUTS-26OCT01-T40000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "27da21b069d00a35fea7882b0542b5007a6296a59e7ee97173371f30b0356985",
+    "criteria_sha256": "607db753b20d14e638fac7bdd2cb06b0fdf827e22f4dbf067243fe4c9b7eddec",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-01T09:30:00Z",
+    "target_match_explanation": "The native contract names the reference month, the U.S. Challenger announced job cuts count as published by Trading Economics, and a strict threshold.",
+    "outcome_explanation": "Challenger’s September report counted 43,281 announced cuts, above 40,000. Trading Economics carries the same series and the native market settled Yes.",
+    "background_sufficiency_explanation": "Dated coverage of the preceding release supplies the comparable prior monthly observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-503cc9850bc7",
+        "source_url": "https://www.challengergray.com/wp-content/uploads/2026/09/Challenger-Report-August-2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/503cc9850bc79a7f59d77368ffb6cb4ad1f8a43b695f75cbd5b787db8f61050c.bin",
+        "payload_sha256": "503cc9850bc79a7f59d77368ffb6cb4ad1f8a43b695f75cbd5b787db8f61050c",
+        "retrieved_at_utc": "2026-11-27T05:25:37.003296+00:00",
+        "support_quotes": [
+          "September 3, 2026",
+          "52,881 job cuts in August"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.challengergray.com/wp-content/uploads/2026/09/Challenger-Report-August-2026.pdf",
+        "publication_date_quote": "September 3, 2026",
+        "available_at_utc": "2026-09-04T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In its September 3 report, Challenger counted 52,881 job cuts announced by U.S. employers in August.",
+        "source_ids": [
+          "fetched-503cc9850bc7"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-47951f5e9894",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCHCUTS-26OCT01-T40000",
+        "payload_file": "work/simple_forecasting/verification_sources/47951f5e9894def7a17b0b326787d5ca4ca6512561464028454518ef1e41cac3.bin",
+        "payload_sha256": "47951f5e9894def7a17b0b326787d5ca4ca6512561464028454518ef1e41cac3",
+        "retrieved_at_utc": "2026-11-27T05:25:36.390222+00:00",
+        "support_quotes": [
+          "KXCHCUTS-26OCT01-T40000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f92011a895af",
+        "source_url": "https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026-1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f92011a895afc8c891b5c27b92447dfbe8fd5526889feac2afcc89fbe98f35dd.bin",
+        "payload_sha256": "f92011a895afc8c891b5c27b92447dfbe8fd5526889feac2afcc89fbe98f35dd",
+        "retrieved_at_utc": "2026-11-27T05:25:37.374676+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "43,281 job cuts"
+        ]
+      }
+    ],
+    "verified_background": "In its September 3 report, Challenger counted 52,881 job cuts announced by U.S. employers in August. [fetched-503cc9850bc7]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCHCUTS-26NOV05-T40000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f2d331becf2c881d7157aee179998bf9e29f773c1f9ce608484e96a451538da6",
+    "criteria_sha256": "cb7f5ead652192d7ed06249395c05b4443564640dc1d78fae9786e397c249f58",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-05T10:30:00Z",
+    "target_match_explanation": "The native contract names the reference month, the U.S. Challenger announced job cuts count as published by Trading Economics, and a strict threshold.",
+    "outcome_explanation": "Challenger’s October report counted 43,994 announced cuts, above 40,000. Trading Economics carries the same series and the native market settled Yes.",
+    "background_sufficiency_explanation": "Dated coverage of the preceding release supplies the comparable prior monthly observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f92011a895af",
+        "source_url": "https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026-1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f92011a895afc8c891b5c27b92447dfbe8fd5526889feac2afcc89fbe98f35dd.bin",
+        "payload_sha256": "f92011a895afc8c891b5c27b92447dfbe8fd5526889feac2afcc89fbe98f35dd",
+        "retrieved_at_utc": "2026-11-27T05:25:37.374676+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "43,281 job cuts"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026-1.pdf",
+        "publication_date_quote": "October 1, 2026",
+        "available_at_utc": "2026-10-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In its October 1 report, Challenger counted 43,281 job cuts announced by U.S. employers in September, down 18% from August.",
+        "source_ids": [
+          "fetched-f92011a895af"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8649c0242674",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCHCUTS-26NOV05-T40000",
+        "payload_file": "work/simple_forecasting/verification_sources/8649c0242674236fac7d09b97f39b860825f873063895ced271e1337a6d79232.bin",
+        "payload_sha256": "8649c0242674236fac7d09b97f39b860825f873063895ced271e1337a6d79232",
+        "retrieved_at_utc": "2026-11-27T05:26:04.486191+00:00",
+        "support_quotes": [
+          "KXCHCUTS-26NOV05-T40000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-fa649b693582",
+        "source_url": "https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/fa649b693582335b846486f19a3c81851d24f94a5f88e08fca4c8ac379b16268.bin",
+        "payload_sha256": "fa649b693582335b846486f19a3c81851d24f94a5f88e08fca4c8ac379b16268",
+        "retrieved_at_utc": "2026-11-27T05:26:04.984009+00:00",
+        "support_quotes": [
+          "Nov. 5, 2026",
+          "43,994 job cuts in October"
+        ]
+      }
+    ],
+    "verified_background": "In its October 1 report, Challenger counted 43,281 job cuts announced by U.S. employers in September, down 18% from August. [fetched-f92011a895af]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
