@@ -48434,5 +48434,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXUSPPIYOY-26OCT15-T5.8",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c09266755899da3870e313545d5ef1dfa69f211dbe6c968195ec291a512f7845",
+    "criteria_sha256": "ddc7c27d2fb2eb8bfaf6a0d9f0c97e081fa72b6440c0910647d929fdf424ff92",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-15T12:30:00Z",
+    "target_match_explanation": "The native contract specifies the named release and reference month. The source reports the statistic used by the threshold rule.",
+    "outcome_explanation": "The first BLS reading for September was 6.3% year over year, above 5.8%.",
+    "background_sufficiency_explanation": "The preceding dated release supplies the comparable prior observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-542886a906f2",
+        "source_url": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/542886a906f231970340646eb651c07dd35d7c4137614759b7d97576017b62ca.bin",
+        "payload_sha256": "542886a906f231970340646eb651c07dd35d7c4137614759b7d97576017b62ca",
+        "retrieved_at_utc": "2026-11-27T05:29:32.838885+00:00",
+        "support_quotes": [
+          "September 10, 2026",
+          "increased 5.4 percent for the 12 months ended in August"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bls.gov/news.release/archives/ppi_09102026.htm",
+        "publication_date_quote": "September 10, 2026",
+        "available_at_utc": "2026-09-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "BLS reported in September that its unadjusted final-demand producer price index rose 5.4% year over year in August.",
+        "source_ids": [
+          "fetched-542886a906f2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1ca23f3648a3",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUSPPIYOY-26OCT15-T5.8",
+        "payload_file": "work/simple_forecasting/verification_sources/1ca23f3648a3ef9cb9866d0d6a90dead80f74bbf42d74fec42f752f2ca59b187.bin",
+        "payload_sha256": "1ca23f3648a3ef9cb9866d0d6a90dead80f74bbf42d74fec42f752f2ca59b187",
+        "retrieved_at_utc": "2026-11-27T05:29:32.151466+00:00",
+        "support_quotes": [
+          "KXUSPPIYOY-26OCT15-T5.8",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-9d4b38cde8a0",
+        "source_url": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/9d4b38cde8a069e3c4451ca122cea5df1b892183bc980bd4ff1967accd74d357.bin",
+        "payload_sha256": "9d4b38cde8a069e3c4451ca122cea5df1b892183bc980bd4ff1967accd74d357",
+        "retrieved_at_utc": "2026-11-27T05:29:33.209798+00:00",
+        "support_quotes": [
+          "October 15, 2026",
+          "climbed 6.3 percent for the 12 months ended in September"
+        ]
+      }
+    ],
+    "verified_background": "BLS reported in September that its unadjusted final-demand producer price index rose 5.4% year over year in August. [fetched-542886a906f2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXUSPPIYOY-26NOV13-T6.7",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0e8f7e35c6fe3d5a442a72a36edef146199d69dbf5630d2bb17610d1b765c723",
+    "criteria_sha256": "e6b97d1f0a2ffca19979b3be78f53ddea1fc2f4f930d7737ea0e7f636eb2f229",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-13T13:30:00Z",
+    "target_match_explanation": "The native contract specifies the named release and reference month. The source reports the statistic used by the threshold rule.",
+    "outcome_explanation": "The first BLS reading for October was 6.5% year over year, below 6.7%.",
+    "background_sufficiency_explanation": "The preceding dated release supplies the comparable prior observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-9d4b38cde8a0",
+        "source_url": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/9d4b38cde8a069e3c4451ca122cea5df1b892183bc980bd4ff1967accd74d357.bin",
+        "payload_sha256": "9d4b38cde8a069e3c4451ca122cea5df1b892183bc980bd4ff1967accd74d357",
+        "retrieved_at_utc": "2026-11-27T05:29:33.209798+00:00",
+        "support_quotes": [
+          "October 15, 2026",
+          "climbed 6.3 percent for the 12 months ended in September"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
+        "publication_date_quote": "October 15, 2026",
+        "available_at_utc": "2026-10-16T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "BLS reported in October that its unadjusted final-demand producer price index rose 6.3% year over year in September.",
+        "source_ids": [
+          "fetched-9d4b38cde8a0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3fb55cfa6f03",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUSPPIYOY-26NOV13-T6.7",
+        "payload_file": "work/simple_forecasting/verification_sources/3fb55cfa6f03f496ec4da3fcfef1d4cc46c0daee20ca02d4145388bb644843a9.bin",
+        "payload_sha256": "3fb55cfa6f03f496ec4da3fcfef1d4cc46c0daee20ca02d4145388bb644843a9",
+        "retrieved_at_utc": "2026-11-27T05:30:02.406722+00:00",
+        "support_quotes": [
+          "KXUSPPIYOY-26NOV13-T6.7",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-e9dd0bfd2f2b",
+        "source_url": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/e9dd0bfd2f2bae7cb24bfef96f0052fa8027e785e3458ee1a23543ce8a081633.bin",
+        "payload_sha256": "e9dd0bfd2f2bae7cb24bfef96f0052fa8027e785e3458ee1a23543ce8a081633",
+        "retrieved_at_utc": "2026-11-27T05:30:03.113765+00:00",
+        "support_quotes": [
+          "November 13, 2026",
+          "increased 6.5 percent for the 12 months ended in October"
+        ]
+      }
+    ],
+    "verified_background": "BLS reported in October that its unadjusted final-demand producer price index rose 6.3% year over year in September. [fetched-9d4b38cde8a0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXISMPMI-26SEP-55",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e28f7f2f04455146525d719123a13ac1a75f73beb2ab2afec96d1784c67e1570",
+    "criteria_sha256": "e003a723080efcfb8fe0fe797579868b0baffe2c3d17110a1d8ebfed31b74c6b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-01T14:00:00Z",
+    "target_match_explanation": "The native contract specifies the named release and reference month. The source reports the statistic used by the threshold rule.",
+    "outcome_explanation": "ISM reported a September manufacturing PMI of 54.5, below the inclusive 55 threshold.",
+    "background_sufficiency_explanation": "The preceding dated release supplies the comparable prior observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-149157e3e502",
+        "source_url": "https://forex.tradingcharts.com/economic_calendar/2026-09-01.html?code=USD",
+        "payload_file": "work/simple_forecasting/verification_sources/149157e3e50280b3f1a42690164a7966d9ae55e0c861ee56ef741a7fc6d89ad4.bin",
+        "payload_sha256": "149157e3e50280b3f1a42690164a7966d9ae55e0c861ee56ef741a7fc6d89ad4",
+        "retrieved_at_utc": "2026-11-27T05:30:46.891888+00:00",
+        "support_quotes": [
+          "September 1, 2026",
+          "ISM Manufacturing Survey AUG 54.6"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://forex.tradingcharts.com/economic_calendar/2026-09-01.html?code=USD",
+        "publication_date_quote": "September 1, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "ISM’s August manufacturing PMI was 54.6, as recorded in the dated economic release calendar.",
+        "source_ids": [
+          "fetched-149157e3e502"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4ad0534a4ede",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISMPMI-26SEP-55",
+        "payload_file": "work/simple_forecasting/verification_sources/4ad0534a4edea6d95a0a45471666bdd4ceef6cdf6878ebc5022e2a38b5115aae.bin",
+        "payload_sha256": "4ad0534a4edea6d95a0a45471666bdd4ceef6cdf6878ebc5022e2a38b5115aae",
+        "retrieved_at_utc": "2026-11-27T05:30:31.384622+00:00",
+        "support_quotes": [
+          "KXISMPMI-26SEP-55",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-072449f26a41",
+        "source_url": "https://forex.tradingcharts.com/economic_calendar/2026-10-01.html?code=USD",
+        "payload_file": "work/simple_forecasting/verification_sources/072449f26a41365dac13406b25b186b073cb26d0083f5142ee0cf5371bcc00e9.bin",
+        "payload_sha256": "072449f26a41365dac13406b25b186b073cb26d0083f5142ee0cf5371bcc00e9",
+        "retrieved_at_utc": "2026-11-27T05:30:47.426499+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "ISM Manufacturing Survey SEP 54.5"
+        ]
+      }
+    ],
+    "verified_background": "ISM’s August manufacturing PMI was 54.6, as recorded in the dated economic release calendar. [fetched-149157e3e502]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXISMPMI-26OCT-55",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b49e40afe752e2af8f5d89b3684076230ec7e7d63d92536c878d5801d07f765b",
+    "criteria_sha256": "06993cdceea2b26765d39088ac9baec14772377168dd4ea2d541ec768fcd0424",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-02T15:00:00Z",
+    "target_match_explanation": "The native contract specifies the named release and reference month. The source reports the statistic used by the threshold rule.",
+    "outcome_explanation": "ISM reported an October manufacturing PMI of 55.5, meeting the inclusive 55 threshold.",
+    "background_sufficiency_explanation": "The preceding dated release supplies the comparable prior observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-072449f26a41",
+        "source_url": "https://forex.tradingcharts.com/economic_calendar/2026-10-01.html?code=USD",
+        "payload_file": "work/simple_forecasting/verification_sources/072449f26a41365dac13406b25b186b073cb26d0083f5142ee0cf5371bcc00e9.bin",
+        "payload_sha256": "072449f26a41365dac13406b25b186b073cb26d0083f5142ee0cf5371bcc00e9",
+        "retrieved_at_utc": "2026-11-27T05:30:47.426499+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "ISM Manufacturing Survey SEP 54.5"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://forex.tradingcharts.com/economic_calendar/2026-10-01.html?code=USD",
+        "publication_date_quote": "October 1, 2026",
+        "available_at_utc": "2026-10-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "ISM’s September manufacturing PMI was 54.5, as recorded in the October 1 economic release calendar.",
+        "source_ids": [
+          "fetched-072449f26a41"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7fc086bf2ff8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISMPMI-26OCT-55",
+        "payload_file": "work/simple_forecasting/verification_sources/7fc086bf2ff85850ca560548e659004b5707e058e2620b58324cd1d58dfe5fba.bin",
+        "payload_sha256": "7fc086bf2ff85850ca560548e659004b5707e058e2620b58324cd1d58dfe5fba",
+        "retrieved_at_utc": "2026-11-27T05:31:14.260932+00:00",
+        "support_quotes": [
+          "KXISMPMI-26OCT-55",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1838a30bfd85",
+        "source_url": "https://forex.tradingcharts.com/economic_calendar/2026-11-02.html?code=USD",
+        "payload_file": "work/simple_forecasting/verification_sources/1838a30bfd85aa69dc1c352b79ecd5fc0c9ff3f3176fc26a0b05c2e46e1863e0.bin",
+        "payload_sha256": "1838a30bfd85aa69dc1c352b79ecd5fc0c9ff3f3176fc26a0b05c2e46e1863e0",
+        "retrieved_at_utc": "2026-11-27T05:31:15.233537+00:00",
+        "support_quotes": [
+          "November 2, 2026",
+          "ISM Manufacturing Survey OCT 55.5"
+        ]
+      }
+    ],
+    "verified_background": "ISM’s September manufacturing PMI was 54.5, as recorded in the October 1 economic release calendar. [fetched-072449f26a41]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
