@@ -48842,5 +48842,1108 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXARMOMINF-26OCT13-T1.6",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "358608c039691e0c7d750dd627bc6b9ea40145f533ca9064ee3e484f9dbd3667",
+    "criteria_sha256": "c6c77f1ba2006c8f2db5f096e70ee630d7fe0bbb55a2968609da9cd446721bbe",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-13T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "INDEC reported September CPI rose 1.9% month over month, matching the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2e3ca5571788",
+        "source_url": "https://www.bbvaresearch.com/en/publicaciones/argentina-august-inflation-17-mom-the-lowest-in-14-months/",
+        "payload_file": "work/simple_forecasting/verification_sources/2e3ca5571788589d8f8066efd85203266936169b265271afb0e0e6c0dbfefe8d.bin",
+        "payload_sha256": "2e3ca5571788589d8f8066efd85203266936169b265271afb0e0e6c0dbfefe8d",
+        "retrieved_at_utc": "2026-11-27T06:19:54.472795+00:00",
+        "support_quotes": [
+          "September 10, 2026",
+          "inflation was 1.7% MoM"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bbvaresearch.com/en/publicaciones/argentina-august-inflation-17-mom-the-lowest-in-14-months/",
+        "publication_date_quote": "September 10, 2026",
+        "available_at_utc": "2026-09-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "BBVA Research reported that national consumer prices rose 1.7% month over month in August, down from 2.1% in July.",
+        "source_ids": [
+          "fetched-2e3ca5571788"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4f0ecfc0ba68",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXARMOMINF-26OCT13-T1.6",
+        "payload_file": "work/simple_forecasting/verification_sources/4f0ecfc0ba68e742e17fd129b639b5c75dbd0d3d228e6a0af3f8126b7d922979.bin",
+        "payload_sha256": "4f0ecfc0ba68e742e17fd129b639b5c75dbd0d3d228e6a0af3f8126b7d922979",
+        "retrieved_at_utc": "2026-11-27T06:19:54.898904+00:00",
+        "support_quotes": [
+          "KXARMOMINF-26OCT13-T1.6",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-974b06e98c03",
+        "source_url": "https://www.reconquistahoy.com/document/download/152788/",
+        "payload_file": "work/simple_forecasting/verification_sources/974b06e98c0344c60bf1d6d69b4f4b375d2b31ed5a9681b2045a0168303e7fda.bin",
+        "payload_sha256": "974b06e98c0344c60bf1d6d69b4f4b375d2b31ed5a9681b2045a0168303e7fda",
+        "retrieved_at_utc": "2026-11-27T05:16:28.196762+00:00",
+        "support_quotes": [
+          "13 de octubre de 2026",
+          "en septiembre una variación de 1,9%"
+        ]
+      }
+    ],
+    "verified_background": "BBVA Research reported that national consumer prices rose 1.7% month over month in August, down from 2.1% in July. [fetched-2e3ca5571788]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSARETAIL-26OCT21-T0.0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "34832ded43fc3fd1210cc9f33c1bf31c8928ef1753f96bde3d908fdd1b60dd8e",
+    "criteria_sha256": "b8d7f2bc18706b2d66e5001de423adf1a90cef8e9f25a04f4cfcf39a30898c89",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-21T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "Statistics South Africa’s August release, reported by Business Day, put month-over-month sales volume growth at −0.3%, matching the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-8006e23a8cc8",
+        "source_url": "https://www.rttnews.com/corpinfo/economiccalendar.aspx?date=16-Sep-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/8006e23a8cc88c4a9998c128c23a66a17c3c5b807fa3c85c74702a1ee147fa29.bin",
+        "payload_sha256": "8006e23a8cc88c4a9998c128c23a66a17c3c5b807fa3c85c74702a1ee147fa29",
+        "retrieved_at_utc": "2026-11-27T06:19:59.218680+00:00",
+        "support_quotes": [
+          "September 16, 2026",
+          "Retail Sales (M-o-M)",
+          "2.5 %"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.rttnews.com/corpinfo/economiccalendar.aspx?date=16-Sep-2026",
+        "publication_date_quote": "September 16, 2026",
+        "available_at_utc": "2026-09-17T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The September 16 release calendar records that South Africa’s July retail sales increased 2.5% month over month.",
+        "source_ids": [
+          "fetched-8006e23a8cc8"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-cd5affa2f173",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSARETAIL-26OCT21-T0.0",
+        "payload_file": "work/simple_forecasting/verification_sources/cd5affa2f173e721f87a165e24728374b1a513d5e4f10388c579ee6f025e4757.bin",
+        "payload_sha256": "cd5affa2f173e721f87a165e24728374b1a513d5e4f10388c579ee6f025e4757",
+        "retrieved_at_utc": "2026-11-27T06:19:59.656167+00:00",
+        "support_quotes": [
+          "KXSARETAIL-26OCT21-T0.0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-4b1d0df82977",
+        "source_url": "https://www.businessday.co.za/economy/2026-10-21-retail-sales-rise-annually-but-lose-steam-in-august/",
+        "payload_file": "work/simple_forecasting/verification_sources/4b1d0df8297725f6885644ca69adc694937b1fd05d0998bb91b0f62bc09f62f8.bin",
+        "payload_sha256": "4b1d0df8297725f6885644ca69adc694937b1fd05d0998bb91b0f62bc09f62f8",
+        "retrieved_at_utc": "2026-11-27T05:16:57.613409+00:00",
+        "support_quotes": [
+          "October 21, 2026",
+          "fell 0.3% month on month"
+        ]
+      }
+    ],
+    "verified_background": "The September 16 release calendar records that South Africa’s July retail sales increased 2.5% month over month. [fetched-8006e23a8cc8]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26NOV04-T278",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7a7783c5311157d1bef8ded82bc74ea8a117b1051b5b746ee1a6155d47a4a67a",
+    "criteria_sha256": "0722fbfbf716c386e6a98a5ea371e01689bf6b3d90ed702f7956dbfeb9b8c66c",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-04T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-11-04 reports 282.2 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-477a5d85f196",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_28/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/477a5d85f1960f490e216a78c5c838133a12b8fdf5c3d803757ba44c16583fcc.bin",
+        "payload_sha256": "477a5d85f1960f490e216a78c5c838133a12b8fdf5c3d803757ba44c16583fcc",
+        "retrieved_at_utc": "2026-11-27T06:20:00.320126+00:00",
+        "support_quotes": [
+          "Week Ending 10/23/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "282.6"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_28/download/overview.pdf",
+        "publication_date_quote": "Week Ending 10/23/2026",
+        "available_at_utc": "2026-10-29T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 282.6 million barrels for the week ending 2026-10-23.",
+        "source_ids": [
+          "fetched-477a5d85f196"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-51fc74b02769",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26NOV04-T278",
+        "payload_file": "work/simple_forecasting/verification_sources/51fc74b0276948c2efe020f625fa25d9c1601a088b82ede0f7ec9be8f1791ae1.bin",
+        "payload_sha256": "51fc74b0276948c2efe020f625fa25d9c1601a088b82ede0f7ec9be8f1791ae1",
+        "retrieved_at_utc": "2026-11-27T06:20:00.941593+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26NOV04-T278",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-7ebdc53df4a1",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_11_04/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/7ebdc53df4a1fe4aa416562d1a68586378913c534794d4392c8360e52be31cee.bin",
+        "payload_sha256": "7ebdc53df4a1fe4aa416562d1a68586378913c534794d4392c8360e52be31cee",
+        "retrieved_at_utc": "2026-11-27T06:20:00.548842+00:00",
+        "support_quotes": [
+          "Week Ending 10/30/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "282.2"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 282.6 million barrels for the week ending 2026-10-23. [fetched-477a5d85f196]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26NOV11-T279",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "94ac8cd4ba3d3072fa87f6108a7d3fec59ac8d24f81b9288aa4302cb41cd308b",
+    "criteria_sha256": "2a988e55c6fc90fe7339026f5548236120546c1dc215a9b5017c00fee6f1b745",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-11T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-11-12 reports 279.5 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-7ebdc53df4a1",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_11_04/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/7ebdc53df4a1fe4aa416562d1a68586378913c534794d4392c8360e52be31cee.bin",
+        "payload_sha256": "7ebdc53df4a1fe4aa416562d1a68586378913c534794d4392c8360e52be31cee",
+        "retrieved_at_utc": "2026-11-27T06:20:00.548842+00:00",
+        "support_quotes": [
+          "Week Ending 10/30/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "282.2"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_11_04/download/overview.pdf",
+        "publication_date_quote": "Week Ending 10/30/2026",
+        "available_at_utc": "2026-11-05T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 282.2 million barrels for the week ending 2026-10-30.",
+        "source_ids": [
+          "fetched-7ebdc53df4a1"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4667f1a3d218",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26NOV11-T279",
+        "payload_file": "work/simple_forecasting/verification_sources/4667f1a3d2180dd778b71370cb02277581ba131dcb8569b9b2607d78a18874a7.bin",
+        "payload_sha256": "4667f1a3d2180dd778b71370cb02277581ba131dcb8569b9b2607d78a18874a7",
+        "retrieved_at_utc": "2026-11-27T06:20:02.049888+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26NOV11-T279",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-e048aefab1a5",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_11_12/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e048aefab1a5fe62e1b34d77015d72b43eb7f618004b85ecd714e9ea6236e053.bin",
+        "payload_sha256": "e048aefab1a5fe62e1b34d77015d72b43eb7f618004b85ecd714e9ea6236e053",
+        "retrieved_at_utc": "2026-11-27T06:20:01.772605+00:00",
+        "support_quotes": [
+          "Week Ending 11/6/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "279.5"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 282.2 million barrels for the week ending 2026-10-30. [fetched-7ebdc53df4a1]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26NOV18-T276",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e0cf564833cc7e18dc4054f4c7960564fdd71c1a674ed9d8ca511acf61bb887f",
+    "criteria_sha256": "b6741db8fedbe81469bffc82b2bbca87b853a4fea1e1a36a990193c8e1f67fec",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-18T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-11-18 reports 276.4 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e048aefab1a5",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_11_12/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/e048aefab1a5fe62e1b34d77015d72b43eb7f618004b85ecd714e9ea6236e053.bin",
+        "payload_sha256": "e048aefab1a5fe62e1b34d77015d72b43eb7f618004b85ecd714e9ea6236e053",
+        "retrieved_at_utc": "2026-11-27T06:20:01.772605+00:00",
+        "support_quotes": [
+          "Week Ending 11/6/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "279.5"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_11_12/download/overview.pdf",
+        "publication_date_quote": "Week Ending 11/6/2026",
+        "available_at_utc": "2026-11-13T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 279.5 million barrels for the week ending 2026-11-06.",
+        "source_ids": [
+          "fetched-e048aefab1a5"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-cf580da0eeaf",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26NOV18-T276",
+        "payload_file": "work/simple_forecasting/verification_sources/cf580da0eeaf264c74c20d5ac32d6c5dfcc7e1eab487527f8953bc33a0f2a523.bin",
+        "payload_sha256": "cf580da0eeaf264c74c20d5ac32d6c5dfcc7e1eab487527f8953bc33a0f2a523",
+        "retrieved_at_utc": "2026-11-27T06:20:03.313394+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26NOV18-T276",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-d0e4d1adbcc8",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_11_18/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/d0e4d1adbcc835cd45e1517419a978d3939e6b2d1112ea6d5faba0b852d3c687.bin",
+        "payload_sha256": "d0e4d1adbcc835cd45e1517419a978d3939e6b2d1112ea6d5faba0b852d3c687",
+        "retrieved_at_utc": "2026-11-27T06:20:02.821249+00:00",
+        "support_quotes": [
+          "Week Ending 11/13/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "276.4"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 279.5 million barrels for the week ending 2026-11-06. [fetched-e048aefab1a5]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26OCT28-T281",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "1e5f4303670e1546c118c3b82e1c05fe30c492acbf92e30380e71b63ef60327b",
+    "criteria_sha256": "48047cf6988800a65d2b5cf30dbe8cc8955b6b5ef4ea41cc4bf2d9f97734a96b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-28T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-10-28 reports 282.6 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-9214549e3366",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_21/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/9214549e3366bf8b1d552e3725e620c04c56d50be247faebfd4c2ae34fe2c409.bin",
+        "payload_sha256": "9214549e3366bf8b1d552e3725e620c04c56d50be247faebfd4c2ae34fe2c409",
+        "retrieved_at_utc": "2026-11-27T06:20:04.327997+00:00",
+        "support_quotes": [
+          "Week Ending 10/16/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "282.7"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_21/download/overview.pdf",
+        "publication_date_quote": "Week Ending 10/16/2026",
+        "available_at_utc": "2026-10-22T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 282.7 million barrels for the week ending 2026-10-16.",
+        "source_ids": [
+          "fetched-9214549e3366"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2f90ab662cb5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26OCT28-T281",
+        "payload_file": "work/simple_forecasting/verification_sources/2f90ab662cb519bde3a014cbe21a6bef1cc5456c7efdce38bd49169e74ece329.bin",
+        "payload_sha256": "2f90ab662cb519bde3a014cbe21a6bef1cc5456c7efdce38bd49169e74ece329",
+        "retrieved_at_utc": "2026-11-27T06:20:04.927025+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26OCT28-T281",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-477a5d85f196",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_28/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/477a5d85f1960f490e216a78c5c838133a12b8fdf5c3d803757ba44c16583fcc.bin",
+        "payload_sha256": "477a5d85f1960f490e216a78c5c838133a12b8fdf5c3d803757ba44c16583fcc",
+        "retrieved_at_utc": "2026-11-27T06:20:00.320126+00:00",
+        "support_quotes": [
+          "Week Ending 10/23/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "282.6"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 282.7 million barrels for the week ending 2026-10-16. [fetched-9214549e3366]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26NOV08-A2.15",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a54470c7515c2ba540379fee4662826656d3029c674fbd3d4b6e284034a2c834",
+    "criteria_sha256": "2d25f0e7f1acd947f0e6a1b46b505aa0dba06c5d98d8d303238431d36beddee5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-08T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 16,483,954, for a daily average of 2,354,850.57. This agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d4cc639b138d",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26NOV08-A2.15",
+        "payload_file": "work/simple_forecasting/verification_sources/d4cc639b138d70880875343fa95543f8ec24c44d09bf6e92c831ae4d772c03ee.bin",
+        "payload_sha256": "d4cc639b138d70880875343fa95543f8ec24c44d09bf6e92c831ae4d772c03ee",
+        "retrieved_at_utc": "2026-11-27T06:20:06.863862+00:00",
+        "support_quotes": [
+          "KXTSAW-26NOV08-A2.15",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2444382,1966283,2107186,2610670,2600278,2005258,2749897"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26NOV15-A2.25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cbe799158b752ac8bc6ef4cf4961efd306ca8ad740c8875ba021d00cd2c66a00",
+    "criteria_sha256": "0bb97d14fa33826cf9753b720bea56ae9342f8a9458f78a41de0512ee4b6d5b7",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-15T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 16,224,745, for a daily average of 2,317,820.71. This agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3a09722d74c7",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26NOV15-A2.25",
+        "payload_file": "work/simple_forecasting/verification_sources/3a09722d74c741b3d974639f193963fc9a4567d2920ad58343eb52cff399c488.bin",
+        "payload_sha256": "3a09722d74c741b3d974639f193963fc9a4567d2920ad58343eb52cff399c488",
+        "retrieved_at_utc": "2026-11-27T06:20:07.503357+00:00",
+        "support_quotes": [
+          "KXTSAW-26NOV15-A2.25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2535058,1971234,2207483,2484345,2324228,1997233,2705164"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26OCT11-A2.60",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "04b934884eb7610b9ce30040c0c9f9367a0722cc45c7fd591b06eca467069c19",
+    "criteria_sha256": "2e7199cd52a693778f9f71c79555376410ae623b8e4fa4217f754a5a568f7278",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-11T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 18,000,952, for a daily average of 2,571,564.57. This agrees with the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b4f325687ddb",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26OCT11-A2.60",
+        "payload_file": "work/simple_forecasting/verification_sources/b4f325687ddb29868e2313879532e5a05e61ad5576b61b6fa628cef3c0f96d5f.bin",
+        "payload_sha256": "b4f325687ddb29868e2313879532e5a05e61ad5576b61b6fa628cef3c0f96d5f",
+        "retrieved_at_utc": "2026-11-27T06:20:08.164068+00:00",
+        "support_quotes": [
+          "KXTSAW-26OCT11-A2.60",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2615107,2089407,2377978,2901564,2914371,2263744,2838781"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26OCT18-A2.65",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "12aa21d9abbfc57fd2ab7c77065c6b98fbdc095ddacd6b55407325ae813d7405",
+    "criteria_sha256": "02bc7e2a432456d43240def521c7798deac186161bf0721dc006e0e3525b16b1",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-18T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 18,416,516, for a daily average of 2,630,930.86. This agrees with the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4fbfc757b23b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26OCT18-A2.65",
+        "payload_file": "work/simple_forecasting/verification_sources/4fbfc757b23bd9e3558aa3c5d0e8419c06e89f458572279a157cc8c3696ce7b0.bin",
+        "payload_sha256": "4fbfc757b23bd9e3558aa3c5d0e8419c06e89f458572279a157cc8c3696ce7b0",
+        "retrieved_at_utc": "2026-11-27T06:20:08.793106+00:00",
+        "support_quotes": [
+          "KXTSAW-26OCT18-A2.65",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2829340,2353356,2419474,2820142,2779839,2282586,2931779"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26OCT25-A2.15",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "b1613b512aecdf39ca6f228569e63fac0ea6ea5dd8c76d6df8e928fa33b96e85",
+    "criteria_sha256": "a42b581e82aeddcac7810549d60d400e2eb69ef53ab6527339abce1eeffe4796",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-25T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 17,665,198, for a daily average of 2,523,599.71. This agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-98f691e93a48",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26OCT25-A2.15",
+        "payload_file": "work/simple_forecasting/verification_sources/98f691e93a4890ebe81473a989dd7e173c8f5ed6d45c2754376fbaaeca88bcdf.bin",
+        "payload_sha256": "98f691e93a4890ebe81473a989dd7e173c8f5ed6d45c2754376fbaaeca88bcdf",
+        "retrieved_at_utc": "2026-11-27T06:20:09.332995+00:00",
+        "support_quotes": [
+          "KXTSAW-26OCT25-A2.15",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2724075,2154162,2321158,2781103,2729432,2117643,2837625"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26SEP20-A2.45",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "83b28cd46b4f5d80723710cc221db083d51d35505b2fa7d4dfd7c9f701cf2de3",
+    "criteria_sha256": "c80ebbb102e33923eacc88a430f9ecc9a9e294874a55754eb782950e4bfb505e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-20T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 16,783,292, for a daily average of 2,397,613.14. This agrees with the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-88486d264da6",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26SEP20-A2.45",
+        "payload_file": "work/simple_forecasting/verification_sources/88486d264da690688fb11c23cbf7ff0bcb2ef8a35c79fc55334c2ada2eee89ad.bin",
+        "payload_sha256": "88486d264da690688fb11c23cbf7ff0bcb2ef8a35c79fc55334c2ada2eee89ad",
+        "retrieved_at_utc": "2026-11-27T06:20:10.044315+00:00",
+        "support_quotes": [
+          "KXTSAW-26SEP20-A2.45",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2542694,1948803,2176546,2700658,2669918,2030699,2713974"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26SEP27-A2.25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "942b74678bba1b080866a48bd63c85caca5024222071ad9fadd02dcd8d8373a7",
+    "criteria_sha256": "bb1e19c61b3bb0ff749a997165db971aa54ba9178be276d3d37ecc89daa4f176",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-27T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 16,869,806, for a daily average of 2,409,972.29. This agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7ab8baf7724e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26SEP27-A2.25",
+        "payload_file": "work/simple_forecasting/verification_sources/7ab8baf7724efb8a64f7f7ae14b849d8d4338bd86fb6097423dba4350c37b052.bin",
+        "payload_sha256": "7ab8baf7724efb8a64f7f7ae14b849d8d4338bd86fb6097423dba4350c37b052",
+        "retrieved_at_utc": "2026-11-27T06:20:10.782911+00:00",
+        "support_quotes": [
+          "KXTSAW-26SEP27-A2.25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2566118,2077346,2190871,2718551,2686828,1961406,2668686"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26OCT21-T281",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e70d8d3b132c58dc53539a8724503ab8cdc0a07d7aa5aae87e1b2fcfcacbc36b",
+    "criteria_sha256": "cdb8cf8b6e9d2da5711d756a101f928092b8b30218e011c40270673c8fee7e5d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-21T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-10-21 reports 282.7 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-fc46515c1127",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_15/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/fc46515c11271410f21fc51cef3cf3d523ddadff31e6655a9b4a169f1629b9b4.bin",
+        "payload_sha256": "fc46515c11271410f21fc51cef3cf3d523ddadff31e6655a9b4a169f1629b9b4",
+        "retrieved_at_utc": "2026-11-27T06:20:45.293652+00:00",
+        "support_quotes": [
+          "Week Ending 10/9/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "283.0"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_15/pdf/table1.pdf",
+        "publication_date_quote": "Week Ending 10/9/2026",
+        "available_at_utc": "2026-10-16T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 283.0 million barrels for the week ending 2026-10-09.",
+        "source_ids": [
+          "fetched-fc46515c1127"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b3b2010fb201",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26OCT21-T281",
+        "payload_file": "work/simple_forecasting/verification_sources/b3b2010fb201be9d8fb55e4527f71fecdce3310b0475192c7980560fcb0b8f74.bin",
+        "payload_sha256": "b3b2010fb201be9d8fb55e4527f71fecdce3310b0475192c7980560fcb0b8f74",
+        "retrieved_at_utc": "2026-11-27T06:20:45.646791+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26OCT21-T281",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-9214549e3366",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_21/download/overview.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/9214549e3366bf8b1d552e3725e620c04c56d50be247faebfd4c2ae34fe2c409.bin",
+        "payload_sha256": "9214549e3366bf8b1d552e3725e620c04c56d50be247faebfd4c2ae34fe2c409",
+        "retrieved_at_utc": "2026-11-27T06:20:04.327997+00:00",
+        "support_quotes": [
+          "Week Ending 10/16/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "282.7"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 283.0 million barrels for the week ending 2026-10-09. [fetched-fc46515c1127]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26SEP23-T285",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "401324ee2f27fff3c5a12150719ea68cc7db177c77c4ef37235af81c412b7779",
+    "criteria_sha256": "3f4a7c1bb1f61b819141ae66389adeec646beee433f83a2a5e8252148a944c05",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-23T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-09-23 reports 284.6 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-9c5f58e0ae4a",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_16/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/9c5f58e0ae4a9d8f7c9378920411afb30e7dbb97991ce07a0ccd4747b17c0925.bin",
+        "payload_sha256": "9c5f58e0ae4a9d8f7c9378920411afb30e7dbb97991ce07a0ccd4747b17c0925",
+        "retrieved_at_utc": "2026-11-27T06:20:46.319836+00:00",
+        "support_quotes": [
+          "Week Ending 9/11/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "285.0"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_16/pdf/table1.pdf",
+        "publication_date_quote": "Week Ending 9/11/2026",
+        "available_at_utc": "2026-09-17T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 285.0 million barrels for the week ending 2026-09-11.",
+        "source_ids": [
+          "fetched-9c5f58e0ae4a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-15406847a275",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26SEP23-T285",
+        "payload_file": "work/simple_forecasting/verification_sources/15406847a275be370cf074b539812b930da9733a1b0df1687d5ade43e6ce4a86.bin",
+        "payload_sha256": "15406847a275be370cf074b539812b930da9733a1b0df1687d5ade43e6ce4a86",
+        "retrieved_at_utc": "2026-11-27T06:20:46.885732+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26SEP23-T285",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-05ff69b9c516",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_23/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/05ff69b9c516f72077caa9262d7b5303a5998bec0790e1b3be9c2510709fd8b3.bin",
+        "payload_sha256": "05ff69b9c516f72077caa9262d7b5303a5998bec0790e1b3be9c2510709fd8b3",
+        "retrieved_at_utc": "2026-11-27T06:20:46.509166+00:00",
+        "support_quotes": [
+          "Week Ending 9/18/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "284.6"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 285.0 million barrels for the week ending 2026-09-11. [fetched-9c5f58e0ae4a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26SEP30-T282",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f88bcb3814589f476aa63538d19f33fae8e5719b73f9766fb770d50982b862f7",
+    "criteria_sha256": "a71b027e999d4e4350f7f3dc878efb5105fe051bc1f7c43e77cf69bc92ff75d6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-30T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-09-30 reports 283.8 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-05ff69b9c516",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_23/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/05ff69b9c516f72077caa9262d7b5303a5998bec0790e1b3be9c2510709fd8b3.bin",
+        "payload_sha256": "05ff69b9c516f72077caa9262d7b5303a5998bec0790e1b3be9c2510709fd8b3",
+        "retrieved_at_utc": "2026-11-27T06:20:46.509166+00:00",
+        "support_quotes": [
+          "Week Ending 9/18/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "284.6"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_23/pdf/table1.pdf",
+        "publication_date_quote": "Week Ending 9/18/2026",
+        "available_at_utc": "2026-09-24T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 284.6 million barrels for the week ending 2026-09-18.",
+        "source_ids": [
+          "fetched-05ff69b9c516"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ca794e74c014",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26SEP30-T282",
+        "payload_file": "work/simple_forecasting/verification_sources/ca794e74c014e2bd67091ef247c3f6b7c726aaf0ed2fd295a66f14e06ea7e1df.bin",
+        "payload_sha256": "ca794e74c014e2bd67091ef247c3f6b7c726aaf0ed2fd295a66f14e06ea7e1df",
+        "retrieved_at_utc": "2026-11-27T06:20:47.809794+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26SEP30-T282",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1b2496a0acb9",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_30/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/1b2496a0acb9a2e72d5cf73de8f5e37ea7e2c3b2d00553e64036354d54fa6382.bin",
+        "payload_sha256": "1b2496a0acb9a2e72d5cf73de8f5e37ea7e2c3b2d00553e64036354d54fa6382",
+        "retrieved_at_utc": "2026-11-27T06:20:47.669707+00:00",
+        "support_quotes": [
+          "Week Ending 9/25/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "283.8"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 284.6 million barrels for the week ending 2026-09-18. [fetched-05ff69b9c516]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
