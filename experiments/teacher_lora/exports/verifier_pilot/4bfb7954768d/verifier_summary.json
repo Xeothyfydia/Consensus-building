@@ -1,0 +1,154 @@
+{
+  "questions": 73,
+  "families": 7,
+  "excluded": {
+    "current_validation_without_frozen_forecast": 2
+  },
+  "data_ref": "92d8eb0656989cc01484b9fdc921c99db9de173d",
+  "packet_ref": "8779c1119bf35d8a3f87aa4f1ffb4dda7c542928",
+  "forecast_ref": "4dd4d8151e613023a44e166dd7054210bc7070fe",
+  "model_ref": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "verdict_status": {
+    "paired": 37,
+    "no_move": 21,
+    "single_claim": 15
+  },
+  "ablation_sensitive": 0,
+  "brier": {
+    "crowd": 0.19338834888252127,
+    "full_qwen": 0.18554728474151955,
+    "fixed": 0.18938568239001885,
+    "size_only": 0.18878520341015315,
+    "verdict_only": 0.18989445546894193,
+    "with_ablation": 0.18938568239001885
+  },
+  "fold_settings": {
+    "brazil-elections-2026": {
+      "fixed_weight": 0.5,
+      "shift_cap": 0.3,
+      "strengths": {
+        "verdict_only": 0.25,
+        "with_ablation": 0.0
+      }
+    },
+    "latvia-elections-2026": {
+      "fixed_weight": 1.0,
+      "shift_cap": 0.5,
+      "strengths": {
+        "verdict_only": 0.0,
+        "with_ablation": 0.0
+      }
+    },
+    "monetary-policy-2026:bank of japan": {
+      "fixed_weight": 1.0,
+      "shift_cap": 0.5,
+      "strengths": {
+        "verdict_only": 0.0,
+        "with_ablation": 0.0
+      }
+    },
+    "target:1df40c0aca5f8ad8": {
+      "fixed_weight": 1.0,
+      "shift_cap": 0.5,
+      "strengths": {
+        "verdict_only": 0.0,
+        "with_ablation": 0.0
+      }
+    },
+    "target:fa146f0856c841de": {
+      "fixed_weight": 1.0,
+      "shift_cap": 0.5,
+      "strengths": {
+        "verdict_only": 0.0,
+        "with_ablation": 0.0
+      }
+    },
+    "us-cabinet-2026": {
+      "fixed_weight": 1.0,
+      "shift_cap": 0.5,
+      "strengths": {
+        "verdict_only": 0.0,
+        "with_ablation": 0.0
+      }
+    },
+    "us-iran-israel-2026": {
+      "fixed_weight": 1.0,
+      "shift_cap": 0.5,
+      "strengths": {
+        "verdict_only": 0.0,
+        "with_ablation": 0.0
+      }
+    }
+  },
+  "comparisons": {
+    "verdict_only": {
+      "crowd": {
+        "mean_delta": -0.003493893413579326,
+        "family_bootstrap_95_interval": [
+          -0.006646810218813589,
+          0.004561530607275602
+        ]
+      },
+      "full_qwen": {
+        "mean_delta": 0.004347170727422371,
+        "family_bootstrap_95_interval": [
+          -2.8647605998553084e-18,
+          0.007803527781192618
+        ]
+      },
+      "fixed": {
+        "mean_delta": 0.0005087730789230839,
+        "family_bootstrap_95_interval": [
+          0.0,
+          0.0009132893793783227
+        ]
+      },
+      "size_only": {
+        "mean_delta": 0.0011092520587887796,
+        "family_bootstrap_95_interval": [
+          0.0,
+          0.0019911983678257603
+        ]
+      },
+      "changed_from_fixed": 28
+    },
+    "with_ablation": {
+      "crowd": {
+        "mean_delta": -0.00400266649250241,
+        "family_bootstrap_95_interval": [
+          -0.007545513261927418,
+          0.004561530607275602
+        ]
+      },
+      "full_qwen": {
+        "mean_delta": 0.0038383976484992863,
+        "family_bootstrap_95_interval": [
+          -2.8647605998553084e-18,
+          0.006890238401814295
+        ]
+      },
+      "fixed": {
+        "mean_delta": 0.0,
+        "family_bootstrap_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "size_only": {
+        "mean_delta": 0.0006004789798656957,
+        "family_bootstrap_95_interval": [
+          0.0,
+          0.0010779089884474374
+        ]
+      },
+      "verdict_only": {
+        "mean_delta": -0.0005087730789230839,
+        "family_bootstrap_95_interval": [
+          -0.0009132893793783227,
+          0.0
+        ]
+      },
+      "changed_from_fixed": 0
+    }
+  }
+}
