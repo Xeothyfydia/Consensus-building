@@ -48162,5 +48162,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXARMOMINF-26NOV12-T2.0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "efc747b393ccf5871c25ca354ce0a70c789ce2fbde3885eaf346b1b51844efaa",
+    "criteria_sha256": "fad832606c76a7a840066d70b1a4b8757d0f340a9b0e853869a05d8474a32797",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-12T00:00:00Z",
+    "target_match_explanation": "The native contract specifies the country, reference month, month-over-month statistic and strict above threshold.",
+    "outcome_explanation": "The first October release reports national consumer prices up 2.2% from September, strictly above 2.0%.",
+    "background_sufficiency_explanation": "Dated coverage of the preceding release supplies the comparable prior monthly observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-974b06e98c03",
+        "source_url": "https://www.reconquistahoy.com/document/download/152788/",
+        "payload_file": "work/simple_forecasting/verification_sources/974b06e98c0344c60bf1d6d69b4f4b375d2b31ed5a9681b2045a0168303e7fda.bin",
+        "payload_sha256": "974b06e98c0344c60bf1d6d69b4f4b375d2b31ed5a9681b2045a0168303e7fda",
+        "retrieved_at_utc": "2026-11-27T05:16:28.196762+00:00",
+        "support_quotes": [
+          "13 de octubre de 2026",
+          "en septiembre una variación de 1,9%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.reconquistahoy.com/document/download/152788/",
+        "publication_date_quote": "13 de octubre de 2026",
+        "available_at_utc": "2026-10-14T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "INDEC reported that Argentina’s national consumer price index rose 1.9% month over month in September 2026.",
+        "source_ids": [
+          "fetched-974b06e98c03"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c5093c96b7a5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXARMOMINF-26NOV12-T2.0",
+        "payload_file": "work/simple_forecasting/verification_sources/c5093c96b7a5a567f2fa265695d92a70cf63c29e6dc74310ea02e53d681605e9.bin",
+        "payload_sha256": "c5093c96b7a5a567f2fa265695d92a70cf63c29e6dc74310ea02e53d681605e9",
+        "retrieved_at_utc": "2026-11-27T05:16:25.616472+00:00",
+        "support_quotes": [
+          "KXARMOMINF-26NOV12-T2.0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-173c8d99ae35",
+        "source_url": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_11_269335F5BA6B.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/173c8d99ae35df899e102db5309680a8c77f730db4b3010bc325b8a6d28a8b54.bin",
+        "payload_sha256": "173c8d99ae35df899e102db5309680a8c77f730db4b3010bc325b8a6d28a8b54",
+        "retrieved_at_utc": "2026-11-27T05:16:29.761573+00:00",
+        "support_quotes": [
+          "12 de noviembre de 2026",
+          "en octubre una variación de 2,2%"
+        ]
+      }
+    ],
+    "verified_background": "INDEC reported that Argentina’s national consumer price index rose 1.9% month over month in September 2026. [fetched-974b06e98c03]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSARETAIL-26NOV18-T0.0",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e403a0d8d9ecdc6fd2193aa47c0fb4a42218b0d022226d76698ca08b60dc95ad",
+    "criteria_sha256": "ebad625dfacf22c468ea4976c4ff89c6f30f40273dc27dfa4599345d0a1f1ad9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-18T11:00:00Z",
+    "target_match_explanation": "The native contract specifies the country, reference month, month-over-month statistic and strict above threshold.",
+    "outcome_explanation": "The September release showed seasonally adjusted retail sales down 0.3% month over month. FirstRand’s report corroborates the native No settlement.",
+    "background_sufficiency_explanation": "Dated coverage of the preceding release supplies the comparable prior monthly observation.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-4b1d0df82977",
+        "source_url": "https://www.businessday.co.za/economy/2026-10-21-retail-sales-rise-annually-but-lose-steam-in-august/",
+        "payload_file": "work/simple_forecasting/verification_sources/4b1d0df8297725f6885644ca69adc694937b1fd05d0998bb91b0f62bc09f62f8.bin",
+        "payload_sha256": "4b1d0df8297725f6885644ca69adc694937b1fd05d0998bb91b0f62bc09f62f8",
+        "retrieved_at_utc": "2026-11-27T05:16:57.613409+00:00",
+        "support_quotes": [
+          "October 21, 2026",
+          "fell 0.3% month on month"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.businessday.co.za/economy/2026-10-21-retail-sales-rise-annually-but-lose-steam-in-august/",
+        "publication_date_quote": "October 21, 2026",
+        "available_at_utc": "2026-10-22T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Statistics South Africa’s August release, as reported by Business Day, showed that retail sales volumes fell 0.3% from July.",
+        "source_ids": [
+          "fetched-4b1d0df82977"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-fe0941833397",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSARETAIL-26NOV18-T0.0",
+        "payload_file": "work/simple_forecasting/verification_sources/fe09418333979d0d6151af8fd12253fc17d6936d7058b83ee9657792d4977dc9.bin",
+        "payload_sha256": "fe09418333979d0d6151af8fd12253fc17d6936d7058b83ee9657792d4977dc9",
+        "retrieved_at_utc": "2026-11-27T05:16:56.737635+00:00",
+        "support_quotes": [
+          "KXSARETAIL-26NOV18-T0.0",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-80ec9077eb59",
+        "source_url": "https://online.firstrand.co.za/blog/article.html?articleName=FlashNote-20261118-b&blog=investments&category=Latest",
+        "payload_file": "work/simple_forecasting/verification_sources/80ec9077eb591b08f1dea7f0d5c74f3d0ec84f5133f5d00922d0d92302a8b540.bin",
+        "payload_sha256": "80ec9077eb591b08f1dea7f0d5c74f3d0ec84f5133f5d00922d0d92302a8b540",
+        "retrieved_at_utc": "2026-11-27T05:17:00.808003+00:00",
+        "support_quotes": [
+          "sales volumes declined by 0.3%",
+          "month-on-month"
+        ]
+      }
+    ],
+    "verified_background": "Statistics South Africa’s August release, as reported by Business Day, showed that retail sales volumes fell 0.3% from July. [fetched-4b1d0df82977]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
