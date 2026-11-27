@@ -45986,5 +45986,277 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDISRAEL-26AUG31-C25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6ea7df836c93cdcc14a5150190d5243b61b2a62afaa3c881f103d9de7fc0dbc3",
+    "criteria_sha256": "f91b4ac68b8b20e7c889d20ffef89a14d1b2faecc6b7f9113e242e20dc27150a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-01T00:00:00Z",
+    "target_match_explanation": "Exact native contract and official dated rate decision match; the September 1 release is the decision originally scheduled for August 31.",
+    "outcome_explanation": "The bank announced a policy rate of 3.25 percent on September 1, 2026. Against the preceding rate of 3.5 percent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-35394f9381b0",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-july-6-2026-to-lower-the-interest-rate-to-35-percent/",
+        "payload_file": "work/simple_forecasting/verification_sources/35394f9381b0d4e3c98e9caa4d205758d45ece85cfa9f15ff2596bf2a4df540e.bin",
+        "payload_sha256": "35394f9381b0d4e3c98e9caa4d205758d45ece85cfa9f15ff2596bf2a4df540e",
+        "retrieved_at_utc": "2026-11-27T00:50:23.770138+00:00",
+        "support_quotes": [
+          "July 6, 2026",
+          "3.5 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-july-6-2026-to-lower-the-interest-rate-to-35-percent/",
+        "publication_date_quote": "July 6, 2026",
+        "available_at_utc": "2026-07-07T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Israel’s July 6, 2026 decision set the policy rate at 3.5 percent.",
+        "source_ids": [
+          "fetched-35394f9381b0"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-06476eef854b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDISRAEL-26AUG31-C25",
+        "payload_file": "work/simple_forecasting/verification_sources/06476eef854b772cadc0bdc5d56f010a18d9fd3c8ae0b2c883ca21beb31f6d9f.bin",
+        "payload_sha256": "06476eef854b772cadc0bdc5d56f010a18d9fd3c8ae0b2c883ca21beb31f6d9f",
+        "retrieved_at_utc": "2026-11-27T00:51:52.774874+00:00",
+        "support_quotes": [
+          "KXCBDISRAEL-26AUG31-C25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-8f815cf0b743",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/01-9-26-en/",
+        "payload_file": "work/simple_forecasting/verification_sources/8f815cf0b7438b8cc0cba9480a61492da4134b64414961c54cb9975b938a2450.bin",
+        "payload_sha256": "8f815cf0b7438b8cc0cba9480a61492da4134b64414961c54cb9975b938a2450",
+        "retrieved_at_utc": "2026-11-27T00:51:55.067684+00:00",
+        "support_quotes": [
+          "September 1, 2026",
+          "3.25 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Israel’s July 6, 2026 decision set the policy rate at 3.5 percent. [fetched-35394f9381b0]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDISRAEL-26JUL06-C25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2ddaa59b88fbb6bf40ad9d168f3dbb81a6eb1730d70d432d694cf28a762e5074",
+    "criteria_sha256": "993b466533548b65d0f6f6f1b1310543e5155c1564c6190edc50bb0f0cb3b8fa",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-07-06T00:00:00Z",
+    "target_match_explanation": "Exact native contract matches the date and threshold of the rate decision.",
+    "outcome_explanation": "The bank announced a policy rate of 3.5 percent on July 6, 2026. Against the preceding rate of 3.75 percent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-7de100f45a12",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/25-05-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/7de100f45a12d7220a1c4be6d211b2192c88576e5f693b34c53b8209bd876d1f.bin",
+        "payload_sha256": "7de100f45a12d7220a1c4be6d211b2192c88576e5f693b34c53b8209bd876d1f",
+        "retrieved_at_utc": "2026-11-27T00:50:22.280381+00:00",
+        "support_quotes": [
+          "May 25, 2026",
+          "3.75 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.boi.org.il/en/communication-and-publications/press-releases/25-05-2026/",
+        "publication_date_quote": "May 25, 2026",
+        "available_at_utc": "2026-05-26T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Israel’s May 25, 2026 decision set the policy rate at 3.75 percent.",
+        "source_ids": [
+          "fetched-7de100f45a12"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5886d989307b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDISRAEL-26JUL06-C25",
+        "payload_file": "work/simple_forecasting/verification_sources/5886d989307bc5b06ad2e430c11e24cc42342b8ad9334da41e2d01522f93e3e8.bin",
+        "payload_sha256": "5886d989307bc5b06ad2e430c11e24cc42342b8ad9334da41e2d01522f93e3e8",
+        "retrieved_at_utc": "2026-11-27T00:50:19.917078+00:00",
+        "support_quotes": [
+          "KXCBDISRAEL-26JUL06-C25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-35394f9381b0",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-july-6-2026-to-lower-the-interest-rate-to-35-percent/",
+        "payload_file": "work/simple_forecasting/verification_sources/35394f9381b0d4e3c98e9caa4d205758d45ece85cfa9f15ff2596bf2a4df540e.bin",
+        "payload_sha256": "35394f9381b0d4e3c98e9caa4d205758d45ece85cfa9f15ff2596bf2a4df540e",
+        "retrieved_at_utc": "2026-11-27T00:50:23.770138+00:00",
+        "support_quotes": [
+          "July 6, 2026",
+          "3.5 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Israel’s May 25, 2026 decision set the policy rate at 3.75 percent. [fetched-7de100f45a12]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDISRAEL-26OCT21-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d4d0f2bd08e7be049580922aa709065cfeb56666fa9257588de731a921c172da",
+    "criteria_sha256": "5b6b9829047a6c01d125cf82c90a849309abbed0b616c233188aaf9076bc9c30",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-21T00:00:00Z",
+    "target_match_explanation": "Exact native contract matches the date and threshold of the rate decision.",
+    "outcome_explanation": "The bank announced a policy rate of 3.25 percent on October 21, 2026. Against the preceding rate of 3.25 percent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-8f815cf0b743",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/01-9-26-en/",
+        "payload_file": "work/simple_forecasting/verification_sources/8f815cf0b7438b8cc0cba9480a61492da4134b64414961c54cb9975b938a2450.bin",
+        "payload_sha256": "8f815cf0b7438b8cc0cba9480a61492da4134b64414961c54cb9975b938a2450",
+        "retrieved_at_utc": "2026-11-27T00:51:55.067684+00:00",
+        "support_quotes": [
+          "September 1, 2026",
+          "3.25 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.boi.org.il/en/communication-and-publications/press-releases/01-9-26-en/",
+        "publication_date_quote": "September 1, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Israel’s September 1, 2026 decision set the policy rate at 3.25 percent.",
+        "source_ids": [
+          "fetched-8f815cf0b743"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-46884f2c8150",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDISRAEL-26OCT21-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/46884f2c8150616797f18c3f80a81382cd7a1af73ad94f1fbebffdb1e3d9ca75.bin",
+        "payload_sha256": "46884f2c8150616797f18c3f80a81382cd7a1af73ad94f1fbebffdb1e3d9ca75",
+        "retrieved_at_utc": "2026-11-27T00:54:24.541887+00:00",
+        "support_quotes": [
+          "KXCBDISRAEL-26OCT21-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-52fd4f51a2ae",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/21-10-26ben/",
+        "payload_file": "work/simple_forecasting/verification_sources/52fd4f51a2ae2822010a7fcf1e8d19e0c1fff6d7d201df04bcb76bd65c5dc587.bin",
+        "payload_sha256": "52fd4f51a2ae2822010a7fcf1e8d19e0c1fff6d7d201df04bcb76bd65c5dc587",
+        "retrieved_at_utc": "2026-11-27T00:54:26.424611+00:00",
+        "support_quotes": [
+          "October 21, 2026",
+          "3.25 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Israel’s September 1, 2026 decision set the policy rate at 3.25 percent. [fetched-8f815cf0b743]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDISRAEL-26NOV23-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "cc4e6ed44e81fa97abfe46df53e41c213aa9204d8f3dbfc4ee7bec5c0d2aa9fb",
+    "criteria_sha256": "2843fc716d9bfa8805ba60ae69eb94df3404143c8147a4f538be603bac806984",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-23T00:00:00Z",
+    "target_match_explanation": "Exact native contract matches the date and threshold of the rate decision.",
+    "outcome_explanation": "The bank announced a policy rate of 3.25 percent on November 23, 2026. Against the preceding rate of 3.25 percent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-52fd4f51a2ae",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/21-10-26ben/",
+        "payload_file": "work/simple_forecasting/verification_sources/52fd4f51a2ae2822010a7fcf1e8d19e0c1fff6d7d201df04bcb76bd65c5dc587.bin",
+        "payload_sha256": "52fd4f51a2ae2822010a7fcf1e8d19e0c1fff6d7d201df04bcb76bd65c5dc587",
+        "retrieved_at_utc": "2026-11-27T00:54:26.424611+00:00",
+        "support_quotes": [
+          "October 21, 2026",
+          "3.25 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.boi.org.il/en/communication-and-publications/press-releases/21-10-26ben/",
+        "publication_date_quote": "October 21, 2026",
+        "available_at_utc": "2026-10-22T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Bank of Israel’s October 21, 2026 decision set the policy rate at 3.25 percent.",
+        "source_ids": [
+          "fetched-52fd4f51a2ae"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0acc5e4fa810",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDISRAEL-26NOV23-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/0acc5e4fa810f5bfeafc9a2f53c88ecdb73c3a4a054e210944553099ba4ce4d4.bin",
+        "payload_sha256": "0acc5e4fa810f5bfeafc9a2f53c88ecdb73c3a4a054e210944553099ba4ce4d4",
+        "retrieved_at_utc": "2026-11-27T00:54:51.080606+00:00",
+        "support_quotes": [
+          "KXCBDISRAEL-26NOV23-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-62acfa6185cd",
+        "source_url": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/",
+        "payload_file": "work/simple_forecasting/verification_sources/62acfa6185cd7f8f7ecbf1724ee47c8f4b71425e8b80d1147fb8395caafd1016.bin",
+        "payload_sha256": "62acfa6185cd7f8f7ecbf1724ee47c8f4b71425e8b80d1147fb8395caafd1016",
+        "retrieved_at_utc": "2026-11-27T00:54:52.372834+00:00",
+        "support_quotes": [
+          "November 23, 2026",
+          "3.25 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Bank of Israel’s October 21, 2026 decision set the policy rate at 3.25 percent. [fetched-52fd4f51a2ae]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
