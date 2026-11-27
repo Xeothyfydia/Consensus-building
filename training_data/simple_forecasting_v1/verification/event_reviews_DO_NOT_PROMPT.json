@@ -47142,5 +47142,345 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDHUNGARY-26SEP22-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "bba041b51da34148f74ff4fce3f24b6002a47e0e3dd573c81aac720a6c631c5c",
+    "criteria_sha256": "43a5e043cf9ebef03cf6628b7c7d7363b2c855923d89e02d855f7a19e2e1a906",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-22T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The bank announced a policy rate of 5.50 percent on 22 September 2026. Against the preceding rate of 5.50 percent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-e8774a044c05",
+        "source_url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-25-august-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/e8774a044c05de192aa156858f7c275a90c4d637d6ca5ffbbefe727568b7fbb4.bin",
+        "payload_sha256": "e8774a044c05de192aa156858f7c275a90c4d637d6ca5ffbbefe727568b7fbb4",
+        "retrieved_at_utc": "2026-11-27T02:16:23.995188+00:00",
+        "support_quotes": [
+          "25 August 2026",
+          "5.50 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-25-august-2026",
+        "publication_date_quote": "25 August 2026",
+        "available_at_utc": "2026-08-26T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Magyar Nemzeti Bank held or set its policy rate at 5.50 percent in its preceding meeting.",
+        "source_ids": [
+          "fetched-e8774a044c05"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d3d54c422fdd",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDHUNGARY-26SEP22-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/d3d54c422fdddcf42675da7e1c743bcd1b4367eb8698c67e31fa1ee396f7da8d.bin",
+        "payload_sha256": "d3d54c422fdddcf42675da7e1c743bcd1b4367eb8698c67e31fa1ee396f7da8d",
+        "retrieved_at_utc": "2026-11-27T02:16:22.329343+00:00",
+        "support_quotes": [
+          "KXCBDHUNGARY-26SEP22-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-7a62088f0e14",
+        "source_url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-22-september-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/7a62088f0e146d3231a8a197f23a6ff1b63054f15eac1a23787d763e4bc048ee.bin",
+        "payload_sha256": "7a62088f0e146d3231a8a197f23a6ff1b63054f15eac1a23787d763e4bc048ee",
+        "retrieved_at_utc": "2026-11-27T02:16:24.872840+00:00",
+        "support_quotes": [
+          "22 September 2026",
+          "5.50 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Magyar Nemzeti Bank held or set its policy rate at 5.50 percent in its preceding meeting. [fetched-e8774a044c05]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDHUNGARY-26OCT20-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a81c9257d9aeebd442b6fe806137819d2665ed48d032c89bbda602a490d9ac27",
+    "criteria_sha256": "24989e234420b44e99647b8ae9c9467ac7576fe5f49c6655f5d3821cbd98a990",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-20T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The bank announced a policy rate of 5.50 percent on 20 October 2026. Against the preceding rate of 5.50 percent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-7a62088f0e14",
+        "source_url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-22-september-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/7a62088f0e146d3231a8a197f23a6ff1b63054f15eac1a23787d763e4bc048ee.bin",
+        "payload_sha256": "7a62088f0e146d3231a8a197f23a6ff1b63054f15eac1a23787d763e4bc048ee",
+        "retrieved_at_utc": "2026-11-27T02:16:24.872840+00:00",
+        "support_quotes": [
+          "22 September 2026",
+          "5.50 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-22-september-2026",
+        "publication_date_quote": "22 September 2026",
+        "available_at_utc": "2026-09-23T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Magyar Nemzeti Bank held or set its policy rate at 5.50 percent in its preceding meeting.",
+        "source_ids": [
+          "fetched-7a62088f0e14"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dfafb0a3984a",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDHUNGARY-26OCT20-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/dfafb0a3984a30c2c7e047c36cc3faeb3b075f005c022b9b91de56c40414f08c.bin",
+        "payload_sha256": "dfafb0a3984a30c2c7e047c36cc3faeb3b075f005c022b9b91de56c40414f08c",
+        "retrieved_at_utc": "2026-11-27T02:16:25.384960+00:00",
+        "support_quotes": [
+          "KXCBDHUNGARY-26OCT20-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-283195a7326d",
+        "source_url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-20-october-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/283195a7326dc464c51ef7a0db1fc38e60c7be3ce9b33fc9f3836c1677b133b8.bin",
+        "payload_sha256": "283195a7326dc464c51ef7a0db1fc38e60c7be3ce9b33fc9f3836c1677b133b8",
+        "retrieved_at_utc": "2026-11-27T02:16:27.191849+00:00",
+        "support_quotes": [
+          "20 October 2026",
+          "5.50 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Magyar Nemzeti Bank held or set its policy rate at 5.50 percent in its preceding meeting. [fetched-7a62088f0e14]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDCZECH-26SEP17-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7a456a5494027e67d2a626463e05bb968225d4db6233d55ec088c6c54bfdca05",
+    "criteria_sha256": "9a28f7961f8e857d739b93f6f494653ddcc283dcdcf4256a3cfffb7acb8a4673",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-17T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The bank announced a policy rate of 3.75% on 17 September 2026. Against the preceding rate of 3.75%, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-53859630d0a2",
+        "source_url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1785999600000/",
+        "payload_file": "work/simple_forecasting/verification_sources/53859630d0a2c5389f4526d31a48a21b7a934f14ab09d25b7bed0614509c9af7.bin",
+        "payload_sha256": "53859630d0a2c5389f4526d31a48a21b7a934f14ab09d25b7bed0614509c9af7",
+        "retrieved_at_utc": "2026-11-27T02:16:30.768498+00:00",
+        "support_quotes": [
+          "6 August 2026",
+          "3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1785999600000/",
+        "publication_date_quote": "6 August 2026",
+        "available_at_utc": "2026-08-07T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Czech National Bank held or set its policy rate at 3.75% in its preceding meeting.",
+        "source_ids": [
+          "fetched-53859630d0a2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a27ff9d891b2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXCBDCZECH-26SEP17-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/a27ff9d891b2d5574959070d0a95cac30cfcece22fc30efffa0d568d203c6818.bin",
+        "payload_sha256": "a27ff9d891b2d5574959070d0a95cac30cfcece22fc30efffa0d568d203c6818",
+        "retrieved_at_utc": "2026-11-27T02:16:29.154446+00:00",
+        "support_quotes": [
+          "KXCBDCZECH-26SEP17-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-ccb4620e3e64",
+        "source_url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1789628400000/",
+        "payload_file": "work/simple_forecasting/verification_sources/ccb4620e3e64dbb25dbfec797d13b29105cd799a1f3fdd21dd3dcac5bbcfc646.bin",
+        "payload_sha256": "ccb4620e3e64dbb25dbfec797d13b29105cd799a1f3fdd21dd3dcac5bbcfc646",
+        "retrieved_at_utc": "2026-11-27T02:16:31.366228+00:00",
+        "support_quotes": [
+          "17 September 2026",
+          "3.75%"
+        ]
+      }
+    ],
+    "verified_background": "The Czech National Bank held or set its policy rate at 3.75% in its preceding meeting. [fetched-53859630d0a2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDHUNGARY-26NOV17-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f44ffb0cf9bd2433b148a6f14fbc47748c48e6fee9c11167ebbb62f757e7e81a",
+    "criteria_sha256": "94cabc4d9c314792567a8b4e3a0da7cd0144df93f1c755395fd9f0e288b9a052",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-17T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The bank announced a policy rate of 5.50 percent on 17 November 2026. Against the preceding rate of 5.50 percent, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-283195a7326d",
+        "source_url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-20-october-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/283195a7326dc464c51ef7a0db1fc38e60c7be3ce9b33fc9f3836c1677b133b8.bin",
+        "payload_sha256": "283195a7326dc464c51ef7a0db1fc38e60c7be3ce9b33fc9f3836c1677b133b8",
+        "retrieved_at_utc": "2026-11-27T02:16:27.191849+00:00",
+        "support_quotes": [
+          "20 October 2026",
+          "5.50 percent"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-20-october-2026",
+        "publication_date_quote": "20 October 2026",
+        "available_at_utc": "2026-10-21T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Magyar Nemzeti Bank held or set its policy rate at 5.50 percent in its preceding meeting.",
+        "source_ids": [
+          "fetched-283195a7326d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-08adbb7b1112",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDHUNGARY-26NOV17-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/08adbb7b111202a2052ed44ad56b8c66fe9eb2dd20f28fe4b63e81dc77edbc70.bin",
+        "payload_sha256": "08adbb7b111202a2052ed44ad56b8c66fe9eb2dd20f28fe4b63e81dc77edbc70",
+        "retrieved_at_utc": "2026-11-27T02:16:27.668378+00:00",
+        "support_quotes": [
+          "KXCBDHUNGARY-26NOV17-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f3c2028913a8",
+        "source_url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-17-november-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/f3c2028913a8ffc906eee5c651695d43e43d195baffd8ab7ab438e035234917a.bin",
+        "payload_sha256": "f3c2028913a8ffc906eee5c651695d43e43d195baffd8ab7ab438e035234917a",
+        "retrieved_at_utc": "2026-11-27T02:17:10.863164+00:00",
+        "support_quotes": [
+          "17 November 2026",
+          "5.50 percent"
+        ]
+      }
+    ],
+    "verified_background": "The Magyar Nemzeti Bank held or set its policy rate at 5.50 percent in its preceding meeting. [fetched-283195a7326d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDCZECH-26NOV05-H25",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-27",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "9b0638392d4506e8aef3cdf77025c2fe8f131e5021ed4d6f42d45e994fecdf2d",
+    "criteria_sha256": "e7594efc3512ebaf0def11be76c6740c204da6bdaaa37a77f52af27a3315b054",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-05T00:00:00Z",
+    "target_match_explanation": "The exact native contract terms match the central bank’s scheduled meeting and its policy rate.",
+    "outcome_explanation": "The bank announced a policy rate of 4.00% on 5 November 2026. Against the preceding rate of 3.75%, this meets the native decision rule. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "The previous official decision establishes the pre-cutoff policy rate.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-ccb4620e3e64",
+        "source_url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1789628400000/",
+        "payload_file": "work/simple_forecasting/verification_sources/ccb4620e3e64dbb25dbfec797d13b29105cd799a1f3fdd21dd3dcac5bbcfc646.bin",
+        "payload_sha256": "ccb4620e3e64dbb25dbfec797d13b29105cd799a1f3fdd21dd3dcac5bbcfc646",
+        "retrieved_at_utc": "2026-11-27T02:16:31.366228+00:00",
+        "support_quotes": [
+          "17 September 2026",
+          "3.75%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1789628400000/",
+        "publication_date_quote": "17 September 2026",
+        "available_at_utc": "2026-09-18T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The Czech National Bank held or set its policy rate at 3.75% in its preceding meeting.",
+        "source_ids": [
+          "fetched-ccb4620e3e64"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d4bbaaa6bdb1",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDCZECH-26NOV05-H25",
+        "payload_file": "work/simple_forecasting/verification_sources/d4bbaaa6bdb147c65a2a6e1d7f4ce6bc737700e1e60c33c78ac9777b37475bfe.bin",
+        "payload_sha256": "d4bbaaa6bdb147c65a2a6e1d7f4ce6bc737700e1e60c33c78ac9777b37475bfe",
+        "retrieved_at_utc": "2026-11-27T02:16:31.914388+00:00",
+        "support_quotes": [
+          "KXCBDCZECH-26NOV05-H25",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f852e43dd118",
+        "source_url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/CNB-Board-decisions-1793865600000/",
+        "payload_file": "work/simple_forecasting/verification_sources/f852e43dd1187b26459c32a0e07388cdf10bf2159547080f94609bf93ad43b1e.bin",
+        "payload_sha256": "f852e43dd1187b26459c32a0e07388cdf10bf2159547080f94609bf93ad43b1e",
+        "retrieved_at_utc": "2026-11-27T02:17:12.853264+00:00",
+        "support_quotes": [
+          "5 November 2026",
+          "4.00%"
+        ]
+      }
+    ],
+    "verified_background": "The Czech National Bank held or set its policy rate at 3.75% in its preceding meeting. [fetched-ccb4620e3e64]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
