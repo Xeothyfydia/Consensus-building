@@ -1,0 +1,1829 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime_sha256": "c96349e31c2640fa13b129aa63038737c776bd144a269ccbf58809d5bcee3d95",
+  "protocol": "shift_only",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 224,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151645,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.51.3"
+  },
+  "records": [
+    {
+      "question_id": "metaculus:22310",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The May 19 report describes a potential runoff poll that could have been used to determine the winner. It does not support a shift in the crowd probability estimate. The packet reports a different poll, but it is still a future event. Leave the crowd probability unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The May 19 report describes a potential runoff poll that could have been used to determine the winner. It does not support a shift in the crowd probability estimate. The packet reports a different poll, but it is still a future event. Leave the crowd probability unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 86,
+      "reached_token_cap": false,
+      "final_probability": 0.5,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xdf8e2dc5860027decbe6164555c3c1c9645c3bd33e16b9dc57ca87125047d4a8",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The May 19 report included a sample of 5,032 people who had already cast their ballots. It did not include the current poll, which could have been used to adjust the probability of winning. The packet does not provide enough information to determine whether the crowd price was too high or too low. Treat it as a new event.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The May 19 report included a sample of 5,032 people who had already cast their ballots. It did not include the current poll, which could have been used to adjust the probability of winning. The packet does not provide enough information to determine whether the crowd price was too high or too low. Treat it as a new event.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 103,
+      "reached_token_cap": false,
+      "final_probability": 0.385,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONJAPAN-26SEP17-H25",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The July outlook established the policy-rate baseline, but does not support a hike. The August 3 forecast is a separate event that does not influence the crowd's estimate. The packet shows a strong preference for a hike, so adjust the crowd probability accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The July outlook established the policy-rate baseline, but does not support a hike. The August 3 forecast is a separate event that does not influence the crowd's estimate. The packet shows a strong preference for a hike, so adjust the crowd probability accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 83,
+      "reached_token_cap": false,
+      "final_probability": 0.8700000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The incumbent party has a strong lead in the 2022 election, but the new coalition’s 2026 seat tally is lower. The coalition’s name is important, but it doesn’t provide enough information to determine whether it will become prime minister or receive a majority of seats. The coalition’s name should be treated as a proxy for the incumbent party's position, but the coalition itself isn't clear enough to make an informed decision.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The incumbent party has a strong lead in the 2022 election, but the new coalition’s 2026 seat tally is lower. The coalition’s name is important, but it doesn’t provide enough information to determine whether it will become prime minister or receive a majority of seats. The coalition’s name should be treated as a proxy for the incumbent party's position, but the coalition itself isn't clear enough to make an informed decision.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 126,
+      "reached_token_cap": false,
+      "final_probability": 0.010469140115380362,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The incumbent coalition has a clear lead, but the new coalition’s leadership may have more experience. The former coalition’s record shows it can hold up under pressure, while the new coalition’s history suggests it could lose control. The packet treats the incumbent coalition as a strong candidate, so we adjust the probability accordingly.\", \"log_odds_shift\": 0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The incumbent coalition has a clear lead, but the new coalition’s leadership may have more experience. The former coalition’s record shows it can hold up under pressure, while the new coalition’s history suggests it could lose control. The packet treats the incumbent coalition as a strong candidate, so we adjust the probability accordingly.",
+        "log_odds_shift": 0.05,
+        "judgment": "crowd_too_low"
+      },
+      "generated_tokens": 97,
+      "reached_token_cap": false,
+      "final_probability": 0.5528903159020339,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x023a8c2fd2a78c29c9748a44205e2cbe624d86c11ee41b81d4067ddbbf2a135f",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Reuters article provides a clear indication that the top two candidates advance to the runoff. The other reports do not provide any new information. The packet does not specify a date, so we can assume it was updated before the runoff. The packet doesn’t suggest a shift in the crowd, so adjust the probability accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Reuters article provides a clear indication that the top two candidates advance to the runoff. The other reports do not provide any new information. The packet does not specify a date, so we can assume it was updated before the runoff. The packet doesn’t suggest a shift in the crowd, so adjust the probability accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 95,
+      "reached_token_cap": false,
+      "final_probability": 0.81,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7b22caeed454d3c7dbd07b83d8255c74e1482c4f958b4ba4dd0c27b864cd47a2",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Reuters article discusses the first round, which was held before the packet date. The packet does not specify whether it refers to the first round or the runoff. The packet does not provide any new information beyond the Reuters article. The packet does not support shifting the crowd forecast, so keep the same.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Reuters article discusses the first round, which was held before the packet date. The packet does not specify whether it refers to the first round or the runoff. The packet does not provide any new information beyond the Reuters article. The packet does not support shifting the crowd forecast, so keep the same.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.955,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x6114306f724135bd1db2f5f3169386decf18f618653c196ef0a6c1afd27f4c73",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Reuters article describes a general election mechanism, but does not provide any information about the crowd's price. The other reports describe a specific scenario where the winner is determined by a runoff, which is not relevant here. The packet doesn't contain enough data to support a shift in the crowd's price.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Reuters article describes a general election mechanism, but does not provide any information about the crowd's price. The other reports describe a specific scenario where the winner is determined by a runoff, which is not relevant here. The packet doesn't contain enough data to support a shift in the crowd's price.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.875,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x8ee27c276a1bee094293751285d8a6697674b023196cb21fdd14bf3ca12f6ec0",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [], \"rationale\": \"The Reuters article discusses the first-round vote share, which is not relevant to the crowd forecast. The other reports provide a sample of how voters voted, but do not support a shift. The packet does not specify a date, so the crowd probability remains unchanged.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "The Reuters article discusses the first-round vote share, which is not relevant to the crowd forecast. The other reports provide a sample of how voters voted, but do not support a shift. The packet does not specify a date, so the crowd probability remains unchanged.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 85,
+      "reached_token_cap": false,
+      "final_probability": 0.05006774099475633,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x1a01bf78f56a507fcb666d564d8c8b91b0750679163ed6e96746102c9b7d285d",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Reuters article discusses two candidates, but does not provide enough information to determine which has a higher chance of winning. The other survey's share of the population suggests a larger turnout, so it would be reasonable to assume the same level of support for both candidates. The packet doesn't specify whether the crowd price in the current poll was based on the first-round vote or a runoff, so adjust accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Reuters article discusses two candidates, but does not provide enough information to determine which has a higher chance of winning. The other survey's share of the population suggests a larger turnout, so it would be reasonable to assume the same level of support for both candidates. The packet doesn't specify whether the crowd price in the current poll was based on the first-round vote or a runoff, so adjust accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 112,
+      "reached_token_cap": false,
+      "final_probability": 0.4075,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Reuters article discusses the first round of the election, but does not provide enough information to determine whether it was a first-round vote or an outright majority. The other reports do not contradict each other, so we can use the Reuters article's opinion as a basis for adjusting the crowd forecast. The packet doesn't specify a date, so we'll keep the original crowd probability.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Reuters article discusses the first round of the election, but does not provide enough information to determine whether it was a first-round vote or an outright majority. The other reports do not contradict each other, so we can use the Reuters article's opinion as a basis for adjusting the crowd forecast. The packet doesn't specify a date, so we'll keep the original crowd probability.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 107,
+      "reached_token_cap": false,
+      "final_probability": 0.30499999999999994,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xf19d6b617a3c6382448444824b42ba172be2d88b8a1491f7dfc7be6327e510a1",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Reuters article describes a clear lead for Lula, but the other source suggests a runoff. The packet does not provide enough information to determine whether the crowd has shifted. The packet's crowd probability is too low to support a significant shift.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Reuters article describes a clear lead for Lula, but the other source suggests a runoff. The packet does not provide enough information to determine whether the crowd has shifted. The packet's crowd probability is too low to support a significant shift.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 83,
+      "reached_token_cap": false,
+      "final_probability": 0.6842991459244788,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:UynZghygcA",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The crowd has already voted Yes, so it cannot be expected to change. The packet cites a previous poll that was too old to have changed the crowd's decision. The new poll shows a higher percentage opposed, but this is not enough to change the crowd's opinion. Leave the crowd probability unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The crowd has already voted Yes, so it cannot be expected to change. The packet cites a previous poll that was too old to have changed the crowd's decision. The new poll shows a higher percentage opposed, but this is not enough to change the crowd's opinion. Leave the crowd probability unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.3892131091799631,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:ghI9lZO0CP",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The January 2026 war summary shows a Pakistani brokered ceasefire and a two-week standoff at the Strait of Hormuz. The contract does not mention a permanent peace deal, so it's unlikely to be included in the crowd. The contract rules out temporary ceasefires and extended agreements, but these are not prerequisites for a permanent peace deal. The contract specifies a qualifying agreement, so the crowd should adjust its probability accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The January 2026 war summary shows a Pakistani brokered ceasefire and a two-week standoff at the Strait of Hormuz. The contract does not mention a permanent peace deal, so it's unlikely to be included in the crowd. The contract rules out temporary ceasefires and extended agreements, but these are not prerequisites for a permanent peace deal. The contract specifies a qualifying agreement, so the crowd should adjust its probability accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 118,
+      "reached_token_cap": false,
+      "final_probability": 0.277073112014232,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:pLOp6I9sCg",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The January 2026 war over the Strait of Hormuz was a significant development but does not support a permanent peace deal. The contract's exclusion of temporary ceasefires and its requirement for a qualifying agreement make it unlikely that a permanent peace deal would be reached. The link between the contract and the May 10 timeline suggests that the crowd price is too low, so adjust the probability accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The January 2026 war over the Strait of Hormuz was a significant development but does not support a permanent peace deal. The contract's exclusion of temporary ceasefires and its requirement for a qualifying agreement make it unlikely that a permanent peace deal would be reached. The link between the contract and the May 10 timeline suggests that the crowd price is too low, so adjust the probability accordingly.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 115,
+      "reached_token_cap": false,
+      "final_probability": 0.31808431045463126,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xcba20965509d04b5f3ae2c51a221747317aff9387c197ca6d5919e85e5a20ee9",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The TSE's July 2026 election overview lists Renan Santos with Mission Party, but does not specify his exact position in the first round. The packet shows he has fewer than half the votes needed to win outright, so the crowd should adjust. The packet also doesn't provide any information about the runoff, which would affect the crowd's estimate. The packet provides no other relevant information about the crowd's prior polls or voting patterns.}\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The TSE's July 2026 election overview lists Renan Santos with Mission Party, but does not specify his exact position in the first round. The packet shows he has fewer than half the votes needed to win outright, so the crowd should adjust. The packet also doesn't provide any information about the runoff, which would affect the crowd's estimate. The packet provides no other relevant information about the crowd's prior polls or voting patterns.}",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 123,
+      "reached_token_cap": false,
+      "final_probability": 0.685,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x05297f854d3b757d5e51a1a29c7f225a80b14b2a161d6b7f9a61677da7a80ced",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The July election overview lists a candidate with a mission party, but does not specify a winner. The packet doesn’t provide a clear indication of a second round. The packet also specifies a requirement for a runoff, which is not reflected in the July listing. The packet provides no information about the TSE's decision or the timing of the runoff. The packet gives no reason to doubt the July listing, so it should be accepted as accurate. The packet does not suggest a new date for the runoff, so we can accept the July listing as well.\", \"log_odds_shift\": 0}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 142,
+      "reached_token_cap": false,
+      "final_probability": 0.072,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x3dbbbe0f8e69b1aee0092e1eca397b24c954c00ecc54995035a8683201ad26aa",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Ronaldo Caiado's name appears in the TSE overview but does not appear in the final TSE ballot. He has a high chance of winning, so he should be included in the crowd. The TSE ambiguity remains unchanged. The June 2027 fallback provision doesn't apply.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Ronaldo Caiado's name appears in the TSE overview but does not appear in the final TSE ballot. He has a high chance of winning, so he should be included in the crowd. The TSE ambiguity remains unchanged. The June 2027 fallback provision doesn't apply.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 94,
+      "reached_token_cap": false,
+      "final_probability": 0.31499999999999995,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7452216a57a3bef85439820c7bb421fa38e5a5ecff8c43658de515c1df70151e",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Romeu Zema has a strong lead in the July poll. The TSE's ambiguity does not affect the crowd's estimate. The packet shows he won the runoff, so the crowd should adjust its forecast accordingly. The packet also lists his name, which helps identify him. The packet doesn't provide any new information beyond the July poll. Keep the crowd at 0.5.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Romeu Zema has a strong lead in the July poll. The TSE's ambiguity does not affect the crowd's estimate. The packet shows he won the runoff, so the crowd should adjust its forecast accordingly. The packet also lists his name, which helps identify him. The packet doesn't provide any new information beyond the July poll. Keep the crowd at 0.5.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 110,
+      "reached_token_cap": false,
+      "final_probability": 0.046000000000000006,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x83030b249525db4c0bcd83a915776442f4ea32d2fba10825fca4abeb51512d8f",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The TSE's July listing does not provide a clear winner or a vote share bracket. The packet lists a candidate with Mission Party but no other information. The packet also specifies a run-off, which is not part of the TSE's voting process. The packet provides no new information beyond the TSE's July listing. Treat it as a snapshot of the July listing without any additional context.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The TSE's July listing does not provide a clear winner or a vote share bracket. The packet lists a candidate with Mission Party but no other information. The packet also specifies a run-off, which is not part of the TSE's voting process. The packet provides no new information beyond the TSE's July listing. Treat it as a snapshot of the July listing without any additional context.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 111,
+      "reached_token_cap": false,
+      "final_probability": 0.06149999999999998,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xbca3d70ec52a5a441ccc365a3b1b48b9cd0f08dfff4bc5871e2cd92d0d92caa1",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Ronaldo Caiado's political party has been a strong contender since his 2011 election. He won the 2016 presidential race with 50% of the vote. The TSE has never certified a second round, so the crowd cannot be influenced by it. The packet does not provide enough information to determine whether he would have won the runoff. The packet also doesn’t suggest a second round, so the crowd can’t be shifted.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Ronaldo Caiado's political party has been a strong contender since his 2011 election. He won the 2016 presidential race with 50% of the vote. The TSE has never certified a second round, so the crowd cannot be influenced by it. The packet does not provide enough information to determine whether he would have won the runoff. The packet also doesn’t suggest a second round, so the crowd can’t be shifted.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 128,
+      "reached_token_cap": false,
+      "final_probability": 0.0155,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7b2fbaa6995a068aae8fb08a44f406297f50ce738b34afb3d18fda96ae23643a",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The July election overview lists Cury but does not specify his exact position. The TSE's January 2026 ruling did not clarify whether he won or not. The packet shows a high chance of him finishing second, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The July election overview lists Cury but does not specify his exact position. The TSE's January 2026 ruling did not clarify whether he won or not. The packet shows a high chance of him finishing second, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 85,
+      "reached_token_cap": false,
+      "final_probability": 0.019499999999999997,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x2cd4df599867b14e835436e67e524cd04bbd67eaa6454c07b294d9dd0470e6b7",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [], \"rationale\": \"Hamas' governance role dates back to 2007, but there are no credible reports of a full-scale agreement. The polling data suggests Hamas opposes the policy, but it is not clear how much support it would need to commit to such a deal. The packet's deadline is too distant for a qualified announcement, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [],
+        "rationale": "Hamas' governance role dates back to 2007, but there are no credible reports of a full-scale agreement. The polling data suggests Hamas opposes the policy, but it is not clear how much support it would need to commit to such a deal. The packet's deadline is too distant for a qualified announcement, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 105,
+      "reached_token_cap": false,
+      "final_probability": 0.09414837786454198,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x0fe474e15375c731a7daa6647f456a387bfd65bf8284cd29aaddfb5372557585",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [3], \"rationale\": \"The packet mentions a mandate but does not specify any specific troop commitment. It also notes that the proposal includes a mandate, which would require an official declaration of intent. The packet does not mention any new information that could alter the crowd's estimate. The packet also doesn't provide any new information about the number of troops needed, so it can't affect the crowd's estimate. The packet provides no new information about the timing of the operation, so it cannot affect the crowd's estimate either.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          3
+        ],
+        "rationale": "The packet mentions a mandate but does not specify any specific troop commitment. It also notes that the proposal includes a mandate, which would require an official declaration of intent. The packet does not mention any new information that could alter the crowd's estimate. The packet also doesn't provide any new information about the number of troops needed, so it can't affect the crowd's estimate. The packet provides no new information about the timing of the operation, so it cannot affect the crowd's estimate either.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 130,
+      "reached_token_cap": false,
+      "final_probability": 0.06499999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x654ecf1f582c46cd3d1df3bf0e62b20cfe958244bdbc8446c46683f07df6040a",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The packet lists Rubio's role as US Secretary of State and acting National Security Advisor. He was acting until May 1, 2025, so he could have signed before July 31. The packet notes that the agreement needs to be signed by both parties, but it doesn't specify that it has to be a permanent treaty. The packet cites a frozen target, but it doesn't say that it has to be met. The packet mentions an agreement announcement, but it doesn't mention that it has to be signed by the two parties. The packet cites an official signature, but it doesn't say that it has to be done physically. The packet cites an agreement announcement, but it doesn't say that it has to be signed by the two parties. The packet cites an agreement announcement, but it doesn't say that it has to be signed by the two parties.\", \"log_odds_shift\": -0.0\"}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting ',' delimiter: line 1 column 881 (char 880)"
+      },
+      "answer": null,
+      "generated_tokens": 212,
+      "reached_token_cap": false,
+      "final_probability": 0.0185,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc11f41372087c4d934ae7adb869ff08272b2bcb3e242d4e628330353c130e480",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2015 deal was a multilateral agreement, so the 2026 window should include a pledge. The freeze on the target does not mean the 2026 window cannot contain a pledge. The 2026 window has no history of a pledge, so the 2026 window should not adjust the crowd probability.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 2015 deal was a multilateral agreement, so the 2026 window should include a pledge. The freeze on the target does not mean the 2026 window cannot contain a pledge. The 2026 window has no history of a pledge, so the 2026 window should not adjust the crowd probability.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 107,
+      "reached_token_cap": false,
+      "final_probability": 0.0125,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x0d3ad3afe0e01075d00e6869a09f1982742fba950b4cae8fff452b282b5a80fc",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The biographical record shows Mojtaba Khamenei taking over as Supreme Leader, but it doesn't establish that he will cease to be the de facto leader. The packet notes that a formal title alone does not prove actual exercise of power, so the packet uses the informal term \"cease to be\" instead. The packet also notes that a formal title alone does not prove actual exercise of power, so the packet uses the informal term \"cease to be\" instead.\", \"log_odds_shift\": 0}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting ',' delimiter: line 1 column 328 (char 327)"
+      },
+      "answer": null,
+      "generated_tokens": 129,
+      "reached_token_cap": false,
+      "final_probability": 0.031999999999999994,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2022 election was close but not decisive. The new coalition agreement is likely to give Likud a majority, so the crowd should adjust its estimate. The packet does not provide a clear upper bound, so keep the low end.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 2022 election was close but not decisive. The new coalition agreement is likely to give Likud a majority, so the crowd should adjust its estimate. The packet does not provide a clear upper bound, so keep the low end.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.30345744387105456,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7906968a07f6e8d52400965cda542cbf7eecad2a01491a70163ee5d8def0a2e0",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Otzma has been listed as a joint candidate since October 2025, but she left the coalition in January 2025. The court rejection does not affect her seat count; the court decision was made after the election. The court ruling is a separate event that did not impact the crowd estimate. Keep the crowd probability.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Otzma has been listed as a joint candidate since October 2025, but she left the coalition in January 2025. The court rejection does not affect her seat count; the court decision was made after the election. The court ruling is a separate event that did not impact the crowd estimate. Keep the crowd probability.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 105,
+      "reached_token_cap": false,
+      "final_probability": 0.34363600635397,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The ban was lifted before the October 11 forecast, so treat it as weak evidence that the crowd did not price Ra'am above 6 seats. The packet shows a lower bound of 6 seats, but does not specify whether the crowd priced Ra'am below or above that level. The packet also notes that the crowd has not yet priced Ra'am above 6 seats, so the crowd likely underestimated its potential. Log odds decrease by 0.5 when the crowd prices below the crowd's estimate, so log odds shift by -0.25.\", \"log_odds_shift\": -0.25}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The ban was lifted before the October 11 forecast, so treat it as weak evidence that the crowd did not price Ra'am above 6 seats. The packet shows a lower bound of 6 seats, but does not specify whether the crowd priced Ra'am below or above that level. The packet also notes that the crowd has not yet priced Ra'am above 6 seats, so the crowd likely underestimated its potential. Log odds decrease by 0.5 when the crowd prices below the crowd's estimate, so log odds shift by -0.25.",
+        "log_odds_shift": -0.25,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 148,
+      "reached_token_cap": false,
+      "final_probability": 0.2060973382244291,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The pre-October announcement lists the Reservists and the New Economic Party, but does not specify which would win. The packet shows that the list is not proof of winning seats, so it's reasonable to adjust the crowd forecast. The packet also specifies a threshold, so the crowd should not rise above that level. The packet doesn't provide enough information to determine whether the list qualifies for the threshold, so we can't say the crowd will rise above it. The packet gives no indication of how close the list was to the threshold, so we can't say the crowd will fall below it. The packet provides no other evidence supporting a shift, so we can't increase the crowd forecast further.\", \"log_odds_shift\": 0}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 172,
+      "reached_token_cap": false,
+      "final_probability": 0.44000000000000006,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Eisenkot left National Unity, so his victory is tied with Yashar. The surplus-vote agreement is a separate matter. The surplus-vote agreement requires a majority of seats, but it does not specify a winner. The surplus-vote agreement also specifies a winner, so we can't use it to decide who wins. The surplus-vote agreement is a separate matter, so treat it separately.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Eisenkot left National Unity, so his victory is tied with Yashar. The surplus-vote agreement is a separate matter. The surplus-vote agreement requires a majority of seats, but it does not specify a winner. The surplus-vote agreement also specifies a winner, so we can't use it to decide who wins. The surplus-vote agreement is a separate matter, so treat it separately.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 118,
+      "reached_token_cap": false,
+      "final_probability": 0.5225420438761735,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x3f0bc2757babb8bb9971c9f782fe81f9db734c12d84822f1120a90681c991ff8",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 120-seat Knesset is too large to dissolve without a vote. The passage shows the Knesset passed a budget and avoided early elections, but the July 20 bill was still pending. The packet doesn't provide enough detail to determine whether the Knesset would be dissolved. The packet suggests a deadline, so treat the crowd probability as unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 120-seat Knesset is too large to dissolve without a vote. The passage shows the Knesset passed a budget and avoided early elections, but the July 20 bill was still pending. The packet doesn't provide enough detail to determine whether the Knesset would be dissolved. The packet suggests a deadline, so treat the crowd probability as unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 108,
+      "reached_token_cap": false,
+      "final_probability": 0.595,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x34e779bcb09867f7a5e1a90f69e469dd18bc8e8050a50bc71a174125eec569da",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Vilela's biography provides a clear path to the position, but his tenure as vice governor suggests he has experience in governance. The package doesn't provide enough information to determine whether he would have won the runoff, so treat it as evidence alone. The timeline is too vague to support a shift, so keep the crowd probability at zero.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Vilela's biography provides a clear path to the position, but his tenure as vice governor suggests he has experience in governance. The package doesn't provide enough information to determine whether he would have won the runoff, so treat it as evidence alone. The timeline is too vague to support a shift, so keep the crowd probability at zero.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.964,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The pinned biography provides a clear indication that Éder Mauro has been running for office since 2015, while the timeline suggests he won the 2016 mayoral race. The package does not provide any information about the outcome of the November 2026 election, so treat it as a new source. The crowd probability is low, but the timing of the election makes it unlikely to change. The crowd observation was made after the deadline, so adjust the forecast accordingly.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The pinned biography provides a clear indication that Éder Mauro has been running for office since 2015, while the timeline suggests he won the 2016 mayoral race. The package does not provide any information about the outcome of the November 2026 election, so treat it as a new source. The crowd probability is low, but the timing of the election makes it unlikely to change. The crowd observation was made after the deadline, so adjust the forecast accordingly.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 136,
+      "reached_token_cap": false,
+      "final_probability": 0.014755210191196952,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Ghassan's previous role as vice governor establishes her position as governor, but the new election date makes it unclear whether she will win. The package suggests she won the runoff, so the crowd should adjust its estimate accordingly. The packet doesn’t provide reliable information about the outcome of the runoff, so treat it as evidence without changing the crowd's forecast.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Ghassan's previous role as vice governor establishes her position as governor, but the new election date makes it unclear whether she will win. The package suggests she won the runoff, so the crowd should adjust its estimate accordingly. The packet doesn’t provide reliable information about the outcome of the runoff, so treat it as evidence without changing the crowd's forecast.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 106,
+      "reached_token_cap": false,
+      "final_probability": 0.6269230736726638,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x826627a9999b7cd394a6f87eda719c0cdc9ded29704cb63e3929c24b2f20240f",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Eduardo Paes has been the mayor of Rio de Janeiro since 2009, but he was not elected governor until 2017. He served twice as mayor, so he cannot be expected to win the next election. The Rio de Janeiro gubernatorial election is scheduled for October 4, 2026, and the runoff is possible. The package does not specify a winner, so treat it as evidence that the crowd price is too low.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Eduardo Paes has been the mayor of Rio de Janeiro since 2009, but he was not elected governor until 2017. He served twice as mayor, so he cannot be expected to win the next election. The Rio de Janeiro gubernatorial election is scheduled for October 4, 2026, and the runoff is possible. The package does not specify a winner, so treat it as evidence that the crowd price is too low.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 129,
+      "reached_token_cap": false,
+      "final_probability": 0.8605,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x4ba91369e8319cd3a3d54681eb07ff19a9afd5ebcdb179867f560866e736fe67",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Ruas' biography suggests he's already running for the position, while the package notes he won't run again. The crowd doesn't price him at more than 50%, so it's reasonable to adjust the probability. The other claim doesn't support the crowd's estimate.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Ruas' biography suggests he's already running for the position, while the package notes he won't run again. The crowd doesn't price him at more than 50%, so it's reasonable to adjust the probability. The other claim doesn't support the crowd's estimate.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.015000000000000005,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x927d2b026c8cbd96e5a9cb7a3f2457bc06725d145f4913c1931d8cbf8464aee7",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Gomes' biography suggests he has been a governor but not a state-level politician, so it's unlikely he would have won the state election. The contract specifies a runoff, which is likely a temporary measure. The prior office and party affiliation support a different outcome. The crowd probability is too low, so adjust the forecast.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Gomes' biography suggests he has been a governor but not a state-level politician, so it's unlikely he would have won the state election. The contract specifies a runoff, which is likely a temporary measure. The prior office and party affiliation support a different outcome. The crowd probability is too low, so adjust the forecast.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.6785896316333515,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Simões' tenure as secretary general suggests he has been a candidate, but the contract does not specify his likelihood of winning the October 4 runoff. The contract's timeline is too short to support a shift in his probability of winning the November runoff. The crowd price is low, so adjust it only when new evidence supports a rise.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Simões' tenure as secretary general suggests he has been a candidate, but the contract does not specify his likelihood of winning the October 4 runoff. The contract's timeline is too short to support a shift in his probability of winning the November runoff. The crowd price is low, so adjust it only when new evidence supports a rise.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.022499999999999992,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x8cf6dcc31f5f65f4fb329fe4d24fcac0ae56e824253937fa4861c450a0c0f1e6",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Apeaking at the August 30 forecast, the package notes that the incumbent has been running since 2017, but does not mention him as a candidate. The state overview's schedule suggests he will run again, while the national overview mentions a runoff. The package also notes that the state won't have a runoff, so it doesn't need to adjust its crowd estimate. The package's crowd probability is too low, though, so we should lower it further.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Apeaking at the August 30 forecast, the package notes that the incumbent has been running since 2017, but does not mention him as a candidate. The state overview's schedule suggests he will run again, while the national overview mentions a runoff. The package also notes that the state won't have a runoff, so it doesn't need to adjust its crowd estimate. The package's crowd probability is too low, though, so we should lower it further.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 132,
+      "reached_token_cap": false,
+      "final_probability": 0.07160411989771842,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Pakistan talks record shows a new round is likely. The June technical talks are not automatic. The older June session qualifies as a qualifying round. The packet does not support a shift beyond these points.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Pakistan talks record shows a new round is likely. The June technical talks are not automatic. The older June session qualifies as a qualifying round. The packet does not support a shift beyond these points.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 75,
+      "reached_token_cap": false,
+      "final_probability": 0.5929907030235023,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7e5228c4aa228752fb75ec1ffcb315a5f2fef812d746ceb6601cee285366d1a8",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Vance's role and previous involvement establish him as a likely participant. The contract specifies his attendance, but does not require it. The contract also allows for indirect in-person meetings, which could qualify. The crowd has not changed, so the crowd probability remains unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Vance's role and previous involvement establish him as a likely participant. The contract specifies his attendance, but does not require it. The contract also allows for indirect in-person meetings, which could qualify. The crowd has not changed, so the crowd probability remains unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 85,
+      "reached_token_cap": false,
+      "final_probability": 0.333,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7e591fb31786d46761d906abbffbcec8eba519b649909bfb2d7833609a960782",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Witkoff's attendance at the previous meeting establishes his prior role but does not support his attendance at the next one. The packet specifies that he must be physically present and active, so the crowd should adjust its probability estimate accordingly. The packet also notes that the next meeting is likely to take place over several days, so the crowd should consider a longer duration before adjusting.\", \"log_odds_shift\": 0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Witkoff's attendance at the previous meeting establishes his prior role but does not support his attendance at the next one. The packet specifies that he must be physically present and active, so the crowd should adjust its probability estimate accordingly. The packet also notes that the next meeting is likely to take place over several days, so the crowd should consider a longer duration before adjusting.",
+        "log_odds_shift": 0.1,
+        "judgment": "crowd_too_low"
+      },
+      "generated_tokens": 109,
+      "reached_token_cap": false,
+      "final_probability": 0.6999136987026555,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43984",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The party's nomination is clear from the biographical record but unclear from the personal intent. The party has already nominated Bolsonaro, so it would be premature to make any changes. The party's nomination was made after the official selection deadline, so there is no reason to expect a change.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The party's nomination is clear from the biographical record but unclear from the personal intent. The party has already nominated Bolsonaro, so it would be premature to make any changes. The party's nomination was made after the official selection deadline, so there is no reason to expect a change.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 91,
+      "reached_token_cap": false,
+      "final_probability": 0.7599999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44230",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The June 10 release makes the bushehr case explicit. The June 4 report does not mention the other sites. The June 4 report also did not specify a specific date for the bushehr inspection. The June 4 report does not rule out the possibility of a bushehr inspection. The June 4 report does not support the June 10 release. The June 4 report does not establish a new deadline for the bushehr inspection. The June 4 report does not provide enough information to determine whether the bushehr inspection will occur. The June 4 report does not establish a new deadline for the bushehr inspection. The June 4 report does not establish a new deadline for the bushehr inspection. The June 4 report does not establish a new deadline for the bushehr inspection. The June 4 report does not establish a new deadline for the bushehr inspection. The June 4 report does not establish a new deadline for the",
+      "error": {
+        "category": "malformed_json",
+        "message": "Unterminated string starting at: line 1 column 56 (char 55)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.2,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xf5ecb2721c35e4f94fdeab3a4c79fce590a2275301c35843f83cfb14cbb57f14",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The liberal party has been in power since 2025, so its presence in the chamber is strong evidence that it will win more than half of the seats. The other party is a coalition of three parties, so it would have to gain at least 10 seats to become dominant. The other party's name is too long to be considered an alternative, so we can ignore it. The packet shows the Liberal party as the strongest contender, so the crowd should adjust its estimate accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The liberal party has been in power since 2025, so its presence in the chamber is strong evidence that it will win more than half of the seats. The other party is a coalition of three parties, so it would have to gain at least 10 seats to become dominant. The other party's name is too long to be considered an alternative, so we can ignore it. The packet shows the Liberal party as the strongest contender, so the crowd should adjust its estimate accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 132,
+      "reached_token_cap": false,
+      "final_probability": 0.615,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xf2370dfdc94d70a4e503ac3e2cf2f4c0e8de1aeebf98e872a55200cdddfe8dfc",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The pinned pre-election overview shows the incumbent party has 513 seats, while the new party has 512. The former has more than double the latter. The new party is a smaller post-election alliance, so it should win most seats. The tied vote count does not support a clear winner. The new party is unlikely to gain enough seats to become the majority party. The crowd probability is too low.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The pinned pre-election overview shows the incumbent party has 513 seats, while the new party has 512. The former has more than double the latter. The new party is a smaller post-election alliance, so it should win most seats. The tied vote count does not support a clear winner. The new party is unlikely to gain enough seats to become the majority party. The crowd probability is too low.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 120,
+      "reached_token_cap": false,
+      "final_probability": 0.363356447839967,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x1572a7888f388ba02102e118f7829cf151f5e961d63e8ed9be8ce55d882512a4",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Gaguim's seat is important but not decisive. The package shows 54 seats, while the national election summary indicates 81. A small increase in the number of seats could mean a change in the winner, so adjust the probability accordingly.\", \"log_odds_shift\": 0.2}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Gaguim's seat is important but not decisive. The package shows 54 seats, while the national election summary indicates 81. A small increase in the number of seats could mean a change in the winner, so adjust the probability accordingly.",
+        "log_odds_shift": 0.2,
+        "judgment": "crowd_too_low"
+      },
+      "generated_tokens": 85,
+      "reached_token_cap": false,
+      "final_probability": 0.39411523401492293,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xb3891d3b59557cedde1dad5c365db1cff8dffb7aa189cf49ac87639af95a2468",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Roseana Sarney's tenure suggests she has experience in the Senate, but her previous role as governor indicates she may have less experience. The number of seats available for election shows she has a strong chance of winning, so the crowd should adjust its estimate accordingly. The packet does not provide enough information to determine whether she will win or lose, so keep the original crowd probability.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Roseana Sarney's tenure suggests she has experience in the Senate, but her previous role as governor indicates she may have less experience. The number of seats available for election shows she has a strong chance of winning, so the crowd should adjust its estimate accordingly. The packet does not provide enough information to determine whether she will win or lose, so keep the original crowd probability.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 107,
+      "reached_token_cap": false,
+      "final_probability": 0.685,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The package shows André's victory in the 2023 election, but does not provide enough information to determine whether he would have won the second-most votes. The 2023 election was held before the current market date, so it is unlikely to affect the outcome. However, the 2023 election has been highly contested, so the 2026 election may be different. The 2026 election is scheduled to take place soon, so the crowd should adjust its probability accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The package shows André's victory in the 2023 election, but does not provide enough information to determine whether he would have won the second-most votes. The 2023 election was held before the current market date, so it is unlikely to affect the outcome. However, the 2023 election has been highly contested, so the 2026 election may be different. The 2026 election is scheduled to take place soon, so the crowd should adjust its probability accordingly.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 140,
+      "reached_token_cap": false,
+      "final_probability": 0.40371349819220026,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x5f6dd73dbfb47119fbbd86be3e5bade018e6f5b6b6212839c948e4febe2e6020",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Moura's term ended in 2019, so he has no experience in the Senate. The 2026 election is likely to have a different composition than the 2019 election, which could affect his chances. The packet does not provide enough information to determine whether he will win or lose, but it suggests he may not represent Sergipe well. Treat this as weak evidence.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Moura's term ended in 2019, so he has no experience in the Senate. The 2026 election is likely to have a different composition than the 2019 election, which could affect his chances. The packet does not provide enough information to determine whether he will win or lose, but it suggests he may not represent Sergipe well. Treat this as weak evidence.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 119,
+      "reached_token_cap": false,
+      "final_probability": 0.20619578513981082,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Capitão Contar has been a state senator since 2019, while the current incumbent is still serving. The 2026 election is likely to have fewer seats than the 2021 election, so the crowd should lean toward Capitão Contar. The packet does not provide enough information to determine whether he will win the seat, but his status suggests he would be a strong contender.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Capitão Contar has been a state senator since 2019, while the current incumbent is still serving. The 2026 election is likely to have fewer seats than the 2021 election, so the crowd should lean toward Capitão Contar. The packet does not provide enough information to determine whether he will win the seat, but his status suggests he would be a strong contender.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 118,
+      "reached_token_cap": false,
+      "final_probability": 0.59,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x35fc6fb38021d969a3e0987a7eb51517acfc3b1a3faf3ebfd31afc3874a876d7",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The party's intention to run again is strong evidence that it will file a qualified candidacy. The contract specifies a qualifying filing deadline, so the crowd should adjust its probability estimate accordingly. The packet does not provide any new information beyond the incumbent's intention, so keep the same.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The party's intention to run again is strong evidence that it will file a qualified candidacy. The contract specifies a qualifying filing deadline, so the crowd should adjust its probability estimate accordingly. The packet does not provide any new information beyond the incumbent's intention, so keep the same.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.81,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x707ca13ce9038662dcea98e2b87ffceb55c7dbe6c73a864a3ad04c1d6716f5ee",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The biography provides a clear record of Neto's performance in the 2022 campaign, while the contract specifies the 2026 outcome. The crowd probability suggests a strong preference for Neto, so adjust the forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The biography provides a clear record of Neto's performance in the 2022 campaign, while the contract specifies the 2026 outcome. The crowd probability suggests a strong preference for Neto, so adjust the forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 78,
+      "reached_token_cap": false,
+      "final_probability": 0.33000000000000007,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x003e6ffdf25f45a8d5679831551658e1b54094187f552fc6ef4b26bca404c971",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Bolsonaro was listed as a contender before the crowd forecast, so she would have been included even without the packet. The packet doesn’t provide any new information that would justify shifting the crowd probability further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Bolsonaro was listed as a contender before the crowd forecast, so she would have been included even without the packet. The packet doesn’t provide any new information that would justify shifting the crowd probability further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 70,
+      "reached_token_cap": false,
+      "final_probability": 0.023499999999999997,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xcfeec50a34d9429bfdc60d180f391b828924b88bd40c5b2361a43b7375b7a533",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"The biography provides details about Reza Pahlavi's background but does not support a visit to Iran. The packet text specifies a visit requirement, so we adjust the probability to zero. No new information supports a shift beyond this.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [],
+        "rationale": "The biography provides details about Reza Pahlavi's background but does not support a visit to Iran. The packet text specifies a visit requirement, so we adjust the probability to zero. No new information supports a shift beyond this.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 73,
+      "reached_token_cap": false,
+      "final_probability": 0.025500000000000002,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x93897d7b3c157488d634a23c538b6540a181a91e249c863df9b0b0a8fab65405",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The court's ruling on debate restrictions was announced before the forecast, so it provides early guidance. The crowd has not changed since then. Leave the crowd unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The court's ruling on debate restrictions was announced before the forecast, so it provides early guidance. The crowd has not changed since then. Leave the crowd unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 61,
+      "reached_token_cap": false,
+      "final_probability": 0.03,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x619165fe3568255c0a048d9350b5011c19f17bcec0474e867a1a983e6411ceff",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The primary is scheduled for August 4, so the crowd has more than enough time to price in a winner. The packet does not provide any information about the outcome of the primary, so it's reasonable to assume that the crowd will price in the winner. The packet also doesn't mention any other candidates, so we can't infer anything about the crowd's choice.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The primary is scheduled for August 4, so the crowd has more than enough time to price in a winner. The packet does not provide any information about the outcome of the primary, so it's reasonable to assume that the crowd will price in the winner. The packet also doesn't mention any other candidates, so we can't infer anything about the crowd's choice.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 103,
+      "reached_token_cap": false,
+      "final_probability": 0.8855000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x0fd58b8cc096471f4b61488308ac5532ed360971af2ed98b20edca6375beda59",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Progressistas have 54 seats, but they won’t get all 81 because they lost 17 seats. The other parties have fewer than 50, so their chances are slim. The contract lists Progressistas as the leading party, so we should adjust its probability.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Progressistas have 54 seats, but they won’t get all 81 because they lost 17 seats. The other parties have fewer than 50, so their chances are slim. The contract lists Progressistas as the leading party, so we should adjust its probability.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 90,
+      "reached_token_cap": false,
+      "final_probability": 0.03191833435120604,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc45a4c5c01082f8c727add1be91ab92d6c4fb782dddc6ec0e92b7b992fa62202",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"JD Vance's biography provides context but does not support a qualifying meeting. The packet cites a previous meeting, so the crowd should adjust its probability.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "JD Vance's biography provides context but does not support a qualifying meeting. The packet cites a previous meeting, so the crowd should adjust its probability.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 58,
+      "reached_token_cap": false,
+      "final_probability": 0.29000000000000004,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xcee04ba47d02f6c64642369b34193c355f64de1b9ae425c71ea4efef1989d271",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Pakistan memorandum was issued before the July 13 announcement, so there's no reason to expect any change. The January 2026 announcement is too recent to support a shift. The contract specifies a deadline, but the Pakistan memorandum and the July 13 announcement are both too recent to warrant a change.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Pakistan memorandum was issued before the July 13 announcement, so there's no reason to expect any change. The January 2026 announcement is too recent to support a shift. The contract specifies a deadline, but the Pakistan memorandum and the July 13 announcement are both too recent to warrant a change.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 97,
+      "reached_token_cap": false,
+      "final_probability": 0.35349133105484765,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x1a8808d7a309a210b3e413331005c3d7e8cd27d2da4a4acd4ff04b4072d2ed81",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The pinned overview suggests an interim ceasefire but does not specify a permanent end to hostilities. The freeze requires a permanent agreement, so the crowd should adjust its forecast accordingly. The packet provides a temporary ceasefire, so it's unlikely to affect the outcome.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The pinned overview suggests an interim ceasefire but does not specify a permanent end to hostilities. The freeze requires a permanent agreement, so the crowd should adjust its forecast accordingly. The packet provides a temporary ceasefire, so it's unlikely to affect the outcome.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.06499999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x524ce344b80a160c237d91a33efdd8b82468b0dc0d33f60d500f8bf69b80b8bb",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The pre-forecast description of the ceasefire was accurate but the new details suggest a continued ceasefire. The packet's criterion requires a permanent ceasefire, so adjust the probability accordingly.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The pre-forecast description of the ceasefire was accurate but the new details suggest a continued ceasefire. The packet's criterion requires a permanent ceasefire, so adjust the probability accordingly.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 66,
+      "reached_token_cap": false,
+      "final_probability": 0.8176635612310678,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc3d5708780de5528998aeb53ca90e7ade64804f9f2386392a681435d5c42b44d",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The pre-forecast summary shows a temporary ceasefire but no new terms. The packet confirms a renewed term in June, so the market should set a threshold of continued ceasefire. The packet also notes a renewed ceasefire, so there's no need to adjust the probability further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The pre-forecast summary shows a temporary ceasefire but no new terms. The packet confirms a renewed term in June, so the market should set a threshold of continued ceasefire. The packet also notes a renewed ceasefire, so there's no need to adjust the probability further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 82,
+      "reached_token_cap": false,
+      "final_probability": 0.74,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x182390641d3b1b47cc64274b9da290efd04221c586651ba190880713da6347d9",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Pakistan agreement was reached without any mention of Iran's nuclear program, so it does not support a new agreement. The market assumes a public agreement but does not know when one will happen. Update the crowd forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Pakistan agreement was reached without any mention of Iran's nuclear program, so it does not support a new agreement. The market assumes a public agreement but does not know when one will happen. Update the crowd forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 73,
+      "reached_token_cap": false,
+      "final_probability": 0.53,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc83347e2b7a1d1341cba0fc6d03696c3be31c783b732355a04c8f8621ef4df09",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The June U.S.–Iran memorandum was a 14-point framework agreement, so the July 14th deadline should have been met. The October forecast asks whether the ceasefire continues through November 15. The July 14th deadline is too close to now, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The June U.S.–Iran memorandum was a 14-point framework agreement, so the July 14th deadline should have been met. The October forecast asks whether the ceasefire continues through November 15. The July 14th deadline is too close to now, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 94,
+      "reached_token_cap": false,
+      "final_probability": 0.4456780442959178,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x3fe18d2b6303ee3a7e406aab679dbc0b0f7504dc6b477a31c69c6ffb04e9e11c",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"Historical events support a 2026 strike, but the packet does not provide new information beyond the historical record. The packet's crowd probability is low, so treat it as weak evidence. Log odds decrease by 0.005, match the packet.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [],
+        "rationale": "Historical events support a 2026 strike, but the packet does not provide new information beyond the historical record. The packet's crowd probability is low, so treat it as weak evidence. Log odds decrease by 0.005, match the packet.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 82,
+      "reached_token_cap": false,
+      "final_probability": 0.22000000000000003,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBRPRES1R-26OCT04-LSIL",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"The crowd's interest in Lula's re-election reflects his record of winning the first round, but does not support a strong positive correlation between the two events. The packet shows that the TSE has confirmed Lula's intent, so this evidence is weak. Log odds are unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [],
+        "rationale": "The crowd's interest in Lula's re-election reflects his record of winning the first round, but does not support a strong positive correlation between the two events. The packet shows that the TSE has confirmed Lula's intent, so this evidence is weak. Log odds are unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.86,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc3e3cdca0347d289129169eb6b030784dfce7dec02e08bf836e530c12a055141",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Delegado André David's nomination shows he has a chance, but the package doesn’t specify his exact vote count. The 54 seats show a strong field, so the crowd should adjust its estimate. The packet doesn’t provide enough information to determine whether he gets the seat or another.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Delegado André David's nomination shows he has a chance, but the package doesn’t specify his exact vote count. The 54 seats show a strong field, so the crowd should adjust its estimate. The packet doesn’t provide enough information to determine whether he gets the seat or another.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 91,
+      "reached_token_cap": false,
+      "final_probability": 0.1785,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"JD Vance was confirmed as vice president, but he did not join the cabinet. The contract specifies that the president has the right to remove anyone from the cabinet, so it would be reasonable to assume he could remove someone from the cabinet without his approval. The contract also says that a person can move between jobs within the same role, so there is no reason to believe that the president cannot remove someone from the cabinet. The packet doesn't provide enough information to determine whether the president will remove anyone from the cabinet, so treat the crowd probability as unchanged.\", \"log_odds_shift\": -0.05}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 145,
+      "reached_token_cap": false,
+      "final_probability": 0.5835,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:37523",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [], \"rationale\": \"The announcement of the ceasefire and the promise to avoid direct attacks do not meet the trigger. The rhetoric about ending the truce does not provide enough support for an immediate break. The packet states the deadline for the ceasefire is May 6, 2025, so the crowd should adjust its probability to 0.3.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [],
+        "rationale": "The announcement of the ceasefire and the promise to avoid direct attacks do not meet the trigger. The rhetoric about ending the truce does not provide enough support for an immediate break. The packet states the deadline for the ceasefire is May 6, 2025, so the crowd should adjust its probability to 0.3.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 94,
+      "reached_token_cap": false,
+      "final_probability": 0.4,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:cnlR6p5sZl",
+      "split": "validation",
+      "arm": "expanded",
+      "epoch": 3,
+      "optimizer_steps": 99,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The US and Pakistan have already reached a preliminary agreement on the JCPOA. The package includes a freeze on the nuclear deal and a commitment to public verification. The package also calls for a final agreement by June 30, 2026. The package does not mention any specific date, so the crowd price is likely based on the timeline of the previous agreement. The package is short, so there is little evidence that it will change.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The US and Pakistan have already reached a preliminary agreement on the JCPOA. The package includes a freeze on the nuclear deal and a commitment to public verification. The package also calls for a final agreement by June 30, 2026. The package does not mention any specific date, so the crowd price is likely based on the timeline of the previous agreement. The package is short, so there is little evidence that it will change.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 120,
+      "reached_token_cap": false,
+      "final_probability": 0.264578136710006,
+      "crowd_fallback": false
+    }
+  ]
+}
