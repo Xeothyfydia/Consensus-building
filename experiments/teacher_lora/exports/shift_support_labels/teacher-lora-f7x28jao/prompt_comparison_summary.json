@@ -1,0 +1,35 @@
+{
+  "mode": "regression",
+  "holdout_path": "experiments/teacher_lora/fresh_family_holdout/fresh_family_holdout.zip",
+  "holdout_sha256": "8b8b190b8779cfedba048185bbe29f1d82c5058e76ca2d030c67fa53c5d9655f",
+  "questions": 9,
+  "families": 8,
+  "optimizer_steps": 33,
+  "constant_log_odds_shift": 0.227,
+  "brier": {
+    "raw_crowd": 0.1264774028883035,
+    "fixed_constant_shift": 0.1067972294083935,
+    "original_prompt": 0.12647740288830348,
+    "revised_prompt": 0.12647740288830348
+  },
+  "arms": {
+    "original_prompt": {
+      "parsed": 9,
+      "parse_errors": {},
+      "shift_directions": {
+        "no_change": 9
+      },
+      "cap_shifts": 0
+    },
+    "revised_prompt": {
+      "parsed": 8,
+      "parse_errors": {
+        "invalid_shift": 1
+      },
+      "shift_directions": {
+        "no_change": 8
+      },
+      "cap_shifts": 0
+    }
+  }
+}
