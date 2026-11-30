@@ -53390,5 +53390,464 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXSPAINPARLI-27-PP",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6a4316e5d97503d92e013b0d50e52d0e51863e518047cc001eb6031ed3250cdb",
+    "criteria_sha256": "ed565aed341c508a73e4db8fab2806db110384b430c95c27e3cd0635a9e9f62f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-29T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "The native Kalshi market finalized Yes for the People's Party after the November 29 election, settling after the forecast date.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72114272-1388013455",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1388013455&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/6214af29f07e3f3c58cce4f2b40240d6a9bbbe4c7c2e88c90a92a3f3182b7ee3.bin",
+        "payload_sha256": "6214af29f07e3f3c58cce4f2b40240d6a9bbbe4c7c2e88c90a92a3f3182b7ee3",
+        "retrieved_at_utc": "2026-11-30T08:17:02.737558+00:00",
+        "support_quotes": [
+          "will be held in [[Spain]] on 29 November 2026",
+          "called the election for 29 November",
+          "last_election1 = 138 seats, 33.3%",
+          "last_election2 = 121 seats, 31.7%",
+          "last_election3 = 33 seats, 12.4%"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Spanish general election",
+        "wiki_page_id": 72114272,
+        "wiki_revision_id": 1388013455,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72114272",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1388013455"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A Wikipedia revision from November 26, 2026 states that a Spanish general election will be held on November 29, 2026, after Pedro Sánchez dissolved parliament and called the snap vote.",
+        "source_ids": [
+          "wiki-72114272-1388013455"
+        ]
+      },
+      {
+        "text": "The same revision lists the 2023 results as 138 seats for the People's Party, 121 for PSOE and 33 for Vox.",
+        "source_ids": [
+          "wiki-72114272-1388013455"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-5e1bbb41b381",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPAINPARLI-27-PP",
+        "payload_file": "work/simple_forecasting/verification_sources/5e1bbb41b381128274a86ba98aec2c394f0877d71e30390b8053d5f11354c960.bin",
+        "payload_sha256": "5e1bbb41b381128274a86ba98aec2c394f0877d71e30390b8053d5f11354c960",
+        "retrieved_at_utc": "2026-11-30T08:16:19.875272+00:00",
+        "support_quotes": [
+          "KXSPAINPARLI-27-PP",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A Wikipedia revision from November 26, 2026 states that a Spanish general election will be held on November 29, 2026, after Pedro Sánchez dissolved parliament and called the snap vote. [wiki-72114272-1388013455]\n\nThe same revision lists the 2023 results as 138 seats for the People's Party, 121 for PSOE and 33 for Vox. [wiki-72114272-1388013455]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXVICTORIANSTATE-26NOV28-LIB",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "85200e3c97af2b1153e1344b868ac7037533ab3835d8bd2fd249d2fb997f95af",
+    "criteria_sha256": "93ece244a17116f4ae6754682bf45311c70fb0bad1d51dfac27f277061a6786d",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-28T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "The native Kalshi market finalized Yes for the Liberals and Nationals after the November 28 election, settling after the forecast date.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72179976-1386592466",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1386592466&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/1e4cea275c07681c9aa7a609a7ed2a8851932f73cea07a7a9fe795f705421a80.bin",
+        "payload_sha256": "1e4cea275c07681c9aa7a609a7ed2a8851932f73cea07a7a9fe795f705421a80",
+        "retrieved_at_utc": "2026-11-30T08:18:17.530809+00:00",
+        "support_quotes": [
+          "'''28 November 2026''': [[Election day]].",
+          "leader1 = [[Ben Carroll]]",
+          "leader_since1 = [[2026 Victorian Labor Party leadership election|28 July 2026]]",
+          "leader2 = [[Jess Wilson]]",
+          "seats_before1 = 54",
+          "seats_before2 = 29"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Victorian state election",
+        "wiki_page_id": 72179976,
+        "wiki_revision_id": 1386592466,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72179976",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1386592466"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A Wikipedia revision from November 19, 2026 schedules the Victorian state election for November 28, 2026.",
+        "source_ids": [
+          "wiki-72179976-1386592466"
+        ]
+      },
+      {
+        "text": "That revision lists Labor's Ben Carroll, leader since July 2026, against the Liberal leader Jess Wilson, with Labor holding 54 Assembly seats and the Liberals 29 before the election.",
+        "source_ids": [
+          "wiki-72179976-1386592466"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0fc96e817a1f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXVICTORIANSTATE-26NOV28-LIB",
+        "payload_file": "work/simple_forecasting/verification_sources/0fc96e817a1f181ee8536a6674eaef87df7bf0b78e0974b74cd13977b6262828.bin",
+        "payload_sha256": "0fc96e817a1f181ee8536a6674eaef87df7bf0b78e0974b74cd13977b6262828",
+        "retrieved_at_utc": "2026-11-30T08:18:14.069612+00:00",
+        "support_quotes": [
+          "KXVICTORIANSTATE-26NOV28-LIB",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A Wikipedia revision from November 19, 2026 schedules the Victorian state election for November 28, 2026. [wiki-72179976-1386592466]\n\nThat revision lists Labor's Ben Carroll, leader since July 2026, against the Liberal leader Jess Wilson, with Labor holding 54 Assembly seats and the Liberals 29 before the election. [wiki-72179976-1386592466]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXBCPREMIER-26OCT24-LDOE",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7741b7c73c8dd50931d65c24ce714e11e9db28a624af44200a1fa3fa16f9deab",
+    "criteria_sha256": "959f269140a433e98fe4940e6fed9c0131dce8caab140ef42c7ea1d46395f625",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-24T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "The native Kalshi market finalized Yes after Lorne Doerkson became premier following the October 24 election, settling after the forecast date.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78590390-1381405266",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1381405266&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3ec33a065112463d00e42f9f71bd7cc0dc83b3fe4dd6de19d509293816b35cea.bin",
+        "payload_sha256": "3ec33a065112463d00e42f9f71bd7cc0dc83b3fe4dd6de19d509293816b35cea",
+        "retrieved_at_utc": "2026-11-30T08:19:07.928470+00:00",
+        "support_quotes": [
+          "will be held on October 24, 2026",
+          "leader2 = [[Lorne Doerkson]]",
+          "leader_since2 = September 20, 2026",
+          "before_election = [[David Eby]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 British Columbia general election",
+        "wiki_page_id": 78590390,
+        "wiki_revision_id": 1381405266,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78590390",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1381405266"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A Wikipedia revision from October 22, 2026 states that the British Columbia general election will be held on October 24, 2026.",
+        "source_ids": [
+          "wiki-78590390-1381405266"
+        ]
+      },
+      {
+        "text": "That revision lists Lorne Doerkson as BC Conservative leader since September 20, 2026, challenging NDP Premier David Eby.",
+        "source_ids": [
+          "wiki-78590390-1381405266"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a45718dae43e",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXBCPREMIER-26OCT24-LDOE",
+        "payload_file": "work/simple_forecasting/verification_sources/a45718dae43e5c49ce0930740809bb4c44688f4ea550c2b6893660d5ff7d80c2.bin",
+        "payload_sha256": "a45718dae43e5c49ce0930740809bb4c44688f4ea550c2b6893660d5ff7d80c2",
+        "retrieved_at_utc": "2026-11-30T08:19:02.508295+00:00",
+        "support_quotes": [
+          "KXBCPREMIER-26OCT24-LDOE",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A Wikipedia revision from October 22, 2026 states that the British Columbia general election will be held on October 24, 2026. [wiki-78590390-1381405266]\n\nThat revision lists Lorne Doerkson as BC Conservative leader since September 20, 2026, challenging NDP Premier David Eby. [wiki-78590390-1381405266]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNAVAJOPRES-26NOV03-JJON",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7d90a5048f65b5625ec3a4715b771eb1925f4f5a25de024eef8d5158460e572b",
+    "criteria_sha256": "76da8280cc8d866761fcdddcce866c1cf968ea2a4c6c36d8a6127ad1975c51a1",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-03T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "The native Kalshi market finalized No for Justin Jones after the November 3 general election, settling after the forecast date.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-83255739-1382643870",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1382643870&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/85b3452da2f538e8a7103a30dfd8ff21ae2f944c11570d85710519c82c5b550c.bin",
+        "payload_sha256": "85b3452da2f538e8a7103a30dfd8ff21ae2f944c11570d85710519c82c5b550c",
+        "retrieved_at_utc": "2026-11-30T08:20:02.822897+00:00",
+        "support_quotes": [
+          "will take place on Tuesday, November 3, 2026",
+          "candidate1 = Justin Jones",
+          "1data1 = '''15,098<br />30.94%'''",
+          "candidate2 = [[Crystalyne Curley]]",
+          "1data2 = '''8,670<br />17.77%'''"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Navajo Nation presidential election",
+        "wiki_page_id": 83255739,
+        "wiki_revision_id": 1382643870,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "83255739",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1382643870"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A Wikipedia revision from October 29, 2026 states that the Navajo Nation presidential election will take place on November 3, 2026.",
+        "source_ids": [
+          "wiki-83255739-1382643870"
+        ]
+      },
+      {
+        "text": "In that revision's primary results, Justin Jones led with 30.94% and Crystalyne Curley placed second with 17.77%.",
+        "source_ids": [
+          "wiki-83255739-1382643870"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-00424111a000",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNAVAJOPRES-26NOV03-JJON",
+        "payload_file": "work/simple_forecasting/verification_sources/00424111a00053b04dc60dcccbdc2c0584e59e790d6732a584aaf3006f1575a5.bin",
+        "payload_sha256": "00424111a00053b04dc60dcccbdc2c0584e59e790d6732a584aaf3006f1575a5",
+        "retrieved_at_utc": "2026-11-30T08:19:08.097280+00:00",
+        "support_quotes": [
+          "KXNAVAJOPRES-26NOV03-JJON",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A Wikipedia revision from October 29, 2026 states that the Navajo Nation presidential election will take place on November 3, 2026. [wiki-83255739-1382643870]\n\nIn that revision's primary results, Justin Jones led with 30.94% and Crystalyne Curley placed second with 17.77%. [wiki-83255739-1382643870]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXONTLIBLEAD-26NOV21-LFAI",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5ef4182584588e8c52ccbd50013e2cef79620cd2fe0a9ca2900af488ca7abf8a",
+    "criteria_sha256": "42ba1318386041e6904d5143fc50fdc446bc06fda75e12526d46c5388959c73a",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-21T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "The native Kalshi market finalized No for Lee Fairclough when results were announced on November 21, settling after the forecast date.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-73567251-1386391207",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1386391207&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/dbf2f2b1dd5511648ecd947d204823bc42a5a6acc96de0744c15ef7f3231190a.bin",
+        "payload_sha256": "dbf2f2b1dd5511648ecd947d204823bc42a5a6acc96de0744c15ef7f3231190a",
+        "retrieved_at_utc": "2026-11-30T08:20:06.377296+00:00",
+        "support_quotes": [
+          "From November 9 to 20, 2026, members of the [[Ontario Liberal Party]] (OLP) will vote",
+          "The results of the election will be announced on November 21.",
+          "candidate4 = [[Lee Fairclough]]",
+          "candidate2 = [[Stephanie Bowman]]",
+          "numcands   = 5"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Ontario Liberal Party leadership election",
+        "wiki_page_id": 73567251,
+        "wiki_revision_id": 1386391207,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "73567251",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1386391207"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A Wikipedia revision from November 18, 2026 states that Ontario Liberal members vote from November 9 to 20, 2026, with results announced on November 21.",
+        "source_ids": [
+          "wiki-73567251-1386391207"
+        ]
+      },
+      {
+        "text": "That revision lists five candidates, including Lee Fairclough, Navdeep Bains and Stephanie Bowman.",
+        "source_ids": [
+          "wiki-73567251-1386391207"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-102f995c7920",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXONTLIBLEAD-26NOV21-LFAI",
+        "payload_file": "work/simple_forecasting/verification_sources/102f995c7920bd3c65f1420521223d6bccad40dba41d6e6d20f7aeaae5e39282.bin",
+        "payload_sha256": "102f995c7920bd3c65f1420521223d6bccad40dba41d6e6d20f7aeaae5e39282",
+        "retrieved_at_utc": "2026-11-30T08:20:02.954519+00:00",
+        "support_quotes": [
+          "KXONTLIBLEAD-26NOV21-LFAI",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A Wikipedia revision from November 18, 2026 states that Ontario Liberal members vote from November 9 to 20, 2026, with results announced on November 21. [wiki-73567251-1386391207]\n\nThat revision lists five candidates, including Lee Fairclough, Navdeep Bains and Stephanie Bowman. [wiki-73567251-1386391207]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXFRPSNOM-26OCT01-RGLU",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5d73a20aff5b04a17070dc5052ccccadc0de4da1572a6734ea8d733a5dee4a34",
+    "criteria_sha256": "2a1f55ca69241cd6c001c7cc9ef30c98230b83e57129f7e0059491605d12e215",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-09T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "The native Kalshi market finalized Yes for Raphaël Glucksmann after the October primary vote, settling after the forecast date.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-84101396-1375785939",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1375785939&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/93ed58c98112576c017f94ac37382b84e5c48754d10d4e8316f58276fb0a86fb.bin",
+        "payload_sha256": "93ed58c98112576c017f94ac37382b84e5c48754d10d4e8316f58276fb0a86fb",
+        "retrieved_at_utc": "2026-11-30T08:25:04.943368+00:00",
+        "support_quotes": [
+          "is a two-round [[primary election]] scheduled for 9–10 and 16–17 October 2026",
+          "Contemporary reporting described Faure and Glucksmann as the early favourites."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 French Socialist Party presidential primary",
+        "wiki_page_id": 84101396,
+        "wiki_revision_id": 1375785939,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "84101396",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1375785939"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A Wikipedia revision from September 20, 2026 describes a two-round primary scheduled for October 9–10 and 16–17, 2026, to pick a joint Socialist Party, Place Publique and GRS candidate for the 2027 presidential election.",
+        "source_ids": [
+          "wiki-84101396-1375785939"
+        ]
+      },
+      {
+        "text": "That revision says contemporary reporting described Olivier Faure and Raphaël Glucksmann as the early favourites.",
+        "source_ids": [
+          "wiki-84101396-1375785939"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-c90da8188f03",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXFRPSNOM-26OCT01-RGLU",
+        "payload_file": "work/simple_forecasting/verification_sources/c90da8188f036b439e99e8537768e08d49d23889837e890140489a23d7024269.bin",
+        "payload_sha256": "c90da8188f036b439e99e8537768e08d49d23889837e890140489a23d7024269",
+        "retrieved_at_utc": "2026-11-30T08:24:09.103993+00:00",
+        "support_quotes": [
+          "KXFRPSNOM-26OCT01-RGLU",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A Wikipedia revision from September 20, 2026 describes a two-round primary scheduled for October 9–10 and 16–17, 2026, to pick a joint Socialist Party, Place Publique and GRS candidate for the 2027 presidential election. [wiki-84101396-1375785939]\n\nThat revision says contemporary reporting described Olivier Faure and Raphaël Glucksmann as the early favourites. [wiki-84101396-1375785939]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
