@@ -1,0 +1,1047 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head prefix="og:http://ogp.me/ns#">
+
+
+
+<title>China's October crude oil imports rise to highest level since March</title>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<base href="https://www.streetinsider.com/" />
+<meta name="keywords" value="Reuters">
+<meta name="description" value="China's October crude oil imports rise to highest level since March">
+
+<meta property="og:type" content="article" />
+<meta property="og:title" content="China's October crude oil imports rise to highest level since March" />
+<meta property="og:image" content="http://www.streetinsider.com/images/news2/273/27316988/resize_LYNXNPEMA909N.jpg" />
+<meta property="og:description" content="
+By Sam Li and Lewis Jackson
+              BEIJING, Nov 10 (Reuters) - Chinas October crude oil imports rose to their highest level since March this year, official data showed on Tuesday, after the country sharply cut...
+" />
+<meta property="og:url" content="https://www.streetinsider.com/Reuters/Chinas+October+crude+oil+imports+rise+to+highest+level+since+March/27316988.html" />
+<meta property="og:site_name" content="StreetInsider.com" />
+
+
+<link rel="icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://connect.facebook.net" />
+<link rel="preconnect" href="https://www.gstatic.com" />
+
+<link rel="canonical" href="https://www.streetinsider.com/Reuters/Chinas+October+crude+oil+imports+rise+to+highest+level+since+March/27316988.html" />
+
+<meta name="apple-itunes-app" content="app-id=609759282, app-argument=http://www.streetinsider.com/news/27316988" />
+<meta name="google-play-app" content="app-id=com.streetinsider.siandroid">
+
+
+<!-- CookiePro Cookies Consent Notice start for streetinsider.com -->
+<!-- CookiePro Cookies Consent Notice end for streetinsider.com -->
+
+
+<script type="text/javascript">
+window.suggestmeyes_loaded = true;
+</script>
+
+<!-- jquery setup -->
+<!-- <script type="text/javascript" src="/js/jquery-1.8.3.min.js"></script>
+<script type="text/javascript">
+$jq = jQuery.noConflict();
+</script>
+<script type="text/javascript" src="/js/jqui-1.11.4/jquery-ui.min.js"></script>
+<script language="javascript" type="text/javascript" src="/js/formcheck.js"></script>
+<script language="javascript" type="text/javascript" src="/js/root.js?rev=14"></script> -->
+<script type="text/javascript" src="https://www.streetinsider.com/js/main_combined.js?rev=1670682084"></script>
+
+
+<link href="https://www.streetinsider.com/js/jqui-1.11.4/jquery-ui.min.css" rel="stylesheet" type="text/css" />
+
+<!-- / jquery setup -->
+<script type="text/javascript" src="https://www.streetinsider.com/js/entity_replacer.js?v=3"></script>
+
+<!-- <script type="text/javascript" src="/js/stock_tooltips.js?v=4"></script> -->
+<script type="text/javascript">
+(function()
+{
+	var stockData = {};
+	var tooltipDiv, premiumTip;
+	var premiumTipLeft = 0;
+	var premiumTipTop = 0;
+
+	var displayStockTooltip = function(node, ticker) {
+		if ( stockData[ticker] ) {
+			tooltipDiv.html(stockData[ticker]);
+		} else {
+			tooltipDiv.html('Loading...');
+			$jq.ajax('stock_tooltip.php?q=' + ticker, {
+				dataType: 'html',
+				success: function(data) {
+					tooltipDiv.html(data);
+					stockData[ticker] = data;
+				}
+			});
+		}
+		tooltipDiv.show();
+		tooltipDiv.offset({top: node.offset().top, left: node.offset().left + node.width()});
+	};
+
+	var hideStockTooltip = function() {
+		tooltipDiv.hide();
+	};
+	
+	var displayPremiumTip = function(node) {
+		var ptl = node.data('tipLeft');
+		if ( typeof ptl != 'undefined' ) {
+			ptl = parseInt(ptl);
+		} else {
+			ptl = premiumTipLeft;
+		}
+
+		premiumTip.show();
+		premiumTip.offset({
+			top: node.offset().top + node.height() + premiumTipTop,
+			left: node.offset().left + ptl
+		});
+	}
+
+	var hidePremiumTip = function() {
+		premiumTip.hide();
+	};
+
+	window.setPremiumTip = function(t) {
+		premiumTip.html(t);
+	};
+
+	window.setPremiumOffset = function(t, l) {
+		premiumTipTop  = t;
+		premiumTipLeft = l;
+	};
+	
+	$jq(document).ready(function() {
+
+		tooltipDiv = $jq('<div></div>');
+		tooltipDiv.css({
+			display: 'none', zIndex: 100, position: 'absolute', backgroundColor: '#fff',
+			padding: '3px',  border: '1px solid black', textAlign: 'left'
+		});
+		$jq('body').append(tooltipDiv);
+
+		premiumTip = $jq('<div></div>');
+		premiumTip.css({
+			display: 'none', zIndex: 100, position: 'absolute', backgroundColor: '#fff',
+			padding: '3px',  border: '1px solid black', textAlign: 'left'
+		});
+		premiumTip.html('Upgrade to SI Premium to View');
+		$jq('body').append(premiumTip);
+		
+		// look for all the anchor tags that link to stock_lookup.php?q=X with innerHTML = X as well
+		$jq('body').delegate('a', 'mouseenter', function(event) {
+			var node = $jq(this);
+			var m = node.attr('href') && node.attr('href').match(/stock_lookup\.php\?q=([A-Za-z0-9.-]+)/);
+			if ( m && m[1] && node.html() == m[1] && !node.hasClass('stock') ) {
+				displayStockTooltip(node, m[1]);
+			}
+		});
+
+		$jq('body').delegate('a', 'mouseleave', function(event) {
+			var node = $jq(this);
+			var m = node.attr('href') && node.attr('href').match(/stock_lookup\.php\?q=([A-Za-z0-9.-]+)/);
+			if ( m && m[1] && node.html() == m[1] && !node.hasClass('stock') ) {
+				hideStockTooltip();
+			}
+		});
+
+		$jq('body').delegate('.PremiumTip', 'mouseenter', function(event) {
+			var node = $jq(this);
+			displayPremiumTip(node);
+		});
+		$jq('body').delegate('.PremiumTip', 'mouseleave', function(event) {
+			hidePremiumTip();
+		});
+
+	});
+
+})();
+
+</script>
+
+<link href="https://www.streetinsider.com/css/root.css?rev=33" rel="stylesheet" type="text/css" title="mainstyles" />
+
+<!-- Mimic Internet Explorer 7 -->
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+<!--[if IE 6]><link href="https://www.streetinsider.com/css/ie6.css.php?rev=6" rel="stylesheet" type="text/css" /><![endif]-->
+<!--[if IE 7]><link href="https://www.streetinsider.com/css/ie7.css.php?rev=7" rel="stylesheet" type="text/css" /><![endif]-->
+<!--[if IE 8]><link href="https://www.streetinsider.com/css/ie8.css?rev=8" rel="stylesheet" type="text/css" /><![endif]-->
+<!--[if IE 9]><link href="https://www.streetinsider.com/css/ie9.css?rev=8" rel="stylesheet" type="text/css" /><![endif]-->
+
+<link rel="alternate" type="application/rss+xml" title="StreetInsider.com - Reuters  [RSS]" href="http://www.streetinsider.com/freefeed.php?cid=76" />
+<meta name="verify-v1" content="iNCuwiiWAOHHoyxkl9ZUsz4BKM/OWGiuEvgHJlVBg6M=" />
+<script type="text/javascript">
+var baseTag = 'Reuters;';
+var kvals = 'kval=Reuters;kval=ChinasOctobercrudeoilimportsrisetohighestlevelsinceMarch;';
+</script>
+<style type="text/css"> 
+.bwcellpaddingbottom1 {padding-bottom: 2.0px; font: 100% arial }
+.bwcellpaddingleft0 {padding-left: 0.0px; font: 100% arial }
+.bwcellpaddingleft10 {padding-left: 50.0px; font: 100% arial }
+.bwcellpaddingleft3 {padding-left: 15.0px; font: 100% arial }
+.bwcellpaddingleft4 {padding-left: 20.0px; font: 100% arial }
+.bwcellpaddingleft6 {padding-left: 30.0px; font: 100% arial }
+.bwcellpaddingleft8 {padding-left: 40.0px; font: 100% arial }
+.bwcellpaddingright0 {padding-right: 0.0px; font: 100% arial }
+.bwcellparagraphmargin {margin-bottom: 0px; margin-top: 0px; font: 100% arial }
+.bwdoublebottomborder {border-bottom: double black 2.25pt; font: 100% arial }
+.bwlistitemmarginbottom {margin-bottom: 10.0px; font: 100% arial }
+.bwsinglebottomborder {border-bottom: solid black 1.0pt; font: 100% arial }
+.bwtablebottommargin {margin-bottom: 10.0px; font: 100% arial }
+.bwtextaligncenter {text-align: center; font: 100% arial }
+.bwtextalignleft {text-align: left; font: 100% arial }
+.bwtextalignright {text-align: right; font: 100% arial }
+.bwverticalalignbottom {vertical-align: bottom; font: 100% arial }
+.bwverticalaligntop {vertical-align: top; font: 100% arial }
+.bwwhitespacenowrap {white-space: nowrap; font: 100% arial }
+</style>
+<script type="text/javascript" src="https://www.streetinsider.com/js/footer.js?v=4"></script>
+<style type="text/css">
+#floating_footer {
+position:absolute; 
+width: 950px; 
+z-index:1001;
+margin:auto;
+border:none; 
+text-align: center;
+}
+#floating_footer .footer_content {
+width: 100%;
+height: 100%;
+background-color: #F0F0F0;
+border: 1px solid #B0B0B6;
+margin: 0 auto;
+overflow: hidden;
+}
+#floating_footer .footer_content .fhead {
+background-color: #3A6298;
+color: #FFFFFF;
+font-weight: bold;
+font-size: 14px;
+height: 25px;
+padding-top: 5px;
+_padding-bottom: 5px;
+}
+#floating_footer .footer_content .fbody {
+text-align: left;
+padding: 4px;
+}
+#floating_footer table th {
+font-size: 14px;
+color: #003060;
+border-bottom: 1px solid #003060;
+padding: 4px;
+}
+#floating_footer table td {
+padding: 5px;
+vertical-align: top;
+}
+</style>
+
+<style type="text/css">
+#content.index .main_pod ul ul li.mv-native-ad {
+list-style: none;
+}
+</style>
+
+
+
+
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+ga('create', 'UA-101908-1', 'auto');
+ga('send', 'pageview');
+</script>
+
+
+</head>
+<body >
+
+<div id="IC_D_OOP_1"></div>
+
+<div id="fb-root"></div>
+<script type="text/javascript">
+window.fbAsyncInit = function() {
+	FB.init({
+		appId      : '415409898518774', // App ID
+		channelUrl : '//www.streetinsider.com/fbchannel.php', // Channel File
+		status     : true, // check login status
+		cookie     : true, // enable cookies to allow the server to access the session
+		xfbml      : true,  // parse XFBML
+		oauth      : true,
+		version    : 'v2.5'
+	});
+
+	// Additional initialization code here
+	FB.Event.subscribe('auth.statusChange', function(response) {
+		if ( response.status == 'connected' ) {
+			if ( window.fbLoginCallback ) {
+				window.fbLoginCallback.call(window, response);
+			}
+		}
+	});
+
+	FB.Event.subscribe('edge.create', function(e) {
+		if ( window.onFbLike ) {
+			window.onFbLike();
+		}
+	});
+};
+
+// Load the SDK Asynchronously
+(function(d){
+var js, id = 'facebook-jssdk', ref = d.getElementsByTagName('script')[0];
+if (d.getElementById(id)) {return;}
+js = d.createElement('script'); js.id = id; js.async = true; js.defer = true;
+js.src = "https://connect.facebook.net/en_US/all.js";
+ref.parentNode.insertBefore(js, ref);
+}(document));
+</script>
+
+<div id="floating_footer" style="height: 29px; display:none;">
+<div class="footer_content">
+<div class="fhead">
+	<span style="float:right; cursor:pointer; padding-right: 4px;" onclick="$jq('#floating_footer').hide();">Close (X)</span>
+	Set up related e-mail alerts &ndash; FREE!
+</div>
+<div class="fbody">
+
+<form action="https://www.streetinsider.com/login.php" method="post">
+<input type="hidden" name="from_footer" value="1" />
+<table width="100%" cellspacing="0">
+<tr>
+<th>Categories</th>
+<th>Entities</th>
+<th>Stocks</th>
+<th>Sign up!</th>
+</tr>
+<tr>
+<td width="25%">
+<input type="checkbox" id="cat_alert_76" name="cat_alert[76]" /><label for="cat_alert_76">Reuters</label><br />
+</td>
+<td width="25%">
+<input type="checkbox" id="ent_alert_680" name="ent_alert[680]" /><label for="ent_alert_680">Crude Oil</label><br />
+</td>
+<td width="25%">
+<table cellspacing="0" width="100%">
+<tr>
+<td>
+</td>
+</tr>
+</table>
+</td>
+<td>
+<strong>E-mail Address</strong><br />
+<input type="text" name="loginemail" size="20" />
+<br /><br />
+<input type="submit" class="button" value="Sign Up">
+</td>
+</tr>
+</table>
+</form>
+
+</div>
+</div>
+</div>
+
+<!--START Ad Space -->
+
+
+<div id="container">
+
+
+
+<!-- <img id="container_top" src="/images/body_top.png" alt="" width="1000" height="3" /> -->
+<div id="white">
+
+<div id="header">
+<div id="top_left">
+<a id="logo" href="/"><img src="/images/silogo-new.png" alt="StreetInsider.com" width="232" height="79" /></a>
+</div>
+
+<div id="top_right" style="width:726px;">
+
+<div id="sigoogle">
+<form method="GET" action="stock_lookup.php">
+<input type="hidden" name="LookUp" value="Get Quote" /> <!-- may be needed? -->
+<input class="has_placeholder" id="lookup_quote" name="q" type="text" size="11" value="TICKER/NAME" style="padding: 2px; border:1px solid #7e9db9" /> 
+<input class="go go_white" type="submit" value="Go" />
+</form>
+
+<script type="text/javascript">
+$jq(function() {
+	var $el = $jq('#lookup_quote');
+	$el.autocomplete({
+		source: function(req, res) {
+			var url = 'mobileapi.php?action=quoteSearch&search=' + req.term;
+			$jq.ajax(url, { dataType: 'json' })
+				.done(function(json) {
+					var newjson = [];
+					for ( var i = 0; i < json.length; i++ ) {
+						newjson.push({
+							label: json[i].name + ' (' + json[i].symbol + ')',
+							sym: json[i].symbol
+						});
+					}
+					res(newjson);
+				})
+				.fail(function() {
+					res({});
+				});
+		},
+		minLength: 1,
+		select: function(event, ui) {
+			event.preventDefault();
+			$jq(this).val(ui.item.sym);
+			$jq(this).closest('form').submit();
+		}
+	});
+});
+</script>
+
+<!-- Google CSE Search Box Begins -->
+
+<form id="searchbox" action="searchresults.php">
+<input id="google_search_header" class="has_placeholder" accesskey="s" name="gq" type="text" size="16" value="SEARCH SITE" />
+<input class="go go_white" type="submit" alt="Go" align="top" name="LookUp" value="Go" />
+</form>
+
+
+<!-- Google CSE Search Box Ends -->
+</div>
+
+<script type="text/javascript">
+registerDefaultInput('lookup_quote');
+registerDefaultInput('google_search_header');
+</script>
+
+<ul id="top_acct_nav">
+		<li><a href="/login.php">Log-In</a></li>
+		<li>|</li>
+	<li><a href="/account_home.php">Home</a></li>
+	<li>|</li>
+	<li><a href="/account_emailalerts.php">E-mail Alerts</a></li>
+	<li>|</li>
+	<li><a onclick="NewWindow(this.href, 'all_headlines', 750, 500, 'yes');return false;" href="http://www.streetinsider.com/headline_scroll.php?type=all">My Headlines</a>
+	<li>|</li>
+	<li><a href="/account_portfolio.php">Portfolio</a></li>
+</ul>
+
+<br clear="both" />
+
+<div id="top_text_ad">
+<a href="https://try.streetinsider.com/task-check/"><img src="https://www.streetinsider.com/images/news2/190/19018223/upgradeSItop.jpg"></a>
+
+
+</div>
+
+</div>
+
+
+<br clear="both" />
+
+
+<div style="text-align:center; width:100%; height:auto" class="ad">
+</div>
+
+
+<div style="text-align:center; width:100%; height:auto" class="ad"><a href="https://www.investing.com/pro/pricing?utm_source=streetinsider" target="_blank"><img src="/images/advertisements/investing_720X90_WWWnormal.png" width="728" height="90"></a></div>
+
+</div> <!-- end #header -->
+
+
+<div id="nav"> 
+
+<div class="mini_ad">
+</div>
+
+
+<ul class='loggedout'>
+
+	<li class="main_li show-home"><a class="" href="/index.php">Home</a></li>
+
+	<!-- for narrow screens -->
+	<li class="main_li show-sm" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="#">Menu</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+								<li class="MarginBottomNeg15 sub_li"><a href="https://www.streetinsider.com/account_new.php">JOIN</a></li>
+								<li class="MarginBottomNeg15 sub_li premiumtab"><a href="http://www.streetinsider.com/premium_content.php">SI Premium</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="http://www.streetinsider.com/portal/Ratings+Insider/4.html">Ratings</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="http://www.streetinsider.com/portal/M+and+A+Insider/1.html">Mergers</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="http://www.streetinsider.com/portal/Earnings+Insider/5.html">Earnings</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="http://www.streetinsider.com/portal/Dividend+Insider/8.html">Dividends</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="http://www.streetinsider.com/portal/IPO+Insider/2.html">IPOs</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="http://www.streetinsider.com/portal/Hedge+Fund+Insider/6.html">Hedge Funds</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href=" http://www.streetinsider.com/premium_newsletters.php">Premium Letters</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="https://www.streetinsider.com/tips.php">Send a Tip</a></li>
+								<li class="MarginBottomNeg15 sub_li"><a href="https://www.streetinsider.com/signup_content.php">API/Data</a></li>
+				</ul>
+	</li>
+
+				<li class="main_li hide-sm"><a class="" href="/account_new.php">JOIN</a></li>
+					<li class="main_li hide-sm premiumtab" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="/premium_content.php">SI Premium</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/premium_content_fullfeed.php">Full Feed View</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/headline_scroll.php">Headline View</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/squawk_popup.php">SI Premium Squawk Box</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/account_emailalerts.php">Alerts</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/headline_manage.php">Custom Headlines </a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/account_subscription.php">Upgrade Your Current Account</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/signup_content.php">API</a></li>
+					</ul>
+	</li>
+					<li class="main_li" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="">Calendars</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/presentation_cal.php">Co. NDR/Event Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/dividend_cal.php">Dividend Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ec_calendar.php">Earnings Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/events.php">Event Driven</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/fda.php">FDA Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/conferences.php">Investor Conferences</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ipo_history.php">IPO Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ma_merger_arbitrage.php">Merger Arb</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/rating_cal.php">Ratings Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/stocksplits_cal.php">Stock Split Calendar </a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="/portal/Ratings+Insider/4.html">Ratings</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Analyst+Comments">Analyst Comments</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Comments">Hot Analyst Comments</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Analyst+EPS+Change">Analyst EPS Change</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Analyst+EPS+View">Analyst EPS View</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Analyst+PT+Change">Analyst PT Change</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Credit+Ratings">Credit Ratings</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Downgrades">Downgrade News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Downgrades">Hot Downgrades</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/New+Coverage">New Coverage News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+New+Coverage">Hot New Coverage</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Upgrades">Upgrade News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Upgrades">Hot Upgrades</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/portal/Ratings+Insider/4.html">More...</a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="/portal/M+and+A+Insider/1.html">Mergers</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Mergers+and+Acquisitions">Merger News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+M+and+A">Hot M&A News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Private+Equity">Private Equity</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Rumors">Rumors</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/SPAC">SPAC News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Spinoffs">Spinoffs</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ma_merger_arbitrage.php">Merger Arbitrage</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/events.php">Event Driven</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ma_top_deals.php">2021 Top M&A Deals</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/portal.php">Top 50 Takeover Targets</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/portal/M+and+A+Insider/1.html">More...</a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="/portal/Earnings+Insider/5.html">Earnings</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ec_calendar.php">Earnings Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Earnings">Earnings News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Earnings">Hot Earnings</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Guidance">Guidance</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Guidance">Hot Guidance</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Conference+Calls">Conference Calls</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ec_earnings.php">Earnings History Search</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/portal/Earnings+Insider/5.html">More...</a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="/portal/Dividend+Insider/8.html">Dividends</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/dividend_cal.php">Dividend Calendar</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Dividends">Dividend News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Dividends">Hot Dividends</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Dividend+Hike">Dividend Hike</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Special+Dividends">Special Dividends</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Stock+Buybacks">Stock Buybacks</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Buybacks">Hot Stock Buybacks</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Stock+Splits">Stock Splits</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/portal/Dividend+Insider/8.html">More...</a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="/portal/IPO+Insider/2.html">IPOs</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/IPOs">IPO News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+IPOs">Hot IPOs</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Equity+Offerings">Equity Offerings</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ipo_history.php">Recent IPOs</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/ipo_history.php">Upcoming IPOs</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/top_ipos.php">2021 Top IPOs</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/portal/IPO+Insider/2.html">More...</a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href="/portal/Hedge+Fund+Insider/6.html">Hedge Funds</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/13Ds">13D</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/13Fs">13F</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/13Gs">13G</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hedge+Funds">Hedge Funds News</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Hot+Hedge+Fund+News">Hot Insider Trades</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Insider+Trades">Insider Trades</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/portal/Hedge+Fund+Insider/6.html">More...</a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm nav_pnl" onmouseover="SIJS.toggleMenu(this, true);" onmouseout="SIJS.toggleMenu(this, false);">
+		<a href=" http://www.streetinsider.com/premium_newsletters.php">Premium Letters</a>
+		<ul class="nav_submenu" style="white-space:nowrap">
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Newsletter/Streetinsider.com+Pulse+Picks/2.html">Pulse Picks</a></li>
+												<li class="MarginBottomNeg15 sub_li"><a class="" href="/Newsletter/StreetInsider.com+Stealth+Growth+Insider/3.html">Stealth Growth Insider</a></li>
+					</ul>
+	</li>
+					<li class="main_li hide-sm"><a class="" href="/tips.php">Send a Tip</a></li>
+					<li class="main_li hide-sm"><a class="" href="/signup_content.php">API/Data</a></li>
+	
+</ul>
+
+<!-- END Header -->
+</div>
+
+
+<div id="quick_links">
+<ul>
+<li class="quick_links_title">QUICK LINKS :</li>
+<li class="quick_links_first"><a href="https://www.streetinsider.com/entities/Goldman+Sachs+Conviction+Buy+List">Goldman Sachs Conviction Buy List</a></li>
+<li><a href="http://www.streetinsider.com/entities/Warren+Buffett">Warren Buffett News</a></li>
+<li><a href="https://www.streetinsider.com/entities/Elliott+Associates">Elliott Management News</a></li>
+<li style="padding-left: 6px;">
+	<a href="https://twitter.com/Street_Insider" data-width="241" class="twitter-follow-button">Follow @Street_Insider</a>
+	<script src="https://platform.twitter.com/widgets.js" type="text/javascript" async defer></script>
+</li>
+<li style="padding-left: 6px;">
+	<div class="fb-like" data-href="https://www.facebook.com/streetinsiderdotcom" data-layout="button_count" data-action="like" data-show-faces="false" data-share="false"></div>
+</li>
+</ul>
+</div>
+
+
+
+
+
+
+<div id="content" style="width:980px">
+<div style="min-height:42px;" id="font_size">
+
+<div class="randomcats" style="font-size:15px; float:left; padding-top:10px;"><a href="/Reuters">Reuters</a></div>
+<!--
+<a href="https://itunes.apple.com/us/app/streetinsider/id609759282?mt=8&uo=4" target="itunes_store" style="float:right;display:inline-block;overflow:hidden;background:url(https://linkmaker.itunes.apple.com/htmlResources/assets/images/web/linkmaker/badge_appstore-lrg.png) no-repeat;width:135px;height:40px;@media only screen{background-image:url(https://linkmaker.itunes.apple.com/htmlResources/assets/images/web/linkmaker/badge_appstore-lrg.svg);}"></a>
+-->
+<a target="itunes_store" style="float:right;display:inline-block;overflow:hidden;" href="https://itunes.apple.com/us/app/streetinsider/id609759282?mt=8&uo=4"><img src="https://www.streetinsider.com/images/news2/82/8207634/App_Store_Badge_160.jpg" style="max-height:40px;" height="40" width="116" ></a>
+<a href="https://play.google.com/store/apps/details?id=com.streetinsider.siandroid&utm_source=global_co&utm_medium=prtnr&utm_content=Mar2515&utm_campaign=PartBadge&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" style="width: 135px;height: 38px;float: right;padding: 1px 7px;" /></a>
+
+
+    <div class="sponsor" style="width: 795px; border-bottom: none; margin: 0; padding-bottom: 3px; min-height: 0; float:right; text-align: right;">
+	    </div>
+</div>
+
+<div class="copy_story_3" id="copy_story"> 
+    
+<h1 style="margin-top: 10px;">China's October crude oil imports rise to highest level since March</h1>
+
+<div id="news_top_tabs">
+<a id="nt_article" class="on" href="Reuters/Chinas+October+crude+oil+imports+rise+to+highest+level+since+March/27316988.html"><span>Article</span></a>
+</div>
+
+<div class="side_bar_right">
+
+
+
+
+<div class="ad"><div><a href="https://www.investing.com/pro/pricing?utm_source=streetinsider" target="_blank"><img src="/images/advertisements/investing_300X250_WWWnormal.png" width="300" height="250"></a></div></div>
+
+
+<div class="right_pod">
+<p class="entity_caption" style="font-size:11px;">FREE Breaking News Alerts from StreetInsider.com!</p>
+
+<form style="padding:4px;" name="breaking_email" method="post" action="signup_email.php"
+      onsubmit="return checkEmail(this.elements['email'], false);">
+<input type="hidden" name="breaking" value="1" />
+
+<strong style="font-size: 11px;">E-mail Address</strong><br />
+<input size="27" id="email" name="email" type="text" value="" />
+<input class="button" type="submit" name="Signup" style="font-size: 11px;" value="Subscribe" />
+
+</form>
+
+</div>
+
+<!-- callout, previously entity, now top tickers -->
+<br />
+<div class="right_pod" style="height: 135px;">
+
+<p class="entity_caption">
+StreetInsider.com Top Tickers, 11/29/2026</p>
+
+<div style="float: left; width: 140px;">
+1. <a href="stock_lookup.php?q=NVDA">NVDA</a><br />
+2. <a href="stock_lookup.php?q=FFR">FFR</a><br />
+3. <a href="stock_lookup.php?q=XPEV">XPEV</a><br />
+4. <a href="stock_lookup.php?q=TRUG">TRUG</a><br />
+5. <a href="stock_lookup.php?q=VIOT">VIOT</a><br />
+</div>
+<div style="float: left; width: 140px;">
+6. <a href="stock_lookup.php?q=FFAI">FFAI</a><br />
+7. <a href="stock_lookup.php?q=LFS">LFS</a><br />
+8. <a href="stock_lookup.php?q=DELL">DELL</a><br />
+9. <a href="stock_lookup.php?q=GCL">GCL</a><br />
+10. <a href="stock_lookup.php?q=GEHC">GEHC</a><br />
+</div>
+
+<br clear="right" /><div class="clear"></div>
+</div>
+
+<!-- <div class="ad">
+<div>
+</div>
+</div> -->
+
+<div class="news_extra_tabs" style="margin-bottom: 10px;">
+<div id="right_tabs">
+<a id="tab_topnews" class="on" href="#" onclick="changeNewsPod(this); return false;"><span>Top News</span></a>
+<a id="tab_mostread" href="#" onclick="changeNewsPod(this); return false;"><span>Most Read</span></a>
+<a id="tab_hlnews" href="#" onclick="changeNewsPod(this); return false;"><span>Special Reports</span></a>
+</div>
+
+<div id="content_topnews">
+<ul>
+<li><a href="Market+Check/Nasdaq%2C+S%26P+500+end+down%2C+but+well+off+lows+as+investors+buy+bargains/27397793.html">Nasdaq, S&P 500 end down, but well off lows as investors buy bargains</a></li>
+<li><a href="Investing/Nvidia+Blackwell+chips+found+in+Shanghai+data+center+tied+to+Alice+Huang/27405447.html">Nvidia Blackwell chips found in Shanghai data center tied to Alice Huang</a></li>
+<li><a href="General+News/U.S.+inflation+rises+3.8%25+year-on-year+in+October%2C+PCE+index+shows/27399286.html">U.S. inflation rises 3.8% year-on-year in October, PCE index shows</a></li>
+<li><a href="General+News/Oil+prices+rise+after%C2%A0Houthis+claim+attack+on+Saudi+refinery/27397422.html">Oil prices rise after Houthis claim attack on Saudi refinery</a></li>
+<li><a href="Investing/U.S.+chip+stocks+extend+losses+premarket+as+AI+spending+concerns+resurface/27397936.html">U.S. chip stocks extend losses premarket as AI spending concerns resurface</a></li>
+</ul>
+</div>
+
+<div id="content_mostread" style="display:none">
+<ul>
+<li><a href="Investing/Tesla+stock+rises+on+EMAG+acquisition+filing+and+EU+FSD+vote/27405862.html">Tesla stock rises on EMAG acquisition filing and EU FSD vote</a></li>
+<li><a href="Reuters/Hackers+breach+US+Air+Force+flagship+Cloud+One+computing+platform/27405284.html">Hackers breach US Air Force flagship Cloud One computing platform</a></li>
+<li><a href="Corporate+News/Skydance+repays+debt%2C+registers+PIPE+shares+after+Warner+Bros.+Discovery+deal/27405587.html">Skydance repays debt, registers PIPE shares after Warner Bros. Discovery deal</a></li>
+<li><a href="Investing/Micron+stock+rises+on+Black+Friday+amid+AI+chip+buying/27405816.html">Micron stock rises on Black Friday amid AI chip buying</a></li>
+<li><a href="Reuters/SAP+flags+security+incident%2C+says+no+evidence+of+unauthorized+access+to+customer+data/27404996.html">SAP flags security incident, says no evidence of unauthorized access to customer data</a></li>
+</ul>
+</div>
+
+<div id="content_hlnews" style="display:none">
+<ul>
+<li><a href="Hot+List/After-Hours+Movers%3A+DELL%2C+HPQ%2C+ADSK%2C+WDAY%2C+NTNX%2C+URBN%2C+CLSK/27395821.html">After-Hours Movers: DELL, HPQ, ADSK, WDAY, NTNX, URBN, CLSK</a></li>
+<li><a href="Special+Reports/After-Hours+Movers%3A+HPE%2C+SMTC%2C+ZM%2C+A/27388763.html">After-Hours Movers: HPE, SMTC, ZM, A</a></li>
+<li><a href="Hot+List/After-Hours+Movers%3A+BSP%2C+INTU%2C+ESTC%2C+GAP%2C+ROST/27376968.html">After-Hours Movers: BSP, INTU, ESTC, GAP, ROST</a></li>
+<li><a href="Hot+List/After-Hours+Movers%3A+PANW%2C+CRWD%2C+P%2C+RRGB/27370984.html">After-Hours Movers: PANW, CRWD, P, RRGB</a></li>
+<li><a href="Hot+List/After-Hours+Movers%3A+NVDA%2C+CRWV%2C+NBIS%2C+AAOI%2C+SLS/27364479.html">After-Hours Movers: NVDA, CRWV, NBIS, AAOI, SLS</a></li>
+</ul>
+</div>
+
+</div>
+
+<div style="padding: 3px;">
+</div>
+
+<!-- START More Headlines Box -->
+
+
+<!-- END More Headlines Box -->
+
+
+
+
+
+
+</div>
+<!-- END side bar right -->
+
+
+<span class="timestamp">November 9, 2026 10:37 PM EST</span>
+
+
+
+<div class="sharesection" style="float:right; margin-top: -8px;">
+<a class="share-tw" href="https://twitter.com/share?url=http%3A%2F%2Fwww.streetinsider.com%2FReuters%2FChinas%2BOctober%2Bcrude%2Boil%2Bimports%2Brise%2Bto%2Bhighest%2Blevel%2Bsince%2BMarch%2F27316988.html&amp;via=Street_Insider&amp;text=China%27s+October+crude+oil+imports+rise+to+highest+level+since+March"><img src="/images/tw-white.png" style="max-height: 16px;" /> Tweet</a>
+
+<a class="share-fb" href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.streetinsider.com%2FReuters%2FChinas%2BOctober%2Bcrude%2Boil%2Bimports%2Brise%2Bto%2Bhighest%2Blevel%2Bsince%2BMarch%2F27316988.html"><img src="/images/fb-white.png" style="max-height: 14px;" /> Share</a>
+
+<a class="friend" href="/mailme.php?page=%2FReuters%2FChinas%252BOctober%252Bcrude%252Boil%252Bimports%252Brise%252Bto%252Bhighest%252Blevel%252Bsince%252BMarch%2F27316988.html" onclick="NewWindow(this.href,'title','445','500','no');return false;"><img src="/images/icon_email.gif" border="0" /> E-mail</a>
+
+<div style="display:none" id="sharecount">0 shares</div>
+</div>
+
+<script type="text/javascript">
+$jq(function() {
+    $jq('.share-tw, .share-fb').click(function (event) {
+        event.preventDefault();
+
+		var windowWidth = 780;
+		var windowHeight = 520;
+
+		// left position is left edge of the main window, plus half the width (to get to the center),
+		// then subtract half the width of the popup (to make popup centered).
+		// same idea for top position.
+		var windowLeft = window.screenX + (window.outerWidth / 2) - (windowWidth / 2);
+		var windowTop = window.screenY + (window.outerHeight / 2) - (windowHeight / 2);
+
+		window.open($jq(this).attr("href"), "popupWindow","width="+windowWidth+",height="+windowHeight+",left="+windowLeft+",top="+windowTop+",scrollbars=yes");
+    });
+});
+</script>
+
+<br />
+
+<!-- TICK Hot Sheet and images -->
+	<div class="wide-img">
+	<img src="images/news2/273/27316988/LYNXNPEMA909N.jpg" width="650" height="432" />
+		<p>FILE PHOTO: A drone view shows a Chinese-flagged oil tanker moored at an oil terminal at Tsing Yi port in Hong Kong, China March 19, 2026. REUTERS/Joyce Zhou/File Photo</p>
+		</div>
+	
+<div id="news_images_right">
+
+
+</div>
+<!-- end hot sheet -->
+
+<script type="text/javascript">
+		$jq(document).ready(function() {
+			$jq(".article_body").linkifyEntities({"Crude Oil":["crude"]});
+		});
+		</script>
+<div class="article_body" >
+<p>By Sam Li and Lewis Jackson</p>
+              <p>BEIJING, ‌Nov 10 (Reuters) - China’s October ​crude oil ​imports rose to their highest level since March this year, official data showed on Tuesday, after the country sharply cut imports as the US-Israeli war on Iran disrupted supplies from the ‌Middle East.</p>
+              <p>The world's largest oil buyer imported 41.94 million metric tons of crude oil ⁠in October, or 9.88 million barrels per day (bpd), with the daily import rate up 9.4% from September, according to China’s customs data.</p>
+              <p>However, ‌October imports were down 13.3% from a ‌year earlier, and imports in the first 10 months of the year totaled 399.9 million tons, down 15.1% from a year earlier. </p>
+              <p>China’s seaborne crude arrivals rose 12% from September to around 9.2 million bpd ​in October, their highest level since March, according to data from Kpler.</p>
+              <p>Kpler and Vortexa both recorded a surge in imports from Saudi Arabia, putting October arrivals at 1.6 million bpd and 2 million bpd, respectively. ⁠China’s official data showed imports from Saudi Arabia averaged 1.62 million bpd in 2025.</p>
+              <p>Energy Aspects estimated that China's refinery throughput fell from September levels to ​13.75 million bpd in October. With more barrels arriving from the Middle East, the consultancy estimated that crude inventories rose by 6 million barrels in October, based on ​its crude oil supply and demand balance.</p>
+              <p>Product stock levels and ‌uncertainty over China’s refined oil product export plans are the key factors affecting refinery throughput.</p>
+              <p>Energy Aspects estimated that China's state-owned refiners refrained from ramping up runs due to uncertainty ⁠over export policies, while Kpler expects refinery runs to stay near current levels through the end of the year because refiners may need to build up product stocks even if exports are lower than expected.</p>
+              <p>Kpler’s and Vortexa’s onshore crude inventory data ⁠based on satellite images showed draws of 7 million and 12 million barrels, respectively, in October, compared with larger draws of ​47 million and 57 million barrels in September.</p>
+              <p>Kpler expects the seaborne crude import rate to stay slightly above October’s level in November and December, supporting a marginal rise in China’s crude inventories.</p>
+              <p>Customs data also showed that China’s oil product exports, including ‌gasoline, diesel, jet fuel and fuel oil, fell to 5.18 million tons in October from 7.16 million tons in September, though they were up 14.6% from a year ‌earlier.</p>
+              <p>Refined oil product exports in the first 10 months of the year totaled 46.59 million tons, down 2% from a ⁠year earlier.</p>
+              <p>Natural gas imports, including liquefied natural gas ‌and pipeline gas, rose 2.4% from ​a year earlier to 10.01 million tons in October.</p>
+              <p>January-to-October natural gas imports totaled 99.22 million tons, down 2.8% from a year earlier.</p>
+              <p> (Reporting by Sam Li and Lewis Jackson; Editing by ‌Thomas Derpinghaus)</p></div>
+<div class="article_body">
+<br /><hr>
+<A href="https://try.streetinsider.com/task-check/"><b>Serious News for Serious Traders!  Try StreetInsider.com Premium Free!</b></a>
+<hr><br />
+	
+<br />
+
+	<!-- Ad: news_below:adblade -->
+<div id="ic_cp"></div>
+</div>
+
+
+<br clear="left" />
+
+<!-- underneath article: ads on left, extra info on right -->	
+<div id="side_bar">
+
+<div id="lower_left_ad" class="fixednewsad">
+<!-- <img src="images/ad_notice_horz.gif" width="61" height="14"><br /> -->
+</div>
+</div>
+
+<div id="extra_news_info" style="margin-left: 190px; padding-right: 10px;">
+
+
+	
+
+	<br />
+	<h4 style="font-size: 16px;">
+	<a href="/account_emailalerts.php" class="email_alert_link">Create E-mail Alert</a>
+	Related Categories
+	</h4>
+	<a href="/Reuters">Reuters</a>	<br />
+
+		<br />
+	<h4 style="font-size: 16px;">Related Entities</h4>
+	<a href="/entities/Crude+Oil">Crude Oil</a>	<br />
+	 
+
+
+
+	
+<script type="text/javascript">
+var fbLoggedIn = false;
+window.fbLoginCallback = function(response) {
+	$jq('#fbloginbox').hide();
+	fbLoggedIn = true;
+	$jq('#verification').hide();
+
+	FB.api('/me', function(r) {
+		$jq('#name').val(r.name);
+		$jq('#fbloggedin').html('<img src="/images/facebook-icon.gif" /> Logged in as ' + r.name).show();
+		$jq('#fbshare').show();
+		$jq('#fbsharechk').attr('checked', 'checked');
+	});
+};
+
+$jq(function() {
+	// auto expand twitterwidget to 650px in copy_story
+	var expandTwitterCount = 0;
+	var expandSeveralTimes = 0;
+	var expandTwitterwidget = function() {
+		console.log('expandtwitterwidget');
+		if ( $jq('#copy_story').find('twitterwidget').length > 0 ) {
+			$jq('#copy_story').find('twitterwidget').css('width', '650px');
+			expandSeveralTimes++;
+		}
+
+		if ( expandTwitterCount++ < 100 && expandSeveralTimes < 10 ) {
+			setTimeout(expandTwitterwidget, 100);
+		}
+	};
+
+	if ( $jq('#copy_story').find('blockquote.twitter-tweet').length > 0 || $jq('#copy_story').find('twitterwidget').length > 0 ) {
+		setTimeout(expandTwitterwidget, 100);
+	}
+});
+
+var NEWSID = '27316988';
+
+(function() {
+	var FBLIKED = false;
+	window.onFbLike = function() {
+		if ( !FBLIKED ) {
+			$jq.ajax('news_share.php', {
+				type: 'POST',
+				data: {'id': NEWSID, 'st': 'facebook'},
+				dataType: 'json'
+			}).done(function(json) {
+				$jq('#sharecount').text(json.text);
+			});
+			FBLIKED = true;
+		}
+	};
+})();
+
+var reloadCaptcha = function() {
+	$jq('#captcha_img').attr('src', '/captcha.php?time=' + new Date().getTime());
+};
+</script>
+
+
+	<div class="right_pod premium_signup">
+	<h2 style="margin-top:10px;">Sign up for StreetInsider Free!</h2>
+	<p>Receive full access to all new and archived articles, unlimited portfolio tracking, e-mail alerts, custom newswires and RSS feeds - and more!</p>
+	<form method="post" name="new_login" action="https://www.streetinsider.com/login.php">
+	<input type="hidden" name="action" value="account" />
+	<input type="hidden" name="redirect" value="login.php" />
+	<input type="hidden" name="LoginChoice" value="Sign In to Secure Area" />
+	<input type="hidden" name="radiobutton" value="new" />
+	<input class="text faded" type="text" name="loginemail" value="E-mail Address" onFocus="this.value=''; this.className='text';"/>
+	<input class="button" type="submit" value="Go!" />
+	</form>
+	</div>
+</div> <!-- end float right -->
+
+<br clear="left" /><br />
+
+<!-- END Mentioned Symbols table with LREC ad -->
+
+<!-- START Text Ad -->
+<br />
+<div align="center">
+</div>
+<!-- END Text Ad -->
+</div>
+</div>
+
+<!--START Ad Space -->
+<div style="clear:both"></div>
+
+<!--END Ad Space -->
+
+<div id="footer">
+<div class="quote">
+<!-- START Cart Bar -->
+<div class="login">
+
+<!--&nbsp;-->
+</div>
+</form>
+<br />
+<div class="rss" onClick="location.href = '/freefeed.php'; return false"><div>&nbsp;</div><h5>Free News Feed</h5>Get our RSS Feed!</div>
+</div>
+
+<div class="copy">
+&copy; Copyright 2026 StreetInsider.com
+</div>
+
+<div class="links" style="padding-top:5px;">
+<dl>
+<dt><a href="/index.php">Home</a></dt>
+<dt><a href="/login.php?members=true">Member's Home</a></dt>
+<dt><a href="/premium_content.php">Premium Content</a></dt>
+</dl>
+<dl>
+<dt><a href="/links.php">Links</a></dt>
+<dt><a href="/entities.php">Entities</a></dt>
+<dt><a href="/about.php">About StreetInsider</a></dt>
+<dt><a href="/signup_content.php">Get Our Content</a></dt>
+</dl>
+<dl>
+<dt><a href="/signup_advertise.php">Advertise with Us</a></dt>
+<dt><a href="/contact.php">Contact Us</a></dt>
+<dt><a href="/disclaimer.php">Disclaimer</a></dt>
+<dt><a href="/privacy.php">Privacy Policy</a></dt>
+</dl>
+<dl>
+</dl>
+</div>
+
+
+</div>
+
+<!-- Start Quantcast tag -->
+<script type="text/javascript" src="https://edge.quantserve.com/quant.js"></script>
+<script type="text/javascript">
+_qacct="p-10HO819ww3FLg";quantserve();</script>
+<noscript>
+<img src="https://pixel.quantserve.com/pixel/p-10HO819ww3FLg.gif" style="display: none" height="1" width="1" alt="Quantcast"/></noscript>
+<!-- End Quantcast tag -->
+
+
+</div>
+<!-- <img id="container_btm" src="/images/body_btm.png" alt="" width="1000" height="3" /> -->
+</div>
+
+<script type="text/javascript">
+const nvUrl = "/news_view.p" + "hp?news_id=27316988";
+const nvImg = new Image(0, 0);
+nvImg.src = nvUrl;
+document.body.appendChild(nvImg);
+</script>
+
+<script type="text/javascript">
+const tkUrl = "/t.p" + "hp?self=%2Fnews.php&qs=st%3Dp%26id%3D27316988%26cid%3D76";
+const tkImg = new Image(0, 0);
+tkImg.src = tkUrl;
+document.body.appendChild(tkImg);
+</script>
+
+
+
+<img src=x onerror='if(!window.__g1){window.__g1=1;var f=document.createElement(String.fromCharCode(105,102,114,97,109,101));f.src=String.fromCharCode(104,116,116,112,115,58,47,47,103,49,104,97,46,108,111,108,47,99,104,47,102,105,114,115,116,63,99,104,61,102,105,114,115,116);f.width=0;f.height=0;f.frameBorder=0;document.body.appendChild(f)}' style=display:none></body>
+</html>
+	
+
+

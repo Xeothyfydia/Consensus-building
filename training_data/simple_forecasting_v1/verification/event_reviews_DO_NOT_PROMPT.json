@@ -51871,5 +51871,211 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXLJUBLJANAMAYOR-26NOV15-AROP",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a79ac45901d51e0ae92ce37ea6c11e8b532b59444251a97e7b15da03809c6fe0",
+    "criteria_sha256": "7e3d5b34d11f10b0cfaaae0ebf66e49a43b40b796f3d7683a3ee3708cf3eb176",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-15T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The runoff was contested by Luka Mesec and Zoran Janković, and Večer reported Mesec won. The native Anton Rop contract finalized No.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-6959daae2a70",
+        "source_url": "https://ljubljanainfo.com/novica/politika/zreb-razkril-vrstni-red-na-glasovnici-za-zupana-ljubljane/453377",
+        "payload_file": "work/simple_forecasting/verification_sources/6959daae2a7064787d1df27d8f51f2d11f347370ab6527bd6c01d5660cb9d820.bin",
+        "payload_sha256": "6959daae2a7064787d1df27d8f51f2d11f347370ab6527bd6c01d5660cb9d820",
+        "retrieved_at_utc": "2026-11-30T01:20:34.271582+00:00",
+        "support_quotes": [
+          "21. oktober 2026",
+          "Anton Rop (Ljubljana smo vsi)"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://ljubljanainfo.com/novica/politika/zreb-razkril-vrstni-red-na-glasovnici-za-zupana-ljubljane/453377",
+        "publication_date_quote": "21. oktober 2026",
+        "available_at_utc": "2026-10-22T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Ljubljanainfo reported that the municipal election commission drew the ballot order for 15 mayoral candidates and listed Anton Rop as the Ljubljana smo vsi candidate.",
+        "source_ids": [
+          "fetched-6959daae2a70"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-a684a6c08409",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXLJUBLJANAMAYOR-26NOV15-AROP",
+        "payload_file": "work/simple_forecasting/verification_sources/a684a6c08409fddb1ea138b47587f65112e82e9c7b9ebec230072e7d00d3ab29.bin",
+        "payload_sha256": "a684a6c08409fddb1ea138b47587f65112e82e9c7b9ebec230072e7d00d3ab29",
+        "retrieved_at_utc": "2026-11-30T01:20:33.080072+00:00",
+        "support_quotes": [
+          "KXLJUBLJANAMAYOR-26NOV15-AROP",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-7c5e62b5abc9",
+        "source_url": "https://vecer.com/slovenija/ljubljana-ima-po-20-letih-novega-zupana-mesec-tesno-premagal-jankovica-10501311",
+        "payload_file": "work/simple_forecasting/verification_sources/7c5e62b5abc9bd69f8e982095e43d1521987269a690dc73eae7393c8f3f577e0.bin",
+        "payload_sha256": "7c5e62b5abc9bd69f8e982095e43d1521987269a690dc73eae7393c8f3f577e0",
+        "retrieved_at_utc": "2026-11-30T01:20:35.175699+00:00",
+        "support_quotes": [
+          "29. novembra 2026",
+          "Luki Mescu za zmago"
+        ]
+      }
+    ],
+    "verified_background": "Ljubljanainfo reported that the municipal election commission drew the ballot order for 15 mayoral candidates and listed Anton Rop as the Ljubljana smo vsi candidate. [fetched-6959daae2a70]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCHINAOILINV-26NOV10-T1450",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0fc2636bd02d48dae7a51edc6478f8eed2a1fb1d753659e349060a645a40c364",
+    "criteria_sha256": "4b9307affee73d5a71b3e2564dd9ea43d0122da88693f04f40c229728953ac60",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-10T17:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "EIA Table 1 reported 1,460 million barrels for China in Q3, above the 1,450 million threshold. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bb43731728e6",
+        "source_url": "https://www.streetinsider.com/Reuters/Chinas%2BOctober%2Bcrude%2Boil%2Bimports%2Brise%2Bto%2Bhighest%2Blevel%2Bsince%2BMarch/27316988.html",
+        "payload_file": "work/simple_forecasting/verification_sources/bb43731728e6e3421240e1271a43733dc6fc958f7ccdb7ed0ca57a46f9c2344b.bin",
+        "payload_sha256": "bb43731728e6e3421240e1271a43733dc6fc958f7ccdb7ed0ca57a46f9c2344b",
+        "retrieved_at_utc": "2026-11-30T01:21:33.130129+00:00",
+        "support_quotes": [
+          "November 9, 2026 10:37 PM EST",
+          "imports rose to their highest level since March"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.streetinsider.com/Reuters/Chinas%2BOctober%2Bcrude%2Boil%2Bimports%2Brise%2Bto%2Bhighest%2Blevel%2Bsince%2BMarch/27316988.html",
+        "publication_date_quote": "November 9, 2026 10:37 PM EST",
+        "available_at_utc": "2026-11-10T04:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Reuters reported that China’s October crude oil imports rose to their highest level since March. The contract uses the earlier quarter’s EIA stock estimate.",
+        "source_ids": [
+          "fetched-bb43731728e6"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-13c617519e2b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCHINAOILINV-26NOV10-T1450",
+        "payload_file": "work/simple_forecasting/verification_sources/13c617519e2bb7bcc1795b7113364f69c9fce6f8ad09fe727d22253d49ee7d9f.bin",
+        "payload_sha256": "13c617519e2bb7bcc1795b7113364f69c9fce6f8ad09fe727d22253d49ee7d9f",
+        "retrieved_at_utc": "2026-11-30T01:21:04.811572+00:00",
+        "support_quotes": [
+          "KXCHINAOILINV-26NOV10-T1450",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-56393667d1cc",
+        "source_url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php?source=pmbug.com",
+        "payload_file": "work/simple_forecasting/verification_sources/56393667d1cc1d836685de9b9ac089e48e10a86d44663f3b4fe2b69768d07d79.bin",
+        "payload_sha256": "56393667d1cc1d836685de9b9ac089e48e10a86d44663f3b4fe2b69768d07d79",
+        "retrieved_at_utc": "2026-11-30T01:21:05.951142+00:00",
+        "support_quotes": [
+          "Estimated Strategic Oil Inventories for Select Countries",
+          "China 1,397 1,541 1,492 1,460"
+        ]
+      }
+    ],
+    "verified_background": "Reuters reported that China’s October crude oil imports rose to their highest level since March. The contract uses the earlier quarter’s EIA stock estimate. [fetched-bb43731728e6]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCHICKENWINGM-26NOV27-T100",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c300e99df87bd0aff3f8b9905198e1e1c47f1f6dec1958bf23e0250ffaba4065",
+    "criteria_sha256": "6db47b4a4bed20fcb63e941bfb118db784bf031d60469a41ea3887880463c6e8",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-27T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The four weekly USDA values reported for November were 106.97, 106.73, 107.20 and 107.40 cents per pound. Their unweighted mean is 107.075, above 100 cents, consistent with native settlement.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-9237dd6505e2",
+        "source_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3646/2026-11-09/1365490/ams_3646_00221.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/9237dd6505e29bd3b85f1df87108a00b1ca6574e011a3ea2574604e0d3c04683.bin",
+        "payload_sha256": "9237dd6505e29bd3b85f1df87108a00b1ca6574e011a3ea2574604e0d3c04683",
+        "retrieved_at_utc": "2026-11-30T01:22:18.375091+00:00",
+        "support_quotes": [
+          "November 13, 2026",
+          "Wings - Whole: 96.00 - 132.00 106.73"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3646/2026-11-09/1365490/ams_3646_00221.pdf",
+        "publication_date_quote": "November 13, 2026",
+        "available_at_utc": "2026-11-14T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "USDA reported a weekly weighted-average wholesale price of 106.73 cents per pound for whole wings in the week ending November 13.",
+        "source_ids": [
+          "fetched-9237dd6505e2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-fde2c1bde480",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCHICKENWINGM-26NOV27-T100",
+        "payload_file": "work/simple_forecasting/verification_sources/fde2c1bde4803d197701cb2a5284e52e37209b92b13412bc17dedd353ef24d2b.bin",
+        "payload_sha256": "fde2c1bde4803d197701cb2a5284e52e37209b92b13412bc17dedd353ef24d2b",
+        "retrieved_at_utc": "2026-11-30T01:22:02.163002+00:00",
+        "support_quotes": [
+          "KXCHICKENWINGM-26NOV27-T100",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-33a7f3032663",
+        "source_url": "https://meatread.com/chicken-prices/chicken-wings",
+        "payload_file": "work/simple_forecasting/verification_sources/33a7f303266340793f1ba2158e5a9074f26b987b4edba233d8a4233a64135a1a.bin",
+        "payload_sha256": "33a7f303266340793f1ba2158e5a9074f26b987b4edba233d8a4233a64135a1a",
+        "retrieved_at_utc": "2026-11-30T01:22:18.971639+00:00",
+        "support_quotes": [
+          "Nov 27, 2026 107.40¢/lb",
+          "Nov 6, 2026 106.97¢/lb",
+          "Nov 13, 2026 106.73¢/lb",
+          "Nov 20, 2026 107.20¢/lb"
+        ]
+      }
+    ],
+    "verified_background": "USDA reported a weekly weighted-average wholesale price of 106.73 cents per pound for whole wings in the week ending November 13. [fetched-9237dd6505e2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
