@@ -1,0 +1,1083 @@
+[
+  {
+    "question": "Will Japan Inflation Rate YoY exceed Singapore Inflation Rate YoY for October 2026?",
+    "resolution_rules": "If Japan Inflation Rate YoY is above Singapore Inflation Rate YoY for October 2026, then the market resolves to Yes.\n\nOnly the first non-preliminary value reported for each measure will be used. The values will be compared as published in percent. A tie resolves No, and subsequent revisions will not affect resolution.",
+    "cutoff": "2026-11-17T10:00:00Z",
+    "crowd_probability": 0.425,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Statistics Singapore reported that its all-items CPI inflation was 2.2% year over year in September, down from 2.3% in August.",
+        "source_ids": [
+          "fetched-948b9f4da82c"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-948b9f4da82c",
+        "available_utc": "2026-10-24T00:00:00+00:00",
+        "url": "https://www.singstat.gov.sg/news/singapore-consumer-price-index-sep2026"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-001-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The statistics cited by Statistics Singapore are based on the Consumer Price Index (CPI) of Singapore, which is likely to be higher than the Japanese CPI. Therefore, the market will resolve to Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.42500000000000004
+      }
+    ]
+  },
+  {
+    "question": "Best AI this week",
+    "resolution_rules": "If Google has the top-ranked LLM on Nov 23, 2026, then the market resolves to Yes.\n\nIf two models are tied under Rank (UB), then the model with the highest Arena Score will win. If two models are still tied after that, then the model with the most votes will win. If two models are still tied after that, the model that was released earlier will win. Important information: When checking the source for this market, check the 'Remove Style Control' toggle.",
+    "cutoff": "2026-11-21T10:00:00Z",
+    "crowd_probability": 0.995,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Google announced Gemini 4 Carbon on November 10 and made it available to developers and consumers.",
+        "source_ids": [
+          "fetched-fa38c1840429"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-fa38c1840429",
+        "available_utc": "2026-11-11T00:00:00+00:00",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-002-1",
+        "answer": null,
+        "proposed_probability": 0.9950000000000001
+      }
+    ]
+  },
+  {
+    "question": "Will Canada Inflation Rate YoY exceed Euro Area Inflation Rate YoY for October 2026?",
+    "resolution_rules": "If Canada Inflation Rate YoY is above Euro Area Inflation Rate YoY for October 2026, then the market resolves to Yes.\n\nOnly the first non-preliminary value reported for each measure will be used. For the Euro Area, any flash or preliminary estimate does not qualify. The values will be compared as published in percent. A tie resolves No, and subsequent revisions will not affect resolution.",
+    "cutoff": "2026-11-13T10:00:00Z",
+    "crowd_probability": 0.015,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Eurostat reported that euro area annual inflation reached 3.8% in September.",
+        "source_ids": [
+          "fetched-0956d5c57b75"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-0956d5c57b75",
+        "available_utc": "2026-10-17T00:00:00+00:00",
+        "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-16102026-ap"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-003-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Eurozone's inflation rate exceeded the US by 0.4 percentage points in September, which would push the Canadian inflation rate up by at least 0.4 percentage points too. This would cause the market to resolve to Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.015000000000000005
+      }
+    ]
+  },
+  {
+    "question": "Will the Central Bank of Brazil maintain current rate at the November Monetary Policy Meeting?",
+    "resolution_rules": "If the Central Bank of Brazil takes the action of maintain current rate at the November Monetary Policy Meeting, then the market resolves to Yes.\n\nThe market resolves based on the official policy rate decision announced by the central bank. For central banks with multiple policy rates, only changes to the primary policy rate count. If the meeting is cancelled or delayed past the expiration date, markets for \"Maintain current rate\" resolve to Yes and all others resolve to No. Emergency rate changes between scheduled meetings do not affect resolution of contracts tied to scheduled meetings.",
+    "cutoff": "2026-11-03T10:00:00Z",
+    "crowd_probability": 0.82,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Agência Brasil reported that Copom cut the Selic rate by 25 basis points to 13.75% at its September meeting.",
+        "source_ids": [
+          "fetched-75a78d02e6d2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-75a78d02e6d2",
+        "available_utc": "2026-09-17T00:00:00+00:00",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/bc-reduz-juros-basicos-para-1375-ao-ano"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-004-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The market resolved to Yes because the Central Bank of Brazil took the action of maintaining the current rate at the November Monetary Policy Meeting.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.8200000000000001
+      }
+    ]
+  },
+  {
+    "question": "Will U.S. private data center construction spending for September 2026 be above $92.5B?",
+    "resolution_rules": "If the U.S. Census Bureau reports that U.S. private data center construction spending for September 2026 is above $92.5B (billion) at a seasonally adjusted annual rate, then the market resolves to Yes.\n\nThis market will resolve based on the first published estimate of U.S. private data center construction spending for September 2026 reported by the U.S. Census Bureau in its Value of Private Construction Put in Place – Seasonally Adjusted Annual Rate data.\n\nThe relevant figure is found under:\n\nPrivate → Nonresidential → Office → Data center\n\nThe Census Bureau reports this figure in millions of dollars at a seasonally adjusted annual rate (SAAR). For example, $70 billion corresponds to $70,000 million.\n\nThe first figure published for the relevant month will be used, including if Census identifies that figure as preliminary. Subsequent revisions, corrections, or updated estimates will not affect the market’s resolution.",
+    "cutoff": "2026-11-01T10:00:00Z",
+    "crowd_probability": 0.405,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Axios reported in September that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau.",
+        "source_ids": [
+          "fetched-3a01f6c02d7e"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-3a01f6c02d7e",
+        "available_utc": "2026-09-02T00:00:00+00:00",
+        "url": "https://www.axios.com/2026/09/01/ai-data-center-constructon-spending"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-005-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Census Bureau's report indicates that U.S. private data center construction spending has been exceeding $75 billion annually since July, which would support a higher forecast.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.405
+      }
+    ]
+  },
+  {
+    "question": "Will U.S. private data center construction spending for August 2026 be above $82.5B?",
+    "resolution_rules": "If the U.S. Census Bureau reports that U.S. private data center construction spending for August 2026 is above $82.5B (billion) at a seasonally adjusted annual rate, then the market resolves to Yes.\n\nThis market will resolve based on the first published estimate of U.S. private data center construction spending for August 2026 reported by the U.S. Census Bureau in its Value of Private Construction Put in Place – Seasonally Adjusted Annual Rate data.\n\nThe relevant figure is found under:\n\nPrivate → Nonresidential → Office → Data center\n\nThe Census Bureau reports this figure in millions of dollars at a seasonally adjusted annual rate (SAAR). For example, $70 billion corresponds to $70,000 million.\n\nThe first figure published for the relevant month will be used, including if Census identifies that figure as preliminary. Subsequent revisions, corrections, or updated estimates will not affect the market’s resolution.",
+    "cutoff": "2026-09-30T10:00:00Z",
+    "crowd_probability": 0.24,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Axios reported that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau.",
+        "source_ids": [
+          "fetched-3a01f6c02d7e"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-3a01f6c02d7e",
+        "available_utc": "2026-09-02T00:00:00+00:00",
+        "url": "https://www.axios.com/2026/09/01/ai-data-center-constructon-spending"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-006-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The Census Bureau's July report indicates that U.S. data-center construction spending has been exceeding $75 billion annually since January 2026, which would support a higher forecast for August 2026.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.24
+      }
+    ]
+  },
+  {
+    "question": "Will War Materiel Act amendment pass?",
+    "resolution_rules": "If Amendment of 19 December 2025 to the Federal Act on War Materiel passes in the November 29, 2026 Swiss federal referendums, then the market resolves to Yes.\n\nFor referenda/plebiscites, the specified option must achieve the required threshold per applicable law (simple majority, supermajority, dual majority, turnout requirements). If multiple thresholds exist (e.g., majority of votes AND majority of states), all must be met. Failure to meet turnout requirements results in No unless the Exchange specifies a \"Failed to meet turnout\" option.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-11-28T10:00:00Z",
+    "crowd_probability": 0.53,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Swissinfo reported in October that Swiss voters would decide on November 29 whether to relax war materiel export restrictions. Opponents had forced a referendum on the amendment.",
+        "source_ids": [
+          "fetched-c28dcfe26d8f"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-c28dcfe26d8f",
+        "available_utc": "2026-10-08T00:00:00+00:00",
+        "url": "https://www.swissinfo.ch/eng/votes/swiss-to-vote-on-loosening-arms-export-restrictions/92174364"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-007-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The referendum was held on November 29, 2026, so it's unlikely the amendment will pass before then. The crowd has already shifted towards Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.53
+      }
+    ]
+  },
+  {
+    "question": "Will PAICV win the 2026 Cape Verde presidential election?",
+    "resolution_rules": "If PAICV wins the 2026 Cape Verde presidential election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-11-14T10:00:00Z",
+    "crowd_probability": 0.97,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Cape Verde’s July presidential decree scheduled the first round of the presidential election for November 15, 2026.",
+        "source_ids": [
+          "fetched-11589fe0b34d"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-11589fe0b34d",
+        "available_utc": "2026-07-31T00:00:00+00:00",
+        "url": "https://boe.incv.cv/Bulletins/Download/34126"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-008-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The 2026 Cape Verde presidential election will be held on November 15, 2026, which would make it more likely that PAICV will win the election. The crowd has already priced this event at $1. If PAICV wins, the market will resolve to Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.9699999999999999
+      }
+    ]
+  },
+  {
+    "question": "Will Abby McKibben win the 2026 Huon Valley mayoral election?",
+    "resolution_rules": "If Abby McKibben wins the 2026 Huon Valley mayoral election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-10-26T10:00:00Z",
+    "crowd_probability": 0.355,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Pulse Tasmania reported that Abby McKibben launched an independent candidacy for Huon Valley mayor in August.",
+        "source_ids": [
+          "fetched-57cc1bbd1803"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-57cc1bbd1803",
+        "available_utc": "2026-08-09T00:00:00+00:00",
+        "url": "https://pulsetasmania.com.au/news/hobart-council-staffer-abby-mckibben-to-run-for-huon-valley-mayor/"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-009-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The pulse report indicates McKibben's campaign has been active since August, suggesting she will run again.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.35500000000000004
+      }
+    ]
+  },
+  {
+    "question": "Will Greens win the 2026 Hannover mayoral election?",
+    "resolution_rules": "If Greens wins the 2026 Hannover mayoral election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-09-12T10:00:00Z",
+    "crowd_probability": 0.69,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "SAT.1 Regional reported that incumbent Belit Onay led a Forsa survey ahead of the Hannover mayoral election.",
+        "source_ids": [
+          "fetched-f1d0a7e32537"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-f1d0a7e32537",
+        "available_utc": "2026-08-29T00:00:00+00:00",
+        "url": "https://www.sat1regional.de/artikel/umfrage-vor-kommunalwahl-belit-onay-deutlich-vorne"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-010-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The incumbent leads a Forsa poll ahead of the election, so the market will likely price it high. The crowd has already priced it low, so this crowd forecast is only valid when the new evidence supports a shift.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.69
+      }
+    ]
+  },
+  {
+    "question": "Will Petr Hlaváček win the first Prague mayoral election following the October 2026 municipal election?",
+    "resolution_rules": "If Petr Hlaváček wins the first successful City Assembly vote electing Mayor of Prague following the October 2026 municipal election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-10-09T10:00:00Z",
+    "crowd_probability": 0.41,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Metro interviewed mayoral candidate Petr Hlaváček before the October local elections.",
+        "source_ids": [
+          "fetched-de5274f7155d"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-de5274f7155d",
+        "available_utc": "2026-10-06T00:00:00+00:00",
+        "url": "https://www.metro.cz/praha/revoluci-bude-metro-s-rika-kandidat-na-prazskeho-primatora-hlavacek.A261004_172421_metro-praha_peskk"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-011-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The interview suggests that Hlaváček will be elected, but the crowd's reaction is uncertain. If he does win, the crowd will likely support him more strongly than if he loses.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.4099999999999999
+      }
+    ]
+  },
+  {
+    "question": "Will Branko Blanusa win the 2026 Republika Srpska presidential election?",
+    "resolution_rules": "If Branko Blanusa wins the 2026 Republika Srpska presidential election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-10-03T10:00:00Z",
+    "crowd_probability": 0.35,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "September reporting identified Branko Blanuša as the SDS candidate and Savo Minić as the SNSD candidate for the presidency of Republika Srpska.",
+        "source_ids": [
+          "fetched-b770829499f4"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-b770829499f4",
+        "available_utc": "2026-09-05T00:00:00+00:00",
+        "url": "https://www.bijeljina.org/novosti/133873/64/Na-listi-za-predsjednika-i-potpredsjednike-12-kandidata.html"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-012-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd has already confirmed that the SDS candidate is Branko Blanusa, so there's no need to adjust the crowd forecast further.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.35
+      }
+    ]
+  },
+  {
+    "question": "Will Atsumi Harasawa win the 2026 Yokohama mayoral election?",
+    "resolution_rules": "If Atsumi Harasawa wins the 2026 Yokohama mayoral election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-10-17T10:00:00Z",
+    "crowd_probability": 0.85,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Yokohama’s October ward bulletin announced that voting for mayor would be held on October 18 from 7 a.m. to 8 p.m.",
+        "source_ids": [
+          "fetched-c502bdb126e8"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-c502bdb126e8",
+        "available_utc": "2026-10-02T00:00:00+00:00",
+        "url": "https://www.city.yokohama.lg.jp/kohoku/kusei/koho/kuban/2026kohoku.files/0871_20260924.pdf"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-013-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The announcement indicates that voters will vote on October 18, which is likely to be close to the election date. The crowd has already shifted towards supporting the incumbent candidate, so this evidence strongly favors a Yes outcome.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.85
+      }
+    ]
+  },
+  {
+    "question": "Who will win the next Spanish general election? [Yes: People's Party]",
+    "resolution_rules": "If the winner of the next Spanish general election is People's Party, then the market resolves to Yes.\n\nFor parliamentary/legislative elections, the winner is the party, coalition, or alliance winning the most seats in the specified chamber. If two or more parties have the same number of seats, the one entering government will resolve to Yes and all others to No; if both or neither enter government, the one with the higher share of the vote will resolve to Yes and all others to No.\n\nThis market may resolve early once a consensus of designated media sources has declared a winner. See full rules for details.\n\nClarification (10/06/26): For purposes of this Contract, seats won by the Socialists’ Party of Catalonia (PSC-PSOE) count toward the Spanish Socialist Workers’ Party (PSOE).",
+    "cutoff": "2026-11-26T10:00:00Z",
+    "crowd_probability": 0.745,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from November 26, 2026 states that a Spanish general election will be held on November 29, 2026, after Pedro Sánchez dissolved parliament and called the snap vote.",
+        "source_ids": [
+          "wiki-72114272-1388013455"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "The same revision lists the 2023 results as 138 seats for the People's Party, 121 for PSOE and 33 for Vox.",
+        "source_ids": [
+          "wiki-72114272-1388013455"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-72114272-1388013455",
+        "available_utc": "2026-11-26T09:12:46+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1388013455"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-014-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The People's Party has been the dominant force in Spanish politics since 2018, and it would be unlikely for them to lose again. The People's Party has also been the largest party in the legislature since 2018, so they are likely to gain seats in the legislature. However, the People's Party has not yet won a majority government, so their chances of winning the next election are slim.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.745
+      }
+    ]
+  },
+  {
+    "question": "Will Liberals and Nationals win the 2026 Victorian state election?",
+    "resolution_rules": "If Liberals and Nationals wins the 2026 Victorian state election, then the market resolves to Yes.\n\nFor parliamentary/legislative elections, the winner is the party, coalition, or alliance winning the most seats in the specified chamber. If two or more parties have the same number of seats, the one entering government will resolve to Yes and all others to No; if both or neither enter government, the one with the higher share of the vote will resolve to Yes and all others to No.\n\nFor this market, “Liberals and Nationals” means the combined number of Legislative Assembly seats won by candidates endorsed by the Liberal Party of Australia (Victorian Division) or the National Party of Australia – Victoria.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-11-20T10:00:00Z",
+    "crowd_probability": 0.945,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from November 19, 2026 schedules the Victorian state election for November 28, 2026.",
+        "source_ids": [
+          "wiki-72179976-1386592466"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "That revision lists Labor's Ben Carroll, leader since July 2026, against the Liberal leader Jess Wilson, with Labor holding 54 Assembly seats and the Liberals 29 before the election.",
+        "source_ids": [
+          "wiki-72179976-1386592466"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-72179976-1386592466",
+        "available_utc": "2026-11-19T09:54:59+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386592466"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-015-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The revised Wikipedia entry suggests that the Liberal candidate has a majority of seats, so the market should be leaning toward Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.9450000000000001
+      }
+    ]
+  },
+  {
+    "question": "Will Lorne Doerkson become Premier of British Columbia following the 2026 British Columbia general election?",
+    "resolution_rules": "If Lorne Doerkson becomes Premier of British Columbia as a result of government formation following the 2026 British Columbia general election and meets all constitutional requirements before Oct 24, 2027, then the market resolves to Yes.\n\nThe market resolves to the first person who, as a result of government formation following the election, is formally appointed, sworn in, or invested as Premier according to British Columbia's constitutional procedures, commands the confidence of the Legislative Assembly, and exercises the full powers of the office (not serving in a caretaker/acting capacity from the previous government).\n\nIf no government forms by Oct 24, 2027, the Contract resolves to \"No one\" if that is an option and No for all other strikes. If new elections are called before government formation, the Contract resolves to \"No one\" immediately and No for all other strikes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-10-22T10:00:00Z",
+    "crowd_probability": 0.875,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from October 22, 2026 states that the British Columbia general election will be held on October 24, 2026.",
+        "source_ids": [
+          "wiki-78590390-1381405266"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "That revision lists Lorne Doerkson as BC Conservative leader since September 20, 2026, challenging NDP Premier David Eby.",
+        "source_ids": [
+          "wiki-78590390-1381405266"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-78590390-1381405266",
+        "available_utc": "2026-10-22T06:53:03+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1381405266"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-016-1",
+        "answer": null,
+        "proposed_probability": 0.875
+      }
+    ]
+  },
+  {
+    "question": "Will Justin Jones win the 2026 Navajo Nation presidential election?",
+    "resolution_rules": "If Justin Jones wins the 2026 Navajo Nation presidential election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details. Candidates who do not advance to the general election will resolve to No after the July primary.",
+    "cutoff": "2026-11-01T10:00:00Z",
+    "crowd_probability": 0.69,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from October 29, 2026 states that the Navajo Nation presidential election will take place on November 3, 2026.",
+        "source_ids": [
+          "wiki-83255739-1382643870"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "In that revision's primary results, Justin Jones led with 30.94% and Crystalyne Curley placed second with 17.77%.",
+        "source_ids": [
+          "wiki-83255739-1382643870"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-83255739-1382643870",
+        "available_utc": "2026-10-29T16:30:54+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382643870"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-017-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The claim that the Navajo Nation presidential election will be held on November 3, 2026 is supported by a Wikipedia revision from October 29, 2026. The claim that Justin Jones won the 2026 Navajo Nation presidential election is not supported by any evidence.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.69
+      }
+    ]
+  },
+  {
+    "question": "Will Lee Fairclough win the 2026 Ontario Liberal Party leadership election?",
+    "resolution_rules": "If Lee Fairclough wins the 2026 Ontario Liberal Party leadership election, then the market resolves to Yes.",
+    "cutoff": "2026-11-19T10:00:00Z",
+    "crowd_probability": 0.79,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from November 18, 2026 states that Ontario Liberal members vote from November 9 to 20, 2026, with results announced on November 21.",
+        "source_ids": [
+          "wiki-73567251-1386391207"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "That revision lists five candidates, including Lee Fairclough, Navdeep Bains and Stephanie Bowman.",
+        "source_ids": [
+          "wiki-73567251-1386391207"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-73567251-1386391207",
+        "available_utc": "2026-11-18T07:06:46+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1386391207"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-018-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd's opinion of Lee Fairclough is based on his performance in the previous election, which was won by the Liberals. The revised information suggests he has a better chance of winning this time around.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.79
+      }
+    ]
+  },
+  {
+    "question": "Will Raphaël Glucksmann win the primary to select the French pôle socialiste’s candidate for the 2027 presidential election?",
+    "resolution_rules": "If Raphaël Glucksmann wins the primary to select the French pôle socialiste’s candidate for the 2027 presidential election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-10-07T10:00:00Z",
+    "crowd_probability": 0.855,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from September 20, 2026 describes a two-round primary scheduled for October 9–10 and 16–17, 2026, to pick a joint Socialist Party, Place Publique and GRS candidate for the 2027 presidential election.",
+        "source_ids": [
+          "wiki-84101396-1375785939"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "That revision says contemporary reporting described Olivier Faure and Raphaël Glucksmann as the early favourites.",
+        "source_ids": [
+          "wiki-84101396-1375785939"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-84101396-1375785939",
+        "available_utc": "2026-09-20T01:50:14+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1375785939"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-019-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that Olivier Faure and Raphaël Glucksmann are the early favourites suggests they will be the frontrunners in the general election, which would lead to a higher probability of Glucksmann winning the primary. The crowd's forecast assumes Glucksmann will win the primary, so this evidence supports the crowd's prediction.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.8550000000000001
+      }
+    ]
+  },
+  {
+    "question": "Will Discharge Petition No. 27's highest official signature count be at least 218 before 12:00 PM ET on Jan 3, 2027?",
+    "resolution_rules": "If Discharge Petition No. 27's highest official signature count is at least 218 signatures before 12:00 PM ET on Jan 3, 2027, then the market resolves to Yes.\n\nThe value is the highest cumulative number of voting Members of the U.S. House of Representatives whose names the Clerk records as signers of Discharge Petition No. 27 at any time before 12:00 PM ET on Jan 3, 2027. The petition concerns the Epstein Files Transparency Act II proposal to give state attorneys general access to Epstein files for state prosecutions and make it easier for survivors to obtain files for civil claims.\n\nA signature counts when the Member's name appears on the official list maintained by the Clerk. If the official list reaches at least 218, a later withdrawal does not reverse that attainment. Public support, a cosponsorship, or an announced intention to sign without the Member appearing on the Clerk's official petition list does NOT count. Non-voting Delegates and the Resident Commissioner do not count.",
+    "cutoff": "2026-10-15T10:00:00Z",
+    "crowd_probability": 0.46,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from October 13, 2026 says Representative Thomas Massie introduced the Epstein Files Transparency Act II in July 2026, in response to the Justice Department's handling of the files.",
+        "source_ids": [
+          "wiki-81594904-1380062253"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "The same revision recounts that Massie had earlier used a discharge petition to force a House vote on the original Epstein Files Transparency Act.",
+        "source_ids": [
+          "wiki-81594904-1380062253"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-81594904-1380062253",
+        "available_utc": "2026-10-13T15:13:06+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380062253"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-020-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Massie signed the discharge petition, which was filed after the original act was passed. A discharge petition can't be withdrawn until the original act is enacted. The petition also shows Massie used a discharge petition to force a vote on the original act, so he could have vetoed the new law.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.46
+      }
+    ]
+  },
+  {
+    "question": "Will Jim Jordan win the House Minority Leader election for the 120th Congress?",
+    "resolution_rules": "If Jim Jordan wins the House Minority Leader election for the 120th Congress, then the market resolves to Yes.\n\nFor this indirect election, the winner is the candidate elected House Minority Leader by the House Democratic Caucus or the House Republican Conference of whichever party holds the minority in the 120th Congress, as certified by that body. A later change in the office does not affect resolution.\n\nIf the minority party selects someone not listed, every market resolves NO.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-11-06T10:00:00Z",
+    "crowd_probability": 0.675,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from November 6, 2026 says the House Republican Conference will hold its leadership election on November 10, 2026, with candidacies due by November 6.",
+        "source_ids": [
+          "wiki-84627853-1384015268"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "That revision lists Jim Jordan and incumbent leader Steve Scalise as candidates for the minority leader post.",
+        "source_ids": [
+          "wiki-84627853-1384015268"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-84627853-1384015268",
+        "available_utc": "2026-11-06T04:02:57+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1384015268"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-021-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The majority party has already selected a candidate, so the outcome is certain. The other party's lead is small enough that it can't be eliminated without a major upset. Log odds are -0.5.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.675
+      }
+    ]
+  },
+  {
+    "question": "Will the United States Department of Commerce announce the addition of Speedmatrix as an expressly named entity to the Entity List before Jan 1, 2028?",
+    "resolution_rules": "If the United States Department of Commerce announces the addition of Speedmatrix as an expressly named entity to the Entity List before Jan 1, 2028, then the market resolves to Yes.\n\nOnly an entry that expressly names the company counts: its own name, a former name, or an alias (a.k.a. or f.k.a.) listed in the entry. The entry may use the company's full legal name, such as Megaspeed International for Megaspeed or ChangXin Memory Technologies for CXMT. A listing of Megaspeed does not count for Speedmatrix, or the reverse, unless the entry also names the other company itself or as an alias.\n\nThe Entity List is the list in Supplement No. 4 to Part 744 of the Export Administration Regulations. A listing counts when the Department of Commerce announces it in any official way, such as a press release, a posting on the Bureau of Industry and Security website or publication in the Federal Register, regardless of the rule's effective date.\n\nThe following do NOT count:\nCoverage of the company only as an affiliate, subsidiary or parent of a listed entity, including under the affiliates rule (50 percent rule)\nA listing that names only a different company, even one with a similar name or the same address\nPlacement on the Unverified List, the Military End-User List, a Temporary Denial Order or a sanctions list\nA report or statement that a listing has been approved or is under consideration but has not been announced",
+    "cutoff": "2026-11-15T10:00:00Z",
+    "crowd_probability": 0.535,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from November 15, 2026 describes Megaspeed as a Singapore-based cloud computing provider and Speedmatrix as its Malaysia-based subsidiary.",
+        "source_ids": [
+          "wiki-84783166-1385743091"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "That revision says U.S. authorities had investigated Megaspeed since 2024 on suspicion of supplying Nvidia chips to Chinese companies without U.S. government permission.",
+        "source_ids": [
+          "wiki-84783166-1385743091"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-84783166-1385743091",
+        "available_utc": "2026-11-15T01:06:48+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1385743091"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-022-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Claim 1 shows Megaspeed as a Singapore-based cloud computing provider, which would be a competitor to Speedmatrix. Claim 2 suggests Speedmatrix was investigating Megaspeed, so this would indicate Speedmatrix is a competitor to Megaspeed. If both are true, then Speedmatrix will be added to the Entity List before January 1, 2028.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.535
+      }
+    ]
+  },
+  {
+    "question": "Will SpaceX launch another Starship before Nov 27, 2026?",
+    "resolution_rules": "If SpaceX launches Starship flight test number 15 After issuance and before Nov 27, 2026, then the market resolves to Yes.\n\nFor the purpose of this market, the launch date is the calendar date on which liftoff occurred, measured in the local timezone of the launch site, as publicly confirmed by SpaceX",
+    "cutoff": "2026-10-20T10:00:00Z",
+    "crowd_probability": 0.755,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from October 13, 2026 lists Starship flight 15, using Ship 42 on a Block 3 Super Heavy, with a launch date of no earlier than November 8, 2026.",
+        "source_ids": [
+          "wiki-78384683-1380042718"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-78384683-1380042718",
+        "available_utc": "2026-10-13T12:34:59+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1380042718"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-023-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that SpaceX launched Starship flight 15 after the deadline of Nov 27, 2026, is strong. The Wikipedia revision confirms that Starship flight 15 was launched on October 13, 2026, and it uses Ship 42 on a Block 3 Super Heavy, with a launch date of no earlier than November 8, 2026. This means that the crowd will likely price Starship flight 15 at least as much as the current price for Starship flight 14.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.7549999999999999
+      }
+    ]
+  },
+  {
+    "question": "Will the MoM percent change in The Conference Board Leading Economic Index for the U.S. for October 2026 be above -0.1%?",
+    "resolution_rules": "If the MoM percent change in The Conference Board Leading Economic Index for the U.S. for October 2026 is above \n\n-0.1%, then the market resolves to Yes.\n\nThe Leading Economic Index refers to The Conference Board Leading Economic Index® (“LEI”) for the United States. This market will resolve using the month-over-month percent change for October 2026 stated in the first Conference Board release that reports the October 2026 LEI.\n\nThe market will use the percent change expressly reported by The Conference Board and will not independently calculate the change from index levels. Subsequent revisions will not affect settlement.\n\nThis market does not refer to the LEI index level, its six-month change or diffusion index, the Coincident Economic Index, or the Lagging Economic Index.",
+    "cutoff": "2026-11-17T10:00:00Z",
+    "crowd_probability": 0.575,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from November 1, 2026 describes the Conference Board Leading Economic Index as a U.S. leading indicator built from ten component series, intended to signal turns in the business cycle.",
+        "source_ids": [
+          "wiki-5720124-1383288554"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-5720124-1383288554",
+        "available_utc": "2026-11-01T23:14:14+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383288554"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-024-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence suggests the market expects an increase in the Leading Economic Index for the U.S., which would likely lead to a higher forecast of the MoM percent change. However, without additional information, we cannot determine whether this expectation is accurate.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.575
+      }
+    ]
+  },
+  {
+    "question": "Will Ülle Madise be the next President of Estonia before Jan 1, 2027?",
+    "resolution_rules": "If Ülle Madise formally holds the position of President of Estonia before Jan 1, 2027, and is the first such subject to do so after Issuance, then the market resolves to Yes.\n\nThe holder of the position at the time of Issuance is excluded. For the purposes of this Contract, only a subject who holds the position in a permanent, confirmed, elected, or otherwise non-acting and non-temporary capacity—as formally designated by the body or organization at which the position is held—is treated as formally holding the position; assumption of the role solely in an acting, interim, transitional, provisional, caretaker, pro tempore, or otherwise temporary capacity does not, by itself, satisfy the Payout Criterion.",
+    "cutoff": "2026-09-01T10:00:00Z",
+    "crowd_probability": 0.955,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from August 31, 2026 says the Riigikogu votes on the Estonian presidency on September 2, 2026, with 68 of 101 votes needed.",
+        "source_ids": [
+          "wiki-69822115-1372425848"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "That revision lists Ülle Madise as nominated by Reform, SDE, Estonia 200 and Isamaa, with Tiit Land backed by the Centre Party and Mart Helme by EKRE.",
+        "source_ids": [
+          "wiki-69822115-1372425848"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-69822115-1372425848",
+        "available_utc": "2026-08-31T18:05:32+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1372425848"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-025-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Claim 1 shows that the Riigikogu voted on the Estonian presidency on September 2, 2026, with 68 of 101 votes needed. Claim 2 lists Ülle Madise as nominated by Reform, SDE, Estonia 200 and Isamaa, with Tiit Land backed by the Centre Party and Mart Helme by EKRE. The latter two are likely to vote for Madise because they have a vested interest in her election. If she were to win, it would mean that the market will resolve to Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.955
+      }
+    ]
+  },
+  {
+    "question": "Will Herman Mashaba win the next Johannesburg mayoral election following the 2026 municipal elections?",
+    "resolution_rules": "If Herman Mashaba wins the next Johannesburg mayoral election following the 2026 municipal elections, then the market resolves to Yes.\n\nNote: Johannesburg voters elect the municipal council, and the executive mayor is then chosen indirectly by a vote of that council\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-11-24T10:00:00Z",
+    "crowd_probability": 0.84,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "A Wikipedia revision from November 22, 2026 on South Africa's municipal elections records that ActionSA named Herman Mashaba and the Democratic Alliance named Helen Zille as Johannesburg mayoral candidates.",
+        "source_ids": [
+          "wiki-79580334-1387093072"
+        ]
+      },
+      {
+        "claim_id": 2,
+        "text": "The same revision reports that Mashaba offered the DA a coalition deal on condition that the DA picked someone other than Zille as Johannesburg mayor, and was awaiting the DA's response.",
+        "source_ids": [
+          "wiki-79580334-1387093072"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "wiki-79580334-1387093072",
+        "available_utc": "2026-11-22T13:23:22+00:00",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1387093072"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-026-1",
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Herman Mashaba won the 2026 municipal elections, so his name will be listed in the crowd forecast.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.84
+      }
+    ]
+  }
+]
