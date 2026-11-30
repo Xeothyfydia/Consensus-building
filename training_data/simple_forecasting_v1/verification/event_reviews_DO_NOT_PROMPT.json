@@ -52077,5 +52077,265 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "manifold:OcSuStph6L",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "52e2b4a7eff4686774621ff273c01b38dbd184f7c9da240bee17edbcf8587c67",
+    "criteria_sha256": "1347726399be9fee83a4832bb1009a372237352cbff073a8275e04e71332edf4",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-23T00:00:00+00:00",
+    "target_match_explanation": "The exact Manifold market ID and title match the uploaded record. The model input retains the complete native market description.",
+    "outcome_explanation": "The official September 24 transcript establishes that Xi attended at the White House. The native settlement agrees with the provider label.",
+    "background_sufficiency_explanation": "Pre-cutoff historical background identifies the subject and the native rules specify the qualifying outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-281f9acf52f2",
+        "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202600341/html/DCPD-202600341.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/281f9acf52f24889df72bd335f4028768c421a6e3dbee32497fd1690633d47b8.bin",
+        "payload_sha256": "281f9acf52f24889df72bd335f4028768c421a6e3dbee32497fd1690633d47b8",
+        "retrieved_at_utc": "2026-11-30T01:27:26.756351+00:00",
+        "support_quotes": [
+          "May 14, 2026",
+          "September 24th"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.govinfo.gov/content/pkg/DCPD-202600341/html/DCPD-202600341.htm",
+        "publication_date_quote": "May 14, 2026",
+        "available_at_utc": "2026-05-15T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "President Trump invited Xi Jinping to visit the White House on September 24 during their May 14 state banquet in Beijing.",
+        "source_ids": [
+          "fetched-281f9acf52f2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3f516d586903",
+        "source_url": "https://api.manifold.markets/v0/market/OcSuStph6L",
+        "payload_file": "work/simple_forecasting/verification_sources/3f516d586903156ce7a88b55fdf90c5f773219cf1775e22053b32a125480e3d6.bin",
+        "payload_sha256": "3f516d586903156ce7a88b55fdf90c5f773219cf1775e22053b32a125480e3d6",
+        "retrieved_at_utc": "2026-11-30T01:27:25.763549+00:00",
+        "support_quotes": [
+          "OcSuStph6L",
+          "\"isResolved\":true"
+        ]
+      },
+      {
+        "source_id": "fetched-c7dbd476f1c0",
+        "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202600636/html/DCPD-202600636.htm",
+        "payload_file": "work/simple_forecasting/verification_sources/c7dbd476f1c0c322e111eb201ed51a3fe0dbfb314e12bfd3e53e592c3ce43256.bin",
+        "payload_sha256": "c7dbd476f1c0c322e111eb201ed51a3fe0dbfb314e12bfd3e53e592c3ce43256",
+        "retrieved_at_utc": "2026-11-30T01:27:27.041368+00:00",
+        "support_quotes": [
+          "I am delighted to welcome you to the beautiful White House."
+        ]
+      }
+    ],
+    "verified_background": "President Trump invited Xi Jinping to visit the White House on September 24 during their May 14 state banquet in Beijing. [fetched-281f9acf52f2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "manifold:ECdCgusP8y",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "14a8a030f0e08cc37e32c0b2533acaeb5470ee5b58da3b91df426879b162a8fe",
+    "criteria_sha256": "60561dc09b92ab1a305841a2b066eb78ea315c66c33fe29cd628597c4afe9831",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-06-29T00:00:00+00:00",
+    "target_match_explanation": "The exact Manifold market ID and title match the uploaded record. The model input retains the complete native market description.",
+    "outcome_explanation": "Manifold resolved Yes after the June 30 UK access window opened under the stated ordinary-user access test. The native settlement agrees with the provider label.",
+    "background_sufficiency_explanation": "Pre-cutoff historical background identifies the subject and the native rules specify the qualifying outcome.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-5d26ee035bcf",
+        "source_url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-and-scope-of-the-online-safety-act",
+        "payload_file": "work/simple_forecasting/verification_sources/5d26ee035bcf039e499a264cf3c67367e2b2ed9516f50767ac3d2b6abbe5189f.bin",
+        "payload_sha256": "5d26ee035bcf039e499a264cf3c67367e2b2ed9516f50767ac3d2b6abbe5189f",
+        "retrieved_at_utc": "2026-11-30T01:27:56.663595+00:00",
+        "support_quotes": [
+          "3 February 2026",
+          "we can apply for a court order"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-and-scope-of-the-online-safety-act",
+        "publication_date_quote": "3 February 2026",
+        "available_at_utc": "2026-02-04T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Ofcom opened a formal Online Safety Act investigation into X on January 12. In February, Ofcom explained that it could seek a court order to block access in serious cases.",
+        "source_ids": [
+          "fetched-5d26ee035bcf"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-90a6a294e7e4",
+        "source_url": "https://api.manifold.markets/v0/market/ECdCgusP8y",
+        "payload_file": "work/simple_forecasting/verification_sources/90a6a294e7e40275f5fb37974d33904904f0cb2b46662c693a07f34f5d25b13f.bin",
+        "payload_sha256": "90a6a294e7e40275f5fb37974d33904904f0cb2b46662c693a07f34f5d25b13f",
+        "retrieved_at_utc": "2026-11-30T01:27:55.302904+00:00",
+        "support_quotes": [
+          "ECdCgusP8y",
+          "\"isResolved\":true"
+        ]
+      }
+    ],
+    "verified_background": "Ofcom opened a formal Online Safety Act investigation into X on January 12. In February, Ofcom explained that it could seek a court order to block access in serious cases. [fetched-5d26ee035bcf]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXRKLBLAUNCH-NEUT-26NOV01",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4d86e00081f2b7426b12dd714a1991a05b46dbabf3ceb4a2182cd1b812d9078a",
+    "criteria_sha256": "12df28908fcbafe45c054d1b4ca0b1afd07c64f93bb806a15e08263a900a9b00",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-14T00:00:00Z",
+    "target_match_explanation": "The native event and issuer disclosure refer to Rocket Lab’s first Neutron launch.",
+    "outcome_explanation": "Rocket Lab’s October 14 filing confirmed the first launch remained ahead and was expected in 2027. The November 1 deadline passed and Kalshi finalized No.",
+    "background_sufficiency_explanation": "The prior issuer filing establishes the pre-cutoff launch schedule and development uncertainty.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-92d6c7bca583",
+        "source_url": "https://investors.rocketlabcorp.com/static-files/a801ee07-b95a-4ddc-aec4-5c28d189184f",
+        "payload_file": "work/simple_forecasting/verification_sources/92d6c7bca583eae91dbc7dffcb5af76f78313a79bb94c55c79c072dfdc18ef53.bin",
+        "payload_sha256": "92d6c7bca583eae91dbc7dffcb5af76f78313a79bb94c55c79c072dfdc18ef53",
+        "retrieved_at_utc": "2026-11-30T01:29:03.432929+00:00",
+        "support_quotes": [
+          "August 10, 2026",
+          "target delivery of Neutron to the launch pad in Q4 2026"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://investors.rocketlabcorp.com/static-files/a801ee07-b95a-4ddc-aec4-5c28d189184f",
+        "publication_date_quote": "August 10, 2026",
+        "available_at_utc": "2026-08-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In August Rocket Lab filed that the window for a 2026 Neutron launch was narrowing, and that delivery to the pad was targeted for the fourth quarter.",
+        "source_ids": [
+          "fetched-92d6c7bca583"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6cd3e9eb1573",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXRKLBLAUNCH-NEUT-26NOV01",
+        "payload_file": "work/simple_forecasting/verification_sources/6cd3e9eb15731ed1477ebf5df1ae22381522525f30040f6452fcee38e658b5f0.bin",
+        "payload_sha256": "6cd3e9eb15731ed1477ebf5df1ae22381522525f30040f6452fcee38e658b5f0",
+        "retrieved_at_utc": "2026-11-30T01:29:02.530902+00:00",
+        "support_quotes": [
+          "KXRKLBLAUNCH-NEUT-26NOV01",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-9fb36abe1278",
+        "source_url": "https://investors.rocketlabcorp.com/static-files/7bc21896-8bf7-4785-b320-3eded47adec9",
+        "payload_file": "work/simple_forecasting/verification_sources/9fb36abe12781a10705dd77ade728ded10a20adbdf2cefab96b117866cf72c1c.bin",
+        "payload_sha256": "9fb36abe12781a10705dd77ade728ded10a20adbdf2cefab96b117866cf72c1c",
+        "retrieved_at_utc": "2026-11-30T01:29:03.887660+00:00",
+        "support_quotes": [
+          "October 14, 2026",
+          "the first launch is now anticipated to shift into next year"
+        ]
+      }
+    ],
+    "verified_background": "In August Rocket Lab filed that the window for a 2026 Neutron launch was narrowing, and that delivery to the pad was targeted for the fourth quarter. [fetched-92d6c7bca583]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXOPENADOPT-26OCT17-T39.9",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3c924b01e98fe9d62991e6ce01b1b5efe0ea9f4e476bd83318849195fd568297",
+    "criteria_sha256": "c6f63b9fd7e7ccbbdef26dec4731c76ea8f45fca2946998f6b6c7ea2558c39e2",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-14T00:00:00Z",
+    "target_match_explanation": "The contract and publisher both specify Ramp’s September OpenAI adoption rate.",
+    "outcome_explanation": "Ramp’s October 14 release put the September OpenAI adoption rate at 40.6%, above 39.9%, as reflected in native settlement.",
+    "background_sufficiency_explanation": "The preceding dated index release establishes the current standings for the same adoption measure.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-a547d96d817c",
+        "source_url": "https://ramp.com/data/ai-index-sept-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/a547d96d817c1d474f69a77b5904829a0c1ba17a1bd2b80541a7cc5e372c181a.bin",
+        "payload_sha256": "a547d96d817c1d474f69a77b5904829a0c1ba17a1bd2b80541a7cc5e372c181a",
+        "retrieved_at_utc": "2026-11-30T01:30:25.711275+00:00",
+        "support_quotes": [
+          "September 9, 2026",
+          "In August, Anthropic extended its lead in business AI adoption"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://ramp.com/data/ai-index-sept-2026",
+        "publication_date_quote": "September 9, 2026",
+        "available_at_utc": "2026-09-10T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Ramp reported that Anthropic extended its lead over OpenAI in business AI adoption in August. Its index tracks businesses in the Ramp sample.",
+        "source_ids": [
+          "fetched-a547d96d817c"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1d029a43f61d",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXOPENADOPT-26OCT17-T39.9",
+        "payload_file": "work/simple_forecasting/verification_sources/1d029a43f61de777f094e654790fc0ecd5b5c3707438c8ac3ecee4db657dbdf9.bin",
+        "payload_sha256": "1d029a43f61de777f094e654790fc0ecd5b5c3707438c8ac3ecee4db657dbdf9",
+        "retrieved_at_utc": "2026-11-30T01:30:24.694573+00:00",
+        "support_quotes": [
+          "KXOPENADOPT-26OCT17-T39.9",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-02c83a36c3dd",
+        "source_url": "https://ramp.com/data/ai-index-oct-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/02c83a36c3dd81f38584f0d1a60ebbfa667cf969fa888ae48c798468583ef077.bin",
+        "payload_sha256": "02c83a36c3dd81f38584f0d1a60ebbfa667cf969fa888ae48c798468583ef077",
+        "retrieved_at_utc": "2026-11-30T01:30:26.213794+00:00",
+        "support_quotes": [
+          "October 14, 2026",
+          "OpenAI adoption rose 1.12 percentage points to 40.6%"
+        ]
+      }
+    ],
+    "verified_background": "Ramp reported that Anthropic extended its lead over OpenAI in business AI adoption in August. Its index tracks businesses in the Ramp sample. [fetched-a547d96d817c]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
