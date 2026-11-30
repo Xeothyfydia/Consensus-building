@@ -1,0 +1,75 @@
+{
+  "holdout_sha256": "8b8b190b8779cfedba048185bbe29f1d82c5058e76ca2d030c67fa53c5d9655f",
+  "questions": 9,
+  "families": 8,
+  "questions_by_family": {
+    "taiwan-local-elections-2026": 2,
+    "slovenia-ljubljana-mayoral-election-2026": 1,
+    "china-eia-strategic-oil-inventories-q3-2026": 1,
+    "us-usda-wholesale-chicken-wings-november-2026": 1,
+    "us-china-xi-state-visit-september-2026": 1,
+    "uk-x-online-safety-access-june-2026": 1,
+    "rocket-lab-neutron-first-launch": 1,
+    "ramp-ai-adoption-index-september-2026": 1
+  },
+  "optimizer_steps": 33,
+  "training_fit_constant_log_odds_shift": 0.227,
+  "parse_failures": 0,
+  "cap_fallbacks": 0,
+  "brier": {
+    "raw_crowd": 0.1264774028883035,
+    "training_fit_constant_shift": 0.1067972294083935,
+    "focused_33_original": 0.1264774028883035,
+    "focused_33_cap_fallback": 0.1264774028883035
+  },
+  "by_family": {
+    "china-eia-strategic-oil-inventories-q3-2026": {
+      "raw_crowd": 0.255025,
+      "training_fit_constant_shift": 0.20109319840541126,
+      "focused_33_original": 0.255025,
+      "focused_33_cap_fallback": 0.255025
+    },
+    "ramp-ai-adoption-index-september-2026": {
+      "raw_crowd": 0.2601,
+      "training_fit_constant_shift": 0.20555984498492724,
+      "focused_33_original": 0.2601,
+      "focused_33_cap_fallback": 0.2601
+    },
+    "rocket-lab-neutron-first-launch": {
+      "raw_crowd": 0.0025000000000000005,
+      "training_fit_constant_shift": 0.003838066502279014,
+      "focused_33_original": 0.0025000000000000005,
+      "focused_33_cap_fallback": 0.0025000000000000005
+    },
+    "slovenia-ljubljana-mayoral-election-2026": {
+      "raw_crowd": 0.000225,
+      "training_fit_constant_shift": 0.000351591531582872,
+      "focused_33_original": 0.000225,
+      "focused_33_cap_fallback": 0.000225
+    },
+    "taiwan-local-elections-2026": {
+      "raw_crowd": 0.30531250000000004,
+      "training_fit_constant_shift": 0.2719336405411485,
+      "focused_33_original": 0.30531250000000004,
+      "focused_33_cap_fallback": 0.30531250000000004
+    },
+    "uk-x-online-safety-access-june-2026": {
+      "raw_crowd": 0.0007360515194909637,
+      "training_fit_constant_shift": 0.00047264745435511086,
+      "focused_33_original": 0.0007360515194909637,
+      "focused_33_cap_fallback": 0.0007360515194909637
+    },
+    "us-china-xi-state-visit-september-2026": {
+      "raw_crowd": 0.008860574475240498,
+      "training_fit_constant_shift": 0.005848666543941873,
+      "focused_33_original": 0.008860574475240498,
+      "focused_33_cap_fallback": 0.008860574475240498
+    },
+    "us-usda-wholesale-chicken-wings-november-2026": {
+      "raw_crowd": 0.0002250000000000004,
+      "training_fit_constant_shift": 0.00014376817074707933,
+      "focused_33_original": 0.0002250000000000004,
+      "focused_33_cap_fallback": 0.0002250000000000004
+    }
+  }
+}
