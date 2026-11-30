@@ -1,0 +1,353 @@
+[
+  {
+    "question": "Will Ho Hsin-chun win the 2026 Taichung mayoral election?",
+    "resolution_rules": "If Ho Hsin-chun wins the 2026 Taichung mayoral election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-11-27T20:00:00Z",
+    "crowd_probability": 0.225,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "On the eve of the November 28 election, CNA reported that the KMT’s Johnny Chiang and the DPP’s Ho Hsin-chun had arranged evening rallies in Taichung.",
+        "source_ids": [
+          "fetched-fc4060410f3e"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-fc4060410f3e",
+        "available_utc": "2026-11-27T16:00:00+00:00",
+        "url": "https://focustaiwan.tw/politics/202611270020"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-001-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The KMT and DPP have already agreed on an arrangement for their respective rallies, so this will be a repeat of past events. The crowd has little incentive to change its mind.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.22500000000000003
+      }
+    ]
+  },
+  {
+    "question": "Will Chang San-cheng win the 2026 Taoyuan mayoral election?",
+    "resolution_rules": "If Chang San-cheng wins the 2026 Taoyuan mayoral election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.\n\nFor international elections, this Contract may be resolved on an accelerated basis if at least two (2) of the six (6) Designated International Media Sources have published an unambiguous statement that a candidate, party, or option has won. \"Designated International Media Sources\" are: Reuters, The Associated Press (AP), Agence France-Presse (AFP), BBC News, Bloomberg, and The New York Times (NYT). Statements indicating that a candidate is \"leading,\" \"on course to win,\" \"likely to win,\" or similar conditional language shall not qualify.",
+    "cutoff": "2026-11-27T20:00:00Z",
+    "crowd_probability": 0.9,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "On the eve of the election, CNA reported that incumbent KMT Taoyuan Mayor Chang San-cheng was campaigning via a 12-hour livestream.",
+        "source_ids": [
+          "fetched-fc4060410f3e"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-fc4060410f3e",
+        "available_utc": "2026-11-27T16:00:00+00:00",
+        "url": "https://focustaiwan.tw/politics/202611270020"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-002-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd's prediction is based on the timing of the campaign, which is unlikely to change even if Chang San-cheng wins. The crowd also relies on the fact that he is running against the incumbent, so his victory would make the odds increase.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.8999999999999999
+      }
+    ]
+  },
+  {
+    "question": "Will Anton Rop win the 2026 Ljubljana mayoral election?",
+    "resolution_rules": "If Anton Rop wins the 2026 Ljubljana mayoral election, then the market resolves to Yes.\n\nThis market is eligible for accelerated resolution by a consensus of media calls. See full rules for details.",
+    "cutoff": "2026-11-14T20:00:00Z",
+    "crowd_probability": 0.015,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Ljubljanainfo reported that the municipal election commission drew the ballot order for 15 mayoral candidates and listed Anton Rop as the Ljubljana smo vsi candidate.",
+        "source_ids": [
+          "fetched-6959daae2a70"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-6959daae2a70",
+        "available_utc": "2026-10-22T00:00:00+00:00",
+        "url": "https://ljubljanainfo.com/novica/politika/zreb-razkril-vrstni-red-na-glasovnici-za-zupana-ljubljane/453377"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-003-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The mayor's name was on the ballot, so it would be reasonable to expect him to win. The crowd has already discounted his candidacy, so we should adjust our forecast accordingly.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.015000000000000005
+      }
+    ]
+  },
+  {
+    "question": "Will China’s strategic oil inventories for Q3 2026 be above 1,450 million barrels?",
+    "resolution_rules": "If the U.S. Energy Information Administration estimates that China’s strategic oil inventories for Q3 2026 were above 1,450 million barrels, then the market resolves to Yes.\n\nThe Underlying is the China value for Q3 2026 in Table 1, “Estimated Strategic Oil Inventories for Select Countries,” in EIA’s Global Energy Security Data. For this estimate, EIA includes both government-held and commercial inventories in China’s strategic oil inventories.\n\nThe first value published by EIA for Q3 2026 will be used. Subsequent revisions will not affect resolution.",
+    "cutoff": "2026-11-10T14:00:00Z",
+    "crowd_probability": 0.495,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Reuters reported that China’s October crude oil imports rose to their highest level since March. The contract uses the earlier quarter’s EIA stock estimate.",
+        "source_ids": [
+          "fetched-bb43731728e6"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-bb43731728e6",
+        "available_utc": "2026-11-10T04:00:00+00:00",
+        "url": "https://www.streetinsider.com/Reuters/Chinas%2BOctober%2Bcrude%2Boil%2Bimports%2Brise%2Bto%2Bhighest%2Blevel%2Bsince%2BMarch/27316988.html"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-004-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "China’s higher-than-usual imports are likely due to increased demand for Chinese crude oil, which has been rising over the past year. This would push up global supplies but also increase prices. If the market expects more of these increases, it could lead to a stronger forecast.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.495
+      }
+    ]
+  },
+  {
+    "question": "Will the average U.S. wholesale price of whole chicken wings in November 2026 be above 100¢ per pound?",
+    "resolution_rules": "If the average U.S. wholesale price of whole chicken wings in November 2026 is above 100¢ per pound, then the market resolves to Yes.\n\nThe November 2026 value will be the arithmetic mean of the “Wtd Avg” values initially published for “Wings – Whole” in each USDA Weekly National Chicken Report whose “Report For” period ends during November 2026.\n\nThe applicable figure appears under “Chicken, Parts – Domestic – Fresh – Conventional – FOB,” in the “Current Week’s Trading” columns, and is reported in cents per pound.\n\nEach qualifying weekly value will receive equal weight. The “1,000 lbs” figures will not be used to reweight the weekly observations. No rounding will be applied to the calculated average before comparison with the strike.\n\nIf USDA does not publish a report for a particular week, no value will be imputed; the calculation will use all qualifying values that USDA publishes. Initially published values will be used regardless of later revisions, corrections, or updates.",
+    "cutoff": "2026-11-26T10:00:00Z",
+    "crowd_probability": 0.985,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "USDA reported a weekly weighted-average wholesale price of 106.73 cents per pound for whole wings in the week ending November 13.",
+        "source_ids": [
+          "fetched-9237dd6505e2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-9237dd6505e2",
+        "available_utc": "2026-11-14T00:00:00+00:00",
+        "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3646/2026-11-09/1365490/ams_3646_00221.pdf"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-005-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence shows a consistent increase over time, so the crowd should expect an upward trend.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.9850000000000001
+      }
+    ]
+  },
+  {
+    "question": "Will Xi Jingping visit US before 2027?",
+    "resolution_rules": "If Xi Jinping visits the United States between market creation and December 31, 2026, 11:59 PM ET, this market will resolve to \"Yes\". Otherwise, this market will resolve to \"No\".\n\nFor the purpose of this market, a \"visit\" is defined as Xi Jinping physically entering the terrestrial or maritime territory of the United States. Whether or not Xi Jinping enters US airspace during the timeframe of this market will have no bearing on a positive resolution.\n\nThe primary resolution source for this information will be official information from the US or China, however a consensus of credible reporting will also be used",
+    "cutoff": "2026-08-07T00:00:00+00:00",
+    "crowd_probability": 0.9058693754655771,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "President Trump invited Xi Jinping to visit the White House on September 24 during their May 14 state banquet in Beijing.",
+        "source_ids": [
+          "fetched-281f9acf52f2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-281f9acf52f2",
+        "available_utc": "2026-05-15T00:00:00+00:00",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202600341/html/DCPD-202600341.htm"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-006-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that President Trump invited Xi Jinping to visit the White House on September 24 during their May 14 state banquet in Beijing suggests that he may have been planning such an event since at least 2017. If so, it would support a shift toward a Yes forecast.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.9058693754655771
+      }
+    ]
+  },
+  {
+    "question": "Will X.com be accessible in the UK on 30th June?",
+    "resolution_rules": "After the Grok sexual deepfakes scandal took off, the UK government has suggested the site formerly known as Twitter could be blocked under the Online Safety Act. \n\nThis question asks whether an average UK user, without a VPN or other geoblock-avoidance tool, will be able to log in to X.com and post a tweet at any time on 30th June 2026. ",
+    "cutoff": "2026-06-12T00:00:00+00:00",
+    "crowd_probability": 0.9728697305672988,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Ofcom opened a formal Online Safety Act investigation into X on January 12. In February, Ofcom explained that it could seek a court order to block access in serious cases.",
+        "source_ids": [
+          "fetched-5d26ee035bcf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-5d26ee035bcf",
+        "available_utc": "2026-02-04T00:00:00+00:00",
+        "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-x-and-scope-of-the-online-safety-act"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-007-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The online safety act was introduced by the UK government in response to the Grok sexual deepfakes scandal. The UK government's intention is to prevent users from accessing X.com and other sites that may contain illegal content. This means that the majority of users would not have access to X.com on 30th June 2026.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.9728697305672988
+      }
+    ]
+  },
+  {
+    "question": "When will Rocket Lab Corporation launch Neutron?",
+    "resolution_rules": "If Rocket Lab Corporation launches Neutron After issuance and before Nov 1, 2026, then the market resolves to Yes.",
+    "cutoff": "2026-09-29T10:00:00Z",
+    "crowd_probability": 0.05,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "In August Rocket Lab filed that the window for a 2026 Neutron launch was narrowing, and that delivery to the pad was targeted for the fourth quarter.",
+        "source_ids": [
+          "fetched-92d6c7bca583"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-92d6c7bca583",
+        "available_utc": "2026-08-11T00:00:00+00:00",
+        "url": "https://investors.rocketlabcorp.com/static-files/a801ee07-b95a-4ddc-aec4-5c28d189184f"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-008-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd's forecast of a 2026 launch date implies a narrow window for a 2026 launch, which would support a higher probability of a 2026 launch. The crowd has not observed any evidence supporting a shift in their forecast beyond this point.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.05000000000000001
+      }
+    ]
+  },
+  {
+    "question": "Will Ramp AI Index OpenAI model adoption rate for September 2026 be above 39.9%?",
+    "resolution_rules": "If the Ramp AI Index OpenAI model adoption rate for September 2026 is above 39.9%, then the market resolves to Yes.\n\nFor purposes of this market, determination will resolve on the first value publicly reported in the Ramp AI Index OpenAI model adoption rate for September 2026. Corrections or revisions made after the market has been settled will not affect the outcome.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with Ramp. All trademarks, logos, and brand names are the property of their respective owners.",
+    "cutoff": "2026-10-08T10:00:00Z",
+    "crowd_probability": 0.49,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "Ramp reported that Anthropic extended its lead over OpenAI in business AI adoption in August. Its index tracks businesses in the Ramp sample.",
+        "source_ids": [
+          "fetched-a547d96d817c"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "fetched-a547d96d817c",
+        "available_utc": "2026-09-10T00:00:00+00:00",
+        "url": "https://ramp.com/data/ai-index-sept-2026"
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-009-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The ramp report shows Anthropic leading OpenAI in business AI adoption, so the crowd should expect an increase.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "proposed_probability": 0.49
+      }
+    ]
+  }
+]
