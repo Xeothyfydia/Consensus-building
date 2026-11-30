@@ -52767,5 +52767,141 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXSWEDENPMVOTE-27JUL01-26NOV13",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6036b51a0d6cfc1ed376d6b8aadec3219522a5fec027d44ab17e7a8c3a822a6d",
+    "criteria_sha256": "4d1c7bc0d905884e676d44675caa48062f59d454973d74ebe8af91cf3ae4bb13",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-06T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The later Riksdag notice shows the Speaker only proposed Kristersson on November 24, with the vote scheduled for November 30. Kalshi finalized No for parliamentary approval before November 13.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-476946bcc1c7",
+        "source_url": "https://www.riksdagen.se/en/news/articles/2026/nov/3/the-speaker-gives-task-of-examining-possibilities_cms54664e82-75f7-4a53-9b10-3b9fe6330da0en/",
+        "payload_file": "work/simple_forecasting/verification_sources/476946bcc1c7bbc9c3c382ea183841fb2a2aeae37cdb23c66592f0d0e1e2d8c1.bin",
+        "payload_sha256": "476946bcc1c7bbc9c3c382ea183841fb2a2aeae37cdb23c66592f0d0e1e2d8c1",
+        "retrieved_at_utc": "2026-11-30T07:11:04.013726+00:00",
+        "support_quotes": [
+          "3 November 2026",
+          "rejected the Speaker’s proposal"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.riksdagen.se/en/news/articles/2026/nov/3/the-speaker-gives-task-of-examining-possibilities_cms54664e82-75f7-4a53-9b10-3b9fe6330da0en/",
+        "publication_date_quote": "3 November 2026",
+        "available_at_utc": "2026-11-04T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On November 3, the Riksdag rejected Elisabeth Thand Ringqvist as prime minister. The Speaker then tasked Ulf Kristersson with exploring whether he could form a government.",
+        "source_ids": [
+          "fetched-476946bcc1c7"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-36f93fb6a295",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSWEDENPMVOTE-27JUL01-26NOV13",
+        "payload_file": "work/simple_forecasting/verification_sources/36f93fb6a295d6e5642484e326ceef3ca3861262deebcfa5a7480570da389bc7.bin",
+        "payload_sha256": "36f93fb6a295d6e5642484e326ceef3ca3861262deebcfa5a7480570da389bc7",
+        "retrieved_at_utc": "2026-11-30T07:11:01.366113+00:00",
+        "support_quotes": [
+          "KXSWEDENPMVOTE-27JUL01-26NOV13",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-c4bfede644f8",
+        "source_url": "https://www.riksdagen.se/en/news/articles/2026/nov/24/the-speaker-proposes-ulf-kristersson-moderate_cmsb026a253-0745-4baf-835b-ad90ad447402en/",
+        "payload_file": "work/simple_forecasting/verification_sources/c4bfede644f8fbde41b179350cfa87954b6d8e7843f072455701309ce6b2c636.bin",
+        "payload_sha256": "c4bfede644f8fbde41b179350cfa87954b6d8e7843f072455701309ce6b2c636",
+        "retrieved_at_utc": "2026-11-30T07:11:04.955436+00:00",
+        "support_quotes": [
+          "24 November 2026",
+          "put to a vote in the Riksdag on 30 November"
+        ]
+      }
+    ],
+    "verified_background": "On November 3, the Riksdag rejected Elisabeth Thand Ringqvist as prime minister. The Speaker then tasked Ulf Kristersson with exploring whether he could form a government. [fetched-476946bcc1c7]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDATACENTCON-26OCT01-T82.5",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7335ed65c63f810f0d71aeb7fa9bb6c3a9c0855e557567e6d8435a7a4cb4efc3",
+    "criteria_sha256": "cfaa6f84744e2943d496efc96e6026de556c2a511549fabab6a9cf2e10d084a6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-01T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The release-history table reports that the August Census figure was first published at $85.0 billion, above $82.5 billion. The later $88.8 billion revision does not govern the payout. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-3a01f6c02d7e",
+        "source_url": "https://www.axios.com/2026/09/01/ai-data-center-constructon-spending",
+        "payload_file": "work/simple_forecasting/verification_sources/3a01f6c02d7e715136b0a145d7963b475c1e3823b740dd01b659bc8fa60d2def.bin",
+        "payload_sha256": "3a01f6c02d7e715136b0a145d7963b475c1e3823b740dd01b659bc8fa60d2def",
+        "retrieved_at_utc": "2026-11-30T05:32:22.014203+00:00",
+        "support_quotes": [
+          "Sep 1, 2026",
+          "annual pace of more than $75 billion in July"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.axios.com/2026/09/01/ai-data-center-constructon-spending",
+        "publication_date_quote": "Sep 1, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Axios reported that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau.",
+        "source_ids": [
+          "fetched-3a01f6c02d7e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8342ea23ec22",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDATACENTCON-26OCT01-T82.5",
+        "payload_file": "work/simple_forecasting/verification_sources/8342ea23ec225630141dcc596045fc1eef69c9c4b4604d7d0449f803a1489d47.bin",
+        "payload_sha256": "8342ea23ec225630141dcc596045fc1eef69c9c4b4604d7d0449f803a1489d47",
+        "retrieved_at_utc": "2026-11-30T07:11:05.400907+00:00",
+        "support_quotes": [
+          "KXDATACENTCON-26OCT01-T82.5",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1d7c4837e72e",
+        "source_url": "https://jesseahawkins.com/buildout/spending/",
+        "payload_file": "work/simple_forecasting/verification_sources/1d7c4837e72e53e19825295f5b3d65464c013fd9d1b4f6e696ed8cc9f573f049.bin",
+        "payload_sha256": "1d7c4837e72e53e19825295f5b3d65464c013fd9d1b4f6e696ed8cc9f573f049",
+        "retrieved_at_utc": "2026-11-30T07:11:06.276681+00:00",
+        "support_quotes": [
+          "1 Oct 2026 Aug 2026",
+          "$85.0 bn"
+        ]
+      }
+    ],
+    "verified_background": "Axios reported that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau. [fetched-3a01f6c02d7e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
