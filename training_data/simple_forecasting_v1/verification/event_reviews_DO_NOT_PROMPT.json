@@ -52563,5 +52563,209 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDECISIONBRAZIL-26NOV04-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c84fe1317677d56ba1c7878b8f292f72bc223c3645ed775df3eb4ff38b930303",
+    "criteria_sha256": "77ffbf25a38ea226993b336fae33e9a712a3ef0b69c523b258dfde121b5f7eb0",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-04T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The Brazilian Senate budget report confirms Copom held the Selic rate at the same 13.75% level on November 4, matching the native Yes settlement.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-75a78d02e6d2",
+        "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/bc-reduz-juros-basicos-para-1375-ao-ano",
+        "payload_file": "work/simple_forecasting/verification_sources/75a78d02e6d28b8758ef9ca025bf2d89cef37f3fadacd75a418659ebadb2f670.bin",
+        "payload_sha256": "75a78d02e6d28b8758ef9ca025bf2d89cef37f3fadacd75a418659ebadb2f670",
+        "retrieved_at_utc": "2026-11-30T05:32:14.378178+00:00",
+        "support_quotes": [
+          "16/09/2026",
+          "para 13,75% ao ano"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/bc-reduz-juros-basicos-para-1375-ao-ano",
+        "publication_date_quote": "16/09/2026",
+        "available_at_utc": "2026-09-17T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Agência Brasil reported that Copom cut the Selic rate by 25 basis points to 13.75% at its September meeting.",
+        "source_ids": [
+          "fetched-75a78d02e6d2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d27446656b58",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDECISIONBRAZIL-26NOV04-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/d27446656b5852b613be240899b119d88b81a87aeba7d6f715eca69c08cdb359.bin",
+        "payload_sha256": "d27446656b5852b613be240899b119d88b81a87aeba7d6f715eca69c08cdb359",
+        "retrieved_at_utc": "2026-11-30T05:32:12.494799+00:00",
+        "support_quotes": [
+          "KXCBDECISIONBRAZIL-26NOV04-HOLD",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-e2f8be4f66f1",
+        "source_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5418ae4d-7d62-45fd-8e96-5962b79c305c?disposition=inline&rendition_principal=S&ts=1795754762948",
+        "payload_file": "work/simple_forecasting/verification_sources/e2f8be4f66f1780329352c18e0ab8ba49b4348f3b545433cbdbab4409cf26c5b.bin",
+        "payload_sha256": "e2f8be4f66f1780329352c18e0ab8ba49b4348f3b545433cbdbab4409cf26c5b",
+        "retrieved_at_utc": "2026-11-30T05:32:15.264368+00:00",
+        "support_quotes": [
+          "13,75% a.a. na reunião de 16 de setembro de 2026",
+          "manteve nesse patamar na reunião de 4 de novembro de 2026"
+        ]
+      }
+    ],
+    "verified_background": "Agência Brasil reported that Copom cut the Selic rate by 25 basis points to 13.75% at its September meeting. [fetched-75a78d02e6d2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXISRSPEAKERDATE-27JAN01-26NOV18",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "5dbc5e9a0ae6295e70db9fb933d0f968c7ac5440adf4eb5c74fae199fa376d5f",
+    "criteria_sha256": "be7402e09a5d1b6c6ff2b698510008504ce3799229cf9453391cc1cfafff3f64",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-17T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The Knesset voted 66–52 to elect Matan Kahana on November 17, before the November 18 deadline. The native market finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-26dd5afc8df7",
+        "source_url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-led-bloc-agrees-on-matan-kahana-as-next-knesset-speaker-liberman-to-head-powerful-defense-committee/",
+        "payload_file": "work/simple_forecasting/verification_sources/26dd5afc8df78ac08b1e0097beb1a86eec91f21bf0aea9eef418b1599fe308e8.bin",
+        "payload_sha256": "26dd5afc8df78ac08b1e0097beb1a86eec91f21bf0aea9eef418b1599fe308e8",
+        "retrieved_at_utc": "2026-11-30T05:32:20.497104+00:00",
+        "support_quotes": [
+          "November 10, 2026",
+          "agreed to nominate former minister Matan Kahana"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.timesofisrael.com/liveblog_entry/eisenkot-led-bloc-agrees-on-matan-kahana-as-next-knesset-speaker-liberman-to-head-powerful-defense-committee/",
+        "publication_date_quote": "November 10, 2026",
+        "available_at_utc": "2026-11-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On November 10, The Times of Israel reported that the Eisenkot-led bloc agreed to nominate Matan Kahana for speaker of the incoming Knesset.",
+        "source_ids": [
+          "fetched-26dd5afc8df7"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b53c7ed05a65",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISRSPEAKERDATE-27JAN01-26NOV18",
+        "payload_file": "work/simple_forecasting/verification_sources/b53c7ed05a654ed45f797bf0af3d04364350eaf159904cc58a3357eb10b78ba7.bin",
+        "payload_sha256": "b53c7ed05a654ed45f797bf0af3d04364350eaf159904cc58a3357eb10b78ba7",
+        "retrieved_at_utc": "2026-11-30T05:32:19.843705+00:00",
+        "support_quotes": [
+          "KXISRSPEAKERDATE-27JAN01-26NOV18",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-956ea5a82f58",
+        "source_url": "https://www.timesofisrael.com/liveblog_entry/knesset-votes-66-52-to-elect-yashars-matan-kahana-as-speaker-after-six-hour-filibuster-by-netanyahu-bloc/",
+        "payload_file": "work/simple_forecasting/verification_sources/956ea5a82f58b99de67ca6132fbff6a95d918753ee2408e56808403ede43b6c5.bin",
+        "payload_sha256": "956ea5a82f58b99de67ca6132fbff6a95d918753ee2408e56808403ede43b6c5",
+        "retrieved_at_utc": "2026-11-30T05:32:20.693813+00:00",
+        "support_quotes": [
+          "November 17, 2026",
+          "Knesset votes 66-52 to elect"
+        ]
+      }
+    ],
+    "verified_background": "On November 10, The Times of Israel reported that the Eisenkot-led bloc agreed to nominate Matan Kahana for speaker of the incoming Knesset. [fetched-26dd5afc8df7]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDATACENTCON-26NOV02-T92.5",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "671fedc960b1a449a2c1ddeb3c57f0b2a9e8542f39649e8b430fcb0947e00bf4",
+    "criteria_sha256": "0106c4e82460dd2ca28ec91635034fcbe74df82a169b60fba2138a05d094964b",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-02T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The November 4 chart reproduces the September Census private data-center figure of $96.46 billion at an annual rate, above $92.5 billion. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-3a01f6c02d7e",
+        "source_url": "https://www.axios.com/2026/09/01/ai-data-center-constructon-spending",
+        "payload_file": "work/simple_forecasting/verification_sources/3a01f6c02d7e715136b0a145d7963b475c1e3823b740dd01b659bc8fa60d2def.bin",
+        "payload_sha256": "3a01f6c02d7e715136b0a145d7963b475c1e3823b740dd01b659bc8fa60d2def",
+        "retrieved_at_utc": "2026-11-30T05:32:22.014203+00:00",
+        "support_quotes": [
+          "Sep 1, 2026",
+          "annual pace of more than $75 billion in July"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.axios.com/2026/09/01/ai-data-center-constructon-spending",
+        "publication_date_quote": "Sep 1, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Axios reported in September that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau.",
+        "source_ids": [
+          "fetched-3a01f6c02d7e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-41d74f4bbbee",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDATACENTCON-26NOV02-T92.5",
+        "payload_file": "work/simple_forecasting/verification_sources/41d74f4bbbeec0737a6ad8b98473f75cb6d1015f9f6d2b041cc66c4948a6aaa0.bin",
+        "payload_sha256": "41d74f4bbbeec0737a6ad8b98473f75cb6d1015f9f6d2b041cc66c4948a6aaa0",
+        "retrieved_at_utc": "2026-11-30T05:32:21.251582+00:00",
+        "support_quotes": [
+          "KXDATACENTCON-26NOV02-T92.5",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-d58ad3fcbb50",
+        "source_url": "https://invokely.ai/charts/2026-11-04/private-data-center-construction-spending-united-states",
+        "payload_file": "work/simple_forecasting/verification_sources/d58ad3fcbb503b47be66291a18930b8762778b3d023d1c1ec0104a89bfcb75b7.bin",
+        "payload_sha256": "d58ad3fcbb503b47be66291a18930b8762778b3d023d1c1ec0104a89bfcb75b7",
+        "retrieved_at_utc": "2026-11-30T05:32:22.806650+00:00",
+        "support_quotes": [
+          "$96.46 billion in September 2026",
+          "private data-center construction spending"
+        ]
+      }
+    ],
+    "verified_background": "Axios reported in September that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau. [fetched-3a01f6c02d7e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
