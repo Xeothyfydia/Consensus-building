@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="bs" class="">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <meta name="color-scheme" content="light dark">
+
+    
+    <link rel="preconnect" href="https://static.klix.ba" crossorigin>
+    
+    <title>Predsjednik i potpredsjednici Republike Srpske – rezultati izbora 2026. · Klix.ba</title>
+    <meta name="description" content="Predsjednik i potpredsjednici Republike Srpske, Opći izbori 2026.: Savo Minić 52,1%, Branko Blanuša 40,97%, Ramiz Salkić 2,11%. Potvrđeni rezultati CIK-a BiH.">
+
+    
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Klix.ba">
+    <meta property="og:locale" content="bs_BA">
+    <meta property="og:title" content="Predsjednik i potpredsjednici Republike Srpske – rezultati izbora 2026. · Klix.ba">
+    <meta property="og:description" content="Predsjednik i potpredsjednici Republike Srpske, Opći izbori 2026.: Savo Minić 52,1%, Branko Blanuša 40,97%, Ramiz Salkić 2,11%. Potvrđeni rezultati CIK-a BiH.">
+    <meta property="og:url" content="https://izbori.klix.ba/opci-izbori-2026/predsjednik-i-potpredsjednici-republike-srpske">
+    
+    <link rel="canonical" href="https://izbori.klix.ba/opci-izbori-2026/predsjednik-i-potpredsjednici-republike-srpske">
+    
+                <meta property="og:image" content="https://static.klix.ba/izbori2026/izbori-og.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Izbori na Klix.ba">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:image" content="https://static.klix.ba/izbori2026/izbori-og.png">
+        <meta name="twitter:title" content="Predsjednik i potpredsjednici Republike Srpske – rezultati izbora 2026. · Klix.ba">
+    <meta name="twitter:description" content="Predsjednik i potpredsjednici Republike Srpske, Opći izbori 2026.: Savo Minić 52,1%, Branko Blanuša 40,97%, Ramiz Salkić 2,11%. Potvrđeni rezultati CIK-a BiH.">
+    
+    <meta name="robots" content="index, follow, max-snippet:-1">
+    
+    <meta name="google" content="notranslate">
+    
+        <link rel="icon" type="image/png" sizes="16x16" href="https://static.klix.ba/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://static.klix.ba/favicon/favicon-32x32.png">
+    <link rel="icon" href="https://static.klix.ba/favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="https://static.klix.ba/favicon/apple-touch-icon.png">
+
+    
+            <script>
+            (function () {
+                try {
+                    var c = document.cookie.match(/(?:^|; )izb_theme=(dark|light)/);
+                    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+                    var root = document.documentElement;
+                    // pokazi browseru koju temu stranica STVARNO koristi, da
+                    // podloga i kontrole prvog kadra odgovaraju
+                    var postavi = function (dark) {
+                        root.classList.toggle('dark', dark);
+                        root.style.colorScheme = dark ? 'dark' : 'light';
+                    };
+                    postavi(c ? c[1] === 'dark' : mq.matches);
+                    // Izricit izbor (kolacic) se ne mijenja sa sistemom.
+                    if (!c && mq.addEventListener) {
+                        mq.addEventListener('change', function (e) { postavi(e.matches); });
+                    }
+                } catch (e) {}
+            })();
+        </script>
+    
+    
+    <style>
+        html { background: #FBFAF7; }
+        html.dark { background: #202124; }
+    </style>
+
+    <link rel="preload" as="style" href="https://izbori.klix.ba/build/assets/izbori-BdJ7viKZ.css" /><link rel="modulepreload" as="script" href="https://izbori.klix.ba/build/assets/izbori-P1pU0cO1.js" /><link rel="modulepreload" as="script" href="https://izbori.klix.ba/build/assets/module.esm-CwKKyv8g.js" /><link rel="stylesheet" href="https://izbori.klix.ba/build/assets/izbori-BdJ7viKZ.css" /><script type="module" src="https://izbori.klix.ba/build/assets/izbori-P1pU0cO1.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NDBTZWXYC0"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode v2, isto kao portal (includes/analytics.blade.php): default
+    // 'denied' samo za EEA + UK + CH, Didomi poslije izbora salje update. Mora
+    // biti prije gtag('config').
+    gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        wait_for_update: 500,
+        region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','GB','IS','LI','NO','CH']
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-NDBTZWXYC0', {
+        // Naslovnica izbora i naslovnica Klixa imaju istu putanju "/", pa se
+        // izbori u izvjestajima izdvajaju ovim parametrom (custom dimension
+        // 'Sajt', event-scoped, registrovana 03.10.2026). U Realtimeu ne radi —
+        // tamo se izbori gledaju po streamu.
+        'sajt': 'izbori',
+            });
+
+    /*
+     * Dogadjaji simulatora. gtag() je definisan iznad i samo puni dataLayer,
+     * pa poziv radi i prije nego se biblioteka ucita — klik na dugme se ne gubi.
+     * Sva imena pocinju s "izbori_" jer je property zajednicka s portalom.
+     */
+    window.izbEvent = function (ime, params) {
+        try { gtag('event', ime, Object.assign({ sajt: 'izbori' }, params || {})); } catch (e) {}
+    };
+</script>
+
+<script async type="text/javascript">
+/* <![CDATA[ */
+(function() {
+    window.dm=window.dm||{AjaxData:[]},window.dm.AjaxEvent=function(et,d){dm.AjaxData.push({et:et,d:d}),window.DotMetricsObj&&DotMetricsObj.onAjaxDataUpdate()};
+    var d=document,
+        h=d.getElementsByTagName('head')[0],
+        s=d.createElement('script');
+    s.type='text/javascript';
+    s.async=true;
+    s.src=document.location.protocol + '//script.dotmetrics.net/door.js?id=1299';
+    h.appendChild(s);
+}());
+/* ]]> */
+</script>
+
+            
+        <script>
+window.AD_CONFIG = {"consent":{"isEU":false,"didomiApiKey":"76f2bacf-f777-4af7-9a2a-73e9e630ac7c","timeoutMs":3000},"prebid":{"enabled":false},"slots":[{"id":"ads_izbori_leaderboard","path":"\/1000270\/Izbori_Leaderboard","sizes":[[970,250],[728,90],[320,100],[320,50]],"sizeMapping":"izbori_leaderboard","refresh":true},{"id":"ads_izbori_rectangle","path":"\/1000270\/Izbori_Rectangle","sizes":[[336,280],[300,250]],"sizeMapping":"izbori_rectangle","refresh":true}],"sizeMappings":{"izbori_leaderboard":[[1024,[[970,250],[728,90]]],[768,[[728,90]]],[0,[[320,100],[320,50]]]],"izbori_rectangle":[[360,[[336,280],[300,250]]],[0,[[300,250]]]]},"targeting":{"server":{"design":"normalni-clanak"},"user":[],"pps":null},"refresh":{"key":"refresh","value":"true","seconds":30},"adsOff":false,"debug":false};
+var googletag = window.googletag = window.googletag || {};
+googletag.cmd = googletag.cmd || [];
+</script>
+
+
+<script src="https://izbori.klix.ba/build/assets/adstack-DlnpfpE6.js"></script>
+
+
+<script>
+(function () {
+    var C = window.AD_CONFIG || {}, P = C.prebid || {};
+    var pct = (P.adblockPct === undefined || P.adblockPct === null) ? 10 : P.adblockPct;
+    if (!(pct > 0 && Math.random() * 100 < pct) || !navigator.sendBeacon) return;
+    var ua = navigator.userAgent || '';
+    if (navigator.webdriver || /bot|crawl|spider|headless|phantom|puppeteer|playwright|selenium|lighthouse|pagespeed/i.test(ua)) return;
+    function fam() {
+        if (navigator.brave) return 'Brave';
+        if (/FBAN|FBAV/.test(ua)) return 'Facebook';
+        if (/Instagram/.test(ua)) return 'Instagram';
+        if (/Edg\//.test(ua)) return 'Edge';
+        if (/OPR\/|Opera/.test(ua)) return 'Opera';
+        if (/SamsungBrowser/.test(ua)) return 'Samsung';
+        if (/Firefox|FxiOS/.test(ua)) return 'Firefox';
+        if (/CriOS|Chrome/.test(ua)) return 'Chrome';
+        if (/Safari/.test(ua)) return 'Safari';
+        return 'Other';
+    }
+    function plat() {
+        var w = window.innerWidth || document.documentElement.clientWidth || 0;
+        return w >= 980 ? 'Desktop' : (w >= 740 ? 'Tablet' : 'Mobile');
+    }
+    var covjek = false, ev = ['scroll', 'pointerdown', 'pointermove', 'touchstart', 'keydown'];
+    function oznaci() { covjek = true; ev.forEach(function (e) { removeEventListener(e, oznaci, true); }); }
+    ev.forEach(function (e) { addEventListener(e, oznaci, { capture: true, passive: true }); });
+    function start() {
+        var m = document.createElement('div');
+        m.className = 'ad-banner adsbox ad-placement textads pub_300x250';
+        m.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden';
+        m.innerHTML = '&nbsp;';
+        document.body.appendChild(m);
+        var t0 = Date.now();
+        // Ishodi: blokiran (adstack ugašen, mamac sakriven ili GPT javio grešku), učitan, ili "sporo"
+        // (ni GPT ni mamac se ne izjasne ni poslije 10 s) — sporo se NE broji kao blokator.
+        function provjeri(zadnja) {
+            var skriven = true;
+            try { skriven = !m.offsetParent || m.offsetHeight === 0 || getComputedStyle(m).display === 'none'; } catch (e) {}
+            var stack = !!window.__kxs, g = stack ? window.__kxs.g() : { ran: false, err: false, ok: false };
+            // Od 16.10.2026: Brave/uBlock zamijene gpt.js laznim googletagom (apiReady=true, slotovi se nikad ne
+            // registruju) — do tada se to brojalo kao "bez blokatora". Lazni GPT = GPT blokiran (isto kao poruka).
+            var lazni = false;
+            if (g.ok && !C.adsOff && (C.slots || []).length) {
+                try { var gs = googletag.pubads().getSlots(); lazni = !gs || gs.length === 0; } catch (e) { lazni = true; }
+            }
+            if (lazni && !zadnja) { setTimeout(function () { provjeri(true); }, 7000); return; }
+            var odluceno = !stack || skriven || g.err || g.ok || !g.ran;
+            if (!odluceno && !zadnja) { setTimeout(function () { provjeri(true); }, 7000); return; }
+            try { m.parentNode.removeChild(m); } catch (e) {}
+            var gptBlok = !stack || lazni || (g.ran && g.err);
+            var body = JSON.stringify({ ab: (skriven || gptBlok) ? 1 : 0, gpt: gptBlok ? 0 : 1, bait: skriven ? 1 : 0, stack: stack ? 1 : 0,
+                slow: odluceno ? 0 : 1, ms: Date.now() - t0, platform: plat(), browser: fam(), country: P.country || '', pct: pct });
+            // Šalje se tek kad je bilo interakcije; ako je nema ni za 30 s, pregled se ne broji.
+            (function posalji(n) {
+                if (covjek) { try { navigator.sendBeacon('/hb/stanje', new Blob([body], { type: 'application/json' })); } catch (e) {} return; }
+                if (n > 0) setTimeout(function () { posalji(n - 1); }, 1000);
+            })(30);
+        }
+        setTimeout(function () { provjeri(false); }, 3000);
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
+
+<style>
+.kx-podrska{position:relative;margin:20px 0;padding:18px 20px;border:1px solid #e4e8ee;border-radius:14px;background:#f7f9fb;color:#1b1e27;font-size:15px;line-height:1.5}
+.dark .kx-podrska{background:#1f2229;border-color:#2f3340;color:#e9ebf0}
+.kx-podrska h3{margin:0 0 6px;font-size:17px;font-weight:700;line-height:1.3;padding-right:28px}
+.kx-podrska p{margin:0 0 12px}
+.kx-podrska .kx-x{position:absolute;top:10px;right:10px;width:30px;height:30px;border:0;background:none;color:#9aa1ac;font-size:22px;line-height:1;cursor:pointer;border-radius:50%}
+.kx-podrska .kx-x:hover{background:rgba(0,0,0,.06);color:#1b1e27}.dark .kx-podrska .kx-x:hover{background:rgba(255,255,255,.1);color:#fff}
+.kx-podrska .kx-d{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.kx-podrska .kx-a{display:inline-block;padding:10px 18px;border-radius:9px;background:#1599c9;color:#fff;font-weight:600;text-decoration:none}
+.kx-podrska .kx-a:hover{background:#0d7aa3;color:#fff}
+.kx-podrska .kx-b{background:none;border:0;padding:10px 6px;color:#0d7aa3;font-weight:600;cursor:pointer;font-size:14px;font-family:inherit}
+.dark .kx-podrska .kx-b{color:#5cc4ea}
+.kx-podrska .kx-u{display:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid #e4e8ee;font-size:14px}
+.dark .kx-podrska .kx-u{border-color:#2f3340}
+.kx-podrska .kx-u.on{display:block}
+.kx-podrska .kx-u ul{margin:6px 0 0;padding-left:18px}.kx-podrska .kx-u li{margin:0 0 4px}
+</style>
+<script>
+(function () {
+    var O = {"pct":100,"desktop":true,"dani":7,"cijena":"6,90 KM","url":"https:\/\/izbori.klix.ba\/pretplata?od=adblock"};
+    var sila = /[?&]kxabp=1(&|$)/.test(location.search); // QA: ?kxabp=1 prikaze karticu bez obzira na blokator i pamcenje
+    if (!sila && !(Math.random() * 100 < O.pct)) return;
+    var ua = navigator.userAgent || '';
+    if (navigator.webdriver || /bot|crawl|spider|headless|phantom|puppeteer|playwright|selenium|lighthouse|pagespeed/i.test(ua)) return;
+    if (!sila && O.desktop && (window.innerWidth || document.documentElement.clientWidth || 0) < 980) return;
+    var K = 'kx_abp';
+    if (!sila) try {
+        if (sessionStorage.getItem(K)) return;
+        var z = parseInt(localStorage.getItem(K) || '0', 10);
+        if (z && Date.now() - z < O.dani * 864e5) return;
+    } catch (e) {}
+    var covjek = false, ev = ['scroll', 'pointerdown', 'pointermove', 'touchstart', 'keydown'];
+    function oznaci() { covjek = true; ev.forEach(function (e) { removeEventListener(e, oznaci, true); }); }
+    ev.forEach(function (e) { addEventListener(e, oznaci, { capture: true, passive: true }); });
+    function ga(r) { try { if (typeof gtag === 'function') gtag('event', 'adblock_poruka', { radnja: r }); } catch (e) {} }
+    function kartica() {
+        var sidro = document.getElementById('intext_container');
+        if (!sidro || !sidro.parentNode) return;
+        var k = document.createElement('div');
+        k.className = 'kx-podrska';
+        k.innerHTML = '<button type="button" class="kx-x" aria-label="Zatvori">×</button>'
+            + '<h3>Čitaš Klix s blokatorom reklama</h3>'
+            + '<p>Oglasi plaćaju redakciju koja piše ono što čitaš. Ako ih ne želiš gledati, podrži nas direktno: '
+            + '<b>Klix bez reklama</b>' + (O.cijena ? ' za ' + O.cijena + ' mjesečno' : '') + ', na webu i u aplikacijama.</p>'
+            + '<div class="kx-d"><a class="kx-a" href="' + O.url + '">Pretplati se</a>'
+            + '<button type="button" class="kx-b">Radije ću dodati klix.ba u izuzetke</button></div>'
+            + '<div class="kx-u"><b>Kako dodati izuzetak</b><ul>'
+            + '<li><b>Brave:</b> ikona lava uz adresu → isključi Shields za klix.ba.</li>'
+            + '<li><b>uBlock Origin / Lite:</b> ikona dodatka → veliko dugme (ili „Dozvoli") za klix.ba.</li>'
+            + '<li><b>AdGuard:</b> ikona → pauziraj zaštitu na ovoj stranici.</li>'
+            + '<li><b>Samsung Internet / Opera:</b> Postavke → Blokiranje oglasa → izuzeci → klix.ba.</li>'
+            + '</ul>Poslije toga osvježi stranicu. Hvala!</div>';
+        sidro.parentNode.insertBefore(k, sidro);
+        try { sessionStorage.setItem(K, '1'); } catch (e) {}
+        ga('prikaz');
+        k.querySelector('.kx-x').addEventListener('click', function () {
+            try { localStorage.setItem(K, String(Date.now())); } catch (e) {}
+            k.parentNode.removeChild(k); ga('zatvori');
+        });
+        k.querySelector('.kx-a').addEventListener('click', function () { ga('pretplata'); });
+        k.querySelector('.kx-b').addEventListener('click', function () {
+            k.querySelector('.kx-u').classList.toggle('on'); ga('izuzetak');
+        });
+    }
+    function start() {
+        var m = document.createElement('div');
+        m.className = 'ad-banner adsbox ad-placement textads pub_300x250';
+        m.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden';
+        m.innerHTML = '&nbsp;';
+        document.body.appendChild(m);
+        function provjeri(zadnja) {
+            var skriven = true;
+            try { skriven = !m.offsetParent || m.offsetHeight === 0 || getComputedStyle(m).display === 'none'; } catch (e) {}
+            var stack = !!window.__kxs, g = stack ? window.__kxs.g() : { ran: false, err: false, ok: false };
+            // Brave i uBlock ne blokiraju gpt.js nego ga zamijene laznim googletagom (apiReady=true, a slotovi se
+            // nikad ne registruju ni ne prikazu) — zato: GPT "radi", AD_CONFIG ima slotove, a GPT ne zna ni za jedan.
+            var lazni = false, C = window.AD_CONFIG || {};
+            if (g.ok && !C.adsOff && (C.slots || []).length) {
+                try { var gs = googletag.pubads().getSlots(); lazni = !gs || gs.length === 0; } catch (e) { lazni = true; }
+            }
+            if (lazni && !zadnja) { setTimeout(function () { provjeri(true); }, 2000); return; } // slotovi mozda jos nisu definisani (izvan EU definisu se odmah)
+            var odluceno = !stack || skriven || g.err || g.ok || !g.ran;
+            if (!odluceno && !zadnja) { setTimeout(function () { provjeri(true); }, 7000); return; }
+            try { m.parentNode.removeChild(m); } catch (e) {}
+            // "sporo" (ni GPT ni mamac se ne izjasne) nije blokator — bez poruke
+            var blokiran = sila || lazni || !stack || skriven || (g.ran && g.err);
+            if (!blokiran) return;
+            (function cekaj(n) {
+                if (covjek) { kartica(); return; }
+                if (n > 0) setTimeout(function () { cekaj(n - 1); }, 1000);
+            })(30);
+        }
+        setTimeout(function () { provjeri(false); }, 2000); // ukupno ~4 s za Brave (2 + 2), ~9 s samo kad se GPT ne izjasni (sporo)
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
+    </head>
+<body class="izb antialiased font-tekst">
+    <header class="border-b izb-rule">
+            <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+                <div class="flex min-w-0 items-center gap-3">
+                    <a href="https://www.klix.ba" title="Klix.ba" class="izb-logo shrink-0">
+    <svg class="h-6 w-auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 57.93 24" role="img" aria-label="Klix.ba">
+        <polygon class="mark" points="42.81 4.37 38.48 8.69 43.98 14.18 38.48 19.68 42.81 24 52.63 14.18 42.81 4.37"/>
+        <rect class="wordmark" x="29.44" y="4.74" width="6.32" height="18.95"/>
+        <rect class="wordmark" x="20.33" width="6.32" height="23.68"/>
+        <rect class="wordmark" width="6.32" height="23.68"/>
+        <polygon class="wordmark" style="fill-rule: evenodd" points="17.86 8.76 13.58 4.47 8.08 9.97 3.8 14.25 8.08 18.54 13.24 23.7 17.53 23.7 17.53 19.41 12.37 14.25 17.86 8.76"/>
+        <polygon class="wordmark" points="57.93 8.69 53.18 13.56 48.86 9.24 53.6 4.37 57.93 8.69"/>
+        <polygon class="wordmark" points="48.86 19.12 53.6 24 57.93 19.68 53.18 14.8 48.86 19.12"/>
+    </svg>
+</a>
+                    <span class="h-5 w-px shrink-0" style="background: rgb(var(--izb-rule))"></span>
+                    
+                    <a href="https://izbori.klix.ba" class="min-w-0 truncate font-title text-base no-underline">Izbori u BiH</a>
+                </div>
+                <div class="flex shrink-0 items-center gap-0 text-sm"> <a href="https://izbori.klix.ba/opci-izbori-2026/predsjednik-i-potpredsjednici-republike-srpske?pismo=cyr"
+   class="izb-soft underline underline-offset-4" rel="nofollow">
+    Ћирилица
+</a>
+
+    
+    <a href="https://id.klix.ba/login?target=https%3A%2F%2Fizbori.klix.ba%2Fopci-izbori-2026%2Fpredsjednik-i-potpredsjednici-republike-srpske" title="Prijava"
+       class="ml-3 flex h-8 w-8 items-center justify-center rounded-full border-2 izb-rule izb-soft
+              transition-colors hover:text-[rgb(var(--izb-ink))]">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+</svg>
+         <span class="sr-only">Prijava</span>
+    </a>
+ </div>
+            </div>
+    </header>
+    <nav aria-label="Izbori" class=" border-b izb-rule">
+    <div class="no-scrollbar mx-auto flex max-w-6xl gap-1 overflow-x-auto px-2 sm:gap-2">
+        
+                <a href="https://izbori.klix.ba"  title="Naslovnica izbora"
+           class="relative flex shrink-0 items-center px-2 py-2.5 izb-soft hover:text-[rgb(var(--izb-ink))]">
+            <svg class="h-[18px] w-[18px]" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/>
+            </svg>
+            <span class="sr-only">Naslovnica izbora</span>
+                    </a>
+                                <a href="https://izbori.klix.ba/opci-izbori-2026"  aria-current="page"                class="relative flex shrink-0 items-center gap-1.5 whitespace-nowrap px-2 py-2.5 text-sm
+                      font-semibold">
+                Rezultati 2026
+                                                    <span class="absolute inset-x-2 -bottom-px h-0.5" style="background: rgb(var(--izb-mark))"></span>
+                            </a>
+                                <a href="https://izbori.klix.ba/opci-izbori-2022"                class="relative flex shrink-0 items-center gap-1.5 whitespace-nowrap px-2 py-2.5 text-sm
+                      izb-soft hover:text-[rgb(var(--izb-ink))]">
+                Rezultati 2022
+                                            </a>
+                                <a href="https://izbori.klix.ba/opci-izbori-2018"                class="relative flex shrink-0 items-center gap-1.5 whitespace-nowrap px-2 py-2.5 text-sm
+                      izb-soft hover:text-[rgb(var(--izb-ink))]">
+                Rezultati 2018
+                                            </a>
+            </div>
+</nav>
+
+
+
+    
+    <main class="mx-auto max-w-6xl px-4 py-5 sm:py-8">
+        <nav aria-label="Putokaz" class="-mt-1 mb-3 text-sm sm:-mt-3">
+        
+        <ol class="flex min-w-0 flex-nowrap items-center gap-x-1.5 izb-soft">
+                            <li class="flex items-center gap-1.5 shrink-0">
+                                                                <a href="https://izbori.klix.ba" class="whitespace-nowrap underline-offset-4 hover:underline hover:text-[rgb(var(--izb-ink))]">Izbori u BiH</a>
+                                    </li>
+                            <li class="flex items-center gap-1.5 shrink-0">
+                                            <svg class="h-3.5 w-3.5 shrink-0 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+                                                                <a href="https://izbori.klix.ba/opci-izbori-2026" class="whitespace-nowrap underline-offset-4 hover:underline hover:text-[rgb(var(--izb-ink))]">Rezultati 2026</a>
+                                    </li>
+                            <li class="flex items-center gap-1.5 min-w-0">
+                                            <svg class="h-3.5 w-3.5 shrink-0 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+                                                                <span aria-current="page" class="truncate font-medium text-[rgb(var(--izb-ink))]">Predsjednik i potpredsjednici Republike Srpske</span>
+                                    </li>
+                    </ol>
+    </nav>
+    
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Izbori u BiH","item":"https://izbori.klix.ba"},{"@type":"ListItem","position":2,"name":"Rezultati 2026","item":"https://izbori.klix.ba/opci-izbori-2026"},{"@type":"ListItem","position":3,"name":"Predsjednik i potpredsjednici Republike Srpske"}]}</script>
+            
+    
+    <p class="font-title text-2xl sm:text-3xl">Rezultati Općih izbora 2026.</p>
+    
+    <div class="flex items-end justify-between gap-3">
+        <div class="min-w-0 max-w-full"><div class="no-scrollbar mt-4 max-w-full overflow-x-auto">
+<div class="inline-flex whitespace-nowrap rounded-lg border izb-rule izb-sheet p-1 text-sm" role="tablist">
+            <a href="https://izbori.klix.ba/opci-izbori-2026" role="tab"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  izb-soft hover:bg-black/5 hover:text-[rgb(var(--izb-ink))] dark:hover:bg-white/5"
+           >Predsjedništvo BiH</a>
+            <a href="https://izbori.klix.ba/opci-izbori-2026/predsjednik-i-potpredsjednici-republike-srpske" role="tab"  aria-selected="true"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  text-white"
+            style="background: rgb(var(--izb-mark))" >Predsjednik RS</a>
+            <a href="https://izbori.klix.ba/opci-izbori-2026/parlament-bih" role="tab"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  izb-soft hover:bg-black/5 hover:text-[rgb(var(--izb-ink))] dark:hover:bg-white/5"
+           >Parlament BiH</a>
+            <a href="https://izbori.klix.ba/opci-izbori-2026/parlament-fbih" role="tab"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  izb-soft hover:bg-black/5 hover:text-[rgb(var(--izb-ink))] dark:hover:bg-white/5"
+           >Parlament FBiH</a>
+            <a href="https://izbori.klix.ba/opci-izbori-2026/narodna-skupstina-rs" role="tab"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  izb-soft hover:bg-black/5 hover:text-[rgb(var(--izb-ink))] dark:hover:bg-white/5"
+           >NSRS</a>
+            <a href="https://izbori.klix.ba/opci-izbori-2026/kantoni" role="tab"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  izb-soft hover:bg-black/5 hover:text-[rgb(var(--izb-ink))] dark:hover:bg-white/5"
+           >Kantoni</a>
+            <a href="https://izbori.klix.ba/opci-izbori-2026/preferencijalni-glasovi" role="tab"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  izb-soft hover:bg-black/5 hover:text-[rgb(var(--izb-ink))] dark:hover:bg-white/5"
+           >Preferencijalni</a>
+            <a href="https://izbori.klix.ba/opci-izbori-2026/opcine" role="tab"            class="shrink-0 rounded-md px-4 py-2 font-semibold no-underline transition-colors
+                  izb-soft hover:bg-black/5 hover:text-[rgb(var(--izb-ink))] dark:hover:bg-white/5"
+           >Općine</a>
+    </div>
+</div>
+
+
+</div>
+        
+    </div>
+
+    
+    <p class="mt-4 text-sm leading-relaxed izb-soft">Rezultati za listić „Predsjednik i potpredsjednici Republike Srpske&quot; na Općim izborima 2026.: najviše glasova ima Savo Minić (52,1%, 301.532 glasova), slijede Branko Blanuša (40,97%) i Ramiz Salkić (2,11%). Potvrđeni rezultati CIK-a BiH.</p>
+
+    
+    
+    <div class="izb-sheet mt-5 overflow-hidden rounded-md border">
+        
+        <div class="flex items-center gap-3 px-3 py-2.5 sm:gap-4 sm:px-4" style="background: #FFD400; color: #16181c">
+            <span class="w-9 shrink-0 text-center font-title text-xl leading-none tabular-nums sm:w-11 sm:text-2xl">600</span>
+            <span class="h-7 w-px shrink-0" style="background: currentColor; opacity: .3"></span>
+            
+            <span class="min-w-0 flex-1 leading-snug">
+                <span class="block text-[11px] font-semibold sm:text-xs" style="opacity: .85">Opći izbori 2026.</span>
+                <h1 class="block text-[13px] font-bold uppercase sm:text-sm">Predsjednik i potpredsjednici Republike Srpske</h1>
+            </span>
+                    </div>
+
+                    <p class="border-b izb-rule px-3 py-2.5 text-sm izb-soft sm:px-4">
+                                    <span class="font-semibold text-[rgb(var(--izb-ink))] tabular-nums">578.709</span> važećih
+                                                    · 27.239 nevažećih
+                    
+                                            (20.300 praznih, 6.939 po drugim kriterijima)
+                                                                                        · obrađeno 2082 od 2082 biračkih mjesta
+                            </p>
+        
+        
+                            <p class="border-b izb-rule px-3 py-2 text-xs izb-soft sm:px-4">
+                <span class="font-semibold text-[rgb(var(--izb-ink))]">Način glasanja:</span>
+                redovni 559.904 (97,86%)
+                · pošta 10.143 (1,77%)
+                · odsustvo, mobilni tim i DKP 1.089 (0,19%)
+                · potvrđeni 1.041
+            </p>
+        
+        
+        
+        
+        <table class="w-full table-fixed text-sm sm:table-auto">
+            <thead>
+                <tr class="border-b izb-rule text-left text-xs izb-soft">
+                    <th class="py-2 pl-3 font-normal sm:pl-4">Kandidat</th>
+                    <th class="w-0 p-0 sm:w-auto"></th>
+                    <th class="w-[6.5rem] py-2 pl-2 pr-3 text-right font-normal sm:w-auto sm:pl-4 sm:pr-4">Glasova</th>
+                                    </tr>
+            </thead>
+            <tbody>
+                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[17px] font-semibold sm:text-xl ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/savo-minic" class="underline-offset-4 hover:underline">Savo Minić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">SAVEZ NEZAVISNIH SOCIJALDEMOKRATA - SNSD - MILORAD DODIK</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 3.490 · odsustvo/DKP 8 · potvrđeni 601</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 100%; background: rgb(var(--izb-mark))"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 100%; background: rgb(var(--izb-mark))"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden font-title text-2xl">52,10%</span>
+                        <span class="block text-xs izb-soft sm:hidden">301.532</span>
+                        <span class="hidden sm:inline font-title text-2xl">301.532</span>
+                        <span class="hidden sm:inline text-base font-semibold">(52,10%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/branko-blanusa" class="underline-offset-4 hover:underline">Branko Blanuša</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">SDS-SRPSKA DEMOKRATSKA STRANKA</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 1.657 · odsustvo/DKP 20 · potvrđeni 326</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 78.6%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 78.6%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">40,97%</span>
+                        <span class="block text-xs izb-soft sm:hidden">237.071</span>
+                        <span class="hidden sm:inline text-[17px]">237.071</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(40,97%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/ramiz-salkic" class="underline-offset-4 hover:underline">Ramiz Salkić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">SDA - STRANKA DEMOKRATSKE AKCIJE</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 1.380 · odsustvo/DKP 690 · potvrđeni 22</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 4.1%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 4.1%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">2,11%</span>
+                        <span class="block text-xs izb-soft sm:hidden">12.213</span>
+                        <span class="hidden sm:inline text-[17px]">12.213</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(2,11%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/camil-durakovic" class="underline-offset-4 hover:underline">Ćamil Duraković</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">ĆAMIL DURAKOVIĆ - NEZAVISNI KANDIDAT</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 1.119 · odsustvo/DKP 288 · potvrđeni 11</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 2.6%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 2.6%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">1,36%</span>
+                        <span class="block text-xs izb-soft sm:hidden">7.893</span>
+                        <span class="hidden sm:inline text-[17px]">7.893</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(1,36%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/bogdan-jovanovic" class="underline-offset-4 hover:underline">Bogdan Jovanović</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">STRANKA ŽIVOT</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 15 · odsustvo/DKP 2 · potvrđeni 14</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1.5%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1.5%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,78%</span>
+                        <span class="block text-xs izb-soft sm:hidden">4.520</span>
+                        <span class="hidden sm:inline text-[17px]">4.520</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,78%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/igor-balukcic" class="underline-offset-4 hover:underline">Igor Balukčić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">HDZ 1990 - HRVATSKA DEMOKRATSKA ZAJEDNICA 1990</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 1.147 · odsustvo/DKP 0 · potvrđeni 29</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1.2%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1.2%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,61%</span>
+                        <span class="block text-xs izb-soft sm:hidden">3.547</span>
+                        <span class="hidden sm:inline text-[17px]">3.547</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,61%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/jusuf-arifagic" class="underline-offset-4 hover:underline">Jusuf Arifagić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">NAROD I PRAVDA (NIP)</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 569 · odsustvo/DKP 30 · potvrđeni 1</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1.1%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1.1%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,59%</span>
+                        <span class="block text-xs izb-soft sm:hidden">3.403</span>
+                        <span class="hidden sm:inline text-[17px]">3.403</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,59%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/ivan-begic" class="underline-offset-4 hover:underline">Ivan Begić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">SDP - SOCIJALDEMOKRATSKA PARTIJA BOSNE I HERCEGOVINE</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 96 · odsustvo/DKP 5 · potvrđeni 4</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 1%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,50%</span>
+                        <span class="block text-xs izb-soft sm:hidden">2.909</span>
+                        <span class="hidden sm:inline text-[17px]">2.909</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,50%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/marko-jorgic" class="underline-offset-4 hover:underline">Marko Jorgić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">MARKO JORGIĆ - NEOVISNI KANDIDAT</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 79 · odsustvo/DKP 1 · potvrđeni 5</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.7%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.7%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,34%</span>
+                        <span class="block text-xs izb-soft sm:hidden">1.973</span>
+                        <span class="hidden sm:inline text-[17px]">1.973</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,34%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/franjo-jukic" class="underline-offset-4 hover:underline">Franjo Jukić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">HDZ BIH, HSP BIH, HKDU, HSP AS, HDU, HSP HB, HRAST</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 194 · odsustvo/DKP 2 · potvrđeni 6</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.5%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.5%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,25%</span>
+                        <span class="block text-xs izb-soft sm:hidden">1.441</span>
+                        <span class="hidden sm:inline text-[17px]">1.441</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,25%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/begija-smajic" class="underline-offset-4 hover:underline">Begija Smajić</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">SBIH - STRANKA ZA BOSNU I HERCEGOVINU</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 116 · odsustvo/DKP 43 · potvrđeni 3</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.5%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.5%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,23%</span>
+                        <span class="block text-xs izb-soft sm:hidden">1.358</span>
+                        <span class="hidden sm:inline text-[17px]">1.358</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,23%)</span>
+                    </td>
+                                    </tr>
+                
+                                            <tr class="border-t izb-rule align-top first:border-t-0">
+                    <td class="break-words py-3 pl-3 pr-2 sm:pl-4 sm:pr-3">
+                        <div class="flex items-start gap-2 leading-snug text-[15px] sm:text-[17px] ">
+                                                                                        <a href="https://izbori.klix.ba/opci-izbori-2026/kandidat/ivo-kamenjasevic" class="underline-offset-4 hover:underline">Ivo Kamenjašević</a>
+                                                    </div>
+                                                    <div class="mt-0.5 text-xs leading-snug izb-soft sm:text-[13px]">HRVATSKA SELJAČKA STRANKA - HSS</div>
+                                                                            <div class="mt-0.5 text-[11px] font-normal tabular-nums izb-soft">pošta 281 · odsustvo/DKP 0 · potvrđeni 19</div>
+                                                <div class="mt-2 sm:hidden">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.3%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+
+                        
+                                            </td>
+                    
+                    <td class="w-0 p-0 align-top sm:w-28 sm:py-3 sm:pl-4">
+                        <div class="mt-2.5 hidden sm:block">
+                            <span class="block h-1.5 rounded-full" style="background: rgb(var(--izb-rule))">
+    <span class="block h-1.5 rounded-full"
+          style="width: 0.3%; background: rgb(var(--izb-ink) / .35)"></span>
+</span>
+                        </div>
+                    </td>
+                    <td class="py-3 pl-2 pr-3 text-right tabular-nums whitespace-nowrap sm:pl-4 sm:pr-4">
+                        
+                        <span class="block font-semibold leading-snug sm:hidden text-base">0,15%</span>
+                        <span class="block text-xs izb-soft sm:hidden">849</span>
+                        <span class="hidden sm:inline text-[17px]">849</span>
+                        <span class="hidden sm:inline text-sm izb-soft">(0,15%)</span>
+                    </td>
+                                    </tr>
+                
+                                        </tbody>
+        </table>
+
+        
+        <p class="border-t izb-rule px-3 py-2.5 text-sm sm:px-4" style="background: rgb(var(--izb-paper))">
+            <strong>Potvrđeni rezultati CIK-a BiH.</strong>
+            Izvor: izbori.ba, stanje 03.11. u 15:45.
+                    </p>
+    </div>
+    </main>
+
+            
+                    
+            <div class="mx-auto flex justify-center" id="izb-oglas-dno">
+                <script>
+                    (function () {
+                        var sredina = document.getElementById('izb-oglas-sredina'), desktop = window.matchMedia('(min-width: 1024px)').matches;
+                        var d = document.createElement('div');
+                        d.id = sredina && desktop ? 'ads_izbori_rectangle' : 'ads_izbori_leaderboard';
+                        d.className = 'my-2';
+                        document.getElementById('izb-oglas-dno').appendChild(d);
+                        googletag.cmd.push(function () { googletag.display(d.id); });
+                    })();
+                </script>
+            </div>
+            
+    
+    
+    
+    <footer class="mx-auto max-w-6xl px-5 pb-8 pt-1">
+        
+        
+        
+                    <nav class="grid gap-6 border-t izb-rule pt-6 text-sm sm:grid-cols-3" aria-label="Rezultati izbora">
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-wide izb-soft">Rezultati 2026.</p>
+                    <ul class="mt-2 grid grid-cols-2 gap-x-4 gap-y-2">
+                        <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026">Predsjedništvo BiH</a></li>
+                        <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026/predsjednik-i-potpredsjednici-republike-srpske">Predsjednik RS</a></li>
+                                                    <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026/parlament-bih">Parlament BiH</a></li>
+                                                    <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026/parlament-fbih">Parlament FBiH</a></li>
+                                                    <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026/narodna-skupstina-rs">NSRS</a></li>
+                                                <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026/kantoni">Kantoni</a></li>
+                        <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026/preferencijalni-glasovi">Preferencijalni glasovi</a></li>
+                        <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2026/opcine">Općine</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-wide izb-soft">Raniji izbori</p>
+                    <ul class="mt-2 space-y-2">
+                                                    <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2022">Rezultati Općih izbora 2022.</a></li>
+                                                    <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/opci-izbori-2018">Rezultati Općih izbora 2018.</a></li>
+                                                <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/anketa">Anketa čitatelja Klix.ba</a></li>
+                        <li><a class="underline-offset-4 hover:underline" href="https://izbori.klix.ba/liste">Kandidatske liste 2026.</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-wide izb-soft">Klix.ba</p>
+                    <ul class="mt-2 space-y-2">
+                        <li><a class="underline-offset-4 hover:underline" href="https://www.klix.ba/tagovi/izbori-2026/95551">Sve vijesti o izborima</a></li>
+                        <li>Primijetili ste grešku? <a class="underline underline-offset-4" href="/cdn-cgi/l/email-protection#5c2e39383d373f35363d1c37303524723e3d"><span class="__cf_email__" data-cfemail="483a2d2c29232b2122290823242130662a29">[email&#160;protected]</span></a></li>
+                        <li><a class="whitespace-nowrap underline underline-offset-4" href="tel:+38733263245">033 263-245</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <p class="mt-6 border-t izb-rule pt-4 text-xs leading-snug izb-soft">
+                Rezultati: Centralna izborna komisija BiH (izbori.ba); preliminarni dok ih CIK ne potvrdi.
+                                Kandidatske liste: Službeni glasnik BiH 59/26.
+            </p>
+            </footer>
+
+    
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

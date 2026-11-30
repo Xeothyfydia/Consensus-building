@@ -53050,5 +53050,345 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXHUONMAYOR-26OCT27-AMCK",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "da9414d1e464561abbe0ae4546aaf7904f98f936e9159803d9c5b0aa3fad9b2e",
+    "criteria_sha256": "7207401e3f406f27e1d2a8ba1bfe7ff5fae048ca35594b19ae54f59df0227613",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-27T03:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "Pulse Tasmania reported that the Electoral Commission’s final preference count elected McKibben. The native market finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-57cc1bbd1803",
+        "source_url": "https://pulsetasmania.com.au/news/hobart-council-staffer-abby-mckibben-to-run-for-huon-valley-mayor/",
+        "payload_file": "work/simple_forecasting/verification_sources/57cc1bbd1803e519dc4879d63fddd581cb7490beebd5e6069bb0eea65a7f666a.bin",
+        "payload_sha256": "57cc1bbd1803e519dc4879d63fddd581cb7490beebd5e6069bb0eea65a7f666a",
+        "retrieved_at_utc": "2026-11-30T07:36:49.634332+00:00",
+        "support_quotes": [
+          "August 8, 2026",
+          "independent candidate for mayor"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://pulsetasmania.com.au/news/hobart-council-staffer-abby-mckibben-to-run-for-huon-valley-mayor/",
+        "publication_date_quote": "August 8, 2026",
+        "available_at_utc": "2026-08-09T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Pulse Tasmania reported that Abby McKibben launched an independent candidacy for Huon Valley mayor in August.",
+        "source_ids": [
+          "fetched-57cc1bbd1803"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-012e647991a5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXHUONMAYOR-26OCT27-AMCK",
+        "payload_file": "work/simple_forecasting/verification_sources/012e647991a5bf7cf59833d3339e91346dac4aa8327b98b9610b44bf76c26f3c.bin",
+        "payload_sha256": "012e647991a5bf7cf59833d3339e91346dac4aa8327b98b9610b44bf76c26f3c",
+        "retrieved_at_utc": "2026-11-30T07:36:48.612561+00:00",
+        "support_quotes": [
+          "KXHUONMAYOR-26OCT27-AMCK",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1e0b45ce4525",
+        "source_url": "https://pulsetasmania.com.au/news/abby-mckibben-elected-huon-valley-mayor/",
+        "payload_file": "work/simple_forecasting/verification_sources/1e0b45ce452537e515813bfb211790c695bfa5438d5b579e72614edd1b8aea01.bin",
+        "payload_sha256": "1e0b45ce452537e515813bfb211790c695bfa5438d5b579e72614edd1b8aea01",
+        "retrieved_at_utc": "2026-11-30T07:36:50.157132+00:00",
+        "support_quotes": [
+          "October 29, 2026",
+          "Abby McKibben elected Huon Valley mayor"
+        ]
+      }
+    ],
+    "verified_background": "Pulse Tasmania reported that Abby McKibben launched an independent candidacy for Huon Valley mayor in August. [fetched-57cc1bbd1803]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXHANNOVERMAYOR-26SEP13-GRE",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "edf7ac2160e47879d2b569db4b413047ff2943a058cd52b8d85600f5f9c34e2a",
+    "criteria_sha256": "af0eebd3f92fce895949f074bfdfcd4821e7778f7b333e3365d6c86dca69ac11",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-13T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "Hannover certified Greens candidate Belit Onay as mayor following the September 27 runoff, with 61.5% of valid votes. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f1d0a7e32537",
+        "source_url": "https://www.sat1regional.de/artikel/umfrage-vor-kommunalwahl-belit-onay-deutlich-vorne",
+        "payload_file": "work/simple_forecasting/verification_sources/f1d0a7e325379a02a485447653d3457003749ff59c612cde2946ae209038f4e1.bin",
+        "payload_sha256": "f1d0a7e325379a02a485447653d3457003749ff59c612cde2946ae209038f4e1",
+        "retrieved_at_utc": "2026-11-30T07:36:57.261381+00:00",
+        "support_quotes": [
+          "28. August 2026",
+          "Belit Onay deutlich vorne"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.sat1regional.de/artikel/umfrage-vor-kommunalwahl-belit-onay-deutlich-vorne",
+        "publication_date_quote": "28. August 2026",
+        "available_at_utc": "2026-08-29T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "SAT.1 Regional reported that incumbent Belit Onay led a Forsa survey ahead of the Hannover mayoral election.",
+        "source_ids": [
+          "fetched-f1d0a7e32537"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-33db0f9ea67f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXHANNOVERMAYOR-26SEP13-GRE",
+        "payload_file": "work/simple_forecasting/verification_sources/33db0f9ea67fa2f9a0038623b5ecc6c44c3961e5cb1196a4f27a429c1520d99b.bin",
+        "payload_sha256": "33db0f9ea67fa2f9a0038623b5ecc6c44c3961e5cb1196a4f27a429c1520d99b",
+        "retrieved_at_utc": "2026-11-30T07:36:55.663971+00:00",
+        "support_quotes": [
+          "KXHANNOVERMAYOR-26SEP13-GRE",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-4db3cf1ece01",
+        "source_url": "https://presse.hannover-stadt.de/pmDetail.cfm?pmid=30462",
+        "payload_file": "work/simple_forecasting/verification_sources/4db3cf1ece01ff8439d97cea90a42723f559d03eb3ba9e03e2bf224f86f7625a.bin",
+        "payload_sha256": "4db3cf1ece01ff8439d97cea90a42723f559d03eb3ba9e03e2bf224f86f7625a",
+        "retrieved_at_utc": "2026-11-30T07:36:58.680024+00:00",
+        "support_quotes": [
+          "1. Oktober",
+          "Belit Onay (GRÜNE) wurde mit 108.254 Stimmen"
+        ]
+      }
+    ],
+    "verified_background": "SAT.1 Regional reported that incumbent Belit Onay led a Forsa survey ahead of the Hannover mayoral election. [fetched-f1d0a7e32537]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXPRAGUEMAYOR-26OCT10-PHLA",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2eaa49bcfdd16e968f846395a9a28334750f270396d9a79fb7c1d1be0e8775e5",
+    "criteria_sha256": "ab78820ba68d3fa37cfb054e6303c81e5aebb2ed66d9f9925781a3a70bb28c99",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-09T12:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The Prague City Assembly elected Petr Hlaváček on November 19 in the first successful mayoral vote following the municipal election. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-de5274f7155d",
+        "source_url": "https://www.metro.cz/praha/revoluci-bude-metro-s-rika-kandidat-na-prazskeho-primatora-hlavacek.A261004_172421_metro-praha_peskk",
+        "payload_file": "work/simple_forecasting/verification_sources/de5274f7155d45139d7aeee9b4f7030e668326dbbcb97b952742ace5f3b22ada.bin",
+        "payload_sha256": "de5274f7155d45139d7aeee9b4f7030e668326dbbcb97b952742ace5f3b22ada",
+        "retrieved_at_utc": "2026-11-30T07:36:53.401959+00:00",
+        "support_quotes": [
+          "5. října 2026",
+          "kandidát na pražského primátora Hlaváček"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.metro.cz/praha/revoluci-bude-metro-s-rika-kandidat-na-prazskeho-primatora-hlavacek.A261004_172421_metro-praha_peskk",
+        "publication_date_quote": "5. října 2026",
+        "available_at_utc": "2026-10-06T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Metro interviewed mayoral candidate Petr Hlaváček before the October local elections.",
+        "source_ids": [
+          "fetched-de5274f7155d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3f558b511ff0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPRAGUEMAYOR-26OCT10-PHLA",
+        "payload_file": "work/simple_forecasting/verification_sources/3f558b511ff01180d7bf17849effc6e657dd9a59156334fd517e9e3e0a2c48ef.bin",
+        "payload_sha256": "3f558b511ff01180d7bf17849effc6e657dd9a59156334fd517e9e3e0a2c48ef",
+        "retrieved_at_utc": "2026-11-30T07:36:50.639132+00:00",
+        "support_quotes": [
+          "KXPRAGUEMAYOR-26OCT10-PHLA",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-18233d2b4c0a",
+        "source_url": "https://praha-x.cz/en/Election_of_the_new_leadership_of_the_Capital_City_of_Prague_on_19_November_2026",
+        "payload_file": "work/simple_forecasting/verification_sources/18233d2b4c0acc2f42646a6231ae86ed501ffb0069267f59331c02d3260947a4.bin",
+        "payload_sha256": "18233d2b4c0acc2f42646a6231ae86ed501ffb0069267f59331c02d3260947a4",
+        "retrieved_at_utc": "2026-11-30T07:36:54.313802+00:00",
+        "support_quotes": [
+          "19 November 2026",
+          "elected Petr Hlaváček (STAN) mayor"
+        ]
+      }
+    ],
+    "verified_background": "Metro interviewed mayoral candidate Petr Hlaváček before the October local elections. [fetched-de5274f7155d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSRPSKAPRES-26OCT04-BBLA",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "930661d8ebe1b43beae04c71f027b3d44c706e5a8b1211ab883271238197db3c",
+    "criteria_sha256": "b4c062716a6e1d4631748b5e616c17f42663f38b84cbb1f45a7efaf5a6b89f60",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "Klix’s election results showed Minić ahead and Blanuša second. The native Blanuša winner contract finalized No.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-b770829499f4",
+        "source_url": "https://www.bijeljina.org/novosti/133873/64/Na-listi-za-predsjednika-i-potpredsjednike-12-kandidata.html",
+        "payload_file": "work/simple_forecasting/verification_sources/b770829499f424b6cd62912b50fb6323d353c3d61e6b8f999d052a1da432d29d.bin",
+        "payload_sha256": "b770829499f424b6cd62912b50fb6323d353c3d61e6b8f999d052a1da432d29d",
+        "retrieved_at_utc": "2026-11-30T07:37:00.062219+00:00",
+        "support_quotes": [
+          "04.09.2026.",
+          "Branka Blanušu"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.bijeljina.org/novosti/133873/64/Na-listi-za-predsjednika-i-potpredsjednike-12-kandidata.html",
+        "publication_date_quote": "04.09.2026.",
+        "available_at_utc": "2026-09-05T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "September reporting identified Branko Blanuša as the SDS candidate and Savo Minić as the SNSD candidate for the presidency of Republika Srpska.",
+        "source_ids": [
+          "fetched-b770829499f4"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-df2a9233aa49",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSRPSKAPRES-26OCT04-BBLA",
+        "payload_file": "work/simple_forecasting/verification_sources/df2a9233aa4907d421c78497ef2865866f9f0cbd45cb977cf7bd80ac4e0ee6a3.bin",
+        "payload_sha256": "df2a9233aa4907d421c78497ef2865866f9f0cbd45cb977cf7bd80ac4e0ee6a3",
+        "retrieved_at_utc": "2026-11-30T07:36:59.068348+00:00",
+        "support_quotes": [
+          "KXSRPSKAPRES-26OCT04-BBLA",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-6b23a8ceae3e",
+        "source_url": "https://izbori.klix.ba/opci-izbori-2026/predsjednik-i-potpredsjednici-republike-srpske",
+        "payload_file": "work/simple_forecasting/verification_sources/6b23a8ceae3ea4816bbdc92d3b3f65704fc2859ea335210b845b0b4aa1fc549b.bin",
+        "payload_sha256": "6b23a8ceae3ea4816bbdc92d3b3f65704fc2859ea335210b845b0b4aa1fc549b",
+        "retrieved_at_utc": "2026-11-30T07:38:29.845507+00:00",
+        "support_quotes": [
+          "Savo Minić",
+          "Branko Blanuša"
+        ]
+      }
+    ],
+    "verified_background": "September reporting identified Branko Blanuša as the SDS candidate and Savo Minić as the SNSD candidate for the presidency of Republika Srpska. [fetched-b770829499f4]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXYOKOHAMAMAYOR-26OCT18-AHAR",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6c1b5d9056ed43dd59c6450a3ef8225d9715618a9392d11f73630cbbe517c51f",
+    "criteria_sha256": "1b919ff79385d0043860210755dfa27778bf4e3373454b4667e9c95c96a97154",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-18T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "Yokohama’s final count put Atsumi Harasawa first with 552,207 votes, matching the native Yes settlement.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c502bdb126e8",
+        "source_url": "https://www.city.yokohama.lg.jp/kohoku/kusei/koho/kuban/2026kohoku.files/0871_20260924.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/c502bdb126e8e5d5198fbbf0151327869b6ed00238f818ed0dda4e4f9054e070.bin",
+        "payload_sha256": "c502bdb126e8e5d5198fbbf0151327869b6ed00238f818ed0dda4e4f9054e070",
+        "retrieved_at_utc": "2026-11-30T07:39:01.402462+00:00",
+        "support_quotes": [
+          "年 10月号",
+          "横浜市長選挙について"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.city.yokohama.lg.jp/kohoku/kusei/koho/kuban/2026kohoku.files/0871_20260924.pdf",
+        "publication_date_quote": "年 10月号",
+        "available_at_utc": "2026-10-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Yokohama’s October ward bulletin announced that voting for mayor would be held on October 18 from 7 a.m. to 8 p.m.",
+        "source_ids": [
+          "fetched-c502bdb126e8"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0a8d99b7d33f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXYOKOHAMAMAYOR-26OCT18-AHAR",
+        "payload_file": "work/simple_forecasting/verification_sources/0a8d99b7d33f306020b903bdeb0d4d0252c8f4fcaf6c8c1431e458d0cbb1adb5.bin",
+        "payload_sha256": "0a8d99b7d33f306020b903bdeb0d4d0252c8f4fcaf6c8c1431e458d0cbb1adb5",
+        "retrieved_at_utc": "2026-11-30T07:36:54.606463+00:00",
+        "support_quotes": [
+          "KXYOKOHAMAMAYOR-26OCT18-AHAR",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f1078b2462ac",
+        "source_url": "https://www.city.yokohama.lg.jp/city-info/senkyo/data/mayor/20261018_shicho.files/0492_20261019.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/f1078b2462acec99d0405ed0678ed2cd8989992a66de89480693979e7d1e43dc.bin",
+        "payload_sha256": "f1078b2462acec99d0405ed0678ed2cd8989992a66de89480693979e7d1e43dc",
+        "retrieved_at_utc": "2026-11-30T07:39:34.851976+00:00",
+        "support_quotes": [
+          "原沢",
+          "552,207"
+        ]
+      }
+    ],
+    "verified_background": "Yokohama’s October ward bulletin announced that voting for mayor would be held on October 18 from 7 a.m. to 8 p.m. [fetched-c502bdb126e8]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
