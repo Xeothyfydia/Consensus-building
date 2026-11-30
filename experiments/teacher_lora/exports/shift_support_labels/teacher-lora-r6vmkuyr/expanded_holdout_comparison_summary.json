@@ -1,0 +1,383 @@
+{
+  "mode": "fresh",
+  "prompt_variant": "forecast_policies",
+  "guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "holdout_path": "experiments/teacher_lora/expanded_fresh_family_holdout/expanded_fresh_family_holdout.zip",
+  "holdout_sha256": "aee0aa756916df52b56d1a566c78045f4b34eca3d66e04c590db2a7373c44e88",
+  "questions": 26,
+  "families": 25,
+  "optimizer_steps": 33,
+  "constant_log_odds_shift": 0.227,
+  "brier": {
+    "raw_crowd": 0.18302115384615383,
+    "fixed_constant_shift": 0.16848700533963942,
+    "original_prompt": 0.18302115384615383,
+    "original_prompt_cap_fallback": 0.18302115384615383
+  },
+  "arms": {
+    "original_prompt": {
+      "parsed": 24,
+      "parse_errors": {
+        "invalid_shift": 1,
+        "invalid_rationale": 1
+      },
+      "shift_directions": {
+        "no_change": 24
+      },
+      "cap_shifts": 0
+    }
+  },
+  "cap_fallbacks": 0,
+  "by_family": {
+    "bosnia-republika-srpska-presidential-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.12249999999999998,
+        "fixed_constant_shift": 0.16259160976051823,
+        "original_prompt": 0.12249999999999998,
+        "original_prompt_cap_fallback": 0.12249999999999998
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.040091609760518246,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "brazil-copom-2026-11-04-rate-decision": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.03240000000000002,
+        "fixed_constant_shift": 0.022167708049610896,
+        "original_prompt": 0.03239999999999998,
+        "original_prompt_cap_fallback": 0.03239999999999998
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.010232291950389123,
+        "original_prompt": -4.163336342344337e-17,
+        "original_prompt_cap_fallback": -4.163336342344337e-17
+      }
+    },
+    "british-columbia-general-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.015625,
+        "fixed_constant_shift": 0.010446818794426055,
+        "original_prompt": 0.015625,
+        "original_prompt_cap_fallback": 0.015625
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.0051781812055739455,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "canada-euro-area-october-2026-inflation-comparison": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.000225,
+        "fixed_constant_shift": 0.000351591531582872,
+        "original_prompt": 0.00022500000000000013,
+        "original_prompt_cap_fallback": 0.00022500000000000013
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.00012659153158287202,
+        "original_prompt": 1.3552527156068805e-19,
+        "original_prompt_cap_fallback": 1.3552527156068805e-19
+      }
+    },
+    "cape-verde-presidential-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.0009000000000000016,
+        "fixed_constant_shift": 0.0005786031200180228,
+        "original_prompt": 0.0009000000000000082,
+        "original_prompt_cap_fallback": 0.0009000000000000082
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.00032139687998197883,
+        "original_prompt": 6.613633252161577e-18,
+        "original_prompt_cap_fallback": 6.613633252161577e-18
+      }
+    },
+    "epstein-files-transparency-act-ii-discharge-petition-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.2916,
+        "fixed_constant_shift": 0.23361932465708113,
+        "original_prompt": 0.2916,
+        "original_prompt_cap_fallback": 0.2916
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.0579806753429189,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "estonia-presidential-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.002025000000000004,
+        "fixed_constant_shift": 0.0013098738774556453,
+        "original_prompt": 0.002025000000000004,
+        "original_prompt_cap_fallback": 0.002025000000000004
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.0007151261225443585,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "french-socialist-presidential-primary-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.021025000000000005,
+        "fixed_constant_shift": 0.014175139367920673,
+        "original_prompt": 0.021024999999999974,
+        "original_prompt_cap_fallback": 0.021024999999999974
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.006849860632079333,
+        "original_prompt": -3.122502256758253e-17,
+        "original_prompt_cap_fallback": -3.122502256758253e-17
+      }
+    },
+    "hannover-mayoral-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.09610000000000003,
+        "fixed_constant_shift": 0.06950761507989675,
+        "original_prompt": 0.09610000000000003,
+        "original_prompt_cap_fallback": 0.09610000000000003
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.026592384920103282,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "house-republican-leadership-election-120th-congress": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.10562499999999997,
+        "fixed_constant_shift": 0.0768960387969481,
+        "original_prompt": 0.10562499999999997,
+        "original_prompt_cap_fallback": 0.10562499999999997
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.028728961203051864,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "japan-singapore-october-2026-inflation-comparison": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.33062499999999995,
+        "fixed_constant_shift": 0.2691652011436151,
+        "original_prompt": 0.33062499999999995,
+        "original_prompt_cap_fallback": 0.33062499999999995
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.06145979885638486,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "johannesburg-mayor-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.02560000000000001,
+        "fixed_constant_shift": 0.01736847736014116,
+        "original_prompt": 0.02560000000000001,
+        "original_prompt_cap_fallback": 0.02560000000000001
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.008231522639858851,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "lmarena-leader-november-23-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 2.5000000000000045e-05,
+        "fixed_constant_shift": 1.5909360533045238e-05,
+        "original_prompt": 2.4999999999998934e-05,
+        "original_prompt_cap_fallback": 2.4999999999998934e-05
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -9.090639466954807e-06,
+        "original_prompt": -1.111307226797642e-18,
+        "original_prompt_cap_fallback": -1.111307226797642e-18
+      }
+    },
+    "navajo-nation-presidential-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.4760999999999999,
+        "fixed_constant_shift": 0.5422216771680395,
+        "original_prompt": 0.4760999999999999,
+        "original_prompt_cap_fallback": 0.4760999999999999
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06612167716803957,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "ontario-liberal-leadership-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.6241000000000001,
+        "fixed_constant_shift": 0.6809412552577989,
+        "original_prompt": 0.6241000000000001,
+        "original_prompt_cap_fallback": 0.6241000000000001
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.05684125525779882,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "prague-mayoral-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.3481000000000001,
+        "fixed_constant_shift": 0.2853567288297423,
+        "original_prompt": 0.3481000000000001,
+        "original_prompt_cap_fallback": 0.3481000000000001
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.0627432711702578,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "spacex-starship-flight-15-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.060024999999999995,
+        "fixed_constant_shift": 0.04221732841163029,
+        "original_prompt": 0.06002500000000005,
+        "original_prompt_cap_fallback": 0.06002500000000005
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.017807671588369704,
+        "original_prompt": 5.551115123125783e-17,
+        "original_prompt_cap_fallback": 5.551115123125783e-17
+      }
+    },
+    "spain-general-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.065025,
+        "fixed_constant_shift": 0.04593008057573326,
+        "original_prompt": 0.065025,
+        "original_prompt_cap_fallback": 0.065025
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.01909491942426674,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "switzerland-federal-referendums-november-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.22089999999999999,
+        "fixed_constant_shift": 0.171458179234756,
+        "original_prompt": 0.22089999999999999,
+        "original_prompt_cap_fallback": 0.22089999999999999
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.04944182076524398,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "tasmania-huon-valley-mayoral-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.41602500000000003,
+        "fixed_constant_shift": 0.34986160463954763,
+        "original_prompt": 0.41602500000000003,
+        "original_prompt_cap_fallback": 0.41602500000000003
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.0661633953604524,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "us-conference-board-lei-october-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.33062499999999995,
+        "fixed_constant_shift": 0.3960378363491611,
+        "original_prompt": 0.33062499999999995,
+        "original_prompt_cap_fallback": 0.33062499999999995
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06541283634916117,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "us-entity-list-megaspeed-speedmatrix-november-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.21622499999999997,
+        "fixed_constant_shift": 0.16745338034076418,
+        "original_prompt": 0.21622499999999997,
+        "original_prompt_cap_fallback": 0.21622499999999997
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.04877161965923579,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "us-private-data-center-construction-2026": {
+      "questions": 2,
+      "brier": {
+        "raw_crowd": 0.46581249999999996,
+        "fixed_constant_shift": 0.4019120027045656,
+        "original_prompt": 0.46581249999999996,
+        "original_prompt_cap_fallback": 0.46581249999999996
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.06390049729543434,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    },
+    "victoria-state-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.0030250000000000055,
+        "fixed_constant_shift": 0.0019647706024882054,
+        "original_prompt": 0.003024999999999993,
+        "original_prompt_cap_fallback": 0.003024999999999993
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.0010602293975118002,
+        "original_prompt": -1.2576745200831851e-17,
+        "original_prompt_cap_fallback": -1.2576745200831851e-17
+      }
+    },
+    "yokohama-mayoral-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.022500000000000006,
+        "fixed_constant_shift": 0.015201381112085013,
+        "original_prompt": 0.022500000000000006,
+        "original_prompt_cap_fallback": 0.022500000000000006
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.007298618887914993,
+        "original_prompt": 0.0,
+        "original_prompt_cap_fallback": 0.0
+      }
+    }
+  }
+}
