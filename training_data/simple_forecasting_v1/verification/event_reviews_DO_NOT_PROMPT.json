@@ -52903,5 +52903,152 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXSWISSNOVREF-26NOV29-WARACT",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "f5f5c57ec69c421f6842e2910ddd50f2b901216cd0a1d4c74d608237501d584c",
+    "criteria_sha256": "f5dc75508a2f5bfa0545aec8acd7ff2af8820fbf59c044f32455ea8356b858c6",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-29T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "Swissinfo reported that 54.3% accepted the amendment on November 29. Kalshi finalized Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c28dcfe26d8f",
+        "source_url": "https://www.swissinfo.ch/eng/votes/swiss-to-vote-on-loosening-arms-export-restrictions/92174364",
+        "payload_file": "work/simple_forecasting/verification_sources/c28dcfe26d8ff24fca8b916e654310e4597d720d50186d2fdf09ccf41a6039db.bin",
+        "payload_sha256": "c28dcfe26d8ff24fca8b916e654310e4597d720d50186d2fdf09ccf41a6039db",
+        "retrieved_at_utc": "2026-11-30T07:15:22.703670+00:00",
+        "support_quotes": [
+          "October 7, 2026",
+          "easing the export rules for war materiel"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.swissinfo.ch/eng/votes/swiss-to-vote-on-loosening-arms-export-restrictions/92174364",
+        "publication_date_quote": "October 7, 2026",
+        "available_at_utc": "2026-10-08T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Swissinfo reported in October that Swiss voters would decide on November 29 whether to relax war materiel export restrictions. Opponents had forced a referendum on the amendment.",
+        "source_ids": [
+          "fetched-c28dcfe26d8f"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-1edc4299bf3f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSWISSNOVREF-26NOV29-WARACT",
+        "payload_file": "work/simple_forecasting/verification_sources/1edc4299bf3f508f6e3744ae83493118aabaee22475077ff857cadbe392c976d.bin",
+        "payload_sha256": "1edc4299bf3f508f6e3744ae83493118aabaee22475077ff857cadbe392c976d",
+        "retrieved_at_utc": "2026-11-30T07:15:19.111445+00:00",
+        "support_quotes": [
+          "KXSWISSNOVREF-26NOV29-WARACT",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b1a673495378",
+        "source_url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538",
+        "payload_file": "work/simple_forecasting/verification_sources/b1a673495378db6ef4c1c0890a8f69ef9255e8b14a077cac703595a888f4d3cb.bin",
+        "payload_sha256": "b1a673495378db6ef4c1c0890a8f69ef9255e8b14a077cac703595a888f4d3cb",
+        "retrieved_at_utc": "2026-11-30T07:15:23.065905+00:00",
+        "support_quotes": [
+          "November 29, 2026",
+          "accepted by 54.3% of voters"
+        ]
+      }
+    ],
+    "verified_background": "Swissinfo reported in October that Swiss voters would decide on November 29 whether to relax war materiel export restrictions. Opponents had forced a referendum on the amendment. [fetched-c28dcfe26d8f]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCAPEVERDEPRES-26NOV15-PAICV",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fd67a79bf3ffaad53c7d6d7641a19bb1644cf2f08df265d23930edfea3804359",
+    "criteria_sha256": "f74f832bf7f0b6b47fff1144380296e88122849a768ad42af3562419085eb8ca",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-15T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "Cape Verde’s official bulletin recorded José Maria Neves with 63.96% in the presidential election. The PAICV-backed candidate’s victory agrees with native settlement.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-11589fe0b34d",
+        "source_url": "https://boe.incv.cv/Bulletins/Download/34126",
+        "payload_file": "work/simple_forecasting/verification_sources/11589fe0b34d25b860d56aded15e7f35af9f295a3b064ad1d6fa41b92374e173.bin",
+        "payload_sha256": "11589fe0b34d25b860d56aded15e7f35af9f295a3b064ad1d6fa41b92374e173",
+        "retrieved_at_utc": "2026-11-30T07:16:07.409445+00:00",
+        "support_quotes": [
+          "30 de julho de 2026",
+          "15 de novembro de 2026 a realização do primeiro sufrágio"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://boe.incv.cv/Bulletins/Download/34126",
+        "publication_date_quote": "30 de julho de 2026",
+        "available_at_utc": "2026-07-31T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Cape Verde’s July presidential decree scheduled the first round of the presidential election for November 15, 2026.",
+        "source_ids": [
+          "fetched-11589fe0b34d"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e132ae776b39",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCAPEVERDEPRES-26NOV15-PAICV",
+        "payload_file": "work/simple_forecasting/verification_sources/e132ae776b3948410767a175fca8bea2e77c3bfa9f20477caea6fb75e5ebc01b.bin",
+        "payload_sha256": "e132ae776b3948410767a175fca8bea2e77c3bfa9f20477caea6fb75e5ebc01b",
+        "retrieved_at_utc": "2026-11-30T07:15:23.640393+00:00",
+        "support_quotes": [
+          "KXCAPEVERDEPRES-26NOV15-PAICV",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-749f8277af8d",
+        "source_url": "https://boe.incv.cv/Bulletins/Download/34261",
+        "payload_file": "work/simple_forecasting/verification_sources/749f8277af8d02a574a64b3a7d33030a888f4b90c16c10b688161707f3a228be.bin",
+        "payload_sha256": "749f8277af8d02a574a64b3a7d33030a888f4b90c16c10b688161707f3a228be",
+        "retrieved_at_utc": "2026-11-30T07:16:07.917673+00:00",
+        "support_quotes": [
+          "63,96%",
+          "José Maria"
+        ]
+      },
+      {
+        "source_id": "fetched-27c36cc33204",
+        "source_url": "https://apnews.com/article/802ba8d137d2cb30f96eca659a4167f6",
+        "payload_file": "work/simple_forecasting/verification_sources/27c36cc33204d80ee37895b4309bf772211a667e1240e3778dee2a3612c001fb.bin",
+        "payload_sha256": "27c36cc33204d80ee37895b4309bf772211a667e1240e3778dee2a3612c001fb",
+        "retrieved_at_utc": "2026-11-30T07:16:08.488002+00:00",
+        "support_quotes": [
+          "African Party for the Independence of Cape Verde",
+          "has been reelected"
+        ]
+      }
+    ],
+    "verified_background": "Cape Verde’s July presidential decree scheduled the first round of the presidential election for November 15, 2026. [fetched-11589fe0b34d]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
