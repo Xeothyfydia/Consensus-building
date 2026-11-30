@@ -52337,5 +52337,231 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXJPSGINFL-26NOV24-JPVSG",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0661260862c8cee25ec7ba38e9f91eaf3816e03f05f1bc077cbfd5959e3f8f79",
+    "criteria_sha256": "9a7ce50449700a92cec93e9577a455044f70cf4a002ee78e89dd04150d6beb17",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-19T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The Japanese national all-items figure was 2.3% year over year, above Singapore’s 1.9%. Both October releases corroborate the native Yes settlement.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-948b9f4da82c",
+        "source_url": "https://www.singstat.gov.sg/news/singapore-consumer-price-index-sep2026",
+        "payload_file": "work/simple_forecasting/verification_sources/948b9f4da82cb8b0b242de95190bb519f608b2a5489e500632d59ae1731e2375.bin",
+        "payload_sha256": "948b9f4da82cb8b0b242de95190bb519f608b2a5489e500632d59ae1731e2375",
+        "retrieved_at_utc": "2026-11-30T01:35:52.771696+00:00",
+        "support_quotes": [
+          "23 Oct 2026",
+          "2.2% y-o-y in Sep 2026"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.singstat.gov.sg/news/singapore-consumer-price-index-sep2026",
+        "publication_date_quote": "23 Oct 2026",
+        "available_at_utc": "2026-10-24T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Statistics Singapore reported that its all-items CPI inflation was 2.2% year over year in September, down from 2.3% in August.",
+        "source_ids": [
+          "fetched-948b9f4da82c"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7b63699897a1",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXJPSGINFL-26NOV24-JPVSG",
+        "payload_file": "work/simple_forecasting/verification_sources/7b63699897a1f02c5680ce510ee1fc4287460c389bd49299115c48f941cb1f1d.bin",
+        "payload_sha256": "7b63699897a1f02c5680ce510ee1fc4287460c389bd49299115c48f941cb1f1d",
+        "retrieved_at_utc": "2026-11-30T01:35:51.690239+00:00",
+        "support_quotes": [
+          "KXJPSGINFL-26NOV24-JPVSG",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-aaee8d56c3b4",
+        "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf?period=2026-10",
+        "payload_file": "work/simple_forecasting/verification_sources/aaee8d56c3b468808a4c5e6001a6e84b89345133eab78f9982b94883f0b695e6.bin",
+        "payload_sha256": "aaee8d56c3b468808a4c5e6001a6e84b89345133eab78f9982b94883f0b695e6",
+        "retrieved_at_utc": "2026-11-30T01:35:54.500113+00:00",
+        "support_quotes": [
+          "11 月 20 日",
+          "2.3％の 上昇"
+        ]
+      },
+      {
+        "source_id": "fetched-d094aade6a7f",
+        "source_url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-october-2026/",
+        "payload_file": "work/simple_forecasting/verification_sources/d094aade6a7f74e264ade9ce0126bca1f45916908db94403e7f9fd31fb6bfd36.bin",
+        "payload_sha256": "d094aade6a7f74e264ade9ce0126bca1f45916908db94403e7f9fd31fb6bfd36",
+        "retrieved_at_utc": "2026-11-30T01:35:54.830787+00:00",
+        "support_quotes": [
+          "23 November 2026",
+          "slowed to 1.9% y-o-y"
+        ]
+      }
+    ],
+    "verified_background": "Statistics Singapore reported that its all-items CPI inflation was 2.2% year over year in September, down from 2.3% in August. [fetched-948b9f4da82c]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXLLM1-26NOV23-GOOG",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "2a8d6c28d8cbdbde2063558cdf96575ca69b886d6f5a9f8ed391134acfcf8bad",
+    "criteria_sha256": "f486cb4c32549901d83d6d4c00d38e1f62e6c7b5890ff1d25888c84cf51f9202",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-22T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "The archived style-control-off Text Arena snapshot shows Google’s Gemini 4 Carbon (High) at rank 1 on the published November 22 board. The native November 23 contract settled Yes.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-fa38c1840429",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+        "payload_file": "work/simple_forecasting/verification_sources/fa38c1840429ffe6dad9a0b09820ddb23bb39bf454c19adb7d810b906b231da7.bin",
+        "payload_sha256": "fa38c1840429ffe6dad9a0b09820ddb23bb39bf454c19adb7d810b906b231da7",
+        "retrieved_at_utc": "2026-11-30T01:35:59.846854+00:00",
+        "support_quotes": [
+          "Nov 10, 2026",
+          "Gemini 4 Carbon is now available"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+        "publication_date_quote": "Nov 10, 2026",
+        "available_at_utc": "2026-11-11T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Google announced Gemini 4 Carbon on November 10 and made it available to developers and consumers.",
+        "source_ids": [
+          "fetched-fa38c1840429"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-657364b494e3",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXLLM1-26NOV23-GOOG",
+        "payload_file": "work/simple_forecasting/verification_sources/657364b494e3b71af526c457e84f8c1f824ec4714019486032841e473779a35d.bin",
+        "payload_sha256": "657364b494e3b71af526c457e84f8c1f824ec4714019486032841e473779a35d",
+        "retrieved_at_utc": "2026-11-30T01:35:58.919512+00:00",
+        "support_quotes": [
+          "KXLLM1-26NOV23-GOOG",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-08d4f4fe0fb0",
+        "source_url": "https://chatjudge.ai/benchmarks/chat/lmarena-text/snapshots/2026-11-22",
+        "payload_file": "work/simple_forecasting/verification_sources/08d4f4fe0fb0f71c7a6f9990611bc0daa608b59b270b9eb61de17ac05211be45.bin",
+        "payload_sha256": "08d4f4fe0fb0f71c7a6f9990611bc0daa608b59b270b9eb61de17ac05211be45",
+        "retrieved_at_utc": "2026-11-30T01:36:00.384969+00:00",
+        "support_quotes": [
+          "style control off",
+          "Gemini 4 Carbon (High)"
+        ]
+      }
+    ],
+    "verified_background": "Google announced Gemini 4 Carbon on November 10 and made it available to developers and consumers. [fetched-fa38c1840429]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCANEUINFL-26NOV16-CANVEU",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "acf2d6491139d20394743c263d2bccf42b9759a0ccc9be69c31f8503d8267dec",
+    "criteria_sha256": "86db4db13da1ead6e55a11cd8e570bd3d55c3ced7c5270851814e58e990d6c49",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-16T00:00:00Z",
+    "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
+    "outcome_explanation": "Statistics Canada reported October all-items CPI inflation of 3.1%; Eurostat’s full release reported euro-area annual HICP inflation of 4.0%. The contract finalized No.",
+    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-0956d5c57b75",
+        "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-16102026-ap",
+        "payload_file": "work/simple_forecasting/verification_sources/0956d5c57b754e429d57fd3cf3530147ed7356bf88a9c80bbcd3d36816ad0f8b.bin",
+        "payload_sha256": "0956d5c57b754e429d57fd3cf3530147ed7356bf88a9c80bbcd3d36816ad0f8b",
+        "retrieved_at_utc": "2026-11-30T01:35:58.161580+00:00",
+        "support_quotes": [
+          "16 October 2026",
+          "Annual inflation up to 3.8% in the euro area"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-16102026-ap",
+        "publication_date_quote": "16 October 2026",
+        "available_at_utc": "2026-10-17T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Eurostat reported that euro area annual inflation reached 3.8% in September.",
+        "source_ids": [
+          "fetched-0956d5c57b75"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ba57960694b8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCANEUINFL-26NOV16-CANVEU",
+        "payload_file": "work/simple_forecasting/verification_sources/ba57960694b8227109a98cc93b23031e06be5e3e17e84e181a0709285e961dd0.bin",
+        "payload_sha256": "ba57960694b8227109a98cc93b23031e06be5e3e17e84e181a0709285e961dd0",
+        "retrieved_at_utc": "2026-11-30T01:35:55.510071+00:00",
+        "support_quotes": [
+          "KXCANEUINFL-26NOV16-CANVEU",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-1c23c21eab63",
+        "source_url": "https://www.statcan.gc.ca/o1/en/plus/9406-weekly-review-november-16-20-2026",
+        "payload_file": "work/simple_forecasting/verification_sources/1c23c21eab633602689d09b60adc89ffa15fc071c6038b880fd463f958b0e064.bin",
+        "payload_sha256": "1c23c21eab633602689d09b60adc89ffa15fc071c6038b880fd463f958b0e064",
+        "retrieved_at_utc": "2026-11-30T01:36:34.320819+00:00",
+        "support_quotes": [
+          "November 16 to 20, 2026",
+          "rose 3.1% year over year in October"
+        ]
+      },
+      {
+        "source_id": "fetched-109f2a28e021",
+        "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap",
+        "payload_file": "work/simple_forecasting/verification_sources/109f2a28e021615ea4a9255219c75bb737ed482d3f0d7ef6d8f2f4c7a6c23b9e.bin",
+        "payload_sha256": "109f2a28e021615ea4a9255219c75bb737ed482d3f0d7ef6d8f2f4c7a6c23b9e",
+        "retrieved_at_utc": "2026-11-30T01:36:37.671769+00:00",
+        "support_quotes": [
+          "18 November 2026",
+          "annual inflation rate was 4.0 % in October 2026"
+        ]
+      }
+    ],
+    "verified_background": "Eurostat reported that euro area annual inflation reached 3.8% in September. [fetched-0956d5c57b75]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
