@@ -55320,5 +55320,911 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXCBDSA-26NOV19-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4cd78c1d8f424f15b8b064a95e7c86397fa55ed1a053b0501f61fc2b84c2f803",
+    "criteria_sha256": "5002b55459fb24104fe587de798d5ca1dd27ecdc708dbcfb3366ed09b83f0dc5",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-19T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as Yes after the SARB maintained its policy rate at the November 2026 meeting.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the prevailing policy rate and leadership.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-1560739-1367813847",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1367813847&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/6f49d7738110a83273f175aa882df54e51e4236995b5eb72d7a52aa8428b4aee.bin",
+        "payload_sha256": "6f49d7738110a83273f175aa882df54e51e4236995b5eb72d7a52aa8428b4aee",
+        "retrieved_at_utc": "2026-11-30T09:44:14.514320+00:00",
+        "support_quotes": [
+          "borrowing_rate = 6.75%",
+          "Sarb holds rate steady at 6.75%"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "South African Reserve Bank",
+        "wiki_page_id": 1560739,
+        "wiki_revision_id": 1367813847,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "1560739",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1367813847"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The South African Reserve Bank, led by Governor Lesetja Kganyago, held its repo rate steady at 6.75% in March 2026.",
+        "source_ids": [
+          "wiki-1560739-1367813847"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-17d9de84bef2",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDSA-26NOV19-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/17d9de84bef2e19ab3f99abbe1a645fef6285186bb5cd83a7cfb89547111762f.bin",
+        "payload_sha256": "17d9de84bef2e19ab3f99abbe1a645fef6285186bb5cd83a7cfb89547111762f",
+        "retrieved_at_utc": "2026-11-30T09:44:09.035180+00:00",
+        "support_quotes": [
+          "KXCBDSA-26NOV19-HOLD",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The South African Reserve Bank, led by Governor Lesetja Kganyago, held its repo rate steady at 6.75% in March 2026. [wiki-1560739-1367813847]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCBDINDONESIA-26NOV18-HOLD",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "76a3ed98c3c713a24db94d9b1b58d8f69727248e2732009c8d588fe8c87e6f90",
+    "criteria_sha256": "bd8b92a7d6cd5a01d825d83b425ab55a0e7106c53c5d146ff134bd2578610643",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-18T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: Bank Indonesia did not maintain its rate at the November 2026 Board of Governors meeting.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the leadership change at the central bank; the decision itself is a scheduled policy event.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-5044785-1379974829",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379974829&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/21c8f031c9a467a4b62a11bdf43191be20f7fae8950da53875d3c2930f9b87b8.bin",
+        "payload_sha256": "21c8f031c9a467a4b62a11bdf43191be20f7fae8950da53875d3c2930f9b87b8",
+        "retrieved_at_utc": "2026-11-30T10:09:03.215682+00:00",
+        "support_quotes": [
+          "DPR Setujui Usulan Prabowo, Destry Damayanti Terpilih Jadi Gubernur BI",
+          "executive = [[Destry Damayanti]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Bank Indonesia",
+        "wiki_page_id": 5044785,
+        "wiki_revision_id": 1379974829,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "5044785",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379974829"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "In August 2026 Indonesia's House approved President Prabowo's proposal and Destry Damayanti was elected Governor of Bank Indonesia.",
+        "source_ids": [
+          "wiki-5044785-1379974829"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-2ace0ce5924f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCBDINDONESIA-26NOV18-HOLD",
+        "payload_file": "work/simple_forecasting/verification_sources/2ace0ce5924ff121178e468b1aba750e9fdea95cf62d17918ee8c5836eee0a21.bin",
+        "payload_sha256": "2ace0ce5924ff121178e468b1aba750e9fdea95cf62d17918ee8c5836eee0a21",
+        "retrieved_at_utc": "2026-11-30T10:08:31.451247+00:00",
+        "support_quotes": [
+          "KXCBDINDONESIA-26NOV18-HOLD",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "In August 2026 Indonesia's House approved President Prabowo's proposal and Destry Damayanti was elected Governor of Bank Indonesia. [wiki-5044785-1379974829]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXPOWERKWH-26NOV10-T19.2",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "e05f755395f6ba4adb0f1f680068f42dcd11db88425b417efaf3baa74d3f4967",
+    "criteria_sha256": "d75f55d1f6893314956d81b3cca793330285b8beb2c06deb7f2de119cccaf0e7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-10T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: the BLS US city average electricity price for October 2026 was 19.2 cents per kWh or less.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the recent electricity price trend; the monthly average price is a structural indicator.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-83393249-1383564314",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1383564314&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/271313090d9d8c8661d5d5851c327c1d45e21e1a0d69c81c2a6a025991c6a3de.bin",
+        "payload_sha256": "271313090d9d8c8661d5d5851c327c1d45e21e1a0d69c81c2a6a025991c6a3de",
+        "retrieved_at_utc": "2026-11-30T09:46:03.290820+00:00",
+        "support_quotes": [
+          "Between 2020 and 2025, electricity bills rose 40%.",
+          "Communities near [[AI data center|AI data centers]] experience much higher electricity prices."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "United States affordability crisis",
+        "wiki_page_id": 83393249,
+        "wiki_revision_id": 1383564314,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "83393249",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1383564314"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "US utility costs have risen sharply in the 2020s; electricity bills rose 40% between 2020 and 2025, with higher prices reported near AI data centers.",
+        "source_ids": [
+          "wiki-83393249-1383564314"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-dfc10b65e56f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXPOWERKWH-26NOV10-T19.2",
+        "payload_file": "work/simple_forecasting/verification_sources/dfc10b65e56f8f879f3603333610d0519b58722b697771118468c935ee323445.bin",
+        "payload_sha256": "dfc10b65e56f8f879f3603333610d0519b58722b697771118468c935ee323445",
+        "retrieved_at_utc": "2026-11-30T09:45:08.340769+00:00",
+        "support_quotes": [
+          "KXPOWERKWH-26NOV10-T19.2",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "US utility costs have risen sharply in the 2020s; electricity bills rose 40% between 2020 and 2025, with higher prices reported near AI data centers. [wiki-83393249-1383564314]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXVHAPRPOTUS-26NOV13-B38.5",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "fdf8814e5c717b0fd8d7c33d2d26be83527d1de96515837f925306d363c2938f",
+    "criteria_sha256": "a55a408dac1a77e7019ef70150e0bdb4a479b83761c36500c9fef49cca19c2c4",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-13T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as Yes: VoteHub's approval average for Trump was between 38.4% and 38.6% at 10 AM ET on Nov 13, 2026.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies contemporaneous aggregator approval levels.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-78968690-1384844738",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1384844738&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/4b8bc4ba2c569994db8f999976ac9cd2062e6d3907bce2bb4582383c1b8e4766.bin",
+        "payload_sha256": "4b8bc4ba2c569994db8f999976ac9cd2062e6d3907bce2bb4582383c1b8e4766",
+        "retrieved_at_utc": "2026-11-30T09:48:05.594652+00:00",
+        "support_quotes": [
+          "Decision Desk HQ] |November 1, 2026 | 38.5%",
+          "Real Clear Politics] |November 1, 2026 | 39.0%"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Opinion polling on the second Trump presidency",
+        "wiki_page_id": 78968690,
+        "wiki_revision_id": 1384844738,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "78968690",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1384844738"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "As of November 1, 2026, polling aggregators put Trump's approval near 38-39%: Decision Desk HQ 38.5%, Real Clear Politics 39.0%, Ballotpedia and NBC News 38.0%.",
+        "source_ids": [
+          "wiki-78968690-1384844738"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e489cb21c3da",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXVHAPRPOTUS-26NOV13-B38.5",
+        "payload_file": "work/simple_forecasting/verification_sources/e489cb21c3dafa21f165f99832836f741a7b61d8b3d859827eb9a60d006ed3b7.bin",
+        "payload_sha256": "e489cb21c3dafa21f165f99832836f741a7b61d8b3d859827eb9a60d006ed3b7",
+        "retrieved_at_utc": "2026-11-30T09:47:07.223057+00:00",
+        "support_quotes": [
+          "KXVHAPRPOTUS-26NOV13-B38.5",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "As of November 1, 2026, polling aggregators put Trump's approval near 38-39%: Decision Desk HQ 38.5%, Real Clear Politics 39.0%, Ballotpedia and NBC News 38.0%. [wiki-78968690-1384844738]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPOT-26OCTMAU-790000000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "98bf65499bb64327f56fe8fe085d65f21ba3bd3a29765be93dd8421c3c4a66c2",
+    "criteria_sha256": "a97fccd475e5b27dbe1539e3baac24ce3243c9b4307c1257230585053bc1b776",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-22T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: Spotify reported 790 million or fewer monthly active users for Q3 2026.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the prior-quarter user base and growth trend.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-20148343-1380882052",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1380882052&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f0dcec3a8e263c5b3f26726339f39835f7d86de65bb57215ab397062ea8d6f5a.bin",
+        "payload_sha256": "f0dcec3a8e263c5b3f26726339f39835f7d86de65bb57215ab397062ea8d6f5a",
+        "retrieved_at_utc": "2026-11-30T09:55:01.826928+00:00",
+        "support_quotes": [
+          "'''Total ({{abbr|MAU|monthly active users}})''': 777 million",
+          "290 million Premium subscribers and 751 million monthly active users"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Spotify",
+        "wiki_page_id": 20148343,
+        "wiki_revision_id": 1380882052,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "20148343",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1380882052"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Spotify reported 777 million monthly active users (494 million free, 300 million paying) as of June 30, 2026, up from 751 million at the end of 2025.",
+        "source_ids": [
+          "wiki-20148343-1380882052"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7e43d1e84b63",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPOT-26OCTMAU-790000000",
+        "payload_file": "work/simple_forecasting/verification_sources/7e43d1e84b635e9b4dc98ded433dec36fa5a5fad6b0288cc42221bdb39351d40.bin",
+        "payload_sha256": "7e43d1e84b635e9b4dc98ded433dec36fa5a5fad6b0288cc42221bdb39351d40",
+        "retrieved_at_utc": "2026-11-30T09:53:07.567069+00:00",
+        "support_quotes": [
+          "KXSPOT-26OCTMAU-790000000",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "Spotify reported 777 million monthly active users (494 million free, 300 million paying) as of June 30, 2026, up from 751 million at the end of 2025. [wiki-20148343-1380882052]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXRDDT-26OCTDAU-134000000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "88687051c73de483e6a0a0b486a64c71c86c1565d82e7f78b5011ab6e82c2af0",
+    "criteria_sha256": "fae6cb3ca1cac6d634a851b19f368cb79314ef1ff4d3c31420fdb57d386e836f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-29T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: Reddit reported 134 million or fewer daily active uniques for Q3 2026.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the platform's recent user base; the quarterly figure is a structural indicator.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-3829005-1381843935",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1381843935&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/2ee9ac1c8257b1d76252fbc50bfd1670e20774ab4a872fc72c1a6bcc1803e3fe.bin",
+        "payload_sha256": "2ee9ac1c8257b1d76252fbc50bfd1670e20774ab4a872fc72c1a6bcc1803e3fe",
+        "retrieved_at_utc": "2026-11-30T09:55:05.382587+00:00",
+        "support_quotes": [
+          "num_users = 121.4 million [[daily active users|DAU]] (2025)"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Reddit",
+        "wiki_page_id": 3829005,
+        "wiki_revision_id": 1381843935,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "3829005",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1381843935"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Reddit reported 121.4 million daily active users in 2025.",
+        "source_ids": [
+          "wiki-3829005-1381843935"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b55129050078",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXRDDT-26OCTDAU-134000000",
+        "payload_file": "work/simple_forecasting/verification_sources/b55129050078ff4e9f98c47111fc947d196789e7467db0520606ce7a0cce3063.bin",
+        "payload_sha256": "b55129050078ff4e9f98c47111fc947d196789e7467db0520606ce7a0cce3063",
+        "retrieved_at_utc": "2026-11-30T09:55:03.983310+00:00",
+        "support_quotes": [
+          "KXRDDT-26OCTDAU-134000000",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "Reddit reported 121.4 million daily active users in 2025. [wiki-3829005-1381843935]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXCRWV-26NOVCENTERS-55",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a4693e471e923f6a24a448ac408b1a510ca6b1a12bb8dac50b67e5570ed93ef5",
+    "criteria_sha256": "47e62a2711b28d8fcf6780dd88b5f28c3a541cb2a8d9ab6d5e6b1bcd3679e27f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-10T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: CoreWeave reported 55 or fewer data centers for Q3 2026.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the company's recent data-center count.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-77192694-1384096103",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1384096103&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/eb8caa195c411e5973ad0d93f00d6cf8c7103239ca82a7c21c588a0a92beaca1.bin",
+        "payload_sha256": "eb8caa195c411e5973ad0d93f00d6cf8c7103239ca82a7c21c588a0a92beaca1",
+        "retrieved_at_utc": "2026-11-30T09:57:02.002273+00:00",
+        "support_quotes": [
+          "As of 2026, the company operates 51 [[AI data center|AI data centers]]"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "CoreWeave",
+        "wiki_page_id": 77192694,
+        "wiki_revision_id": 1384096103,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "77192694",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1384096103"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "As of 2026 CoreWeave operates 51 AI data centers across North America and Europe.",
+        "source_ids": [
+          "wiki-77192694-1384096103"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-034668cc24ab",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXCRWV-26NOVCENTERS-55",
+        "payload_file": "work/simple_forecasting/verification_sources/034668cc24abb18f21f80ea7d7379a07beb6d4261fa235e38f8440acc5700de3.bin",
+        "payload_sha256": "034668cc24abb18f21f80ea7d7379a07beb6d4261fa235e38f8440acc5700de3",
+        "retrieved_at_utc": "2026-11-30T09:56:04.899655+00:00",
+        "support_quotes": [
+          "KXCRWV-26NOVCENTERS-55",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "As of 2026 CoreWeave operates 51 AI data centers across North America and Europe. [wiki-77192694-1384096103]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXUBER-26NOVTRIPS-4099999999.9999995",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d2e8ecbac2111043d5d2aacadd8485796d919a8f0ae850cbbc15489cdf388140",
+    "criteria_sha256": "36d39fcad423d519784dbb94a8b1d4f58476a5a4a25bdd0f110c6c0c28f22ed4",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-04T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: Uber reported 4.1 billion or fewer trips for Q3 2026.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the daily trip run-rate; the quarterly total is a structural indicator.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-722459-1382453321",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1382453321&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/a778dbe56c37e9ac3b69e9953933e0c0a859be58a28fcd04e80f7e4a059d7cce.bin",
+        "payload_sha256": "a778dbe56c37e9ac3b69e9953933e0c0a859be58a28fcd04e80f7e4a059d7cce",
+        "retrieved_at_utc": "2026-11-30T09:58:02.184944+00:00",
+        "support_quotes": [
+          "It coordinates an average of 42 million trips and delivery orders per day"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Uber",
+        "wiki_page_id": 722459,
+        "wiki_revision_id": 1382453321,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "722459",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1382453321"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Uber is the largest ridesharing company worldwide, with over 202 million monthly active users, and coordinates an average of 42 million trips and delivery orders per day.",
+        "source_ids": [
+          "wiki-722459-1382453321"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-4fa9aee22cf8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUBER-26NOVTRIPS-4099999999.9999995",
+        "payload_file": "work/simple_forecasting/verification_sources/4fa9aee22cf8ab36f5b087535d481132bd189136da7da85cc5f1c5bfcd69859e.bin",
+        "payload_sha256": "4fa9aee22cf8ab36f5b087535d481132bd189136da7da85cc5f1c5bfcd69859e",
+        "retrieved_at_utc": "2026-11-30T09:57:04.143137+00:00",
+        "support_quotes": [
+          "KXUBER-26NOVTRIPS-4099999999.9999995",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "Uber is the largest ridesharing company worldwide, with over 202 million monthly active users, and coordinates an average of 42 million trips and delivery orders per day. [wiki-722459-1382453321]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXNEWZEALANDPARLI-26DEC31-NAT",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "92e11fc364fa1da0bc87c1537b17ad9cb576342ea4a5b854925392c4816a20f8",
+    "criteria_sha256": "dd57f4b7a618c669fbeee125d790d1146f645066967c778b12edebb2f11362d7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-07T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: National did not win the most seats; Labour did.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-72702523-1383535242",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1383535242&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/5003e1a31a451ff0bf5da1583359e1deba9ac19183dc0ac77583afee0a10950e.bin",
+        "payload_sha256": "5003e1a31a451ff0bf5da1583359e1deba9ac19183dc0ac77583afee0a10950e",
+        "retrieved_at_utc": "2026-11-30T10:04:02.905606+00:00",
+        "support_quotes": [
+          "election_date = 7 November 2026",
+          "formed [[Sixth National Government of New Zealand|a coalition government]] with the [[ACT New Zealand|ACT]] and [[New Zealand First]] parties"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 New Zealand general election",
+        "wiki_page_id": 72702523,
+        "wiki_revision_id": 1383535242,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "72702523",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1383535242"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The 2026 New Zealand general election is scheduled for 7 November 2026.",
+        "source_ids": [
+          "wiki-72702523-1383535242"
+        ]
+      },
+      {
+        "text": "After the 2023 election, Christopher Luxon's centre-right National Party formed a coalition government with ACT and New Zealand First.",
+        "source_ids": [
+          "wiki-72702523-1383535242"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b9afaf2ec72f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNEWZEALANDPARLI-26DEC31-NAT",
+        "payload_file": "work/simple_forecasting/verification_sources/b9afaf2ec72ff65b4bfe4ed43ce467e2101f6a45e9440f0d62a94e176a6f7396.bin",
+        "payload_sha256": "b9afaf2ec72ff65b4bfe4ed43ce467e2101f6a45e9440f0d62a94e176a6f7396",
+        "retrieved_at_utc": "2026-11-30T10:03:13.058426+00:00",
+        "support_quotes": [
+          "KXNEWZEALANDPARLI-26DEC31-NAT",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "The 2026 New Zealand general election is scheduled for 7 November 2026. [wiki-72702523-1383535242]\n\nAfter the 2023 election, Christopher Luxon's centre-right National Party formed a coalition government with ACT and New Zealand First. [wiki-72702523-1383535242]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXISLEMINISTER-26SEP24-CTHO",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "80818dc5934f165ad05aa4f28fb09aa93a3f02ece3a1a79cd2e0da7c1c9a1fa1",
+    "criteria_sha256": "e06595705761f03d497e4e1fd09c49c1f9761dbebd89cae6f73a56977a88d0c1",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-13T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as Yes after Tynwald chose Chris Thomas as Chief Minister.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-79121635-1379258051",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379258051&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/83d3a789da10c8909406cd2ae55a397949b8805225c14b2310628d29ee903184.bin",
+        "payload_sha256": "83d3a789da10c8909406cd2ae55a397949b8805225c14b2310628d29ee903184",
+        "retrieved_at_utc": "2026-11-30T10:05:01.932596+00:00",
+        "support_quotes": [
+          "A general election was held on the [[Isle of Man]] on 24 September 2026.",
+          "before_election = [[Alfred Cannan]]",
+          "Chris Thomas]]*'''|votes2=1143|sc2=Re-elected"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 Manx general election",
+        "wiki_page_id": 79121635,
+        "wiki_revision_id": 1379258051,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79121635",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379258051"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A general election was held on the Isle of Man on 24 September 2026; the incumbent Chief Minister before the election was Alfred Cannan.",
+        "source_ids": [
+          "wiki-79121635-1379258051"
+        ]
+      },
+      {
+        "text": "Chris Thomas was re-elected in Douglas Central with 1,143 votes.",
+        "source_ids": [
+          "wiki-79121635-1379258051"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-ea1c02c7266f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXISLEMINISTER-26SEP24-CTHO",
+        "payload_file": "work/simple_forecasting/verification_sources/ea1c02c7266fc869fd97d42168d0d2154108454fe55921518c79f87878fe9719.bin",
+        "payload_sha256": "ea1c02c7266fc869fd97d42168d0d2154108454fe55921518c79f87878fe9719",
+        "retrieved_at_utc": "2026-11-30T10:04:05.055602+00:00",
+        "support_quotes": [
+          "KXISLEMINISTER-26SEP24-CTHO",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A general election was held on the Isle of Man on 24 September 2026; the incumbent Chief Minister before the election was Alfred Cannan. [wiki-79121635-1379258051]\n\nChris Thomas was re-elected in Douglas Central with 1,143 votes. [wiki-79121635-1379258051]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXBA-26OCTDELIV-161",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "885776c57a0c6d87f96fb8408e69e979a2570922596110b08e9897ae0b245054",
+    "criteria_sha256": "903dc29e7f23e4053f18dcc23ef5cb14820ef1ba87dc73221c9a9740ae73e1a2",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-13T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: Boeing reported 161 or fewer commercial deliveries for Q3 2026.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the delivery and backlog position of Boeing's main program; the quarterly count is a structural indicator.",
+    "context_coverage_level": "structural_indicator_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-32924090-1378984753",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1378984753&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/cdeca7125c5200d87e1423878f9e0152bf009ff0c7957289c38263223324a1da.bin",
+        "payload_sha256": "cdeca7125c5200d87e1423878f9e0152bf009ff0c7957289c38263223324a1da",
+        "retrieved_at_utc": "2026-11-30T10:06:07.836925+00:00",
+        "support_quotes": [
+          "Boeing has delivered 2,360{{nbsp}}aircraft and held orders for 4,846{{nbsp}}more.",
+          "the MAX&nbsp;10 has not yet received FAA certification"
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Boeing 737 MAX",
+        "wiki_page_id": 32924090,
+        "wiki_revision_id": 1378984753,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "32924090",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1378984753"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "As of June 2026 Boeing had delivered 2,360 737 MAX aircraft and held orders for 4,846 more; the MAX 10 had not yet received FAA certification.",
+        "source_ids": [
+          "wiki-32924090-1378984753"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-901edaed90d6",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXBA-26OCTDELIV-161",
+        "payload_file": "work/simple_forecasting/verification_sources/901edaed90d6875916160967325ce1632d315dc77f185cdef5ac894367d2e32e.bin",
+        "payload_sha256": "901edaed90d6875916160967325ce1632d315dc77f185cdef5ac894367d2e32e",
+        "retrieved_at_utc": "2026-11-30T10:06:04.345749+00:00",
+        "support_quotes": [
+          "KXBA-26OCTDELIV-161",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "As of June 2026 Boeing had delivered 2,360 737 MAX aircraft and held orders for 4,846 more; the MAX 10 had not yet received FAA certification. [wiki-32924090-1378984753]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXMAMDANIPOLL-26AUG13-AL64",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d0435d34b9a2cd43fba9b3b76dfb17146141d6258ebd36354f320de0dc953ca9",
+    "criteria_sha256": "a517042e91312c65ac9911241a035ac740d8e95a272414b5056f30ad3c66c481",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-09-23T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as No: Mamdani's NYC favorability in the first Siena poll released after Aug 13, 2026 was below 64%.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-81522901-1374635712",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1374635712&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/f566dfd7a51c8024f7da4c7d8da106b0736aef90e8fc713eab15278ac4126dbb.bin",
+        "payload_sha256": "f566dfd7a51c8024f7da4c7d8da106b0736aef90e8fc713eab15278ac4126dbb",
+        "retrieved_at_utc": "2026-11-30T10:07:10.860725+00:00",
+        "support_quotes": [
+          "In New York City, his favorability rating was 58-26%, up from 56-34%.",
+          "In August, his support was 47-44% in the state, and 69-24% in NYC."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Mayoralty of Zohran Mamdani",
+        "wiki_page_id": 81522901,
+        "wiki_revision_id": 1374635712,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "81522901",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1374635712"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "A Siena poll in June 2026 put NYC Mayor Zohran Mamdani's favorability in New York City at 58-26%, up from 56-34%.",
+        "source_ids": [
+          "wiki-81522901-1374635712"
+        ]
+      },
+      {
+        "text": "In August 2026 Siena found his support at 47-44% statewide and 69-24% in New York City.",
+        "source_ids": [
+          "wiki-81522901-1374635712"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3012112182ca",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXMAMDANIPOLL-26AUG13-AL64",
+        "payload_file": "work/simple_forecasting/verification_sources/3012112182ca0ffac8d8ef60cfe1d039ed553202c3006cdef32fcf4190a9a7f1.bin",
+        "payload_sha256": "3012112182ca0ffac8d8ef60cfe1d039ed553202c3006cdef32fcf4190a9a7f1",
+        "retrieved_at_utc": "2026-11-30T10:07:07.444578+00:00",
+        "support_quotes": [
+          "KXMAMDANIPOLL-26AUG13-AL64",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "A Siena poll in June 2026 put NYC Mayor Zohran Mamdani's favorability in New York City at 58-26%, up from 56-34%. [wiki-81522901-1374635712]\n\nIn August 2026 Siena found his support at 47-44% statewide and 69-24% in New York City. [wiki-81522901-1374635712]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXOMARVOTE-26",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "6e63f158381f3e35b89146ee948ecad1037863bb972f2734f8997b6c8d371b7a",
+    "criteria_sha256": "318741589c026be3edaf9521b98e35cf81ab62653e5ca6249fcab2142779c431",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-09T00:00:00Z",
+    "target_match_explanation": "The native contract names the same event, option and deadline as the frozen question; the full operative venue rules are retained.",
+    "outcome_explanation": "Kalshi finalized the contract as Yes after the House Clerk recorded a vote by Ilhan Omar before Dec 1, 2026.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revision supplies the scheduled date, contenders and prior results.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "wiki-51289996-1383879155",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1383879155&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/17278a611c4c7b54c469cf19fa12c72de3adc9769a17bb2d64388313740a38ee.bin",
+        "payload_sha256": "17278a611c4c7b54c469cf19fa12c72de3adc9769a17bb2d64388313740a38ee",
+        "retrieved_at_utc": "2026-11-30T10:11:10.655290+00:00",
+        "support_quotes": [
+          "On October 12, 2026, agents of the [[Homeland Security Investigations]] (HSI) unit executed a search warrant at Omar's DC home.",
+          "reported that the goal of the search was to build a case to denaturalize and deport Omar."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Ilhan Omar",
+        "wiki_page_id": 51289996,
+        "wiki_revision_id": 1383879155,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "51289996",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1383879155"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "On October 12, 2026, Homeland Security Investigations agents executed a search warrant at Rep. Ilhan Omar's DC home over alleged irregularities in her family's immigration paperwork; Omar called it an attempt to \"weaponize federal law enforcement\".",
+        "source_ids": [
+          "wiki-51289996-1383879155"
+        ]
+      },
+      {
+        "text": "On October 14, 2026, The Wall Street Journal reported that the goal of the search was to build a case to denaturalize and deport Omar.",
+        "source_ids": [
+          "wiki-51289996-1383879155"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8a9718ad0771",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXOMARVOTE-26",
+        "payload_file": "work/simple_forecasting/verification_sources/8a9718ad0771b83e16eb7a0833dd65088c54b8799816d3ad558fcd66de0ab40c.bin",
+        "payload_sha256": "8a9718ad0771b83e16eb7a0833dd65088c54b8799816d3ad558fcd66de0ab40c",
+        "retrieved_at_utc": "2026-11-30T10:11:09.216022+00:00",
+        "support_quotes": [
+          "KXOMARVOTE-26",
+          "finalized"
+        ]
+      }
+    ],
+    "verified_background": "On October 12, 2026, Homeland Security Investigations agents executed a search warrant at Rep. Ilhan Omar's DC home over alleged irregularities in her family's immigration paperwork; Omar called it an attempt to \"weaponize federal law enforcement\". [wiki-51289996-1383879155]\n\nOn October 14, 2026, The Wall Street Journal reported that the goal of the search was to build a case to denaturalize and deport Omar. [wiki-51289996-1383879155]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
