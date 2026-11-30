@@ -49945,5 +49945,1727 @@
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26OCT07-T283",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3bfc579324c0f47908f3df79cc8fca24e581e9183c71b6a146e125e408a2327b",
+    "criteria_sha256": "07b380754e60fcdb2b457caf91939d803d6ae2c621567258bf5895f4b267b1bc",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-07T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-10-07 reports 283.0 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-1b2496a0acb9",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_30/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/1b2496a0acb9a2e72d5cf73de8f5e37ea7e2c3b2d00553e64036354d54fa6382.bin",
+        "payload_sha256": "1b2496a0acb9a2e72d5cf73de8f5e37ea7e2c3b2d00553e64036354d54fa6382",
+        "retrieved_at_utc": "2026-11-27T06:20:47.669707+00:00",
+        "support_quotes": [
+          "Week Ending 9/25/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "283.8"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_09_30/pdf/table1.pdf",
+        "publication_date_quote": "Week Ending 9/25/2026",
+        "available_at_utc": "2026-10-01T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 283.8 million barrels for the week ending 2026-09-25.",
+        "source_ids": [
+          "fetched-1b2496a0acb9"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f4898fd92952",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26OCT07-T283",
+        "payload_file": "work/simple_forecasting/verification_sources/f4898fd92952066d34e89e2aa6d553cde6f1bebb32b02d18663cf8acd42328cb.bin",
+        "payload_sha256": "f4898fd92952066d34e89e2aa6d553cde6f1bebb32b02d18663cf8acd42328cb",
+        "retrieved_at_utc": "2026-11-30T00:54:17.886216+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26OCT07-T283",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-006cfe3a9d42",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_07/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/006cfe3a9d424f0f5dfebb0a70db09a7eb4b60e9519a96bacb3f659671025669.bin",
+        "payload_sha256": "006cfe3a9d424f0f5dfebb0a70db09a7eb4b60e9519a96bacb3f659671025669",
+        "retrieved_at_utc": "2026-11-30T00:54:17.685567+00:00",
+        "support_quotes": [
+          "Week Ending 10/2/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "283.0"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 283.8 million barrels for the week ending 2026-09-25. [fetched-1b2496a0acb9]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSPRLVL-26OCT14-T283",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "86c91885c006a2602f82e0258bc177227e18237b53096b12b6acee1a05d70f0b",
+    "criteria_sha256": "9e055e2d4d880d161d6e8dfbb03b8e84c784af2a02e1fef07a480d249d69440f",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-14T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The EIA archive for 2026-10-15 reports 283.0 million barrels in Table 1, Strategic Petroleum Reserve, Current Week. The value agrees with the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "primary_document_and_native_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-006cfe3a9d42",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_07/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/006cfe3a9d424f0f5dfebb0a70db09a7eb4b60e9519a96bacb3f659671025669.bin",
+        "payload_sha256": "006cfe3a9d424f0f5dfebb0a70db09a7eb4b60e9519a96bacb3f659671025669",
+        "retrieved_at_utc": "2026-11-30T00:54:17.685567+00:00",
+        "support_quotes": [
+          "Week Ending 10/2/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "283.0"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_07/pdf/table1.pdf",
+        "publication_date_quote": "Week Ending 10/2/2026",
+        "available_at_utc": "2026-10-08T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 283.0 million barrels for the week ending 2026-10-02.",
+        "source_ids": [
+          "fetched-006cfe3a9d42"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0fce85c8f982",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSPRLVL-26OCT14-T283",
+        "payload_file": "work/simple_forecasting/verification_sources/0fce85c8f982ac48185d8b65acd33df6c645f8678e9220c89196f07a3ea5ff39.bin",
+        "payload_sha256": "0fce85c8f982ac48185d8b65acd33df6c645f8678e9220c89196f07a3ea5ff39",
+        "retrieved_at_utc": "2026-11-30T00:54:18.532869+00:00",
+        "support_quotes": [
+          "KXSPRLVL-26OCT14-T283",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-fc46515c1127",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_10_15/pdf/table1.pdf",
+        "payload_file": "work/simple_forecasting/verification_sources/fc46515c11271410f21fc51cef3cf3d523ddadff31e6655a9b4a169f1629b9b4.bin",
+        "payload_sha256": "fc46515c11271410f21fc51cef3cf3d523ddadff31e6655a9b4a169f1629b9b4",
+        "retrieved_at_utc": "2026-11-27T06:20:45.293652+00:00",
+        "support_quotes": [
+          "Week Ending 10/9/2026",
+          "Strategic Petroleum Reserve (SPR)",
+          "283.0"
+        ]
+      }
+    ],
+    "verified_background": "The previous EIA Weekly Petroleum Status Report put Strategic Petroleum Reserve stocks at 283.0 million barrels for the week ending 2026-10-02. [fetched-006cfe3a9d42]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26NOV01-A2.35",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "a368667634a2578ff03ee68ab3e3f869d405e7836854ed81b387a048308b119b",
+    "criteria_sha256": "ffd1c949f3452dd2195d7d7164b191db3eb4d0066c7e891d0e34c36f9be73cb9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-01T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 15,786,723, for a daily average of 2,255,246.14. This agrees with the native No settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9f98e480fc8f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26NOV01-A2.35",
+        "payload_file": "work/simple_forecasting/verification_sources/9f98e480fc8f9c3b666d05604c9e0cdf72b4dd37cdd160fdf5a01f92ee6d47b3.bin",
+        "payload_sha256": "9f98e480fc8f9c3b666d05604c9e0cdf72b4dd37cdd160fdf5a01f92ee6d47b3",
+        "retrieved_at_utc": "2026-11-30T00:54:19.154686+00:00",
+        "support_quotes": [
+          "KXTSAW-26NOV01-A2.35",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2608778,1972890,2121934,2516359,2349091,1686878,2530793"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXTSAW-26OCT04-A2.40",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "0f9d4daa905a6beab070769a842ae2ef3fb0edd2173cb4d7e07c211bcc08fad3",
+    "criteria_sha256": "4703c64dd307c4f8627ad24b45d343d4fb50a54de4a75a77243f98242e83ce24",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-04T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The seven daily TSA counts mirrored by Passenger Index sum to 17,018,549, for a daily average of 2,431,221.29. This agrees with the native Yes settlement.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-bd7e3166a70a",
+        "source_url": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "payload_file": "work/simple_forecasting/verification_sources/bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2.bin",
+        "payload_sha256": "bd7e3166a70a14de75f2149ab604a1fc79e596ff52619e3898dab44daeb0ecb2",
+        "retrieved_at_utc": "2026-11-27T06:20:06.515265+00:00",
+        "support_quotes": [
+          "Week of August 31, 2026",
+          "forecasting more than 280,000 flights"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://content.govdelivery.com/accounts/USAFAA/bulletins/4281436",
+        "publication_date_quote": "Week of August 31, 2026",
+        "available_at_utc": "2026-09-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week.",
+        "source_ids": [
+          "fetched-bd7e3166a70a"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9821faa585cc",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXTSAW-26OCT04-A2.40",
+        "payload_file": "work/simple_forecasting/verification_sources/9821faa585cc07e863eab59723d12a62ae77ee3fc1ae5082821dc263236e9ab5.bin",
+        "payload_sha256": "9821faa585cc07e863eab59723d12a62ae77ee3fc1ae5082821dc263236e9ab5",
+        "retrieved_at_utc": "2026-11-30T00:54:19.693801+00:00",
+        "support_quotes": [
+          "KXTSAW-26OCT04-A2.40",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-99b1ac4143e5",
+        "source_url": "https://passengerindex.com/data/free/tsa_years.json",
+        "payload_file": "work/simple_forecasting/verification_sources/99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb.bin",
+        "payload_sha256": "99b1ac4143e5e984f8c966a418d5b5b5d2a6243519c5e77b5b914395e2e419cb",
+        "retrieved_at_utc": "2026-11-27T06:07:26.382236+00:00",
+        "support_quotes": [
+          "2019-01-01",
+          "2590470,1974631,2205144,2723082,2668498,2083573,2773151"
+        ]
+      }
+    ],
+    "verified_background": "The FAA forecast more than 280,000 U.S. flights for September 2–8 around Labor Day. That forecast concerns flight operations during a holiday period; this market counts nationwide TSA screenings in its specified week. [fetched-bd7e3166a70a]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26NOV02-4.1700",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "73e9f3dcb8fbdb9172055bf350200562fc834d53039c99e68075c9d184c9a24b",
+    "criteria_sha256": "f75c4945ff435b3908d38133824fcc4d7bb3e0ce88eb27651b70f64ee71a6e41",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-02T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $4.169 per gallon, corroborating native settlement against the cutoff of $4.1700.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-140fba5c85a1",
+        "source_url": "https://gasprices.aaa.com/gas-prices-dip-before-halloween/",
+        "payload_file": "work/simple_forecasting/verification_sources/140fba5c85a1bed40063c6e21806fc5424616a68c946e86b0b416df037406abe.bin",
+        "payload_sha256": "140fba5c85a1bed40063c6e21806fc5424616a68c946e86b0b416df037406abe",
+        "retrieved_at_utc": "2026-11-30T00:55:11.061243+00:00",
+        "support_quotes": [
+          "October 29, 2026",
+          "$4.22",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/gas-prices-dip-before-halloween/",
+        "publication_date_quote": "October 29, 2026",
+        "available_at_utc": "2026-10-30T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.22 per gallon on October 29, 2026.",
+        "source_ids": [
+          "fetched-140fba5c85a1"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-204d6d99dc8b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26NOV02-4.1700",
+        "payload_file": "work/simple_forecasting/verification_sources/204d6d99dc8b2b94a7e66393fe0124cb80a70ed2bbdc3f25709793375808f01f.bin",
+        "payload_sha256": "204d6d99dc8b2b94a7e66393fe0124cb80a70ed2bbdc3f25709793375808f01f",
+        "retrieved_at_utc": "2026-11-30T00:55:11.357266+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26NOV02-4.1700",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Nov 2, 2026 $4.169",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.22 per gallon on October 29, 2026. [fetched-140fba5c85a1]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26NOV09-4.0600",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8fda569557d4309c0c5aa634ff4813ec4036833ee6824a5f2bb801d27779ef32",
+    "criteria_sha256": "6cbf15e4a6934858e84269c57bdb6549820449231e6a48c0e287fe329fa65d7b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-09T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $4.009 per gallon, corroborating native settlement against the cutoff of $4.0600.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-61469f611168",
+        "source_url": "https://gasprices.aaa.com/national-average-falls-12-cents-in-one-week/",
+        "payload_file": "work/simple_forecasting/verification_sources/61469f61116863e4bce7ee8f5c8d4ff3ff8c15ac063c245d3d34c4ce4220069d.bin",
+        "payload_sha256": "61469f61116863e4bce7ee8f5c8d4ff3ff8c15ac063c245d3d34c4ce4220069d",
+        "retrieved_at_utc": "2026-11-30T00:55:12.018956+00:00",
+        "support_quotes": [
+          "November 5, 2026",
+          "$4.10",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-falls-12-cents-in-one-week/",
+        "publication_date_quote": "November 5, 2026",
+        "available_at_utc": "2026-11-06T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.10 per gallon on November 5, 2026.",
+        "source_ids": [
+          "fetched-61469f611168"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d00ad51029c8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26NOV09-4.0600",
+        "payload_file": "work/simple_forecasting/verification_sources/d00ad51029c8dfa33571e0e822031f3e400fd890040117898c1c8f45f3466829.bin",
+        "payload_sha256": "d00ad51029c8dfa33571e0e822031f3e400fd890040117898c1c8f45f3466829",
+        "retrieved_at_utc": "2026-11-30T00:55:12.278472+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26NOV09-4.0600",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Nov 9, 2026 $4.009",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.10 per gallon on November 5, 2026. [fetched-61469f611168]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26NOV16-3.8400",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "86f2d860b0b4e915d90b32d6e6a4c3c49bda80500d135383d63f598e112e43e9",
+    "criteria_sha256": "2784bada32285405b0abc133bbadd266c35c9d85abb84402ea7bf0a58f76ec1e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-16T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $3.812 per gallon, corroborating native settlement against the cutoff of $3.8400.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f939a42a5f28",
+        "source_url": "https://gasprices.aaa.com/for-the-first-time-since-july-national-average-drops-below-4/",
+        "payload_file": "work/simple_forecasting/verification_sources/f939a42a5f2852a98362f9db6205cda92ba432c5cf870d2d1180d588d18a6bc6.bin",
+        "payload_sha256": "f939a42a5f2852a98362f9db6205cda92ba432c5cf870d2d1180d588d18a6bc6",
+        "retrieved_at_utc": "2026-11-30T00:55:12.842938+00:00",
+        "support_quotes": [
+          "November 12, 2026",
+          "$3.90",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/for-the-first-time-since-july-national-average-drops-below-4/",
+        "publication_date_quote": "November 12, 2026",
+        "available_at_utc": "2026-11-13T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $3.90 per gallon on November 12, 2026.",
+        "source_ids": [
+          "fetched-f939a42a5f28"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-3de7df748ea6",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26NOV16-3.8400",
+        "payload_file": "work/simple_forecasting/verification_sources/3de7df748ea69bbd7c4dafae387a9073e1a4751b58857850358d73516670967f.bin",
+        "payload_sha256": "3de7df748ea69bbd7c4dafae387a9073e1a4751b58857850358d73516670967f",
+        "retrieved_at_utc": "2026-11-30T00:55:13.107228+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26NOV16-3.8400",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Nov 16, 2026 $3.812",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $3.90 per gallon on November 12, 2026. [fetched-f939a42a5f28]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26NOV23-3.6350",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "564100bbb80f332dd2a11cfd7f16ed39e5204cf2f05299f77d153c8e6f026de7",
+    "criteria_sha256": "d80d1dcc7fc5c93a79ad43bcc6ce62bacf9e6ff558371064d583e8f482e20c3f",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-23T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $3.637 per gallon, corroborating native settlement against the cutoff of $3.6350.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c6f9b1c31b60",
+        "source_url": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/",
+        "payload_file": "work/simple_forecasting/verification_sources/c6f9b1c31b6069df3cc20b330f9e405ade4d56ee9d2f20c3bba383a3dbf581f1.bin",
+        "payload_sha256": "c6f9b1c31b6069df3cc20b330f9e405ade4d56ee9d2f20c3bba383a3dbf581f1",
+        "retrieved_at_utc": "2026-11-30T00:55:13.606569+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "$3.72",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/",
+        "publication_date_quote": "November 19, 2026",
+        "available_at_utc": "2026-11-20T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $3.72 per gallon on November 19, 2026.",
+        "source_ids": [
+          "fetched-c6f9b1c31b60"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-f494432abd01",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26NOV23-3.6350",
+        "payload_file": "work/simple_forecasting/verification_sources/f494432abd01fe8626d83d0b0b2c5cfedc0d7e460c7816f02e28c60afedcf1d6.bin",
+        "payload_sha256": "f494432abd01fe8626d83d0b0b2c5cfedc0d7e460c7816f02e28c60afedcf1d6",
+        "retrieved_at_utc": "2026-11-30T00:55:13.876820+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26NOV23-3.6350",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Nov 23, 2026 $3.637",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $3.72 per gallon on November 19, 2026. [fetched-c6f9b1c31b60]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26OCT05-4.4200",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "4f84c60a0005ecb8e0a9984a527fc67b4ba65dcfa76bf81f7c595dabd7f9daa7",
+    "criteria_sha256": "5d3b22d106b009c47ce002f3c4b753e12d2018d9ac28bf07b26736ebcbdd6526",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-05T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $4.365 per gallon, corroborating native settlement against the cutoff of $4.4200.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2e0bda9b0ae2",
+        "source_url": "https://gasprices.aaa.com/national-average-dips-following-record-setting-september/",
+        "payload_file": "work/simple_forecasting/verification_sources/2e0bda9b0ae206784bd2cba0f65a58f90915bfd3e57993baebd81f57aba3a3b1.bin",
+        "payload_sha256": "2e0bda9b0ae206784bd2cba0f65a58f90915bfd3e57993baebd81f57aba3a3b1",
+        "retrieved_at_utc": "2026-11-30T00:55:14.339633+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "$4.41",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-dips-following-record-setting-september/",
+        "publication_date_quote": "October 1, 2026",
+        "available_at_utc": "2026-10-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.41 per gallon on October 1, 2026.",
+        "source_ids": [
+          "fetched-2e0bda9b0ae2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-8dde3d9b2645",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26OCT05-4.4200",
+        "payload_file": "work/simple_forecasting/verification_sources/8dde3d9b264550fe030ff3dfe2f032ae7030fbc0e0c121a32b153fb7c4688465.bin",
+        "payload_sha256": "8dde3d9b264550fe030ff3dfe2f032ae7030fbc0e0c121a32b153fb7c4688465",
+        "retrieved_at_utc": "2026-11-30T00:55:14.580959+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26OCT05-4.4200",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Oct 5, 2026 $4.365",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.41 per gallon on October 1, 2026. [fetched-2e0bda9b0ae2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26OCT12-4.3700",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "c4b50dc83e6a84b9d17c9bc0894dab81fa2369f37cfdb9be5046400e0c230e96",
+    "criteria_sha256": "d023d84a568193b220e258cec271e2c8806115c752d3cd96edf69531bea9f1de",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-12T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $4.356 per gallon, corroborating native settlement against the cutoff of $4.3700.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-03a25996853e",
+        "source_url": "https://gasprices.aaa.com/pump-prices-remain-at-record-highs-for-autumn/",
+        "payload_file": "work/simple_forecasting/verification_sources/03a25996853e7881899780f06aeeafe7cf8e01e1eaab21bdb4df0dd2fbd38411.bin",
+        "payload_sha256": "03a25996853e7881899780f06aeeafe7cf8e01e1eaab21bdb4df0dd2fbd38411",
+        "retrieved_at_utc": "2026-11-30T00:55:15.077001+00:00",
+        "support_quotes": [
+          "October 8, 2026",
+          "$4.36",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/pump-prices-remain-at-record-highs-for-autumn/",
+        "publication_date_quote": "October 8, 2026",
+        "available_at_utc": "2026-10-09T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.36 per gallon on October 8, 2026.",
+        "source_ids": [
+          "fetched-03a25996853e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-d484bdcd0793",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26OCT12-4.3700",
+        "payload_file": "work/simple_forecasting/verification_sources/d484bdcd07937df48365931000948baf060d7fe694627065df002285dfac6264.bin",
+        "payload_sha256": "d484bdcd07937df48365931000948baf060d7fe694627065df002285dfac6264",
+        "retrieved_at_utc": "2026-11-30T00:55:15.335901+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26OCT12-4.3700",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Oct 12, 2026 $4.356",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.36 per gallon on October 8, 2026. [fetched-03a25996853e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26OCT19-4.2900",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "bec69fdf38b4258f8384eaa41450a45f618e5e2824b29102fb57331c2a1203ba",
+    "criteria_sha256": "ca5f31534ea66ffdf5a4a9a9ceb49dcb2bf8a14bcdd4c4c3510cb825e072701a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-19T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $4.295 per gallon, corroborating native settlement against the cutoff of $4.2900.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-7f4aa16dac14",
+        "source_url": "https://gasprices.aaa.com/gas-prices-not-budging-much-as-crude-oil-remains-high/",
+        "payload_file": "work/simple_forecasting/verification_sources/7f4aa16dac14093d77f4294fa6df49b58ccefe5852029eda70d1e419b0c0e48b.bin",
+        "payload_sha256": "7f4aa16dac14093d77f4294fa6df49b58ccefe5852029eda70d1e419b0c0e48b",
+        "retrieved_at_utc": "2026-11-30T00:55:15.844664+00:00",
+        "support_quotes": [
+          "October 15, 2026",
+          "$4.33",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/gas-prices-not-budging-much-as-crude-oil-remains-high/",
+        "publication_date_quote": "October 15, 2026",
+        "available_at_utc": "2026-10-16T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.33 per gallon on October 15, 2026.",
+        "source_ids": [
+          "fetched-7f4aa16dac14"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-e16717bc4b08",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26OCT19-4.2900",
+        "payload_file": "work/simple_forecasting/verification_sources/e16717bc4b088d39d2904671c0b99c533efd1e8cf866c916a67fc17036364b2a.bin",
+        "payload_sha256": "e16717bc4b088d39d2904671c0b99c533efd1e8cf866c916a67fc17036364b2a",
+        "retrieved_at_utc": "2026-11-30T00:55:16.088942+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26OCT19-4.2900",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Oct 19, 2026 $4.295",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.33 per gallon on October 15, 2026. [fetched-7f4aa16dac14]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26OCT26-4.3600",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "7eae4fc8d5570dcaae065bc62ce619695e6891403e9e7e617ac1d7f4e8818e11",
+    "criteria_sha256": "2053222d3ba25b000c191c0d3a45286e407fb0fcaf8665c75661f0e96d89e24b",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-26T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $4.286 per gallon, corroborating native settlement against the cutoff of $4.3600.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-fdf84b8bf2b2",
+        "source_url": "https://gasprices.aaa.com/national-average-falls-6-cents-but-crude-oil-nears-100-barrel/",
+        "payload_file": "work/simple_forecasting/verification_sources/fdf84b8bf2b25138e30a5ce1ffc05a2fa29c691b01752db970f9dfe52c77caac.bin",
+        "payload_sha256": "fdf84b8bf2b25138e30a5ce1ffc05a2fa29c691b01752db970f9dfe52c77caac",
+        "retrieved_at_utc": "2026-11-30T00:55:16.544843+00:00",
+        "support_quotes": [
+          "October 22, 2026",
+          "$4.27",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-falls-6-cents-but-crude-oil-nears-100-barrel/",
+        "publication_date_quote": "October 22, 2026",
+        "available_at_utc": "2026-10-23T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.27 per gallon on October 22, 2026.",
+        "source_ids": [
+          "fetched-fdf84b8bf2b2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6f0f31786c7d",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26OCT26-4.3600",
+        "payload_file": "work/simple_forecasting/verification_sources/6f0f31786c7db8610d443885cde9aae02c82fb5714608a48f632367bc2ee238e.bin",
+        "payload_sha256": "6f0f31786c7db8610d443885cde9aae02c82fb5714608a48f632367bc2ee238e",
+        "retrieved_at_utc": "2026-11-30T00:55:16.901576+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26OCT26-4.3600",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Oct 26, 2026 $4.286",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.27 per gallon on October 22, 2026. [fetched-fdf84b8bf2b2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXUSHOMEINVENT-26OCT01-T1150000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "57c974629a1b530493a91a4e650a31e94c4c4d57d2421c51d180bf2f9813691c",
+    "criteria_sha256": "d0e895eeae0d52ad757ac645168d8a9d5fe7f50407c9ecf69216b074e05f2631",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-30T10:00:19Z",
+    "target_match_explanation": "The market uses the first FRED publication of the named Realtor.com active-listings series. The provider’s dated report corroborates the same month and threshold, and the forecast cutoff precedes that earlier publication.",
+    "outcome_explanation": "Realtor.com’s September publication reported about 1,162,000 active listings. The contract names the first publication of the same Realtor.com series in FRED and settled Yes above 1,150,000.",
+    "background_sufficiency_explanation": "The prior monthly report establishes the comparable U.S. active inventory level.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2b73a985d8e1",
+        "source_url": "https://www.realtor.com/research/august-2026-data/",
+        "payload_file": "work/simple_forecasting/verification_sources/2b73a985d8e1e1535faba3a5a5319fa58fb8359784f429acb0b817d69b37e534.bin",
+        "payload_sha256": "2b73a985d8e1e1535faba3a5a5319fa58fb8359784f429acb0b817d69b37e534",
+        "retrieved_at_utc": "2026-11-30T00:57:19.423138+00:00",
+        "support_quotes": [
+          "Sep 02, 2026",
+          "Active listings: 1,140,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.realtor.com/research/august-2026-data/",
+        "publication_date_quote": "Sep 02, 2026",
+        "available_at_utc": "2026-09-03T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Realtor.com reported approximately 1,140,000 U.S. active listings in August.",
+        "source_ids": [
+          "fetched-2b73a985d8e1"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-b63a9b060fd0",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUSHOMEINVENT-26OCT01-T1150000",
+        "payload_file": "work/simple_forecasting/verification_sources/b63a9b060fd0b66bb3e072c321d5aa262c5f5abbae3fbfc94cdcb364afe037d3.bin",
+        "payload_sha256": "b63a9b060fd0b66bb3e072c321d5aa262c5f5abbae3fbfc94cdcb364afe037d3",
+        "retrieved_at_utc": "2026-11-30T00:57:18.869934+00:00",
+        "support_quotes": [
+          "KXUSHOMEINVENT-26OCT01-T1150000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-271a1a384bbe",
+        "source_url": "https://www.realtor.com/research/september-2026-data/",
+        "payload_file": "work/simple_forecasting/verification_sources/271a1a384bbe4ce2c7eef6542dbcb1b0996f2efea957e18c5c10ed9a2267be4a.bin",
+        "payload_sha256": "271a1a384bbe4ce2c7eef6542dbcb1b0996f2efea957e18c5c10ed9a2267be4a",
+        "retrieved_at_utc": "2026-11-30T00:57:19.601555+00:00",
+        "support_quotes": [
+          "Sep 30, 2026",
+          "Active listings: 1,162,000"
+        ]
+      }
+    ],
+    "verified_background": "Realtor.com reported approximately 1,140,000 U.S. active listings in August. [fetched-2b73a985d8e1]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXUSHOMEINVENT-26NOV05-T1175000",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "92b8df6682dc54dc997dbe13bd6c88af41a9e831f06d500a85f4c8dafd0d34b3",
+    "criteria_sha256": "51f844a8f45e2c8a4703a9e06795d834ebab81b9cb59ebd7f71a244f4d4b308a",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-04T09:00:25Z",
+    "target_match_explanation": "The market uses the first FRED publication of the named Realtor.com active-listings series. The provider’s dated report corroborates the same month and threshold, and the forecast cutoff precedes that earlier publication.",
+    "outcome_explanation": "Realtor.com’s October publication reported about 1,183,500 active listings. The contract names the first publication of the same Realtor.com series in FRED and settled Yes above 1,175,000.",
+    "background_sufficiency_explanation": "The prior monthly report establishes the comparable U.S. active inventory level.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-271a1a384bbe",
+        "source_url": "https://www.realtor.com/research/september-2026-data/",
+        "payload_file": "work/simple_forecasting/verification_sources/271a1a384bbe4ce2c7eef6542dbcb1b0996f2efea957e18c5c10ed9a2267be4a.bin",
+        "payload_sha256": "271a1a384bbe4ce2c7eef6542dbcb1b0996f2efea957e18c5c10ed9a2267be4a",
+        "retrieved_at_utc": "2026-11-30T00:57:19.601555+00:00",
+        "support_quotes": [
+          "Sep 30, 2026",
+          "Active listings: 1,162,000"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.realtor.com/research/september-2026-data/",
+        "publication_date_quote": "Sep 30, 2026",
+        "available_at_utc": "2026-10-01T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "Realtor.com reported approximately 1,162,000 U.S. active listings in September.",
+        "source_ids": [
+          "fetched-271a1a384bbe"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-fe585cab5d8f",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXUSHOMEINVENT-26NOV05-T1175000",
+        "payload_file": "work/simple_forecasting/verification_sources/fe585cab5d8ff78597d7b881b41d4d50d7689ea575e6caefea8af98e6599f0fa.bin",
+        "payload_sha256": "fe585cab5d8ff78597d7b881b41d4d50d7689ea575e6caefea8af98e6599f0fa",
+        "retrieved_at_utc": "2026-11-30T00:57:48.579573+00:00",
+        "support_quotes": [
+          "KXUSHOMEINVENT-26NOV05-T1175000",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-7b31f60ee067",
+        "source_url": "https://www.realtor.com/research/october-2026-data/",
+        "payload_file": "work/simple_forecasting/verification_sources/7b31f60ee06740c9c28c824f6ab99675e4c30643dd6d66728bc192ad296ccb43.bin",
+        "payload_sha256": "7b31f60ee06740c9c28c824f6ab99675e4c30643dd6d66728bc192ad296ccb43",
+        "retrieved_at_utc": "2026-11-30T00:57:52.223419+00:00",
+        "support_quotes": [
+          "Active listings: 1,183,500",
+          "1.18 million homes for sale"
+        ]
+      }
+    ],
+    "verified_background": "Realtor.com reported approximately 1,162,000 U.S. active listings in September. [fetched-271a1a384bbe]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXAAAGASW-26SEP28-4.4760",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "3943f2a3d9c07c35ff9a25d505a06b1b3733595bdc76d76791405f02d81d1b8f",
+    "criteria_sha256": "55425c0bbf3511e76ef8f00fd049297ffe596799fe40347db1d68f7d07886e05",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-28T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s regular gasoline price of $4.477 per gallon, corroborating native settlement against the cutoff of $4.4760.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-06b9aa130606",
+        "source_url": "https://gasprices.aaa.com/national-average-climbs-nearly-5-cents-since-last-week/",
+        "payload_file": "work/simple_forecasting/verification_sources/06b9aa130606ebd212f1b294dab3ea6d421a2b6149db32d07b94f1f664abae92.bin",
+        "payload_sha256": "06b9aa130606ebd212f1b294dab3ea6d421a2b6149db32d07b94f1f664abae92",
+        "retrieved_at_utc": "2026-11-30T00:58:44.525637+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "$4.48",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-climbs-nearly-5-cents-since-last-week/",
+        "publication_date_quote": "September 24, 2026",
+        "available_at_utc": "2026-09-25T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.48 per gallon on September 24, 2026.",
+        "source_ids": [
+          "fetched-06b9aa130606"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-7373fc31e803",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAAAGASW-26SEP28-4.4760",
+        "payload_file": "work/simple_forecasting/verification_sources/7373fc31e803af92d011f0a0d6af5acffdbac1924a373f7ecbaf9de7d6abb2c4.bin",
+        "payload_sha256": "7373fc31e803af92d011f0a0d6af5acffdbac1924a373f7ecbaf9de7d6abb2c4",
+        "retrieved_at_utc": "2026-11-30T00:58:44.739038+00:00",
+        "support_quotes": [
+          "KXAAAGASW-26SEP28-4.4760",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-365ff6aa267e",
+        "source_url": "https://predictionscout.com/research/prediction-markets-vs-official-numbers/",
+        "payload_file": "work/simple_forecasting/verification_sources/365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53.bin",
+        "payload_sha256": "365ff6aa267e37e6361ff7aa64407f4700ee376be9d6c6fe18a3376ea83b4e53",
+        "retrieved_at_utc": "2026-11-27T04:23:32.241697+00:00",
+        "support_quotes": [
+          "Sep 28, 2026 $4.477",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.48 per gallon on September 24, 2026. [fetched-06b9aa130606]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26NOV02-T6.30",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "965b9c43261ad49211964405e7a9dc7518646641eee800c279797cc430ea0bf9",
+    "criteria_sha256": "2f608d2cf2d1679536279c67e0313adac521cf0f9947ae208b960003028e85b9",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-02T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $6.292 per gallon, corroborating native settlement against the cutoff of $6.3000.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-140fba5c85a1",
+        "source_url": "https://gasprices.aaa.com/gas-prices-dip-before-halloween/",
+        "payload_file": "work/simple_forecasting/verification_sources/140fba5c85a1bed40063c6e21806fc5424616a68c946e86b0b416df037406abe.bin",
+        "payload_sha256": "140fba5c85a1bed40063c6e21806fc5424616a68c946e86b0b416df037406abe",
+        "retrieved_at_utc": "2026-11-30T00:55:11.061243+00:00",
+        "support_quotes": [
+          "October 29, 2026",
+          "$4.22",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/gas-prices-dip-before-halloween/",
+        "publication_date_quote": "October 29, 2026",
+        "available_at_utc": "2026-10-30T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.22 per gallon on October 29, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-140fba5c85a1"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-17c6bd0eac39",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26NOV02-T6.30",
+        "payload_file": "work/simple_forecasting/verification_sources/17c6bd0eac398a3c88d592640a37a1bd915533a3490c24e9d778783fe6d2c91b.bin",
+        "payload_sha256": "17c6bd0eac398a3c88d592640a37a1bd915533a3490c24e9d778783fe6d2c91b",
+        "retrieved_at_utc": "2026-11-30T00:58:45.942381+00:00",
+        "support_quotes": [
+          "KXDIESELW-26NOV02-T6.30",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Nov 2, 2026 $6.292",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.22 per gallon on October 29, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-140fba5c85a1]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26NOV09-T6.12",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "78ae9cc1edebeb3e09c37c4f687f9a1c62c8f5309f6cd075056604c269f87ce6",
+    "criteria_sha256": "137c8a0f4a076ce8abb1261f1f53ca6070efa9b2d1a0b668ddf287d3fc294981",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-09T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $6.172 per gallon, corroborating native settlement against the cutoff of $6.1200.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-61469f611168",
+        "source_url": "https://gasprices.aaa.com/national-average-falls-12-cents-in-one-week/",
+        "payload_file": "work/simple_forecasting/verification_sources/61469f61116863e4bce7ee8f5c8d4ff3ff8c15ac063c245d3d34c4ce4220069d.bin",
+        "payload_sha256": "61469f61116863e4bce7ee8f5c8d4ff3ff8c15ac063c245d3d34c4ce4220069d",
+        "retrieved_at_utc": "2026-11-30T00:55:12.018956+00:00",
+        "support_quotes": [
+          "November 5, 2026",
+          "$4.10",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-falls-12-cents-in-one-week/",
+        "publication_date_quote": "November 5, 2026",
+        "available_at_utc": "2026-11-06T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.10 per gallon on November 5, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-61469f611168"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-aefa2a2e3820",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26NOV09-T6.12",
+        "payload_file": "work/simple_forecasting/verification_sources/aefa2a2e3820cf826a550d95cdd6ae7c898114979010a44dcc0a2e5ebe3b65c1.bin",
+        "payload_sha256": "aefa2a2e3820cf826a550d95cdd6ae7c898114979010a44dcc0a2e5ebe3b65c1",
+        "retrieved_at_utc": "2026-11-30T00:58:46.532473+00:00",
+        "support_quotes": [
+          "KXDIESELW-26NOV09-T6.12",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Nov 9, 2026 $6.172",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.10 per gallon on November 5, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-61469f611168]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26NOV16-T5.98",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "8050d7c5659f2a3013ecc294530605af7b6d7cff6f9d8e3de5821fa6bfecb306",
+    "criteria_sha256": "9b878bd5f27a4bb1b803f92bf52b7c438b82586f8a130609a1c2159cea2da8b4",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-11-16T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $5.999 per gallon, corroborating native settlement against the cutoff of $5.9800.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-f939a42a5f28",
+        "source_url": "https://gasprices.aaa.com/for-the-first-time-since-july-national-average-drops-below-4/",
+        "payload_file": "work/simple_forecasting/verification_sources/f939a42a5f2852a98362f9db6205cda92ba432c5cf870d2d1180d588d18a6bc6.bin",
+        "payload_sha256": "f939a42a5f2852a98362f9db6205cda92ba432c5cf870d2d1180d588d18a6bc6",
+        "retrieved_at_utc": "2026-11-30T00:55:12.842938+00:00",
+        "support_quotes": [
+          "November 12, 2026",
+          "$3.90",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/for-the-first-time-since-july-national-average-drops-below-4/",
+        "publication_date_quote": "November 12, 2026",
+        "available_at_utc": "2026-11-13T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $3.90 per gallon on November 12, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-f939a42a5f28"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-9772be870919",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26NOV16-T5.98",
+        "payload_file": "work/simple_forecasting/verification_sources/9772be87091925fc1220717c58564c2987b7032c40ffea7c83c36e6a1d26a210.bin",
+        "payload_sha256": "9772be87091925fc1220717c58564c2987b7032c40ffea7c83c36e6a1d26a210",
+        "retrieved_at_utc": "2026-11-30T00:58:46.931476+00:00",
+        "support_quotes": [
+          "KXDIESELW-26NOV16-T5.98",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Nov 16, 2026 $5.999",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $3.90 per gallon on November 12, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-f939a42a5f28]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26NOV23-T5.82",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "12d400abade2f236c21a28b4c12c0d83f5f74da92c27d8b46cd7d0893e87e2c8",
+    "criteria_sha256": "5d9a957f9f4474b274b15fdc15fdf344efa0b8fea130d6ceda4faa8c2604549e",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-11-23T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $5.818 per gallon, corroborating native settlement against the cutoff of $5.8200.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-c6f9b1c31b60",
+        "source_url": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/",
+        "payload_file": "work/simple_forecasting/verification_sources/c6f9b1c31b6069df3cc20b330f9e405ade4d56ee9d2f20c3bba383a3dbf581f1.bin",
+        "payload_sha256": "c6f9b1c31b6069df3cc20b330f9e405ade4d56ee9d2f20c3bba383a3dbf581f1",
+        "retrieved_at_utc": "2026-11-30T00:55:13.606569+00:00",
+        "support_quotes": [
+          "November 19, 2026",
+          "$3.72",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/gas-prices-keep-dropping-as-thanksgiving-approaches/",
+        "publication_date_quote": "November 19, 2026",
+        "available_at_utc": "2026-11-20T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $3.72 per gallon on November 19, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-c6f9b1c31b60"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-09330567705b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26NOV23-T5.82",
+        "payload_file": "work/simple_forecasting/verification_sources/09330567705b1b17ad8c19cf84f151678fc61781b747807d3f6a78fe206c38a9.bin",
+        "payload_sha256": "09330567705b1b17ad8c19cf84f151678fc61781b747807d3f6a78fe206c38a9",
+        "retrieved_at_utc": "2026-11-30T00:58:47.532244+00:00",
+        "support_quotes": [
+          "KXDIESELW-26NOV23-T5.82",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Nov 23, 2026 $5.818",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $3.72 per gallon on November 19, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-c6f9b1c31b60]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26OCT05-T6.52",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "75cda3aa217a9badada08d0007c06695c276967d2980fff35699ae8976f8a457",
+    "criteria_sha256": "93f4309260b39451de05fa415f0dceab1449f8fbefc33e2a269cbf7384788003",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-05T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $6.321 per gallon, corroborating native settlement against the cutoff of $6.5200.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-2e0bda9b0ae2",
+        "source_url": "https://gasprices.aaa.com/national-average-dips-following-record-setting-september/",
+        "payload_file": "work/simple_forecasting/verification_sources/2e0bda9b0ae206784bd2cba0f65a58f90915bfd3e57993baebd81f57aba3a3b1.bin",
+        "payload_sha256": "2e0bda9b0ae206784bd2cba0f65a58f90915bfd3e57993baebd81f57aba3a3b1",
+        "retrieved_at_utc": "2026-11-30T00:55:14.339633+00:00",
+        "support_quotes": [
+          "October 1, 2026",
+          "$4.41",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-dips-following-record-setting-september/",
+        "publication_date_quote": "October 1, 2026",
+        "available_at_utc": "2026-10-02T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.41 per gallon on October 1, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-2e0bda9b0ae2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-0a02982051aa",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26OCT05-T6.52",
+        "payload_file": "work/simple_forecasting/verification_sources/0a02982051aa46b8e2c1adc0a4183b47966bc86ee3f99a99f1d3eb821f7d476e.bin",
+        "payload_sha256": "0a02982051aa46b8e2c1adc0a4183b47966bc86ee3f99a99f1d3eb821f7d476e",
+        "retrieved_at_utc": "2026-11-30T00:58:48.199003+00:00",
+        "support_quotes": [
+          "KXDIESELW-26OCT05-T6.52",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Oct 5, 2026 $6.321",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.41 per gallon on October 1, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-2e0bda9b0ae2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26OCT12-T6.40",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "56e49d2f636c91823f353154671c99006a14c61b52d64dbfbf1bd9a053e71226",
+    "criteria_sha256": "23e529e1786f812b817b32efaf8294f914e002c6d02f5b05afd26c9da0be76e7",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-12T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $6.266 per gallon, corroborating native settlement against the cutoff of $6.4000.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-03a25996853e",
+        "source_url": "https://gasprices.aaa.com/pump-prices-remain-at-record-highs-for-autumn/",
+        "payload_file": "work/simple_forecasting/verification_sources/03a25996853e7881899780f06aeeafe7cf8e01e1eaab21bdb4df0dd2fbd38411.bin",
+        "payload_sha256": "03a25996853e7881899780f06aeeafe7cf8e01e1eaab21bdb4df0dd2fbd38411",
+        "retrieved_at_utc": "2026-11-30T00:55:15.077001+00:00",
+        "support_quotes": [
+          "October 8, 2026",
+          "$4.36",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/pump-prices-remain-at-record-highs-for-autumn/",
+        "publication_date_quote": "October 8, 2026",
+        "available_at_utc": "2026-10-09T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.36 per gallon on October 8, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-03a25996853e"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-254590501ded",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26OCT12-T6.40",
+        "payload_file": "work/simple_forecasting/verification_sources/254590501dede71636c5f54848fc1855ed02abf5a9703089a27e15328c16d5cd.bin",
+        "payload_sha256": "254590501dede71636c5f54848fc1855ed02abf5a9703089a27e15328c16d5cd",
+        "retrieved_at_utc": "2026-11-30T00:58:48.831262+00:00",
+        "support_quotes": [
+          "KXDIESELW-26OCT12-T6.40",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Oct 12, 2026 $6.266",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.36 per gallon on October 8, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-03a25996853e]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26OCT19-T6.34",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "69a2f113c68203206422225dbacd1863ab389a39a80ff20819e2c18eca18e453",
+    "criteria_sha256": "d984d78d7028ac35888c874ae7f2f4abb2dbe287b9db44148efa81315361ac58",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-19T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $6.319 per gallon, corroborating native settlement against the cutoff of $6.3400.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-7f4aa16dac14",
+        "source_url": "https://gasprices.aaa.com/gas-prices-not-budging-much-as-crude-oil-remains-high/",
+        "payload_file": "work/simple_forecasting/verification_sources/7f4aa16dac14093d77f4294fa6df49b58ccefe5852029eda70d1e419b0c0e48b.bin",
+        "payload_sha256": "7f4aa16dac14093d77f4294fa6df49b58ccefe5852029eda70d1e419b0c0e48b",
+        "retrieved_at_utc": "2026-11-30T00:55:15.844664+00:00",
+        "support_quotes": [
+          "October 15, 2026",
+          "$4.33",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/gas-prices-not-budging-much-as-crude-oil-remains-high/",
+        "publication_date_quote": "October 15, 2026",
+        "available_at_utc": "2026-10-16T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.33 per gallon on October 15, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-7f4aa16dac14"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-405250e5bc63",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26OCT19-T6.34",
+        "payload_file": "work/simple_forecasting/verification_sources/405250e5bc63ffb9bb9bc1a3af9ce0b46172e5d4fc9430ae77a2e299f3cdbd98.bin",
+        "payload_sha256": "405250e5bc63ffb9bb9bc1a3af9ce0b46172e5d4fc9430ae77a2e299f3cdbd98",
+        "retrieved_at_utc": "2026-11-30T00:58:49.750623+00:00",
+        "support_quotes": [
+          "KXDIESELW-26OCT19-T6.34",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Oct 19, 2026 $6.319",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.33 per gallon on October 15, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-7f4aa16dac14]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26OCT26-T6.28",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "894ffbebcd85544860658d083fd02c574e3f83dbfa7a34b7fde4a7f104c22f63",
+    "criteria_sha256": "e8d74276a16b81fbc9bc1158addbce2cab1ae4bb76c5bfac1ddbd8076dab7525",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-10-26T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $6.349 per gallon, corroborating native settlement against the cutoff of $6.2800.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-fdf84b8bf2b2",
+        "source_url": "https://gasprices.aaa.com/national-average-falls-6-cents-but-crude-oil-nears-100-barrel/",
+        "payload_file": "work/simple_forecasting/verification_sources/fdf84b8bf2b25138e30a5ce1ffc05a2fa29c691b01752db970f9dfe52c77caac.bin",
+        "payload_sha256": "fdf84b8bf2b25138e30a5ce1ffc05a2fa29c691b01752db970f9dfe52c77caac",
+        "retrieved_at_utc": "2026-11-30T00:55:16.544843+00:00",
+        "support_quotes": [
+          "October 22, 2026",
+          "$4.27",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-falls-6-cents-but-crude-oil-nears-100-barrel/",
+        "publication_date_quote": "October 22, 2026",
+        "available_at_utc": "2026-10-23T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.27 per gallon on October 22, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-fdf84b8bf2b2"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-80bccc15c3e8",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26OCT26-T6.28",
+        "payload_file": "work/simple_forecasting/verification_sources/80bccc15c3e879db9bf3f69b497a2c12e69732f4e7a8803af6a8b0cc48f22370.bin",
+        "payload_sha256": "80bccc15c3e879db9bf3f69b497a2c12e69732f4e7a8803af6a8b0cc48f22370",
+        "retrieved_at_utc": "2026-11-30T00:58:50.494336+00:00",
+        "support_quotes": [
+          "KXDIESELW-26OCT26-T6.28",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Oct 26, 2026 $6.349",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.27 per gallon on October 22, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-fdf84b8bf2b2]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXDIESELW-26SEP28-T6.44",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "d5c990efa09f44b3d4bf73c8664c37ab602ec52136d52a5f97aab7005a5091e9",
+    "criteria_sha256": "7585fd08f029b04a441565125a2d400d08c6d6b397b5ec7d1182ebf82f44c93e",
+    "label": 1,
+    "forecast_stop_exclusive_utc": "2026-09-28T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "The dated historical table reproduces AAA’s diesel price of $6.453 per gallon, corroborating native settlement against the cutoff of $6.4400.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-06b9aa130606",
+        "source_url": "https://gasprices.aaa.com/national-average-climbs-nearly-5-cents-since-last-week/",
+        "payload_file": "work/simple_forecasting/verification_sources/06b9aa130606ebd212f1b294dab3ea6d421a2b6149db32d07b94f1f664abae92.bin",
+        "payload_sha256": "06b9aa130606ebd212f1b294dab3ea6d421a2b6149db32d07b94f1f664abae92",
+        "retrieved_at_utc": "2026-11-30T00:58:44.525637+00:00",
+        "support_quotes": [
+          "September 24, 2026",
+          "$4.48",
+          "national average"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://gasprices.aaa.com/national-average-climbs-nearly-5-cents-since-last-week/",
+        "publication_date_quote": "September 24, 2026",
+        "available_at_utc": "2026-09-25T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "AAA reported a U.S. national average regular gasoline price of $4.48 per gallon on September 24, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price.",
+        "source_ids": [
+          "fetched-06b9aa130606"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-438bd97590d5",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXDIESELW-26SEP28-T6.44",
+        "payload_file": "work/simple_forecasting/verification_sources/438bd97590d53868c66acb228e367b23667279622348ac9046bb2ade30f1082f.bin",
+        "payload_sha256": "438bd97590d53868c66acb228e367b23667279622348ac9046bb2ade30f1082f",
+        "retrieved_at_utc": "2026-11-30T00:58:51.172017+00:00",
+        "support_quotes": [
+          "KXDIESELW-26SEP28-T6.44",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-f848f08ae71c",
+        "source_url": "https://predictionscout.com/research/state-gas-price-prediction-markets/",
+        "payload_file": "work/simple_forecasting/verification_sources/f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5.bin",
+        "payload_sha256": "f848f08ae71c314579a037e35daee682d0bda3158bad316ea489158c3489f0c5",
+        "retrieved_at_utc": "2026-11-30T00:58:45.538720+00:00",
+        "support_quotes": [
+          "Sep 28, 2026 $6.453",
+          "AAA (Kalshi settlement)"
+        ]
+      }
+    ],
+    "verified_background": "AAA reported a U.S. national average regular gasoline price of $4.48 per gallon on September 24, 2026. This gasoline reading gives fuel-market context; the contract uses the separate nationwide diesel price. [fetched-06b9aa130606]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
+  },
+  {
+    "event_key": "kalshi:KXSAMOMINF-26OCT21-T0.6",
+    "status": "verified_training_ready",
+    "reviewed_at": "2026-11-30",
+    "reviewer": "AI-curator source/criteria review; not independent human certification",
+    "input_sha256": "00c0b71479b54cfc2f673514c8686e23028c56942fda38b546e559a8dcc8c644",
+    "criteria_sha256": "b1b2b8e8c766ec0c32703674b6d877e367264ecbf883fa8d6ee0179dee4f8509",
+    "label": 0,
+    "forecast_stop_exclusive_utc": "2026-10-21T00:00:00Z",
+    "target_match_explanation": "The source statistic, reference period and strict threshold match the native market rules.",
+    "outcome_explanation": "Kalshi finalized No under the September month-over-month rule. SAnews reports 0.4% month-on-month CPI growth, below the 0.6% threshold.",
+    "background_sufficiency_explanation": "A dated release or report provides relevant pre-cutoff context.",
+    "context_coverage_level": "event_specific_context",
+    "label_evidence_kind": "native_platform_settlement",
+    "background_sources": [
+      {
+        "source_id": "fetched-d884013f03ab",
+        "source_url": "https://www.sanews.gov.za/south-africa/mpc-raises-repo-rate-725",
+        "payload_file": "work/simple_forecasting/verification_sources/d884013f03ab8c41f150c21f4eb725a585cc8ab3753300058f022281172c52fe.bin",
+        "payload_sha256": "d884013f03ab8c41f150c21f4eb725a585cc8ab3753300058f022281172c52fe",
+        "retrieved_at_utc": "2026-11-30T00:58:54.347679+00:00",
+        "support_quotes": [
+          "September 23, 2026",
+          "4.4%"
+        ],
+        "availability_kind": "versioned_public_document",
+        "document_identity": "https://www.sanews.gov.za/south-africa/mpc-raises-repo-rate-725",
+        "publication_date_quote": "September 23, 2026",
+        "available_at_utc": "2026-09-24T00:00:00Z"
+      }
+    ],
+    "background_claims": [
+      {
+        "text": "South Africa’s government news service reported annual CPI inflation of 4.4% for August.",
+        "source_ids": [
+          "fetched-d884013f03ab"
+        ]
+      }
+    ],
+    "outcome_sources": [
+      {
+        "source_id": "fetched-6a66bff6100b",
+        "source_url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXSAMOMINF-26OCT21-T0.6",
+        "payload_file": "work/simple_forecasting/verification_sources/6a66bff6100be71a934b78f7a0af3296e6f3222c9407e46bbb27e3fa8e18c11f.bin",
+        "payload_sha256": "6a66bff6100be71a934b78f7a0af3296e6f3222c9407e46bbb27e3fa8e18c11f",
+        "retrieved_at_utc": "2026-11-30T00:58:55.212880+00:00",
+        "support_quotes": [
+          "KXSAMOMINF-26OCT21-T0.6",
+          "finalized"
+        ]
+      },
+      {
+        "source_id": "fetched-b4fa2057ae07",
+        "source_url": "https://www.sanews.gov.za/node/85109",
+        "payload_file": "work/simple_forecasting/verification_sources/b4fa2057ae073ed1ad42d179408a24cebfea720eed70a5a146efecffb595884f.bin",
+        "payload_sha256": "b4fa2057ae073ed1ad42d179408a24cebfea720eed70a5a146efecffb595884f",
+        "retrieved_at_utc": "2026-11-30T00:58:55.019029+00:00",
+        "support_quotes": [
+          "October 21, 2026",
+          "index increased by 0.4% between August and September"
+        ]
+      }
+    ],
+    "verified_background": "South Africa’s government news service reported annual CPI inflation of 4.4% for August. [fetched-d884013f03ab]",
+    "limitations": [
+      "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
+    ]
   }
 ]
