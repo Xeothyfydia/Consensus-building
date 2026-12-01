@@ -1,0 +1,30 @@
+{
+  "mode": "synthetic_direct_choice",
+  "questions": 9,
+  "label_permutations_per_question": 6,
+  "optimizer_steps": 0,
+  "arms": {
+    "base_0_5b": {
+      "matches": 3,
+      "direction_counts": {
+        "expected_raise__got_hold": 3,
+        "expected_lower__got_hold": 3,
+        "expected_hold__got_hold": 3
+      }
+    },
+    "base_3b": {
+      "matches": 6,
+      "direction_counts": {
+        "expected_raise__got_lower": 2,
+        "expected_lower__got_lower": 3,
+        "expected_hold__got_hold": 2,
+        "expected_hold__got_lower": 1,
+        "expected_raise__got_raise": 1
+      }
+    }
+  },
+  "larger_checkpoint": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  }
+}
