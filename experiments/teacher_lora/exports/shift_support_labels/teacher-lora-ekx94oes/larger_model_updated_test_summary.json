@@ -1,0 +1,41 @@
+{
+  "mode": "forecast_replay",
+  "questions": 150,
+  "label_permutations_per_question": 6,
+  "optimizer_steps": 0,
+  "arms": {
+    "base_0_5b": {
+      "direction_counts": {
+        "hold": 123,
+        "raise": 26,
+        "lower": 1
+      }
+    },
+    "base_3b": {
+      "direction_counts": {
+        "raise": 26,
+        "hold": 68,
+        "lower": 56
+      }
+    }
+  },
+  "larger_checkpoint": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  },
+  "holdout_sha256": "3dd26c48779e31a250f8f5bf1f3aabf2533794f09eda58c9583ec8ffa56d0264",
+  "families": 121,
+  "evidence_input": "first dated claim, matching the earlier direct-choice replay",
+  "direction_shifts": {
+    "raise": 0.1,
+    "lower": -0.1,
+    "hold": 0.0
+  },
+  "brier": {
+    "raw_crowd": 0.15344317706904062,
+    "fixed_constant_shift": 0.15125997837384128,
+    "refit_constant_shift": 0.1516710836786643,
+    "base_0_5b": 0.15326595783194288,
+    "base_3b": 0.15210301248892005
+  }
+}
