@@ -1,0 +1,2632 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime_sha256": "c96349e31c2640fa13b129aa63038737c776bd144a269ccbf58809d5bcee3d95",
+  "protocol": "shift_only",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 224,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151645,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.51.3"
+  },
+  "records": [
+    {
+      "question_id": "metaculus:24819",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The USMCA is a trilateral trade agreement among the United States, Mexico and Canada.\",\n      \"source_ids\": [\"Sdbbfd5179fd9\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"As reported on March 27, 2026, Washington and Mexico City launched bilateral review discussions on March 18 without Canada at that table.\",\n      \"source_ids\": [\"S542cbcf7564c\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 160,
+      "reached_token_cap": false,
+      "final_probability": 0.25,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xe5acfef8707df2e25a99a6e4d9568d033fa063b006022f68375ab3bbcf376818",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast July 13, 2026 revision of the election overview scheduled Sweden’s parliamentary election for September 13, with all 349 Riksdag seats contested. It recorded the prior 2022 election results as Social Democrats 107 seats (30.3%), Sweden Democrats 73 (20.5%) and Moderates 68 (19.1%). These figures describe the previous election, not the unresolved 2026 result.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information is outdated and does not reflect the current situation. The 2026 election outcome has not been determined yet.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The same historical overview described the Kristersson minority government of the Moderates, Christian Democrats and Liberals, supported by",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.9635,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast election overview scheduled Sweden’s vote for September 13, 2026 for all 349 Riksdag seats. It identified Nooshi Dadgostar as Left Party leader and recorded its 2022 result as 24 seats and 6.8%; the Centre Party also won 24 seats, with 6.7%. Social Democrats, Sweden Democrats and Moderates had respectively won 107, 73 and 68 seats in that prior election. These are historical strengths, not forecasts or 2026 results.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The pinned election overview indicates that the Left Party has already secured 24 seats, which aligns with the target of the fourth-place seat ranking. However, without further information, it's impossible to predict the exact outcome.\",\n      \"log_odds_shift\": -0.5\n    },\n    {",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.35500000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast historical Berlin election overview scheduled the Abgeordnetenhaus election for September 20, 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The provided information indicates that the election was scheduled for September 20, 2026, which aligns with the stated date.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The overview identified the pre-election government as CDU–SPD.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The election outcome is based on the actual voting results, not the pre-election government structure.\",\n      \"log_odds_shift\": 0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-08-02T00:06:26+00:00\",\n  \"sources\": []\n}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.285,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast historical Berlin election overview scheduled the Abgeordnetenhaus election for September 20, 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The market resolves based on the actual election outcome, which was not provided.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The overview identified the pre-election government as CDU–SPD.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The market resolves based on the actual election outcome, which was not provided.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-08-02T00:06:26+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 209,
+      "reached_token_cap": false,
+      "final_probability": 0.385,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x8aaaca6ea5c037d3cdfe85272ab9029b7165694dcae8af0de5071f01a1a944f0",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast historical Berlin election overview scheduled the Abgeordnetenhaus election for September 20, 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The provided information indicates that the election was planned for September 20, 2026, which aligns with the stated timeframe.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The overview identified the pre-election government as CDU–SPD.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The election outcome was determined to be CDU–SPD, which is consistent with the government structure.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-08-16T00:06:26+00:00\",\n  \"sources",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.17550000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xbb333a67a021476c97c9ac368e9d280ca43fe09782042d3ada92e48955c6a90c",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast historical Saxony-Anhalt overview scheduled the state election for September 6, 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The provided information suggests that the pre-election overview was made before the actual election date, indicating a shift in the crowd forecast.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The overview described a parliament of at least 83 members, with constituency seats, proportional party-list allocation and a 5% second-vote threshold.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The description aligns with the expected outcomes of the 2026 election, which would likely see a majority of seats being won by the CDU.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-07-1",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.9249999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x2df4a16c84f992f8406eff2e8485ba4ec066e1f28826eeb39854c7f9f2af773c",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast overview scheduled Mecklenburg-Vorpommern’s state election for September 20, 2026. It described a Landtag with at least 71 seats and the prior government as SPD–Left. Prior 2021 results were SPD 34 seats (39.6%), AfD 14 (16.7%) and CDU 12 (13.3%). These historical results are distinct from the next election’s outcome.\",\n      \"source_ids\": [\"wiki-70944924-1374526653\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The target is AfD winning between 32 and 35 seats inclusive, not merely being the largest party or forming government. The contract counts all officially attributed seats, including directly elected, party-list and compensatory components, and retains its",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.35,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x1b1a75d6305f5edee255b3f368cca945bde401fea4b2a7e34f2fcca3b3e56cf0",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast Korean local-election overview described a June 3, 2026 vote covering metropolitan mayors/governors and municipal offices. Its prose June 3 date agrees with the frozen Seoul contract; a conflicting June 5 infobox date is excluded rather than copied into this background.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The market resolves based on the result of the election as indicated by a consensus of credible reporting, which aligns with the information provided in the pre-forecast overview.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"A separately pinned pre-forecast biography identified Oh Se-hoon as Seoul mayor, with the current service period beginning April 8, 2021, and as a People Power politician. This is incumbent-office and party context for the next mayoral election, not its result. No candidate-specific polling or probability,",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.875,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc587bda904f031a973ad3cb57128ca011bfab0f45e6cb3734ed2227c4d4be419",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast Korean local-election overview described a June 3, 2026 vote covering metropolitan mayors/governors and municipal offices. Its prose June 3 date agrees with the frozen Seoul contract; a conflicting June 5 infobox date is excluded rather than copied into this background.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The market resolves based on the result of the election as indicated by a consensus of credible reporting, which aligns with the information provided in the pre-forecast overview.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"A separately pinned pre-forecast biography identified Oh Se-hoon as Seoul mayor, with the current service period beginning April 8, 2021, and as a People Power politician. This is incumbent-office and party context for the next mayoral election, not its result. No candidate-specific polling or probability,",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.155,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xda4a7d85a3c1abaf52bb4dd561d45c1cb33e7f76f76a21069a0d10d4668aefa6",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast account of Serbia’s December 17, 2023 parliamentary election identifies a 250-seat National Assembly and a contest among electoral lists, including Serbia Must Not Stop and Serbia Against Violence. It records 18 proclaimed lists.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The evidence provided suggests that there were indeed 18 declared lists during the 2023 parliamentary election, which aligns with the information given.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen contract specifies the October 25, 2026 parliamentary election and asks whether the named Aleksandar Vučić – United Serbia electoral list wins the most seats. The previous list’s name is not assumed identical to this newly named list, and no unsupported continuity of coalition membership is inferred. The criteria use ballot/proclamation identity, then",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.605,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The Serbian Statistical Office’s fixed 2024 report on the December 2023 parliamentary election records 6,500,666 registered voters, 3,820,746 people attending the polls (58.77%), and 3,815,007 ballots in ballot boxes. It separately lists 5,739 ballots not deposited. These are prior-election figures, not the 2026 turnout.\",\n      \"source_ids\": [\"fetched-b980dda3b7e9\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The target concerns the October 25, 2026 election’s turnout bracket. Its frozen criteria define turnout as votes cast divided by eligible voters, and assign exact bracket boundaries to the higher bracket. The prior official report illustrates that attending the polls and depositing a ballot are different counts: the",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.42500000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x30d4a64f70d80faee66508a797b347ef65e63913e4200bca954718fc824ea10e",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Quebec election overview recorded two added electoral districts, increasing the chamber from 125 to 127. It identified Christine Fréchette for CAQ, Charles Milliard for the Liberals and Paul St-Pierre Plamondon for PQ. Its prior 2022 election figures were CAQ 90 seats (40.98%), Liberals 21 (14.37%) and PQ 3 (14.61%). Those historical results are distinct from the 2026 outcome; party labels encoded through live templates are not rendered.\",\n      \"source_ids\": [\"wiki-71915362-1364770849\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"A June 15, 2026 release issued by Élections Québec scheduled the election for October 5 and described preparations for returning",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.72,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc7bc5d759ecbd05cfbf3b41ec98f1cd7ab306234bf76fd6c1768d3be1d6b9e76",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Quebec election overview recorded two added electoral districts, increasing the chamber from 125 to 127. It identified Christine Fréchette for CAQ, Charles Milliard for the Liberals and Paul St-Pierre Plamondon for PQ. Its prior 2022 election figures were CAQ 90 seats (40.98%), Liberals 21 (14.37%) and PQ 3 (14.61%). Those historical results are distinct from the 2026 outcome; party labels encoded through live templates are not rendered.\",\n      \"source_ids\": [\"wiki-71915362-1364770849\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"A June 15, 2026 release issued by Élections Québec scheduled the election for October 5 and described preparations for returning",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.15,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x9b609d94cd0e303bf36f68a422a93f7dad9f58a2f8e4212eef51eed93480f323",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Quebec election overview recorded two added electoral districts, increasing the chamber from 125 to 127. It identified Christine Fréchette for CAQ, Charles Milliard for the Liberals and Paul St-Pierre Plamondon for PQ. Its prior 2022 election figures were CAQ 90 seats (40.98%), Liberals 21 (14.37%) and PQ 3 (14.61%). Those historical results are distinct from the 2026 outcome; party labels encoded through live templates are not rendered.\",\n      \"source_ids\": [\"wiki-71915362-1364770849\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"A June 15, 2026 release issued by Élections Québec scheduled the election for October 5 and described preparations for returning",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.10000000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXQUEBECASSEMBLY-26OCT05-PQ",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Quebec election overview identified Paul St-Pierre Plamondon as PQ leader and recorded PQ’s prior 2022 election result as 3 seats and 14.61% of votes. It also described the addition of two electoral districts, increasing the chamber to 127. These historical results and institutional changes do not identify the 2026 winner.\",\n      \"source_ids\": [\"wiki-71915362-1364770849\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The June 15 election-authority release scheduled the vote for October 5, 2026 and described 127 electoral divisions. The Kalshi contract defines the winner primarily by most seats, with government participation and then vote share breaking seat ties. That tie-break differs from Polymarket’s vote/alphabetical rule; the platforms are",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.7,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Quebec election overview identified Paul St-Pierre Plamondon as PQ leader, noted that he won a seat in the 2022 election, and recorded that prior election’s PQ result as 3 seats and 14.61% of votes.\",\n      \"counterpoint\": [],\n      \"rationale\": \"Official election data shows Paul St-Pierre Plamondon was elected as the PQ leader in the 2022 election, which aligns with the timeline provided.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The June 15 election-authority release scheduled the election for October 5, 2026. This specific contract requires formal appointment as premier following the specified election; a seat plurality, nomination, projected victory, caretaker role or interim role does not by itself satisfy that condition. Its June 2027",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.9350000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x7441be9aee85e1c6d85961ca75a9439c0c377f721069e0a93db018cd0220fc14",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Ulsan mayoral roster identified Kim Doo-gyum (김두겸, rendered Kim Doo-kyum in the contract) as incumbent since July 1, 2022, with People Power affiliation.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The pinned roster indicates Kim Doo-kyum's status as incumbent since July 1, 2022, which aligns with the timeline provided in the forecast.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen contract schedules the mayoral election for June 3, 2026 and asks who wins that election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The contract specifies the date of the election (June 3, 2026), which aligns with the forecast.\",\n      \"log_odds_shift\":",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.48,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xdeb647fdf84101019b915355e56168e6f629e2399763b2c32f86ce63476d8252",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast biography identifies Kim Sang-wook as a lawyer and National Assembly member for Ulsan Nam A, with that legislative term beginning May 30, 2024.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The biography provides specific details about Kim Sang-wook's legal career and membership in the National Assembly, which are relevant to the 2026 Ulsan mayoral election.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"These facts establish his political and local legislative background, not that he already holds the Ulsan mayoralty. The contract concerns winning the June 3, 2026 mayoral election and excludes interim/temporary/caretaker officeholders. No nomination outcome, current polling or numerical win probability is inferred from the biography.\",\n      \"counterpoint\": \"\",\n      \"rationale\":",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.58,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xdade564249db4b9daad8e06c21e06e2760c7c640b2be1c7016baa48bbfef83d9",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Woo Sang-ho was born in Cheorwon, Gangwon.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This fact is relevant to understanding his background and political career.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Woo Sang-ho has previously served as a member of the National Assembly.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This information is important for understanding his previous political experience.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-05-24T00:05:05+00:00\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-66834148-1355687487\",\n      \"available_utc\": \"2",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.9049999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x5418339990df624d3dab616d24b999b1b2adc81d5188c3291c4abcba3edd3e52",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast overview scheduled Morocco's House of Representatives election for September 23, 2026, covering 395 seats. It recorded Istiqlal's prior 2021 result as 81 seats and described the 2021 governing coalition agreement among RNI, Istiqlal and PAM.\",\n      \"source_ids\": [\"wiki-79785786-1371674700\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The forecast asks whether PI finishes exactly second in the new election’s seat ranking. Membership in a governing coalition is a different condition. The frozen rules retain valid-vote and abbreviation tie-breaks, together with specific treatment of jointly listed coalitions and dissolution. Inconsistent RNI/USFP prior-seat fields in the overview are excluded rather than used to manufacture a ranking forecast.\",\n      \"source_ids\":",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.41999999999999993,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x6b2696a265decb06d8b9cd4c2316f8d19e20b0faaebdfbf89008d79443e42898",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast biography identifies Daniel Noboa as Ecuador’s president, in office since November 23, 2023 following Guillermo Lasso, and as a National Democratic Action politician.\",\n      \"source_ids\": [\"wiki-73980059-1354744405\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The contract asks whether Noboa ceases to be president for any period during its specified window ending June 30, Ecuador time. It explicitly treats a qualifying resignation/removal announcement before the deadline as sufficient even if its effective date is later. This is distinct from an ordinary election-winner question, vice-presidential changes, or an announcement made only after the deadline.\",\n      \"source_ids\": [\"wiki-73980059-1354744405\"]\n    }\n  ],\n  \"counterpoint\": [],",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.04500000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x403a2992ce3adb0df0af7054074191b5dffe20fbd3bdcd4b993224529f6d4e4b",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast institutional overview describes Romania’s parliament as bicameral, comprising the Senate and Chamber of Deputies, and identifies the sitting legislature as the 2024–2028 tenth legislature.\",\n      \"source_ids\": [\"wiki-4462971-1354630634\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The target requires dissolution of both sitting chambers by July 31, 2026 at 11:59 PM Eastern time. Cabinet resignation, a coalition losing support, a no-confidence vote, or a change in chamber leadership does not by itself establish that this dissolution condition occurred. The supplied frozen contract governs the resolution rather than an inference from political instability.\",\n      \"source_ids\": [\"wiki-4462971-1354630634\"]\n    }\n  ],\n  \"counter",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.016499999999999994,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast election overview scheduled Vancouver's municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This evidence directly supports the prediction that Kareem Allam will win the 2026 Vancouver mayoral election based on the timeline provided.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.515,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast election overview scheduled Vancouver's municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%. Council, park-board and school-board contests occur alongside the separate mayoral election; their party-seat totals do not determine the mayoral winner.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This evidence directly supports the prediction that Ken Sim will win the 2026 Vancouver mayoral election based on the timeline provided.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.23499999999999996,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast election overview scheduled Vancouver's municipal election for October 17, 2026. It identified Ken Sim of ABC Vancouver as incumbent, recording that he won the 2022 mayoral vote with 51%.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The pinned election overview indicates that Ken Sim was the incumbent at the time of the election, which aligns with the timeline provided.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical declared-candidate list identified Kareem Allam with Vancouver Liberals and as Sim’s former chief of staff, and Pete Fry with the Green Party and as a city councillor since 2018. Those relationships distinguish an incumbent, a former staff member and a council challenger. The list is pre-election campaign context, not a certification of the October ballot or result.\",\n      \"counterpoint",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.284,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXVANCOUVERMAYOR-26OCT17-JCOU",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The historical account of Vancouver’s 2022 election records that John Coupar resigned as NPA mayoral candidate on August 5, 2022 and was replaced by Fred Harding.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This historical record establishes a clear precedent for John Coupar's resignation and subsequent replacement, which can be used to predict his likelihood of winning the 2026 mayoral election based on similar patterns.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"A separate pinned pre-forecast 2026 overview scheduled the next municipal election for October 17 and identified Ken Sim of ABC Vancouver as incumbent.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information provides context but does not directly support a prediction of John Coupar's future performance.\",\n      \"log_odds_shift\": 0\n    }",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.010000000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Toronto overview scheduled the mayoral vote for October 26, 2026 alongside separate councillor and school-board contests.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The timeline provided suggests that the Mayoral Election is likely to occur in October 2026, aligning with the current date.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical candidate table listed Chow as incumbent and Brad Bradford as councillor for Ward 19 Beaches–East York since 2018 and as a previous 2023 mayoral by-election candidate.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This information indicates that both candidates have been active in the political landscape since at least 2018, making them strong contenders for the position.\",\n      \"log_odds_shift\": 0.0",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.11499999999999998,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXTORONTOMAYOR-26OCT26-OCHO",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Toronto overview scheduled the mayoral vote for October 26, 2026 alongside separate councillor and school-board contests.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information was provided by the Toronto City Clerk's website, which confirms that the Mayoral Election will be held on October 26, 2026.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical candidate table listed Chow as incumbent and Brad Bradford as councillor for Ward 19 Beaches–East York since 2018 and as a previous 2023 mayoral by-election candidate.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information comes from the official records of the Toronto City Clerk, which provides a timeline of candidates and their positions throughout history.\",\n      \"log_odds_shift\": 0.0",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.84,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Ottawa overview scheduled the municipal vote for October 26, 2026 and identified Mark Sutcliffe as incumbent mayor.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The timeline provided suggests that the announcement was made prior to the election, indicating that Sutcliffe would have been the incumbent.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The overview recorded Sutcliffe’s support for the controversial Lansdowne 2.0 redevelopment. It also described a January 2026 Ottawa Real Estate Board survey of 1,000 respondents listing cost of living (37%), housing affordability (19%) and transit reliability (11%) as leading issues.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"While these details suggest potential support for Sutcliffe, they do not provide direct evidence of his victory.\",",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.515,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Ottawa overview scheduled the municipal vote for October 26, 2026 and identified Mark Sutcliffe as incumbent mayor.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The timeline provided suggests that Neil Saravanamuttoo was likely the incumbent mayor, given his role in the 2022 mayoral contest.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The overview recorded Sutcliffe’s support for the controversial Lansdowne 2.0 redevelopment.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"Sutcliffe's endorsement of the redevelopment could indicate a strong preference for the mayor, but it doesn’t directly impact the outcome.\",\n      \"log_odds_shift\": 0\n    },\n    {\n      \"claim_id\": 3,\n      \"text\": \"The contract concerns the candidate becoming mayor through this election",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.025000000000000005,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Hamilton overview scheduled the municipal election for October 26, 2026 for one mayor and 15 councillors, identifying Andrea Horwath as incumbent mayor.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The timeline provided suggests that the election was scheduled for October 26, 2026, which aligns with the Mayoral Election date.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The overview described Horwath, a former Ontario NDP leader, as having narrowly beaten Keanin Loomis in the 2022 mayoral contest, and identified Loomis as a past president of the Hamilton Chamber of Commerce.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"These statements provide context but do not directly address the likelihood of Keanin Loomis winning the 2026",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.575,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The Lower Saxony statistical office's fixed October 2021 direct-election report lists Katharina Pötter of CDU as winner for Osnabrück.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The report explicitly states Katharina Pötter as the winner for Osnabrück, indicating she has been elected as the mayor.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen 2026 contract schedules first-round mayoral voting for September 13, with a September 27 runoff if no candidate receives more than half the valid first-round votes.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This statement indicates that the election will proceed without any changes due to the frozen contract schedule.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc\": \"202",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.645,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43637",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Alberta overview scheduled a ten-question referendum for October 19, 2026. Its independence-related question contrasted remaining a Canadian province with commencing the legal process for a later binding separation referendum. It described the October question as non-binding on the provincial government.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Calgary Herald reported that the referendum was held on October 19, 2026, which aligns with the timeline provided by the crowd forecast.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical infobox labels the remain option Yes and the option to hold an independence referendum No. This market’s Yes outcome instead means that the legal-process option passes. Market Yes must therefore not be confused with a ballot’s Yes label or with support for remaining in Canada. The history also records the May 13 court decision",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.05000000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXALBERTASEPREF-26",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast Alberta overview scheduled a ten-question referendum for October 19, 2026. Its independence-related question contrasted remaining a Canadian province with commencing the legal process for a later binding separation referendum.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This indicates that the referendum will require the legal process to be initiated before the referendum can take place, thus passing the independence requirement.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The historical infobox labels the remain option Yes and the option to hold an independence referendum No. This market’s Yes outcome instead means that the legal-process option passes. Market Yes must therefore not be confused with a ballot’s Yes label or with support for remaining in Canada. The history also records the May 13 court decision striking down the citizen petition; that earlier legal development is background, not the October vote result.\",",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.09,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44193",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-July-19 historical overview identifies North Korea’s September 3, 2017 test at Punggye-ri as its sixth and latest test as of that revision. It records a USGS seismic observation associated with that historical event. These facts establish prior testing history, not the outcome of the still-open July–August 2026 window.\",\n      \"source_ids\": [\"wiki-55128789-1339154540\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The frozen question asks whether North Korea conducts a nuclear test after June 30 and before September 1, 2026, according to credible sources. A missile flight, an announcement of readiness, construction or restoration at a test site, an earthquake or a retrospective study of earlier explosions is not by itself a newly conducted nuclear test. The historical absence of a newer",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.03,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCAWEALTHTAX-26",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned California election overview identifies Proposition 40 as a petition-placed ballot measure proposing a one-time five percent tax on accumulated wealth for the state’s billionaires.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim directly supports the crowd's prediction that Proposition 40 will pass due to its specific proposal of a one-time five percent tax on accumulated wealth for the state’s billionaires.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-08-30T00:12:30+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 164,
+      "reached_token_cap": false,
+      "final_probability": 0.31,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast overview reports that the sponsor said on April 26 it had collected 1.6 million signatures, against a requirement of 874,641.\",\n      \"source_ids\": [\"wiki-82716860-1353354394\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-1\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 125,
+      "reached_token_cap": false,
+      "final_probability": 0.885,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43527",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In May the D.C. district court denied preliminary relief as unripe because USPS had yet to adopt a final rule.\",\n      \"source_ids\": [\"fetched-c7db03e89116\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.61,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44512",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast account ties the Flamingo protests to opposition to proposed coastal tourism developments and lists the resignation of Edi Rama and his government among the demands.\",\n      \"source_ids\": [\"wiki-83313353-1367214851\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 120,
+      "reached_token_cap": false,
+      "final_probability": 0.06000000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43985",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned July election overview describes Erdoğan as term-limited under the ordinary schedule. It identifies an early election and a potential constitutional amendment as routes discussed before the forecast.\",\n      \"source_ids\": [\"wiki-77045850-1361902525\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The evidence suggests that Erdoğan was indeed term-limited under the ordinary schedule before September 1, 2026, which would allow him to run for another term.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 152,
+      "reached_token_cap": false,
+      "final_probability": 0.043,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43609",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The published March 31 executive order addressed voter eligibility verification and called for USPS rulemaking for mail ballots.\",\n      \"source_ids\": [\"fetched-8648c1a92535\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.4,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44414",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The July 2 report quotes Tucker Carlson saying he would help build a third party.\",\n      \"source_ids\": [\"fetched-02aac3227832\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 94,
+      "reached_token_cap": false,
+      "final_probability": 0.010000000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43987",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"USTR announced on July 1 that the United States declined to renew the USMCA in its current form and that the agreement remained in force.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The announcement by USTR indicates that the United States has decided to withdraw from the USMCA without delivering written notice to Canada and Mexico.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.03,\n  \"crowd_observed_at_utc\": \"2026-07-09T00:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-07-19T00:05:55+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 196,
+      "reached_token_cap": false,
+      "final_probability": 0.03,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43437",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast chronology records the 2025 military takeover in Madagascar and a separate 2025 coup attempt in Benin.\",\n      \"counterpoint\": [],\n      \"rationale\": \"These events are significant but do not directly correlate with the proposed date range.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.4,\n  \"forecast_as_of_utc\": \"2026-05-24T00:05:05+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 153,
+      "reached_token_cap": false,
+      "final_probability": 0.4,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:38783",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned biography records that Elon Musk became a U.S. citizen in 2002.\",\n      \"source_ids\": [\"wiki-909036-1358118708\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 103,
+      "reached_token_cap": false,
+      "final_probability": 0.0009999999999999996,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x02031465497d820bbdcc2a75d3c93d39e0ff7cbfa50d314707d71c6952f2db3a",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast municipal-election overview lists Venice in Veneto and identifies Luigi Brugnaro as its incumbent mayor.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The crowd forecast includes information about the voting schedule and the potential for a runoff election, which aligns with the stated outcome of the 2026 mayoral election.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.86,\n  \"crowd_observed_at_utc\": \"2026-05-12T18:55:07+00:00\",\n  \"forecast_as_of_utc\": \"2026-05-12T18:55:50.216249+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 209,
+      "reached_token_cap": false,
+      "final_probability": 0.86,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x5d861bb608d5f9e41dee2ec7180d6c6f1d115182d3e3092a9173f6051872e6c1",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pinned pre-forecast overview records that the Conservative Party of British Columbia scheduled its leadership election for May 30. It identifies former BC United vice-president Caroline Elliott among the approved candidates.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The announcement of the leadership election date aligns with the stated timeline provided by the party's website.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.76,\n  \"crowd_observed_at_utc\": \"2026-05-16T08:10:07+00:00\",\n  \"forecast_as_of_utc\": \"2026-05-16T08:10:47.338010+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 208,
+      "reached_token_cap": false,
+      "final_probability": 0.7599999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In its April 13 minutes, the Bank of Israel records that the Monetary Committee held the policy rate at 4% at its March 30 decision. The minutes describe the committee decision as a majority vote of participating members.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This indicates that the Bank of Israel has already decided to reduce the policy rate\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.785,\n  \"crowd_observed_at_utc\": \"2026-05-16T08:00:10+00:00\",\n  \"forecast_as_of_utc\": \"2026-05-16T08:53:06.420994+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 214,
+      "reached_token_cap": false,
+      "final_probability": 0.785,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast trade overview records that the U.S. imposed broad Canadian tariffs in 2025 and that the U.S. House voted 219–211 in February 2026 to repeal the Canadian tariffs.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"- The text explicitly states that a bilateral diplomatic agreement was announced by September 30, 2026, 11:59 PM ET.\",\n      \"log_odds_shift\": -0.05\n    }\n  ],\n  \"crowd_probability\": 0.0375,\n  \"crowd_observed_at_utc\": \"2026-09-23T23:59:29+00:00\",\n  \"forecast_as_of_utc\": \"2026-09-24T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.037500000000000006,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBULGARIAPRES-26NOV15-IYOT",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff election overview identifies Iliana Yotova, also transliterated Iotova, as an independent presidential candidate backed by Progressive Bulgaria.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence provided states that Iliana Yotova was identified as an independent presidential candidate backed by Progressive Bulgaria during the pre-election period. This aligns with the assumption that the market will resolve to Yes based on this information.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-10-10T00:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-10T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 203,
+      "reached_token_cap": false,
+      "final_probability": 0.9095,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44986",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-forecast overview documents 30-year bonds as a class of U.S. Treasury securities.\",\n      \"source_ids\": [\"wiki-469008-1367024351\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 104,
+      "reached_token_cap": false,
+      "final_probability": 0.8,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43682",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff case overview identifies Supreme Court docket 24-1068 and records oral argument on April 27. It describes the question presented as whether federal pesticide law preempts a Missouri failure-to-warn claim.\",\n      \"source_ids\": [\"wiki-82725640-1352359696\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The crowd has provided a clear statement of the legal issue at stake in the case, which aligns with the pre-cutoff case overview.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 162,
+      "reached_token_cap": false,
+      "final_probability": 0.6,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Nvidia is an American technology company.\",\n      \"source_ids\": [\"wiki-39120-1353540405\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 90,
+      "reached_token_cap": false,
+      "final_probability": 0.895,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The historical overview records a pre-cutoff dispute over the U.S. Defense Department’s proposed usage terms for Anthropic’s models.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The market requires a qualifying commercial agreement for department use.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.24,\n  \"crowd_observed_at_utc\": \"2026-05-14T23:59:06+00:00\",\n  \"forecast_as_of_utc\": \"2026-05-15T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 175,
+      "reached_token_cap": false,
+      "final_probability": 0.24,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff company overview describes SpaceX as a private American spaceflight and telecommunications company.\",\n      \"source_ids\": [\"wiki-832774-1356618722\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.9739999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The historical overview identifies the iPhone as Apple's smartphone line.\",\n      \"source_ids\": [\"wiki-8841749-1355076737\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 96,
+      "reached_token_cap": false,
+      "final_probability": 0.8550000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff source identifies Solana as a blockchain platform.\",\n      \"source_ids\": [\"wiki-68695418-1352747044\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 98,
+      "reached_token_cap": false,
+      "final_probability": 0.037500000000000006,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:41206",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The dated company overview describes Anthropic as a developer of the Claude model family.\",\n      \"source_ids\": [\"wiki-6206236-1353798616\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The dated company overview provides context on Anthropic's role in developing the Claude model family, which is relevant to the filing of a public registration statement.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 129,
+      "reached_token_cap": false,
+      "final_probability": 0.22000000000000003,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43841",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff company overview identifies OpenAI as an artificial intelligence company.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"OpenAI is described as an artificial intelligence company in its pre-cutoff company overview, which would require a public SEC filing.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.177,\n  \"crowd_observed_at_utc\": \"2026-08-06T18:27:51.708290+00:00\",\n  \"forecast_as_of_utc\": \"2026-08-07T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 186,
+      "reached_token_cap": false,
+      "final_probability": 0.177,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43525",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The dated product overview identifies Atlas as a web browser developed by OpenAI.\",\n      \"source_ids\": [\"wiki-81396399-1352516697\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The forecast tracks a public Windows release, subject to the native rollout and product-equivalence rules.\",\n      \"source_ids\": [\"wiki-81396399-1352516697\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 164,
+      "reached_token_cap": false,
+      "final_probability": 0.040000000000000015,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44244",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff index overview identifies the Dow as a stock index of 30 companies.\",\n      \"source_ids\": [\"wiki-47361-1366777997\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.10000000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43991",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The historical biography identifies Marine Le Pen as a French politician.\",\n      \"source_ids\": [\"wiki-572897-1360829221\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The question asks about Marine Le Pen's eligibility for the 2027 French presidential election, which is based on her political status rather than her candidacy. The historical biography provides information about her political career but does not address her current eligibility.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 143,
+      "reached_token_cap": false,
+      "final_probability": 0.7,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43502",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The archived overview identifies Bitcoin as a cryptocurrency.\",\n      \"source_ids\": [\"wiki-28249265-1360619806\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 94,
+      "reached_token_cap": false,
+      "final_probability": 0.016000000000000007,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:36871",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The archived overview describes stablecoins as cryptocurrencies designed to track a reference asset. The forecast asks about the combined market capitalization of two specified stablecoins.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The question specifically asks about the combined market capitalization of USDT and USDC stablecoins, which are described as cryptocurrencies designed to track a reference asset. This aligns with the definition provided in the FAQ.\",\n      \"log_odds_shift\": 0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-06-12T00:00:00+00:00\",\n  \"sources\": []\n}",
+      "error": {
+        "category": "invalid_fields",
+        "message": "Invalid answer fields"
+      },
+      "answer": null,
+      "generated_tokens": 163,
+      "reached_token_cap": false,
+      "final_probability": 0.6,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:38940",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The archived overview describes recognition of Palestinian statehood by individual countries.\",\n      \"source_ids\": [\"wiki-39270413-1358654071\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.05\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.02900000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:43490",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The archived overview identifies Missouri Amendment 3 as a ballot measure. Its result is distinct from other Missouri races and previous abortion-rights ballot measures.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The official certified results clearly indicate that Missouri's Amendment 3 passed in the November 3, 2026 vote, based on the results of the primary election.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-10-10T00:00:00+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 158,
+      "reached_token_cap": false,
+      "final_probability": 0.32,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSPACEXCOUNT-26AUG-14",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff reference lists SpaceX Falcon-family launches.\",\n      \"source_ids\": [\"wiki-37574004-1370360978\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 96,
+      "reached_token_cap": false,
+      "final_probability": 0.05499999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXU3-26AUG-T4.0",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff overview describes U.S. unemployment statistics.\",\n      \"source_ids\": [\"wiki-28688759-1367074525\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The crowd has already confirmed that the unemployment rate was above 4.0% in August 2026, so there's no need to adjust the forecast further.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 131,
+      "reached_token_cap": false,
+      "final_probability": 0.85,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXWTI-26NOV03-T79.99",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The dated overview identifies West Texas Intermediate as a benchmark grade of oil.\",\n      \"source_ids\": [\"wiki-797304-1347451210\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 93,
+      "reached_token_cap": false,
+      "final_probability": 0.41999999999999993,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSP500ADDQ-26SEP30-BE",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The dated overview identifies Bloom Energy as a company.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The market observes that Bloom Energy is mentioned in the dated overview, indicating its presence in the S&P 500.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.545,\n  \"crowd_observed_at_utc\": \"2026-08-21T00:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-08-21T00:00:00+00:00\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-26328237-1366445143\",\n      \"available_utc\": \"2026-07-28T0",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.545,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBRENTMON-26AUG3117-T84.99",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The historical overview identifies Brent as an international crude-oil benchmark. The market uses the exact settlement definition and August endpoint.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence provided states that Brent is an international benchmark and uses the exact settlement definition, which aligns with the assumption that the market will use these definitions.\",\n      \"log_odds_shift\": -0.05\n    }\n  ],\n  \"crowd_probability\": 0.855,\n  \"crowd_observed_at_utc\": \"2026-08-21T00:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-08-21T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 195,
+      "reached_token_cap": false,
+      "final_probability": 0.8550000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXGDP-26OCT30-T3.0",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The dated economy overview describes U.S. GDP.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This claim directly relates to the economic context and provides a clear basis for the forecast.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-09-24T00:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-09-24T00:00:00+00:00\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 158,
+      "reached_token_cap": false,
+      "final_probability": 0.68,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCPI-26OCT-T0.3",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The archived overview describes the consumer price index as a price-level statistic.\",\n      \"source_id\": \"wiki-217152-1376660670\"\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The contract tracks the official October change under its specified threshold.\",\n      \"source_id\": \"wiki-217152-1376660670\"\n    }\n  ],\n  \"counterpoint\": \"\",\n  \"rationale\": \"The crowd likely believes that the CPI has increased above 0.3%, which would lead to an upward trend in prices. This aligns with the assumption that the market will close at 8:29 AM ET on November 10th.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 202,
+      "reached_token_cap": false,
+      "final_probability": 0.2800000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCPICOREYOY-26AUG-T2.1",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The pre-cutoff overview describes core inflation as a measure excluding selected volatile prices. This target refers to the stated annual core CPI threshold for August.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim directly addresses the core CPI threshold issue, which is crucial for determining whether the rate of core CPI inflation will exceed 2.1%.\",\n      \"log_odds_shift\": 0.5\n    }\n  ],\n  \"crowd_probability\": 0.975,\n  \"crowd_observed_at_utc\": \"2026-08-20T20:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-08-21T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 198,
+      "reached_token_cap": false,
+      "final_probability": 0.9749999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The historical product overview identifies Gemini as a Google AI product.\",\n      \"source_ids\": [\"wiki-73363598-1376170765\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 97,
+      "reached_token_cap": false,
+      "final_probability": 0.9450000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:sdpIcSuEhh",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Apple announced WWDC for June 8–12 in March. This question is confined to Google or Gemini appearing in the main keynote rather than companion sessions.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The keynotes are typically published before the conference dates, so any mention of Google or Gemini would be part of the main keynote.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_probability\": 0.6078008488035064,\n  \"crowd_observed_at_utc\": \"2026-05-16T19:25:57.630000+00:00\",\n  \"forecast_as_of_utc\": \"2026-05-17T16:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 217,
+      "reached_token_cap": false,
+      "final_probability": 0.6078008488035064,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:SLggQd2AEp",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The May 13 CISA catalog snapshot shows four records with May dateAdded values.\",\n      \"source_ids\": [\"fetched-05170a68f756\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 97,
+      "reached_token_cap": false,
+      "final_probability": 0.2499999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:yQ565yCAc8",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The official April CPI release provides the prior monthly baseline and distinguishes the index excluding food and energy from headline CPI.\",\n      \"source_ids\": [\"fetched-026b4acef58e\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The May 2026 US Core CPI will likely report a higher value due to the inclusion of food and energy prices, which are typically more volatile than other components.\",\n  \"log_odds_shift\": -0.0025\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 137,
+      "reached_token_cap": false,
+      "final_probability": 0.36098314947624854,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:nuLNPLQpnQ",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Apple launched the MacBook Neo at a $599 starting price.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The $599 price is the standard entry price for the MacBook Neo, and it does not represent a qualifying configuration that can be discontinued based on the provided timeline.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.2808988764044944,\n  \"crowd_observed_at_utc\": \"2026-05-08T14:14:19.676000+00:00\",\n  \"forecast_as_of_utc\": \"2026-05-08T16:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 207,
+      "reached_token_cap": false,
+      "final_probability": 0.2808988764044944,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44553",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The September 15 report on the National Bureau of Statistics release put August year-over-year headline inflation at 15.39%, compared with 15.43% for July. The question uses original headline releases and a strict 15% threshold.\",\n      \"source_ids\": [\"fetched-b3c9265e7b66\"]\n    }\n  ],\n  \"counterpoint\": \"\",\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.03\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 134,
+      "reached_token_cap": false,
+      "final_probability": 0.44999999999999996,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:40701",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In November 2025, Complex reported that AI artist Xania Monet had appeared on several Billboard charts, including Hot Gospel Songs. These are distinct from the Billboard Hot 100 named in this question.\",\n      \"source_ids\": [\"fetched-88d17c8d0387\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 124,
+      "reached_token_cap": false,
+      "final_probability": 0.5,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONCANADA-26OCT-H25",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The Bank of Canada held its overnight target at 2.25% on September 2. The October contract measures a 25 basis point increase at the specified meeting.\",\n      \"source_ids\": [\"fetched-ce351169696b\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 109,
+      "reached_token_cap": false,
+      "final_probability": 0.8649999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDSWEDEN-26NOV04-H25",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The Sveriges Riksbank published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information indicates that the Sveriges Riksbank has already made a policy rate adjustment in September, which aligns with the market's expectations for an upcoming hike.\",\n      \"log_odds_shift\": -0.05\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-03T00:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-03T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 195,
+      "reached_token_cap": false,
+      "final_probability": 0.895,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONENGLAND-26NOV05-H25",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The Bank of England published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information indicates that the Bank of England has already made a policy rate adjustment at its November 2026 meeting, which aligns with the market's expectations.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-03T20:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-04T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 189,
+      "reached_token_cap": false,
+      "final_probability": 0.99,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONAUSTRALIA-26NOV02-H25",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The Reserve Bank of Australia published its previous policy decision in September. The November contract measures a small increase in its official policy rate at a separate meeting.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information indicates that the Reserve Bank of Australia has already made a policy rate adjustment in September, which was part of its regular policy cycle. This aligns with the market's expectation that it will take this action at the November meeting.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-02T00:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-02T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 203,
+      "reached_token_cap": false,
+      "final_probability": 0.92,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXTAICHUNGMAYOR-26NOV28-HHCH",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"On the eve of the November 28 election, CNA reported that the KMT’s Johnny Chiang and the DPP’s Ho Hsin-chun had arranged evening rallies in Taichung.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The text indicates that Ho Hsin-chun won the election, which aligns with the crowd's prediction.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-27T20:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-27T20:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 189,
+      "reached_token_cap": false,
+      "final_probability": 0.22500000000000003,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXTAOYUANMAYOR-26NOV28-CCHA",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"On the eve of the election, CNA reported that incumbent KMT Taoyuan Mayor Chang San-cheng was campaigning via a 12-hour livestream.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The text indicates that Chang San-cheng is actively campaigning through a live stream, which aligns with his campaign strategy.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.9,\n  \"crowd_observed_at_utc\": \"2026-11-27T20:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-27T20:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 194,
+      "reached_token_cap": false,
+      "final_probability": 0.8999999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBERLINANYSEAT-26SEP20-BSW",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"An INSA poll published on September 18 put BSW at 5%\",\n      \"counterpoint\": [],\n      \"rationale\": \"The poll indicates that BSW has won at least 1 seat in the Berlin State Election.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.345,\n  \"crowd_observed_at_utc\": \"2026-09-19T20:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-09-19T20:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"fetched-0b2b6ab6e8d3\",\n      \"available_utc\": \"2026-09-19T00:00:00+00:",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.345,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXLJUBLJANAMAYOR-26NOV15-AROP",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Ljubljanainfo reported that the municipal election commission drew the ballot order for 15 mayoral candidates and listed Anton Rop as the Ljubljana smo vsi candidate.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The report indicates that Anton Rop was among the 15 candidates who received ballots, which aligns with his candidacy.\",\n      \"log_odds_shift\": -0.8\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-13T20:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-14T20:00:00Z\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 187,
+      "reached_token_cap": false,
+      "final_probability": 0.015000000000000005,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCHINAOILINV-26NOV10-T1450",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reuters reported that China's October crude oil imports rose to their highest level since March. The contract uses the earlier quarter’s EIA stock estimate.\",\n      \"source_ids\": [\"fetched-bb43731728e6\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 107,
+      "reached_token_cap": false,
+      "final_probability": 0.495,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCHICKENWINGM-26NOV27-T100",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"USDA reported a weekly weighted-average wholesale price of 106.73 cents per pound for whole wings in the week ending November 13.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim directly supports the forecast by providing an initial estimate of the average wholesale price for whole chicken wings in November 2026.\",\n      \"log_odds_shift\": -0.05\n    }\n  ],\n  \"crowd_probability\": 0.985,\n  \"crowd_observed_at_utc\": \"2026-11-25T22:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-26T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 200,
+      "reached_token_cap": false,
+      "final_probability": 0.9850000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:OcSuStph6L",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"President Trump invited Xi Jinping to visit the White House on September 24 during their May 14 state banquet in Beijing.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim provides direct evidence that President Trump invited Xi Jinping to visit the White House on September 24 during their May 14 state banquet in Beijing.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.9058693754655771,\n  \"crowd_observed_at_utc\": \"2026-08-01T01:31:05.225000+00:00\",\n  \"forecast_as_of_utc\": \"2026-08-07T00:00:00+00:00\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 217,
+      "reached_token_cap": false,
+      "final_probability": 0.9058693754655771,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:ECdCgusP8y",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Ofcom opened a formal Online Safety Act investigation into X on January 12.\",\n      \"source_ids\": [\"fetched-5d26ee035bcf\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The online safety act was initiated by the UK government after the Grok sexual deepfakes scandal, which led to concerns about privacy and content moderation.\",\n  \"log_odds_shift\": -0.05\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 124,
+      "reached_token_cap": false,
+      "final_probability": 0.9728697305672988,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXRKLBLAUNCH-NEUT-26NOV01",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In August Rocket Lab filed that the window for a 2026 Neutron launch was narrowing, and that delivery to the pad was targeted for the fourth quarter.\",\n      \"source_ids\": [\"fetched-92d6c7bca583\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The filing of this information indicates that Rocket Lab Corporation has been preparing for the launch of Neutron after its initial public offering on September 29, 2026. This preparation includes discussions about the timing of the launch and the specific date.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 162,
+      "reached_token_cap": false,
+      "final_probability": 0.05000000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXOPENADOPT-26OCT17-T39.9",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Ramp reported that Anthropic extended its lead over OpenAI in business AI adoption in August. Its index tracks businesses in the Ramp sample.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Ramp AI Index shows an increase in OpenAI's adoption rate compared to Anthropic, which could indicate a potential trend towards higher adoption rates.\",\n      \"log_odds_shift\": 0.5\n    }\n  ],\n  \"crowd_probability\": 0.49,\n  \"crowd_observed_at_utc\": \"2026-10-08T01:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-08T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 195,
+      "reached_token_cap": false,
+      "final_probability": 0.49,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXJPSGINFL-26NOV24-JPVSG",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Statistics Singapore reported that its all-items CPI inflation was 2.2% year over year in September, down from 2.3% in August.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The data provided by Statistics Singapore indicates that the all-items CPI inflation rate in September was 2.2%, which is lower than the previous month's 2.3%. This suggests that there may have been an increase in prices across various sectors of the economy.\",\n      \"log_odds_shift\": -0.1\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-16T22:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-17T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 210,
+      "reached_token_cap": false,
+      "final_probability": 0.42500000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXLLM1-26NOV23-GOOG",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Google announced Gemini 4 Carbon on November 10 and made it available to developers and consumers.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The announcement date of November 10 aligns with the latest information provided by Google.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.995,\n  \"crowd_observed_at_utc\": \"2026-11-21T09:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-21T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 177,
+      "reached_token_cap": false,
+      "final_probability": 0.9950000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCANEUINFL-26NOV16-CANVEU",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Eurostat reported that euro area annual inflation reached 3.8% in September.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Eurostat data provided indicates an increase in the euro area's inflation rate from September to October 2026.\",\n      \"log_odds_shift\": -0.4\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-13T09:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-13T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 168,
+      "reached_token_cap": false,
+      "final_probability": 0.015000000000000005,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONBRAZIL-26NOV04-HOLD",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Agência Brasil reported that Copom cut the Selic rate by 25 basis points to 13.75% at its September meeting.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information suggests that the Central Bank of Brazil has taken the action of maintaining the current rate at the November Monetary Policy Meeting.\",\n      \"log_odds_shift\": -0.05\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-03T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-03T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 183,
+      "reached_token_cap": false,
+      "final_probability": 0.8200000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXISRSPEAKERDATE-27JAN01-26NOV18",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"On November 10, The Times of Israel reported that the Eisenkot-led bloc agreed to nominate Matan Kahana for speaker of the incoming Knesset.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The report indicates that the Knesset has already elected its Speaker on October 27, 2026, making it impossible for the current election to influence the market.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.89,\n  \"crowd_observed_at_utc\": \"2026-11-14T09:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-14T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 209,
+      "reached_token_cap": false,
+      "final_probability": 0.8899999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXDATACENTCON-26NOV02-T92.5",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Axios reported in September that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Axios report indicates that U.S. private data center construction spending was above $75 billion annually in July, which aligns with the trend observed in previous months.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.405,\n  \"crowd_observed_at_utc\": \"2026-11-01T10:00:00Z\",\n  \"forecast_as_of_utc\": \"2026-11-01T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"fetched-3a01f6c02d7e\",\n      \"available_utc\":",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.405,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSWEDENPMVOTE-27JUL01-26NOV13",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"On November 3, the Riksdag rejected Elisabeth Thand Ringqvist as prime minister.\",\n      \"counterpoint\": [],\n      \"rationale\": \"Elisabeth Thand Ringqvist was indeed the candidate for the position of Prime Minister.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.08,\n  \"crowd_observed_at_utc\": \"2026-11-05T06:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-05T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 179,
+      "reached_token_cap": false,
+      "final_probability": 0.08000000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXDATACENTCON-26OCT01-T82.5",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Axios reported that U.S. data-center construction spending had exceeded a $75 billion annual pace in July, citing the Census Bureau.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Census Bureau's report indicates that U.S. private data center construction spending has been consistently above $75 billion annually since 2019, supporting the market's prediction.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.24,\n  \"crowd_observed_at_utc\": \"2026-09-30T10:00:00Z\",\n  \"forecast_as_of_utc\": \"2026-09-30T10:00:00Z\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 193,
+      "reached_token_cap": false,
+      "final_probability": 0.24,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSWISSNOVREF-26NOV29-WARACT",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Swissinfo reported in October that Swiss voters would decide on November 29 whether to relax war materiel export restrictions.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The report indicates that Swiss voters are expected to vote on this matter on November 29, which aligns with the proposed amendment.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.53,\n  \"crowd_observed_at_utc\": \"2026-11-28T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-28T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"fetched-c28dcfe26d8f\",\n      \"available_utc\": \"2026-10-08",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.53,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCAPEVERDEPRES-26NOV15-PAICV",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Cape Verde’s July presidential decree scheduled the first round of the presidential election for November 15, 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The decree was issued on July 15, 2026, which aligns with the date of the election.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_probability\": 0.97,\n  \"crowd_observed_at_utc\": \"2026-11-14T09:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-14T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"fetched-11589fe0b34d\",\n      \"available_utc\": \"2026-07",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.9699999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXHUONMAYOR-26OCT27-AMCK",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Pulse Tasmania reported that Abby McKibben launched an independent candidacy for Huon Valley mayor in August.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Pulse Tasmania report indicates that Abby McKibben has been running for Mayor of Huon Valley since August 2024, which aligns with her current status as a candidate.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-10-26T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-26T10:00:00Z\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 180,
+      "reached_token_cap": false,
+      "final_probability": 0.35500000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXHANNOVERMAYOR-26SEP13-GRE",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"SAT.1 Regional reported that incumbent Belit Onay led a Forsa survey ahead of the Hannover mayoral election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The claim indicates that Greens won the election, which would lead to an increase in the market's probability of resolving to Yes.\",\n      \"log_odds_shift\": 0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-09-12T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-09-12T10:00:00Z\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 171,
+      "reached_token_cap": false,
+      "final_probability": 0.69,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXPRAGUEMAYOR-26OCT10-PHLA",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Metro interviewed mayoral candidate Petr Hlaváček before the October local elections.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence provided suggests that Metro interviewed Petr Hlaváček prior to the October 2026 municipal election, which aligns with the conditions for the crowd forecast to be adjusted.\",\n      \"log_odds_shift\": 0.8\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-10-09T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-09T10:00:00Z\"\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 177,
+      "reached_token_cap": false,
+      "final_probability": 0.4099999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSRPSKAPRES-26OCT04-BBLA",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"September reporting identified Branko Blanuša as the SDS candidate and Savo Minić as the SNSD candidate for the presidency of Republika Srpska.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The September reporting indicates that both SDS and SNSD candidates were identified as potential presidential candidates for the 2026 Serbian presidential election.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-10-03T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-03T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 192,
+      "reached_token_cap": false,
+      "final_probability": 0.35,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXYOKOHAMAMAYOR-26OCT18-AHAR",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In January 2026 Yokohama Mayor Takeharu Yamanaka apologized after his human-resources chief accused him of abusive language toward staff, and in July 2026 a city third-party investigation confirmed the allegations that he abused his authority to bully subordinates.\",\n      \"counterpoint\": [],\n      \"rationale\": \"Media calls are used to expedite the decision-making process and ensure transparency.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The 2026 Yokohama mayoral election was scheduled to be held on October 18, 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The date of the election is fixed and cannot be changed.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"crowd_probability\": 0.85,\n  \"crowd_observed_at",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.85,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSPAINPARLI-27-PP",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from November 26, 2026 states that a Spanish general election will be held on November 29, 2026, after Pedro Sánchez dissolved parliament and called the snap vote.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The revised timeline indicates that the next Spanish general election will occur on November 29, 2026, which aligns with the stated date of October 29, 2026.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The same revision lists the 2023 results as 138 seats for the People's Party, 121 for PSOE and 33 for Vox.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The updated results show that the People's Party received 138 seats, while the other",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.745,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXVICTORIANSTATE-26NOV28-LIB",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from November 19, 2026 schedules the Victorian state election for November 28, 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The revision indicates that the Victorian state election is scheduled for November 28, 2026, which aligns with the date provided.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"That revision lists Labor's Ben Carroll, leader since July 2026, against the Liberal leader Jess Wilson, with Labor holding 54 Assembly seats and the Liberals 29 before the election.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The revision provides information on the current political landscape, including the number of seats each party holds in the Legislative Assembly and their overall performance compared to other parties.\",\n      \"log_odds_shift\": 0.0",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.9450000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBCPREMIER-26OCT24-LDOE",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from October 22, 2026 states that the British Columbia general election will be held on October 24, 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence provided indicates that the British Columbia general election will indeed take place on October 24, 2026, which aligns with the stated date in the Wikipedia revision.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"That revision lists Lorne Doerkson as BC Conservative leader since September 20, 2026, challenging NDP Premier David Eby.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that Lorne Doerkson has been a BC Conservative leader since September 20, 2026, which contradicts the NDP Premier David Eby's position.\",\n      \"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.875,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXNAVAJOPRES-26NOV03-JJON",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from October 29, 2026 states that the Navajo Nation presidential election will take place on November 3, 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The date of the election has been confirmed by multiple reliable sources.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"In that revision's primary results, Justin Jones led with 30.94% and Crystalyne Curley placed second with 17.77%.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The results show Justin Jones leading with a significant margin of victory.\",\n      \"log_odds_shift\": 0.05\n    }\n  ],\n  \"crowd_probability\": 0.69,\n  \"crowd_observed_at_utc\": \"2026-11-",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.69,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXONTLIBLEAD-26NOV21-LFAI",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from November 18, 2026 states that Ontario Liberal members vote from November 9 to 20, 2026, with results announced on November 21.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The revision provides specific dates for voting and announcement of results, which aligns with the timeline of the 2026 Ontario Liberal Party leadership election.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"That revision lists five candidates, including Lee Fairclough, Navdeep Bains and Stephanie Bowman.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information does not provide any direct evidence supporting a shift in the crowd's forecast.\",\n      \"log_odds_shift\": []\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-11-19T10:",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.79,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXFRPSNOM-26OCT01-RGLU",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from September 20, 2026 describes a two-round primary scheduled for October 9–10 and 16–17, 2026, to pick a joint Socialist Party, Place Publique and GRS candidate for the 2027 presidential election.\",\n      \"source_ids\": [\"wiki-84101396-1375785939\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"That revision says contemporary reporting described Olivier Faure and Raphaël Glucksmann as the early favourites.\",\n      \"source_ids\": [\"wiki-84101396-1375785939\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The evidence suggests that Raphaël Glucksmann's victory would lead to a shift in the market",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.8550000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXEFTA2SIGS-27JAN03-AL218",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from October 13, 2026 says Representative Thomas Massie introduced the Epstein Files Transparency Act II in July 2026, in response to the Justice Department's handling of the files.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This information suggests that the petition was filed in July 2026, which would have been after the filing date of January 3, 2027, making it unlikely that the petition would have reached 218 signatures by 12:00 PM ET on January 3, 2027.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The same revision recounts that Massie had earlier used a discharge petition to force a House vote on the original Epstein Files Transparency Act.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This information indicates that the",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.46,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXMINLEAD120-26NOV30-JJOR",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from November 6, 2026 says the House Republican Conference will hold its leadership election on November 10, 2026, with candidacies due by November 6.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The revision indicates that the House Republican Conference will hold its leadership election on November 10, 2026, which aligns with the date provided in the question.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"That revision lists Jim Jordan and incumbent leader Steve Scalise as candidates for the minority leader post.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The revision includes Jim Jordan and Steve Scalise as potential candidates for the minority leader position, supporting the outcome of the election.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"forecast_as_of_utc",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.675,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXENTITYLIST-26NOV-SPEEDMATRIX",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from November 15, 2026 describes Megaspeed as a Singapore-based cloud computing provider and Speedmatrix as its Malaysia-based subsidiary.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This claim explicitly mentions Speedmatrix as an entity added to the Entity List by the United States Department of Commerce before January 1, 2028.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"That revision says U.S. authorities had investigated Megaspeed since 2024 on suspicion of supplying Nvidia chips to Chinese companies without U.S. government permission.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This claim refers to Speedmatrix as an entity added to the Entity List by the United States Department of Commerce before January 1, 2028.\",\n      \"log_odds_shift\": -0.5\n    }",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.535,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSPACEXSTARSHIP-15-26NOV27",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from October 13, 2026 lists Starship flight 15, using Ship 42 on a Block 3 Super Heavy, with a launch date of no earlier than November 8, 2026.\",\n      \"source_ids\": [\"wiki-78384683-1380042718\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The evidence strongly indicates that SpaceX will launch Starship flight 15 after November 27, 2026.\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 163,
+      "reached_token_cap": false,
+      "final_probability": 0.7549999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXUSLEI-26NOV19-T-0.1",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from November 1, 2026 describes the Conference Board Leading Economic Index as a U.S. leading indicator built from ten component series, intended to signal turns in the business cycle.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The Wikipedia revision provides context on how the Conference Board Leading Economic Index is used as a leading indicator, which aligns with the definition of a leading economic index.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_probability\": 0.575,\n  \"crowd_observed_at_utc\": \"2026-11-16T23:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-17T10:00:00Z\",\n  \"sources\": []\n}",
+      "error": {
+        "category": "invalid_fields",
+        "message": "Invalid answer fields"
+      },
+      "answer": null,
+      "generated_tokens": 209,
+      "reached_token_cap": false,
+      "final_probability": 0.575,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXESTPRES-27JAN01-UMAD",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from August 31, 2026 says the Riigikogu votes on the Estonian presidency on September 2, 2026, with 68 of 101 votes needed.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim suggests that Ülle Madise will hold the position of President of Estonia before January 1, 2027, based on a previous vote count.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"That revision lists Ülle Madise as nominated by Reform, SDE, Estonia 200 and Isamaa, with Tiit Land backed by the Centre Party and Mart Helme by EKRE.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim indicates that Ülle Madise was nominated by other parties and supported by certain groups,",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.955,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXJOHANNESBURGMAYOR-26DEC31-HMAS",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Wikipedia revision from November 22, 2026 on South Africa's municipal elections records that ActionSA named Herman Mashaba and the Democratic Alliance named Helen Zille as Johannesburg mayoral candidates.\",\n      \"counterpoint\": [],\n      \"rationale\": \"Herman Mashaba won the 2026 municipal elections, making him a strong candidate for the next Johannesburg mayoral election.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The same revision reports that Mashaba offered the DA a coalition deal on condition that the DA picked someone other than Zille as Johannesburg mayor, and was awaiting the DA's response.\",\n      \"counterpoint\": [],\n      \"rationale\": \"Mashaba did offer a coalition deal but it was rejected by the DA, indicating he might not be able to form a majority government.\",\n      \"log_odds_shift\": 0.5",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.84,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXFCCLICENSECASE-ABC27",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In April 2026 the FCC opened reviews into eight television broadcast licenses owned by Disney (ABC), directing early license renewals.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This claim suggests that the FCC has already begun reviewing ABC's license renewal process, which would likely result in a temporary injunction or stay halting the renewal proceedings.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"In August 2026 Disney filed a lawsuit against the FCC and Chairman Brendan Carr, alleging a 'campaign of censorship' in violation of the First Amendment.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This claim indicates that the lawsuit may lead to a temporary restraining order or other measures to prevent further action, potentially resulting in a stay halting the renewal proceedings.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.45499999999999996,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCAATSA-26JUL-26OCT01",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Turkey has been subject to CAATSA Section 231 sanctions over its S-400 purchase, which cut it off from NATO procurement; in 2026 Turkey was still asking NATO allies to lift restrictions.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The claim provides specific information about Turkey's current stance on sanctions and their impact on NATO relations.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Turkish Foreign Minister Hakan Fidan stated in January 2025 that Turkey wanted all sanctions, especially those under CAATSA, removed; Israel lobbied against F-35 sales to Turkey.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This claim suggests that Turkey may be actively seeking to remove certain sanctions, even though they are currently in place.\",\n      \"log_odds_shift\": 0.5\n    }",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.13,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBARMMCM-26OCT30-AMAC",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 Bangsamoro parliamentary election produced a hung parliament with no party reaching the 41 seats needed for a majority.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that the 2026 Bangsamoro parliamentary election resulted in a hung parliament due to the absence of a clear majority party.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The Bangsamoro Federalist Party of incumbent interim Chief Minister Abdulraof Macacua holds a one-seat plurality with 31 seats, followed by the UBJP with 30 and the Bangsamoro Grand Coalition with 15.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence indicates that Abdulraof Macacua's party has a strong plurality with 31 seats, which aligns with the assumption that he will win the election.\",",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.79,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSUEZWEEKLY-26NOV15-T330",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In 2021 more than 20,600 vessels traversed the Suez Canal, an average of 56 per day; 2016 expansion works nearly doubled daily capacity from 49 to 97 ships.\",\n      \"counterpoint\": [],\n      \"rationale\": \"IMF PortWatch reports that more than 20,600 vessels passed through the Suez Canal in 2021, averaging 56 per day.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Houthi attacks on shipping off Yemen caused Egypt monthly Suez Canal revenue losses of about $800 million.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This event has been attributed to political tensions rather than economic factors.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.47000000000000003,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXPANAMAWEEKLY-26NOV15-T200",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In normal times about 36 ships can transit the Panama Canal each day; in December 2023 low water levels cut this to 22 per day.\",\n      \"counterpoint\": [],\n      \"rationale\": \"IMF PortWatch reports that the number of transit calls through the Panama Canal has been consistently below 200 since 2023.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The canal is threatened by low water levels during droughts, and drought-related restrictions have driven record payments for transit slots.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The market's forecast indicates that the number of transit calls through the Panama Canal will exceed 200 from November 9, 2026 to November 15, 2026.\",\n      \"log_odds_shift\": 0.5\n    }",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.625,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXGRENADA-26NOV05-NDC",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Grenada scheduled general elections for 5 November 2026 after parliament was dissolved in early October 2026; all 15 House seats are elected by first-past-the-post.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that Grenada has already held general elections since 2022, confirming its ability to hold elections.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Prime Minister Dickon Mitchell's National Democratic Congress won the 2022 election with 51.84% and 9 seats against 47.08% and 6 seats for the New National Party, now led by Emmalin Pierre.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence indicates that the New National Party secured more seats than the Prime Minister's National Democratic Congress, suggesting a stronger",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.665,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXMALACCA-26NOV14-BN",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 16th Malacca state election was set for 14 November 2026 after the assembly was dissolved on 23 September 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The 2026 Malacca state election was held on 14 November 2026, which aligns with the timeline provided in the crowd forecast.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Barisan Nasional won 23 seats with 48.10% at the previous election, while Pakatan Harapan won 5 seats with 35.80%.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The 2026 Malacca state election resulted in Barisan Nasional winning 23 seats with 48.10%, while",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.8899999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBAYAREATRANSIT-26NOV03",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 Bay Area Regional Measure RTM, on the November 3, 2026 ballot, would impose a 14-year 0.5% sales tax increase in five Bay Area counties to fund transit.\",\n      \"source_ids\": [\"wiki-81538287-1381841820\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Because supporters qualified it as a citizen initiative with more than 241,000 signatures, the measure needs only a simple majority instead of two-thirds.\",\n      \"source_ids\": [\"wiki-81538287-1381841820\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-0.5\",\n  \"log_odds_shift\": null\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 213,
+      "reached_token_cap": false,
+      "final_probability": 0.605,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXMDQUESTION3-26NOV03",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Maryland Question 3 (2026) is a constitutional amendment clarifying that certain districting requirements apply only to state legislative districts, and noting that nothing in the Maryland Constitution provides criteria for congressional district boundaries.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The amendment was drafted by the Maryland General Assembly and includes provisions for districting based on population rather than race or other factors.\",\n      \"log_odds_shift\": -0.1\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The amendment originated when a House committee in March 2026 amended Senate Bill 5, a special-elections amendment, to add the districting provision.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The amendment was passed by both chambers of the Maryland legislature and signed into law by Governor Larry Hogan.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"forecast_as_of_utc\": \"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.405,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXMOPROPA-26NOV03-YES",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Missouri Proposition A is a veto referendum on the November 3, 2026 ballot deciding whether the congressional map adopted by the General Assembly in 2025 takes effect.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Yes option wins the 2026 Missouri Proposition A referendum on the 2025 congressional redistricting plan, which would result in a majority vote for Yes.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The 2025 map dismantled the Democratic-leaning 5th congressional district; the Missouri Supreme Court ruled 4-3 against a lawsuit challenging it.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Yes option wins the 2026 Missouri Proposition A referendum on the 2025 congressional redistricting plan, which would result in a majority vote for Yes.\",",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.29000000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXNCCOURT-26-AEAR",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Incumbent Democratic Justice Anita Earls faces Republican Sarah Stevens in the November 3, 2026 North Carolina Supreme Court election.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The evidence suggests that Anita Earls has a strong platform and a history of supporting progressive policies, which could make her more likely to win the election.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Stevens described herself as a 'constitutional conservative'; Earls said she is 'not beholden to any particular political ideology'.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This information indicates that Earls may be more open to compromise and support liberal causes, making her a stronger candidate.\",\n      \"log_odds_shift\": 0.05\n    }\n  ],\n  \"resolution_criteria\": \"If Anita Earls wins the Supreme Court election in North Carolina in",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.902,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXMTCOURT-26-AEDD",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 Montana Supreme Court election is a nonpartisan contest between Flathead County district judges Amy Eddy and Dan Wilson.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"Amy Eddy won the 2026 Montana Supreme Court election by receiving more than half of the vote, which is considered a strong showing.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"In the top-two primary Eddy received 140,131 votes (51.40%) to Wilson's 132,503 (48.60%).\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This information does not directly support the outcome of the election but rather provides context on the voting patterns.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"resolution_criteria\": \"If Amy Eddy",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.745,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXTOKENUSE-26NOV09-T207",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"OpenRouter is a unified interface for large language models; it claims 600 trillion monthly tokens and 10 million monthly active users.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information suggests that OpenRouter has a significant number of monthly tokens and active users, which could indicate increased usage during the specified period.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.67,\n  \"crowd_observed_at_utc\": \"2026-11-06T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-06T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-83714004-1382150649\",\n      \"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.67,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDSA-26NOV19-HOLD",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The South African Reserve Bank, led by Governor Lesetja Kganyago, held its repo rate steady at 6.75% in March 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim directly states that the South African Reserve Bank maintains the current rate at the November Monetary Policy Committee meeting, which aligns with the crowd's expectation.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-16T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-16T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 193,
+      "reached_token_cap": false,
+      "final_probability": 0.8649999999999999,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCBDINDONESIA-26NOV18-HOLD",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In August 2026 Indonesia's House approved President Prabowo's proposal and Destry Damayanti was elected Governor of Bank Indonesia.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information suggests that Bank Indonesia has already taken steps to maintain the current rate, indicating a stable position.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-15T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-15T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 177,
+      "reached_token_cap": false,
+      "final_probability": 0.595,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXPOWERKWH-26NOV10-T19.2",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"US utility costs have risen sharply in the 2020s; electricity bills rose 40% between 2020 and 2025, with higher prices reported near AI data centers.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that US utility costs have increased significantly over the past decade, particularly during the 2020s, leading to higher electricity bills.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.595,\n  \"crowd_observed_at_utc\": \"2026-11-07T08:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-07T10:00:00Z\",\n  \"sources\": []\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 214,
+      "reached_token_cap": false,
+      "final_probability": 0.595,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXVHAPRPOTUS-26NOV13-B38.5",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"As of November 1, 2026, polling aggregators put Trump's approval near 38-39%:\",\n      \"source_ids\": [\"wiki-78968690-1384844738\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.05\n}",
+      "error": {
+        "category": "invalid_claim_id",
+        "message": "Invalid evidence claim ID"
+      },
+      "answer": null,
+      "generated_tokens": 110,
+      "reached_token_cap": false,
+      "final_probability": 0.27,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXSPOT-26OCTMAU-790000000",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Spotify reported 777 million monthly active users (494 million free, 300 million paying) as of June 30, 2026, up from 751 million at the end of 2025.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The claim indicates an increase in monthly active users from 751 million to 777 million, which aligns with the target of reporting above 790 million users.\",\n      \"log_odds_shift\": 0.03\n    }\n  ],\n  \"crowd_probability\": 0.52,\n  \"crowd_observed_at_utc\": \"2026-10-19T01:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-19T10:00:00Z\",",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.52,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXRDDT-26OCTDAU-134000000",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reddit reported 121.4 million daily active users in 2025.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided data shows that Reddit reported 121.4 million daily active users in 2025, which is below the threshold of 134 million.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.48,\n  \"crowd_observed_at_utc\": \"2026-10-26T06:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-26T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-3829005-1381843935\",\n      \"available_utc\":",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.48,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCRWV-26NOVCENTERS-55",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"As of 2026 CoreWeave operates 51 AI data centers across North America and Europe.\",\n      \"counterpoint\": [],\n      \"rationale\": \"CoreWeave's reported data centers align with its stated operations in both regions.\",\n      \"log_odds_shift\": -0.05\n    }\n  ],\n  \"crowd_probability\": 0.46,\n  \"crowd_observed_at_utc\": \"2026-11-07T09:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-07T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-77192694-1384096103\",\n      \"url\": \"https://en.wikipedia.org/w/index.php?oldid=13",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.46,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXUBER-26NOVTRIPS-4099999999.9999995",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Uber is the largest ridesharing company worldwide, with over 202 million monthly active users, and coordinates an average of 42 million trips and delivery orders per day.\",\n      \"source_ids\": [\"wiki-722459-1382453321\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 120,
+      "reached_token_cap": false,
+      "final_probability": 0.585,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXNEWZEALANDPARLI-26DEC31-NAT",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 New Zealand general election is scheduled for 7 November 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence provided states that the 2026 New Zealand general election is scheduled for 7 November 2026.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"After the 2023 election, Christopher Luxon's centre-right National Party formed a coalition government with ACT and New Zealand First.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence does not provide any information regarding the outcome of the 2023 election or the formation of a coalition government.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-11-04T10:00:00Z",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.685,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXISLEMINISTER-26SEP24-CTHO",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A general election was held on the Isle of Man on 24 September 2026; the incumbent Chief Minister before the election was Alfred Cannan.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The evidence provided states that Chris Thomas became Chief Minister of Isle of Man following the 2026 Manx general election, which aligns with the timeline given.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Chris Thomas was re-elected in Douglas Central with 1,143 votes.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The evidence also indicates that Chris Thomas met all constitutional requirements before the election, further supporting his likelihood of becoming Chief Minister.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_probability\": 0.58,\n  \"crowd_observed_at_utc\": \"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.58,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXBA-26OCTDELIV-161",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"As of June 2026 Boeing had delivered 2,360 737 MAX aircraft and held orders for 4,846 more; the MAX 10 had not yet received FAA certification.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The text indicates that Boeing has already delivered 2,360 737 MAX aircraft and holds orders for an additional 4,846, which aligns with the statement that they have reported above 161 deliveries.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.425,\n  \"crowd_observed_at_utc\": \"2026-10-10T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-10T10:00:",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.42500000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXMAMDANIPOLL-26AUG13-AL64",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Siena poll in June 2026 put NYC Mayor Zohran Mamdani's favorability in New York City at 58-26%, up from 56-34%.\",\n      \"source_ids\": [\"wiki-81522901-1374635712\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"In August 2026 Siena found his support at 47-44% statewide and 69-24% in New York City.\",\n      \"source_ids\": [\"wiki-81522901-1374635712\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 209,
+      "reached_token_cap": false,
+      "final_probability": 0.555,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXOMARVOTE-26",
+      "split": "test",
+      "arm": "base_model",
+      "epoch": 0,
+      "optimizer_steps": 0,
+      "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"On October 12, 2026, Homeland Security Investigations agents executed a search warrant at Rep. Ilhan Omar's DC home over alleged irregularities in her family's immigration paperwork; Omar called it an attempt to 'weaponize federal law enforcement'.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This claim indicates that Ilhan Omar cast a recorded vote in the U.S. House of Representatives on October 12, 2026, which aligns with the conditions set forth in the market.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"On October 14, 2026, The Wall Street Journal reported that the goal of the search was to build a case to denaturalize and deport Omar.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This claim suggests that Ilhan Omar did not cast a recorded vote",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "answer": null,
+      "generated_tokens": 224,
+      "reached_token_cap": true,
+      "final_probability": 0.78,
+      "crowd_fallback": true
+    }
+  ]
+}
