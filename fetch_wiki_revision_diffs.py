@@ -16,6 +16,7 @@ Usage:
 """
 import argparse
 import datetime as dt
+import gzip
 import hashlib
 import json
 import re
@@ -76,11 +77,23 @@ def revision_before(title, t):
     return revs[0] if revs else None
 
 
+CACHE = ROOT / 'work/multi_checkpoint/wikitext_cache'  # gzip per revision; many events share anchors
+
+
+def cache_path(revid):
+    return CACHE / str(revid % 1000) / f'{revid}.wikitext.gz'
+
+
 def wikitexts(revids, batch=20):
-    """Raw wikitext for many revisions, fetched batch revisions per request."""
+    """Raw wikitext for many revisions: disk cache first, then batch revisions per request."""
     out = {}
-    for i in range(0, len(revids), batch):
-        chunk = revids[i:i + batch]
+    for rid in revids:
+        path = cache_path(rid)
+        if path.exists():
+            out[rid] = gzip.decompress(path.read_bytes()).decode('utf-8')
+    missing = [r for r in revids if r not in out]
+    for i in range(0, len(missing), batch):
+        chunk = missing[i:i + batch]
         obj = api({'action': 'query', 'prop': 'revisions', 'revids': '|'.join(map(str, chunk)),
                    'rvprop': 'ids|content', 'rvslots': 'main'})
         for page in obj['query']['pages']:
@@ -89,6 +102,9 @@ def wikitexts(revids, batch=20):
         for rid in chunk:  # anything the batch skipped (size limits) is fetched alone
             if rid not in out:
                 out[rid] = wikitext(rid)
+            path = cache_path(rid)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(gzip.compress(out[rid].encode('utf-8')))
     return out
 
 
