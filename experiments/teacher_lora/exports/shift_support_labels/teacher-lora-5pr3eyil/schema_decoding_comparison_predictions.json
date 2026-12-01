@@ -1,0 +1,1035 @@
+[
+  {
+    "event_key": "kalshi:KXFCCLICENSECASE-ABC27",
+    "family": "fcc-abc-license-renewal-litigation-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The FCC has already begun its review process, so there is no reason to expect any court to issue a preliminary or permanent injunction, vacatur, or stay. The FCC's actions have been consistent with the law since 2015, and the timing of the review does not suggest any change in policy.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The FCC has already begun its review process, so there is no reason to expect any court to issue a preliminary or permanent injunction, vacatur, or stay. The FCC's actions have been consistent with the law since 2015, and the timing of the review does not suggest any change in policy.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "invalid_rationale",
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The FCC has already begun its review process, so there is no reason to expect any court to issue a preliminary or permanent injunction, vacatur, or stay. The FCC's actions have been consistent with the law since 2015, and the timing of the review does not suggest any change in policy. The market will remain unchanged if the court does not issue any of these orders. However, the fact that the court did issue an injunction suggests that the FCC may be reconsidering its position on the license renewal process. If this happens, the market could move to Yes. The other claims are either not relevant to the question at hand or cannot be independently verified. The crowd probability is low, but we should still consider the crowd forecast.\" , \"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.455,
+      "fixed_constant_shift": 0.5116258102743222,
+      "original_unconstrained": 0.45499999999999996,
+      "original_schema_constrained": 0.45499999999999996
+    }
+  },
+  {
+    "event_key": "kalshi:KXCAATSA-26JUL-26OCT01",
+    "family": "us-turkey-caatsa-sanctions-relief-2026",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The White House, the U.S. Department of State, and the U.S. Department of the Treasury have already announced waivers, licenses, terminations, revocations, delistings, and other mechanisms to remove or suspend sanctions. The White House also announced an extension of the deadline for Turkey to comply with the sanctions. If the White House announces a waiver, license, termination, revocation, delisting, or equivalent mechanism to remove or suspend sanctions, then the market will resolve to Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The White House, the U.S. Department of State, and the U.S. Department of the Treasury have already announced waivers, licenses, terminations, revocations, delistings, and other mechanisms to remove or suspend sanctions. The White House also announced an extension of the deadline for Turkey to comply with the sanctions. If the White House announces a waiver, license, termination, revocation, delisting, or equivalent mechanism to remove or suspend sanctions, then the market will resolve to Yes.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The White House, the U.S. Department of State, and the U.S. Department of the Treasury have already announced waivers, licenses, terminations, revocations, delistings, and other mechanisms to remove or suspend sanctions. The White House also announced an extension of the deadline for Turkey to comply with the sanctions. If the White House announces a waiver, license, termination, revocation, delisting, or equivalent mechanism to remove or suspend sanctions, then the market will resolve to Yes. The crowd's probability of observing this event is low because the White House has already announced these measures. However, the crowd's probability of observing the announcement of a waiver, license, termination, revocation, delisting, or equivalent mechanism to remove or suspend sanctions is high because Turkey is still requesting NATO allies to lift restrictions and Israel is lobbying against F-35 sales to Turkey. The crowd's probability of observing this event is therefore 0.5 + 0.5 * 0.5 ="
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.13,
+      "fixed_constant_shift": 0.1578970866462673,
+      "original_unconstrained": 0.13,
+      "original_schema_constrained": 0.13
+    }
+  },
+  {
+    "event_key": "kalshi:KXBARMMCM-26OCT30-AMAC",
+    "family": "bangsamoro-chief-minister-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Macacua's 31 seat majority would be enough to win the 2026 election even without him winning the runoff. The crowd has already shifted towards him.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Macacua's 31 seat majority would be enough to win the 2026 election even without him winning the runoff. The crowd has already shifted towards him.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Macacua's 31 seat majority would be enough to win the 2026 election even without him winning the runoff. The crowd has already shifted towards him, so he should win this time too. However, the crowd may still lean against him if he loses the runoff. Log odds are -0.5, so we return No.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Macacua's 31 seat majority would be enough to win the 2026 election even without him winning the runoff. The crowd has already shifted towards him, so he should win this time too. However, the crowd may still lean against him if he loses the runoff. Log odds are -0.5, so we return No.\",\"log_odds_shift\": -0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.79,
+      "fixed_constant_shift": 0.8251916475933326,
+      "original_unconstrained": 0.79,
+      "original_schema_constrained": 0.6952808675438306
+    }
+  },
+  {
+    "event_key": "kalshi:KXSUEZWEEKLY-26NOV15-T330",
+    "family": "suez-canal-weekly-transits-nov-9-15-2026",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The claim that the number of transit calls was above 330 is strong evidence that the crowd price is higher than expected. If it were below, the crowd would have priced lower. The claim that Houthi attacks are causing revenue loss is also strong evidence that the crowd price is higher than expected.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The claim that the number of transit calls was above 330 is strong evidence that the crowd price is higher than expected. If it were below, the crowd would have priced lower. The claim that Houthi attacks are causing revenue loss is also strong evidence that the crowd price is higher than expected.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The claim that the number of transit calls was above 330 is strong evidence that the crowd price is higher than expected. If it were below, the crowd would have priced lower. The claim that Houthi attacks are causing revenue loss is also strong evidence that the crowd price is higher than expected. If it were below, the crowd would have priced lower. Log odds of Yes is -0.5. }, ",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The claim that the number of transit calls was above 330 is strong evidence that the crowd price is higher than expected. If it were below, the crowd would have priced lower. The claim that Houthi attacks are causing revenue loss is also strong evidence that the crowd price is higher than expected. If it were below, the crowd would have priced lower. Log odds of Yes is -0.5. }, \"  \t,\"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.47,
+      "fixed_constant_shift": 0.5266885324250676,
+      "original_unconstrained": 0.47000000000000003,
+      "original_schema_constrained": 0.5938382962011238
+    }
+  },
+  {
+    "event_key": "kalshi:KXPANAMAWEEKLY-26NOV15-T200",
+    "family": "panama-canal-weekly-transits-nov-9-15-2026",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The claim that the number of transit calls is below 200 is unlikely given the low water levels in November 2023. The claim that low water levels are driving high payments is plausible but does not directly support the crowd forecast.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The claim that the number of transit calls is below 200 is unlikely given the low water levels in November 2023. The claim that low water levels are driving high payments is plausible but does not directly support the crowd forecast.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The claim that the number of transit calls is below 200 is unlikely given the low water levels in November 2023. The claim that low water levels are driving high payments is plausible but does not directly support the crowd forecast. The crowd likely expects fewer than 200 calls, so the forecast should be adjusted accordingly.",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The claim that the number of transit calls is below 200 is unlikely given the low water levels in November 2023. The claim that low water levels are driving high payments is plausible but does not directly support the crowd forecast. The crowd likely expects fewer than 200 calls, so the forecast should be adjusted accordingly.\",\"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.625,
+      "fixed_constant_shift": 0.6765201971508696,
+      "original_unconstrained": 0.625,
+      "original_schema_constrained": 0.7331816940508625
+    }
+  },
+  {
+    "event_key": "kalshi:KXGRENADA-26NOV05-NDC",
+    "family": "grenada-general-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The 2026 Grenadian general election is likely to be close, so the crowd should adjust their forecast accordingly. The Prime Minister's victory means the market will likely lean towards Yes.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The 2026 Grenadian general election is likely to be close, so the crowd should adjust their forecast accordingly. The Prime Minister's victory means the market will likely lean towards Yes.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The 2026 Grenadian general election is likely to be close, so the crowd should adjust their forecast accordingly. The Prime Minister's victory means the market will likely lean towards Yes, but the difference between the two parties' shares of the vote could push it further in that direction. The crowd has already observed the results of the 2022 election, which showed a clear majority for the National Democratic Congress, so they may need to adjust their forecast even more strongly to account for this shift. Log odds shift is -0.5.",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The 2026 Grenadian general election is likely to be close, so the crowd should adjust their forecast accordingly. The Prime Minister's victory means the market will likely lean towards Yes, but the difference between the two parties' shares of the vote could push it further in that direction. The crowd has already observed the results of the 2022 election, which showed a clear majority for the National Democratic Congress, so they may need to adjust their forecast even more strongly to account for this shift. Log odds shift is -0.5.\",\"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.665,
+      "fixed_constant_shift": 0.7135434588901917,
+      "original_unconstrained": 0.665,
+      "original_schema_constrained": 0.7659633344422463
+    }
+  },
+  {
+    "event_key": "kalshi:KXMALACCA-26NOV14-BN",
+    "family": "malacca-state-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Barisan Nasional has been the coalition that won the last election, so it would be unlikely to lose again.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Barisan Nasional has been the coalition that won the last election, so it would be unlikely to lose again.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Barisan Nasional has been the coalition that won the last election, so it would be unlikely to lose again. The coalition also had more seats than Pakatan Harapan, so they would likely win this time too. The crowd price in the 2026 election is based on the 2021 election, which Barisan Nasional won with 48.10%, so the crowd probability is high. The crowd observed the 2026 election, so the crowd probability is high as well. The crowd observed the 2021 election, so the crowd probability is low as well. The crowd observed the 2020 election, so the crowd probability is low as well. The crowd observed the 2017 election, so the crowd probability is low as well. The crowd observed the 2014 election, so the crowd probability is low as well. The crowd observed the 2011 election, so the crowd probability"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.89,
+      "fixed_constant_shift": 0.9103357294570622,
+      "original_unconstrained": 0.8899999999999999,
+      "original_schema_constrained": 0.8899999999999999
+    }
+  },
+  {
+    "event_key": "kalshi:KXBAYAREATRANSIT-26NOV03",
+    "family": "bay-area-regional-transit-measure-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Supporters have qualified it as a citizen initiative with over 241,000 signatures, so it will be a simple majority. The measure requires a 50% majority, but this is likely close enough that it won't matter.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Supporters have qualified it as a citizen initiative with over 241,000 signatures, so it will be a simple majority. The measure requires a 50% majority, but this is likely close enough that it won't matter.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Supporters have qualified it as a citizen initiative with over 241,000 signatures, so it will be a simple majority. The measure requires a 50% majority, but this is likely close enough that it won't matter much. If the measure passes, the market resolves to Yes because it's a net positive for the economy.",
+          "log_odds_shift": 0.0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Supporters have qualified it as a citizen initiative with over 241,000 signatures, so it will be a simple majority. The measure requires a 50% majority, but this is likely close enough that it won't matter much. If the measure passes, the market resolves to Yes because it's a net positive for the economy.\",\"log_odds_shift\": 0.0}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.605,
+      "fixed_constant_shift": 0.6577633350940019,
+      "original_unconstrained": 0.605,
+      "original_schema_constrained": 0.605
+    }
+  },
+  {
+    "event_key": "kalshi:KXMDQUESTION3-26NOV03",
+    "family": "maryland-question-3-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Claim 1 shows that Maryland Question 3 was passed by a majority vote. Claim 2 indicates that the amendment was introduced before the passage of Question 3. The crowd likely believes that the amendment will be passed first because it's more likely to be approved by a larger number of people than Question 3.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows that Maryland Question 3 was passed by a majority vote. Claim 2 indicates that the amendment was introduced before the passage of Question 3. The crowd likely believes that the amendment will be passed first because it's more likely to be approved by a larger number of people than Question 3.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "invalid_rationale",
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows that Maryland Question 3 was passed by a majority vote. Claim 2 indicates that the amendment was introduced before the passage of Question 3. The crowd likely believes that the amendment will be passed first because it's more likely to be approved by a larger number of people than Question 3. Log odds are negative, so this does not support a shift in the crowd forecast. However, the crowd might still adjust their forecast based on other factors such as the timing of the amendment's introduction or the outcome of the election. The crowd should consider both the evidence and the potential shifts in the crowd forecast to make an informed decision.\" , \"log_odds_shift\": -0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.405,
+      "fixed_constant_shift": 0.4606628789678091,
+      "original_unconstrained": 0.405,
+      "original_schema_constrained": 0.405
+    }
+  },
+  {
+    "event_key": "kalshi:KXMOPROPA-26NOV03-YES",
+    "family": "missouri-proposition-a-2026",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Claim 1 shows that the referendum will fail because the map was changed. Claim 2 shows that the map was changed. The crowd has already voted Yes, so there's no reason to expect the referendum to succeed.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows that the referendum will fail because the map was changed. Claim 2 shows that the map was changed. The crowd has already voted Yes, so there's no reason to expect the referendum to succeed.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Claim 1 shows that the referendum will fail because the map was changed. Claim 2 shows that the map was changed. The crowd has already voted Yes, so there's no reason to expect the referendum to succeed. Log odds are -0.5, so the crowd should adjust their forecast accordingly.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows that the referendum will fail because the map was changed. Claim 2 shows that the map was changed. The crowd has already voted Yes, so there's no reason to expect the referendum to succeed. Log odds are -0.5, so the crowd should adjust their forecast accordingly.\",\"log_odds_shift\": -0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.29,
+      "fixed_constant_shift": 0.3388587740747944,
+      "original_unconstrained": 0.29000000000000004,
+      "original_schema_constrained": 0.1985496152990068
+    }
+  },
+  {
+    "event_key": "kalshi:KXNCCOURT-26-AEAR",
+    "family": "north-carolina-supreme-court-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The incumbent's record of being a constitutional conservative makes her more likely to win than an anti-conservative like Stevens.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The incumbent's record of being a constitutional conservative makes her more likely to win than an anti-conservative like Stevens.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The incumbent's record of being a constitutional conservative makes her more likely to win than an anti-conservative like Stevens. The difference between Earls' and Stevens' views on the Constitution could be significant enough to offset the lower odds of winning. Log odds are -0.15, so this is a small shift that doesn't significantly alter the outcome. Note that the crowd price in was low, but it didn't support a shift. If the crowd had priced in higher, we might have seen a different result.",
+          "log_odds_shift": -0.15,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The incumbent's record of being a constitutional conservative makes her more likely to win than an anti-conservative like Stevens. The difference between Earls' and Stevens' views on the Constitution could be significant enough to offset the lower odds of winning. Log odds are -0.15, so this is a small shift that doesn't significantly alter the outcome. Note that the crowd price in was low, but it didn't support a shift. If the crowd had priced in higher, we might have seen a different result.\",\"log_odds_shift\": -0.15}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.902,
+      "fixed_constant_shift": 0.9203159094232991,
+      "original_unconstrained": 0.902,
+      "original_schema_constrained": 0.8879178398999364
+    }
+  },
+  {
+    "event_key": "kalshi:KXMTCOURT-26-AEDD",
+    "family": "montana-supreme-court-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Eddy won by a large margin of 140,131 votes over Wilson, which would be enough to win the seat even without any additional evidence.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Eddy won by a large margin of 140,131 votes over Wilson, which would be enough to win the seat even without any additional evidence.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "invalid_rationale",
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"Eddy won by a large margin of 140,131 votes over Wilson, which would be enough to win the seat even without any additional evidence that she has a better chance than Wilson. The crowd price her at 100%, so this evidence alone shifts the forecast to Yes. If there were more evidence supporting Eddy winning, it would have shifted the forecast further to Yes. However, the crowd price her at 100% because she is the frontrunner, so we can't assume anything else is true. The crowd price her at 100% because she is the frontrunner, so we can't assume anything else is true.\" , \"log_odds_shift\": 0.0}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.745,
+      "fixed_constant_shift": 0.785686956589821,
+      "original_unconstrained": 0.745,
+      "original_schema_constrained": 0.745
+    }
+  },
+  {
+    "event_key": "kalshi:KXTOKENUSE-26NOV09-T207",
+    "family": "openrouter-weekly-token-usage-nov-2-8-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd price OpenRouter at 207T tokens, which is below the threshold of 207T tokens, so the crowd forecasts that the market will resolve to No.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price OpenRouter at 207T tokens, which is below the threshold of 207T tokens, so the crowd forecasts that the market will resolve to No.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd price OpenRouter at 207T tokens, which is below the threshold of 207T tokens, so the crowd forecasts that the market will resolve to No. The crowd price OpenRouter at 207T tokens, which is above the threshold of 207T tokens, so the crowd forecasts that the market will resolve to Yes.",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price OpenRouter at 207T tokens, which is below the threshold of 207T tokens, so the crowd forecasts that the market will resolve to No. The crowd price OpenRouter at 207T tokens, which is above the threshold of 207T tokens, so the crowd forecasts that the market will resolve to Yes.\" , \"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.67,
+      "fixed_constant_shift": 0.7181260363115036,
+      "original_unconstrained": 0.67,
+      "original_schema_constrained": 0.7699776584282682
+    }
+  },
+  {
+    "event_key": "kalshi:KXCBDSA-26NOV19-HOLD",
+    "family": "south-african-reserve-bank-november-2026-decision",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The South African Reserve Bank's repo rate was unchanged at 6.75% in March 2026, which would be expected given that it has been maintaining this rate since January 2026. The market will likely respond to this stable rate without any significant shifts.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The South African Reserve Bank's repo rate was unchanged at 6.75% in March 2026, which would be expected given that it has been maintaining this rate since January 2026. The market will likely respond to this stable rate without any significant shifts.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The South African Reserve Bank's repo rate was unchanged at 6.75% in March 2026, which would be expected given that it has been maintaining this rate since January 2026. The market will likely respond to this stable rate without any significant shifts in price expectations. However, the fact that the Central Bank holds its repo rate steady suggests that there may be some uncertainty around future interest rate decisions, but the market does not expect such a move to significantly alter the prevailing market sentiment. Therefore, we return 'No'.",
+          "log_odds_shift": 0.0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The South African Reserve Bank's repo rate was unchanged at 6.75% in March 2026, which would be expected given that it has been maintaining this rate since January 2026. The market will likely respond to this stable rate without any significant shifts in price expectations. However, the fact that the Central Bank holds its repo rate steady suggests that there may be some uncertainty around future interest rate decisions, but the market does not expect such a move to significantly alter the prevailing market sentiment. Therefore, we return 'No'.\",\"log_odds_shift\": 0.0}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.865,
+      "fixed_constant_shift": 0.8893830540049847,
+      "original_unconstrained": 0.8649999999999999,
+      "original_schema_constrained": 0.8649999999999999
+    }
+  },
+  {
+    "event_key": "kalshi:KXCBDINDONESIA-26NOV18-HOLD",
+    "family": "bank-indonesia-november-2026-decision",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that Bank Indonesia maintains the current rate is strong. The evidence that it will take the action is weak. The rationale is that the evidence that Bank Indonesia maintains the current rate is stronger than the evidence that it will take the action.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Bank Indonesia maintains the current rate is strong. The evidence that it will take the action is weak. The rationale is that the evidence that Bank Indonesia maintains the current rate is stronger than the evidence that it will take the action.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Bank Indonesia maintains the current rate is strong. The evidence that it will take the action is weak. The rationale is that the evidence that Bank Indonesia maintains the current rate is stronger than the evidence that it will take the action. The evidence that Bank Indonesia maintains the current rate is more likely to be true than the evidence that it will take the action. The evidence that Bank Indonesia maintains the current rate is more likely to be true than the evidence that it will take the action. The evidence that Bank Indonesia maintains the current rate is more likely to be true than the evidence that it will take the action. The evidence that Bank Indonesia maintains the current rate is more likely to be true than the evidence that it will take the action. The evidence that Bank Indonesia maintains the current rate is more likely to be true than the evidence that it will take the action. The evidence that Bank Indonesia maintains the current rate is more likely to be true than the evidence that it will take the action. The evidence that Bank Indonesia maintains the"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.595,
+      "fixed_constant_shift": 0.6483226466408838,
+      "original_unconstrained": 0.595,
+      "original_schema_constrained": 0.595
+    }
+  },
+  {
+    "event_key": "kalshi:KXPOWERKWH-26NOV10-T19.2",
+    "family": "us-average-electricity-price-october-2026",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that US utility costs have risen sharply over the past decade suggests an upward trend in electricity prices, which could lead to a higher average price in the U.S. city for October 2026.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that US utility costs have risen sharply over the past decade suggests an upward trend in electricity prices, which could lead to a higher average price in the U.S. city for October 2026.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that US utility costs have risen sharply over the past decade suggests an upward trend in electricity prices, which could lead to a higher average price in the U.S. city for October 2026,",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that US utility costs have risen sharply over the past decade suggests an upward trend in electricity prices, which could lead to a higher average price in the U.S. city for October 2026,\"\n\n,\"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.595,
+      "fixed_constant_shift": 0.6483226466408838,
+      "original_unconstrained": 0.595,
+      "original_schema_constrained": 0.7077899215680835
+    }
+  },
+  {
+    "event_key": "kalshi:KXVHAPRPOTUS-26NOV13-B38.5",
+    "family": "trump-votehub-approval-nov-13-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd has already priced Trump's approval at 38.5%. If it were to increase, the market would likely move up to 38.6%. The crowd price is too close together to warrant a shift.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced Trump's approval at 38.5%. If it were to increase, the market would likely move up to 38.6%. The crowd price is too close together to warrant a shift.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd has already priced Trump's approval at 38.5%. If it were to increase, the market would likely move up to 38.6%. The crowd price is too close together to warrant a shift. The crowd observed at UTC 10:00 AM was 38.5% while the crowd observed at UTC 10:00 AM was 38.0%. The difference is 0.5 percentage points. This is a small enough margin that we can assume the crowd priced in is correct.",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced Trump's approval at 38.5%. If it were to increase, the market would likely move up to 38.6%. The crowd price is too close together to warrant a shift. The crowd observed at UTC 10:00 AM was 38.5% while the crowd observed at UTC 10:00 AM was 38.0%. The difference is 0.5 percentage points. This is a small enough margin that we can assume the crowd priced in is correct.\",\"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.27,
+      "fixed_constant_shift": 0.3169936152440277,
+      "original_unconstrained": 0.27,
+      "original_schema_constrained": 0.3788052132767572
+    }
+  },
+  {
+    "event_key": "kalshi:KXSPOT-26OCTMAU-790000000",
+    "family": "spotify-q3-2026-monthly-active-users",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd price above 790 million but does not provide enough information to determine whether this will be true in Q3 2026.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price above 790 million but does not provide enough information to determine whether this will be true in Q3 2026.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "invalid_rationale",
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price above 790 million but does not provide enough information to determine whether this will be true in Q3 2026. The crowd did not provide a specific number, so it's uncertain how much higher than 790 million they expect. If the crowd expects more than 790 million, the forecast should be adjusted accordingly. If the crowd expects less than 790 million, the forecast should remain unchanged. The crowd has not provided a specific number, so we cannot make an informed guess about the crowd's expectation. The crowd has not provided a specific number, so we cannot make an informed guess about the crowd's expectation. The crowd has not provided a specific number, so we cannot make an informed guess about the crowd's expectation.\" , \"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.52,
+      "fixed_constant_shift": 0.5761632559831473,
+      "original_unconstrained": 0.52,
+      "original_schema_constrained": 0.52
+    }
+  },
+  {
+    "event_key": "kalshi:KXRDDT-26OCTDAU-134000000",
+    "family": "reddit-q3-2026-daily-active-uniques",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that Reddit reported 121.4 million daily active users in 2025 is strong enough to support a forecast of above 134 million daily active uniques in Q3 2026.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Reddit reported 121.4 million daily active users in 2025 is strong enough to support a forecast of above 134 million daily active uniques in Q3 2026.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that Reddit reported 121.4 million daily active users in 2025 is strong enough to support a forecast of above 134 million daily active uniques in Q3 2026. The crowd price in this case was 121.4 million daily active users in 2025, which is well below the target of 134 million daily active uniques. This makes it unlikely that the crowd will adjust its forecast further. However, the crowd's probability of adjusting its forecast is low at 0.48, so we return No.",
+          "log_odds_shift": 0.48,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Reddit reported 121.4 million daily active users in 2025 is strong enough to support a forecast of above 134 million daily active uniques in Q3 2026. The crowd price in this case was 121.4 million daily active users in 2025, which is well below the target of 134 million daily active uniques. This makes it unlikely that the crowd will adjust its forecast further. However, the crowd's probability of adjusting its forecast is low at 0.48, so we return No.\",\"log_odds_shift\": 0.48}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.48,
+      "fixed_constant_shift": 0.536673345665848,
+      "original_unconstrained": 0.48,
+      "original_schema_constrained": 0.5986773990917135
+    }
+  },
+  {
+    "event_key": "kalshi:KXCRWV-26NOVCENTERS-55",
+    "family": "coreweave-q3-2026-data-centers",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "CoreWeave's statement that it has 51 AI data centers in North America and Europe is strong evidence that they will have more than 55 data centers in Q3 2026.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"CoreWeave's statement that it has 51 AI data centers in North America and Europe is strong evidence that they will have more than 55 data centers in Q3 2026.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "CoreWeave's statement that it has 51 AI data centers in North America and Europe is strong evidence that they will have more than 55 data centers in Q3 2026. The crowd price this fact at above 55, so we return Yes. Log odds shift is -0.5.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"CoreWeave's statement that it has 51 AI data centers in North America and Europe is strong evidence that they will have more than 55 data centers in Q3 2026. The crowd price this fact at above 55, so we return Yes. Log odds shift is -0.5.\",\"log_odds_shift\": -0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.46,
+      "fixed_constant_shift": 0.5166581699696569,
+      "original_unconstrained": 0.46,
+      "original_schema_constrained": 0.34066264416314596
+    }
+  },
+  {
+    "event_key": "kalshi:KXUBER-26NOVTRIPS-4099999999.9999995",
+    "family": "uber-q3-2026-trips",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": null,
+        "parse_error": "invalid_shift",
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Uber has more than 40 million trips per day is strong. The crowd price at this level would be above 4.1 billion trips.\", \"log_odds_shift\": 1}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that Uber has more than 40 million trips per day is strong. The crowd price at this level would be above 4.1 billion trips. Log odds shift is +0.5, so the crowd will likely adjust to a higher forecast. This is a reasonable assumption given the scale of the data.",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Uber has more than 40 million trips per day is strong. The crowd price at this level would be above 4.1 billion trips. Log odds shift is +0.5, so the crowd will likely adjust to a higher forecast. This is a reasonable assumption given the scale of the data.\",\"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.585,
+      "fixed_constant_shift": 0.6388400850567342,
+      "original_unconstrained": 0.585,
+      "original_schema_constrained": 0.6991667884212411
+    }
+  },
+  {
+    "event_key": "kalshi:KXNEWZEALANDPARLI-26DEC31-NAT",
+    "family": "new-zealand-general-election-2026",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "National won the 2023 election, so it would be unlikely that they would form a coalition with ACT and New Zealand First.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"National won the 2023 election, so it would be unlikely that they would form a coalition with ACT and New Zealand First.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "National won the 2023 election, so it would be unlikely that they would form a coalition with ACT and New Zealand First after that election. The evidence suggests a strong Coalition victory, so this forecast should be adjusted to reflect that. Log odds are -0.5, so adjust accordingly.",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"National won the 2023 election, so it would be unlikely that they would form a coalition with ACT and New Zealand First after that election. The evidence suggests a strong Coalition victory, so this forecast should be adjusted to reflect that. Log odds are -0.5, so adjust accordingly.\",\"log_odds_shift\": 0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.685,
+      "fixed_constant_shift": 0.7318141149623075,
+      "original_unconstrained": 0.685,
+      "original_schema_constrained": 0.7819124515948198
+    }
+  },
+  {
+    "event_key": "kalshi:KXISLEMINISTER-26SEP24-CTHO",
+    "family": "isle-of-man-chief-minister-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The incumbent has been re-elected, so there's no reason to expect him to be re-elected again. The evidence that he won by more than 1% shows that his popularity will increase, which should boost his chances of becoming Chief Minister.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The incumbent has been re-elected, so there's no reason to expect him to be re-elected again. The evidence that he won by more than 1% shows that his popularity will increase, which should boost his chances of becoming Chief Minister.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "invalid_rationale",
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The incumbent has been re-elected, so there's no reason to expect him to be re-elected again. The evidence that he won by more than 1% shows that his popularity will increase, which should boost his chances of becoming Chief Minister. However, the evidence that he lost by less than 1% suggests that his popularity may decrease, making it harder for him to win again. Log odds are negative, so we can't say whether this evidence changes the forecast. The crowd price is 0.58, so the forecast is likely to remain unchanged.\",\"log_odds_shift\": -0.05}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.58,
+      "fixed_constant_shift": 0.6340830146859212,
+      "original_unconstrained": 0.58,
+      "original_schema_constrained": 0.58
+    }
+  },
+  {
+    "event_key": "kalshi:KXBA-26OCTDELIV-161",
+    "family": "boeing-q3-2026-commercial-deliveries",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": null,
+        "parse_error": "invalid_shift",
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Boeing has already delivered 2,360 737 MAX aircraft and holds orders for 4,846 more does not support a shift in the forecast. The evidence also shows that Boeing has not yet received FAA certification for the MAX 10, which would likely lead to a higher demand for the aircraft. Therefore, the forecast should be adjusted.\", \"log_odds_shift\": 1}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The evidence that Boeing has already delivered 2,360 737 MAX aircraft and holds orders for 4,846 more does not support a shift in the forecast. The evidence also shows that Boeing has not yet received FAA certification for the MAX 10, which would likely lead to a higher demand for the aircraft. Therefore, the forecast should be adjusted downward to reflect this new information. Log odds shift = -0.5",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Boeing has already delivered 2,360 737 MAX aircraft and holds orders for 4,846 more does not support a shift in the forecast. The evidence also shows that Boeing has not yet received FAA certification for the MAX 10, which would likely lead to a higher demand for the aircraft. Therefore, the forecast should be adjusted downward to reflect this new information. Log odds shift = -0.5\", \"log_odds_shift\": -0.5}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.425,
+      "fixed_constant_shift": 0.48118866517430914,
+      "original_unconstrained": 0.42500000000000004,
+      "original_schema_constrained": 0.30953782979298683
+    }
+  },
+  {
+    "event_key": "kalshi:KXMAMDANIPOLL-26AUG13-AL64",
+    "family": "mamdani-siena-favorability-2026",
+    "outcome": 0,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The New York City mayor has been a strong supporter of Mamdani since he was elected in 2014. The Siena poll shows that Mamdani's popularity is higher than expected given his previous performance.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The New York City mayor has been a strong supporter of Mamdani since he was elected in 2014. The Siena poll shows that Mamdani's popularity is higher than expected given his previous performance.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The New York City mayor has been a strong supporter of Mamdani since he was elected in 2014. The Siena poll shows that Mamdani's popularity is higher than expected given his previous performance. If the New York City mayor's support were lower, it would suggest that the new poll may be biased towards him. Log odds are negative, so this is a decrease in probability. The crowd price in the first poll released after Aug 13, 2026, is 64%. This is the minimum required to resolve the market.",
+          "log_odds_shift": -0.2,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The New York City mayor has been a strong supporter of Mamdani since he was elected in 2014. The Siena poll shows that Mamdani's popularity is higher than expected given his previous performance. If the New York City mayor's support were lower, it would suggest that the new poll may be biased towards him. Log odds are negative, so this is a decrease in probability. The crowd price in the first poll released after Aug 13, 2026, is 64%. This is the minimum required to resolve the market.\",\"log_odds_shift\": -0.2}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.555,
+      "fixed_constant_shift": 0.6101383570047065,
+      "original_unconstrained": 0.555,
+      "original_schema_constrained": 0.5052232678773417
+    }
+  },
+  {
+    "event_key": "kalshi:KXOMARVOTE-26",
+    "family": "ilhan-omar-house-vote-after-raid-2026",
+    "outcome": 1,
+    "predictions": {
+      "original_unconstrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The search warrant was issued on October 12, 2026, well before the election date. If the search were successful, it could lead to a vote in the U.S. House of Representatives. The warrant also targets the family of Omar's son, who has been accused of illegal immigration.",
+          "log_odds_shift": 0,
+          "judgment": "no_change"
+        },
+        "parse_error": null,
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The search warrant was issued on October 12, 2026, well before the election date. If the search were successful, it could lead to a vote in the U.S. House of Representatives. The warrant also targets the family of Omar's son, who has been accused of illegal immigration.\", \"log_odds_shift\": 0}"
+      },
+      "original_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [1], \"rationale\": \"The search warrant was issued on October 12, 2026, well before the election date. If the search were successful, it could lead to a vote in the U.S. House of Representatives. The warrant also targets the family of Omar's son, who has been accused of illegal immigration. The warrant does not mention any vote cast by Omar, so it cannot be used to determine whether she will cast a vote in the U.S. House of Representatives. The warrant did not target any other person, so it cannot be used to determine whether she will cast a vote in the U.S. House of Representatives. The warrant was issued by Homeland Security Investigations, which is part of the Department of Justice, so it cannot be used to determine whether she will cast a vote in the U.S. House of Representatives. The warrant was issued on the same day as the election, so it cannot be used to determine whether she will cast a vote in the U.S. House of Representatives. The"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.78,
+      "fixed_constant_shift": 0.8164781433796422,
+      "original_unconstrained": 0.78,
+      "original_schema_constrained": 0.78
+    }
+  }
+]
