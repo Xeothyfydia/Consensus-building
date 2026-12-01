@@ -1,0 +1,410 @@
+{
+  "mode": "regression",
+  "decoding_comparison": "categorical_direction",
+  "direction_shifts": {
+    "raise": 0.1,
+    "lower": -0.1,
+    "hold": 0.0
+  },
+  "holdout_path": "experiments/teacher_lora/next_fresh_family_holdout/next_fresh_family_holdout.zip",
+  "holdout_sha256": "368bc7a111411187cb749c9ba1f028fa4fde3407cb99de61add65c9d8b960df2",
+  "questions": 26,
+  "families": 26,
+  "optimizer_steps": 33,
+  "constant_log_odds_shift": 0.227,
+  "brier": {
+    "raw_crowd": 0.20646265384615384,
+    "fixed_constant_shift": 0.21904216576751467,
+    "original_unconstrained": 0.20646265384615384,
+    "categorical_direction": 0.20646265384615384
+  },
+  "arms": {
+    "original_unconstrained": {
+      "parsed": 24,
+      "parse_errors": {
+        "invalid_shift": 2
+      },
+      "shift_directions": {
+        "no_change": 24
+      },
+      "cap_shifts": 0
+    },
+    "categorical_direction": {
+      "parsed": 20,
+      "parse_errors": {
+        "invalid_rationale": 4,
+        "malformed_json": 2
+      },
+      "shift_directions": {
+        "no_change": 20
+      },
+      "cap_shifts": 0
+    }
+  },
+  "by_family": {
+    "bangsamoro-chief-minister-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.044099999999999986,
+        "fixed_constant_shift": 0.030557960071133608,
+        "original_unconstrained": 0.044099999999999986,
+        "categorical_direction": 0.044099999999999986
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.013542039928866378,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "bank-indonesia-november-2026-decision": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.354025,
+        "fixed_constant_shift": 0.4203222541474403,
+        "original_unconstrained": 0.354025,
+        "categorical_direction": 0.354025
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06629725414744031,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "bay-area-regional-transit-measure-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.15602500000000002,
+        "fixed_constant_shift": 0.11712593480598045,
+        "original_unconstrained": 0.15602500000000002,
+        "categorical_direction": 0.15602500000000002
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.038899065194019575,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "boeing-q3-2026-commercial-deliveries": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.18062499999999998,
+        "fixed_constant_shift": 0.2315425314922334,
+        "original_unconstrained": 0.18062500000000004,
+        "categorical_direction": 0.18062500000000004
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.05091753149223341,
+        "original_unconstrained": 5.551115123125783e-17,
+        "categorical_direction": 5.551115123125783e-17
+      }
+    },
+    "coreweave-q3-2026-data-centers": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.2116,
+        "fixed_constant_shift": 0.26693566459639484,
+        "original_unconstrained": 0.2116,
+        "categorical_direction": 0.2116
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.05533566459639483,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "fcc-abc-license-renewal-litigation-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.29702499999999993,
+        "fixed_constant_shift": 0.23850934919021236,
+        "original_unconstrained": 0.29702500000000004,
+        "categorical_direction": 0.29702500000000004
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.05851565080978757,
+        "original_unconstrained": 1.1102230246251565e-16,
+        "categorical_direction": 1.1102230246251565e-16
+      }
+    },
+    "grenada-general-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.11222499999999998,
+        "fixed_constant_shift": 0.08205734994459532,
+        "original_unconstrained": 0.11222499999999998,
+        "categorical_direction": 0.11222499999999998
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.030167650055404657,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "ilhan-omar-house-vote-after-raid-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.04839999999999999,
+        "fixed_constant_shift": 0.03368027185738317,
+        "original_unconstrained": 0.04839999999999999,
+        "categorical_direction": 0.04839999999999999
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.014719728142616822,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "isle-of-man-chief-minister-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.17640000000000003,
+        "fixed_constant_shift": 0.13389524014134374,
+        "original_unconstrained": 0.17640000000000003,
+        "categorical_direction": 0.17640000000000003
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.04250475985865629,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "malacca-state-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.012099999999999998,
+        "fixed_constant_shift": 0.008039681411997143,
+        "original_unconstrained": 0.012100000000000022,
+        "categorical_direction": 0.012100000000000022
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.004060318588002855,
+        "original_unconstrained": 2.42861286636753e-17,
+        "categorical_direction": 2.42861286636753e-17
+      }
+    },
+    "mamdani-siena-favorability-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.30802500000000005,
+        "fixed_constant_shift": 0.3722688146884027,
+        "original_unconstrained": 0.30802500000000005,
+        "categorical_direction": 0.30802500000000005
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06424381468840268,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "maryland-question-3-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.354025,
+        "fixed_constant_shift": 0.29088453012329213,
+        "original_unconstrained": 0.354025,
+        "categorical_direction": 0.354025
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.06314046987670785,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "missouri-proposition-a-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.0841,
+        "fixed_constant_shift": 0.11482526876747257,
+        "original_unconstrained": 0.08410000000000002,
+        "categorical_direction": 0.08410000000000002
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.03072526876747257,
+        "original_unconstrained": 2.7755575615628914e-17,
+        "categorical_direction": 2.7755575615628914e-17
+      }
+    },
+    "montana-supreme-court-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.065025,
+        "fixed_constant_shift": 0.04593008057573326,
+        "original_unconstrained": 0.065025,
+        "categorical_direction": 0.065025
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.01909491942426674,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "new-zealand-general-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.46922500000000006,
+        "fixed_constant_shift": 0.5355518988580654,
+        "original_unconstrained": 0.46922500000000006,
+        "categorical_direction": 0.46922500000000006
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06632689885806536,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "north-carolina-supreme-court-election-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.009603999999999994,
+        "fixed_constant_shift": 0.006349554291035872,
+        "original_unconstrained": 0.009603999999999994,
+        "categorical_direction": 0.009603999999999994
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.0032544457089641226,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "openrouter-weekly-token-usage-nov-2-8-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.10889999999999997,
+        "fixed_constant_shift": 0.07945293140546378,
+        "original_unconstrained": 0.10889999999999997,
+        "categorical_direction": 0.10889999999999997
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.02944706859453619,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "panama-canal-weekly-transits-nov-9-15-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.390625,
+        "fixed_constant_shift": 0.4576795771530515,
+        "original_unconstrained": 0.390625,
+        "categorical_direction": 0.390625
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06705457715305152,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "reddit-q3-2026-daily-active-uniques": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.2304,
+        "fixed_constant_shift": 0.2880182799481748,
+        "original_unconstrained": 0.2304,
+        "categorical_direction": 0.2304
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.05761827994817481,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "south-african-reserve-bank-november-2026-decision": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.018225,
+        "fixed_constant_shift": 0.012236108741264122,
+        "original_unconstrained": 0.018225000000000033,
+        "categorical_direction": 0.018225000000000033
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.00598889125873588,
+        "original_unconstrained": 3.122502256758253e-17,
+        "categorical_direction": 3.122502256758253e-17
+      }
+    },
+    "spotify-q3-2026-monthly-active-users": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.27040000000000003,
+        "fixed_constant_shift": 0.33196409754510176,
+        "original_unconstrained": 0.27040000000000003,
+        "categorical_direction": 0.27040000000000003
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.061564097545101726,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "suez-canal-weekly-transits-nov-9-15-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.22089999999999999,
+        "fixed_constant_shift": 0.2774008101880715,
+        "original_unconstrained": 0.22090000000000004,
+        "categorical_direction": 0.22090000000000004
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.056500810188071515,
+        "original_unconstrained": 5.551115123125783e-17,
+        "categorical_direction": 5.551115123125783e-17
+      }
+    },
+    "trump-votehub-approval-nov-13-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.5328999999999999,
+        "fixed_constant_shift": 0.46649772161742326,
+        "original_unconstrained": 0.5328999999999999,
+        "categorical_direction": 0.5328999999999999
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": -0.06640227838257667,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "uber-q3-2026-trips": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.34222499999999995,
+        "fixed_constant_shift": 0.40811665427529537,
+        "original_unconstrained": 0.34222499999999995,
+        "categorical_direction": 0.34222499999999995
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06589165427529542,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "us-average-electricity-price-october-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.354025,
+        "fixed_constant_shift": 0.4203222541474403,
+        "original_unconstrained": 0.354025,
+        "categorical_direction": 0.354025
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.06629725414744031,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    },
+    "us-turkey-caatsa-sanctions-relief-2026": {
+      "questions": 1,
+      "brier": {
+        "raw_crowd": 0.016900000000000002,
+        "fixed_constant_shift": 0.024931489971378847,
+        "original_unconstrained": 0.016900000000000002,
+        "categorical_direction": 0.016900000000000002
+      },
+      "delta_vs_raw_crowd": {
+        "fixed_constant_shift": 0.008031489971378845,
+        "original_unconstrained": 0.0,
+        "categorical_direction": 0.0
+      }
+    }
+  }
+}
