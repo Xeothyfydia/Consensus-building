@@ -1,0 +1,1071 @@
+{
+ "description": "Pilot events for the multi-checkpoint timeline dataset. All are train-split events from the verified single-cutoff set, screened for daily crowd prices (candidate_screen_train.json). Chosen by hand from eligible events: at most 2 per family, about two-thirds political, preferring events whose crowd price moved over the window and that have an obvious Wikipedia anchor article. Domain tags are the curator's call and can be edited. No outcome labels here.",
+ "created": "2026-12-01",
+ "split": "train",
+ "counts": {
+  "political": 20,
+  "nonpolitical": 10
+ },
+ "events": [
+  {
+   "event_key": "kalshi:HOUSEMI7-26-D",
+   "family": "us-midterms-2026",
+   "domain": "political",
+   "source": "kalshi",
+   "question": "Will Democratic win the House race for MI-7?",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.855,
+     "crowd_observed_at_utc": "2026-05-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.795,
+     "crowd_observed_at_utc": "2026-06-26T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.62,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.525,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.615,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXHOUSEMO5-26-R",
+   "family": "us-midterms-2026",
+   "domain": "political",
+   "source": "kalshi",
+   "question": "Will Republican win the House race for MO-05?",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.73,
+     "crowd_observed_at_utc": "2026-05-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.77,
+     "crowd_observed_at_utc": "2026-06-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.215,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.0245,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x6c3f1009a0c91ba9f7aae44aeadf86863b0d433b60f7a090fd00c945019aa32f",
+   "family": "russia-ukraine-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Russia x Ukraine ceasefire agreement by October 31, 2026?",
+   "window_start_utc": "2026-05-13T03:30:53.564000+00:00",
+   "decisive_bound_utc": "2026-11-01T04:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-30T00:00:00+00:00",
+     "crowd_probability": 0.32,
+     "crowd_observed_at_utc": "2026-05-29T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-03T00:00:00+00:00",
+     "crowd_probability": 0.255,
+     "crowd_observed_at_utc": "2026-07-02T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-06T00:00:00+00:00",
+     "crowd_probability": 0.15,
+     "crowd_observed_at_utc": "2026-08-05T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.115,
+     "crowd_observed_at_utc": "2026-09-08T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-14T00:00:00+00:00",
+     "crowd_probability": 0.0425,
+     "crowd_observed_at_utc": "2026-10-13T00:00:29+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x1a79328ec8dacec06ca77e364bb9da538e529744a601a94fbb7cf78825dbe9e6",
+   "family": "russia-ukraine-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Will Putin visit China by May 31?",
+   "window_start_utc": "2026-04-01T19:52:07.260780+00:00",
+   "decisive_bound_utc": "2026-05-20T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-06T00:00:00+00:00",
+     "crowd_probability": 0.3,
+     "crowd_observed_at_utc": "2026-04-02T00:00:56+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-15T00:00:00+00:00",
+     "crowd_probability": 0.745,
+     "crowd_observed_at_utc": "2026-04-09T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-25T00:00:00+00:00",
+     "crowd_probability": 0.9,
+     "crowd_observed_at_utc": "2026-04-24T00:00:31+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-04T00:00:00+00:00",
+     "crowd_probability": 0.865,
+     "crowd_observed_at_utc": "2026-05-03T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-14T00:00:00+00:00",
+     "crowd_probability": 0.76,
+     "crowd_observed_at_utc": "2026-05-13T00:00:15+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x2cd24d17f5680dc6e7b7d67c712a223ae85550745597e81bd2d2b8d073443951",
+   "family": "peru-elections-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election?",
+   "window_start_utc": "2025-12-16T20:14:42.030000+00:00",
+   "decisive_bound_utc": "2026-06-07T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-02T00:00:00+00:00",
+     "crowd_probability": 0.0165,
+     "crowd_observed_at_utc": "2026-01-01T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-06T00:00:00+00:00",
+     "crowd_probability": 0.0095,
+     "crowd_observed_at_utc": "2026-02-05T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-12T00:00:00+00:00",
+     "crowd_probability": 0.0365,
+     "crowd_observed_at_utc": "2026-03-11T00:00:32+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-15T00:00:00+00:00",
+     "crowd_probability": 0.0815,
+     "crowd_observed_at_utc": "2026-04-09T00:00:24+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-19T00:00:00+00:00",
+     "crowd_probability": 0.3495,
+     "crowd_observed_at_utc": "2026-05-18T00:00:07+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xc00920db6f5e84821a61bd31578499bbc9bd125949572b589b7a9e4b0f13bad3",
+   "family": "colombia-presidential-election-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Will Iván Cepeda receive the most votes in the first round of the 2026 Colombian presidential election on May 31, 2026?",
+   "window_start_utc": "2025-12-23T21:36:43.279000+00:00",
+   "decisive_bound_utc": "2026-05-31T13:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-08T00:00:00+00:00",
+     "crowd_probability": 0.465,
+     "crowd_observed_at_utc": "2026-01-07T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-09T00:00:00+00:00",
+     "crowd_probability": 0.615,
+     "crowd_observed_at_utc": "2026-02-08T00:00:41+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-12T00:00:00+00:00",
+     "crowd_probability": 0.765,
+     "crowd_observed_at_utc": "2026-03-11T00:00:51+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-13T00:00:00+00:00",
+     "crowd_probability": 0.865,
+     "crowd_observed_at_utc": "2026-04-12T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-14T00:00:00+00:00",
+     "crowd_probability": 0.845,
+     "crowd_observed_at_utc": "2026-05-13T00:00:16+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x71ee9c148f0e2b386ba959aca5954c5e6c428695bf1a5fca0af9194f40487758",
+   "family": "target:117cf020e8459aaf",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Will Trump attend NATO Summit?",
+   "window_start_utc": "2026-04-07T20:31:57.405184+00:00",
+   "decisive_bound_utc": "2026-07-07T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-16T00:00:00+00:00",
+     "crowd_probability": 0.615,
+     "crowd_observed_at_utc": "2026-04-09T00:00:28+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-04T00:00:00+00:00",
+     "crowd_probability": 0.755,
+     "crowd_observed_at_utc": "2026-05-03T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-22T00:00:00+00:00",
+     "crowd_probability": 0.7,
+     "crowd_observed_at_utc": "2026-05-21T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-09T00:00:00+00:00",
+     "crowd_probability": 0.838,
+     "crowd_observed_at_utc": "2026-06-08T00:00:03+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-27T00:00:00+00:00",
+     "crowd_probability": 0.965,
+     "crowd_observed_at_utc": "2026-06-26T00:00:03+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXMAYORLA-26-NRAM",
+   "family": "target:9d7af0dbc5a303b0",
+   "domain": "political",
+   "source": "kalshi",
+   "question": "Who will win Los Angeles Mayoral Election? [Yes: Nithya Raman]",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.0815,
+     "crowd_observed_at_utc": "2026-05-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.375,
+     "crowd_observed_at_utc": "2026-06-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.375,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.555,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xd73237bb27cdc455578e9a0788c358bd79609d394f43a270bde10cde4788105f",
+   "family": "us-scotus-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "SCOTUS bars counting mail ballots after election day?",
+   "window_start_utc": "2026-03-24T23:34:54.944121+00:00",
+   "decisive_bound_utc": "2026-06-29T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-03T00:00:00+00:00",
+     "crowd_probability": 0.675,
+     "crowd_observed_at_utc": "2026-03-28T00:00:58+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-22T00:00:00+00:00",
+     "crowd_probability": 0.81,
+     "crowd_observed_at_utc": "2026-04-18T00:00:32+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-11T00:00:00+00:00",
+     "crowd_probability": 0.71,
+     "crowd_observed_at_utc": "2026-05-10T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-30T00:00:00+00:00",
+     "crowd_probability": 0.745,
+     "crowd_observed_at_utc": "2026-05-29T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-18T00:00:00+00:00",
+     "crowd_probability": 0.83,
+     "crowd_observed_at_utc": "2026-06-17T00:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXFLPROPERTYTAX-26NOV03",
+   "family": "florida-property-tax-amendment-2026",
+   "domain": "political",
+   "source": "kalshi",
+   "question": "Will Florida Amendment 3, “Save Our Homes from Excessive Property Taxes” pass?",
+   "window_start_utc": "2026-07-08T15:06:00+00:00",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-20T00:00:00+00:00",
+     "crowd_probability": 0.5,
+     "crowd_observed_at_utc": "2026-07-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-12T00:00:00+00:00",
+     "crowd_probability": 0.41,
+     "crowd_observed_at_utc": "2026-08-11T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-04T00:00:00+00:00",
+     "crowd_probability": 0.225,
+     "crowd_observed_at_utc": "2026-09-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.47,
+     "crowd_observed_at_utc": "2026-09-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-21T00:00:00+00:00",
+     "crowd_probability": 0.385,
+     "crowd_observed_at_utc": "2026-10-20T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x79859c9e6645873e1568344b0b8ee54cc9eb02b90701cc5ba19c9a547ff313ce",
+   "family": "kash-patel-early-departure-june-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Kash Patel out by June 30?",
+   "window_start_utc": "2026-02-23T18:18:51.421000+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-03-08T00:00:00+00:00",
+     "crowd_probability": 0.11,
+     "crowd_observed_at_utc": "2026-03-07T00:00:58+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-02T00:00:00+00:00",
+     "crowd_probability": 0.43,
+     "crowd_observed_at_utc": "2026-03-28T00:00:58+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-27T00:00:00+00:00",
+     "crowd_probability": 0.765,
+     "crowd_observed_at_utc": "2026-04-26T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-22T00:00:00+00:00",
+     "crowd_probability": 0.275,
+     "crowd_observed_at_utc": "2026-05-21T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-16T00:00:00+00:00",
+     "crowd_probability": 0.065,
+     "crowd_observed_at_utc": "2026-06-15T00:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xd492cb60df4fb9f44ef36e840720c392f68ae7ba7cbbb671a27221c5a3ecdf08",
+   "family": "romanian-premiership-june-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Romanian PM Bolojan out by June 30?",
+   "window_start_utc": "2026-05-04T18:18:03.326000+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-10T00:00:00+00:00",
+     "crowd_probability": 0.9085,
+     "crowd_observed_at_utc": "2026-05-09T00:00:24+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-21T00:00:00+00:00",
+     "crowd_probability": 0.8755,
+     "crowd_observed_at_utc": "2026-05-20T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-01T00:00:00+00:00",
+     "crowd_probability": 0.799,
+     "crowd_observed_at_utc": "2026-05-31T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-12T00:00:00+00:00",
+     "crowd_probability": 0.353,
+     "crowd_observed_at_utc": "2026-06-11T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-23T00:00:00+00:00",
+     "crowd_probability": 0.395,
+     "crowd_observed_at_utc": "2026-06-22T00:00:09+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x8d6e53e9c96faed715f6fe20d7d1944f31bf203f980d8f3d94304c0a302381fc",
+   "family": "machado-venezuela-entry-june-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Will María Corina Machado enter Venezuela by June 30?",
+   "window_start_utc": "2026-04-03T23:57:54.445861+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-12T00:00:00+00:00",
+     "crowd_probability": 0.59,
+     "crowd_observed_at_utc": "2026-04-09T00:00:32+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-29T00:00:00+00:00",
+     "crowd_probability": 0.235,
+     "crowd_observed_at_utc": "2026-04-28T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.205,
+     "crowd_observed_at_utc": "2026-05-15T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-03T00:00:00+00:00",
+     "crowd_probability": 0.14,
+     "crowd_observed_at_utc": "2026-06-02T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-20T00:00:00+00:00",
+     "crowd_probability": 0.045,
+     "crowd_observed_at_utc": "2026-06-19T00:00:27+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x603b54737c0573fa3b0f9a808856f6147c0f122d0ddef59859287371312deb49",
+   "family": "rubén-rocha-extradition-june-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Sinaloa Gov. Ruben Rocha extradited to US by June 30?",
+   "window_start_utc": "2026-04-30T19:21:39.301243+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-06T00:00:00+00:00",
+     "crowd_probability": 0.1005,
+     "crowd_observed_at_utc": "2026-05-05T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-18T00:00:00+00:00",
+     "crowd_probability": 0.2825,
+     "crowd_observed_at_utc": "2026-05-17T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-30T00:00:00+00:00",
+     "crowd_probability": 0.186,
+     "crowd_observed_at_utc": "2026-05-29T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-11T00:00:00+00:00",
+     "crowd_probability": 0.0935,
+     "crowd_observed_at_utc": "2026-06-10T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-23T00:00:00+00:00",
+     "crowd_probability": 0.0875,
+     "crowd_observed_at_utc": "2026-06-22T00:00:09+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXDEPORTATIONS-27JAN01-T450000",
+   "family": "ice-removals-fy2026",
+   "domain": "political",
+   "source": "kalshi",
+   "question": "Will the number of ICE removals be above 450000 in FY2026?",
+   "window_start_utc": "2026-07-14T20:00:00+00:00",
+   "decisive_bound_utc": "2026-11-12T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-26T00:00:00+00:00",
+     "crowd_probability": 0.665,
+     "crowd_observed_at_utc": "2026-07-25T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-19T00:00:00+00:00",
+     "crowd_probability": 0.795,
+     "crowd_observed_at_utc": "2026-08-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-12T00:00:00+00:00",
+     "crowd_probability": 0.19,
+     "crowd_observed_at_utc": "2026-09-11T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-06T00:00:00+00:00",
+     "crowd_probability": 0.395,
+     "crowd_observed_at_utc": "2026-10-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-30T00:00:00+00:00",
+     "crowd_probability": 0.425,
+     "crowd_observed_at_utc": "2026-10-29T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x16c63b7cc37f012b9f59ee164ec03877914c701d06d48291ae8d6fc08a088b0d",
+   "family": "target:6b0dbca54468770d",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "2026 Balance of Power: D Senate, D House",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.455,
+     "crowd_observed_at_utc": "2026-05-23T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.425,
+     "crowd_observed_at_utc": "2026-06-28T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.445,
+     "crowd_observed_at_utc": "2026-08-03T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.515,
+     "crowd_observed_at_utc": "2026-09-08T00:00:16+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.615,
+     "crowd_observed_at_utc": "2026-10-14T00:00:35+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXREDISTRICTING-26-FL",
+   "family": "target:fa5e3089e0ad8b57",
+   "domain": "political",
+   "source": "kalshi",
+   "question": "What states will redistrict before the 2026 Congressional elections? [Yes: Florida]",
+   "window_start_utc": "2026-05-05T00:00:00+00:00",
+   "decisive_bound_utc": "2026-11-01T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-22T00:00:00+00:00",
+     "crowd_probability": 0.85,
+     "crowd_observed_at_utc": "2026-05-21T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-27T00:00:00+00:00",
+     "crowd_probability": 0.9265,
+     "crowd_observed_at_utc": "2026-06-26T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-02T00:00:00+00:00",
+     "crowd_probability": 0.9555,
+     "crowd_observed_at_utc": "2026-08-01T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-07T00:00:00+00:00",
+     "crowd_probability": 0.979,
+     "crowd_observed_at_utc": "2026-09-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-13T00:00:00+00:00",
+     "crowd_probability": 0.9745,
+     "crowd_observed_at_utc": "2026-10-12T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e",
+   "family": "china-taiwan-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "US x China tariff agreement by December 31?",
+   "window_start_utc": "2026-05-29T13:14:11.132255+00:00",
+   "decisive_bound_utc": "2026-09-27T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-06-10T00:00:00+00:00",
+     "crowd_probability": 0.75,
+     "crowd_observed_at_utc": "2026-06-09T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-04T00:00:00+00:00",
+     "crowd_probability": 0.865,
+     "crowd_observed_at_utc": "2026-07-03T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-28T00:00:00+00:00",
+     "crowd_probability": 0.909,
+     "crowd_observed_at_utc": "2026-07-27T00:00:54+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-21T00:00:00+00:00",
+     "crowd_probability": 0.8915,
+     "crowd_observed_at_utc": "2026-08-20T00:00:28+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-14T00:00:00+00:00",
+     "crowd_probability": 0.8765,
+     "crowd_observed_at_utc": "2026-09-13T00:00:23+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "manifold:IUgtSpszNS",
+   "family": "national-emergency-declaration-november-2026",
+   "domain": "political",
+   "source": "manifold",
+   "question": "Will Trump declare a national emergency before the midterms?",
+   "window_start_utc": "2026-08-19T15:17:18.430000+00:00",
+   "decisive_bound_utc": "2026-11-02T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-26T00:00:00+00:00",
+     "crowd_probability": 0.274,
+     "crowd_observed_at_utc": "2026-08-26T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-10T00:00:00+00:00",
+     "crowd_probability": 0.2759,
+     "crowd_observed_at_utc": "2026-09-06T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-09T00:00:00+00:00",
+     "crowd_probability": 0.2611,
+     "crowd_observed_at_utc": "2026-10-04T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-24T00:00:00+00:00",
+     "crowd_probability": 0.1885,
+     "crowd_observed_at_utc": "2026-10-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x52fa882beba7627c68eb13f5b917313a422fdfe3d3e75c3073d39f687b84a212",
+   "family": "colombian-presidential-tenure-june-2026",
+   "domain": "political",
+   "source": "polymarket",
+   "question": "Gustavo Petro out as leader of Colombia by June 30?",
+   "window_start_utc": "2026-01-04T18:52:38.007000+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-22T00:00:00+00:00",
+     "crowd_probability": 0.06,
+     "crowd_observed_at_utc": "2026-01-21T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-26T00:00:00+00:00",
+     "crowd_probability": 0.024,
+     "crowd_observed_at_utc": "2026-02-25T00:00:16+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-02T00:00:00+00:00",
+     "crowd_probability": 0.024,
+     "crowd_observed_at_utc": "2026-03-31T00:00:56+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-07T00:00:00+00:00",
+     "crowd_probability": 0.014,
+     "crowd_observed_at_utc": "2026-05-06T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-11T00:00:00+00:00",
+     "crowd_probability": 0.0165,
+     "crowd_observed_at_utc": "2026-06-10T00:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x80b3af88cb991980e8da1ce86b9794a0957f96ec98c29319dd7ba65e9744d82b",
+   "family": "us-monetary-policy-2026",
+   "domain": "nonpolitical",
+   "source": "polymarket",
+   "question": "Fed rate hike in 2026?",
+   "window_start_utc": "2026-03-20T00:00:00+00:00",
+   "decisive_bound_utc": "2026-09-16T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-06T00:00:00+00:00",
+     "crowd_probability": 0.185,
+     "crowd_observed_at_utc": "2026-04-05T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-12T00:00:00+00:00",
+     "crowd_probability": 0.185,
+     "crowd_observed_at_utc": "2026-05-11T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-17T00:00:00+00:00",
+     "crowd_probability": 0.355,
+     "crowd_observed_at_utc": "2026-06-16T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-23T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-07-22T00:00:09+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-28T00:00:00+00:00",
+     "crowd_probability": 0.585,
+     "crowd_observed_at_utc": "2026-08-27T00:00:22+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXCBDISRAEL-26JUL06-C25",
+   "family": "bank-of-israel-2026-07-06-rate-decision",
+   "domain": "nonpolitical",
+   "source": "kalshi",
+   "question": "Will the Bank of Israel cut its policy rate by 1 to 25 basis points at its July 6, 2026 decision?",
+   "window_start_utc": "2026-03-30T22:00:00+00:00",
+   "decisive_bound_utc": "2026-07-06T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-09T00:00:00+00:00",
+     "crowd_probability": 0.215,
+     "crowd_observed_at_utc": "2026-04-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-28T00:00:00+00:00",
+     "crowd_probability": 0.225,
+     "crowd_observed_at_utc": "2026-04-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-06T00:00:00+00:00",
+     "crowd_probability": 0.59,
+     "crowd_observed_at_utc": "2026-06-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-25T00:00:00+00:00",
+     "crowd_probability": 0.885,
+     "crowd_observed_at_utc": "2026-06-24T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXCBDCZECH-26NOV05-H25",
+   "family": "czech-national-bank-2026-11-05-rate-decision",
+   "domain": "nonpolitical",
+   "source": "kalshi",
+   "question": "Will the Czech National Bank hike 1-25bps at the November Bank Board monetary policy meeting?",
+   "window_start_utc": "2026-09-17T21:30:00+00:00",
+   "decisive_bound_utc": "2026-11-05T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-22T00:00:00+00:00",
+     "crowd_probability": 0.495,
+     "crowd_observed_at_utc": "2026-09-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-02T00:00:00+00:00",
+     "crowd_probability": 0.68,
+     "crowd_observed_at_utc": "2026-10-01T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-11T00:00:00+00:00",
+     "crowd_probability": 0.67,
+     "crowd_observed_at_utc": "2026-10-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-20T00:00:00+00:00",
+     "crowd_probability": 0.885,
+     "crowd_observed_at_utc": "2026-10-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-30T00:00:00+00:00",
+     "crowd_probability": 0.975,
+     "crowd_observed_at_utc": "2026-10-29T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXCBDECISIONCANADA-26JUN-H0",
+   "family": "bank-of-canada-june-10-2026-rate-decision",
+   "domain": "nonpolitical",
+   "source": "kalshi",
+   "question": "Will Bank of Canada Hike rates by 0bps at their June 2026 meeting?",
+   "window_start_utc": "2025-12-12T13:45:00+00:00",
+   "decisive_bound_utc": "2026-06-10T13:45:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-30T00:00:00+00:00",
+     "crowd_probability": 0.53,
+     "crowd_observed_at_utc": "2025-12-29T05:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-04T00:00:00+00:00",
+     "crowd_probability": 0.585,
+     "crowd_observed_at_utc": "2026-02-03T05:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-12T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-03-06T05:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-16T00:00:00+00:00",
+     "crowd_probability": 0.815,
+     "crowd_observed_at_utc": "2026-04-15T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-22T00:00:00+00:00",
+     "crowd_probability": 0.97,
+     "crowd_observed_at_utc": "2026-05-21T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xd15f77a921a1c8f807ce2c53a5c24a60876ed383c429445cd7f380a5ec8fe9ea",
+   "family": "public-health-measles-2026",
+   "domain": "nonpolitical",
+   "source": "polymarket",
+   "question": "Will there be at least 5000 measles cases in the U.S. in 2026?",
+   "window_start_utc": "2026-05-10T00:00:00+00:00",
+   "decisive_bound_utc": "2026-11-06T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-27T00:00:00+00:00",
+     "crowd_probability": 0.16,
+     "crowd_observed_at_utc": "2026-05-26T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-02T00:00:00+00:00",
+     "crowd_probability": 0.175,
+     "crowd_observed_at_utc": "2026-07-01T00:00:09+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-07T00:00:00+00:00",
+     "crowd_probability": 0.14,
+     "crowd_observed_at_utc": "2026-08-06T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-12T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-09-11T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-18T00:00:00+00:00",
+     "crowd_probability": 0.9775,
+     "crowd_observed_at_utc": "2026-10-17T00:00:52+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x34a4d29cc8e7227543fd3bbe7b6b2313fac9cc3b2ae9bcace5f88bd17c990b67",
+   "family": "wti-front-month-june-close-2026",
+   "domain": "nonpolitical",
+   "source": "polymarket",
+   "question": "Will Crude Oil (CL) settle at >$84 in June?",
+   "window_start_utc": "2026-01-01T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-18T00:00:00+00:00",
+     "crowd_probability": 0.075,
+     "crowd_observed_at_utc": "2026-01-17T00:00:30+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-23T00:00:00+00:00",
+     "crowd_probability": 0.28,
+     "crowd_observed_at_utc": "2026-02-22T00:00:39+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-31T00:00:00+00:00",
+     "crowd_probability": 0.585,
+     "crowd_observed_at_utc": "2026-03-27T00:00:56+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-06T00:00:00+00:00",
+     "crowd_probability": 0.705,
+     "crowd_observed_at_utc": "2026-05-05T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-11T00:00:00+00:00",
+     "crowd_probability": 0.655,
+     "crowd_observed_at_utc": "2026-06-10T00:00:07+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXTSLA-26OCTDELIV-485000",
+   "family": "tesla-deliveries-q3-2026",
+   "domain": "nonpolitical",
+   "source": "kalshi",
+   "question": "Will Tesla Inc. report Above 485000 total deliveries in Q3 2026?",
+   "window_start_utc": "2026-07-09T20:43:00+00:00",
+   "decisive_bound_utc": "2026-10-02T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-18T00:00:00+00:00",
+     "crowd_probability": 0.405,
+     "crowd_observed_at_utc": "2026-07-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-03T00:00:00+00:00",
+     "crowd_probability": 0.575,
+     "crowd_observed_at_utc": "2026-08-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-20T00:00:00+00:00",
+     "crowd_probability": 0.63,
+     "crowd_observed_at_utc": "2026-08-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-06T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-09-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-22T00:00:00+00:00",
+     "crowd_probability": 0.25,
+     "crowd_observed_at_utc": "2026-09-21T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x8091d617a6b1a70847d357f59b7d1d303b7599d376ba92729705e233b3716940",
+   "family": "lmarena-leader-october-2026",
+   "domain": "nonpolitical",
+   "source": "polymarket",
+   "question": "Will Anthropic have the best AI model at the end of October 2026?",
+   "window_start_utc": "2026-08-13T00:02:19+00:00",
+   "decisive_bound_utc": "2026-10-31T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-20T00:00:00+00:00",
+     "crowd_probability": 0.895,
+     "crowd_observed_at_utc": "2026-08-19T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-05T00:00:00+00:00",
+     "crowd_probability": 0.755,
+     "crowd_observed_at_utc": "2026-09-04T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-21T00:00:00+00:00",
+     "crowd_probability": 0.885,
+     "crowd_observed_at_utc": "2026-09-20T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-06T00:00:00+00:00",
+     "crowd_probability": 0.315,
+     "crowd_observed_at_utc": "2026-10-05T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-22T00:00:00+00:00",
+     "crowd_probability": 0.185,
+     "crowd_observed_at_utc": "2026-10-21T00:00:31+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXAAAGASED-26NOV03-4.00",
+   "family": "aaa-gasoline-november-3-2026",
+   "domain": "nonpolitical",
+   "source": "kalshi",
+   "question": "Will average **gas prices** be above $4.00?",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.555,
+     "crowd_observed_at_utc": "2026-05-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.24,
+     "crowd_observed_at_utc": "2026-06-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.25,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.385,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.875,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "manifold:dCP8cP0CLL",
+   "family": "metr-80-percent-task-horizon-2026",
+   "domain": "nonpolitical",
+   "source": "manifold",
+   "question": "METR 80% time horizon exceeds 10h before September",
+   "window_start_utc": "2026-05-10T20:44:52.699000+00:00",
+   "decisive_bound_utc": "2026-08-31T00:00:00+00:00",
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-21T00:00:00+00:00",
+     "crowd_probability": 0.396,
+     "crowd_observed_at_utc": "2026-05-21T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-13T00:00:00+00:00",
+     "crowd_probability": 0.3742,
+     "crowd_observed_at_utc": "2026-06-10T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.3357,
+     "crowd_observed_at_utc": "2026-07-20T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-18T00:00:00+00:00",
+     "crowd_probability": 0.2282,
+     "crowd_observed_at_utc": "2026-08-18T00:00:00+00:00"
+    }
+   ]
+  }
+ ]
+}
