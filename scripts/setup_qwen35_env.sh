@@ -11,10 +11,20 @@ ENV_DIR="${ENV_DIR:-$HOME/venvs/qwen35}"
 INDEX_URL="${INDEX_URL:-$(python3 -m pip config get global.index-url 2>/dev/null || true)}"
 INDEX_URL="${INDEX_URL:-https://pypi.org/simple}"
 INDEX_HOST="$(python3 -c 'import sys, urllib.parse; print(urllib.parse.urlparse(sys.argv[1]).hostname)' "$INDEX_URL")"
-UV=(python3 -m uv)
 
 echo "== Installing uv (package index: $INDEX_URL)"
 python3 -m pip install -q --upgrade uv
+# `python3 -m uv` cannot find the binary on Debian-style Pythons (it lands in /usr/local/bin), so look for it directly.
+UV_BIN="$(command -v uv || true)"
+for candidate in /usr/local/bin/uv "$HOME/.local/bin/uv" /root/.local/bin/uv; do
+  if [ -z "$UV_BIN" ] && [ -x "$candidate" ]; then UV_BIN="$candidate"; fi
+done
+if [ -z "$UV_BIN" ]; then
+  echo "uv was installed but its program was not found. Run: find / -name uv -type f 2>/dev/null | head" >&2
+  exit 1
+fi
+echo "Using $UV_BIN"
+UV=("$UV_BIN")
 
 echo "== Python 3.11 environment at $ENV_DIR"
 "${UV[@]}" python install 3.11
