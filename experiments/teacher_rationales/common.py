@@ -117,9 +117,25 @@ def parse_answer(text: str) -> dict:
     return {"probability": probability, "rationale": rationale, "thinking": thinking, "error": None}
 
 
+def format_probability(probability: float) -> str:
+    return f"{probability:.3f}".rstrip("0").rstrip(".") or "0"
+
+
 def target_text(rationale: str, probability: float) -> str:
-    """The visible answer the student is trained to write."""
-    return f"RATIONALE: {rationale.strip()}\nPROBABILITY: {probability:.2f}"
+    """The visible answer the student is trained to write. An empty rationale gives the probability-only control."""
+    if not rationale.strip():
+        return f"PROBABILITY: {format_probability(probability)}"
+    return f"RATIONALE: {rationale.strip()}\nPROBABILITY: {format_probability(probability)}"
+
+
+def pinned_revision(repo: str, before: str):
+    """The last Hugging Face revision of `repo` published before the date `before` (YYYY-MM-DD), or None."""
+    from huggingface_hub import HfApi
+    commits = [c for c in HfApi().list_repo_commits(repo) if c.created_at.date().isoformat() < before]
+    if not commits:
+        return None
+    last = max(commits, key=lambda c: c.created_at)
+    return last.commit_id, last.created_at.date().isoformat()
 
 
 # ---------------------------------------------------------------- scoring

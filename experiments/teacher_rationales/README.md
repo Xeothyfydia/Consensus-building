@@ -28,7 +28,7 @@ Two questions follow, in order:
 | Teacher output | private thinking, then a visible `RATIONALE:` (at most 120 words) and `PROBABILITY:` |
 | Samples | 4 per question, temperature 0.6; the forecast is their mean in log-odds |
 | Go/no-go | on validation, the teacher (or halfway between it and the crowd) must beat the raw crowd on both overall and family-weighted Brier. The family bootstrap interval is reported alongside |
-| Student | small Qwen3.5 with LoRA, supervised on the visible rationale and probability (no thinking). Arms: **all** teacher answers, and **filtered**: only answers whose probability scored at least as well as the crowd on that training question (outcomes used for training only) |
+| Student | Qwen3.5-2B (chat model, revision pinned the same way) with LoRA, supervised on the visible rationale and probability (no thinking). Arms: **all** teacher answers; **filtered**: only answers whose probability scored at least as well as the crowd on that training question (outcomes used for training only); **prob_only** control: the teacher's probability without the rationale, to test whether the written reasoning is what helps |
 | Selection | validation picks the arm and epoch; test is scored once at the end, for the teacher and the chosen student together |
 | Report | overall, political, nonpolitical and family-weighted Brier; family-bootstrap interval vs the crowd; direction accuracy of moves vs crowd-implied |
 
@@ -46,6 +46,8 @@ questions; US-Iran, 28), so the family-weighted number and the interval matter m
 | `../../scripts/setup_teacher_env.sh` | one-time vLLM environment and the "Python 3.12 (teacher vLLM)" kernel |
 | `../../notebooks/teacher_rationales_jupyterlab.ipynb` | step 1: teacher on validation (go/no-go), then train, then (at the end) test |
 | `runs/<run>/` | exported teacher answers (no thinking, no outcomes) and summaries, small enough to commit |
+| `../../notebooks/train_student_on_rationales_jupyterlab.ipynb` | step 2: student LoRA (Qwen3.5-2B, kernel "Python 3.11 (Qwen3.5)") on the teacher's answers, arms all / filtered / prob_only, chosen on validation, test once |
+| `student_runs/<run>/` | exported student summaries and answers (no adapters) |
 
 ## Steps on the JupyterLab server
 

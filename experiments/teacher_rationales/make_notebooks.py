@@ -313,6 +313,376 @@ for path in sorted(EXPORT_DIR.iterdir()):
 ]
 
 
+STUDENT_CELLS = [
+    md(r"""
+# Train a small student on the teacher's rationales (JupyterLab)
+
+Step 2 of the teacher-rationale experiment (plan: `experiments/teacher_rationales/README.md`). It needs the training rationales from step 1 (`notebooks/teacher_rationales_jupyterlab.ipynb`, Part B).
+
+A small Qwen3.5 chat model gets a LoRA adapter and learns to write the teacher's visible answer (a short rationale, then a probability) from the same prompt the teacher saw. It does not think first, so it is quick to run. Three versions are trained, each from scratch:
+
+* **all**: every usable teacher answer (up to 4 per training question).
+* **filtered**: only the answers whose probability scored at least as well as the crowd on that training question. This is the only place outcomes enter, and only for training questions.
+* **prob_only** (control): the teacher's probability without the rationale. If this does as well as the rationale arms, the written reasoning is not what helps.
+
+After each epoch the student writes 4 answers per validation question; their average (in log-odds) is its forecast. Validation picks the version and epoch. The test set is scored once at the end, in the last section, together with the teacher's test forecasts.
+
+**Before running:** use the kernel **Python 3.11 (Qwen3.5)** (made by `scripts/setup_qwen35_env.sh`), and shut down the teacher notebook's kernel so the GPU is free.
+"""),
+    code(r"""
+import sys, importlib.util
+import torch, transformers, peft
+print("Python", sys.version.split()[0], "| torch", torch.__version__, "| transformers", transformers.__version__, "| peft", peft.__version__)
+assert sys.version_info >= (3, 11), "Wrong kernel: choose 'Python 3.11 (Qwen3.5)' under Kernel > Change Kernel."
+assert torch.cuda.is_available(), "No GPU visible."
+free, total = torch.cuda.mem_get_info()
+print(f"GPU: {torch.cuda.get_device_name()} | {free / 2**30:.1f} of {total / 2**30:.1f} GB free")
+print("Fast linear-attention kernel:", "yes" if importlib.util.find_spec("fla") else "no (built-in path, slower)")
+"""),
+    md(r"""
+## Settings and data
+`TEACHER_RUN` defaults to the newest teacher run on this server that has training rationales. `ARMS` lists the versions to train; drop `prob_only` to save about a third of the time.
+"""),
+    code(r"""
+STUDENT = "Qwen/Qwen3.5-2B"   # the post-trained chat model, not -Base: it has to write text
+TEACHER_RUN = None            # e.g. "20261201T093000Z"; None picks the newest run with train_teacher.jsonl
+ARMS = ["all", "filtered", "prob_only"]
+EPOCHS = 3
+BATCH_SIZE = 4
+GRAD_ACCUM = 4                # 16 examples per optimizer step
+LEARNING_RATE = 1e-4
+LORA_R, LORA_ALPHA = 16, 32
+MAX_LEN = 2560                # prompt plus answer, in tokens; longer examples are skipped and counted
+EVAL_SAMPLES = 4
+GEN_TOKENS = 320
+TEMPERATURE, TOP_P, TOP_K = 0.6, 0.95, 20
+GEN_BATCH = 16
+SEED = 42
+""" + SETUP + r"""
+import math
+import random
+import torch
+
+random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
+DEVICE, DTYPE = "cuda", torch.bfloat16
+
+runs_root = REPO_DIR / "runs" / "teacher_rationales"
+exported_root = REPO_DIR / "experiments" / "teacher_rationales" / "runs"
+candidates = [d for root in (runs_root, exported_root) if root.is_dir() for d in root.iterdir()
+              if (d / "train_teacher.jsonl").exists() and (TEACHER_RUN is None or d.name == TEACHER_RUN)]
+assert candidates, "No teacher run with train_teacher.jsonl found. Run Part B of the teacher notebook first."
+TEACHER_DIR = max(candidates, key=lambda d: d.name)
+print("Teacher run:", TEACHER_DIR.relative_to(REPO_DIR))
+
+
+def read_records(split):
+    path = TEACHER_DIR / f"{split}_teacher.jsonl"
+    if not path.exists():
+        return None
+    by_key = {r["event_key"]: r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
+    missing = [r["event_key"] for r in splits[split] if r["event_key"] not in by_key]
+    assert not missing, f"{split}: {len(missing)} questions have no teacher answers yet"
+    return [by_key[r["event_key"]] for r in splits[split]]
+
+
+teacher_records = {split: read_records(split) for split in common.SPLITS}
+RUN_NAME = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+OUTPUT_DIR = REPO_DIR / "runs" / "student_rationales" / RUN_NAME
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+print("Output:", OUTPUT_DIR)
+"""),
+    md(r"""
+## Build the training sets
+Each usable teacher answer becomes one example. The table shows how many examples and questions each version keeps.
+"""),
+    code(r"""
+def build_examples(arm):
+    examples = []
+    for row, rec in zip(splits["train"], teacher_records["train"]):
+        y, crowd = row["label"], row["crowd_probability"]
+        for s in rec["samples"]:
+            if s["error"] is not None:
+                continue
+            if arm == "filtered" and (s["probability"] - y) ** 2 > (crowd - y) ** 2 + 1e-12:
+                continue
+            rationale = "" if arm == "prob_only" else s["rationale"]
+            examples.append({"row": row, "target": common.target_text(rationale, s["probability"])})
+    return examples
+
+
+train_sets = {arm: build_examples(arm) for arm in ARMS}
+for arm, examples in train_sets.items():
+    print(f"{arm:<10} {len(examples):>5} examples from {len({e['row']['event_key'] for e in examples}):>3} questions")
+print("\nExample target:\n" + train_sets[ARMS[0]][0]["target"])
+"""),
+    md(r"""
+## Model, prompt and helpers
+The student's weights are pinned to the last revision published before the earliest forecast date, like the teacher's. Only the text model gets adapters. The prompt is the teacher's prompt with thinking switched off; the loss covers only the answer tokens.
+"""),
+    code(r"""
+import transformers
+from peft import LoraConfig, get_peft_model
+from transformers import AutoTokenizer
+from transformers.utils import logging as hf_logging
+
+pinned = common.pinned_revision(STUDENT, EARLIEST_CUTOFF)
+assert pinned, f"{STUDENT} has no revision published before {EARLIEST_CUTOFF}"
+STUDENT_REVISION, STUDENT_DATE = pinned
+print(f"Student: {STUDENT} @ {STUDENT_REVISION[:10]} ({STUDENT_DATE})")
+tokenizer = AutoTokenizer.from_pretrained(STUDENT, revision=STUDENT_REVISION)
+END = "<|im_end|>" if "<|im_end|>" in tokenizer.get_vocab() else tokenizer.eos_token
+END_ID = tokenizer.convert_tokens_to_ids(END)
+if tokenizer.pad_token is None:
+    tokenizer.pad_token = tokenizer.eos_token
+
+
+def prompt_text(row):
+    text = tokenizer.apply_chat_template(common.messages(row), tokenize=False, add_generation_prompt=True,
+                                         enable_thinking=False)
+    if text.rstrip().endswith("<think>"):  # a template that ignores enable_thinking: close the empty block
+        text = text.rstrip() + "\n\n</think>\n\n"
+    return text
+
+
+def load_student():
+    hf_logging.set_verbosity_error()
+    try:
+        for name in ("Qwen3_5ForCausalLM", "AutoModelForImageTextToText", "AutoModelForCausalLM"):
+            cls = getattr(transformers, name, None)
+            if cls is None:
+                continue
+            try:
+                model, info = cls.from_pretrained(STUDENT, revision=STUDENT_REVISION, dtype=DTYPE,
+                                                  device_map={"": DEVICE}, output_loading_info=True)
+            except Exception as exc:
+                print(f"{name}: could not load ({type(exc).__name__}: {str(exc)[:200]})")
+                continue
+            missing = [k for k in info["missing_keys"] if "visual" not in k]
+            if missing:
+                print(f"{name}: weights missing ({missing[:3]}), trying the next loader")
+                del model
+                torch.cuda.empty_cache()
+                continue
+            print("Loaded with", name)
+            return model
+    finally:
+        hf_logging.set_verbosity_warning()
+    raise RuntimeError("No loader could read the student checkpoint.")
+
+
+def encode(row, target):
+    prompt_ids = tokenizer(prompt_text(row), add_special_tokens=False).input_ids
+    answer_ids = tokenizer(target, add_special_tokens=False).input_ids + [END_ID]
+    ids = prompt_ids + answer_ids
+    if len(ids) > MAX_LEN:
+        return None
+    return {"input_ids": ids, "labels": [-100] * len(prompt_ids) + answer_ids}
+
+
+def collate(items):
+    width = max(len(x["input_ids"]) for x in items)
+    pad = tokenizer.pad_token_id
+    ids = torch.tensor([x["input_ids"] + [pad] * (width - len(x["input_ids"])) for x in items])
+    labels = torch.tensor([x["labels"] + [-100] * (width - len(x["labels"])) for x in items])
+    mask = torch.tensor([[1] * len(x["input_ids"]) + [0] * (width - len(x["input_ids"])) for x in items])
+    return ids.to(DEVICE), mask.to(DEVICE), labels.to(DEVICE)
+
+
+@torch.no_grad()
+def generate(model, rows, k=EVAL_SAMPLES):
+    # Returns, per row, k parsed answers. Prompts are batched by length to keep left padding short.
+    model.eval()
+    tokenizer.padding_side = "left"
+    prompts = [prompt_text(r) for r in rows]
+    order = sorted(range(len(rows)), key=lambda i: len(prompts[i]))
+    results = [None] * len(rows)
+    for start in range(0, len(order), GEN_BATCH):
+        idx = order[start:start + GEN_BATCH]
+        enc = tokenizer([prompts[i] for i in idx], return_tensors="pt", padding=True, add_special_tokens=False).to(DEVICE)
+        out = model.generate(**enc, do_sample=True, temperature=TEMPERATURE, top_p=TOP_P, top_k=TOP_K,
+                             num_return_sequences=k, max_new_tokens=GEN_TOKENS, pad_token_id=tokenizer.pad_token_id)
+        texts = tokenizer.batch_decode(out[:, enc.input_ids.shape[1]:], skip_special_tokens=True)
+        for j, i in enumerate(idx):
+            results[i] = [common.parse_answer(t) | {"text": t} for t in texts[j * k:(j + 1) * k]]
+    tokenizer.padding_side = "right"
+    return results
+
+
+def forecasts_from(answers, rows):
+    out, valid = [], []
+    for row, samples in zip(rows, answers):
+        p, n = common.aggregate([s["probability"] for s in samples], row["crowd_probability"])
+        out.append(p)
+        valid.append(n)
+    return np.array(out), np.array(valid)
+
+
+def teacher_forecast(split):
+    recs = teacher_records[split]
+    if recs is None:
+        return None
+    return np.array([common.aggregate([s["probability"] for s in r["samples"]], r["crowd_probability"])[0] for r in recs])
+
+
+train_crowd = np.array([r["crowd_probability"] for r in splits["train"]])
+train_y = np.array([r["label"] for r in splits["train"]])
+
+
+def baselines(split):
+    rows = splits[split]
+    crowd = np.array([r["crowd_probability"] for r in rows])
+    out = {"raw_crowd": crowd, "platt_crowd": common.platt(train_crowd, train_y, crowd)}
+    teacher = teacher_forecast(split)
+    if teacher is not None:
+        out["teacher"] = teacher
+        out["teacher_halfway"] = common.halfway(teacher, crowd)
+    return out
+
+
+val_rows = splits["validation"]
+val_y = np.array([r["label"] for r in val_rows])
+val_fam = np.array([r["family"] for r in val_rows])
+val_crowd = np.array([r["crowd_probability"] for r in val_rows])
+print("Validation baselines:")
+_ = common.report(baselines("validation"), val_rows, domains["validation"])
+"""),
+    md(r"""
+## Train each version and score every epoch on validation
+Roughly 10 to 25 minutes per version, depending on how many examples it keeps. Each epoch prints the student's validation Brier (overall and family-weighted) and how many of its answers could be parsed. The adapter of every epoch is saved, so the choice can be made afterwards.
+"""),
+    code(r"""
+history = []
+for arm in ARMS:
+    encoded = [e for e in (encode(x["row"], x["target"]) for x in train_sets[arm]) if e is not None]
+    skipped = len(train_sets[arm]) - len(encoded)
+    print(f"\n=== {arm}: {len(encoded)} examples ({skipped} longer than {MAX_LEN} tokens skipped)")
+    torch.manual_seed(SEED); random.seed(SEED)
+    model = get_peft_model(load_student(), LoraConfig(
+        r=LORA_R, lora_alpha=LORA_ALPHA, lora_dropout=0.05, task_type="CAUSAL_LM",
+        target_modules=r".*\.layers\.\d+\..*(q_proj|v_proj|in_proj_qkv)"))
+    model.print_trainable_parameters()
+    if hasattr(model, "gradient_checkpointing_enable"):
+        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+    model.enable_input_require_grads()
+    params = [p for p in model.parameters() if p.requires_grad]
+    optimizer = torch.optim.AdamW(params, lr=LEARNING_RATE, weight_decay=0.0)
+    steps_per_epoch = math.ceil(len(encoded) / (BATCH_SIZE * GRAD_ACCUM))
+    total_steps = steps_per_epoch * EPOCHS
+    warmup = max(1, total_steps // 20)
+    scheduler = torch.optim.lr_scheduler.LambdaLR(
+        optimizer, lambda s: min((s + 1) / warmup, max(0.0, (total_steps - s) / max(1, total_steps - warmup))))
+    for epoch in range(1, EPOCHS + 1):
+        model.train()
+        random.shuffle(encoded)
+        started, losses = time.time(), []
+        for start in range(0, len(encoded), BATCH_SIZE):
+            ids, mask, labels = collate(encoded[start:start + BATCH_SIZE])
+            loss = model(input_ids=ids, attention_mask=mask, labels=labels, use_cache=False).loss
+            (loss / GRAD_ACCUM).backward()
+            losses.append(loss.item())
+            if (start // BATCH_SIZE + 1) % GRAD_ACCUM == 0 or start + BATCH_SIZE >= len(encoded):
+                torch.nn.utils.clip_grad_norm_(params, 1.0)
+                optimizer.step(); scheduler.step(); optimizer.zero_grad(set_to_none=True)
+        adapter_dir = OUTPUT_DIR / f"{arm}_epoch{epoch}"
+        model.save_pretrained(adapter_dir)
+        answers = generate(model, val_rows)
+        forecast, valid = forecasts_from(answers, val_rows)
+        entry = {"arm": arm, "epoch": epoch, "train_loss": float(np.mean(losses)),
+                 "validation_brier": common.brier(forecast, val_y),
+                 "validation_family_weighted": common.family_weighted(forecast, val_y, val_fam),
+                 "usable_answers": int(sum(s["probability"] is not None for a in answers for s in a)),
+                 "no_answer_questions": int((valid == 0).sum()),
+                 "mean_abs_move": float(np.abs(forecast - val_crowd).mean())}
+        history.append(entry)
+        with (adapter_dir / "validation_answers.jsonl").open("w", encoding="utf-8") as handle:
+            for row, a, p in zip(val_rows, answers, forecast):
+                handle.write(json.dumps({"event_key": row["event_key"], "forecast": float(p),
+                                         "samples": [{k: s[k] for k in ("probability", "rationale", "error", "text")} for s in a]},
+                                        ensure_ascii=False) + "\n")
+        print(f"epoch {epoch}: loss {entry['train_loss']:.3f} | validation Brier {entry['validation_brier']:.5f} "
+              f"(crowd {common.brier(val_crowd, val_y):.5f}) | family-weighted {entry['validation_family_weighted']:.5f} "
+              f"(crowd {common.family_weighted(val_crowd, val_y, val_fam):.5f}) | usable answers "
+              f"{entry['usable_answers']}/{len(val_rows) * EVAL_SAMPLES} | mean move {entry['mean_abs_move']:.3f} | "
+              f"{(time.time() - started) / 60:.1f} min")
+    del model, optimizer, params
+    torch.cuda.empty_cache()
+(OUTPUT_DIR / "history.json").write_text(json.dumps(history, indent=2), encoding="utf-8")
+"""),
+    md(r"""
+## Choose on validation
+The chosen student is the version and epoch with the lowest overall validation Brier, **provided** it also beats the raw crowd on family-weighted Brier; otherwise the selected forecast is the crowd. The full report for the best epoch of each version follows, next to the crowd, Platt and the teacher.
+"""),
+    code(r"""
+from peft import PeftModel
+
+crowd_overall = common.brier(val_crowd, val_y)
+crowd_fw = common.family_weighted(val_crowd, val_y, val_fam)
+best_by_arm = {arm: min((h for h in history if h["arm"] == arm), key=lambda h: h["validation_brier"]) for arm in ARMS}
+chosen = min(best_by_arm.values(), key=lambda h: h["validation_brier"])
+beats = chosen["validation_brier"] < crowd_overall and chosen["validation_family_weighted"] < crowd_fw
+CHOSEN = (chosen["arm"], chosen["epoch"]) if beats else None
+print("Chosen:", f"{chosen['arm']} epoch {chosen['epoch']}" if CHOSEN else
+      f"none (best was {chosen['arm']} epoch {chosen['epoch']}, which does not beat the crowd); the crowd is the selected forecast")
+
+val_forecasts = baselines("validation")
+for arm, h in best_by_arm.items():
+    rows = [json.loads(l) for l in (OUTPUT_DIR / f"{arm}_epoch{h['epoch']}" / "validation_answers.jsonl").read_text(encoding="utf-8").splitlines()]
+    val_forecasts[f"student_{arm}_e{h['epoch']}"] = np.array([r["forecast"] for r in rows])
+val_report = common.report(val_forecasts, val_rows, domains["validation"])
+(OUTPUT_DIR / "validation_summary.json").write_text(json.dumps({
+    "student": STUDENT, "revision": STUDENT_REVISION, "teacher_run": TEACHER_DIR.name, "arms": ARMS, "epochs": EPOCHS,
+    "lr": LEARNING_RATE, "lora_r": LORA_R, "eval_samples": EVAL_SAMPLES, "history": history,
+    "chosen": CHOSEN, "report": val_report}, indent=2), encoding="utf-8")
+"""),
+    md(r"""
+## Final: score the test set once
+Run this only after the choice above is final and the teacher notebook's Part C has produced `test_teacher.jsonl` (rerun the settings cell afterwards so it is picked up). It scores the crowd, Platt, the teacher, the chosen student (or the crowd if none was chosen) and, for analysis only, the best epoch of each version.
+"""),
+    code(r"""
+RUN_TEST = False
+if RUN_TEST:
+    teacher_records["test"] = read_records("test")
+    test_rows = splits["test"]
+    test_forecasts = baselines("test")
+    test_crowd = test_forecasts["raw_crowd"]
+    per_arm = {}
+    for arm, h in best_by_arm.items():
+        model = PeftModel.from_pretrained(load_student(), OUTPUT_DIR / f"{arm}_epoch{h['epoch']}")
+        answers = generate(model, test_rows)
+        per_arm[arm], _ = forecasts_from(answers, test_rows)
+        with (OUTPUT_DIR / f"test_answers_{arm}.jsonl").open("w", encoding="utf-8") as handle:
+            for row, a, p in zip(test_rows, answers, per_arm[arm]):
+                handle.write(json.dumps({"event_key": row["event_key"], "forecast": float(p),
+                                         "samples": [{k: s[k] for k in ("probability", "rationale", "error")} for s in a]},
+                                        ensure_ascii=False) + "\n")
+        del model
+        torch.cuda.empty_cache()
+    test_forecasts["selected_student"] = per_arm[CHOSEN[0]] if CHOSEN else test_crowd
+    for arm, h in best_by_arm.items():
+        test_forecasts[f"student_{arm}_e{h['epoch']}"] = per_arm[arm]
+    test_report = common.report(test_forecasts, test_rows, domains["test"])
+    (OUTPUT_DIR / "test_summary.json").write_text(json.dumps({"chosen": CHOSEN, "report": test_report}, indent=2), encoding="utf-8")
+"""),
+    md(r"""
+## Export the summaries for the repository
+Copies the summaries and the validation and test answers (no adapters) to `experiments/teacher_rationales/student_runs/<run>/`, small enough to commit.
+"""),
+    code(r"""
+EXPORT_DIR = REPO_DIR / "experiments" / "teacher_rationales" / "student_runs" / RUN_NAME
+EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+for path in list(OUTPUT_DIR.glob("*.json")) + list(OUTPUT_DIR.glob("test_answers_*.jsonl")):
+    shutil.copy(path, EXPORT_DIR / path.name)
+for arm, h in best_by_arm.items():
+    shutil.copy(OUTPUT_DIR / f"{arm}_epoch{h['epoch']}" / "validation_answers.jsonl", EXPORT_DIR / f"validation_answers_{arm}.jsonl")
+print("Exported to", EXPORT_DIR.relative_to(REPO_DIR))
+for path in sorted(EXPORT_DIR.iterdir()):
+    print(f"  {path.name}  {path.stat().st_size / 1e6:.2f} MB")
+"""),
+]
+
+
 if __name__ == "__main__":
     write(ROOT / "notebooks" / "teacher_rationales_jupyterlab.ipynb", TEACHER_CELLS, "teacher-vllm",
           "Python 3.12 (teacher vLLM)")
+    write(ROOT / "notebooks" / "train_student_on_rationales_jupyterlab.ipynb", STUDENT_CELLS, "qwen35",
+          "Python 3.11 (Qwen3.5)")
