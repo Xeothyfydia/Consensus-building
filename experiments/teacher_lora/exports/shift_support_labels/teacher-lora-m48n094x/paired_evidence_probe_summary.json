@@ -1,0 +1,42 @@
+{
+  "mode": "paired_synthetic_evidence",
+  "questions": 18,
+  "label_permutations_per_question": 6,
+  "optimizer_steps": 0,
+  "arms": {
+    "base_0_5b": {
+      "matches": 6,
+      "direction_counts": {
+        "expected_raise__got_hold": 6,
+        "expected_lower__got_hold": 6,
+        "expected_hold__got_hold": 6
+      },
+      "complete_triplets_correct": 0,
+      "target_score_increased_vs_neutral": {
+        "raise": 4,
+        "lower": 5
+      }
+    },
+    "base_3b": {
+      "matches": 15,
+      "direction_counts": {
+        "expected_raise__got_raise": 4,
+        "expected_lower__got_lower": 5,
+        "expected_hold__got_hold": 6,
+        "expected_raise__got_hold": 1,
+        "expected_lower__got_hold": 1,
+        "expected_raise__got_lower": 1
+      },
+      "complete_triplets_correct": 4,
+      "target_score_increased_vs_neutral": {
+        "raise": 6,
+        "lower": 6
+      }
+    }
+  },
+  "larger_checkpoint": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  },
+  "scenario_families": 6
+}
