@@ -82,14 +82,13 @@ EXCLUDE_TITLES = {}
 _r2 = DIR / 'pilot_round2_anchors.json'
 if _r2.exists():
     EXCLUDE_TITLES = json.load(open(_r2)).get('exclude_titles', {})
+DIFF_DIRS = [DIFFS_R2, DIFFS]  # first existing file wins; --set full uses wiki_diffs_full only
 
 
 def load_entries(event_key, audit):
     slug = re.sub(r'[^A-Za-z0-9]+', '_', event_key)[:80]
-    path = DIFFS_R2 / f'{slug}.jsonl'
-    if not path.exists():
-        path = DIFFS / f'{slug}.jsonl'
-    if not path.exists():
+    path = next((d / f'{slug}.jsonl' for d in DIFF_DIRS if (d / f'{slug}.jsonl').exists()), None)
+    if path is None:
         return None
     rows = [json.loads(l) for l in path.read_text(encoding='utf-8').splitlines() if l.strip()]
     by_title = {}
@@ -184,7 +183,10 @@ def select_lines(ev, cp, background, visible, tok):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tokenizer', default='', help='path to a local Qwen2.5 tokenizer.json for exact counts')
+    ap.add_argument('--set', default='pilot', choices=['pilot', 'full'],
+                    help='pilot: 30 pilot events; full: every event in full_anchors.json (diffs from wiki_diffs_full)')
     args = ap.parse_args()
+    global DIFF_DIRS
     tok = None
     if args.tokenizer:
         from tokenizers import Tokenizer
@@ -195,8 +197,23 @@ def main():
         for l in open(ROOT / f'training_data/simple_forecasting_v1/verification/{split}.jsonl'):
             r = json.loads(l)
             criteria[r['event_key']] = r['input']['resolution_criteria']
-    pilot = json.load(open(DIR / 'pilot_events.json'))
-    out = DIR / 'pilot'
+    if args.set == 'pilot':
+        pilot = json.load(open(DIR / 'pilot_events.json'))
+        for ev in pilot['events']:
+            ev['split'] = pilot['split']
+        out = DIR / 'pilot'
+    else:
+        DIFF_DIRS = [ROOT / 'work/multi_checkpoint/wiki_diffs_full']
+        domains = json.load(open(DIR / 'family_domains.json'))['families']
+        spec = json.load(open(DIR / 'full_anchors.json'))
+        EXCLUDE_TITLES.update(spec.get('exclude_titles', {}))
+        screens = {}
+        for split in ('train', 'validation', 'test'):
+            for e in json.load(open(DIR / f'candidate_screen_{split}.json'))['events']:
+                screens[e['event_key']] = e
+        pilot = {'events': [dict(e, domain=domains.get(e['family'], 'unknown'),
+                                 checkpoints=screens[e['event_key']]['checkpoints']) for e in spec['events']]}
+        out = DIR / 'full'
     out.mkdir(exist_ok=True)
     audit, timelines, checkpoints, missing = [], [], [], []
     for ev in pilot['events']:
@@ -219,7 +236,7 @@ def main():
             prompt = render(ev, cp, background, lines)
             checkpoints.append({
                 'checkpoint_id': f"{ev['event_key']}@{cp['as_of_utc'][:10].replace('-', '')}",
-                'event_key': ev['event_key'], 'family': ev['family'], 'domain': ev['domain'], 'split': pilot['split'],
+                'event_key': ev['event_key'], 'family': ev['family'], 'domain': ev['domain'], 'split': ev['split'],
                 'position': pos, 'of': len(ev['checkpoints']), 'as_of_utc': cp['as_of_utc'],
                 'crowd_probability': cp['crowd_probability'], 'crowd_observed_at_utc': cp['crowd_observed_at_utc'],
                 'visible_entry_ids': [e['entry_id'] for e in kept], 'trimmed_entry_ids': dropped,
@@ -232,6 +249,16 @@ def main():
         issues[a['issue']] = issues.get(a['issue'], 0) + 1
     (out / 'leak_audit_DO_NOT_PROMPT.json').write_text(json.dumps(
         {'issue_counts': issues, 'events_without_diffs': missing, 'rejections': audit}, indent=1, ensure_ascii=False) + '\n')
+    coverage = {}
+    for c in checkpoints:
+        k = f"{c['split']}/{c['domain']}"
+        row = coverage.setdefault(k, {'events': set(), 'checkpoints': 0, 'checkpoints_with_5plus_entries': 0})
+        row['events'].add(c['event_key'])
+        row['checkpoints'] += 1
+        row['checkpoints_with_5plus_entries'] += len(c['visible_entry_ids']) >= 5
+    coverage = {k: dict(v, events=len(v['events'])) for k, v in sorted(coverage.items())}
+    (out / 'coverage.json').write_text(json.dumps(coverage, indent=1) + '\n')
+    print(json.dumps(coverage))
     toks = sorted(c['prompt_tokens'] for c in checkpoints) or [0]
     per_cp = sorted(len(c['visible_entry_ids']) for c in checkpoints) or [0]
     print(json.dumps({'events_built': len(pilot['events']) - len(missing), 'events_without_diffs': len(missing),
