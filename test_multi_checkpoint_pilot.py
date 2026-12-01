@@ -18,6 +18,7 @@ class PilotBuilderTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         b.DIFFS = Path(self.tmp.name)
+        b.DIFF_DIRS = [b.DIFFS]
         rows = [
             row(1, '2026-03-01T10:00:00Z', baseline=True),
             row(2, '2026-03-02T10:00:00Z', added=['On 2 March 2026, the candidate announced a campaign for the seat.',
