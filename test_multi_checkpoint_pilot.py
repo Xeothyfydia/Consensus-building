@@ -1,0 +1,66 @@
+import datetime as dt
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import build_multi_checkpoint_pilot as b
+
+
+def row(revid, ts, added=(), removed=(), baseline=False):
+    return {'event_key': 'kalshi:TEST', 'title': 'Test page', 'section_filter': None, 'revid': revid,
+            'timestamp': ts, 'baseline': baseline, 'wikitext_sha256': 'x', 'edits_that_day': 1,
+            'added': [{'section': '', 'text': t} for t in added], 'removed': list(removed), 'sentence_count': 0}
+
+
+class PilotBuilderTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        b.DIFFS = Path(self.tmp.name)
+        rows = [
+            row(1, '2026-03-01T10:00:00Z', baseline=True),
+            row(2, '2026-03-02T10:00:00Z', added=['On 2 March 2026, the candidate announced a campaign for the seat.',
+                                                  'The incumbent would later lose the primary by a wide margin.']),
+            row(3, '2026-03-03T10:00:00Z', added=['A poll released in March 2026 showed the race tied at 45 percent.',
+                                                  'Vandal sentence that was removed the next day by editors.']),
+            row(4, '2026-03-04T10:00:00Z', removed=['Vandal sentence that was removed the next day by editors.'],
+                added=['On 30 June 2026, the candidate won the nomination outright.']),
+            row(5, '2026-03-05T10:00:00Z'),
+        ]
+        (b.DIFFS / 'kalshi_TEST.jsonl').write_text(''.join(json.dumps(r) + '\n' for r in rows))
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_filters_and_visibility(self):
+        audit = []
+        entries = b.load_entries('kalshi:TEST', audit)
+        texts = [e['text'] for e in entries]
+        self.assertIn('On 2 March 2026, the candidate announced a campaign for the seat.', texts)
+        self.assertIn('A poll released in March 2026 showed the race tied at 45 percent.', texts)
+        issues = {a['issue'] for a in audit}
+        self.assertEqual(issues, {'hindsight_wording', 'reverted_next_day', 'date_after_public_at'})
+        # 24-hour lag: an entry public on 3 March 10:00 is not visible at 4 March 00:00
+        as_of = dt.datetime(2026, 3, 4, tzinfo=dt.timezone.utc)
+        visible = [e for e in entries if b.utc(e['public_at_utc']) + b.VISIBILITY_LAG <= as_of]
+        self.assertEqual(len(visible), 1)
+
+    def test_scheduled_future_date_allowed(self):
+        public = dt.datetime(2026, 3, 1, tzinfo=dt.timezone.utc)
+        self.assertFalse(b.mentions_future_as_past('The election will be held on 3 November 2026.', public))
+        self.assertTrue(b.mentions_future_as_past('He won the election on 3 November 2026.', public))
+
+    def test_trimming_respects_cap(self):
+        ev = {'question': 'Q?', 'resolution_criteria': 'R'}
+        cp = {'as_of_utc': '2026-05-01T00:00:00+00:00', 'crowd_probability': 0.4}
+        many = [{'entry_id': str(i), 'public_at_utc': f'2026-04-{1 + i % 28:02d}T00:00:00Z',
+                 'text': 'word ' * 50, 'salient': i % 3 == 0} for i in range(80)]
+        kept, dropped = b.select_lines(ev, cp, '', many, None)
+        lines = [f"- {e['public_at_utc'][:10]}: {e['text']}" for e in kept]
+        self.assertLessEqual(b.count_tokens(b.render(ev, cp, '', lines)), b.TOKEN_CAP)
+        self.assertTrue(dropped)
+        self.assertEqual(len(kept) + len(dropped), 80)
+
+
+if __name__ == '__main__':
+    unittest.main()
