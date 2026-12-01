@@ -1,0 +1,220 @@
+"""Build multi-checkpoint pilot records from Wikipedia revision diffs.
+
+Inputs
+  training_data/multi_checkpoint_v1/pilot_events.json      events, checkpoints, crowd values
+  work/multi_checkpoint/wiki_diffs/*.jsonl                 from fetch_wiki_revision_diffs.py
+
+Outputs (training_data/multi_checkpoint_v1/pilot/)
+  timelines.jsonl         one row per accepted timeline entry
+  checkpoints.jsonl       one row per checkpoint: prompt input, no label
+  leak_audit_DO_NOT_PROMPT.json   rejected entries/checkpoints and why
+
+Timeline entries are sentences that Wikipedia editors added between two daily
+revisions, kept verbatim (no model rewriting, so the writer cannot know the outcome).
+An entry is visible at a checkpoint only if its revision is at least 24 hours older.
+Labels are not read here; join them at training time from the verified set.
+"""
+import argparse
+import datetime as dt
+import difflib
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DIR = ROOT / 'training_data/multi_checkpoint_v1'
+DIFFS = ROOT / 'work/multi_checkpoint/wiki_diffs'
+TOKEN_CAP = 2048
+VISIBILITY_LAG = dt.timedelta(hours=24)
+MAX_ENTRY_WORDS = 60
+REWORD_RATIO = 0.9
+
+HINDSIGHT = re.compile(r'\b(would later|would go on|went on to|ultimately|eventually|in hindsight|'
+                       r'final result|proved to be|turned out|was later)\b', re.I)
+SALIENT = re.compile(r'\b(poll|polling|survey|ruling|ruled|court|vote[ds]?|voted|announce[ds]?|withdr[ae]w|'
+                     r'resign|fired|dismiss|indict|charged|endorse|nominat|primary|debate|sanction|tariff|'
+                     r'agreement|talks|summit|ceasefire|signed|veto|passed|rejected|approved|elected|'
+                     r'appointed|arrest|extradit|rate|inflation|hike|cut|percent|%)\w*', re.I)
+MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December'
+DATE_DMY = re.compile(rf'\b(\d{{1,2}}) ({MONTHS}) (20\d\d)\b')
+DATE_MDY = re.compile(rf'\b({MONTHS}) (\d{{1,2}}),? (20\d\d)\b')
+MONTH_YEAR = re.compile(rf'\b({MONTHS}) (20\d\d)\b')
+
+
+def utc(s):
+    return dt.datetime.fromisoformat(s.replace('Z', '+00:00')).astimezone(dt.timezone.utc)
+
+
+def count_tokens(text, tok=None):
+    if tok is not None:
+        return len(tok.encode(text))
+    return int(len(text) / 3.6) + 1  # conservative estimate for Qwen2.5 on English prose
+
+
+def latest_date_mentioned(text):
+    """Latest explicit calendar date in the text, or None. Month-year counts as that month's first day."""
+    dates = []
+    for d, m, y in DATE_DMY.findall(text):
+        dates.append(dt.datetime.strptime(f'{d} {m} {y}', '%d %B %Y'))
+    for m, d, y in DATE_MDY.findall(text):
+        dates.append(dt.datetime.strptime(f'{d} {m} {y}', '%d %B %Y'))
+    for m, y in MONTH_YEAR.findall(text):
+        dates.append(dt.datetime.strptime(f'1 {m} {y}', '%d %B %Y'))
+    return max(dates).replace(tzinfo=dt.timezone.utc) if dates else None
+
+
+def mentions_future_as_past(text, public_at):
+    """True if the sentence states a past-tense fact dated after it was written."""
+    latest = latest_date_mentioned(text)
+    if latest is None or latest <= public_at:
+        return False
+    # Scheduled future events ("will be held on 3 November 2026") are legitimate.
+    return not re.search(r'\b(will|scheduled|is to|are to|expected|planned|due to|set to|upcoming)\b', text, re.I)
+
+
+def load_entries(event_key, audit):
+    slug = re.sub(r'[^A-Za-z0-9]+', '_', event_key)[:80]
+    path = DIFFS / f'{slug}.jsonl'
+    if not path.exists():
+        return None
+    rows = [json.loads(l) for l in open(path)]
+    by_title = {}
+    for r in rows:
+        if r.get('error'):
+            audit.append({'event_key': event_key, 'issue': r['error'], 'detail': r.get('anchor') or r.get('title')})
+            continue
+        by_title.setdefault(r['title'], []).append(r)
+    entries = []
+    for title, revs in by_title.items():
+        revs.sort(key=lambda r: r['timestamp'])
+        for i, r in enumerate(revs):
+            if r['baseline']:
+                continue
+            later_removed = set(revs[i + 1]['removed']) if i + 1 < len(revs) else None
+            for a in r['added']:
+                s = a['text']
+                why = None
+                if any(difflib.SequenceMatcher(None, s, old).ratio() >= REWORD_RATIO for old in r['removed']):
+                    why = 'cosmetic_reword'
+                elif later_removed is None:
+                    why = 'persistence_unverified'
+                elif s in later_removed:
+                    why = 'reverted_next_day'
+                elif HINDSIGHT.search(s):
+                    why = 'hindsight_wording'
+                elif mentions_future_as_past(s, utc(r['timestamp'])):
+                    why = 'date_after_public_at'
+                if why:
+                    audit.append({'event_key': event_key, 'issue': why, 'revid': r['revid'], 'text': s[:200]})
+                    continue
+                words = s.split()
+                text = ' '.join(words[:MAX_ENTRY_WORDS]) + (' ...' if len(words) > MAX_ENTRY_WORDS else '')
+                entries.append({'entry_id': f"{event_key}#{r['revid']}#{len(entries)}", 'event_key': event_key,
+                                'public_at_utc': r['timestamp'], 'text': text, 'section': a['section'],
+                                'salient': bool(SALIENT.search(s)),
+                                'source': {'wiki_title': title, 'oldid': r['revid'],
+                                           'wikitext_sha256': r['wikitext_sha256']}})
+    # identical sentences added to two anchors: keep the earliest
+    seen, unique = set(), []
+    for e in sorted(entries, key=lambda e: e['public_at_utc']):
+        if e['text'] in seen:
+            continue
+        seen.add(e['text'])
+        unique.append(e)
+    return unique
+
+
+def render(ev, cp, background, lines):
+    parts = [f"Question: {ev['question']}"]
+    if ev.get('resolution_criteria'):
+        parts.append(f"Resolution criteria: {ev['resolution_criteria']}")
+    if background:
+        parts.append(f"Background: {background}")
+    parts.append('Timeline (oldest first):\n' + ('\n'.join(lines) if lines else '- No recorded changes yet.'))
+    as_of = cp['as_of_utc'][:10]
+    parts.append(f"As of {as_of}, the crowd probability is {cp['crowd_probability']:.3f}.")
+    return '\n\n'.join(parts)
+
+
+def select_lines(ev, cp, background, visible, tok):
+    """Keep salient entries first, newest first, then others newest first, until the cap."""
+    base = count_tokens(render(ev, cp, background, []), tok)
+    budget = TOKEN_CAP - base
+    salient = sorted([e for e in visible if e['salient']], key=lambda e: e['public_at_utc'], reverse=True)
+    other = sorted([e for e in visible if not e['salient']], key=lambda e: e['public_at_utc'], reverse=True)
+    kept, used = [], 0
+    for e in salient + other:
+        line = f"- {e['public_at_utc'][:10]}: {e['text']}"
+        cost = count_tokens(line, tok) + 1
+        if used + cost > budget:
+            continue
+        kept.append(e)
+        used += cost
+    kept.sort(key=lambda e: e['public_at_utc'])
+    dropped = [e['entry_id'] for e in visible if e not in kept]
+    return kept, dropped
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--tokenizer', default='', help='path to a local Qwen2.5 tokenizer.json for exact counts')
+    args = ap.parse_args()
+    tok = None
+    if args.tokenizer:
+        from tokenizers import Tokenizer
+        hf = Tokenizer.from_file(args.tokenizer)
+        tok = type('QwenCount', (), {'encode': staticmethod(lambda s: hf.encode(s).ids)})
+    criteria = {}
+    for split in ('train', 'validation', 'test'):
+        for l in open(ROOT / f'training_data/simple_forecasting_v1/verification/{split}.jsonl'):
+            r = json.loads(l)
+            criteria[r['event_key']] = r['input']['resolution_criteria']
+    pilot = json.load(open(DIR / 'pilot_events.json'))
+    out = DIR / 'pilot'
+    out.mkdir(exist_ok=True)
+    audit, timelines, checkpoints, missing = [], [], [], []
+    for ev in pilot['events']:
+        ev = dict(ev, resolution_criteria=criteria.get(ev['event_key'], ''))
+        entries = load_entries(ev['event_key'], audit)
+        if entries is None:
+            missing.append(ev['event_key'])
+            continue
+        timelines.extend(entries)
+        bound = utc(ev['decisive_bound_utc'])
+        for pos, cp in enumerate(ev['checkpoints'], 1):
+            as_of = utc(cp['as_of_utc'])
+            if as_of >= bound or utc(cp['crowd_observed_at_utc']) > as_of:
+                audit.append({'event_key': ev['event_key'], 'issue': 'checkpoint_time', 'as_of_utc': cp['as_of_utc']})
+                continue
+            visible = [e for e in entries if utc(e['public_at_utc']) + VISIBILITY_LAG <= as_of]
+            background = ''  # pinned pre-window background is added in a later pass
+            kept, dropped = select_lines(ev, cp, background, visible, tok)
+            lines = [f"- {e['public_at_utc'][:10]}: {e['text']}" for e in kept]
+            prompt = render(ev, cp, background, lines)
+            checkpoints.append({
+                'checkpoint_id': f"{ev['event_key']}@{cp['as_of_utc'][:10].replace('-', '')}",
+                'event_key': ev['event_key'], 'family': ev['family'], 'domain': ev['domain'], 'split': pilot['split'],
+                'position': pos, 'of': len(ev['checkpoints']), 'as_of_utc': cp['as_of_utc'],
+                'crowd_probability': cp['crowd_probability'], 'crowd_observed_at_utc': cp['crowd_observed_at_utc'],
+                'visible_entry_ids': [e['entry_id'] for e in kept], 'trimmed_entry_ids': dropped,
+                'prompt_tokens': count_tokens(prompt, tok), 'token_count_method': 'tokenizer' if tok else 'chars/3.6',
+                'input': prompt})
+    (out / 'timelines.jsonl').write_text(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in timelines))
+    (out / 'checkpoints.jsonl').write_text(''.join(json.dumps(c, ensure_ascii=False) + '\n' for c in checkpoints))
+    issues = {}
+    for a in audit:
+        issues[a['issue']] = issues.get(a['issue'], 0) + 1
+    (out / 'leak_audit_DO_NOT_PROMPT.json').write_text(json.dumps(
+        {'issue_counts': issues, 'events_without_diffs': missing, 'rejections': audit}, indent=1, ensure_ascii=False) + '\n')
+    toks = sorted(c['prompt_tokens'] for c in checkpoints) or [0]
+    per_cp = sorted(len(c['visible_entry_ids']) for c in checkpoints) or [0]
+    print(json.dumps({'events_built': len(pilot['events']) - len(missing), 'events_without_diffs': len(missing),
+                      'timeline_entries': len(timelines), 'checkpoints': len(checkpoints),
+                      'prompt_tokens_median': toks[len(toks) // 2], 'prompt_tokens_max': toks[-1],
+                      'entries_per_checkpoint_median': per_cp[len(per_cp) // 2],
+                      'checkpoints_trimmed': sum(1 for c in checkpoints if c['trimmed_entry_ids']),
+                      'rejections': issues}, indent=1))
+
+
+if __name__ == '__main__':
+    main()
