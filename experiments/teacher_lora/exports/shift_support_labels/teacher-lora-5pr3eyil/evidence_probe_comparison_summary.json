@@ -1,0 +1,48 @@
+{
+  "mode": "synthetic_probe",
+  "decoding_comparison": "evidence_probe",
+  "holdout_path": null,
+  "holdout_sha256": null,
+  "questions": 9,
+  "families": 3,
+  "optimizer_steps": 33,
+  "constant_log_odds_shift": 0.227,
+  "arms": {
+    "adapter_schema_constrained": {
+      "parsed": 8,
+      "parse_errors": {
+        "invalid_rationale": 1
+      },
+      "shift_directions": {
+        "crowd_too_low": 1,
+        "crowd_too_high": 7
+      },
+      "cap_shifts": 6,
+      "direction_counts": {
+        "expected_raise__got_parse_failure": 1,
+        "expected_lower__got_raise": 1,
+        "expected_hold__got_lower": 3,
+        "expected_raise__got_lower": 2,
+        "expected_lower__got_lower": 2
+      }
+    },
+    "base_schema_constrained": {
+      "parsed": 2,
+      "parse_errors": {
+        "invalid_rationale": 6,
+        "malformed_json": 1
+      },
+      "shift_directions": {
+        "crowd_too_high": 2
+      },
+      "cap_shifts": 2,
+      "direction_counts": {
+        "expected_raise__got_parse_failure": 3,
+        "expected_lower__got_parse_failure": 2,
+        "expected_hold__got_parse_failure": 2,
+        "expected_lower__got_lower": 1,
+        "expected_hold__got_lower": 1
+      }
+    }
+  }
+}
