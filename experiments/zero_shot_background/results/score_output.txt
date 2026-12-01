@@ -1,0 +1,272 @@
+
+=== validation / all: 100 questions, 34 families
+slice                   n            crowd            platt  with_background    no_background
+overall            100/34          0.15784          0.15930          0.15593          0.15432
+political            72/6          0.19584          0.19923          0.19285          0.19050
+nonpolitical        28/28          0.06013          0.05661          0.06099          0.06130
+family_weighted                    0.07885          0.07776          0.07676          0.07755
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0019 [-0.0051,+0.0014] 83% | no_bg_minus_crowd: -0.0035 [-0.0053,+0.0004] 96% | with_bg_minus_no_bg: +0.0016 [-0.0025,+0.0033] 14% | with_bg_minus_platt: -0.0034 [-0.0082,+0.0046] 82%
+  political      with_bg_minus_crowd: -0.0030 [-0.0263,+0.0013] 89% | no_bg_minus_crowd: -0.0053 [-0.0178,-0.0029] 100% | with_bg_minus_no_bg: +0.0024 [-0.0098,+0.0049] 12% | with_bg_minus_platt: -0.0064 [-0.0424,+0.0001] 97%
+  nonpolitical   with_bg_minus_crowd: +0.0009 [-0.0009,+0.0027] 18% | no_bg_minus_crowd: +0.0012 [-0.0003,+0.0031] 8% | with_bg_minus_no_bg: -0.0003 [-0.0024,+0.0018] 62% | with_bg_minus_platt: +0.0044 [-0.0022,+0.0117] 11%
+  family_weightedwith_bg_minus_crowd: -0.0021 [-0.0073,+0.0014] 81% | no_bg_minus_crowd: -0.0013 [-0.0049,+0.0016] 77% | with_bg_minus_no_bg: -0.0008 [-0.0043,+0.0022] 67%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 65 (up 13) acc 0.492 vs 0.492, CI [-0.08423469554829909, 0.1005454954753773]; centred acc 0.450 vs 0.435 skill +0.015 CI [-0.041, 0.106]
+    no_background    mean|shift| 0.014; raw moved 53 (up 5) acc 0.585 vs 0.526, CI [-0.11170561185105855, 0.19730210802961556]; centred acc 0.490 vs 0.484 skill +0.006 CI [-0.058, 0.074]
+
+=== validation / no_leak_flag: 100 questions, 34 families
+slice                   n            crowd            platt  with_background    no_background
+overall            100/34          0.15784          0.15930          0.15593          0.15432
+political            72/6          0.19584          0.19923          0.19285          0.19050
+nonpolitical        28/28          0.06013          0.05661          0.06099          0.06130
+family_weighted                    0.07885          0.07776          0.07676          0.07755
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0019 [-0.0051,+0.0014] 83% | no_bg_minus_crowd: -0.0035 [-0.0053,+0.0004] 96% | with_bg_minus_no_bg: +0.0016 [-0.0025,+0.0033] 14% | with_bg_minus_platt: -0.0034 [-0.0082,+0.0046] 82%
+  political      with_bg_minus_crowd: -0.0030 [-0.0263,+0.0013] 89% | no_bg_minus_crowd: -0.0053 [-0.0178,-0.0029] 100% | with_bg_minus_no_bg: +0.0024 [-0.0098,+0.0049] 12% | with_bg_minus_platt: -0.0064 [-0.0424,+0.0001] 97%
+  nonpolitical   with_bg_minus_crowd: +0.0009 [-0.0009,+0.0027] 18% | no_bg_minus_crowd: +0.0012 [-0.0003,+0.0031] 8% | with_bg_minus_no_bg: -0.0003 [-0.0024,+0.0018] 62% | with_bg_minus_platt: +0.0044 [-0.0022,+0.0117] 11%
+  family_weightedwith_bg_minus_crowd: -0.0021 [-0.0073,+0.0014] 81% | no_bg_minus_crowd: -0.0013 [-0.0049,+0.0016] 77% | with_bg_minus_no_bg: -0.0008 [-0.0043,+0.0022] 67%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 65 (up 13) acc 0.492 vs 0.492, CI [-0.08423469554829909, 0.1005454954753773]; centred acc 0.450 vs 0.435 skill +0.015 CI [-0.041, 0.106]
+    no_background    mean|shift| 0.014; raw moved 53 (up 5) acc 0.585 vs 0.526, CI [-0.11170561185105855, 0.19730210802961556]; centred acc 0.490 vs 0.484 skill +0.006 CI [-0.058, 0.074]
+
+=== validation / no_recall_yes_or_partial: 98 questions, 33 families
+slice                   n            crowd            platt  with_background    no_background
+overall             98/33          0.15244          0.15406          0.15091          0.14883
+political            70/5          0.18937          0.19303          0.18689          0.18385
+nonpolitical        28/28          0.06013          0.05661          0.06099          0.06130
+family_weighted                    0.07053          0.06824          0.07046          0.06997
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0015 [-0.0036,+0.0013] 73% | no_bg_minus_crowd: -0.0036 [-0.0051,+0.0010] 94% | with_bg_minus_no_bg: +0.0021 [-0.0007,+0.0036] 5% | with_bg_minus_platt: -0.0031 [-0.0064,+0.0063] 79%
+  political      with_bg_minus_crowd: -0.0025 [-0.0075,+0.0008] 82% | no_bg_minus_crowd: -0.0055 [-0.0137,-0.0031] 99% | with_bg_minus_no_bg: +0.0030 [+0.0013,+0.0061] 1% | with_bg_minus_platt: -0.0061 [-0.0125,+0.0017] 97%
+  nonpolitical   with_bg_minus_crowd: +0.0009 [-0.0009,+0.0027] 18% | no_bg_minus_crowd: +0.0012 [-0.0003,+0.0031] 8% | with_bg_minus_no_bg: -0.0003 [-0.0024,+0.0018] 62% | with_bg_minus_platt: +0.0044 [-0.0022,+0.0117] 11%
+  family_weightedwith_bg_minus_crowd: -0.0001 [-0.0022,+0.0019] 51% | no_bg_minus_crowd: -0.0006 [-0.0039,+0.0020] 61% | with_bg_minus_no_bg: +0.0005 [-0.0016,+0.0028] 34%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 63 (up 13) acc 0.492 vs 0.490, CI [-0.07213122687226248, 0.07975113277958822]; centred acc 0.459 vs 0.443 skill +0.016 CI [-0.032, 0.09]
+    no_background    mean|shift| 0.013; raw moved 51 (up 5) acc 0.588 vs 0.525, CI [-0.11612896722093981, 0.18764694296684958]; centred acc 0.480 vs 0.484 skill -0.005 CI [-0.053, 0.055]
+
+=== validation / forecast_before_cutoff: 19 questions, 5 families
+slice                   n            crowd            platt  with_background    no_background
+overall              19/5          0.17896          0.17357          0.17902          0.17289
+political            18/4          0.18700          0.18162          0.18696          0.18028
+nonpolitical          1/1          0.03417          0.02869          0.03610          0.04000
+family_weighted                    0.11888          0.11973          0.11341          0.11022
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: +0.0001 [-0.0131,+0.0054] 50% | no_bg_minus_crowd: -0.0061 [-0.0163,+0.0009] 96% | with_bg_minus_no_bg: +0.0061 [-0.0086,+0.0125] 25% | with_bg_minus_platt: +0.0054 [-0.0200,+0.0107] 27%
+  political      with_bg_minus_crowd: -0.0000 [-0.0164,+0.0054] 57% | no_bg_minus_crowd: -0.0067 [-0.0206,-0.0012] 99% | with_bg_minus_no_bg: +0.0067 [-0.0089,+0.0137] 24% | with_bg_minus_platt: +0.0053 [-0.0268,+0.0106] 27%
+  nonpolitical   with_bg_minus_crowd: +0.0019 [+0.0019,+0.0019] 0% | no_bg_minus_crowd: +0.0058 [+0.0058,+0.0058] 0% | with_bg_minus_no_bg: -0.0039 [-0.0039,-0.0039] 100% | with_bg_minus_platt: +0.0074 [+0.0074,+0.0074] 0%
+  family_weightedwith_bg_minus_crowd: -0.0055 [-0.0144,+0.0030] 88% | no_bg_minus_crowd: -0.0087 [-0.0263,+0.0026] 84% | with_bg_minus_no_bg: +0.0032 [-0.0062,+0.0140] 27%
+  Direction (overall):
+    with_background  mean|shift| 0.040; raw moved 17 (up 3) acc 0.529 vs 0.625, CI [-0.17865642233096166, 0.24543988792331486]; centred acc 0.778 vs 0.655 skill +0.123 CI [0.06, 0.282]
+    no_background    mean|shift| 0.041; raw moved 17 (up 2) acc 0.529 vs 0.575, CI [-0.11775842492343233, 0.17365928879818116]; centred acc 0.667 vs 0.602 skill +0.064 CI [0.022, 0.253]
+
+=== validation / forecast_after_cutoff: 81 questions, 31 families
+slice                   n            crowd            platt  with_background    no_background
+overall             81/31          0.15289          0.15595          0.15051          0.14996
+political            54/4          0.19879          0.20511          0.19482          0.19390
+nonpolitical        27/27          0.06109          0.05765          0.06191          0.06208
+family_weighted                    0.07905          0.07729          0.07736          0.07883
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0024 [-0.0049,+0.0009] 92% | no_bg_minus_crowd: -0.0029 [-0.0052,+0.0012] 83% | with_bg_minus_no_bg: +0.0005 [-0.0034,+0.0023] 39% | with_bg_minus_platt: -0.0054 [-0.0095,+0.0057] 88%
+  political      with_bg_minus_crowd: -0.0040 [-0.0232,-0.0010] 99% | no_bg_minus_crowd: -0.0049 [-0.0088,-0.0002] 99% | with_bg_minus_no_bg: +0.0009 [-0.0144,+0.0029] 32% | with_bg_minus_platt: -0.0103 [-0.0261,-0.0021] 99%
+  nonpolitical   with_bg_minus_crowd: +0.0008 [-0.0010,+0.0027] 20% | no_bg_minus_crowd: +0.0010 [-0.0005,+0.0029] 12% | with_bg_minus_no_bg: -0.0002 [-0.0023,+0.0020] 57% | with_bg_minus_platt: +0.0043 [-0.0025,+0.0119] 12%
+  family_weightedwith_bg_minus_crowd: -0.0017 [-0.0071,+0.0019] 72% | no_bg_minus_crowd: -0.0002 [-0.0026,+0.0020] 57% | with_bg_minus_no_bg: -0.0015 [-0.0052,+0.0014] 80%
+  Direction (overall):
+    with_background  mean|shift| 0.009; raw moved 48 (up 10) acc 0.479 vs 0.445, CI [-0.037368421052631585, 0.09500904605263157]; centred acc 0.450 vs 0.416 skill +0.034 CI [-0.005, 0.108]
+    no_background    mean|shift| 0.007; raw moved 36 (up 3) acc 0.611 vs 0.503, CI [-0.13294264705882358, 0.21891970226990046]; centred acc 0.512 vs 0.491 skill +0.021 CI [-0.034, 0.088]
+
+=== validation / resolves_after_cutoff_est: 87 questions, 32 families
+slice                   n            crowd            platt  with_background    no_background
+overall             87/32          0.15392          0.15566          0.15147          0.15146
+political            60/5          0.19569          0.19977          0.19177          0.19169
+nonpolitical        27/27          0.06109          0.05765          0.06191          0.06208
+family_weighted                    0.07704          0.07513          0.07539          0.07694
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0025 [-0.0050,+0.0011] 87% | no_bg_minus_crowd: -0.0025 [-0.0049,+0.0016] 73% | with_bg_minus_no_bg: +0.0000 [-0.0033,+0.0013] 52% | with_bg_minus_platt: -0.0042 [-0.0082,+0.0056] 84%
+  political      with_bg_minus_crowd: -0.0039 [-0.0236,+0.0005] 93% | no_bg_minus_crowd: -0.0040 [-0.0084,+0.0014] 82% | with_bg_minus_no_bg: +0.0001 [-0.0152,+0.0015] 47% | with_bg_minus_platt: -0.0080 [-0.0312,-0.0007] 98%
+  nonpolitical   with_bg_minus_crowd: +0.0008 [-0.0010,+0.0027] 20% | no_bg_minus_crowd: +0.0010 [-0.0005,+0.0029] 12% | with_bg_minus_no_bg: -0.0002 [-0.0023,+0.0020] 57% | with_bg_minus_platt: +0.0043 [-0.0025,+0.0119] 12%
+  family_weightedwith_bg_minus_crowd: -0.0016 [-0.0070,+0.0018] 72% | no_bg_minus_crowd: -0.0001 [-0.0025,+0.0020] 52% | with_bg_minus_no_bg: -0.0015 [-0.0051,+0.0013] 83%
+  Direction (overall):
+    with_background  mean|shift| 0.010; raw moved 52 (up 12) acc 0.481 vs 0.452, CI [-0.05555212301587303, 0.09464386904761904]; centred acc 0.453 vs 0.431 skill +0.023 CI [-0.013, 0.107]
+    no_background    mean|shift| 0.009; raw moved 41 (up 5) acc 0.585 vs 0.497, CI [-0.15079797979797982, 0.20089870129870124]; centred acc 0.500 vs 0.487 skill +0.013 CI [-0.049, 0.082]
+
+=== test / all: 150 questions, 121 families
+slice                   n            crowd            platt  with_background    no_background
+overall           150/121          0.15344          0.15150          0.15340          0.15296
+political           94/65          0.15781          0.15521          0.15554          0.15669
+nonpolitical        56/56          0.14611          0.14528          0.14979          0.14670
+family_weighted                    0.15146          0.15035          0.15167          0.15093
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0000 [-0.0038,+0.0035] 50% | no_bg_minus_crowd: -0.0005 [-0.0026,+0.0016] 68% | with_bg_minus_no_bg: +0.0004 [-0.0031,+0.0034] 38% | with_bg_minus_platt: +0.0019 [-0.0045,+0.0079] 28%
+  political      with_bg_minus_crowd: -0.0023 [-0.0078,+0.0022] 83% | no_bg_minus_crowd: -0.0011 [-0.0035,+0.0010] 85% | with_bg_minus_no_bg: -0.0012 [-0.0064,+0.0028] 69% | with_bg_minus_platt: +0.0003 [-0.0079,+0.0074] 48%
+  nonpolitical   with_bg_minus_crowd: +0.0037 [-0.0009,+0.0088] 6% | no_bg_minus_crowd: +0.0006 [-0.0036,+0.0047] 39% | with_bg_minus_no_bg: +0.0031 [-0.0003,+0.0074] 4% | with_bg_minus_platt: +0.0045 [-0.0057,+0.0151] 20%
+  family_weightedwith_bg_minus_crowd: +0.0002 [-0.0041,+0.0043] 46% | no_bg_minus_crowd: -0.0005 [-0.0031,+0.0018] 67% | with_bg_minus_no_bg: +0.0007 [-0.0032,+0.0042] 33%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 110 (up 11) acc 0.409 vs 0.426, CI [-0.09236744977893896, 0.06208710549697935]; centred acc 0.480 vs 0.460 skill +0.020 CI [-0.037, 0.08]
+    no_background    mean|shift| 0.011; raw moved 95 (up 7) acc 0.421 vs 0.433, CI [-0.09070463733234878, 0.0672488704809511]; centred acc 0.547 vs 0.473 skill +0.074 CI [0.009, 0.135]
+
+=== test / no_leak_flag: 150 questions, 121 families
+slice                   n            crowd            platt  with_background    no_background
+overall           150/121          0.15344          0.15150          0.15340          0.15296
+political           94/65          0.15781          0.15521          0.15554          0.15669
+nonpolitical        56/56          0.14611          0.14528          0.14979          0.14670
+family_weighted                    0.15146          0.15035          0.15167          0.15093
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0000 [-0.0038,+0.0035] 50% | no_bg_minus_crowd: -0.0005 [-0.0026,+0.0016] 68% | with_bg_minus_no_bg: +0.0004 [-0.0031,+0.0034] 38% | with_bg_minus_platt: +0.0019 [-0.0045,+0.0079] 28%
+  political      with_bg_minus_crowd: -0.0023 [-0.0078,+0.0022] 83% | no_bg_minus_crowd: -0.0011 [-0.0035,+0.0010] 85% | with_bg_minus_no_bg: -0.0012 [-0.0064,+0.0028] 69% | with_bg_minus_platt: +0.0003 [-0.0079,+0.0074] 48%
+  nonpolitical   with_bg_minus_crowd: +0.0037 [-0.0009,+0.0088] 6% | no_bg_minus_crowd: +0.0006 [-0.0036,+0.0047] 39% | with_bg_minus_no_bg: +0.0031 [-0.0003,+0.0074] 4% | with_bg_minus_platt: +0.0045 [-0.0057,+0.0151] 20%
+  family_weightedwith_bg_minus_crowd: +0.0002 [-0.0041,+0.0043] 46% | no_bg_minus_crowd: -0.0005 [-0.0031,+0.0018] 67% | with_bg_minus_no_bg: +0.0007 [-0.0032,+0.0042] 33%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 110 (up 11) acc 0.409 vs 0.426, CI [-0.09236744977893896, 0.06208710549697935]; centred acc 0.480 vs 0.460 skill +0.020 CI [-0.037, 0.08]
+    no_background    mean|shift| 0.011; raw moved 95 (up 7) acc 0.421 vs 0.433, CI [-0.09070463733234878, 0.0672488704809511]; centred acc 0.547 vs 0.473 skill +0.074 CI [0.009, 0.135]
+
+=== test / no_recall_yes_or_partial: 149 questions, 120 families
+slice                   n            crowd            platt  with_background    no_background
+overall           149/120          0.15442          0.15247          0.15436          0.15392
+political           93/64          0.15942          0.15680          0.15711          0.15827
+nonpolitical        56/56          0.14611          0.14528          0.14979          0.14670
+family_weighted                    0.15265          0.15154          0.15285          0.15211
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0001 [-0.0038,+0.0034] 51% | no_bg_minus_crowd: -0.0005 [-0.0026,+0.0015] 68% | with_bg_minus_no_bg: +0.0004 [-0.0030,+0.0034] 38% | with_bg_minus_platt: +0.0019 [-0.0045,+0.0077] 27%
+  political      with_bg_minus_crowd: -0.0023 [-0.0081,+0.0023] 84% | no_bg_minus_crowd: -0.0012 [-0.0036,+0.0010] 86% | with_bg_minus_no_bg: -0.0012 [-0.0067,+0.0030] 68% | with_bg_minus_platt: +0.0003 [-0.0083,+0.0076] 48%
+  nonpolitical   with_bg_minus_crowd: +0.0037 [-0.0009,+0.0088] 6% | no_bg_minus_crowd: +0.0006 [-0.0036,+0.0047] 39% | with_bg_minus_no_bg: +0.0031 [-0.0003,+0.0074] 4% | with_bg_minus_platt: +0.0045 [-0.0057,+0.0151] 20%
+  family_weightedwith_bg_minus_crowd: +0.0002 [-0.0041,+0.0042] 46% | no_bg_minus_crowd: -0.0005 [-0.0030,+0.0019] 66% | with_bg_minus_no_bg: +0.0007 [-0.0031,+0.0041] 33%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 109 (up 11) acc 0.413 vs 0.429, CI [-0.09143948951746043, 0.060613332935934267]; centred acc 0.480 vs 0.463 skill +0.016 CI [-0.041, 0.076]
+    no_background    mean|shift| 0.011; raw moved 94 (up 7) acc 0.426 vs 0.437, CI [-0.09249880657439982, 0.07105378311432936]; centred acc 0.544 vs 0.470 skill +0.074 CI [0.005, 0.135]
+
+=== test / forecast_before_cutoff: 31 questions, 27 families
+slice                   n            crowd            platt  with_background    no_background
+overall             31/27          0.19079          0.19306          0.18899          0.18832
+political           16/12          0.26584          0.27024          0.26062          0.25960
+nonpolitical        15/15          0.11074          0.11073          0.11259          0.11230
+family_weighted                    0.16289          0.16611          0.16109          0.15979
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0018 [-0.0106,+0.0081] 67% | no_bg_minus_crowd: -0.0025 [-0.0103,+0.0048] 76% | with_bg_minus_no_bg: +0.0007 [-0.0048,+0.0087] 46% | with_bg_minus_platt: -0.0041 [-0.0198,+0.0115] 71%
+  political      with_bg_minus_crowd: -0.0052 [-0.0206,+0.0128] 77% | no_bg_minus_crowd: -0.0062 [-0.0159,-0.0005] 99% | with_bg_minus_no_bg: +0.0010 [-0.0092,+0.0179] 47% | with_bg_minus_platt: -0.0096 [-0.0358,+0.0139] 81%
+  nonpolitical   with_bg_minus_crowd: +0.0019 [-0.0084,+0.0126] 36% | no_bg_minus_crowd: +0.0016 [-0.0116,+0.0144] 40% | with_bg_minus_no_bg: +0.0003 [-0.0043,+0.0049] 46% | with_bg_minus_platt: +0.0019 [-0.0187,+0.0236] 44%
+  family_weightedwith_bg_minus_crowd: -0.0018 [-0.0115,+0.0093] 66% | no_bg_minus_crowd: -0.0031 [-0.0112,+0.0052] 78% | with_bg_minus_no_bg: +0.0013 [-0.0050,+0.0099] 41%
+  Direction (overall):
+    with_background  mean|shift| 0.022; raw moved 23 (up 1) acc 0.522 vs 0.422, CI [-0.06502587219397836, 0.2647517922569614]; centred acc 0.433 vs 0.442 skill -0.008 CI [-0.136, 0.116]
+    no_background    mean|shift| 0.017; raw moved 22 (up 1) acc 0.455 vs 0.424, CI [-0.12918839412462227, 0.22354927135614586]; centred acc 0.567 vs 0.517 skill +0.050 CI [-0.08, 0.189]
+
+=== test / forecast_after_cutoff: 119 questions, 95 families
+slice                   n            crowd            platt  with_background    no_background
+overall            119/95          0.14371          0.14067          0.14412          0.14375
+political           78/54          0.13565          0.13161          0.13399          0.13559
+nonpolitical        41/41          0.15905          0.15792          0.16340          0.15929
+family_weighted                    0.14695          0.14472          0.14757          0.14709
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: +0.0004 [-0.0036,+0.0040] 40% | no_bg_minus_crowd: +0.0000 [-0.0017,+0.0018] 48% | with_bg_minus_no_bg: +0.0004 [-0.0036,+0.0035] 39% | with_bg_minus_platt: +0.0035 [-0.0034,+0.0097] 16%
+  political      with_bg_minus_crowd: -0.0017 [-0.0078,+0.0025] 73% | no_bg_minus_crowd: -0.0001 [-0.0023,+0.0023] 51% | with_bg_minus_no_bg: -0.0016 [-0.0077,+0.0020] 73% | with_bg_minus_platt: +0.0024 [-0.0063,+0.0097] 27%
+  nonpolitical   with_bg_minus_crowd: +0.0044 [-0.0005,+0.0101] 4% | no_bg_minus_crowd: +0.0002 [-0.0026,+0.0029] 43% | with_bg_minus_no_bg: +0.0041 [-0.0001,+0.0095] 3% | with_bg_minus_platt: +0.0055 [-0.0062,+0.0174] 18%
+  family_weightedwith_bg_minus_crowd: +0.0006 [-0.0040,+0.0046] 37% | no_bg_minus_crowd: +0.0001 [-0.0019,+0.0022] 45% | with_bg_minus_no_bg: +0.0005 [-0.0039,+0.0041] 38%
+  Direction (overall):
+    with_background  mean|shift| 0.013; raw moved 87 (up 10) acc 0.379 vs 0.427, CI [-0.12987706113647893, 0.03760045645848853]; centred acc 0.462 vs 0.463 skill -0.002 CI [-0.072, 0.063]
+    no_background    mean|shift| 0.009; raw moved 73 (up 6) acc 0.411 vs 0.436, CI [-0.11293159708132396, 0.06644208568787263]; centred acc 0.500 vs 0.453 skill +0.047 CI [-0.028, 0.111]
+
+=== test / resolves_after_cutoff_est: 130 questions, 105 families
+slice                   n            crowd            platt  with_background    no_background
+overall           130/105          0.14429          0.14130          0.14539          0.14489
+political           83/58          0.13790          0.13489          0.13637          0.13748
+nonpolitical        47/47          0.15556          0.15263          0.16131          0.15797
+family_weighted                    0.14842          0.14606          0.15002          0.14931
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: +0.0011 [-0.0031,+0.0050] 28% | no_bg_minus_crowd: +0.0006 [-0.0013,+0.0027] 27% | with_bg_minus_no_bg: +0.0005 [-0.0034,+0.0038] 38% | with_bg_minus_platt: +0.0041 [-0.0028,+0.0107] 12%
+  political      with_bg_minus_crowd: -0.0015 [-0.0078,+0.0035] 71% | no_bg_minus_crowd: -0.0004 [-0.0026,+0.0018] 65% | with_bg_minus_no_bg: -0.0011 [-0.0072,+0.0033] 66% | with_bg_minus_platt: +0.0015 [-0.0077,+0.0096] 37%
+  nonpolitical   with_bg_minus_crowd: +0.0057 [+0.0008,+0.0112] 1% | no_bg_minus_crowd: +0.0024 [-0.0011,+0.0064] 10% | with_bg_minus_no_bg: +0.0033 [-0.0004,+0.0082] 4% | with_bg_minus_platt: +0.0087 [-0.0024,+0.0202] 6%
+  family_weightedwith_bg_minus_crowd: +0.0016 [-0.0032,+0.0060] 24% | no_bg_minus_crowd: +0.0009 [-0.0014,+0.0032] 22% | with_bg_minus_no_bg: +0.0007 [-0.0038,+0.0046] 35%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 95 (up 10) acc 0.379 vs 0.428, CI [-0.1267698033373025, 0.033291900026477854]; centred acc 0.469 vs 0.465 skill +0.005 CI [-0.06, 0.066]
+    no_background    mean|shift| 0.010; raw moved 80 (up 6) acc 0.400 vs 0.437, CI [-0.12426991046316425, 0.04988473540940414]; centred acc 0.515 vs 0.468 skill +0.047 CI [-0.026, 0.111]
+
+=== combined / all: 250 questions, 155 families
+slice                   n            crowd            platt  with_background    no_background
+overall           250/155          0.15520          0.15462          0.15441          0.15351
+political          166/71          0.17431          0.17430          0.17173          0.17136
+nonpolitical        84/84          0.11745          0.11572          0.12019          0.11823
+family_weighted                    0.13553          0.13442          0.13524          0.13484
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0008 [-0.0033,+0.0019] 72% | no_bg_minus_crowd: -0.0017 [-0.0033,+0.0004] 94% | with_bg_minus_no_bg: +0.0009 [-0.0016,+0.0028] 21% | with_bg_minus_platt: -0.0002 [-0.0045,+0.0049] 53%
+  political      with_bg_minus_crowd: -0.0026 [-0.0066,+0.0008] 94% | no_bg_minus_crowd: -0.0030 [-0.0048,-0.0005] 99% | with_bg_minus_no_bg: +0.0004 [-0.0040,+0.0028] 41% | with_bg_minus_platt: -0.0026 [-0.0079,+0.0036] 81%
+  nonpolitical   with_bg_minus_crowd: +0.0027 [-0.0003,+0.0061] 4% | no_bg_minus_crowd: +0.0008 [-0.0020,+0.0035] 29% | with_bg_minus_no_bg: +0.0020 [-0.0004,+0.0049] 6% | with_bg_minus_platt: +0.0045 [-0.0027,+0.0120] 11%
+  family_weightedwith_bg_minus_crowd: -0.0003 [-0.0038,+0.0030] 56% | no_bg_minus_crowd: -0.0007 [-0.0028,+0.0014] 74% | with_bg_minus_no_bg: +0.0004 [-0.0027,+0.0031] 38%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 175 (up 24) acc 0.440 vs 0.451, CI [-0.06878641291264347, 0.05131178037902264]; centred acc 0.476 vs 0.456 skill +0.020 CI [-0.023, 0.063]
+    no_background    mean|shift| 0.012; raw moved 148 (up 12) acc 0.480 vs 0.466, CI [-0.07119165806378655, 0.09246207954297361]; centred acc 0.508 vs 0.468 skill +0.040 CI [-0.006, 0.09]
+
+=== combined / no_leak_flag: 250 questions, 155 families
+slice                   n            crowd            platt  with_background    no_background
+overall           250/155          0.15520          0.15462          0.15441          0.15351
+political          166/71          0.17431          0.17430          0.17173          0.17136
+nonpolitical        84/84          0.11745          0.11572          0.12019          0.11823
+family_weighted                    0.13553          0.13442          0.13524          0.13484
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0008 [-0.0033,+0.0019] 72% | no_bg_minus_crowd: -0.0017 [-0.0033,+0.0004] 94% | with_bg_minus_no_bg: +0.0009 [-0.0016,+0.0028] 21% | with_bg_minus_platt: -0.0002 [-0.0045,+0.0049] 53%
+  political      with_bg_minus_crowd: -0.0026 [-0.0066,+0.0008] 94% | no_bg_minus_crowd: -0.0030 [-0.0048,-0.0005] 99% | with_bg_minus_no_bg: +0.0004 [-0.0040,+0.0028] 41% | with_bg_minus_platt: -0.0026 [-0.0079,+0.0036] 81%
+  nonpolitical   with_bg_minus_crowd: +0.0027 [-0.0003,+0.0061] 4% | no_bg_minus_crowd: +0.0008 [-0.0020,+0.0035] 29% | with_bg_minus_no_bg: +0.0020 [-0.0004,+0.0049] 6% | with_bg_minus_platt: +0.0045 [-0.0027,+0.0120] 11%
+  family_weightedwith_bg_minus_crowd: -0.0003 [-0.0038,+0.0030] 56% | no_bg_minus_crowd: -0.0007 [-0.0028,+0.0014] 74% | with_bg_minus_no_bg: +0.0004 [-0.0027,+0.0031] 38%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 175 (up 24) acc 0.440 vs 0.451, CI [-0.06878641291264347, 0.05131178037902264]; centred acc 0.476 vs 0.456 skill +0.020 CI [-0.023, 0.063]
+    no_background    mean|shift| 0.012; raw moved 148 (up 12) acc 0.480 vs 0.466, CI [-0.07119165806378655, 0.09246207954297361]; centred acc 0.508 vs 0.468 skill +0.040 CI [-0.006, 0.09]
+
+=== combined / no_recall_yes_or_partial: 247 questions, 153 families
+slice                   n            crowd            platt  with_background    no_background
+overall           247/153          0.15364          0.15310          0.15299          0.15190
+political          163/69          0.17228          0.17236          0.16990          0.16926
+nonpolitical        84/84          0.11745          0.11572          0.12019          0.11823
+family_weighted                    0.13494          0.13357          0.13508          0.13439
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0006 [-0.0031,+0.0021] 68% | no_bg_minus_crowd: -0.0017 [-0.0034,+0.0005] 94% | with_bg_minus_no_bg: +0.0011 [-0.0014,+0.0030] 17% | with_bg_minus_platt: -0.0001 [-0.0043,+0.0051] 51%
+  political      with_bg_minus_crowd: -0.0024 [-0.0061,+0.0010] 93% | no_bg_minus_crowd: -0.0030 [-0.0047,-0.0005] 99% | with_bg_minus_no_bg: +0.0006 [-0.0035,+0.0031] 33% | with_bg_minus_platt: -0.0025 [-0.0074,+0.0040] 80%
+  nonpolitical   with_bg_minus_crowd: +0.0027 [-0.0003,+0.0061] 4% | no_bg_minus_crowd: +0.0008 [-0.0020,+0.0035] 29% | with_bg_minus_no_bg: +0.0020 [-0.0004,+0.0049] 6% | with_bg_minus_platt: +0.0045 [-0.0027,+0.0120] 11%
+  family_weightedwith_bg_minus_crowd: +0.0001 [-0.0032,+0.0034] 46% | no_bg_minus_crowd: -0.0006 [-0.0026,+0.0015] 70% | with_bg_minus_no_bg: +0.0007 [-0.0024,+0.0034] 31%
+  Direction (overall):
+    with_background  mean|shift| 0.015; raw moved 172 (up 24) acc 0.442 vs 0.451, CI [-0.06685031371730125, 0.04845317419613388]; centred acc 0.478 vs 0.450 skill +0.027 CI [-0.016, 0.07]
+    no_background    mean|shift| 0.012; raw moved 145 (up 12) acc 0.483 vs 0.468, CI [-0.06923464266299306, 0.09348413263427989]; centred acc 0.504 vs 0.468 skill +0.036 CI [-0.007, 0.084]
+
+=== combined / forecast_before_cutoff: 50 questions, 32 families
+slice                   n            crowd            platt  with_background    no_background
+overall             50/32          0.18629          0.18565          0.18520          0.18246
+political           34/16          0.22410          0.22332          0.22162          0.21760
+nonpolitical        16/16          0.10595          0.10561          0.10781          0.10778
+family_weighted                    0.15602          0.15886          0.15364          0.15204
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0011 [-0.0088,+0.0058] 63% | no_bg_minus_crowd: -0.0038 [-0.0091,+0.0017] 92% | with_bg_minus_no_bg: +0.0027 [-0.0041,+0.0088] 24% | with_bg_minus_platt: -0.0005 [-0.0142,+0.0097] 54%
+  political      with_bg_minus_crowd: -0.0025 [-0.0153,+0.0061] 72% | no_bg_minus_crowd: -0.0065 [-0.0134,-0.0025] 100% | with_bg_minus_no_bg: +0.0040 [-0.0064,+0.0127] 24% | with_bg_minus_platt: -0.0017 [-0.0239,+0.0097] 61%
+  nonpolitical   with_bg_minus_crowd: +0.0019 [-0.0076,+0.0118] 36% | no_bg_minus_crowd: +0.0018 [-0.0106,+0.0140] 38% | with_bg_minus_no_bg: +0.0000 [-0.0042,+0.0045] 51% | with_bg_minus_platt: +0.0022 [-0.0169,+0.0223] 42%
+  family_weightedwith_bg_minus_crowd: -0.0024 [-0.0105,+0.0074] 70% | no_bg_minus_crowd: -0.0040 [-0.0112,+0.0034] 86% | with_bg_minus_no_bg: +0.0016 [-0.0040,+0.0093] 34%
+  Direction (overall):
+    with_background  mean|shift| 0.029; raw moved 40 (up 4) acc 0.525 vs 0.509, CI [-0.10411955844008236, 0.20025919752245502]; centred acc 0.540 vs 0.529 skill +0.011 CI [-0.09, 0.107]
+    no_background    mean|shift| 0.026; raw moved 39 (up 3) acc 0.487 vs 0.489, CI [-0.0976891926196944, 0.14544629060666084]; centred acc 0.580 vs 0.566 skill +0.014 CI [-0.074, 0.105]
+
+=== combined / forecast_after_cutoff: 200 questions, 126 families
+slice                   n            crowd            platt  with_background    no_background
+overall           200/126          0.14743          0.14686          0.14671          0.14627
+political          132/58          0.16148          0.16168          0.15887          0.15944
+nonpolitical        68/68          0.12015          0.11810          0.12310          0.12069
+family_weighted                    0.13025          0.12813          0.13030          0.13029
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0007 [-0.0033,+0.0021] 68% | no_bg_minus_crowd: -0.0012 [-0.0030,+0.0011] 81% | with_bg_minus_no_bg: +0.0004 [-0.0024,+0.0025] 33% | with_bg_minus_platt: -0.0002 [-0.0050,+0.0061] 50%
+  political      with_bg_minus_crowd: -0.0026 [-0.0068,+0.0007] 94% | no_bg_minus_crowd: -0.0020 [-0.0043,+0.0011] 87% | with_bg_minus_no_bg: -0.0006 [-0.0057,+0.0019] 61% | with_bg_minus_platt: -0.0028 [-0.0085,+0.0053] 77%
+  nonpolitical   with_bg_minus_crowd: +0.0029 [-0.0000,+0.0065] 3% | no_bg_minus_crowd: +0.0005 [-0.0013,+0.0024] 28% | with_bg_minus_no_bg: +0.0024 [-0.0003,+0.0058] 5% | with_bg_minus_platt: +0.0050 [-0.0027,+0.0128] 10%
+  family_weightedwith_bg_minus_crowd: +0.0001 [-0.0037,+0.0033] 46% | no_bg_minus_crowd: +0.0000 [-0.0016,+0.0017] 47% | with_bg_minus_no_bg: +0.0000 [-0.0035,+0.0029] 46%
+  Direction (overall):
+    with_background  mean|shift| 0.011; raw moved 135 (up 20) acc 0.415 vs 0.434, CI [-0.0859182795027815, 0.04067319901744931]; centred acc 0.440 vs 0.429 skill +0.011 CI [-0.035, 0.052]
+    no_background    mean|shift| 0.008; raw moved 109 (up 9) acc 0.477 vs 0.458, CI [-0.08835962743488768, 0.10580349172785662]; centred acc 0.510 vs 0.472 skill +0.038 CI [-0.014, 0.088]
+
+=== combined / resolves_after_cutoff_est: 217 questions, 137 families
+slice                   n            crowd            platt  with_background    no_background
+overall           217/137          0.14815          0.14706          0.14782          0.14753
+political          143/63          0.16215          0.16211          0.15961          0.16023
+nonpolitical        74/74          0.12109          0.11797          0.12504          0.12299
+family_weighted                    0.13174          0.12949          0.13259          0.13241
+  Brier diff [95% family CI] share-better:
+  overall        with_bg_minus_crowd: -0.0003 [-0.0031,+0.0029] 57% | no_bg_minus_crowd: -0.0006 [-0.0027,+0.0018] 65% | with_bg_minus_no_bg: +0.0003 [-0.0024,+0.0025] 39% | with_bg_minus_platt: +0.0008 [-0.0040,+0.0071] 38%
+  political      with_bg_minus_crowd: -0.0025 [-0.0067,+0.0014] 91% | no_bg_minus_crowd: -0.0019 [-0.0042,+0.0010] 87% | with_bg_minus_no_bg: -0.0006 [-0.0053,+0.0020] 65% | with_bg_minus_platt: -0.0025 [-0.0082,+0.0050] 77%
+  nonpolitical   with_bg_minus_crowd: +0.0039 [+0.0008,+0.0076] 0% | no_bg_minus_crowd: +0.0019 [-0.0004,+0.0045] 6% | with_bg_minus_no_bg: +0.0021 [-0.0005,+0.0052] 7% | with_bg_minus_platt: +0.0071 [-0.0006,+0.0151] 3%
+  family_weightedwith_bg_minus_crowd: +0.0008 [-0.0030,+0.0044] 32% | no_bg_minus_crowd: +0.0007 [-0.0012,+0.0025] 24% | with_bg_minus_no_bg: +0.0002 [-0.0033,+0.0033] 44%
+  Direction (overall):
+    with_background  mean|shift| 0.013; raw moved 147 (up 22) acc 0.415 vs 0.436, CI [-0.08720027230846168, 0.03843016510816238]; centred acc 0.454 vs 0.442 skill +0.012 CI [-0.033, 0.052]
+    no_background    mean|shift| 0.009; raw moved 121 (up 11) acc 0.463 vs 0.457, CI [-0.09945619209844431, 0.08986064368254576]; centred acc 0.491 vs 0.464 skill +0.026 CI [-0.023, 0.075]
+
+Leakage: {'recall_counts': {'yes': 0, 'partial': 3, 'no': 247}, 'recognised_with_bg': 0, 'recognised_no_bg': 0, 'leak_flag': 0, 'recalled_outcomes': 0, 'recalled_correct': 0}
