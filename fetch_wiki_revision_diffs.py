@@ -76,6 +76,22 @@ def revision_before(title, t):
     return revs[0] if revs else None
 
 
+def wikitexts(revids, batch=20):
+    """Raw wikitext for many revisions, fetched batch revisions per request."""
+    out = {}
+    for i in range(0, len(revids), batch):
+        chunk = revids[i:i + batch]
+        obj = api({'action': 'query', 'prop': 'revisions', 'revids': '|'.join(map(str, chunk)),
+                   'rvprop': 'ids|content', 'rvslots': 'main'})
+        for page in obj['query']['pages']:
+            for rev in page.get('revisions', []):
+                out[rev['revid']] = rev['slots']['main']['content']
+        for rid in chunk:  # anything the batch skipped (size limits) is fetched alone
+            if rid not in out:
+                out[rid] = wikitext(rid)
+    return out
+
+
 def wikitext(revid):
     obj = api({'action': 'query', 'prop': 'revisions', 'revids': revid, 'rvprop': 'ids|timestamp|content',
                'rvslots': 'main'})
@@ -89,6 +105,13 @@ TAG = re.compile(r'<[^>]+>')
 LINK = re.compile(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]')
 EXT = re.compile(r'\[https?://\S+\s*([^\]]*)\]')
 FMT = re.compile(r"'{2,}")
+
+
+RATING = re.compile(r'\{\{\s*(Solid|Safe|Likely|Lean|Tilt|Tossup|Toss-up)\s*(?:\|\s*([A-Za-z]+)\s*)?(?:\|[^{}]*)?\}\}', re.I)
+
+
+def keep_ratings(text):
+    return RATING.sub(lambda m: (m.group(1).title() + (' ' + m.group(2) if m.group(2) else '')), text)
 
 
 def strip_templates(text):
@@ -113,26 +136,43 @@ def clean_inline(line):
     return ' '.join(FMT.sub('', TAG.sub('', line)).split())
 
 
+CELL_ATTR = re.compile(r'^\s*(?:[a-z-]+\s*=\s*("[^"]*"|\S+)\s*)+\|(?!\|)(.*)$', re.S | re.I)
+
+
 def table_rows(lines):
-    """Flatten wikitable rows to 'cell; cell; cell' strings (polls, candidate tables)."""
-    rows, cells = [], []
+    """Flatten wikitable rows. Data rows are paired with the header row when the cell counts match,
+    e.g. 'Poll source: Emerson College, Date: May 1-3, 2026, Barrett: 45%, Smith: 42%'."""
+    rows, cells, header, is_header = [], [], None, False
+
+    def flush():
+        nonlocal header
+        if not cells:
+            return
+        if is_header and header is None:
+            header = cells[:]
+            return
+        if header and len(header) == len(cells):
+            rows.append(', '.join(f'{h}: {c}' for h, c in zip(header, cells) if c and h))
+        else:
+            rows.append('; '.join(c for c in cells if c))
+
     for line in lines:
         if line.startswith('|-') or line.startswith('|}'):
-            if cells:
-                rows.append('; '.join(c for c in cells if c))
-            cells = []
+            flush()
+            cells, is_header = [], False
             continue
         if line.startswith(('|+', '{|')):
             continue
         if line.startswith(('|', '!')):
+            is_header = is_header or line.startswith('!')
             for cell in re.split(r'\|\||!!', line[1:]):
-                if '|' in cell and not cell.strip().startswith('[['):
-                    cell = cell.split('|')[-1]  # drop cell attributes like style="..."|
+                m = CELL_ATTR.match(cell)
+                if m:
+                    cell = m.group(2)  # drop cell attributes like style="..."|
                 cells.append(clean_inline(cell))
         elif cells:
             cells[-1] = (cells[-1] + ' ' + clean_inline(line)).strip()
-    if cells:
-        rows.append('; '.join(c for c in cells if c))
+    flush()
     return [r for r in rows if len(re.findall(r'[A-Za-z]{2,}', r)) >= 3]
 
 
@@ -143,7 +183,7 @@ def sentences(raw, section=None):
     """
     text = COMMENT.sub('', raw)
     text = REF.sub('', text)
-    text = strip_templates(text)
+    text = strip_templates(keep_ratings(text))
     stack, result, in_table, table = [], [], False, []
 
     def path():
@@ -232,8 +272,9 @@ def main():
             base = revision_before(title, start)
             kept = ([base] if base else []) + daily_last(revs)
             prev = set()
+            texts = wikitexts([r['revid'] for r in kept])
             for i, r in enumerate(kept):
-                raw = wikitext(r['revid'])
+                raw = texts[r['revid']]
                 sents = sentences(raw, anchor.get('section'))
                 keys = {s for _, s in sents}
                 added = [{'section': sec, 'text': s} for sec, s in sents if s not in prev]

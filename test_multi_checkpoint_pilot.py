@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 import build_multi_checkpoint_pilot as b
+import fetch_wiki_revision_diffs as f
 
 
 def row(revid, ts, added=(), removed=(), baseline=False):
@@ -60,6 +61,39 @@ class PilotBuilderTest(unittest.TestCase):
         self.assertLessEqual(b.count_tokens(b.render(ev, cp, '', lines)), b.TOKEN_CAP)
         self.assertTrue(dropped)
         self.assertEqual(len(kept) + len(dropped), 80)
+
+
+class FetcherParsingTest(unittest.TestCase):
+    RAW = '''== District 7 ==
+Intro sentence about the 2026 race in this district.
+=== Polling ===
+{| class="wikitable"
+! Poll source !! Date !! [[Tom Barrett|Barrett]] (R) !! Smith (D)
+|-
+| [[Emerson College]] || May 1–3, 2026 || style="background:#eee"| 45% || 42%
+|}
+=== Predictions ===
+{| class="wikitable"
+! Source !! Ranking !! As of
+|-
+| [[Cook Political Report|The Cook Political Report]] || {{Tossup}} || May 13, 2026
+|}
+== District 8 ==
+* Someone else entirely, who should not appear here.
+'''
+
+    def test_section_subsections_tables_and_ratings(self):
+        rows = f.sentences(self.RAW, 'District 7')
+        texts = [t for _, t in rows]
+        self.assertIn('Intro sentence about the 2026 race in this district.', texts)
+        self.assertIn('Table row: Poll source: Emerson College, Date: May 1–3, 2026, Barrett (R): 45%, Smith (D): 42%', texts)
+        self.assertIn('Table row: Source: The Cook Political Report, Ranking: Tossup, As of: May 13, 2026', texts)
+        self.assertFalse(any('Someone else' in t for t in texts))
+        self.assertEqual(rows[1][0], 'District 7 > Polling')
+
+    def test_mediawiki_time_format(self):
+        t = dt.datetime(2026, 5, 14, 23, 50, 23, 414537, tzinfo=dt.timezone.utc)
+        self.assertEqual(f.mw_time(t), '2026-05-14T23:50:23Z')
 
 
 if __name__ == '__main__':
