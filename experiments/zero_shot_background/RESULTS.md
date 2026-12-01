@@ -1,6 +1,6 @@
 # Zero-shot test: does the background beat the crowd?
 
-**Answer: no.** A strong reasoning model (Claude, forecasting blind, reasoning first) did no better with the pre-cutoff background than without it, and neither arm beat the crowd by a meaningful margin. On test, the Platt-scaled crowd is still the best forecast. This agrees with the LoRA results (0.5B to 9B): the background text carries little or no signal beyond the crowd price.
+**Answer: no.** (Follow-ups with a ~2,000-token background and the multi-checkpoint pilot are in FOLLOWUPS.md; they also find nothing. FOLLOWUPS.md also flags 72 rows of this round, 61 of them in validation, that could see a later-dated related row in the same batch; the test-set conclusion holds without them.) A strong reasoning model (Claude, forecasting blind, reasoning first) did no better with the pre-cutoff background than without it, and neither arm beat the crowd by a meaningful margin. On test, the Platt-scaled crowd is still the best forecast. This agrees with the LoRA results (0.5B to 9B): the background text carries little or no signal beyond the crowd price.
 
 ## Setup
 
