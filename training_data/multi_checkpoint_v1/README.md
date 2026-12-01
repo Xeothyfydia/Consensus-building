@@ -17,3 +17,13 @@ Files:
 - `fetch_wiki_revision_diffs.py` (repo root): run where Wikipedia is reachable; writes daily revision sentence diffs to `work/multi_checkpoint/wiki_diffs/`.
 
 No outcome labels are stored in this folder yet.
+
+## Pilot build (Dec 1 2026)
+
+`build_multi_checkpoint_pilot.py` turns the pulled revision diffs (`work/multi_checkpoint/wiki_diffs/`, fetched on the JupyterLab server) into `pilot/timelines.jsonl`, `pilot/checkpoints.jsonl` and `pilot/leak_audit_DO_NOT_PROMPT.json`. Timeline entries are sentences Wikipedia editors added, kept verbatim and dated by the revision that added them; no model rewrites them.
+
+Filters: boilerplate/list sections, entries under 8 words, cosmetic rewordings, sentences reverted by the next daily revision, near-duplicates of earlier entries, hindsight wording ("ultimately", "eventually", "later revealed"), and sentences stating a past fact dated after their revision.
+
+Result: 1,149 entries over 146 checkpoints; prompts median 471 and max 2,010 estimated tokens (cap 2,048, 20 checkpoints trimmed). 14 of 30 events (12 political, 2 nonpolitical) have at least 5 entries at their median checkpoint; 68 of 146 checkpoints have 5 or more. Thin events: House races (candidate info sits in tables/templates the parser drops), low-traffic pages (ceasefire, NATO summit, SCOTUS case, national emergency), a failed search anchor (Florida Amendment 3), and most central-bank/market events, which need official releases rather than Wikipedia.
+
+Token counts use a chars/3.6 estimate; pass `--tokenizer path/to/tokenizer.json` for exact Qwen2.5 counts.

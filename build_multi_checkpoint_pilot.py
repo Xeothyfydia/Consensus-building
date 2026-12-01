@@ -28,6 +28,7 @@ TOKEN_CAP = 2048
 VISIBILITY_LAG = dt.timedelta(hours=24)
 MAX_ENTRY_WORDS = 60
 REWORD_RATIO = 0.9
+NEAR_DUP_RATIO = 0.8
 
 HINDSIGHT = re.compile(r'\b(would later|would go on|went on to|ultimately|eventually|in hindsight|'
                        r'final result|proved to be|turned out|was later)\b', re.I)
@@ -35,6 +36,10 @@ SALIENT = re.compile(r'\b(poll|polling|survey|ruling|ruled|court|vote[ds]?|voted
                      r'resign|fired|dismiss|indict|charged|endorse|nominat|primary|debate|sanction|tariff|'
                      r'agreement|talks|summit|ceasefire|signed|veto|passed|rejected|approved|elected|'
                      r'appointed|arrest|extradit|rate|inflation|hike|cut|percent|%)\w*', re.I)
+SKIP_SECTIONS = re.compile(r'^(external links|references|see also|notes|further reading|endorsements?|declined|'
+                           r'withdrawn|potential|publicly expressed interest|filed paperwork|disqualified|'
+                           r'personal life|early life|education)\b', re.I)
+MIN_ENTRY_WORDS = 8
 MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December'
 DATE_DMY = re.compile(rf'\b(\d{{1,2}}) ({MONTHS}) (20\d\d)\b')
 DATE_MDY = re.compile(rf'\b({MONTHS}) (\d{{1,2}}),? (20\d\d)\b')
@@ -94,7 +99,11 @@ def load_entries(event_key, audit):
             for a in r['added']:
                 s = a['text']
                 why = None
-                if any(difflib.SequenceMatcher(None, s, old).ratio() >= REWORD_RATIO for old in r['removed']):
+                if SKIP_SECTIONS.match(a['section'] or ''):
+                    why = 'list_or_boilerplate_section'
+                elif len(s.split()) < MIN_ENTRY_WORDS:
+                    why = 'too_short'
+                elif any(difflib.SequenceMatcher(None, s, old).ratio() >= REWORD_RATIO for old in r['removed']):
                     why = 'cosmetic_reword'
                 elif later_removed is None:
                     why = 'persistence_unverified'
@@ -115,11 +124,12 @@ def load_entries(event_key, audit):
                                 'source': {'wiki_title': title, 'oldid': r['revid'],
                                            'wikitext_sha256': r['wikitext_sha256']}})
     # identical sentences added to two anchors: keep the earliest
-    seen, unique = set(), []
+    # and drop near-duplicates of an earlier entry (a later edit re-wording the same fact)
+    unique = []
     for e in sorted(entries, key=lambda e: e['public_at_utc']):
-        if e['text'] in seen:
+        if any(difflib.SequenceMatcher(None, e['text'], u['text']).ratio() >= NEAR_DUP_RATIO for u in unique):
+            audit.append({'event_key': event_key, 'issue': 'near_duplicate', 'text': e['text'][:200]})
             continue
-        seen.add(e['text'])
         unique.append(e)
     return unique
 
