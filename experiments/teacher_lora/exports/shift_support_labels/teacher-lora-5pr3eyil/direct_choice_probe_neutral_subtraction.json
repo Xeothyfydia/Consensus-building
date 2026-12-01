@@ -1,0 +1,135 @@
+{
+  "note": "Exploratory matched neutral subtraction. Only six non-neutral cases scored per arm.",
+  "arms": {
+    "adapter": {
+      "matches": 2,
+      "cases": [
+        {
+          "family": "terminal",
+          "expected": "raise",
+          "choice": "lower",
+          "scores": {
+            "raise": 0.05765442053476977,
+            "lower": 0.0654669006665547,
+            "hold": -0.007449756066004398
+          }
+        },
+        {
+          "family": "terminal",
+          "expected": "lower",
+          "choice": "raise",
+          "scores": {
+            "raise": 0.10411179065704346,
+            "lower": 0.039007604122161865,
+            "hold": -0.06515904267628991
+          }
+        },
+        {
+          "family": "permit",
+          "expected": "raise",
+          "choice": "raise",
+          "scores": {
+            "raise": 0.06524707873662328,
+            "lower": -0.020690421263376946,
+            "hold": 0.007955372333526611
+          }
+        },
+        {
+          "family": "permit",
+          "expected": "lower",
+          "choice": "raise",
+          "scores": {
+            "raise": 0.06387225786844897,
+            "lower": -0.050711075464884514,
+            "hold": -0.006440286835034725
+          }
+        },
+        {
+          "family": "match",
+          "expected": "raise",
+          "choice": "raise",
+          "scores": {
+            "raise": -0.02420402069886518,
+            "lower": -0.11274572213490819,
+            "hold": -0.052849893768628475
+          }
+        },
+        {
+          "family": "match",
+          "expected": "lower",
+          "choice": "raise",
+          "scores": {
+            "raise": -0.015402207771936904,
+            "lower": -0.11696473757425951,
+            "hold": -0.07269390920797991
+          }
+        }
+      ]
+    },
+    "base_model": {
+      "matches": 2,
+      "cases": [
+        {
+          "family": "terminal",
+          "expected": "raise",
+          "choice": "lower",
+          "scores": {
+            "raise": 0.05595805247624708,
+            "lower": 0.09241640567779541,
+            "hold": -0.04820864399274194
+          }
+        },
+        {
+          "family": "terminal",
+          "expected": "lower",
+          "choice": "raise",
+          "scores": {
+            "raise": 0.10034902890523267,
+            "lower": 0.043057382106781006,
+            "hold": -0.10017181436220801
+          }
+        },
+        {
+          "family": "permit",
+          "expected": "raise",
+          "choice": "raise",
+          "scores": {
+            "raise": 0.07181769609451294,
+            "lower": 0.0067134896914162745,
+            "hold": -0.008911455670992496
+          }
+        },
+        {
+          "family": "permit",
+          "expected": "lower",
+          "choice": "raise",
+          "scores": {
+            "raise": 0.0675775408744812,
+            "lower": -0.023568352063497056,
+            "hold": -0.026172488927841187
+          }
+        },
+        {
+          "family": "match",
+          "expected": "raise",
+          "choice": "raise",
+          "scores": {
+            "raise": -0.022495488325754653,
+            "lower": -0.08759965499242162,
+            "hold": -0.06676629682381952
+          }
+        },
+        {
+          "family": "match",
+          "expected": "lower",
+          "choice": "raise",
+          "scores": {
+            "raise": -0.015217671791712295,
+            "lower": -0.09334266185760498,
+            "hold": -0.08813432852427161
+          }
+        }
+      ]
+    }
+  }
+}
