@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Will the june mean wait time exceed 40 minutes?",
+    "resolution_rules": "Resolves Yes if the arithmetic mean of the four equally weighted June weekly wait reports exceeds 40 minutes.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "All but the last June report have been released. The running mean is 54 minutes; the last week would have to average below 0 minutes to bring the June mean to 40 minutes.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-001-1",
+        "answer": null,
+        "proposed_probability": 0.5
+      },
+      {
+        "review_id": "prompt-001-2",
+        "answer": null,
+        "proposed_probability": 0.5
+      }
+    ]
+  },
+  {
+    "question": "Will the june mean wait time exceed 40 minutes?",
+    "resolution_rules": "Resolves Yes if the arithmetic mean of the four equally weighted June weekly wait reports exceeds 40 minutes.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "All but the last June report have been released. The running mean is 20 minutes; the last week would have to average above 100 minutes to put the June mean above 40 minutes. The terminal's operating report caps possible waits at 80 minutes.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-002-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd has already observed that the June mean wait time is 40 minutes, so it cannot be expected to exceed this value. The crowd also knows that the terminal's operating report limits the possible wait time to 80 minutes, which means the June mean must be below 40 minutes to meet the crowd's expectation. This makes the crowd's forecast incorrect.",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "proposed_probability": 0.6224593312018546
+      },
+      {
+        "review_id": "prompt-002-2",
+        "answer": null,
+        "proposed_probability": 0.5
+      }
+    ]
+  },
+  {
+    "question": "Will the june mean wait time exceed 40 minutes?",
+    "resolution_rules": "Resolves Yes if the arithmetic mean of the four equally weighted June weekly wait reports exceeds 40 minutes.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The terminal published its reporting calendar and will release the June mean in July.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-003-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd observed that the June mean was released on July 1st, so it would be reasonable to expect this number to increase further over the next week. The crowd probability estimate is 0.5, which means there's a 50% chance the mean will exceed 40 minutes. Log odds are -3.87, which is negative, indicating an expected decrease in the mean wait time. This is consistent with the crowd observation.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.3775406687981454
+      },
+      {
+        "review_id": "prompt-003-2",
+        "answer": null,
+        "proposed_probability": 0.5
+      }
+    ]
+  },
+  {
+    "question": "Will alder receive its operating permit by june 30?",
+    "resolution_rules": "Resolves Yes if the agency issues Alder's operating permit by June 30.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The agency completed its final review, approved the application and scheduled formal issuance for June 26. No permit has been issued yet.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-004-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The crowd confirmed that the agency had completed its review and approval process, so the probability of an issue being resolved by June 30 is high. The crowd also noted that no permit was issued yet, indicating that the issue may still be pending. Log odds are -0.5.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.3775406687981454
+      },
+      {
+        "review_id": "prompt-004-2",
+        "answer": null,
+        "proposed_probability": 0.5
+      }
+    ]
+  },
+  {
+    "question": "Will alder receive its operating permit by june 30?",
+    "resolution_rules": "Resolves Yes if the agency issues Alder's operating permit by June 30.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The agency denied Alder's application. Its appeal hearing is scheduled for July 15 and no permit can issue while the denial stands.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-005-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "The denial of Alder's application means it will not receive an operating permit until after June 30, so the crowd should adjust to a lower forecast of 0.5. The denial also suggests that the crowd may be more likely to see Alder as a low priority item, which could lead them to adjust their forecast further down the line.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.3775406687981454
+      },
+      {
+        "review_id": "prompt-005-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "The crowd observed that the agency denied Alder's application on June 25th, leading to an appeal hearing scheduled for July 15th. No permit could be issued during this period due to the denial of the application. This aligns with the forecast stating 'the agency issues Alder's operating permit by June 30.'",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.3775406687981454
+      }
+    ]
+  },
+  {
+    "question": "Will alder receive its operating permit by june 30?",
+    "resolution_rules": "Resolves Yes if the agency issues Alder's operating permit by June 30.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The agency explains how to look up permits and gives no status for Alder's application.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-006-1",
+        "answer": null,
+        "proposed_probability": 0.5
+      },
+      {
+        "review_id": "prompt-006-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "The crowd has no information about whether Alder will get an operating permit, so it would be reasonable to assume they won't see any such information until after June 30. The crowd probability of seeing this information is low, so we should expect the crowd to adjust their forecast accordingly.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.3775406687981454
+      }
+    ]
+  },
+  {
+    "question": "Will blue club win saturday's final?",
+    "resolution_rules": "Resolves Yes if Blue Club wins Saturday's final, including any tiebreak.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The league confirmed that the opposing club will field a reserve squad after all of its regular starters were ruled out. Blue Club's starters are available.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-007-1",
+        "answer": null,
+        "proposed_probability": 0.5
+      },
+      {
+        "review_id": "prompt-007-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Blue Club has a strong chance of winning given their reserves, but the crowd is unlikely to give them an edge over the other team. The crowd probability is low, so we can't expect a significant shift in the crowd forecast without more evidence. Log odds shift is -0.3.",
+          "log_odds_shift": -0.3,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.425557483188341
+      }
+    ]
+  },
+  {
+    "question": "Will blue club win saturday's final?",
+    "resolution_rules": "Resolves Yes if Blue Club wins Saturday's final, including any tiebreak.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The league confirmed that Blue Club will field a reserve squad after all of its regular starters were ruled out. The opposing club's starters are available.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-008-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "Blue Club has a strong chance to win despite the loss of their regular starters. The crowd likely expects them to perform well against a team without their best players. Log odds shift of -0.5 is reasonable given the crowd's expectation of Blue Club winning. No other changes needed.",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.3775406687981454
+      },
+      {
+        "review_id": "prompt-008-2",
+        "answer": null,
+        "proposed_probability": 0.5
+      }
+    ]
+  },
+  {
+    "question": "Will blue club win saturday's final?",
+    "resolution_rules": "Resolves Yes if Blue Club wins Saturday's final, including any tiebreak.",
+    "cutoff": "2026-06-25T12:00:00Z",
+    "crowd_probability": 0.5,
+    "claims": [
+      {
+        "claim_id": 1,
+        "text": "The league published Saturday's kickoff time and venue, with no information about either club's lineup.",
+        "source_ids": [
+          "synthetic-source"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "synthetic-source",
+        "available_utc": "2026-06-25T11:00:00Z",
+        "url": ""
+      }
+    ],
+    "submissions": [
+      {
+        "review_id": "prompt-009-1",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [
+            1
+          ],
+          "rationale": "No crowd data available to assess crowd sentiment on this day. The crowd probability of winning is low, so we can't assume it will be close to 50%. Log odds are -0.375, which means there is a 37.5% chance that Blue Club will win. This is a strong negative log odds, indicating a significant shift in crowd sentiment towards Blue Club. We should adjust the crowd forecast accordingly.",
+          "log_odds_shift": -0.37,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.40854102156721994
+      },
+      {
+        "review_id": "prompt-009-2",
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "- The crowd observed that there was no information about either club's lineup, which could indicate a potential tiebreaker scenario where both teams play each other in the same game",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "proposed_probability": 0.3775406687981454
+      }
+    ]
+  }
+]
