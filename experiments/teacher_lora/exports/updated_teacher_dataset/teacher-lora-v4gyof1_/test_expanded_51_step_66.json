@@ -1,0 +1,3633 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime_sha256": "c96349e31c2640fa13b129aa63038737c776bd144a269ccbf58809d5bcee3d95",
+  "protocol": "shift_only",
+  "generation": {
+    "max_length": 20,
+    "max_new_tokens": 224,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.1,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151645,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.51.3"
+  },
+  "records": [
+    {
+      "question_id": "metaculus:24819",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The USMCA was negotiated by the three countries, so it's their responsibility to coordinate. The fact that they are still discussing the issue suggests there may be some uncertainty about whether the deal will be extended. The package text does not mention any such uncertainty, but the crowd has already shifted to No.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The USMCA was negotiated by the three countries, so it's their responsibility to coordinate. The fact that they are still discussing the issue suggests there may be some uncertainty about whether the deal will be extended. The package text does not mention any such uncertainty, but the crowd has already shifted to No.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 95,
+      "reached_token_cap": false,
+      "final_probability": 0.16817565603641962,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xe5acfef8707df2e25a99a6e4d9568d033fa063b006022f68375ab3bbcf376818",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows the exact numbers from the 2022 election, while Claim 2 provides an example of a coalition winning more seats than any other party. The former suggests the party has a strong base, while the latter indicates it can form a government. Both support the party winning the most seats, so the crowd should adjust.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows the exact numbers from the 2022 election, while Claim 2 provides an example of a coalition winning more seats than any other party. The former suggests the party has a strong base, while the latter indicates it can form a government. Both support the party winning the most seats, so the crowd should adjust.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.9635,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows the left has a strong lead in the first round, while Claim 2 shows it needs to win the last three seats to have a chance at victory. Both support a shift in the crowd forecast, but Claim 2 requires a stronger showing than Claim 1. The crowd probability is low enough that we can't rely on either claim alone. The crowd observed at UTC 30 August was 11% off the actual turnout, so the crowd likely underestimated the left's chances. The crowd probability is high enough that we can't rely on the crowd observation alone. The crowd probability is low enough that we can't rely on either claim alone.\", \"log_odds_shift\": -0.1}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 169,
+      "reached_token_cap": false,
+      "final_probability": 0.35500000000000004,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"CDU has the largest share of seats in the 2023 election, so it would have the best chance of winning the most seats in the 2026 election. The 2026 election outcome is uncertain, but the 2023 result shows CDU holds the lead. The 2026 market should therefore adjust its forecast to CDU winning the most seats.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "CDU has the largest share of seats in the 2023 election, so it would have the best chance of winning the most seats in the 2026 election. The 2026 election outcome is uncertain, but the 2023 result shows CDU holds the lead. The 2026 market should therefore adjust its forecast to CDU winning the most seats.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 116,
+      "reached_token_cap": false,
+      "final_probability": 0.285,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"CDU–SPD has the best record, but Linke needs more than half of the seats to win outright. The 2023 election was close, so the crowd should adjust its forecast to include the possibility of a tie. The crowd probability is low, so it doesn't need to adjust the forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "CDU–SPD has the best record, but Linke needs more than half of the seats to win outright. The 2023 election was close, so the crowd should adjust its forecast to include the possibility of a tie. The crowd probability is low, so it doesn't need to adjust the forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 98,
+      "reached_token_cap": false,
+      "final_probability": 0.385,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x8aaaca6ea5c037d3cdfe85272ab9029b7165694dcae8af0de5071f01a1a944f0",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2023 election was close, but the 2026 election is more likely to be closer than the 2023 one. The 2026 election has a higher chance of being a tie because it includes an additional seat for the left-wing AfD. The 2026 election also has a higher chance of being a coalition, so the AfD can use its advantage in the coalition to gain more seats. The 2026 election is less likely to have a tie because the 2023 election had a clear winner, while the 2026 election could be a close race.\", \"log_odds_shift\": 0}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 167,
+      "reached_token_cap": false,
+      "final_probability": 0.17550000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xbb333a67a021476c97c9ac368e9d280ca43fe09782042d3ada92e48955c6a90c",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"CDU has already won the first most seats, so the crowd should adjust its forecast to reflect that. The crowd probability is low, but the crowd observed was close enough to support a shift. The crowd observation suggests the second most seats could go to the same party, so the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "CDU has already won the first most seats, so the crowd should adjust its forecast to reflect that. The crowd probability is low, but the crowd observed was close enough to support a shift. The crowd observation suggests the second most seats could go to the same party, so the crowd should adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 95,
+      "reached_token_cap": false,
+      "final_probability": 0.9249999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x2df4a16c84f992f8406eff2e8485ba4ec066e1f28826eeb39854c7f9f2af773c",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The crowd has already priced the AfD at 32 seats, so the crowd probability is high. The crowd observed 32 seats, but the crowd did not observe 35. The crowd has not yet seen the full package of data needed to determine the exact crowd price. The crowd has not yet seen the full package of data needed to determine the exact crowd price. The crowd has not yet seen the full package of data needed to determine the exact crowd price.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The crowd has already priced the AfD at 32 seats, so the crowd probability is high. The crowd observed 32 seats, but the crowd did not observe 35. The crowd has not yet seen the full package of data needed to determine the exact crowd price. The crowd has not yet seen the full package of data needed to determine the exact crowd price. The crowd has not yet seen the full package of data needed to determine the exact crowd price.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 130,
+      "reached_token_cap": false,
+      "final_probability": 0.2461895440134368,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x1b1a75d6305f5edee255b3f368cca945bde401fea4b2a7e34f2fcca3b3e56cf0",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Chong won the 2021 mayoral race, so he's likely to win again. The crowd has been predicting him, so his chance should be high. The crowd also seems confident he'll win, so we can assume it's accurate. However, the crowd doesn't have any other information about him, so we don't know how much support he might get. We need more data to make an informed guess.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Chong won the 2021 mayoral race, so he's likely to win again. The crowd has been predicting him, so his chance should be high. The crowd also seems confident he'll win, so we can assume it's accurate. However, the crowd doesn't have any other information about him, so we don't know how much support he might get. We need more data to make an informed guess.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 121,
+      "reached_token_cap": false,
+      "final_probability": 0.863646192135077,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc587bda904f031a973ad3cb57128ca011bfab0f45e6cb3734ed2227c4d4be419",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 identifies a specific date for the election, which is relevant but not decisive. Claim 2 identifies a specific person who has served as mayor, which is irrelevant. The crowd likely expects a different winner, so adjust the forecast accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 identifies a specific date for the election, which is relevant but not decisive. Claim 2 identifies a specific person who has served as mayor, which is irrelevant. The crowd likely expects a different winner, so adjust the forecast accordingly.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 83,
+      "reached_token_cap": false,
+      "final_probability": 0.1423494831713477,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xda4a7d85a3c1abaf52bb4dd561d45c1cb33e7f76f76a21069a0d10d4668aefa6",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows a list of 250 seats, but the list has been pinned down to 250 seats by the crowd. Claim 2 shows a list of 250 seats, but the list has been pinned down to 250 seats by the crowd. Both claims support the same outcome, so the crowd should adjust the forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows a list of 250 seats, but the list has been pinned down to 250 seats by the crowd. Claim 2 shows a list of 250 seats, but the list has been pinned down to 250 seats by the crowd. Both claims support the same outcome, so the crowd should adjust the forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 108,
+      "reached_token_cap": false,
+      "final_probability": 0.605,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows an accurate figure for the 2024 turnout, but does not support a shift in the crowd forecast. Claim 2 suggests a lower turnout than the previous year, which would increase the crowd forecast. Both claims are too precise; the crowd forecast should adjust accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows an accurate figure for the 2024 turnout, but does not support a shift in the crowd forecast. Claim 2 suggests a lower turnout than the previous year, which would increase the crowd forecast. Both claims are too precise; the crowd forecast should adjust accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 91,
+      "reached_token_cap": false,
+      "final_probability": 0.42500000000000004,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x30d4a64f70d80faee66508a797b347ef65e63913e4200bca954718fc824ea10e",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2026 election has been delayed due to the pandemic, but it was still possible for the same party to win more seats than expected. The 2022 election had a similar structure, so we can use the 2026 data to estimate the probability of winning the most seats. The 2026 data shows a higher turnout and a larger margin of victory compared to the previous year, suggesting a stronger candidate. The 2026 data also indicates a smaller gap between the winner and second-place finisher, indicating a strong lead. These factors suggest a higher chance of winning the most seats in the 2026 election. However, the 2026 data is limited, and the 2022 data suggests a slightly lower probability of winning the most seats. We should adjust our forecast accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 210,
+      "reached_token_cap": false,
+      "final_probability": 0.72,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xc7bc5d759ecbd05cfbf3b41ec98f1cd7ab306234bf76fd6c1768d3be1d6b9e76",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows a slight increase in the number of seats, while Claim 2 indicates the same number of seats but a different party. Both support a shift toward CAQ, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows a slight increase in the number of seats, while Claim 2 indicates the same number of seats but a different party. Both support a shift toward CAQ, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 75,
+      "reached_token_cap": false,
+      "final_probability": 0.15,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x9b609d94cd0e303bf36f68a422a93f7dad9f58a2f8e4212eef51eed93480f323",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2026 Quebec election has been postponed due to the pandemic. The 2022 election was a close contest, but the 2026 one is expected to be more closely contested. The 2026 election is likely to see a significant increase in the Liberal Party's share of seats, so it would be reasonable to expect a higher crowd than in the 2022 election. The 2026 election is also likely to have a larger margin of victory for the Liberal Party, so the crowd should be slightly higher than in the 2022 election. However, the 2026 election is still too early to make a definitive prediction.\", \"log_odds_shift\": 0.05}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 180,
+      "reached_token_cap": false,
+      "final_probability": 0.10000000000000002,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXQUEBECASSEMBLY-26OCT05-PQ",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 identifies a clear winner, while Claim 2 suggests a close race. Both support a PQ victory, but the latter does not specify a margin. Claim 2 is more likely to be true given the high probability of a PQ win. Log odds shift is -0.5.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 identifies a clear winner, while Claim 2 suggests a close race. Both support a PQ victory, but the latter does not specify a margin. Claim 2 is more likely to be true given the high probability of a PQ win. Log odds shift is -0.5.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 93,
+      "reached_token_cap": false,
+      "final_probability": 0.5859621640973676,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 identifies a confirmed candidate, while Claim 2 identifies a likely candidate. The latter is more compelling because it specifies a date and a position, which would make the outcome more certain. The crowd probability is low, so the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 identifies a confirmed candidate, while Claim 2 identifies a likely candidate. The latter is more compelling because it specifies a date and a position, which would make the outcome more certain. The crowd probability is low, so the crowd should adjust its forecast accordingly.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 89,
+      "reached_token_cap": false,
+      "final_probability": 0.9318943490760564,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7441be9aee85e1c6d85961ca75a9439c0c377f721069e0a93db018cd0220fc14",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Kim Doo-kyum's tenure as mayor is confirmed by the contract, but his status as an interim or temporary appointee means he cannot be counted in the crowd forecast. The contract specifies a four-year term, so he can't win again. The contract also excludes him from being nominated for the position, which would increase the odds of him winning. The crowd has been forecasting him at 20%, so a shift up to 30% is warranted.\", \"log_odds_shift\": 0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Kim Doo-kyum's tenure as mayor is confirmed by the contract, but his status as an interim or temporary appointee means he cannot be counted in the crowd forecast. The contract specifies a four-year term, so he can't win again. The contract also excludes him from being nominated for the position, which would increase the odds of him winning. The crowd has been forecasting him at 20%, so a shift up to 30% is warranted.",
+        "log_odds_shift": 0.5,
+        "judgment": "crowd_too_low"
+      },
+      "generated_tokens": 129,
+      "reached_token_cap": false,
+      "final_probability": 0.6034730302483863,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xdeb647fdf84101019b915355e56168e6f629e2399763b2c32f86ce63476d8252",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Kim's biography establishes him as a lawyer and member of the legislature, but does not specify his position in the mayoral race. He has no prior experience in the mayoral race, so the crowd cannot price him higher than the average. The crowd can only adjust the forecast if the biography provides more information about his standing in the race. The crowd should not adjust the forecast unless the biography contains additional details.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Kim's biography establishes him as a lawyer and member of the legislature, but does not specify his position in the mayoral race. He has no prior experience in the mayoral race, so the crowd cannot price him higher than the average. The crowd can only adjust the forecast if the biography provides more information about his standing in the race. The crowd should not adjust the forecast unless the biography contains additional details.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 114,
+      "reached_token_cap": false,
+      "final_probability": 0.58,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xdade564249db4b9daad8e06c21e06e2760c7c640b2be1c7016baa48bbfef83d9",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Woo Sang-ho's biography provides factual information about his political career but does not support a shift in the crowd forecast. The fact that he was unsuccessful in a previous attempt suggests he may be less likely to succeed in this race, which would lower the odds of a win. The crowd probability is low enough that it doesn't warrant adjustment.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Woo Sang-ho's biography provides factual information about his political career but does not support a shift in the crowd forecast. The fact that he was unsuccessful in a previous attempt suggests he may be less likely to succeed in this race, which would lower the odds of a win. The crowd probability is low enough that it doesn't warrant adjustment.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 104,
+      "reached_token_cap": false,
+      "final_probability": 0.9006133338613956,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x5418339990df624d3dab616d24b999b1b2adc81d5188c3291c4abcba3edd3e52",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows Istiqlal’s 2021 result, which is the incumbent. Claim 2 shows the governing coalition agreement, which is a prerequisite for the coalition to win the seat. Both are important but do not support a clear winner. Claim 2 also suggests a tie-breaking rule, which is not needed here. The crowd has not changed since the last forecast, so it does not matter.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows Istiqlal’s 2021 result, which is the incumbent. Claim 2 shows the governing coalition agreement, which is a prerequisite for the coalition to win the seat. Both are important but do not support a clear winner. Claim 2 also suggests a tie-breaking rule, which is not needed here. The crowd has not changed since the last forecast, so it does not matter.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 120,
+      "reached_token_cap": false,
+      "final_probability": 0.4078710425904852,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x6b2696a265decb06d8b9cd4c2316f8d19e20b0faaebdfbf89008d79443e42898",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Noboa has been president since November 23, so his term ends on June 30. The contract specifies a six-month window, but it doesn't specify a specific day. A qualifying resignation would mean he leaves before then, so the crowd should adjust to \"Yes\" based on the timeline. The crowd observed at UTC 14/05/2026 was 0.045, which is close to the probability of a qualifying resignation, so we can assume it's reasonable to adjust the crowd forecast.\", \"log_odds_shift\": 0}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting ',' delimiter: line 1 column 302 (char 301)"
+      },
+      "answer": null,
+      "generated_tokens": 143,
+      "reached_token_cap": false,
+      "final_probability": 0.04500000000000001,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x403a2992ce3adb0df0af7054074191b5dffe20fbd3bdcd4b993224529f6d4e4b",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 establishes the chamber's status as bicameral and leader, while Claim 2 states it must dissolve by July 31. The former is strong evidence that the chamber was dissolved, but the latter is weak. The crowd likely believes the chamber has already dissolved, so the odds favor a Yes.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 establishes the chamber's status as bicameral and leader, while Claim 2 states it must dissolve by July 31. The former is strong evidence that the chamber was dissolved, but the latter is weak. The crowd likely believes the chamber has already dissolved, so the odds favor a Yes.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 95,
+      "reached_token_cap": false,
+      "final_probability": 0.016499999999999994,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [3], \"rationale\": \"All three claims are related to the Mayoral race but each has different sources and contexts. Claim 1 identifies the incumbent, while claim 2 identifies a former staff member. Claim 3 provides context for the election date and the timing of the election itself. These claims should all be treated together, so we choose the strongest evidence. The crowd probability is low, so we return the lowest possible log odds shift of -0.5.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          3
+        ],
+        "rationale": "All three claims are related to the Mayoral race but each has different sources and contexts. Claim 1 identifies the incumbent, while claim 2 identifies a former staff member. Claim 3 provides context for the election date and the timing of the election itself. These claims should all be treated together, so we choose the strongest evidence. The crowd probability is low, so we return the lowest possible log odds shift of -0.5.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 122,
+      "reached_token_cap": false,
+      "final_probability": 0.39174526061910453,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [3], \"rationale\": \"Sim's 2022 mayoral victory was based on his record and the 2026 election outcome. The crowd has not changed, so it doesn’t matter whether the crowd forecasts him or not. The crowd probability is low, but the crowd forecast is still reasonable given the crowd data.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          3
+        ],
+        "rationale": "Sim's 2022 mayoral victory was based on his record and the 2026 election outcome. The crowd has not changed, so it doesn’t matter whether the crowd forecasts him or not. The crowd probability is low, but the crowd forecast is still reasonable given the crowd data.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 97,
+      "reached_token_cap": false,
+      "final_probability": 0.22613061703541176,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [3], \"rationale\": \"Pete Fry's status as a former staff member and council challenger makes him less likely than Ken Sim to become mayor. The package also notes that the Mayoral Election Committee has not yet certified the outcome, so the crowd can’t know the final result until then. The crowd probability is low, but the crowd forecast is based on the current state of the election, not the future.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          3
+        ],
+        "rationale": "Pete Fry's status as a former staff member and council challenger makes him less likely than Ken Sim to become mayor. The package also notes that the Mayoral Election Committee has not yet certified the outcome, so the crowd can’t know the final result until then. The crowd probability is low, but the crowd forecast is based on the current state of the election, not the future.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 111,
+      "reached_token_cap": false,
+      "final_probability": 0.2641117568269176,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXVANCOUVERMAYOR-26OCT17-JCOU",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"John Coupar's resignation and replacement are prior-cycle events. A new mayor can be elected at any time after the election date. The crowd price is based on the probability of a new mayor being elected, not the timing of the previous one. The crowd confirmed he won the 2022 election, so there is no reason to adjust the forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "John Coupar's resignation and replacement are prior-cycle events. A new mayor can be elected at any time after the election date. The crowd price is based on the probability of a new mayor being elected, not the timing of the previous one. The crowd confirmed he won the 2022 election, so there is no reason to adjust the forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 104,
+      "reached_token_cap": false,
+      "final_probability": 0.010000000000000002,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Brad Bradford has been the incumbent for more than a year, while Chow was elected in 2023. The odds favor Bradford, but he hasn’t won yet. If he wins, he’ll have to defeat Chow, who is likely to lose. The crowd price in the 2026 election is higher than the 2023 one, so the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Brad Bradford has been the incumbent for more than a year, while Chow was elected in 2023. The odds favor Bradford, but he hasn’t won yet. If he wins, he’ll have to defeat Chow, who is likely to lose. The crowd price in the 2026 election is higher than the 2023 one, so the crowd should adjust its forecast accordingly.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 117,
+      "reached_token_cap": false,
+      "final_probability": 0.1052076638617162,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXTORONTOMAYOR-26OCT26-OCHO",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Chow won the 2023 by-election, so she can’t be expected to win again. The fact that she was previously a councillor shows she’s likely to have a strong lead in this race. The crowd forecast doesn’t support a shift, but it does show a high probability of a win. The crowd observed at the time didn’t include a credible alternative, so we need more evidence.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Chow won the 2023 by-election, so she can’t be expected to win again. The fact that she was previously a councillor shows she’s likely to have a strong lead in this race. The crowd forecast doesn’t support a shift, but it does show a high probability of a win. The crowd observed at the time didn’t include a credible alternative, so we need more evidence.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 114,
+      "reached_token_cap": false,
+      "final_probability": 0.84,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [3], \"rationale\": \"Sutcliffe has been the incumbent since 2022, so his support for the 2026 election is strong. The other candidates have shown little interest in the city's future, so they should fare poorly. The 2026 election is now set for October 26, 2026, so the crowd can adjust its forecast accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 115,
+      "reached_token_cap": false,
+      "final_probability": 0.515,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2, 3], \"counterpoint\": [3], \"rationale\": \"Saravanamuttoo has a strong record of success in the past, but he hasn’t won since 2019. The 2026 election is likely to be close, so we should adjust the crowd forecast based on the evidence. The 2026 election is now within the range of the last three elections, so it's reasonable to assume that the same pattern holds.\", \"log_odds_shift\": -0.05}",
+      "error": {
+        "category": "invalid_citation_count",
+        "message": "Invalid evidence citation count"
+      },
+      "answer": null,
+      "generated_tokens": 121,
+      "reached_token_cap": false,
+      "final_probability": 0.025000000000000005,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Loomis has a strong record of success in Hamilton, but his victory over Horwath was close enough that he could have won even if he had lost to Horwath. The crowd likely expects him to win, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Loomis has a strong record of success in Hamilton, but his victory over Horwath was close enough that he could have won even if he had lost to Horwath. The crowd likely expects him to win, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 86,
+      "reached_token_cap": false,
+      "final_probability": 0.5503984864938958,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Pötter's winning date is confirmed by the lower Saxony report, but she has been running since 2019. She won the last election with 20% support, so the crowd should adjust for a shift. The crowd can’t know the exact outcome until after the election, so it’s best to keep the crowd at the same level.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Pötter's winning date is confirmed by the lower Saxony report, but she has been running since 2019. She won the last election with 20% support, so the crowd should adjust for a shift. The crowd can’t know the exact outcome until after the election, so it’s best to keep the crowd at the same level.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 108,
+      "reached_token_cap": false,
+      "final_probability": 0.6217852282289561,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43637",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 suggests the referendum was held but does not specify it's independent. Claim 2 indicates the referendum passed, so the crowd likely adjusted its forecast based on this. Claim 1 is irrelevant to the crowd's forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 suggests the referendum was held but does not specify it's independent. Claim 2 indicates the referendum passed, so the crowd likely adjusted its forecast based on this. Claim 1 is irrelevant to the crowd's forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 78,
+      "reached_token_cap": false,
+      "final_probability": 0.05000000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXALBERTASEPREF-26",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 suggests the referendum will pass but does not specify the outcome. Claim 2 indicates the referendum will fail. Both are plausible given the timeline and the court decision. The crowd likely prefers the latter.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 suggests the referendum will pass but does not specify the outcome. Claim 2 indicates the referendum will fail. Both are plausible given the timeline and the court decision. The crowd likely prefers the latter.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 74,
+      "reached_token_cap": false,
+      "final_probability": 0.09,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44193",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 establishes prior testing history, but does not support a new test. Claim 2 suggests a new test, but it is not supported by any evidence. The crowd has not shifted since June 30, so this evidence alone cannot be used to adjust the forecast.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 establishes prior testing history, but does not support a new test. Claim 2 suggests a new test, but it is not supported by any evidence. The crowd has not shifted since June 30, so this evidence alone cannot be used to adjust the forecast.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 90,
+      "reached_token_cap": false,
+      "final_probability": 0.018413271525367557,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCAWEALTHTAX-26",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Proposition 40 was passed by a margin of 51% in the first round of voting, but it did not receive enough signatures to pass the next round. The crowd likely believes that Proposition 40 will be approved because it is a one-time measure, so they are adjusting their forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Proposition 40 was passed by a margin of 51% in the first round of voting, but it did not receive enough signatures to pass the next round. The crowd likely believes that Proposition 40 will be approved because it is a one-time measure, so they are adjusting their forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.31,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The sponsor has already collected more than enough signatures to certify the ballot. The crowd's forecast was based on a small number of signatures, which does not support a significant shift. The crowd observed fewer than 100,000 people, so there is little reason to expect a large increase in attendance. The crowd probability is high, but the crowd observed is small. The crowd forecast should be adjusted only when the crowd observation is substantial.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The sponsor has already collected more than enough signatures to certify the ballot. The crowd's forecast was based on a small number of signatures, which does not support a significant shift. The crowd observed fewer than 100,000 people, so there is little reason to expect a large increase in attendance. The crowd probability is high, but the crowd observed is small. The crowd forecast should be adjusted only when the crowd observation is substantial.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 121,
+      "reached_token_cap": false,
+      "final_probability": 0.8235599978454863,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43527",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The court's denial of preliminary relief was based on an unripe ruling, but the court could have granted it if the USPS adopted a final rule by November 3rd. The delay means the court can't predict whether the USPS will adopt a final rule by then. The crowd has not priced in any such rule, so this is a weak crowd signal.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The court's denial of preliminary relief was based on an unripe ruling, but the court could have granted it if the USPS adopted a final rule by November 3rd. The delay means the court can't predict whether the USPS will adopt a final rule by then. The crowd has not priced in any such rule, so this is a weak crowd signal.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 103,
+      "reached_token_cap": false,
+      "final_probability": 0.4868311007779297,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44512",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already shifted towards the government, so there is no need to adjust the crowd forecast further. The evidence that Edi Rama resigned is strong enough to support a shift in the crowd forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already shifted towards the government, so there is no need to adjust the crowd forecast further. The evidence that Edi Rama resigned is strong enough to support a shift in the crowd forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 70,
+      "reached_token_cap": false,
+      "final_probability": 0.06000000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43985",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The July election overview suggests Erdoğan was already term-limited under the ordinary schedule, so his legal entitlement to run again is based on the timing of the referendum. The crowd's forecast does not support this shift, but it does suggest Erdoğan may have been running for a second term anyway. Log odds are small, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The July election overview suggests Erdoğan was already term-limited under the ordinary schedule, so his legal entitlement to run again is based on the timing of the referendum. The crowd's forecast does not support this shift, but it does suggest Erdoğan may have been running for a second term anyway. Log odds are small, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.04098882434127372,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43609",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The March 31 order addresses voter eligibility verification but does not mention an election-integrity emergency. A separate order would be needed to address the issue. The crowd's forecast is based on the March 31 order, which is too old to support a new one.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The March 31 order addresses voter eligibility verification but does not mention an election-integrity emergency. A separate order would be needed to address the issue. The crowd's forecast is based on the March 31 order, which is too old to support a new one.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.4,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44414",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The July 2 report quotes Tucker Carlson saying he would help build a third party. This is strong evidence that a Tucker Carlson-founded political party will file a Statement of Organization with the FEC. The forecast does not support this claim; it suggests the opposite. Log odds are zero because there's no evidence to support the claim.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The July 2 report quotes Tucker Carlson saying he would help build a third party. This is strong evidence that a Tucker Carlson-founded political party will file a Statement of Organization with the FEC. The forecast does not support this claim; it suggests the opposite. Log odds are zero because there's no evidence to support the claim.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 94,
+      "reached_token_cap": false,
+      "final_probability": 0.010000000000000002,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43987",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The U.S. has already withdrawn from the USMCA, so it cannot be expected to deliver written notice of withdrawal until after September 2026. The forecast assumes the United States will do so by then, but this claim does not support the forecast's logic.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The U.S. has already withdrawn from the USMCA, so it cannot be expected to deliver written notice of withdrawal until after September 2026. The forecast assumes the United States will do so by then, but this claim does not support the forecast's logic.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 85,
+      "reached_token_cap": false,
+      "final_probability": 0.03,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43437",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The 2025 coup attempts are credible but do not support a coup in any African country by that date. The 2025 takeover in Madagascar was a clear success, while the 2025 attempt in Benin was unsuccessful. The crowd's probability of success is low, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The 2025 coup attempts are credible but do not support a coup in any African country by that date. The 2025 takeover in Madagascar was a clear success, while the 2025 attempt in Benin was unsuccessful. The crowd's probability of success is low, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.28792871203468484,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:38783",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows Musk's citizenship date but does not support a filing of a lawsuit. It also suggests he has already been deported, which would be irrelevant to the crowd. The crowd likely believes Musk will file a lawsuit by then.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Claim 1 shows Musk's citizenship date but does not support a filing of a lawsuit. It also suggests he has already been deported, which would be irrelevant to the crowd. The crowd likely believes Musk will file a lawsuit by then.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 76,
+      "reached_token_cap": false,
+      "final_probability": 0.0009999999999999996,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x02031465497d820bbdcc2a75d3c93d39e0ff7cbfa50d314707d71c6952f2db3a",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed that Brugnaro will be the incumbent, so the crowd's forecast should remain unchanged. The crowd also knows that the runoff is possible, so it can't expect a different outcome than the current one. The crowd has no reason to adjust the forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed that Brugnaro will be the incumbent, so the crowd's forecast should remain unchanged. The crowd also knows that the runoff is possible, so it can't expect a different outcome than the current one. The crowd has no reason to adjust the forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 87,
+      "reached_token_cap": false,
+      "final_probability": 0.86,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x5d861bb608d5f9e41dee2ec7180d6c6f1d115182d3e3092a9173f6051872e6c1",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Elliott was confirmed by the party’s website, but her approval rating is low. She has been on the ballot since March, so there is no reason to expect a surge in support. The crowd forecast does not support a shift.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Elliott was confirmed by the party’s website, but her approval rating is low. She has been on the ballot since March, so there is no reason to expect a surge in support. The crowd forecast does not support a shift.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.6576140298258709,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Bank of Israel has already decided to hold the policy rate at 4%, so it would be reasonable to expect this to continue. However, the crowd forecasts are based on the assumption that the committee will reduce the rate, which is unlikely given the record high level of support for the rate.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Bank of Israel has already decided to hold the policy rate at 4%, so it would be reasonable to expect this to continue. However, the crowd forecasts are based on the assumption that the committee will reduce the rate, which is unlikely given the record high level of support for the rate.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 90,
+      "reached_token_cap": false,
+      "final_probability": 0.6889137098849497,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The House vote was a procedural matter, not a binding decision. The Senate vote alone does not repeal the tariffs. The diplomatic agreement should be treated as a triggering event, so we adjust the probability accordingly.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The House vote was a procedural matter, not a binding decision. The Senate vote alone does not repeal the tariffs. The diplomatic agreement should be treated as a triggering event, so we adjust the probability accordingly.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 73,
+      "reached_token_cap": false,
+      "final_probability": 0.035736461711425825,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBULGARIAPRES-26NOV15-IYOT",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Yotova's background makes her a strong contender. She has been running since 2019 and won the first round of the 2020 general election. If she wins, the market will likely be more optimistic. The crowd price is small, so this is a quick adjustment.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Yotova's background makes her a strong contender. She has been running since 2019 and won the first round of the 2020 general election. If she wins, the market will likely be more optimistic. The crowd price is small, so this is a quick adjustment.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 90,
+      "reached_token_cap": false,
+      "final_probability": 0.9095,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44986",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced the 30-year bond at or above its 5% risk level. If it were to fall below this level, the crowd would likely adjust their prices accordingly. The crowd observed the close yield on August 19th was 5.00%, which exceeds the threshold. This evidence supports a 0.5 log odds increase.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already priced the 30-year bond at or above its 5% risk level. If it were to fall below this level, the crowd would likely adjust their prices accordingly. The crowd observed the close yield on August 19th was 5.00%, which exceeds the threshold. This evidence supports a 0.5 log odds increase.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 104,
+      "reached_token_cap": false,
+      "final_probability": 0.8,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43682",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows the crowd has already decided the case, so it's unlikely to change. The packet doesn't mention any other claims, so we can assume the crowd didn't consider them. Log odds are negative, so the crowd should adjust their forecast accordingly.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Claim 1 shows the crowd has already decided the case, so it's unlikely to change. The packet doesn't mention any other claims, so we can assume the crowd didn't consider them. Log odds are negative, so the crowd should adjust their forecast accordingly.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.476383862223051,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows that NVIDIA has a large market capitalization relative to its stock price. If it were the largest company, it would have a much larger market capitalization than the average. The crowd likely believes this is true, so adjust the forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Claim 1 shows that NVIDIA has a large market capitalization relative to its stock price. If it were the largest company, it would have a much larger market capitalization than the average. The crowd likely believes this is true, so adjust the forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 81,
+      "reached_token_cap": false,
+      "final_probability": 0.895,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The historical record shows a prior dispute over the U.S. defense department’s proposed usage terms for Anthropic’s models, which was resolved before the cutoff date. This suggests a shift toward a more favorable outcome. However, the current evidence is weak, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": -0.2}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The historical record shows a prior dispute over the U.S. defense department’s proposed usage terms for Anthropic’s models, which was resolved before the cutoff date. This suggests a shift toward a more favorable outcome. However, the current evidence is weak, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": -0.2,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.2054326499590195,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The pre-cutoff description suggests that the market expects an IPO, so the crowd should be adjusted upward. The crowd observed the pre-cutoff description, but did not see a new IPO announcement. The crowd has not seen a significant change in the crowd's forecast since the last update, so it may be reasonable to adjust the crowd forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The pre-cutoff description suggests that the market expects an IPO, so the crowd should be adjusted upward. The crowd observed the pre-cutoff description, but did not see a new IPO announcement. The crowd has not seen a significant change in the crowd's forecast since the last update, so it may be reasonable to adjust the crowd forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 98,
+      "reached_token_cap": false,
+      "final_probability": 0.9739999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Apple's history shows that it has always been willing to make a qualifying phone available for purchase by the public. This is strong evidence that the crowd price is reasonable. The crowd observed the iPhone at the time of its launch, so there was no reason to expect a different result now.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Apple's history shows that it has always been willing to make a qualifying phone available for purchase by the public. This is strong evidence that the crowd price is reasonable. The crowd observed the iPhone at the time of its launch, so there was no reason to expect a different result now.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 86,
+      "reached_token_cap": false,
+      "final_probability": 0.8550000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price is based on the Solana blockchain itself, which is a separate entity from the Binance data. The crowd price should be adjusted only when the Binance data shows a new intraminerature high. This rule ensures the crowd price reflects the true value of the market.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd price is based on the Solana blockchain itself, which is a separate entity from the Binance data. The crowd price should be adjusted only when the Binance data shows a new intraminerature high. This rule ensures the crowd price reflects the true value of the market.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 87,
+      "reached_token_cap": false,
+      "final_probability": 0.037500000000000006,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:41206",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The packet mentions Anthropic as a developer of the Claude model family, which would support filing a public registration statement. The crowd has not yet priced the crowd, so there is no need to adjust the crowd forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The packet mentions Anthropic as a developer of the Claude model family, which would support filing a public registration statement. The crowd has not yet priced the crowd, so there is no need to adjust the crowd forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 73,
+      "reached_token_cap": false,
+      "final_probability": 0.22000000000000003,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43841",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"OpenAI is a private entity, so it cannot file a public S-1. The packet states that the company will file a public S-1 before September 1, 2026, but there is no evidence that OpenAI has filed such a filing yet. The crowd did not observe any evidence supporting a shift in the crowd forecast. Log odds are small enough that the crowd probability is too low to support a shift.\", \"log_odds_shift\": -0.05}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "OpenAI is a private entity, so it cannot file a public S-1. The packet states that the company will file a public S-1 before September 1, 2026, but there is no evidence that OpenAI has filed such a filing yet. The crowd did not observe any evidence supporting a shift in the crowd forecast. Log odds are small enough that the crowd probability is too low to support a shift.",
+        "log_odds_shift": -0.05,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 120,
+      "reached_token_cap": false,
+      "final_probability": 0.16983367900539936,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43525",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Atlas is an open-source browser, so its inclusion in the crowd forecast means it will be released. The crowd has already priced it at $100 million, so this is a clear win. No other crowd forecasts support a smaller price tag.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Atlas is an open-source browser, so its inclusion in the crowd forecast means it will be released. The crowd has already priced it at $100 million, so this is a clear win. No other crowd forecasts support a smaller price tag.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.040000000000000015,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:44244",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The pre-cutoff index overview indicates the Dow has 30 components, but the specific component to remove is unclear. The packet states it will drop one of three companies, so the odds of dropping Alphabet, Amazon, or Microsoft are high. If the packet reports a new component, the odds increase. However, without more information, we can't determine which one will be dropped. Log odds are -0.5, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The pre-cutoff index overview indicates the Dow has 30 components, but the specific component to remove is unclear. The packet states it will drop one of three companies, so the odds of dropping Alphabet, Amazon, or Microsoft are high. If the packet reports a new component, the odds increase. However, without more information, we can't determine which one will be dropped. Log odds are -0.5, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 123,
+      "reached_token_cap": false,
+      "final_probability": 0.06313732617918665,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43991",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Claim 1 shows that Le Pen is a French politician, which is irrelevant to the question of eligibility. The crowd's probability is low enough that it doesn't matter. Log odds are -0.5, so no change.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Claim 1 shows that Le Pen is a French politician, which is irrelevant to the question of eligibility. The crowd's probability is low enough that it doesn't matter. Log odds are -0.5, so no change.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 75,
+      "reached_token_cap": false,
+      "final_probability": 0.7,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43502",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's high estimate of $120,000 is based on a single Bitcoin price point. This is too low to support a crowd forecast that exceeds it. The crowd has not provided any other evidence supporting a higher price.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's high estimate of $120,000 is based on a single Bitcoin price point. This is too low to support a crowd forecast that exceeds it. The crowd has not provided any other evidence supporting a higher price.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 78,
+      "reached_token_cap": false,
+      "final_probability": 0.016000000000000007,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:36871",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's forecast is based on the combined market capitalization of two stablecoins. This is a reasonable estimate given that the market capitalization of USDT and USDC is currently around $1 trillion each. The crowd has not provided any other information that would suggest a different forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's forecast is based on the combined market capitalization of two stablecoins. This is a reasonable estimate given that the market capitalization of USDT and USDC is currently around $1 trillion each. The crowd has not provided any other information that would suggest a different forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 86,
+      "reached_token_cap": false,
+      "final_probability": 0.6,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:38940",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's forecast relies on the fact that at least 19 EU member states have recognized Palestinian statehood by their deadline. This claim alone provides a strong signal that more than half will do so by July 2026. The crowd has not yet seen any other evidence supporting this claim, but it is likely stronger than the crowd probability.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's forecast relies on the fact that at least 19 EU member states have recognized Palestinian statehood by their deadline. This claim alone provides a strong signal that more than half will do so by July 2026. The crowd has not yet seen any other evidence supporting this claim, but it is likely stronger than the crowd probability.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.02900000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:43490",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced Missouri's 2026 ballot at 20%, so it would be reasonable to adjust the crowd forecast by shifting it down to 10% without changing the crowd probability estimate. The crowd's reaction to this ballot measure was strong enough that it could have shifted the crowd forecast up to 10%. However, the crowd's reaction to the 2024 abortion rights measure was weak, so we should keep the crowd probability unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already priced Missouri's 2026 ballot at 20%, so it would be reasonable to adjust the crowd forecast by shifting it down to 10% without changing the crowd probability estimate. The crowd's reaction to this ballot measure was strong enough that it could have shifted the crowd forecast up to 10%. However, the crowd's reaction to the 2024 abortion rights measure was weak, so we should keep the crowd probability unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 126,
+      "reached_token_cap": false,
+      "final_probability": 0.32,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSPACEXCOUNT-26AUG-14",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's estimate of 14 launches is based on the Falcon family, which includes all SpaceX launches except for the Falcon 9 launch that was canceled due to safety concerns. This makes it unlikely that SpaceX would count any additional launches beyond the Falcon family. The crowd's estimate is too high by at least 14 launches, so we can conclude that the crowd price in this range. The crowd observed 14 launches, so the crowd probability remains unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's estimate of 14 launches is based on the Falcon family, which includes all SpaceX launches except for the Falcon 9 launch that was canceled due to safety concerns. This makes it unlikely that SpaceX would count any additional launches beyond the Falcon family. The crowd's estimate is too high by at least 14 launches, so we can conclude that the crowd price in this range. The crowd observed 14 launches, so the crowd probability remains unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 123,
+      "reached_token_cap": false,
+      "final_probability": 0.05499999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXU3-26AUG-T4.0",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's estimate is based on the official data, which includes the cutoff date. The packet shows that the official U-3 rate was above 4.0%, so the crowd should adjust its forecast accordingly. The crowd has a 0.85 probability of being right, but this is too high to warrant an adjustment.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's estimate is based on the official data, which includes the cutoff date. The packet shows that the official U-3 rate was above 4.0%, so the crowd should adjust its forecast accordingly. The crowd has a 0.85 probability of being right, but this is too high to warrant an adjustment.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 96,
+      "reached_token_cap": false,
+      "final_probability": 0.85,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXWTI-26NOV03-T79.99",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has priced the front-month settle at $79.99, which is below the average price of $80. This weakens the case that the crowd will pay more than $79.99. The crowd's probability of being right is 0.42, so this is a small chance of a correct prediction. The crowd observed the price on September 3rd, but it was too late to make an adjustment. The crowd likely did not have enough information to adjust their forecast.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has priced the front-month settle at $79.99, which is below the average price of $80. This weakens the case that the crowd will pay more than $79.99. The crowd's probability of being right is 0.42, so this is a small chance of a correct prediction. The crowd observed the price on September 3rd, but it was too late to make an adjustment. The crowd likely did not have enough information to adjust their forecast.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 136,
+      "reached_token_cap": false,
+      "final_probability": 0.39585329256278434,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSP500ADDQ-26SEP30-BE",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Bloom Energy was identified as a company in the dated overview, so the market needs to know that it is included in the index. The crowd has already confirmed that Bloom Energy is included in the index, so there is no reason to adjust the crowd forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Bloom Energy was identified as a company in the dated overview, so the market needs to know that it is included in the index. The crowd has already confirmed that Bloom Energy is included in the index, so there is no reason to adjust the crowd forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 82,
+      "reached_token_cap": false,
+      "final_probability": 0.545,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBRENTMON-26AUG3117-T84.99",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The historical overview notes that Brent is an international benchmark, so it would make sense to use the same settlement method. The crowd has already priced Brent below $85, so this is a strong signal that the market will likely move up.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The historical overview notes that Brent is an international benchmark, so it would make sense to use the same settlement method. The crowd has already priced Brent below $85, so this is a strong signal that the market will likely move up.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 77,
+      "reached_token_cap": false,
+      "final_probability": 0.8550000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXGDP-26OCT30-T3.0",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd forecasts the economy but does not include the latest quarterly GDP number. This makes the crowd's forecast too optimistic. The packet shows the economy is likely to grow by 3%, so adjust the crowd forecast to 3%.\"}, {\"evidence\": [], \"counterpoint\": [], \"rationale\": \"No new information was provided. The crowd has already priced in the current growth rate. Adjust the crowd forecast accordingly.\"}, {\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already priced in the current growth rate. Adjust the crowd forecast accordingly.\"}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Extra data: line 1 column 279 (char 278)"
+      },
+      "answer": null,
+      "generated_tokens": 143,
+      "reached_token_cap": false,
+      "final_probability": 0.68,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXCPI-26OCT-T0.3",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's estimate is based on the CPI itself, which is a price level statistic. The crowd has not seen any evidence that the CPI will increase above 0.3%, so it would be reasonable to adjust the crowd forecast to reflect this uncertainty. The crowd observed the CPI in October 2026 was 0.2%, so the crowd probability remains unchanged.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's estimate is based on the CPI itself, which is a price level statistic. The crowd has not seen any evidence that the CPI will increase above 0.3%, so it would be reasonable to adjust the crowd forecast to reflect this uncertainty. The crowd observed the CPI in October 2026 was 0.2%, so the crowd probability remains unchanged.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 105,
+      "reached_token_cap": false,
+      "final_probability": 0.2800000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCPICOREYOY-26AUG-T2.1",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price the core CPI at 2.1%, which is higher than the target of 2.1%. The packet does not provide any information that would support a lower estimate. The crowd has already discounted this high estimate, so it should adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd price the core CPI at 2.1%, which is higher than the target of 2.1%. The packet does not provide any information that would support a lower estimate. The crowd has already discounted this high estimate, so it should adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.9749999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "polymarket:0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence shows that the product is Google's own product, so it should be considered public. The crowd has not changed since the last update, so there is no reason to adjust the forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The evidence shows that the product is Google's own product, so it should be considered public. The crowd has not changed since the last update, so there is no reason to adjust the forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 69,
+      "reached_token_cap": false,
+      "final_probability": 0.9450000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:sdpIcSuEhh",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already confirmed that Apple will include a Google/Gemini mention in the keynote. The crowd forecast is based on this fact alone; there is no need to adjust the crowd forecast further.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already confirmed that Apple will include a Google/Gemini mention in the keynote. The crowd forecast is based on this fact alone; there is no need to adjust the crowd forecast further.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 69,
+      "reached_token_cap": false,
+      "final_probability": 0.6078008488035064,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:SLggQd2AEp",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The May 13 snapshot shows four records with May dateAdded values. This provides a baseline of known vulnerabilities that can be used to adjust the crowd forecast. The crowd probability is low, so this does not require a large adjustment. The crowd has not observed any new vulnerabilities since the May 13 snapshot, so it should remain within the crowd range.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The May 13 snapshot shows four records with May dateAdded values. This provides a baseline of known vulnerabilities that can be used to adjust the crowd forecast. The crowd probability is low, so this does not require a large adjustment. The crowd has not observed any new vulnerabilities since the May 13 snapshot, so it should remain within the crowd range.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.2499999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:yQ565yCAc8",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's estimate of the May core index is based on the April CPI, which excludes food and energy. The crowd has not seen any significant changes since then. If the May core index were to rise above 0.3%, it would push the crowd's forecast up by more than 0.0025, so we adjust the crowd forecast accordingly.\", \"log_odds_shift\": 1}",
+      "error": {
+        "category": "invalid_shift",
+        "message": "Invalid shift"
+      },
+      "answer": null,
+      "generated_tokens": 103,
+      "reached_token_cap": false,
+      "final_probability": 0.36098314947624854,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:nuLNPLQpnQ",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The $599 price is the lowest price Apple could charge for the entry-level MacBook Neo. If the price rises above $599, the qualifying configuration would disappear, making the market settle to YES. The $599 price is low enough that the qualifying configuration can't be removed, so the market settles to YES even if the price does rise. The $599 price is high enough that the qualifying configuration can't be removed, so the market settles to YES even if the price doesn't rise. The $599 price is low enough that the qualifying configuration can't be removed, so the market settles to YES even if the price doesn't rise.\", \"log_odds_shift\": 0}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 167,
+      "reached_token_cap": false,
+      "final_probability": 0.2808988764044944,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "metaculus:44553",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The NBS report shows a slight increase to 15.39% from 15.43%. This is close enough to meet the threshold but not strong enough to warrant an adjustment. The crowd has been leaning towards a lower number, so adjust accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The NBS report shows a slight increase to 15.39% from 15.43%. This is close enough to meet the threshold but not strong enough to warrant an adjustment. The crowd has been leaning towards a lower number, so adjust accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.44999999999999996,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "metaculus:40701",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence shows that Xania Monet was the first AI artist to chart on the Billboard Hot 100, but her primary creation was AI-generated. This suggests she did not create the chart, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The evidence shows that Xania Monet was the first AI artist to chart on the Billboard Hot 100, but her primary creation was AI-generated. This suggests she did not create the chart, so adjust the crowd forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 77,
+      "reached_token_cap": false,
+      "final_probability": 0.5,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONCANADA-26OCT-H25",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Bank of Canada's October contract shows an increase of 25 basis points, which would be a significant move. If the crowd price this higher rate, it will likely push up the market estimate. The crowd has been leaning towards a hike, so this is a strong signal that the bank will take the action.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Bank of Canada's October contract shows an increase of 25 basis points, which would be a significant move. If the crowd price this higher rate, it will likely push up the market estimate. The crowd has been leaning towards a hike, so this is a strong signal that the bank will take the action.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 93,
+      "reached_token_cap": false,
+      "final_probability": 0.8649999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDSWEDEN-26NOV04-H25",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Sveriges Riksbank has already taken an action that will be reflected in the market. The crowd price this action at 1 basis point, so it's unlikely to change the forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Sveriges Riksbank has already taken an action that will be reflected in the market. The crowd price this action at 1 basis point, so it's unlikely to change the forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 70,
+      "reached_token_cap": false,
+      "final_probability": 0.895,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONENGLAND-26NOV05-H25",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Bank of England has already taken an action that will be reflected in the November contract. The crowd price this action at 1 basis point, so it should remain unchanged. The crowd did not observe any other action, so there is no reason to expect a different outcome.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Bank of England has already taken an action that will be reflected in the November contract. The crowd price this action at 1 basis point, so it should remain unchanged. The crowd did not observe any other action, so there is no reason to expect a different outcome.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.99,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONAUSTRALIA-26NOV02-H25",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Reserve Bank of Australia has already taken an action that will be reflected in the market. The crowd price this action at 1 basis point, so it does not matter whether the crowd forecasts a larger or smaller move. The crowd observed the September decision, so they are likely to continue to price it at 1 basis point.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Reserve Bank of Australia has already taken an action that will be reflected in the market. The crowd price this action at 1 basis point, so it does not matter whether the crowd forecasts a larger or smaller move. The crowd observed the September decision, so they are likely to continue to price it at 1 basis point.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 95,
+      "reached_token_cap": false,
+      "final_probability": 0.92,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXTAICHUNGMAYOR-26NOV28-HHCH",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The KMT and DPP have already agreed to an early election, so this rally is a signal they are willing to postpone it. The crowd has little reason to change its opinion on the matter.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The KMT and DPP have already agreed to an early election, so this rally is a signal they are willing to postpone it. The crowd has little reason to change its opinion on the matter.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 69,
+      "reached_token_cap": false,
+      "final_probability": 0.22500000000000003,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXTAOYUANMAYOR-26NOV28-CCHA",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The livestream campaign suggests a strong lead, but it does not support a clear winner. The crowd's forecast is based on the likelihood of a win, so adjust accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The livestream campaign suggests a strong lead, but it does not support a clear winner. The crowd's forecast is based on the likelihood of a win, so adjust accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 64,
+      "reached_token_cap": false,
+      "final_probability": 0.8999999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBERLINANYSEAT-26SEP20-BSW",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The poll shows BSW at 5%, which is below the threshold of 1%. This weakens the case for a crowd forecast. However, it does support a shift toward a higher crowd estimate.\", \"log_odds_shift\": 0.7}",
+      "error": {
+        "category": "invalid_shift",
+        "message": "Invalid shift"
+      },
+      "answer": null,
+      "generated_tokens": 72,
+      "reached_token_cap": false,
+      "final_probability": 0.345,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXLJUBLJANAMAYOR-26NOV15-AROP",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The mayor's name appears on the ballot order, so it would be reasonable to expect him to win. The crowd has already discounted his chances, so this evidence should push the odds up. Log odds increase by at least 0.5.\", \"log_odds_shift\": 0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The mayor's name appears on the ballot order, so it would be reasonable to expect him to win. The crowd has already discounted his chances, so this evidence should push the odds up. Log odds increase by at least 0.5.",
+        "log_odds_shift": 0.5,
+        "judgment": "crowd_too_low"
+      },
+      "generated_tokens": 80,
+      "reached_token_cap": false,
+      "final_probability": 0.02449248710018832,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCHINAOILINV-26NOV10-T1450",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"China’s higher-than-EIA estimate suggests an increase in its strategic oil inventory, which would push prices up. The crowd has already priced in a rise of 10%, so it should adjust accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "China’s higher-than-EIA estimate suggests an increase in its strategic oil inventory, which would push prices up. The crowd has already priced in a rise of 10%, so it should adjust accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 70,
+      "reached_token_cap": false,
+      "final_probability": 0.495,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCHICKENWINGM-26NOV27-T100",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The first claim provides an initial estimate of the average price, while the second confirms it was above 100¢. The crowd has already discounted this by 0.5 points, so the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The first claim provides an initial estimate of the average price, while the second confirms it was above 100¢. The crowd has already discounted this by 0.5 points, so the crowd should adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 76,
+      "reached_token_cap": false,
+      "final_probability": 0.9850000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "manifold:OcSuStph6L",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The package states that Xi Jinping visited the White House on September 24, but does not specify whether he did so after October 1, 2026. The package's evidence is weak because it cites an invitation rather than a visit. The counterpoint provides a more specific date, which should strengthen the evidence. The log odds are negative, indicating a shift toward the contrary.\"",
+      "error": {
+        "category": "malformed_json",
+        "message": "Expecting ',' delimiter: line 1 column 428 (char 427)"
+      },
+      "answer": null,
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.9058693754655771,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "manifold:ECdCgusP8y",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The online safety act was introduced by Ofcom, which would have been aware of the threat posed by X. The fact that Ofcom did not block access suggests they are confident X can be accessed. The crowd's probability is low, so this is a strong signal that the crowd is overpriced.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The online safety act was introduced by Ofcom, which would have been aware of the threat posed by X. The fact that Ofcom did not block access suggests they are confident X can be accessed. The crowd's probability is low, so this is a strong signal that the crowd is overpriced.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 90,
+      "reached_token_cap": false,
+      "final_probability": 0.9728697305672988,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXRKLBLAUNCH-NEUT-26NOV01",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The filing of a filing by Rocket Lab indicates it has narrowed the window for a launch, but does not provide any information on when the launch will occur. The crowd's probability estimate is too low to support a shift in the forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The filing of a filing by Rocket Lab indicates it has narrowed the window for a launch, but does not provide any information on when the launch will occur. The crowd's probability estimate is too low to support a shift in the forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 76,
+      "reached_token_cap": false,
+      "final_probability": 0.05000000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXOPENADOPT-26OCT17-T39.9",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The ramp data shows Anthropic leading OpenAI in business AI adoption. The crowd's forecast is based on Anthropic's lead, so adjust it only when Anthropic's adoption rate exceeds 39.9%.\"}, {\"evidence\": [], \"counterpoint\": [], \"rationale\": \"No new information was provided. Adjust the crowd forecast only when Anthropic's adoption rate rises above 39.9%.\", \"log_odds_shift\": 0}",
+      "error": {
+        "category": "malformed_json",
+        "message": "Extra data: line 1 column 240 (char 239)"
+      },
+      "answer": null,
+      "generated_tokens": 114,
+      "reached_token_cap": false,
+      "final_probability": 0.49,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXJPSGINFL-26NOV24-JPVSG",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Japan's CPI is below Singapore's, so the crowd should adjust their forecast accordingly. The crowd has already discounted the difference between the two measures by 0.2 percentage points, so this small shift would have little impact on the forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Japan's CPI is below Singapore's, so the crowd should adjust their forecast accordingly. The crowd has already discounted the difference between the two measures by 0.2 percentage points, so this small shift would have little impact on the forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 77,
+      "reached_token_cap": false,
+      "final_probability": 0.42500000000000004,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXLLM1-26NOV23-GOOG",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The announcement of the new model makes the crowd more confident in its valuation. The fact that Google's announcement precedes the release of the model means the crowd is more likely to be influenced by the news than by any other evidence.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The announcement of the new model makes the crowd more confident in its valuation. The fact that Google's announcement precedes the release of the model means the crowd is more likely to be influenced by the news than by any other evidence.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 75,
+      "reached_token_cap": false,
+      "final_probability": 0.9950000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCANEUINFL-26NOV16-CANVEU",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Eurozone's inflation rate was already at its highest level since 2014, so it would have been expected to rise further. The crowd has priced this number around 3%, but there are no other significant data points to support a higher than 3% increase. This is a small shift, so the crowd should adjust their forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Eurozone's inflation rate was already at its highest level since 2014, so it would have been expected to rise further. The crowd has priced this number around 3%, but there are no other significant data points to support a higher than 3% increase. This is a small shift, so the crowd should adjust their forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 101,
+      "reached_token_cap": false,
+      "final_probability": 0.015000000000000005,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDECISIONBRAZIL-26NOV04-HOLD",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Copom's statement suggests the Fed will keep the rate unchanged, but the market expects a hike. The crowd price the Fed at 13.75%, so this is a strong signal that the Fed will raise the rate next month. The crowd has not seen any other hikes since 2014, so it would be reasonable to expect another hike soon.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Copom's statement suggests the Fed will keep the rate unchanged, but the market expects a hike. The crowd price the Fed at 13.75%, so this is a strong signal that the Fed will raise the rate next month. The crowd has not seen any other hikes since 2014, so it would be reasonable to expect another hike soon.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 104,
+      "reached_token_cap": false,
+      "final_probability": 0.8200000000000001,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXISRSPEAKERDATE-27JAN01-26NOV18",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Times of Israel report confirms the agreement by the Eisenkot bloc, so the crowd will likely adjust its forecast to Yes. The Eisenkot bloc has been strong since the October 27, 2026 election, but it may be too strong now to reverse. The crowd should expect a slight increase.\", \"log_odds_shift\": 0.3}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Times of Israel report confirms the agreement by the Eisenkot bloc, so the crowd will likely adjust its forecast to Yes. The Eisenkot bloc has been strong since the October 27, 2026 election, but it may be too strong now to reverse. The crowd should expect a slight increase.",
+        "log_odds_shift": 0.3,
+        "judgment": "crowd_too_low"
+      },
+      "generated_tokens": 97,
+      "reached_token_cap": false,
+      "final_probability": 0.9161185355316096,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXDATACENTCON-26NOV02-T92.5",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Data center spending has been rising steadily since June, so it's unlikely to fall below $80 billion next year. The Census Bureau report suggests a strong upward trend, but we need more information to confirm whether it's sustained. The crowd price in August was $75 billion, which is close to the median estimate of $70 billion. If the data center spending continues to rise, the market will likely adjust the forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Data center spending has been rising steadily since June, so it's unlikely to fall below $80 billion next year. The Census Bureau report suggests a strong upward trend, but we need more information to confirm whether it's sustained. The crowd price in August was $75 billion, which is close to the median estimate of $70 billion. If the data center spending continues to rise, the market will likely adjust the forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 117,
+      "reached_token_cap": false,
+      "final_probability": 0.405,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSWEDENPMVOTE-27JUL01-26NOV13",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Ringqvist was the only candidate who had been eliminated, so rejecting her would be a strong signal that the Riksdag will reject the Prime Minister. The Speaker's task is to find a replacement, but this rejection signals a potential problem with the current coalition. The Riksdag can't rule out rejecting Kristersson because he is still a possibility, so the odds are high that they will.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Ringqvist was the only candidate who had been eliminated, so rejecting her would be a strong signal that the Riksdag will reject the Prime Minister. The Speaker's task is to find a replacement, but this rejection signals a potential problem with the current coalition. The Riksdag can't rule out rejecting Kristersson because he is still a possibility, so the odds are high that they will.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 112,
+      "reached_token_cap": false,
+      "final_probability": 0.08000000000000002,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXDATACENTCON-26OCT01-T82.5",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Data center spending has been below the $82.5B threshold since June, so any increase would push it over the mark. The Census Bureau report provides an upper bound, but the market expects more than the $75 billion level. The crowd price in July was higher than the $75 billion estimate, so the market resolves to Yes.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Data center spending has been below the $82.5B threshold since June, so any increase would push it over the mark. The Census Bureau report provides an upper bound, but the market expects more than the $75 billion level. The crowd price in July was higher than the $75 billion estimate, so the market resolves to Yes.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.24,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSWISSNOVREF-26NOV29-WARACT",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The referendum announcement was made before the crowd forecast, so it's reasonable to adjust the crowd forecast based on this new information. The crowd forecast should remain at 0.53.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The referendum announcement was made before the crowd forecast, so it's reasonable to adjust the crowd forecast based on this new information. The crowd forecast should remain at 0.53.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 66,
+      "reached_token_cap": false,
+      "final_probability": 0.53,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCAPEVERDEPRES-26NOV15-PAICV",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The decree was issued on time, so it's unlikely that the crowd will adjust their forecast based on this information alone. The packet says they'll resolve to Yes, but we don't have any other evidence to support that.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The decree was issued on time, so it's unlikely that the crowd will adjust their forecast based on this information alone. The packet says they'll resolve to Yes, but we don't have any other evidence to support that.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 74,
+      "reached_token_cap": false,
+      "final_probability": 0.9699999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXHUONMAYOR-26OCT27-AMCK",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The pulse report suggests McKibben's campaign has been active since August, but it does not provide any indication of her performance. The crowd forecast relies on this information alone, so adjust accordingly. Log odds are small, so do not increase the crowd probability.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The pulse report suggests McKibben's campaign has been active since August, but it does not provide any indication of her performance. The crowd forecast relies on this information alone, so adjust accordingly. Log odds are small, so do not increase the crowd probability.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 81,
+      "reached_token_cap": false,
+      "final_probability": 0.35500000000000004,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXHANNOVERMAYOR-26SEP13-GRE",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The poll shows Belit leading on the morning of the election, so the crowd should be leaning toward him. The fact that he leads makes it more likely that he will win, but the crowd's opinion is too small to make a definitive prediction.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The poll shows Belit leading on the morning of the election, so the crowd should be leaning toward him. The fact that he leads makes it more likely that he will win, but the crowd's opinion is too small to make a definitive prediction.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.69,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXPRAGUEMAYOR-26OCT10-PHLA",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The interview suggests that Hlaváček will be elected, but it does not provide any information on his performance. The crowd's probability is low, so we should adjust our forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The interview suggests that Hlaváček will be elected, but it does not provide any information on his performance. The crowd's probability is low, so we should adjust our forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 68,
+      "reached_token_cap": false,
+      "final_probability": 0.4099999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSRPSKAPRES-26OCT04-BBLA",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd has already identified the candidates, so there's no need to adjust the crowd forecast further. The crowd price in the previous report was 0.35, which is close enough to the new estimate that we can safely assume it won't change.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd has already identified the candidates, so there's no need to adjust the crowd forecast further. The crowd price in the previous report was 0.35, which is close enough to the new estimate that we can safely assume it won't change.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 81,
+      "reached_token_cap": false,
+      "final_probability": 0.35,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXYOKOHAMAMAYOR-26OCT18-AHAR",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Yamanaka's apology suggests he has changed his stance, but the mayor's office did not confirm the allegations. The timing of the election does not support a shift in the crowd's price.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Yamanaka's apology suggests he has changed his stance, but the mayor's office did not confirm the allegations. The timing of the election does not support a shift in the crowd's price.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 71,
+      "reached_token_cap": false,
+      "final_probability": 0.85,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSPAINPARLI-27-PP",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The People's Party lost its majority in the previous election, so it would need to gain at least 13 seats to win. The People's Party currently has 13 seats, while the PSOE has 121, and Vox has 33. A 13-seat margin is small enough to allow the People's Party to win, but the gap between them is too large to make a decisive difference. The People's Party also has a strong base among young voters who are likely to support them, so they should still win.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The People's Party lost its majority in the previous election, so it would need to gain at least 13 seats to win. The People's Party currently has 13 seats, while the PSOE has 121, and Vox has 33. A 13-seat margin is small enough to allow the People's Party to win, but the gap between them is too large to make a decisive difference. The People's Party also has a strong base among young voters who are likely to support them, so they should still win.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 144,
+      "reached_token_cap": false,
+      "final_probability": 0.745,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXVICTORIANSTATE-26NOV28-LIB",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The revised revision shows that the Liberal candidate has a majority of seats, while the Labor candidate has fewer. The difference is significant enough to support a shift in the crowd forecast. However, the evidence is weak, so return the original crowd probability instead.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The revised revision shows that the Liberal candidate has a majority of seats, while the Labor candidate has fewer. The difference is significant enough to support a shift in the crowd forecast. However, the evidence is weak, so return the original crowd probability instead.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 84,
+      "reached_token_cap": false,
+      "final_probability": 0.9395651787159393,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBCPREMIER-26OCT24-LDOE",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Lorne Doerkson was elected as BC Liberal leader in September 2026, so he would have been the incumbent at the time of the 2026 election. The fact that he has been the incumbent since September suggests he would command the confidence of the Legislative Assembly and exercise the full powers of the office. The packet does not mention any changes to the electoral calendar, so there is no reason to expect a different outcome. The crowd price is based on his current position, which is likely higher than it would be had he been the incumbent. The crowd probability is high, but the crowd observation is weak. The crowd should adjust its forecast accordingly.\", \"log_odds_shift\": -0.1}",
+      "error": {
+        "category": "invalid_rationale",
+        "message": "Invalid rationale length"
+      },
+      "answer": null,
+      "generated_tokens": 169,
+      "reached_token_cap": false,
+      "final_probability": 0.875,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXNAVAJOPRES-26NOV03-JJON",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The revised text suggests the election will be held on November 3, 2026, which would push Justin Jones over the threshold for victory. The crowd has already priced him at 30.94%, so this evidence strongly favors a vote for him. The crowd also priced Crystalyne Curley at 17.77%, but her position is more uncertain than his.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The revised text suggests the election will be held on November 3, 2026, which would push Justin Jones over the threshold for victory. The crowd has already priced him at 30.94%, so this evidence strongly favors a vote for him. The crowd also priced Crystalyne Curley at 17.77%, but her position is more uncertain than his.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 114,
+      "reached_token_cap": false,
+      "final_probability": 0.69,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXONTLIBLEAD-26NOV21-LFAI",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The revised timeline suggests a turnout of 10% more than expected, but the crowd's probability estimate is low. The crowd has already priced Lee Fairclough at 0.79, so an increase would be too much. The crowd's prior price was based on a single candidate, so it doesn't support a higher crowd estimate.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The revised timeline suggests a turnout of 10% more than expected, but the crowd's probability estimate is low. The crowd has already priced Lee Fairclough at 0.79, so an increase would be too much. The crowd's prior price was based on a single candidate, so it doesn't support a higher crowd estimate.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 102,
+      "reached_token_cap": false,
+      "final_probability": 0.79,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXFRPSNOM-26OCT01-RGLU",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The first claim suggests Glucksmann's name was already on the ballot, while the second claims he is the frontrunner. The packet does not provide enough information to determine which is more likely. If Glucksmann is the frontrunner, the crowd will price him higher. If he is the early favourite, the crowd will price him lower. The packet provides no evidence that either is true. Log odds are negative, so this is no change.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The first claim suggests Glucksmann's name was already on the ballot, while the second claims he is the frontrunner. The packet does not provide enough information to determine which is more likely. If Glucksmann is the frontrunner, the crowd will price him higher. If he is the early favourite, the crowd will price him lower. The packet provides no evidence that either is true. Log odds are negative, so this is no change.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 128,
+      "reached_token_cap": false,
+      "final_probability": 0.8421572840642756,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXEFTA2SIGS-27JAN03-AL218",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Massie's discharge petition was based on a prior charge against him, not the current one. It also shows he had used a previous discharge petition to force a vote on the original act, so his signature count would have been lower than the current one. The packet doesn't provide enough information to determine whether the signature count will rise or fall, but the higher probability suggests it will.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Massie's discharge petition was based on a prior charge against him, not the current one. It also shows he had used a previous discharge petition to force a vote on the original act, so his signature count would have been lower than the current one. The packet doesn't provide enough information to determine whether the signature count will rise or fall, but the higher probability suggests it will.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 109,
+      "reached_token_cap": false,
+      "final_probability": 0.46,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXMINLEAD120-26NOV30-JJOR",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The House Republican Conference has already confirmed its leadership election on November 10, 2026. The only remaining candidate is Jim Jordan, who won the 2020 race. If he wins, the majority party would have a clear majority, so the market should resolve to Yes.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The House Republican Conference has already confirmed its leadership election on November 10, 2026. The only remaining candidate is Jim Jordan, who won the 2020 race. If he wins, the majority party would have a clear majority, so the market should resolve to Yes.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 93,
+      "reached_token_cap": false,
+      "final_probability": 0.675,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXENTITYLIST-26NOV-SPEEDMATRIX",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows Megaspeed as a Singapore-based cloud provider, which would be a good reason to add Speedmatrix to the Entity List. Claim 2 suggests Megaspeed was investigating Nvidia chips, so adding Speedmatrix could help prevent future investigations. The Counterpoint claim doesn't support the crowd, but it adds more evidence that the crowd will adjust.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows Megaspeed as a Singapore-based cloud provider, which would be a good reason to add Speedmatrix to the Entity List. Claim 2 suggests Megaspeed was investigating Nvidia chips, so adding Speedmatrix could help prevent future investigations. The Counterpoint claim doesn't support the crowd, but it adds more evidence that the crowd will adjust.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 104,
+      "reached_token_cap": false,
+      "final_probability": 0.535,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSPACEXSTARSHIP-15-26NOV27",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd's forecast was based on a single update from a single source, so it doesn't support a shift in the crowd probability estimate. The crowd has already priced Starship flight 15 at least once, so we can assume they are confident that it will be launched soon. The crowd probability is low enough that a shift would be unlikely.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd's forecast was based on a single update from a single source, so it doesn't support a shift in the crowd probability estimate. The crowd has already priced Starship flight 15 at least once, so we can assume they are confident that it will be launched soon. The crowd probability is low enough that a shift would be unlikely.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 99,
+      "reached_token_cap": false,
+      "final_probability": 0.7549999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXUSLEI-26NOV19-T-0.1",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The Wikipedia revision provides context on the index's purpose and construction, which may support a higher crowd forecast. However, it doesn't provide any new information beyond the index definition. The crowd has already discounted the index at 0.575, so this won't change the crowd estimate.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The Wikipedia revision provides context on the index's purpose and construction, which may support a higher crowd forecast. However, it doesn't provide any new information beyond the index definition. The crowd has already discounted the index at 0.575, so this won't change the crowd estimate.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.575,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXESTPRES-27JAN01-UMAD",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows that the Riigikogu voted on the Estonian presidency on September 2, 2026, with 68 of 101 votes needed. Claim 2 lists Madise as nominated by Reform, SDE, Estonia 200 and Isamaa, with Tiit Land backed by the Centre Party and Mart Helme by EKRE. The latter two are likely to vote for Madise, but the former is unlikely to. The crowd price is based on the probability of Madise being the first president, so the crowd will adjust accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows that the Riigikogu voted on the Estonian presidency on September 2, 2026, with 68 of 101 votes needed. Claim 2 lists Madise as nominated by Reform, SDE, Estonia 200 and Isamaa, with Tiit Land backed by the Centre Party and Mart Helme by EKRE. The latter two are likely to vote for Madise, but the former is unlikely to. The crowd price is based on the probability of Madise being the first president, so the crowd will adjust accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 155,
+      "reached_token_cap": false,
+      "final_probability": 0.955,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXJOHANNESBURGMAYOR-26DEC31-HMAS",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Herman Mashaba has been running against Helen Zille since 2021, so his name should be on the ballot. The fact that he offered a deal to the DA suggests he won't run again. The second claim shows that Mashaba did offer a deal, but it's unclear whether he accepted it. If he does accept, the odds are higher that he will win.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Herman Mashaba has been running against Helen Zille since 2021, so his name should be on the ballot. The fact that he offered a deal to the DA suggests he won't run again. The second claim shows that Mashaba did offer a deal, but it's unclear whether he accepted it. If he does accept, the odds are higher that he will win.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 111,
+      "reached_token_cap": false,
+      "final_probability": 0.84,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXFCCLICENSECASE-ABC27",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows the FCC has already begun its review of ABC. Claim 2 alleges a campaign of censorship, which would likely lead to a stay or injunction. The crowd does not support either.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows the FCC has already begun its review of ABC. Claim 2 alleges a campaign of censorship, which would likely lead to a stay or injunction. The crowd does not support either.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 74,
+      "reached_token_cap": false,
+      "final_probability": 0.3361523109145331,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCAATSA-26JUL-26OCT01",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The White House and the U.S. Department of State have already announced waivers, licenses, terminations, and other actions that remove or suspend sanctions. The Turkish government wants them removed, so they are unlikely to change their stance. The evidence is strong enough to conclude that the crowd will adjust.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The White House and the U.S. Department of State have already announced waivers, licenses, terminations, and other actions that remove or suspend sanctions. The Turkish government wants them removed, so they are unlikely to change their stance. The evidence is strong enough to conclude that the crowd will adjust.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 91,
+      "reached_token_cap": false,
+      "final_probability": 0.13,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBARMMCM-26OCT30-AMAC",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Macacua's 31 seat plurality is strong enough to win the 2026 election even without him winning a majority, but his 15 seat plurality would be enough to keep the incumbent in power. The crowd has high confidence that he will win, so adjust the forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Macacua's 31 seat plurality is strong enough to win the 2026 election even without him winning a majority, but his 15 seat plurality would be enough to keep the incumbent in power. The crowd has high confidence that he will win, so adjust the forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 93,
+      "reached_token_cap": false,
+      "final_probability": 0.79,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSUEZWEEKLY-26NOV15-T330",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows that the canal was fully operational in 2021, while Claim 2 indicates that it has been severely impacted by Houthi attacks. Both are strong indicators of a decline in demand. Log odds of 0.5 means the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows that the canal was fully operational in 2021, while Claim 2 indicates that it has been severely impacted by Houthi attacks. Both are strong indicators of a decline in demand. Log odds of 0.5 means the crowd should adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.47000000000000003,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXPANAMAWEEKLY-26NOV15-T200",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows that the canal has been operating normally since November 2023. Claim 2 suggests that the canal is under threat due to droughts. Both are strong reasons to expect an increase in transit calls. Log odds of 0.5 means the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows that the canal has been operating normally since November 2023. Claim 2 suggests that the canal is under threat due to droughts. Both are strong reasons to expect an increase in transit calls. Log odds of 0.5 means the crowd should adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 94,
+      "reached_token_cap": false,
+      "final_probability": 0.625,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXGRENADA-26NOV05-NDC",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2026 election is likely to be close, so the crowd should adjust its forecast to reflect that. The Prime Minister's victory over the New National Party suggests he has a strong chance of winning the seat, but the New National Party still has a significant lead. The crowd should therefore adjust its forecast to say it will probably go to the Prime Minister's side.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 2026 election is likely to be close, so the crowd should adjust its forecast to reflect that. The Prime Minister's victory over the New National Party suggests he has a strong chance of winning the seat, but the New National Party still has a significant lead. The crowd should therefore adjust its forecast to say it will probably go to the Prime Minister's side.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 108,
+      "reached_token_cap": false,
+      "final_probability": 0.665,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXMALACCA-26NOV14-BN",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Barisan Nasional has been the coalition that won the last election, so it should be the winner here. The crowd price in this case is 0.5, which means there is no significant shift in the crowd forecast. However, the crowd observed at the time was 0.89, indicating a strong preference for Barisan Nasional. This suggests a more favorable crowd forecast than the crowd observed.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Barisan Nasional has been the coalition that won the last election, so it should be the winner here. The crowd price in this case is 0.5, which means there is no significant shift in the crowd forecast. However, the crowd observed at the time was 0.89, indicating a strong preference for Barisan Nasional. This suggests a more favorable crowd forecast than the crowd observed.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 115,
+      "reached_token_cap": false,
+      "final_probability": 0.8899999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBAYAREATRANSIT-26NOV03",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Supporters have qualified it as a citizen initiative with more than 241,000 signatures, so it's likely a real issue. The measure requires a simple majority, but the crowd is leaning toward yes. Log odds are small enough that this doesn't matter.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Supporters have qualified it as a citizen initiative with more than 241,000 signatures, so it's likely a real issue. The measure requires a simple majority, but the crowd is leaning toward yes. Log odds are small enough that this doesn't matter.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 88,
+      "reached_token_cap": false,
+      "final_probability": 0.605,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXMDQUESTION3-26NOV03",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows that Maryland's constitution does not provide criteria for congressional district boundaries. Claim 2 indicates that the amendment was introduced by a House committee in March 2026, so it would be reasonable to assume that the committee did not consider the districting requirement. The crowd likely believes that the committee will support the amendment, but the committee could have changed its mind. Log odds are small enough that this is unlikely to cause a significant shift.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows that Maryland's constitution does not provide criteria for congressional district boundaries. Claim 2 indicates that the amendment was introduced by a House committee in March 2026, so it would be reasonable to assume that the committee did not consider the districting requirement. The crowd likely believes that the committee will support the amendment, but the committee could have changed its mind. Log odds are small enough that this is unlikely to cause a significant shift.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 124,
+      "reached_token_cap": false,
+      "final_probability": 0.405,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXMOPROPA-26NOV03-YES",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Claim 1 shows that the map will take effect even if the voters reject the proposition. Claim 2 shows that the court's ruling means the map will remain unchanged. The crowd price is too low to support either claim. Log odds are -0.5, so adjust the crowd forecast.\", \"log_odds_shift\": -0.5}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Claim 1 shows that the map will take effect even if the voters reject the proposition. Claim 2 shows that the court's ruling means the map will remain unchanged. The crowd price is too low to support either claim. Log odds are -0.5, so adjust the crowd forecast.",
+        "log_odds_shift": -0.5,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 93,
+      "reached_token_cap": false,
+      "final_probability": 0.1985496152990068,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXNCCOURT-26-AEAR",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Earls' campaign has been strong since 2018, while Stevens has been weak. The court's high-profile nature makes it more likely that Earls will win. The crowd price in this case is low, so the crowd should adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Earls' campaign has been strong since 2018, while Stevens has been weak. The court's high-profile nature makes it more likely that Earls will win. The crowd price in this case is low, so the crowd should adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 86,
+      "reached_token_cap": false,
+      "final_probability": 0.902,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXMTCOURT-26-AEDD",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"Eddy won the primary by a large margin, but her victory was due to a strong field of challengers rather than a narrow lead over Wilson. The crowd likely expects a close race, so adjust the forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "Eddy won the primary by a large margin, but her victory was due to a strong field of challengers rather than a narrow lead over Wilson. The crowd likely expects a close race, so adjust the forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 76,
+      "reached_token_cap": false,
+      "final_probability": 0.745,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXTOKENUSE-26NOV09-T207",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price in the wiki article is too high. The wiki article doesn't provide enough information to determine whether the crowd has priced in the full number of tokens claimed by OpenRouter. The crowd price is too high to support a crowd forecast.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd price in the wiki article is too high. The wiki article doesn't provide enough information to determine whether the crowd has priced in the full number of tokens claimed by OpenRouter. The crowd price is too high to support a crowd forecast.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 78,
+      "reached_token_cap": false,
+      "final_probability": 0.67,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDSA-26NOV19-HOLD",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The South African Reserve Bank's repo rate was unchanged, so it would be reasonable to assume that the market will hold the current rate. The crowd price this at 6.75%, which is within the range of the crowd's expected value.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The South African Reserve Bank's repo rate was unchanged, so it would be reasonable to assume that the market will hold the current rate. The crowd price this at 6.75%, which is within the range of the crowd's expected value.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 79,
+      "reached_token_cap": false,
+      "final_probability": 0.8649999999999999,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCBDINDONESIA-26NOV18-HOLD",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The approval of the president and election of Destry Damayanti are strong indicators that Bank Indonesia will keep the current rate. The package does not mention any other actions, so it is unlikely to change. However, the package also mentions the approval of the president, which could be seen as an indication that the government is supportive of the president's agenda. This makes the evidence stronger than the crowd probability.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The approval of the president and election of Destry Damayanti are strong indicators that Bank Indonesia will keep the current rate. The package does not mention any other actions, so it is unlikely to change. However, the package also mentions the approval of the president, which could be seen as an indication that the government is supportive of the president's agenda. This makes the evidence stronger than the crowd probability.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 110,
+      "reached_token_cap": false,
+      "final_probability": 0.595,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXPOWERKWH-26NOV10-T19.2",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The rise in utility costs since 2020 has been substantial, but it's unclear whether this trend will continue. The crowd likely expects an increase in demand, so we adjust the forecast accordingly. The crowd observed that US utility costs are rising, but they don't provide specific details on how much they expect to rise. We use the crowd's estimate of 40% to indicate a moderate increase, which is within the range of expected increases.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The rise in utility costs since 2020 has been substantial, but it's unclear whether this trend will continue. The crowd likely expects an increase in demand, so we adjust the forecast accordingly. The crowd observed that US utility costs are rising, but they don't provide specific details on how much they expect to rise. We use the crowd's estimate of 40% to indicate a moderate increase, which is within the range of expected increases.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 121,
+      "reached_token_cap": false,
+      "final_probability": 0.595,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXVHAPRPOTUS-26NOV13-B38.5",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"Polling aggregator data shows Trump's approval was around 38-39% as of November 1, 2026. The crowd forecast assumes this level of support, so it shifts the forecast to 38.5%. This is a small shift that does not warrant a full adjustment.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "Polling aggregator data shows Trump's approval was around 38-39% as of November 1, 2026. The crowd forecast assumes this level of support, so it shifts the forecast to 38.5%. This is a small shift that does not warrant a full adjustment.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.27,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXSPOT-26OCTMAU-790000000",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The spike in paid users suggests an increase in subscription revenue, which could push Spotify above 800m. The spike in free users also indicates a strong demand for streaming services, so this should be enough to boost the number. Log odds of 0.5 means we're on the safe side here.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The spike in paid users suggests an increase in subscription revenue, which could push Spotify above 800m. The spike in free users also indicates a strong demand for streaming services, so this should be enough to boost the number. Log odds of 0.5 means we're on the safe side here.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 92,
+      "reached_token_cap": false,
+      "final_probability": 0.52,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXRDDT-26OCTDAU-134000000",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The crowd price above 134 million daily active uniques in Q3 2026, so adjust the forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The crowd price above 134 million daily active uniques in Q3 2026, so adjust the forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 57,
+      "reached_token_cap": false,
+      "final_probability": 0.48,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXCRWV-26NOVCENTERS-55",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"CoreWeave's 51 data centers in North America and Europe support a strong demand for its services. The crowd price above 55 data centers in Q3 2026, so adjust the probability accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "CoreWeave's 51 data centers in North America and Europe support a strong demand for its services. The crowd price above 55 data centers in Q3 2026, so adjust the probability accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 75,
+      "reached_token_cap": false,
+      "final_probability": 0.46,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXUBER-26NOVTRIPS-4099999999.9999995",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The claim that Uber Technologies Inc. reported above 4099999999.9999995 total trips in Q3 2026 is strong evidence that the crowd priced in was above 4.1 billion trips. The packet text does not support this claim, so adjust the crowd forecast accordingly.\", \"log_odds_shift\": 1}",
+      "error": {
+        "category": "invalid_shift",
+        "message": "Invalid shift"
+      },
+      "answer": null,
+      "generated_tokens": 100,
+      "reached_token_cap": false,
+      "final_probability": 0.585,
+      "crowd_fallback": true
+    },
+    {
+      "question_id": "kalshi:KXNEWZEALANDPARLI-26DEC31-NAT",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"National won the 2023 election, so it would be a strong candidate for victory in the next election. The coalition government formed by the National and ACT parties is likely to be seen as a positive sign for the future. However, the National party needs to win at least 20% of the seats to form a majority government, which is unlikely given its current performance.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "National won the 2023 election, so it would be a strong candidate for victory in the next election. The coalition government formed by the National and ACT parties is likely to be seen as a positive sign for the future. However, the National party needs to win at least 20% of the seats to form a majority government, which is unlikely given its current performance.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 110,
+      "reached_token_cap": false,
+      "final_probability": 0.685,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXISLEMINISTER-26SEP24-CTHO",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The 2026 general election was held on the same day as the 2026 Manx general election, so the incumbent must be re-elected. The fact that Thomas won by a narrow margin suggests he will win again, but the crowd price him at 0.58. A shift in the crowd's forecast would be small, so treat it as a single number.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The 2026 general election was held on the same day as the 2026 Manx general election, so the incumbent must be re-elected. The fact that Thomas won by a narrow margin suggests he will win again, but the crowd price him at 0.58. A shift in the crowd's forecast would be small, so treat it as a single number.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 112,
+      "reached_token_cap": false,
+      "final_probability": 0.58,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXBA-26OCTDELIV-161",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1], \"counterpoint\": [1], \"rationale\": \"The evidence that Boeing has already delivered 2,360 737 MAX aircraft and holds orders for 4,846 more does not support a shift in the crowd's forecast beyond the current level of 161. The evidence is weak, but it suggests Boeing will continue to deliver at least this level. The crowd should adjust its forecast accordingly.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1
+        ],
+        "counterpoint": [
+          1
+        ],
+        "rationale": "The evidence that Boeing has already delivered 2,360 737 MAX aircraft and holds orders for 4,846 more does not support a shift in the crowd's forecast beyond the current level of 161. The evidence is weak, but it suggests Boeing will continue to deliver at least this level. The crowd should adjust its forecast accordingly.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 105,
+      "reached_token_cap": false,
+      "final_probability": 0.42500000000000004,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXMAMDANIPOLL-26AUG13-AL64",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The Siena poll puts Mamdani's support in New York City at 64%, which is higher than the 58-26% in June 2026. The Siena poll was released on August 13, so it would be reasonable to assume that the same poll will be released again soon. The crowd price in New York City is likely to increase over time, so this poll should be seen as a good indicator of future trends.\", \"log_odds_shift\": 0}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The Siena poll puts Mamdani's support in New York City at 64%, which is higher than the 58-26% in June 2026. The Siena poll was released on August 13, so it would be reasonable to assume that the same poll will be released again soon. The crowd price in New York City is likely to increase over time, so this poll should be seen as a good indicator of future trends.",
+        "log_odds_shift": 0,
+        "judgment": "no_change"
+      },
+      "generated_tokens": 128,
+      "reached_token_cap": false,
+      "final_probability": 0.555,
+      "crowd_fallback": false
+    },
+    {
+      "question_id": "kalshi:KXOMARVOTE-26",
+      "split": "test",
+      "arm": "expanded_51",
+      "epoch": 2,
+      "optimizer_steps": 66,
+      "raw_response": "{\"evidence\": [1, 2], \"counterpoint\": [2], \"rationale\": \"The search warrants are credible but the search itself is questionable. The Wall Street Journal report suggests the goal is to build a case to deport, so the odds favor a negative outcome. The search warrant is credible but the search itself is questionable.\", \"log_odds_shift\": -0.1}",
+      "error": null,
+      "answer": {
+        "evidence": [
+          1,
+          2
+        ],
+        "counterpoint": [
+          2
+        ],
+        "rationale": "The search warrants are credible but the search itself is questionable. The Wall Street Journal report suggests the goal is to build a case to deport, so the odds favor a negative outcome. The search warrant is credible but the search itself is questionable.",
+        "log_odds_shift": -0.1,
+        "judgment": "crowd_too_high"
+      },
+      "generated_tokens": 82,
+      "reached_token_cap": false,
+      "final_probability": 0.7623607992640338,
+      "crowd_fallback": false
+    }
+  ]
+}
