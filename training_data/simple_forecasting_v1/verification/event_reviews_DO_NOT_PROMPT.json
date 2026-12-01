@@ -53334,31 +53334,73 @@
     "forecast_stop_exclusive_utc": "2026-10-18T00:00:00Z",
     "target_match_explanation": "The outcome source corresponds to the geographic scope, dates and statistic or election named in the native contract.",
     "outcome_explanation": "Yokohama’s final count put Atsumi Harasawa first with 552,207 votes, matching the native Yes settlement.",
-    "background_sufficiency_explanation": "Dated pre-cutoff reporting supplies a relevant prior observation or candidate roster.",
+    "background_sufficiency_explanation": "Dated pre-cutoff pinned encyclopedia revisions supply the incumbent mayor's bullying scandal that preceded the race and the scheduled election date; the candidate roster is not covered.",
     "context_coverage_level": "event_specific_context",
     "label_evidence_kind": "primary_document_and_native_settlement",
     "background_sources": [
       {
-        "source_id": "fetched-c502bdb126e8",
-        "source_url": "https://www.city.yokohama.lg.jp/kohoku/kusei/koho/kuban/2026kohoku.files/0871_20260924.pdf",
-        "payload_file": "work/simple_forecasting/verification_sources/c502bdb126e8e5d5198fbbf0151327869b6ed00238f818ed0dda4e4f9054e070.bin",
-        "payload_sha256": "c502bdb126e8e5d5198fbbf0151327869b6ed00238f818ed0dda4e4f9054e070",
-        "retrieved_at_utc": "2026-11-30T07:39:01.402462+00:00",
+        "source_id": "wiki-68541024-1373338760",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1373338760&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/3b7ba21fcfb4b1a6c129203352cd31d59bb2b0142b52d655c439cc3004d6694b.bin",
+        "payload_sha256": "3b7ba21fcfb4b1a6c129203352cd31d59bb2b0142b52d655c439cc3004d6694b",
+        "retrieved_at_utc": "2026-12-01T01:26:01.591180+00:00",
         "support_quotes": [
-          "年 10月号",
-          "横浜市長選挙について"
+          "In July 2026, a third-party investigation confirmed these allegations",
+          "Yokohama mayor abused authority to bully subordinates: city"
         ],
-        "availability_kind": "versioned_public_document",
-        "document_identity": "https://www.city.yokohama.lg.jp/kohoku/kusei/koho/kuban/2026kohoku.files/0871_20260924.pdf",
-        "publication_date_quote": "年 10月号",
-        "available_at_utc": "2026-10-02T00:00:00Z"
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "Takeharu Yamanaka",
+        "wiki_page_id": 68541024,
+        "wiki_revision_id": 1373338760,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "68541024",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1373338760"
+      },
+      {
+        "source_id": "wiki-79299015-1379168804",
+        "source_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&revids=1379168804&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+        "payload_file": "work/simple_forecasting/verification_sources/640d5c611482fbcfa6a53438467c9d8a0310c6bfdae5655703f1ef4d3a36819e.bin",
+        "payload_sha256": "640d5c611482fbcfa6a53438467c9d8a0310c6bfdae5655703f1ef4d3a36819e",
+        "retrieved_at_utc": "2026-12-01T01:26:02.747456+00:00",
+        "support_quotes": [
+          "October 18 – [[2026 Yokohama mayoral election]] will be held."
+        ],
+        "availability_kind": "pinned_wiki_revision",
+        "wiki_title": "2026 in Japan",
+        "wiki_page_id": 79299015,
+        "wiki_revision_id": 1379168804,
+        "json_content_pointer": [
+          "query",
+          "pages",
+          "79299015",
+          "revisions",
+          0,
+          "slots",
+          "main",
+          "*"
+        ],
+        "archive_url": "https://en.wikipedia.org/w/index.php?oldid=1379168804"
       }
     ],
     "background_claims": [
       {
-        "text": "Yokohama’s October ward bulletin announced that voting for mayor would be held on October 18 from 7 a.m. to 8 p.m.",
+        "text": "In January 2026 Yokohama Mayor Takeharu Yamanaka apologised after his human-resources chief accused him of abusive language toward staff, and in July 2026 a city third-party investigation confirmed the allegations that he abused his authority to bully subordinates.",
         "source_ids": [
-          "fetched-c502bdb126e8"
+          "wiki-68541024-1373338760"
+        ]
+      },
+      {
+        "text": "The 2026 Yokohama mayoral election was scheduled to be held on October 18, 2026.",
+        "source_ids": [
+          "wiki-79299015-1379168804"
         ]
       }
     ],
@@ -53386,7 +53428,7 @@
         ]
       }
     ],
-    "verified_background": "Yokohama’s October ward bulletin announced that voting for mayor would be held on October 18 from 7 a.m. to 8 p.m. [fetched-c502bdb126e8]",
+    "verified_background": "In January 2026 Yokohama Mayor Takeharu Yamanaka apologised after his human-resources chief accused him of abusive language toward staff, and in July 2026 a city third-party investigation confirmed the allegations that he abused his authority to bully subordinates. [wiki-68541024-1373338760]\n\nThe 2026 Yokohama mayoral election was scheduled to be held on October 18, 2026. [wiki-79299015-1379168804]",
     "limitations": [
       "Context is sufficient for this limited forecasting exercise, not an exhaustive news reconstruction."
     ]
