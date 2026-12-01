@@ -27,7 +27,7 @@ from pathlib import Path
 API = 'https://en.wikipedia.org/w/api.php'
 UA = {'User-Agent': 'ConsensusBuildingResearch/0.1 (academic forecasting dataset; low volume)'}
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / 'work/multi_checkpoint/wiki_diffs'
+OUT = ROOT / 'work/multi_checkpoint/wiki_diffs'  # --out overrides
 PAUSE = 1.0  # seconds between requests; Wikimedia asks for serial, modest traffic
 
 
@@ -107,30 +107,80 @@ def strip_templates(text):
     return ''.join(out)
 
 
+def clean_inline(line):
+    line = LINK.sub(r'\1', line)
+    line = EXT.sub(r'\1', line)
+    return ' '.join(FMT.sub('', TAG.sub('', line)).split())
+
+
+def table_rows(lines):
+    """Flatten wikitable rows to 'cell; cell; cell' strings (polls, candidate tables)."""
+    rows, cells = [], []
+    for line in lines:
+        if line.startswith('|-') or line.startswith('|}'):
+            if cells:
+                rows.append('; '.join(c for c in cells if c))
+            cells = []
+            continue
+        if line.startswith(('|+', '{|')):
+            continue
+        if line.startswith(('|', '!')):
+            for cell in re.split(r'\|\||!!', line[1:]):
+                if '|' in cell and not cell.strip().startswith('[['):
+                    cell = cell.split('|')[-1]  # drop cell attributes like style="..."|
+                cells.append(clean_inline(cell))
+        elif cells:
+            cells[-1] = (cells[-1] + ' ' + clean_inline(line)).strip()
+    if cells:
+        rows.append('; '.join(c for c in cells if c))
+    return [r for r in rows if len(re.findall(r'[A-Za-z]{2,}', r)) >= 3]
+
+
 def sentences(raw, section=None):
-    """Rough plain-text sentences with their section heading. Tables and templates are dropped."""
+    """Rough plain-text sentences and table rows with their heading path. Templates are dropped.
+
+    section: keep only text under a heading whose title contains this string, including its subsections.
+    """
     text = COMMENT.sub('', raw)
     text = REF.sub('', text)
     text = strip_templates(text)
-    text = re.sub(r'\{\|.*?\|\}', '', text, flags=re.S)  # tables
-    current, result = '', []
+    stack, result, in_table, table = [], [], False, []
+
+    def path():
+        return ' > '.join(t for _, t in stack)
+
+    def wanted():
+        return not section or any(section.lower() in t.lower() for _, t in stack)
+
     for line in text.split('\n'):
+        if in_table:
+            table.append(line.strip())
+            if line.strip().startswith('|}'):
+                in_table = False
+                if wanted():
+                    result.extend((path(), 'Table row: ' + r) for r in table_rows(table))
+                table = []
+            continue
+        if line.strip().startswith('{|'):
+            in_table, table = True, [line.strip()]
+            continue
         h = re.match(r'^(=+)\s*(.*?)\s*\1\s*$', line)
         if h:
-            current = h.group(2)
+            level = len(h.group(1))
+            while stack and stack[-1][0] >= level:
+                stack.pop()
+            stack.append((level, h.group(2)))
             continue
-        if section and section.lower() not in current.lower():
+        if not wanted():
             continue
         line = line.lstrip('*#:; ').strip()
         if not line or line.startswith(('[[File:', '[[Image:', '[[Category:', '|', '!')):
             continue
-        line = LINK.sub(r'\1', line)
-        line = EXT.sub(r'\1', line)
-        line = FMT.sub('', TAG.sub('', line))
+        line = clean_inline(line)
         for s in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"(])', line):
             s = ' '.join(s.split())
             if len(s) >= 25:
-                result.append((current, s))
+                result.append((path(), s))
     return result
 
 
@@ -145,7 +195,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--anchors', required=True)
     ap.add_argument('--only', default='')
+    ap.add_argument('--out', default='', help='output folder (default work/multi_checkpoint/wiki_diffs)')
     args = ap.parse_args()
+    global OUT
+    if args.out:
+        OUT = ROOT / args.out
     spec = json.load(open(args.anchors))
     OUT.mkdir(parents=True, exist_ok=True)
     for ev in spec['events']:

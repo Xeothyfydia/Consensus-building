@@ -24,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DIR = ROOT / 'training_data/multi_checkpoint_v1'
 DIFFS = ROOT / 'work/multi_checkpoint/wiki_diffs'
+DIFFS_R2 = ROOT / 'work/multi_checkpoint/wiki_diffs_r2'  # round 2 (re-anchored thin events) wins when present
 TOKEN_CAP = 2048
 VISIBILITY_LAG = dt.timedelta(hours=24)
 MAX_ENTRY_WORDS = 60
@@ -36,8 +37,8 @@ SALIENT = re.compile(r'\b(poll|polling|survey|ruling|ruled|court|vote[ds]?|voted
                      r'resign|fired|dismiss|indict|charged|endorse|nominat|primary|debate|sanction|tariff|'
                      r'agreement|talks|summit|ceasefire|signed|veto|passed|rejected|approved|elected|'
                      r'appointed|arrest|extradit|rate|inflation|hike|cut|percent|%)\w*', re.I)
-SKIP_SECTIONS = re.compile(r'^(external links|references|see also|notes|further reading|endorsements?|declined|'
-                           r'withdrawn|potential|publicly expressed interest|filed paperwork|disqualified|'
+SKIP_SECTIONS = re.compile(r'^(external links|references|see also|notes|further reading|endorsements?|'
+                           r'potential|publicly expressed interest|filed paperwork|'
                            r'personal life|early life|education)\b', re.I)
 MIN_ENTRY_WORDS = 8
 MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December'
@@ -79,7 +80,9 @@ def mentions_future_as_past(text, public_at):
 
 def load_entries(event_key, audit):
     slug = re.sub(r'[^A-Za-z0-9]+', '_', event_key)[:80]
-    path = DIFFS / f'{slug}.jsonl'
+    path = DIFFS_R2 / f'{slug}.jsonl'
+    if not path.exists():
+        path = DIFFS / f'{slug}.jsonl'
     if not path.exists():
         return None
     rows = [json.loads(l) for l in path.read_text(encoding='utf-8').splitlines() if l.strip()]
@@ -97,17 +100,22 @@ def load_entries(event_key, audit):
                 continue
             later_removed = set(revs[i + 1]['removed']) if i + 1 < len(revs) else None
             for a in r['added']:
-                s = a['text']
+                raw = a['text']  # exactly as stored, for comparisons with removed sentences
+                s = raw
                 why = None
-                if SKIP_SECTIONS.match(a['section'] or ''):
+                parts = [x.strip() for x in (a['section'] or '').split('>') if x.strip()]
+                if s.startswith('Table row: ') or len(s.split()) < 12:
+                    # list items and table rows only make sense with their heading, e.g. "Withdrawn: Jane Doe"
+                    s = (' > '.join(parts[-2:]) + ': ' if parts else '') + s.replace('Table row: ', '')
+                if any(SKIP_SECTIONS.match(x) for x in parts):
                     why = 'list_or_boilerplate_section'
                 elif len(s.split()) < MIN_ENTRY_WORDS:
                     why = 'too_short'
-                elif any(difflib.SequenceMatcher(None, s, old).ratio() >= REWORD_RATIO for old in r['removed']):
+                elif any(difflib.SequenceMatcher(None, raw, old).ratio() >= REWORD_RATIO for old in r['removed']):
                     why = 'cosmetic_reword'
                 elif later_removed is None:
                     why = 'persistence_unverified'
-                elif s in later_removed:
+                elif raw in later_removed:
                     why = 'reverted_next_day'
                 elif HINDSIGHT.search(s):
                     why = 'hindsight_wording'
