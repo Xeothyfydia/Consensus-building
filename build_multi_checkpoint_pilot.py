@@ -77,7 +77,7 @@ def load_entries(event_key, audit):
     path = DIFFS / f'{slug}.jsonl'
     if not path.exists():
         return None
-    rows = [json.loads(l) for l in open(path)]
+    rows = [json.loads(l) for l in path.read_text(encoding='utf-8').splitlines() if l.strip()]
     by_title = {}
     for r in rows:
         if r.get('error'):
