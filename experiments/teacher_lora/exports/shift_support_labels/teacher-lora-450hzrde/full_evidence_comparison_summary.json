@@ -1,0 +1,62 @@
+{
+  "mode": "forecast_replay",
+  "questions": 150,
+  "label_permutations_per_question": 6,
+  "optimizer_steps": 0,
+  "arms": {
+    "base_3b": {
+      "direction_counts": {
+        "lower": 56,
+        "hold": 69,
+        "raise": 25
+      }
+    }
+  },
+  "larger_checkpoint": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  },
+  "holdout_sha256": "3dd26c48779e31a250f8f5bf1f3aabf2533794f09eda58c9583ec8ffa56d0264",
+  "families": 121,
+  "evidence_input": "all dated packet claims",
+  "direction_shifts": {
+    "raise": 0.1,
+    "lower": -0.1,
+    "hold": 0.0
+  },
+  "brier": {
+    "raw_crowd": 0.15344317706904062,
+    "fixed_constant_shift": 0.15125997837384128,
+    "refit_constant_shift": 0.1516710836786643,
+    "base_3b": 0.15174782881703427
+  },
+  "by_claim_coverage": {
+    "all_questions": {
+      "questions": 150,
+      "brier": {
+        "raw_crowd": 0.15344317706904062,
+        "base_3b": 0.15174782881703427,
+        "no_evidence": 0.1515343091013458,
+        "first_claim": 0.15210301248892005
+      }
+    },
+    "multiple_claims": {
+      "questions": 64,
+      "brier": {
+        "raw_crowd": 0.16067796484375,
+        "base_3b": 0.15964231425758157,
+        "no_evidence": 0.16086523145566256,
+        "first_claim": 0.16047477598856386
+      }
+    },
+    "single_claim": {
+      "questions": 86,
+      "brier": {
+        "raw_crowd": 0.14805914895762898,
+        "base_3b": 0.14587286290778978,
+        "no_evidence": 0.14459036688417984,
+        "first_claim": 0.14587286290778978
+      }
+    }
+  }
+}
