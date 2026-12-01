@@ -1,0 +1,104 @@
+{
+  "questions": 150,
+  "families": 121,
+  "optimizer_steps": 66,
+  "note": "Repository test split includes previously evaluated cases.",
+  "training_fit_constant_shift": 0.149,
+  "baselines": {
+    "raw_crowd": 0.15344317706904062,
+    "fixed_0_227": 0.15125997837384128,
+    "refit_constant": 0.1516710836786643
+  },
+  "arms": {
+    "historical_33_step_66": {
+      "total": 150,
+      "usable": 118,
+      "reached_cap": 7,
+      "errors": {
+        "invalid_rationale": 11,
+        "malformed_json": 11,
+        "invalid_citation_count": 5,
+        "invalid_shift": 5
+      },
+      "shift_directions": {
+        "no_change": 82,
+        "crowd_too_high": 34,
+        "crowd_too_low": 2
+      },
+      "max_size_shifts": 7,
+      "large_shifts": 8,
+      "brier": 0.15684060531108346
+    },
+    "focused_33_step_66": {
+      "total": 150,
+      "usable": 132,
+      "reached_cap": 2,
+      "errors": {
+        "invalid_rationale": 4,
+        "malformed_json": 7,
+        "invalid_citation_count": 1,
+        "invalid_shift": 6
+      },
+      "shift_directions": {
+        "no_change": 101,
+        "crowd_too_high": 27,
+        "crowd_too_low": 4
+      },
+      "max_size_shifts": 10,
+      "large_shifts": 11,
+      "brier": 0.15541101895034415
+    },
+    "expanded_51_step_66": {
+      "total": 150,
+      "usable": 135,
+      "reached_cap": 0,
+      "errors": {
+        "invalid_rationale": 6,
+        "malformed_json": 4,
+        "invalid_citation_count": 2,
+        "invalid_shift": 3
+      },
+      "shift_directions": {
+        "crowd_too_high": 32,
+        "no_change": 100,
+        "crowd_too_low": 3
+      },
+      "max_size_shifts": 16,
+      "large_shifts": 17,
+      "brier": 0.15645324548358275
+    },
+    "updated_57_step_66": {
+      "total": 150,
+      "usable": 129,
+      "reached_cap": 0,
+      "errors": {
+        "malformed_json": 5,
+        "invalid_rationale": 6,
+        "invalid_citation_count": 2,
+        "invalid_shift": 8
+      },
+      "shift_directions": {
+        "no_change": 86,
+        "crowd_too_high": 38,
+        "crowd_too_low": 5
+      },
+      "max_size_shifts": 15,
+      "large_shifts": 17,
+      "brier": 0.15751636387737347
+    },
+    "base_model": {
+      "total": 150,
+      "usable": 0,
+      "reached_cap": 71,
+      "errors": {
+        "malformed_json": 145,
+        "invalid_fields": 2,
+        "invalid_claim_id": 3
+      },
+      "shift_directions": {},
+      "max_size_shifts": 0,
+      "large_shifts": 0,
+      "brier": 0.15344317706904062
+    }
+  }
+}
