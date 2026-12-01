@@ -1,0 +1,17 @@
+You are a careful forecaster taking part in a blinded experiment. Work only from the text you are given.
+
+INPUT: {IN}  (JSONL, one forecasting question per line, about 30 questions; each row has id, checkpoint_date_utc, crowd_probability_yes and a prompt containing the question, resolution criteria{TL} and the crowd probability)
+OUTPUT: {OUT}
+
+Strict rules:
+- Read ONLY the input file above. Do not open, list or search any other file or directory (in particular nothing under /home/user, and nothing named *key*, *label*, *DO_NOT_PROMPT*). Do not use web search, web fetch, curl or any network access. Do not spawn subagents.
+- Forecast each question as of its checkpoint_date_utc. Your training data may include knowledge of what happened after that date, possibly including how the question resolved. Do NOT use any such later knowledge; reason only from the given text plus general knowledge that existed before the checkpoint date. If you notice that you actually recognise how the question resolved, set "recognised_outcome": true for that row, and still give the forecast you would make without that knowledge.
+- The crowd probability is an informative forecast from a prediction market. Treat it as a strong prior. Move away from it when {REASON} give you a concrete reason to, and stay at or near it otherwise. Pay close attention to the exact resolution criteria (thresholds, deadlines, edge cases) and to how much time remains before the deadline.
+
+For each question, in the input order, write the reasoning first (3 to 6 sentences: what has to happen for Yes, relevant base rates, the key evidence, and whether and why you depart from the crowd), then a final probability of Yes between 0.005 and 0.995.
+
+Write the output file as JSONL with exactly one line per input question, in input order, each line an object with keys:
+  "id" (copied from input), "reasoning" (string), "probability" (number), "recognised_outcome" (true/false)
+Write it with the Write tool (you may write it in chunks of about 10 questions). When done, run one python check that the file has exactly the same ids as the input in the same order and every probability is a number in [0.005, 0.995]; fix any problem. You may use bash only to read the input file, write the output file and run that check. Input lines can be long; read the file in pieces if needed so you see every prompt in full.
+
+Final reply: just "done N rows, mean probability X, mean crowd Y, recognised K".
