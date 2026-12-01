@@ -1,0 +1,745 @@
+[
+  {
+    "event_key": "kalshi:KXFCCLICENSECASE-ABC27",
+    "family": "fcc-abc-license-renewal-litigation-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In April 2026 the FCC opened reviews into eight television broadcast licenses owned by Disney (ABC), directing early license renewals.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This claim suggests that the FCC has already begun reviewing ABC's license renewal process, which would likely result in a temporary injunction or stay halting the renewal proceedings.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"In August 2026 Disney filed a lawsuit against the FCC and Chairman Brendan Carr, alleging a 'campaign of censorship' in violation of the First Amendment.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This claim indicates that the lawsuit may lead to a temporary restraining order or other measures to prevent further action, potentially resulting in a stay halting the renewal proceedings.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.455,
+      "fixed_constant_shift": 0.5116258102743222,
+      "base_unconstrained": 0.45499999999999996,
+      "base_schema_constrained": 0.3361523109145331
+    }
+  },
+  {
+    "event_key": "kalshi:KXCAATSA-26JUL-26OCT01",
+    "family": "us-turkey-caatsa-sanctions-relief-2026",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Turkey has been subject to CAATSA Section 231 sanctions over its S-400 purchase, which cut it off from NATO procurement; in 2026 Turkey was still asking NATO allies to lift restrictions.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- The claim provides specific information about Turkey's current stance on sanctions and their impact on NATO relations.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Turkish Foreign Minister Hakan Fidan stated in January 2025 that Turkey wanted all sanctions, especially those under CAATSA, removed; Israel lobbied against F-35 sales to Turkey.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This claim suggests that Turkey may be actively seeking to remove certain sanctions, even though they are currently in place.\",\n      \"log_odds_shift\": 0.5\n    }"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.13,
+      "fixed_constant_shift": 0.1578970866462673,
+      "base_unconstrained": 0.13,
+      "base_schema_constrained": 0.08309961537163583
+    }
+  },
+  {
+    "event_key": "kalshi:KXBARMMCM-26OCT30-AMAC",
+    "family": "bangsamoro-chief-minister-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 Bangsamoro parliamentary election produced a hung parliament with no party reaching the 41 seats needed for a majority.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that the 2026 Bangsamoro parliamentary election resulted in a hung parliament due to the absence of a clear majority party.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The Bangsamoro Federalist Party of incumbent interim Chief Minister Abdulraof Macacua holds a one-seat plurality with 31 seats, followed by the UBJP with 30 and the Bangsamoro Grand Coalition with 15.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence indicates that Abdulraof Macacua's party has a strong plurality with 31 seats, which aligns with the assumption that he will win the election.\","
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.79,
+      "fixed_constant_shift": 0.8251916475933326,
+      "base_unconstrained": 0.79,
+      "base_schema_constrained": 0.6952808675438306
+    }
+  },
+  {
+    "event_key": "kalshi:KXSUEZWEEKLY-26NOV15-T330",
+    "family": "suez-canal-weekly-transits-nov-9-15-2026",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In 2021 more than 20,600 vessels traversed the Suez Canal, an average of 56 per day; 2016 expansion works nearly doubled daily capacity from 49 to 97 ships.\",\n      \"counterpoint\": [],\n      \"rationale\": \"IMF PortWatch reports that more than 20,600 vessels passed through the Suez Canal in 2021, averaging 56 per day.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Houthi attacks on shipping off Yemen caused Egypt monthly Suez Canal revenue losses of about $800 million.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This event has been attributed to political tensions rather than economic factors.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The IMF PortWatch report indicates that more than 330 transit calls were made through the Suez Canal between November 9 and November 15, 2026. This aligns with the observed increase in the number of transit calls reported by the IMF PortWatch. The total count is calculated by summing daily counts from November 9 to November 15, which would confirm the market's resolution to Yes based on the provided data. The timeframe spans from October 2026 to December 2026, so the market will resolve no earlier than Tuesday at 9 AM following the end of this period, once complete data is available. The sources cited are reliable and provide accurate information about the Suez Canal's traffic statistics over the specified time frame. The crowd probability is 0.47, indicating a moderate likelihood of the market resolving to Yes given the current evidence.\" ,\n  \"log_odds_shift\": -0"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.47,
+      "fixed_constant_shift": 0.5266885324250676,
+      "base_unconstrained": 0.47000000000000003,
+      "base_schema_constrained": 0.47000000000000003
+    }
+  },
+  {
+    "event_key": "kalshi:KXPANAMAWEEKLY-26NOV15-T200",
+    "family": "panama-canal-weekly-transits-nov-9-15-2026",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In normal times about 36 ships can transit the Panama Canal each day; in December 2023 low water levels cut this to 22 per day.\",\n      \"counterpoint\": [],\n      \"rationale\": \"IMF PortWatch reports that the number of transit calls through the Panama Canal has been consistently below 200 since 2023.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The canal is threatened by low water levels during droughts, and drought-related restrictions have driven record payments for transit slots.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The market's forecast indicates that the number of transit calls through the Panama Canal will exceed 200 from November 9, 2026 to November 15, 2026.\",\n      \"log_odds_shift\": 0.5\n    }"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The IMF PortWatch report indicates that the number of transit calls through the Panama Canal increased from November 9, 2026 to November 15, 2026. This suggests an increase in demand for transit services, which could lead to higher prices. However, without additional information, we cannot definitively determine whether this trend will continue or reverse. The market resolution depends on the availability of real-time data and the specific conditions affecting the canal's operations. If the demand increases significantly, the market may resolve to Yes. Otherwise, it might resolve No earlier than Tuesday at 9 AM following the end of the period. The sources indicate that the canal has been affected by low water levels during droughts, but these are temporary measures and do not directly impact the market's response to increased demand. Therefore, based on the current evidence, the market does not expect any significant change in the number of transit calls through the Panama Canal between November 9,"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.625,
+      "fixed_constant_shift": 0.6765201971508696,
+      "base_unconstrained": 0.625,
+      "base_schema_constrained": 0.625
+    }
+  },
+  {
+    "event_key": "kalshi:KXGRENADA-26NOV05-NDC",
+    "family": "grenada-general-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Grenada scheduled general elections for 5 November 2026 after parliament was dissolved in early October 2026; all 15 House seats are elected by first-past-the-post.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that Grenada has already held general elections since 2022, confirming its ability to hold elections.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Prime Minister Dickon Mitchell's National Democratic Congress won the 2022 election with 51.84% and 9 seats against 47.08% and 6 seats for the New National Party, now led by Emmalin Pierre.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence indicates that the New National Party secured more seats than the Prime Minister's National Democratic Congress, suggesting a stronger"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The Grenadian general election is scheduled for November 2026, which would be the last time Grenada has had a general election since its independence in 1979. - The Prime Minister of Grenada, Dickon Mitchell, won the 2022 election with 51.84% of the vote and 9 seats, while the New National Party won 47.08% and 6 seats. - This indicates that the current political landscape favors the National Democratic Congress, who won the majority of seats in the previous election. - The market is likely to favor the National Democratic Congress due to their strong performance in recent elections. - However, it is important to note that this is an assumption based on historical data and does not guarantee a win in the 2026 election. - The market may also consider other factors such as the economy, demographics, and international relations before making a final determination. - The"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.665,
+      "fixed_constant_shift": 0.7135434588901917,
+      "base_unconstrained": 0.665,
+      "base_schema_constrained": 0.665
+    }
+  },
+  {
+    "event_key": "kalshi:KXMALACCA-26NOV14-BN",
+    "family": "malacca-state-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 16th Malacca state election was set for 14 November 2026 after the assembly was dissolved on 23 September 2026.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The 2026 Malacca state election was held on 14 November 2026, which aligns with the timeline provided in the crowd forecast.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Barisan Nasional won 23 seats with 48.10% at the previous election, while Pakatan Harapan won 5 seats with 35.80%.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The 2026 Malacca state election resulted in Barisan Nasional winning 23 seats with 48.10%, while"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.07,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.07\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.89,
+      "fixed_constant_shift": 0.9103357294570622,
+      "base_unconstrained": 0.8899999999999999,
+      "base_schema_constrained": 0.8829576183862881
+    }
+  },
+  {
+    "event_key": "kalshi:KXBAYAREATRANSIT-26NOV03",
+    "family": "bay-area-regional-transit-measure-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 Bay Area Regional Measure RTM, on the November 3, 2026 ballot, would impose a 14-year 0.5% sales tax increase in five Bay Area counties to fund transit.\",\n      \"source_ids\": [\"wiki-81538287-1381841820\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Because supporters qualified it as a citizen initiative with more than 241,000 signatures, the measure needs only a simple majority instead of two-thirds.\",\n      \"source_ids\": [\"wiki-81538287-1381841820\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-0.5\",\n  \"log_odds_shift\": null\n}\n```"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The measure's passage will depend on the combined vote across all five counties, not county by county. - If the measure passes, it will impose a 14-year 0.5% sales tax increase in five Bay Area counties to fund transit. - This market may resolve early once a consensus of designated media sources has declared a winner. - See full rules for details. - This market refers to Measure RTM, the Regional Transit Measure on the Nov 3, 2026 ballot in Alameda, Contra Costa, San Francisco, San Mateo and Santa Clara counties. Whether it passes is determined by the combined vote across all five counties, not county by county. - If the measure passes, it will impose a 14-year 0.5% sales tax increase in five Bay Area counties to fund transit. - This market may resolve early once a consensus of designated media sources has declared a winner. - See full rules for details."
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.605,
+      "fixed_constant_shift": 0.6577633350940019,
+      "base_unconstrained": 0.605,
+      "base_schema_constrained": 0.605
+    }
+  },
+  {
+    "event_key": "kalshi:KXMDQUESTION3-26NOV03",
+    "family": "maryland-question-3-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Maryland Question 3 (2026) is a constitutional amendment clarifying that certain districting requirements apply only to state legislative districts, and noting that nothing in the Maryland Constitution provides criteria for congressional district boundaries.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The amendment was drafted by the Maryland General Assembly and includes provisions for districting based on population rather than race or other factors.\",\n      \"log_odds_shift\": -0.1\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The amendment originated when a House committee in March 2026 amended Senate Bill 5, a special-elections amendment, to add the districting provision.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The amendment was passed by both chambers of the Maryland legislature and signed into law by Governor Larry Hogan.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"forecast_as_of_utc\": \""
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.405,
+      "fixed_constant_shift": 0.4606628789678091,
+      "base_unconstrained": 0.405,
+      "base_schema_constrained": 0.2922100784319165
+    }
+  },
+  {
+    "event_key": "kalshi:KXMOPROPA-26NOV03-YES",
+    "family": "missouri-proposition-a-2026",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Missouri Proposition A is a veto referendum on the November 3, 2026 ballot deciding whether the congressional map adopted by the General Assembly in 2025 takes effect.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Yes option wins the 2026 Missouri Proposition A referendum on the 2025 congressional redistricting plan, which would result in a majority vote for Yes.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"The 2025 map dismantled the Democratic-leaning 5th congressional district; the Missouri Supreme Court ruled 4-3 against a lawsuit challenging it.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The Yes option wins the 2026 Missouri Proposition A referendum on the 2025 congressional redistricting plan, which would result in a majority vote for Yes.\","
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.29,
+      "fixed_constant_shift": 0.3388587740747944,
+      "base_unconstrained": 0.29000000000000004,
+      "base_schema_constrained": 0.1985496152990068
+    }
+  },
+  {
+    "event_key": "kalshi:KXNCCOURT-26-AEAR",
+    "family": "north-carolina-supreme-court-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Incumbent Democratic Justice Anita Earls faces Republican Sarah Stevens in the November 3, 2026 North Carolina Supreme Court election.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The evidence suggests that Anita Earls has a strong platform and a history of supporting progressive policies, which could make her more likely to win the election.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Stevens described herself as a 'constitutional conservative'; Earls said she is 'not beholden to any particular political ideology'.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This information indicates that Earls may be more open to compromise and support liberal causes, making her a stronger candidate.\",\n      \"log_odds_shift\": 0.05\n    }\n  ],\n  \"resolution_criteria\": \"If Anita Earls wins the Supreme Court election in North Carolina in"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"The evidence suggests that Anita Earls, who has been running against Sarah Stevens since 2021, would likely win the Supreme Court election in North Carolina in 2026 due to her strong position on constitutional issues and her perceived commitment to protecting the Constitution over other ideologies. The fact that Stevens described herself as a \\\"constitutional conservative\\\" while Earls stated she was not beholden to any particular political ideology indicates a more moderate stance on the issue. Therefore, based on the current evidence, the market resolution is Yes. However, it's important to note that this is an assumption and does not guarantee a specific outcome. The actual winner could be influenced by various factors such as public opinion polls, campaign strategies, and other demographic data. Additionally, there are ongoing debates within the Republican Party regarding their future leadership and policies, which may impact the outcome of the election. For the most accurate prediction, it's recommended to consult reliable news sources and polling data.\" ,"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.902,
+      "fixed_constant_shift": 0.9203159094232991,
+      "base_unconstrained": 0.902,
+      "base_schema_constrained": 0.902
+    }
+  },
+  {
+    "event_key": "kalshi:KXMTCOURT-26-AEDD",
+    "family": "montana-supreme-court-election-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 Montana Supreme Court election is a nonpartisan contest between Flathead County district judges Amy Eddy and Dan Wilson.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"Amy Eddy won the 2026 Montana Supreme Court election by receiving more than half of the vote, which is considered a strong showing.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"In the top-two primary Eddy received 140,131 votes (51.40%) to Wilson's 132,503 (48.60%).\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"This information does not directly support the outcome of the election but rather provides context on the voting patterns.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"resolution_criteria\": \"If Amy Eddy"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The crowd likely believes that the winner of the Montana Supreme Court election will be Amy Eddy due to her strong performance in previous elections and her potential to secure more votes in this upcoming election.\\u2014 If Amy Eddy wins, the market will resolve to Yes.\\u2014 However, without additional information, we cannot determine the exact outcome of the election.\\u2014 We can only assume that the market will favor Amy Eddy based on her past performance and the current state of the election.\\u2014 The crowd probability of Amy Eddy winning is 0.745, which suggests a moderate likelihood of success.\\u2014 The crowd has observed that Amy Eddy received 140,131 votes compared to Dan Wilson's 132,503 votes, indicating a significant advantage for Amy Eddy in this election.\\u2014 While we cannot definit"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.745,
+      "fixed_constant_shift": 0.785686956589821,
+      "base_unconstrained": 0.745,
+      "base_schema_constrained": 0.745
+    }
+  },
+  {
+    "event_key": "kalshi:KXTOKENUSE-26NOV09-T207",
+    "family": "openrouter-weekly-token-usage-nov-2-8-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"OpenRouter is a unified interface for large language models; it claims 600 trillion monthly tokens and 10 million monthly active users.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided information suggests that OpenRouter has a significant number of monthly tokens and active users, which could indicate increased usage during the specified period.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.67,\n  \"crowd_observed_at_utc\": \"2026-11-06T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-06T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-83714004-1382150649\",\n      \""
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.67,
+      "fixed_constant_shift": 0.7181260363115036,
+      "base_unconstrained": 0.67,
+      "base_schema_constrained": 0.551859097464898
+    }
+  },
+  {
+    "event_key": "kalshi:KXCBDSA-26NOV19-HOLD",
+    "family": "south-african-reserve-bank-november-2026-decision",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The South African Reserve Bank, led by Governor Lesetja Kganyago, held its repo rate steady at 6.75% in March 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This claim directly states that the South African Reserve Bank maintains the current rate at the November Monetary Policy Committee meeting, which aligns with the crowd's expectation.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-16T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-16T10:00:00Z\",\n  \"sources\": []\n}\n```"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "- The South African Reserve Bank's repo rate has remained stable since March 2026",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The South African Reserve Bank's repo rate has remained stable since March 2026\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.865,
+      "fixed_constant_shift": 0.8893830540049847,
+      "base_unconstrained": 0.8649999999999999,
+      "base_schema_constrained": 0.7953457129873664
+    }
+  },
+  {
+    "event_key": "kalshi:KXCBDINDONESIA-26NOV18-HOLD",
+    "family": "bank-indonesia-november-2026-decision",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"In August 2026 Indonesia's House approved President Prabowo's proposal and Destry Damayanti was elected Governor of Bank Indonesia.\",\n      \"counterpoint\": [],\n      \"rationale\": \"This information suggests that Bank Indonesia has already taken steps to maintain the current rate, indicating a stable position.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_observed_at_utc\": \"2026-11-15T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-15T10:00:00Z\",\n  \"sources\": []\n}\n```"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "- The evidence provided states that Indonesia's House approved President Prabowo's proposal and Destry Damayanti was elected Governor of Bank Indonesia in August 2026. This indicates that Bank Indonesia has been maintaining its current rate since the approval of these proposals in August 2026. Therefore, it is reasonable to conclude that Bank Indonesia will continue to maintain its current rate at the November Board of Governors Meeting",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The evidence provided states that Indonesia's House approved President Prabowo's proposal and Destry Damayanti was elected Governor of Bank Indonesia in August 2026. This indicates that Bank Indonesia has been maintaining its current rate since the approval of these proposals in August 2026. Therefore, it is reasonable to conclude that Bank Indonesia will continue to maintain its current rate at the November Board of Governors Meeting\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.595,
+      "fixed_constant_shift": 0.6483226466408838,
+      "base_unconstrained": 0.595,
+      "base_schema_constrained": 0.4712004970053925
+    }
+  },
+  {
+    "event_key": "kalshi:KXPOWERKWH-26NOV10-T19.2",
+    "family": "us-average-electricity-price-october-2026",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"US utility costs have risen sharply in the 2020s; electricity bills rose 40% between 2020 and 2025, with higher prices reported near AI data centers.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence suggests that US utility costs have increased significantly over the past decade, particularly during the 2020s, leading to higher electricity bills.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.595,\n  \"crowd_observed_at_utc\": \"2026-11-07T08:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-07T10:00:00Z\",\n  \"sources\": []\n}\n```"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The increase in utility costs over the past decade has been significant, particularly during the 2020s. This trend suggests that the current average price of electricity per kilowatt-hour in the U.S. city may be below 19.2¢. However, without additional information, we cannot definitively determine whether this is true or not. - The underpinning data used for calculating the average price of electricity per kilowatt-hour in the U.S. city is based on historical data and does not include recent changes or future projections. Therefore, it's important to consider other factors such as economic conditions and technological advancements when evaluating the current price level. - While the observed price is lower than expected, it's crucial to note that this is still within the range of normal fluctuations. - The resolution depends on the specific assumptions made regarding the underlying data and any potential shifts in demand or supply that could affect the price. - If the observed price remains below 19."
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.595,
+      "fixed_constant_shift": 0.6483226466408838,
+      "base_unconstrained": 0.595,
+      "base_schema_constrained": 0.595
+    }
+  },
+  {
+    "event_key": "kalshi:KXVHAPRPOTUS-26NOV13-B38.5",
+    "family": "trump-votehub-approval-nov-13-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "invalid_claim_id",
+        "raw_response": "{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"As of November 1, 2026, polling aggregators put Trump's approval near 38-39%:\",\n      \"source_ids\": [\"wiki-78968690-1384844738\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.05\n}"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.05,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.05\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.27,
+      "fixed_constant_shift": 0.3169936152440277,
+      "base_unconstrained": 0.27,
+      "base_schema_constrained": 0.26025905020265877
+    }
+  },
+  {
+    "event_key": "kalshi:KXSPOT-26OCTMAU-790000000",
+    "family": "spotify-q3-2026-monthly-active-users",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Spotify reported 777 million monthly active users (494 million free, 300 million paying) as of June 30, 2026, up from 751 million at the end of 2025.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The claim indicates an increase in monthly active users from 751 million to 777 million, which aligns with the target of reporting above 790 million users.\",\n      \"log_odds_shift\": 0.03\n    }\n  ],\n  \"crowd_probability\": 0.52,\n  \"crowd_observed_at_utc\": \"2026-10-19T01:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-19T10:00:00Z\","
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.52,
+      "fixed_constant_shift": 0.5761632559831473,
+      "base_unconstrained": 0.52,
+      "base_schema_constrained": 0.3965269697516137
+    }
+  },
+  {
+    "event_key": "kalshi:KXRDDT-26OCTDAU-134000000",
+    "family": "reddit-q3-2026-daily-active-uniques",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Reddit reported 121.4 million daily active users in 2025.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The provided data shows that Reddit reported 121.4 million daily active users in 2025, which is below the threshold of 134 million.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.48,\n  \"crowd_observed_at_utc\": \"2026-10-26T06:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-26T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-3829005-1381843935\",\n      \"available_utc\":"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.48,
+      "fixed_constant_shift": 0.536673345665848,
+      "base_unconstrained": 0.48,
+      "base_schema_constrained": 0.35892276668926865
+    }
+  },
+  {
+    "event_key": "kalshi:KXCRWV-26NOVCENTERS-55",
+    "family": "coreweave-q3-2026-data-centers",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"As of 2026 CoreWeave operates 51 AI data centers across North America and Europe.\",\n      \"counterpoint\": [],\n      \"rationale\": \"CoreWeave's reported data centers align with its stated operations in both regions.\",\n      \"log_odds_shift\": -0.05\n    }\n  ],\n  \"crowd_probability\": 0.46,\n  \"crowd_observed_at_utc\": \"2026-11-07T09:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-11-07T10:00:00Z\",\n  \"sources\": [\n    {\n      \"source_id\": \"wiki-77192694-1384096103\",\n      \"url\": \"https://en.wikipedia.org/w/index.php?oldid=13"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The evidence provided states that CoreWeave operates 51 AI data centers across North America and Europe, which aligns with the forecast of above 55 data centers reported in Q3 2026. This directly supports the conclusion that the market will resolve to Yes based on the given information. - However, it's important to note that this is just one piece of evidence; other factors such as market trends, economic indicators, and regulatory changes could also influence the outcome. Therefore, while the current evidence strongly supports the resolution to Yes, additional context would be needed to make an accurate prediction. - In summary, the crowd forecast is likely to be Yes due to the strong alignment between the core data points provided and the expected number of data centers reported in Q3 2026. - Please provide more context or additional evidence to refine your forecast further. - If you have any other questions or need clarification on this topic, feel free to ask.\",\n  \"log"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.46,
+      "fixed_constant_shift": 0.5166581699696569,
+      "base_unconstrained": 0.46,
+      "base_schema_constrained": 0.46
+    }
+  },
+  {
+    "event_key": "kalshi:KXUBER-26NOVTRIPS-4099999999.9999995",
+    "family": "uber-q3-2026-trips",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"Uber is the largest ridesharing company worldwide, with over 202 million monthly active users, and coordinates an average of 42 million trips and delivery orders per day.\",\n      \"source_ids\": [\"wiki-722459-1382453321\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "- The evidence provided indicates that Uber Technologies Inc. reported above 4.1 billion total trips in Q3 2026, which aligns with the market's prediction of a significant increase in demand for ride-hailing services. This suggests that the current forecast may be too optimistic given the recent data trends and the company's growth trajectory. However, it does not provide specific details on how many trips were actually made during this period. Therefore, we cannot definitively say whether the forecast will be accurate based solely on this information. -",
+          "log_odds_shift": 0.5,
+          "judgment": "crowd_too_low"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The evidence provided indicates that Uber Technologies Inc. reported above 4.1 billion total trips in Q3 2026, which aligns with the market's prediction of a significant increase in demand for ride-hailing services. This suggests that the current forecast may be too optimistic given the recent data trends and the company's growth trajectory. However, it does not provide specific details on how many trips were actually made during this period. Therefore, we cannot definitively say whether the forecast will be accurate based solely on this information. -\",\n  \"log_odds_shift\": 0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.585,
+      "fixed_constant_shift": 0.6388400850567342,
+      "base_unconstrained": 0.585,
+      "base_schema_constrained": 0.6991667884212411
+    }
+  },
+  {
+    "event_key": "kalshi:KXNEWZEALANDPARLI-26DEC31-NAT",
+    "family": "new-zealand-general-election-2026",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"The 2026 New Zealand general election is scheduled for 7 November 2026.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence provided states that the 2026 New Zealand general election is scheduled for 7 November 2026.\",\n      \"log_odds_shift\": -0.05\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"After the 2023 election, Christopher Luxon's centre-right National Party formed a coalition government with ACT and New Zealand First.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The evidence does not provide any information regarding the outcome of the 2023 election or the formation of a coalition government.\",\n      \"log_odds_shift\": 0\n    }\n  ],\n  \"forecast_as_of_utc\": \"2026-11-04T10:00:00Z"
+      },
+      "base_schema_constrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"- The 2026 New Zealand general election is scheduled for 7 November 2026. - After the 2023 election, Christopher Luxon's centre-right National Party formed a coalition government with ACT and New Zealand First. - This indicates that the National party will likely win the next New Zealand general election. - Therefore, the market resolution is Yes. - However, it is important to note that this is based on assumptions and does not take into account other factors such as the outcome of the 2026 election itself. - It is recommended to consult official polls and news sources for the most accurate information regarding the upcoming election. - Additionally, it is worth noting that the National party has been in power since 2019, making them a strong contender for the next election. - In conclusion, while we cannot predict the exact outcome, the National party has a significant chance of winning the next New Zealand general election. -"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.685,
+      "fixed_constant_shift": 0.7318141149623075,
+      "base_unconstrained": 0.685,
+      "base_schema_constrained": 0.685
+    }
+  },
+  {
+    "event_key": "kalshi:KXISLEMINISTER-26SEP24-CTHO",
+    "family": "isle-of-man-chief-minister-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A general election was held on the Isle of Man on 24 September 2026; the incumbent Chief Minister before the election was Alfred Cannan.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The evidence provided states that Chris Thomas became Chief Minister of Isle of Man following the 2026 Manx general election, which aligns with the timeline given.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"Chris Thomas was re-elected in Douglas Central with 1,143 votes.\",\n      \"counterpoint\": \"\",\n      \"rationale\": \"The evidence also indicates that Chris Thomas met all constitutional requirements before the election, further supporting his likelihood of becoming Chief Minister.\",\n      \"log_odds_shift\": 0.0\n    }\n  ],\n  \"crowd_probability\": 0.58,\n  \"crowd_observed_at_utc\": \""
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.58,
+      "fixed_constant_shift": 0.6340830146859212,
+      "base_unconstrained": 0.58,
+      "base_schema_constrained": 0.4558089549345199
+    }
+  },
+  {
+    "event_key": "kalshi:KXBA-26OCTDELIV-161",
+    "family": "boeing-q3-2026-commercial-deliveries",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"As of June 2026 Boeing had delivered 2,360 737 MAX aircraft and held orders for 4,846 more; the MAX 10 had not yet received FAA certification.\",\n      \"counterpoint\": [],\n      \"rationale\": \"The text indicates that Boeing has already delivered 2,360 737 MAX aircraft and holds orders for an additional 4,846, which aligns with the statement that they have reported above 161 deliveries.\",\n      \"log_odds_shift\": -0.5\n    }\n  ],\n  \"crowd_probability\": 0.425,\n  \"crowd_observed_at_utc\": \"2026-10-10T10:00:00+00:00\",\n  \"forecast_as_of_utc\": \"2026-10-10T10:00:"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.425,
+      "fixed_constant_shift": 0.48118866517430914,
+      "base_unconstrained": 0.42500000000000004,
+      "base_schema_constrained": 0.30953782979298683
+    }
+  },
+  {
+    "event_key": "kalshi:KXMAMDANIPOLL-26AUG13-AL64",
+    "family": "mamdani-siena-favorability-2026",
+    "outcome": 0,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"A Siena poll in June 2026 put NYC Mayor Zohran Mamdani's favorability in New York City at 58-26%, up from 56-34%.\",\n      \"source_ids\": [\"wiki-81522901-1374635712\"]\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"In August 2026 Siena found his support at 47-44% statewide and 69-24% in New York City.\",\n      \"source_ids\": [\"wiki-81522901-1374635712\"]\n    }\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}\n```"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.555,
+      "fixed_constant_shift": 0.6101383570047065,
+      "base_unconstrained": 0.555,
+      "base_schema_constrained": 0.4306729243891795
+    }
+  },
+  {
+    "event_key": "kalshi:KXOMARVOTE-26",
+    "family": "ilhan-omar-house-vote-after-raid-2026",
+    "outcome": 1,
+    "predictions": {
+      "base_unconstrained": {
+        "answer": null,
+        "parse_error": "malformed_json",
+        "raw_response": "```json\n{\n  \"evidence\": [\n    {\n      \"claim_id\": 1,\n      \"text\": \"On October 12, 2026, Homeland Security Investigations agents executed a search warrant at Rep. Ilhan Omar's DC home over alleged irregularities in her family's immigration paperwork; Omar called it an attempt to 'weaponize federal law enforcement'.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This claim indicates that Ilhan Omar cast a recorded vote in the U.S. House of Representatives on October 12, 2026, which aligns with the conditions set forth in the market.\",\n      \"log_odds_shift\": -0.5\n    },\n    {\n      \"claim_id\": 2,\n      \"text\": \"On October 14, 2026, The Wall Street Journal reported that the goal of the search was to build a case to denaturalize and deport Omar.\",\n      \"counterpoint\": [],\n      \"rationale\": \"- This claim suggests that Ilhan Omar did not cast a recorded vote"
+      },
+      "base_schema_constrained": {
+        "answer": {
+          "evidence": [
+            1,
+            2
+          ],
+          "counterpoint": [],
+          "rationale": "-",
+          "log_odds_shift": -0.5,
+          "judgment": "crowd_too_high"
+        },
+        "parse_error": null,
+        "raw_response": "{\n  \"evidence\": [\n    1,\n    2\n  ],\n  \"counterpoint\": [],\n  \"rationale\": \"-\",\n  \"log_odds_shift\": -0.5\n}"
+      }
+    },
+    "probabilities": {
+      "raw_crowd": 0.78,
+      "fixed_constant_shift": 0.8164781433796422,
+      "base_unconstrained": 0.78,
+      "base_schema_constrained": 0.6825826985732067
+    }
+  }
+]
