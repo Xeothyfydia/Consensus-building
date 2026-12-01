@@ -1,0 +1,24 @@
+{
+  "mode": "synthetic_direct_choice",
+  "questions": 9,
+  "label_permutations_per_question": 6,
+  "optimizer_steps": 33,
+  "arms": {
+    "adapter": {
+      "matches": 3,
+      "direction_counts": {
+        "expected_raise__got_hold": 3,
+        "expected_lower__got_hold": 3,
+        "expected_hold__got_hold": 3
+      }
+    },
+    "base_model": {
+      "matches": 3,
+      "direction_counts": {
+        "expected_raise__got_hold": 3,
+        "expected_lower__got_hold": 3,
+        "expected_hold__got_hold": 3
+      }
+    }
+  }
+}
