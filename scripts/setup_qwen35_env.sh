@@ -3,11 +3,23 @@
 # Qwen3.5 needs Python 3.11+ and transformers 5, so this builds a separate environment and registers
 # it as the Jupyter kernel "Python 3.11 (Qwen3.5)". The server's own Python 3.8 setup is not changed.
 #
-# Usage:  bash scripts/setup_qwen35_env.sh
-# Optional: ENV_DIR=... (default ~/venvs/qwen35), INDEX_URL=... (default: pip's configured index)
+# Usage:  DATA_ROOT=/opt/qwen35 bash scripts/setup_qwen35_env.sh
+# DATA_ROOT holds the environment (~6 GB), uv's cache and the Hugging Face model cache
+# (2B ~5 GB, 4B ~10 GB, 9B ~20 GB), so put it on a disk with 40+ GB free.
+# Optional: INDEX_URL=... (default: pip's configured index)
 set -euo pipefail
 
-ENV_DIR="${ENV_DIR:-$HOME/venvs/qwen35}"
+DATA_ROOT="${DATA_ROOT:-$HOME/qwen35}"
+ENV_DIR="$DATA_ROOT/venv"
+HF_HOME_DIR="$DATA_ROOT/huggingface"
+export UV_CACHE_DIR="$DATA_ROOT/uv-cache"
+export UV_PYTHON_INSTALL_DIR="$DATA_ROOT/python"
+mkdir -p "$DATA_ROOT" "$HF_HOME_DIR"
+FREE_GB="$(df -Pk "$DATA_ROOT" | awk 'NR==2 {print int($4 / 1048576)}')"
+echo "== $DATA_ROOT has ${FREE_GB} GB free"
+if [ "$FREE_GB" -lt 30 ]; then
+  echo "Warning: under 30 GB free there. Rerun with DATA_ROOT set to a bigger disk, e.g. DATA_ROOT=/opt/qwen35" >&2
+fi
 INDEX_URL="${INDEX_URL:-$(python3 -m pip config get global.index-url 2>/dev/null || true)}"
 INDEX_URL="${INDEX_URL:-https://pypi.org/simple}"
 INDEX_HOST="$(python3 -c 'import sys, urllib.parse; print(urllib.parse.urlparse(sys.argv[1]).hostname)' "$INDEX_URL")"
@@ -70,5 +82,6 @@ EOF
 fi
 
 echo "== Jupyter kernel"
-"$ENV_DIR/bin/python" -m ipykernel install --user --name qwen35 --display-name "Python 3.11 (Qwen3.5)"
+"$ENV_DIR/bin/python" -m ipykernel install --user --name qwen35 --display-name "Python 3.11 (Qwen3.5)" --env HF_HOME "$HF_HOME_DIR"
+echo "Models will download to $HF_HOME_DIR"
 echo "Done. In JupyterLab, open a Qwen3.5 notebook and choose Kernel > Change Kernel > Python 3.11 (Qwen3.5)."
