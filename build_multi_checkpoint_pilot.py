@@ -78,6 +78,12 @@ def mentions_future_as_past(text, public_at):
     return not re.search(r'\b(will|scheduled|is to|are to|expected|planned|due to|set to|upcoming)\b', text, re.I)
 
 
+EXCLUDE_TITLES = {}
+_r2 = DIR / 'pilot_round2_anchors.json'
+if _r2.exists():
+    EXCLUDE_TITLES = json.load(open(_r2)).get('exclude_titles', {})
+
+
 def load_entries(event_key, audit):
     slug = re.sub(r'[^A-Za-z0-9]+', '_', event_key)[:80]
     path = DIFFS_R2 / f'{slug}.jsonl'
@@ -88,6 +94,8 @@ def load_entries(event_key, audit):
     rows = [json.loads(l) for l in path.read_text(encoding='utf-8').splitlines() if l.strip()]
     by_title = {}
     for r in rows:
+        if r.get('title') in EXCLUDE_TITLES.get(event_key, []):
+            continue
         if r.get('error'):
             audit.append({'event_key': event_key, 'issue': r['error'], 'detail': r.get('anchor') or r.get('title')})
             continue

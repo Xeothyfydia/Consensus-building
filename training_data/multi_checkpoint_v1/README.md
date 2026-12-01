@@ -27,3 +27,9 @@ Filters: boilerplate/list sections, entries under 8 words, cosmetic rewordings, 
 Result: 1,149 entries over 146 checkpoints; prompts median 471 and max 2,010 estimated tokens (cap 2,048, 20 checkpoints trimmed). 14 of 30 events (12 political, 2 nonpolitical) have at least 5 entries at their median checkpoint; 68 of 146 checkpoints have 5 or more. Thin events: House races (candidate info sits in tables/templates the parser drops), low-traffic pages (ceasefire, NATO summit, SCOTUS case, national emergency), a failed search anchor (Florida Amendment 3), and most central-bank/market events, which need official releases rather than Wikipedia.
 
 Token counts use a chars/3.6 estimate; pass `--tokenizer path/to/tokenizer.json` for exact Qwen2.5 counts.
+
+### Round 2 (Dec 1 2026)
+
+Ten thin events were re-fetched (`pilot_round2_anchors.json`, output `work/multi_checkpoint/wiki_diffs_r2/`, which replaces round 1 for those events). The fetcher now keeps subsections under a section filter, flattens wikitable rows (polls, ratings, candidates) and prefixes short list items and table rows with their headings. One search anchor resolved to an unrelated page (Iran war ceasefire for the Russia-Ukraine ceasefire question) and is excluded via `exclude_titles`.
+
+Result: 1,374 entries; 18 of 30 events (16 political, 2 nonpolitical) have at least 5 entries at their median checkpoint; 83 of 146 checkpoints have 5 or more; prompts median 504, max 2,013 estimated tokens. Still thin: Russia-Ukraine ceasefire, SCOTUS mail ballots, Florida Amendment 3, NATO summit (early checkpoints), and all central-bank, oil, Tesla and METR events. Known parser gaps: poll rows lose their candidate header, and race ratings inside templates (e.g. Tossup) are dropped.
