@@ -189,8 +189,10 @@ def sentences(raw, section=None):
     def path():
         return ' > '.join(t for _, t in stack)
 
-    def wanted():
-        return not section or any(section.lower() in t.lower() for _, t in stack)
+    sec_re = re.compile(r'\b' + re.escape(section) + r'\b', re.I) if section else None
+
+    def wanted():  # word-boundary match, so 'District 1' does not match 'District 12'
+        return not section or any(sec_re.search(t) for _, t in stack)
 
     for line in text.split('\n'):
         if in_table:

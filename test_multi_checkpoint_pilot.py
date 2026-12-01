@@ -80,6 +80,8 @@ Intro sentence about the 2026 race in this district.
 |}
 == District 8 ==
 * Someone else entirely, who should not appear here.
+== District 70 ==
+* Someone else entirely, who should not appear here either.
 '''
 
     def test_section_subsections_tables_and_ratings(self):
