@@ -48,12 +48,17 @@ def api(params):
     raise RuntimeError('Wikipedia API failed: ' + url)
 
 
+def mw_time(t):
+    """MediaWiki wants UTC timestamps like 2026-05-14T23:50:23Z."""
+    return t.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
 def revisions(title, start, end):
     """All revision metadata for title with timestamps in [start, end], oldest first."""
     out, cont = [], {}
     while True:
         obj = api(dict({'action': 'query', 'prop': 'revisions', 'titles': title, 'rvprop': 'ids|timestamp|size',
-                        'rvlimit': 500, 'rvdir': 'newer', 'rvstart': start.isoformat(), 'rvend': end.isoformat(),
+                        'rvlimit': 500, 'rvdir': 'newer', 'rvstart': mw_time(start), 'rvend': mw_time(end),
                         'redirects': 1}, **cont))
         page = obj['query']['pages'][0]
         if page.get('missing'):
@@ -66,7 +71,7 @@ def revisions(title, start, end):
 
 def revision_before(title, t):
     obj = api({'action': 'query', 'prop': 'revisions', 'titles': title, 'rvprop': 'ids|timestamp|size',
-               'rvlimit': 1, 'rvdir': 'older', 'rvstart': t.isoformat(), 'redirects': 1})
+               'rvlimit': 1, 'rvdir': 'older', 'rvstart': mw_time(t), 'redirects': 1})
     revs = obj['query']['pages'][0].get('revisions', [])
     return revs[0] if revs else None
 
