@@ -1,5 +1,5 @@
 {
- "description": "Pilot events for the multi-checkpoint timeline dataset. All are train-split events from the verified single-cutoff set, screened for daily crowd prices (candidate_screen_train.json). Chosen by hand from eligible events: at most 2 per family, about two-thirds political, preferring events whose crowd price moved over the window and that have an obvious Wikipedia anchor article. Domain tags are the curator's call and can be edited. No outcome labels here.",
+ "description": "Pilot events for the multi-checkpoint timeline dataset. All are train-split events from the verified single-cutoff set, screened for daily crowd prices (candidate_screen_train.json). Chosen by hand from eligible events: at most 2 per family, about two-thirds political, preferring events whose crowd price moved over the window and that have an obvious Wikipedia anchor article. Domain tags are the curator's call and can be edited. No outcome labels here. anchors: Wikipedia articles whose daily revisions supply timeline diffs; from_revid = the pinned revision already used as verified background; search = resolved by Wikipedia search at fetch time and flagged for review; section = only that section is diffed.",
  "created": "2026-12-01",
  "split": "train",
  "counts": {
@@ -41,6 +41,12 @@
      "crowd_probability": 0.615,
      "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "title": "2026 United States House of Representatives elections in Michigan",
+     "section": "District 7"
+    }
    ]
   },
   {
@@ -71,6 +77,12 @@
      "as_of_utc": "2026-10-15T00:00:00+00:00",
      "crowd_probability": 0.0245,
      "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "title": "2026 United States House of Representatives elections in Missouri",
+     "section": "District 5"
     }
    ]
   },
@@ -108,6 +120,12 @@
      "crowd_probability": 0.0425,
      "crowd_observed_at_utc": "2026-10-13T00:00:29+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1353298408,
+     "title": "Peace negotiations in the Russo-Ukrainian war"
+    }
    ]
   },
   {
@@ -143,6 +161,12 @@
      "as_of_utc": "2026-05-14T00:00:00+00:00",
      "crowd_probability": 0.76,
      "crowd_observed_at_utc": "2026-05-13T00:00:15+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1348753189,
+     "title": "China–Russia relations"
     }
    ]
   },
@@ -180,6 +204,12 @@
      "crowd_probability": 0.3495,
      "crowd_observed_at_utc": "2026-05-18T00:00:07+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1353382938,
+     "title": "2026 Peruvian general election"
+    }
    ]
   },
   {
@@ -215,6 +245,12 @@
      "as_of_utc": "2026-05-14T00:00:00+00:00",
      "crowd_probability": 0.845,
      "crowd_observed_at_utc": "2026-05-13T00:00:16+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1353592255,
+     "title": "2026 Colombian presidential election"
     }
    ]
   },
@@ -252,6 +288,12 @@
      "crowd_probability": 0.965,
      "crowd_observed_at_utc": "2026-06-26T00:00:03+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1355940463,
+     "title": "2026 Ankara NATO summit"
+    }
    ]
   },
   {
@@ -287,6 +329,12 @@
      "as_of_utc": "2026-10-15T00:00:00+00:00",
      "crowd_probability": 0.555,
      "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1371574079,
+     "title": "2026 Los Angeles mayoral election"
     }
    ]
   },
@@ -324,6 +372,12 @@
      "crowd_probability": 0.83,
      "crowd_observed_at_utc": "2026-06-17T00:00:12+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1345079789,
+     "title": "Watson v. Republican National Committee"
+    }
    ]
   },
   {
@@ -359,6 +413,11 @@
      "as_of_utc": "2026-10-21T00:00:00+00:00",
      "crowd_probability": 0.385,
      "crowd_observed_at_utc": "2026-10-20T04:00:00+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "search": "2026 Florida Amendment 3 property taxes homestead"
     }
    ]
   },
@@ -396,6 +455,12 @@
      "crowd_probability": 0.065,
      "crowd_observed_at_utc": "2026-06-15T00:00:06+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1353924322,
+     "title": "Kash Patel"
+    }
    ]
   },
   {
@@ -431,6 +496,12 @@
      "as_of_utc": "2026-06-23T00:00:00+00:00",
      "crowd_probability": 0.395,
      "crowd_observed_at_utc": "2026-06-22T00:00:09+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1357935878,
+     "title": "Ilie Bolojan"
     }
    ]
   },
@@ -468,6 +539,12 @@
      "crowd_probability": 0.045,
      "crowd_observed_at_utc": "2026-06-19T00:00:27+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1356626750,
+     "title": "María Corina Machado"
+    }
    ]
   },
   {
@@ -503,6 +580,12 @@
      "as_of_utc": "2026-06-23T00:00:00+00:00",
      "crowd_probability": 0.0875,
      "crowd_observed_at_utc": "2026-06-22T00:00:09+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1353375973,
+     "title": "Rubén Rocha Moya"
     }
    ]
   },
@@ -540,6 +623,12 @@
      "crowd_probability": 0.425,
      "crowd_observed_at_utc": "2026-10-29T04:00:00+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1371966214,
+     "title": "United States Immigration and Customs Enforcement"
+    }
    ]
   },
   {
@@ -575,6 +664,12 @@
      "as_of_utc": "2026-10-15T00:00:00+00:00",
      "crowd_probability": 0.615,
      "crowd_observed_at_utc": "2026-10-14T00:00:35+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1357970744,
+     "title": "2026 United States elections"
     }
    ]
   },
@@ -612,6 +707,12 @@
      "crowd_probability": 0.9745,
      "crowd_observed_at_utc": "2026-10-12T04:00:00+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1376915116,
+     "title": "2026 United States House of Representatives elections in Florida"
+    }
    ]
   },
   {
@@ -648,6 +749,12 @@
      "crowd_probability": 0.8765,
      "crowd_observed_at_utc": "2026-09-13T00:00:23+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1371678585,
+     "title": "China–United States trade war"
+    }
    ]
   },
   {
@@ -678,6 +785,12 @@
      "as_of_utc": "2026-10-24T00:00:00+00:00",
      "crowd_probability": 0.1885,
      "crowd_observed_at_utc": "2026-10-23T00:00:00+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1357095549,
+     "title": "National Emergencies Act"
     }
    ]
   },
@@ -715,6 +828,12 @@
      "crowd_probability": 0.0165,
      "crowd_observed_at_utc": "2026-06-10T00:00:04+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1356624253,
+     "title": "Gustavo Petro"
+    }
    ]
   },
   {
@@ -751,6 +870,11 @@
      "crowd_probability": 0.585,
      "crowd_observed_at_utc": "2026-08-27T00:00:22+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "title": "Federal Open Market Committee"
+    }
    ]
   },
   {
@@ -781,6 +905,11 @@
      "as_of_utc": "2026-06-25T00:00:00+00:00",
      "crowd_probability": 0.885,
      "crowd_observed_at_utc": "2026-06-24T04:00:00+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "title": "Bank of Israel"
     }
    ]
   },
@@ -818,6 +947,11 @@
      "crowd_probability": 0.975,
      "crowd_observed_at_utc": "2026-10-29T04:00:00+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "title": "Czech National Bank"
+    }
    ]
   },
   {
@@ -853,6 +987,11 @@
      "as_of_utc": "2026-05-22T00:00:00+00:00",
      "crowd_probability": 0.97,
      "crowd_observed_at_utc": "2026-05-21T04:00:00+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "title": "Bank of Canada"
     }
    ]
   },
@@ -890,6 +1029,11 @@
      "crowd_probability": 0.9775,
      "crowd_observed_at_utc": "2026-10-17T00:00:52+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "search": "2026 United States measles outbreak"
+    }
    ]
   },
   {
@@ -925,6 +1069,12 @@
      "as_of_utc": "2026-06-11T00:00:00+00:00",
      "crowd_probability": 0.655,
      "crowd_observed_at_utc": "2026-06-10T00:00:07+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1347451210,
+     "title": "West Texas Intermediate"
     }
    ]
   },
@@ -962,6 +1112,11 @@
      "crowd_probability": 0.25,
      "crowd_observed_at_utc": "2026-09-21T04:00:00+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "title": "Tesla, Inc."
+    }
    ]
   },
   {
@@ -997,6 +1152,14 @@
      "as_of_utc": "2026-10-22T00:00:00+00:00",
      "crowd_probability": 0.185,
      "crowd_observed_at_utc": "2026-10-21T00:00:31+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "title": "Anthropic"
+    },
+    {
+     "search": "LMArena chatbot arena"
     }
    ]
   },
@@ -1034,6 +1197,12 @@
      "crowd_probability": 0.875,
      "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
     }
+   ],
+   "anchors": [
+    {
+     "from_revid": 1361102363,
+     "title": "Gasoline and diesel usage and pricing"
+    }
    ]
   },
   {
@@ -1064,6 +1233,11 @@
      "as_of_utc": "2026-08-18T00:00:00+00:00",
      "crowd_probability": 0.2282,
      "crowd_observed_at_utc": "2026-08-18T00:00:00+00:00"
+    }
+   ],
+   "anchors": [
+    {
+     "search": "METR AI evaluation time horizon"
     }
    ]
   }

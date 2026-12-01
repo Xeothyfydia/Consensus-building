@@ -13,6 +13,7 @@ Fixed so far (Dec 1 2026):
 
 Files:
 - `candidate_screen_train.json`: every train event with a Kalshi, Polymarket or Manifold crowd source, its window and rule-placed checkpoints. Built by `screen_multi_checkpoint_candidates.py` (raw API responses cached under `work/multi_checkpoint/price_cache/`). 295 of 446 are eligible.
-- `pilot_events.json`: 30 pilot events (20 political, 10 nonpolitical), at most 2 per family, 146 checkpoints.
+- `pilot_events.json`: 30 pilot events (20 political, 10 nonpolitical), at most 2 per family, 146 checkpoints, with Wikipedia anchor articles.
+- `fetch_wiki_revision_diffs.py` (repo root): run where Wikipedia is reachable; writes daily revision sentence diffs to `work/multi_checkpoint/wiki_diffs/`.
 
 No outcome labels are stored in this folder yet.

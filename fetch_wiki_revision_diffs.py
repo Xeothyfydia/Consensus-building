@@ -1,0 +1,195 @@
+"""Pull daily Wikipedia revision diffs for multi-checkpoint timelines.
+
+Runs where Wikipedia is reachable (not the cloud session). Stdlib only.
+
+For each anchor article of each event, this takes the last revision of every UTC day
+in the event window (plus the last revision before the window as a baseline), converts
+each to rough plain-text sentences, and records the sentences added since the previous
+kept revision. Full revision text is not stored: every kept revision is identified by
+its oldid, timestamp and sha256 of the raw wikitext, so it can be re-fetched and checked.
+
+Output (one JSON object per kept revision):
+  work/multi_checkpoint/wiki_diffs/<event-slug>.jsonl
+
+Usage:
+  python fetch_wiki_revision_diffs.py --anchors training_data/multi_checkpoint_v1/pilot_anchors.json
+"""
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+API = 'https://en.wikipedia.org/w/api.php'
+UA = {'User-Agent': 'ConsensusBuildingResearch/0.1 (academic forecasting dataset; low volume)'}
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / 'work/multi_checkpoint/wiki_diffs'
+PAUSE = 1.0  # seconds between requests; Wikimedia asks for serial, modest traffic
+
+
+def api(params):
+    params = dict(params, format='json', formatversion=2, maxlag=5)
+    url = API + '?' + urllib.parse.urlencode(params)
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                obj = json.loads(r.read())
+            time.sleep(PAUSE)
+            if 'error' in obj and obj['error'].get('code') == 'maxlag':
+                time.sleep(10)
+                continue
+            return obj
+        except Exception:
+            time.sleep(5 * (attempt + 1))
+    raise RuntimeError('Wikipedia API failed: ' + url)
+
+
+def revisions(title, start, end):
+    """All revision metadata for title with timestamps in [start, end], oldest first."""
+    out, cont = [], {}
+    while True:
+        obj = api(dict({'action': 'query', 'prop': 'revisions', 'titles': title, 'rvprop': 'ids|timestamp|size',
+                        'rvlimit': 500, 'rvdir': 'newer', 'rvstart': start.isoformat(), 'rvend': end.isoformat(),
+                        'redirects': 1}, **cont))
+        page = obj['query']['pages'][0]
+        if page.get('missing'):
+            return None, []
+        out.extend(page.get('revisions', []))
+        if 'continue' not in obj:
+            return page['title'], out
+        cont = obj['continue']
+
+
+def revision_before(title, t):
+    obj = api({'action': 'query', 'prop': 'revisions', 'titles': title, 'rvprop': 'ids|timestamp|size',
+               'rvlimit': 1, 'rvdir': 'older', 'rvstart': t.isoformat(), 'redirects': 1})
+    revs = obj['query']['pages'][0].get('revisions', [])
+    return revs[0] if revs else None
+
+
+def wikitext(revid):
+    obj = api({'action': 'query', 'prop': 'revisions', 'revids': revid, 'rvprop': 'ids|timestamp|content',
+               'rvslots': 'main'})
+    rev = obj['query']['pages'][0]['revisions'][0]
+    return rev['slots']['main']['content']
+
+
+REF = re.compile(r'<ref[^>/]*/>|<ref[^>]*>.*?</ref>', re.S | re.I)
+COMMENT = re.compile(r'<!--.*?-->', re.S)
+TAG = re.compile(r'<[^>]+>')
+LINK = re.compile(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]')
+EXT = re.compile(r'\[https?://\S+\s*([^\]]*)\]')
+FMT = re.compile(r"'{2,}")
+
+
+def strip_templates(text):
+    out, depth, i = [], 0, 0
+    while i < len(text):
+        if text.startswith('{{', i):
+            depth += 1
+            i += 2
+        elif text.startswith('}}', i) and depth:
+            depth -= 1
+            i += 2
+        else:
+            if not depth:
+                out.append(text[i])
+            i += 1
+    return ''.join(out)
+
+
+def sentences(raw, section=None):
+    """Rough plain-text sentences with their section heading. Tables and templates are dropped."""
+    text = COMMENT.sub('', raw)
+    text = REF.sub('', text)
+    text = strip_templates(text)
+    text = re.sub(r'\{\|.*?\|\}', '', text, flags=re.S)  # tables
+    current, result = '', []
+    for line in text.split('\n'):
+        h = re.match(r'^(=+)\s*(.*?)\s*\1\s*$', line)
+        if h:
+            current = h.group(2)
+            continue
+        if section and section.lower() not in current.lower():
+            continue
+        line = line.lstrip('*#:; ').strip()
+        if not line or line.startswith(('[[File:', '[[Image:', '[[Category:', '|', '!')):
+            continue
+        line = LINK.sub(r'\1', line)
+        line = EXT.sub(r'\1', line)
+        line = FMT.sub('', TAG.sub('', line))
+        for s in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"(])', line):
+            s = ' '.join(s.split())
+            if len(s) >= 25:
+                result.append((current, s))
+    return result
+
+
+def daily_last(revs):
+    by_day = {}
+    for r in revs:
+        by_day[r['timestamp'][:10]] = r
+    return [by_day[d] for d in sorted(by_day)]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--anchors', required=True)
+    ap.add_argument('--only', default='')
+    args = ap.parse_args()
+    spec = json.load(open(args.anchors))
+    OUT.mkdir(parents=True, exist_ok=True)
+    for ev in spec['events']:
+        if args.only and args.only not in ev['event_key']:
+            continue
+        slug = re.sub(r'[^A-Za-z0-9]+', '_', ev['event_key'])[:80]
+        path = OUT / f'{slug}.jsonl'
+        if path.exists():
+            print('skip (done)', ev['event_key'])
+            continue
+        start = dt.datetime.fromisoformat(ev['window_start_utc']) - dt.timedelta(days=1)
+        end = dt.datetime.fromisoformat(ev['decisive_bound_utc'])
+        rows = []
+        for anchor in ev['anchors']:
+            if not anchor.get('title') and anchor.get('from_revid'):
+                info = api({'action': 'query', 'revids': anchor['from_revid'], 'prop': 'info'})
+                anchor['title'] = info['query']['pages'][0]['title']
+            if not anchor.get('title') and anchor.get('search'):
+                hits = api({'action': 'query', 'list': 'search', 'srsearch': anchor['search'], 'srlimit': 1})
+                hits = hits['query']['search']
+                anchor['title'] = hits[0]['title'] if hits else None
+                anchor['resolved_by_search'] = True
+            if not anchor.get('title'):
+                rows.append({'event_key': ev['event_key'], 'anchor': anchor, 'error': 'unresolved_anchor'})
+                continue
+            title, revs = revisions(anchor['title'], start, end)
+            if title is None:
+                rows.append({'event_key': ev['event_key'], 'title': anchor['title'], 'error': 'missing_page'})
+                continue
+            base = revision_before(title, start)
+            kept = ([base] if base else []) + daily_last(revs)
+            prev = set()
+            for i, r in enumerate(kept):
+                raw = wikitext(r['revid'])
+                sents = sentences(raw, anchor.get('section'))
+                keys = {s for _, s in sents}
+                added = [{'section': sec, 'text': s} for sec, s in sents if s not in prev]
+                removed = sorted(prev - keys)
+                rows.append({'event_key': ev['event_key'], 'title': title, 'section_filter': anchor.get('section'),
+                             'resolved_by_search': anchor.get('resolved_by_search', False),
+                             'revid': r['revid'], 'timestamp': r['timestamp'], 'baseline': i == 0,
+                             'wikitext_sha256': hashlib.sha256(raw.encode()).hexdigest(),
+                             'edits_that_day': sum(1 for x in revs if x['timestamp'][:10] == r['timestamp'][:10]),
+                             'added': added if i else [], 'removed': removed if i else [],
+                             'sentence_count': len(keys)})
+                prev = keys
+            print(ev['event_key'][:40], title, 'kept revisions', len(kept), flush=True)
+        path.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in rows))
+
+
+if __name__ == '__main__':
+    main()
