@@ -88,13 +88,13 @@ def get_optional(url, name):
 SAMPLES = None  # set by --samples
 
 
-def sample(kind, url, raw):
+def sample(kind, url, raw, full=False):
     if SAMPLES is None:
         return
     SAMPLES.mkdir(parents=True, exist_ok=True)
     if len(list(SAMPLES.glob(kind + '_*'))) < 2:
         name = re.sub(r'[^A-Za-z0-9]+', '_', url.split('//', 1)[-1])[-80:]
-        (SAMPLES / f'{kind}_{name}.html').write_bytes(raw[:60000])
+        (SAMPLES / f'{kind}_{name}.html').write_bytes(raw if full else raw[:60000])
 
 
 def plain(fragment):
@@ -208,12 +208,36 @@ RATE_VIEW = re.compile(
 
 
 def wayback_list(prefix, since, until):
-    """Earliest Internet Archive capture of every URL under prefix, captured between since and until+60d."""
+    """Internet Archive captures under prefix (captured between since and until+60d), grouped by URL,
+    earliest first. Some captures are error or bot-check pages, so callers try them in order."""
     q = urllib.parse.urlencode({'url': prefix + '*', 'output': 'json', 'fl': 'original,timestamp,statuscode',
-                                'filter': 'statuscode:200', 'collapse': 'urlkey',
+                                'filter': 'statuscode:200', 'limit': 5000,
                                 'from': since.strftime('%Y%m'), 'to': (until + dt.timedelta(days=60)).strftime('%Y%m')})
-    rows = json.loads(get('https://web.archive.org/cdx/search/cdx?' + q, 'cdx.json') or b'[]')
-    return [dict(zip(rows[0], r)) for r in rows[1:]] if rows else []
+    rows = json.loads(get('https://web.archive.org/cdx/search/cdx?' + q, 'cdx_all.json') or b'[]')
+    groups = {}
+    for r in rows[1:] if rows else []:
+        cap = dict(zip(rows[0], r))
+        key = cap['original'].split('://', 1)[-1].replace('www.', '').split('?')[0]
+        groups.setdefault(key, []).append(cap)
+    return [sorted(g, key=lambda c: c['timestamp'])[:6] for g in groups.values()]
+
+
+def first_good(captures, parse, kind):
+    """Parse captures in order and return (url, raw, result) for the first that yields sentences."""
+    last = None
+    for cap in captures:
+        try:
+            url, raw = wayback_page(cap)
+        except Exception:
+            continue
+        result = parse(raw.decode('utf-8', 'replace'), cap)
+        if result and result['sentences']:
+            sample(kind, url, raw)
+            return url, raw, result
+        last = (url, raw, result)
+    if last:
+        sample(kind + '_FAILED', last[0], last[1])
+    return last
 
 
 def wayback_page(capture):
@@ -228,8 +252,11 @@ BLS_NEWS = re.compile(r'percent|unemployment rate|payroll employment|job opening
 
 def headline_sentences(text, start_pattern, keep, limit):
     """Sentences after the release heading that carry numbers, in page order."""
+    text = ' '.join(re.sub(r'_{2,}|(?:\s\|)+\s', ' ', text).split())  # box-drawing in BLS plain-text releases
     m = re.search(start_pattern, text, re.I)
-    text = text[m.start():] if m else text
+    if m:  # 'Both total nonfarm payroll employment ...': keep a leading 'Both'
+        start = m.start() - 5 if text[max(0, m.start() - 5):m.start()].lower() == 'both ' else m.start()
+        text = text[start:]
     out = []
     for s in split_sentences(text):
         if keep.search(s) and re.search(r'\d', s) and len(s.split()) <= 80:
@@ -242,24 +269,31 @@ def headline_sentences(text, start_pattern, keep, limit):
 def bls(since, until):
     rows = []
     for kind, (name, hour, minute) in BLS_KINDS.items():
-        for cap in wayback_list(f'www.bls.gov/news.release/archives/{kind}_', since, until):
-            m = re.search(rf'/{kind}_(\d{{2}})(\d{{2}})(\d{{4}})\.htm$', cap['original'])
+        for captures in wayback_list(f'www.bls.gov/news.release/archives/{kind}_', since, until):
+            m = re.search(rf'/{kind}_(\d{{2}})(\d{{2}})(\d{{4}})\.htm$', captures[0]['original'])
             if not m:
                 continue
             released = dt.datetime(int(m.group(3)), int(m.group(1)), int(m.group(2)), hour, minute)
             if not since <= released.replace(tzinfo=dt.timezone.utc) <= until:
                 continue
-            url, raw = wayback_page(cap)
-            sample('bls_' + kind, url, raw)
-            text = plain(raw.decode('utf-8', 'replace'))
-            title = re.search(rf'{name}[^.]*?(?:-|–|—)\s*([A-Z]+ \d{{4}})', text, re.I)
-            period = title.group(1).title() if title else ''
-            sents = headline_sentences(text, r'(?:The Consumer Price Index|The Producer Price Index|Total nonfarm|'
-                                             r'The number of job openings|Both the unemployment rate)', BLS_NEWS, 5)
-            rows.append({'source': 'bls', 'kind': kind, 'title': f'{name} {period}'.strip(), 'url': url,
+
+            def parse(page, cap):
+                text = plain(page)
+                title = re.search(rf'{name}[^.]*?(?:-|–|—)\s*([A-Z]+ \d{{4}})', text, re.I)
+                period = title.group(1).title() if title else ''
+                sents = headline_sentences(text, r'(?:The Consumer Price Index|The Producer Price Index|Total nonfarm|'
+                                                 r'The number of job openings|Both the unemployment rate|'
+                                                 r'The unemployment rate)', BLS_NEWS, 5)
+                return {'period': period, 'sentences': sents}
+            got = first_good(captures, parse, 'bls_' + kind)
+            if not got:
+                continue
+            url, raw, res = got
+            rows.append({'source': 'bls', 'kind': kind, 'title': f"{name} {res['period']}".strip(), 'url': url,
                          'published_at_utc': eastern_to_utc(released).isoformat(),
                          'sha256': hashlib.sha256(raw).hexdigest(),
-                         'sentences': [f'BLS {name} release ({period or "see source"}): {s}' for s in sents]})
+                         'sentences': [f"BLS {name} release ({res['period'] or 'see source'}): {x}"
+                                       for x in res['sentences']]})
     return rows
 
 
@@ -267,31 +301,47 @@ MONTH_DAY_YEAR = re.compile(r'\b(January|February|March|April|May|June|July|Augu
                             r' (\d{1,2}), (20\d\d)\b')
 
 
+EMBARGO = re.compile(r'EMBARGOED UNTIL RELEASE AT (\d{1,2}):(\d\d) ([ap])\.m\. E[DS]T,? \w+day,? '
+                     r'(January|February|March|April|May|June|July|August|September|October|November|December) '
+                     r'(\d{1,2}),? (20\d\d)', re.I)
+PCE_PRICES = re.compile(r'PCE price index|price index for PCE', re.I)
+
+
 def bea(since, until):
     rows = []
     for year in sorted({since.year, until.year}):
-        for cap in wayback_list(f'www.bea.gov/news/{year}/personal-income-and-outlays', since, until):
-            if '?' in cap['original'] or cap['original'].endswith(('.pdf', '.xlsx')):
+        for captures in wayback_list(f'www.bea.gov/news/{year}/personal-income-and-outlays', since, until):
+            original = captures[0]['original']
+            if '?' in original or original.endswith(('.pdf', '.xlsx')):
                 continue
-            url, raw = wayback_page(cap)
-            sample('bea_pio', url, raw)
-            text = plain(raw.decode('utf-8', 'replace'))
-            captured = dt.datetime.strptime(cap['timestamp'], '%Y%m%d%H%M%S')
-            dates = [dt.datetime.strptime(' '.join(d), '%B %d %Y') for d in MONTH_DAY_YEAR.findall(text[:20000])]
-            dates = [d for d in dates if d <= captured]
-            # release day: latest date on the page that is not after the capture; 8:30 ET release time
-            released = max(dates).replace(hour=8, minute=30) if dates else captured
-            if not since <= released.replace(tzinfo=dt.timezone.utc) <= until:
+
+            def parse(page, cap):
+                text = plain(page)
+                m = EMBARGO.search(text)
+                if not m:  # without the embargo line the release time is unknown; skip this capture
+                    return None
+                hour = int(m.group(1)) % 12 + (12 if m.group(3).lower() == 'p' else 0)
+                released = dt.datetime.strptime(f'{m.group(5)} {m.group(4)} {m.group(6)}', '%d %B %Y').replace(
+                    hour=hour, minute=int(m.group(2)))
+                body = text[m.end():]
+                first = headline_sentences(body, r'Personal income (?:increased|decreased|was)',
+                                           re.compile(r'Personal income', re.I), 1)
+                prices = [x for x in split_sentences(body) if PCE_PRICES.search(x) and re.search(r'\d', x)
+                          and len(x.split()) <= 60][:4]
+                return {'released': released, 'sentences': first + prices}
+            got = first_good(captures, parse, 'bea_pio')
+            if not got or not got[2]:
                 continue
-            period = re.search(r'personal-income-and-outlays-([a-z]+)-(\d{4})', cap['original'])
+            url, raw, res = got
+            if not since <= res['released'].replace(tzinfo=dt.timezone.utc) <= until:
+                continue
+            period = re.search(r'personal-income-and-outlays-([a-z]+)-(\d{4})', original)
             period = f'{period.group(1).title()} {period.group(2)}' if period else ''
-            sents = headline_sentences(text, r'Personal income (?:increased|decreased|was)',
-                                       re.compile(r'percent|PCE|price index', re.I), 5)
-            rows.append({'source': 'bea', 'kind': 'pce', 'title': f'Personal Income and Outlays {period}', 'url': url,
-                         'published_at_utc': eastern_to_utc(released).isoformat() if dates else
-                         captured.replace(tzinfo=dt.timezone.utc).isoformat(),
+            rows.append({'source': 'bea', 'kind': 'pce', 'title': f'Personal Income and Outlays {period}'.strip(),
+                         'url': url, 'published_at_utc': eastern_to_utc(res['released']).isoformat(),
                          'sha256': hashlib.sha256(raw).hexdigest(),
-                         'sentences': [f'BEA Personal Income and Outlays ({period or "see source"}): {s}' for s in sents]})
+                         'sentences': [f"BEA Personal Income and Outlays ({period or 'see source'}): {x}"
+                                       for x in res['sentences']]})
     return rows
 
 
@@ -304,22 +354,33 @@ def bis(since, until):
             raw = get_optional(url, 'bis_' + url.rsplit('/', 1)[-1])
             if raw is None:
                 break
-            sample('bis', url, raw)
+            sample('bis_full', url, raw, full=True)
             page = raw.decode('utf-8', 'replace')
-            h1 = re.search(r'<h1[^>]*>(.*?)</h1>', page, re.S)
-            title = plain(h1.group(1)) if h1 else ''
-            text = ' '.join(p for p in (plain(x) for x in re.findall(r'<p[^>]*>(.*?)</p>', page, re.S)) if p)
-            by = re.search(r'((?:Speech|Remarks|Address|Statement|Opening statement|Introductory statement|Keynote|'
-                            r'Presentation|Lecture|Testimony)[^.]{0,40}? by [^.]{5,250}?\.)', text)
-            byline = by.group(1) if by else ''
-            speaker = title.split(':', 1)[0] if ':' in title else ''
-            sents = [s for s in split_sentences(text) if RATE_VIEW.search(s) and len(s.split()) <= 70
-                     and s != byline][:4]
-            rows.append({'source': 'bis', 'kind': 'speech', 'title': f'{title} ({byline})', 'url': url,
-                         'published_at_utc': (day + dt.timedelta(hours=23, minutes=59)).isoformat(),
-                         'sha256': hashlib.sha256(raw).hexdigest(),
-                         'sentences': [f'{speaker or "Central bank speech"} ({title.split(":", 1)[-1].strip()[:80]}): {s}'
-                                       for s in sents]})
+            meta = {k: html.unescape(v) for k, v in re.findall(
+                r'<meta (?:name|property)="([^"]+)" content="([^"]*)"', page)}
+            title = meta.get('citation_title') or plain(re.search(r'<title>(.*?)</title>', page, re.S).group(1)
+                                                         if '<title>' in page else '').split(' | ')[0]
+            speaker = meta.get('citation_author', '')
+            byline = meta.get('description') or meta.get('og:description', '')
+            # posting day from the URL, the speech date in the byline and the canonical slug: take the latest,
+            # so an entry is never dated before BIS published it
+            dates = [day.replace(tzinfo=None)]
+            for d, mo, y in re.findall(r'(\d{1,2}) (January|February|March|April|May|June|July|August|September|'
+                                       r'October|November|December) (20\d\d)', byline):
+                dates.append(dt.datetime.strptime(f'{d} {mo} {y}', '%d %B %Y'))
+            canon = re.search(r'<link rel="canonical" href="[^"]*/(20\d{6})-', page)
+            if canon:
+                dates.append(dt.datetime.strptime(canon.group(1), '%Y%m%d'))
+            posted = max(dates)
+            paras = [plain(x) for x in re.findall(r'<p[^>]*>(.*?)</p>', page, re.S)]
+            body = ' '.join(x for x in paras if len(x.split()) >= 12 and not re.search(
+                r'\bBIS\b|Bank for International Settlements|cookie', x))
+            sents = [x for x in split_sentences(body) if RATE_VIEW.search(x) and len(x.split()) <= 70][:4]
+            rows.append({'source': 'bis', 'kind': 'speech', 'title': f'{title} ({byline})', 'speaker': speaker,
+                         'url': url, 'published_at_utc': (posted + dt.timedelta(hours=23, minutes=59)).replace(
+                             tzinfo=dt.timezone.utc).isoformat(),
+                         'sha256': hashlib.sha256(raw).hexdigest(), 'body_words': len(body.split()),
+                         'sentences': [f'{speaker or "Central bank speech"} ("{title[:80]}"): {x}' for x in sents]})
         day += dt.timedelta(days=1)
         if day.day == 1:
             print('bis', day.date(), len(rows), 'speeches so far', flush=True)
