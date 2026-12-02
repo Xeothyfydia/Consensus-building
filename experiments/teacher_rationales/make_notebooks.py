@@ -57,7 +57,7 @@ TEACHER_CELLS = [
 
 This is step 1 of the teacher-rationale experiment (plan: `experiments/teacher_rationales/README.md`). A large open reasoning model (the **teacher**) reads each question, its resolution rules, the verified pre-forecast background and the crowd probability, thinks it through, and writes a short rationale and its own probability.
 
-* **Part A (validation, ~15 to 30 min):** the teacher forecasts the 100 validation questions 4 times each. This is the go/no-go check: if a 27B reasoning model cannot beat the crowd on validation, a small student trained on its rationales is unlikely to.
+* **Part A (validation, ~15 to 30 min):** the teacher forecasts the 100 validation questions twice each. This is the go/no-go check: if a 27B reasoning model cannot beat the crowd on validation, a small student trained on its rationales is unlikely to.
 * **Part B (train, ~1 to 2 h):** only if Part A looks promising, the teacher writes 4 rationales for each of the 500 training questions. These are the student's training targets (step 2, `notebooks/train_student_on_rationales_jupyterlab.ipynb`).
 * **Part C (test):** leave off until the final evaluation. It generates the teacher's test forecasts once, for the final comparison.
 
@@ -95,9 +95,9 @@ TEACHER_CANDIDATES = [
     "Qwen/Qwen3.5-9B",              # fallback, full precision (~19 GB)
 ]
 TEACHER = None          # set a repo id here to skip the automatic choice below
-K_SAMPLES = 4
+K_SAMPLES = 2           # answers per question, averaged; 2 keeps validation to about an hour
 THINKING = True
-MAX_NEW_TOKENS = 8192   # thinking plus answer; answers cut off at this length count as failures
+MAX_NEW_TOKENS = 6144   # thinking plus answer; answers cut off at this length count as failures
 TEMPERATURE, TOP_P, TOP_K = 0.6, 0.95, 20
 SEED = 42
 CHUNK = 50              # questions per save, so an interrupted run resumes where it stopped
@@ -145,11 +145,13 @@ The model is cached on `/opt` after the first download (about 30 GB for the FP8 
     code(r'''
 from vllm import LLM, SamplingParams
 
-# The server container has only 8 GB of RAM. vLLM's torch.compile step needs more than that and the engine
-# process is killed silently, so run in eager mode (no compilation, no CUDA graphs). Prefix caching is off
-# because vLLM marks it experimental for Qwen3.5's linear-attention layers.
+# The server container has only 8 GB of RAM, and vLLM's torch.compile step is killed for using more. Skip it
+# (mode 0) but keep CUDA graphs for decoding: about 440 tokens/s on the A40, versus about 30 in eager mode.
+# Prefix caching is off because vLLM marks it experimental for Qwen3.5's linear-attention layers.
 llm_args = dict(model=TEACHER, revision=TEACHER_REVISION, max_model_len=MAX_NEW_TOKENS + 4096,
-                gpu_memory_utilization=0.92, enable_prefix_caching=False, enforce_eager=True, seed=SEED)
+                gpu_memory_utilization=0.92, enable_prefix_caching=False, seed=SEED,
+                compilation_config={"mode": 0, "cudagraph_mode": "FULL_DECODE_ONLY",
+                                    "cudagraph_capture_sizes": [1, 2, 4, 8, 16, 24, 32, 48, 64]})
 try:  # the Qwen3.5 checkpoints include a vision tower; no images are used, so skip its memory
     llm = LLM(**llm_args, limit_mm_per_prompt={"image": 0, "video": 0})
 except (TypeError, ValueError) as exc:
@@ -235,7 +237,7 @@ def score(split, records):
 ## Part A: validation (the go/no-go check)
 Lower Brier is better. Rows:
 * **raw_crowd**, and **platt_crowd** (the crowd recalibrated on train; best so far on test).
-* **teacher**: the average of the teacher's 4 probabilities.
+* **teacher**: the average of the teacher's probabilities (log-odds).
 * **teacher_halfway**: halfway between the crowd and the teacher in log-odds (no fitted weights).
 
 Columns: the four Brier slices; **vs crowd** is the Brier difference from the raw crowd (negative is better) with a 95% interval from resampling whole families, and **beats** is the share of resamples where it beats the crowd; **moved** counts questions moved at least 2 points from the crowd, **dir acc** is how often those moves went the right way, and **crowd-impl** is how often they would if the crowd were exactly right. Validation is small and two families (Brazil's election, 39 questions; US-Iran, 28) dominate it, so read the family-weighted column and the interval, not just the overall number.
