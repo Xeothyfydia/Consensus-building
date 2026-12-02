@@ -214,12 +214,17 @@ RATE_VIEW = re.compile(
     r'further (?:easing|tightening|increases|cuts))\b', re.I)
 
 
-def wayback_list(prefix, since, until):
+def wayback_list(prefix, since, until, url_regex=None):
     """Internet Archive captures under prefix (captured between since and until+60d), grouped by URL,
-    earliest first. Some captures are error or bot-check pages, so callers try them in order."""
-    q = urllib.parse.urlencode({'url': prefix + '*', 'output': 'json', 'fl': 'original,timestamp,statuscode',
-                                'filter': 'statuscode:200', 'limit': 5000,
-                                'from': since.strftime('%Y%m'), 'to': (until + dt.timedelta(days=60)).strftime('%Y%m')})
+    earliest first. Some captures are error or bot-check pages, so callers try them in order.
+    url_regex narrows the URLs on the server side; without it, old files that are re-captured often
+    (e.g. 2019 releases in the same archive folder) can fill the row limit."""
+    params = [('url', prefix + '*'), ('output', 'json'), ('fl', 'original,timestamp,statuscode'),
+              ('filter', 'statuscode:200'), ('limit', 20000),
+              ('from', since.strftime('%Y%m')), ('to', (until + dt.timedelta(days=60)).strftime('%Y%m'))]
+    if url_regex:
+        params.append(('filter', 'original:' + url_regex))
+    q = urllib.parse.urlencode(params)
     rows = json.loads(get('https://web.archive.org/cdx/search/cdx?' + q, 'cdx_all.json') or b'[]')
     groups = {}
     for r in rows[1:] if rows else []:
@@ -276,7 +281,9 @@ def headline_sentences(text, start_pattern, keep, limit):
 def bls(since, until):
     rows = []
     for kind, (name, hour, minute) in BLS_KINDS.items():
-        for captures in wayback_list(f'www.bls.gov/news.release/archives/{kind}_', since, until):
+        years = '|'.join(str(y) for y in range(since.year, until.year + 1))
+        for captures in wayback_list(f'www.bls.gov/news.release/archives/{kind}_', since, until,
+                                     rf'.*/{kind}_\d{{4}}({years})\.htm'):
             m = re.search(rf'/{kind}_(\d{{2}})(\d{{2}})(\d{{4}})\.htm$', captures[0]['original'])
             if not m:
                 continue
