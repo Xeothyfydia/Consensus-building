@@ -56,3 +56,16 @@ Result: 38,776 entries over 1,778 checkpoints; prompts median 867 and max 2,014 
 | total | 271 of 363 | | 1,335 |
 
 Validation has no anchored nonpolitical event (its one nonpolitical eligible event is a data release). Known limits: when a page or district section first appears, all its facts share that first day, so early checkpoints of some House races are empty; old polls added late carry their own poll date but the later revision date; some header-only table rows remain.
+
+## Official-release timelines for nonpolitical events (Dec 2 2026)
+
+Most nonpolitical events (central-bank decisions, CPI, PCE, payrolls) have no useful Wikipedia page. `fetch_official_releases.py` writes dated, verbatim sentences from official releases to `official/<source>.jsonl` (URL and sha256 per release):
+
+- `fed`: FOMC statements, policy sentences from FOMC minutes, and rate-view sentences from Board members' speeches (federalreserve.gov; the cloud can reach it).
+- `bls`: CPI, PPI, Employment Situation and JOLTS release text via Internet Archive captures of `bls.gov/news.release/archives/`, which keep the first-print numbers; dated 8:30 ET (JOLTS 10:00) on the day in the file name.
+- `bea`: Personal Income and Outlays releases (PCE price lines) via the Internet Archive, dated by the embargo line.
+- `bis`: central bankers' speeches on bis.org, up to 4 rate-view sentences each; dated by the latest of BIS posting day, speech date and the page's slug date.
+
+`bls`, `bea` and `bis` need a machine that reaches web.archive.org and bis.org (the JupyterLab server). `official_sources.json` maps families to sources, release kinds and a byline regex; the builder merges these sentences into those events (including events with no Wikipedia anchor) under the same 24-hour lag, hindsight, future-date and near-duplicate filters.
+
+Result: train nonpolitical events with at least 3 checkpoints of 5+ entries went from 9 to 54 (36 families), test nonpolitical from 10 to 13; 320 usable events and 1,553 usable checkpoints overall. Still thin: Reserve Bank of New Zealand, Bank of Mexico, Bank of Israel and Banco Central do Brasil (few speeches on BIS), Rocket Lab, Lemonade, China oil inventories, gasoline and crypto price questions. Validation has a single nonpolitical event.
