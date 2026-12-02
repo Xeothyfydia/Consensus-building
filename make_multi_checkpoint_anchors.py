@@ -41,6 +41,13 @@ MANUAL = {
     'Cape Verde presidential': [{'search': '2026 Cape Verdean presidential election'}],
     'War Materiel Act': [{'search': 'Swiss War Materiel Act amendment referendum'}],
     'capture Sofiivka': [{'search': 'Sofiivka Donetsk Oblast Russian offensive 2026'}],
+    # nonpolitical events without a background revision (Dec 2 2026)
+    'launch Neutron': [{'search': 'Neutron rocket Rocket Lab'}],
+    'Tesla Inc. report': [{'search': 'Tesla, Inc.'}],
+    'best AI model': [{'search': 'LMArena'}, {'search': 'Claude language model Anthropic'}],
+    'largest company in the world by market cap': [{'search': 'List of public corporations by market capitalization'}],
+    'Lemonade Inc.': [{'search': 'Lemonade, Inc. insurance company'}],
+    'strategic oil inventories': [{'search': 'China strategic petroleum reserve'}],
 }
 
 

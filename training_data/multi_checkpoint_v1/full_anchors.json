@@ -6,8 +6,8 @@
   ]
  },
  "counts": {
-  "events_with_anchors": 363,
-  "events_without_anchors": 70
+  "events_with_anchors": 369,
+  "events_without_anchors": 64
  },
  "events": [
   {
@@ -3057,6 +3057,19 @@
    ]
   },
   {
+   "event_key": "kalshi:KXLMND-26NOVCUST-3500000",
+   "split": "train",
+   "family": "lemonade-customers-q3-2026",
+   "question": "Will Lemonade Inc. report Above 3.5 million total customers in Q3 2026? [Yes: Above 3.5 million]",
+   "window_start_utc": "2026-08-12T18:03:00+00:00",
+   "decisive_bound_utc": "2026-11-05T00:00:00+00:00",
+   "anchors": [
+    {
+     "search": "Lemonade, Inc. insurance company"
+    }
+   ]
+  },
+  {
    "event_key": "kalshi:KXFLPROPERTYTAX-26NOV03",
    "split": "train",
    "family": "florida-property-tax-amendment-2026",
@@ -3308,6 +3321,9 @@
     {
      "from_revid": 1353540405,
      "title": "Nvidia"
+    },
+    {
+     "search": "List of public corporations by market capitalization"
     }
    ]
   },
@@ -3398,6 +3414,22 @@
    ]
   },
   {
+   "event_key": "polymarket:0x537df24dbae425e973a421983b6ee570d582cac06b5fdbebef099d3d07913985",
+   "split": "train",
+   "family": "lmarena-leader-september-2026",
+   "question": "Will Anthropic have the best AI model at the end of September 2026?",
+   "window_start_utc": "2026-07-21T00:30:47.601594+00:00",
+   "decisive_bound_utc": "2026-09-30T00:00:00+00:00",
+   "anchors": [
+    {
+     "search": "LMArena"
+    },
+    {
+     "search": "Claude language model Anthropic"
+    }
+   ]
+  },
+  {
    "event_key": "polymarket:0x8091d617a6b1a70847d357f59b7d1d303b7599d376ba92729705e233b3716940",
    "split": "train",
    "family": "lmarena-leader-october-2026",
@@ -3405,6 +3437,12 @@
    "window_start_utc": "2026-08-13T00:02:19+00:00",
    "decisive_bound_utc": "2026-10-31T00:00:00+00:00",
    "anchors": [
+    {
+     "search": "LMArena"
+    },
+    {
+     "search": "Claude language model Anthropic"
+    },
     {
      "title": "Anthropic"
     },
@@ -3422,7 +3460,20 @@
    "decisive_bound_utc": "2026-10-02T00:00:00+00:00",
    "anchors": [
     {
-     "title": "Tesla, Inc."
+     "search": "Tesla, Inc."
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXTSLA-26OCTPROD-460000",
+   "split": "train",
+   "family": "tesla-deliveries-q3-2026",
+   "question": "Will Tesla Inc. report Above 460000 total production in Q3 2026?",
+   "window_start_utc": "2026-07-09T20:43:00+00:00",
+   "decisive_bound_utc": "2026-10-02T00:00:00+00:00",
+   "anchors": [
+    {
+     "search": "Tesla, Inc."
     }
    ]
   },
@@ -4370,6 +4421,19 @@
    ]
   },
   {
+   "event_key": "polymarket:0x587438c2f391f5ebc41f4994f04bf45514b07f130292a35dc9ec43b293aabb22",
+   "split": "validation",
+   "family": "global-equity-cap-ranking-september-2026",
+   "question": "Will Apple be the second-largest company in the world by market cap on September 30?",
+   "window_start_utc": "2026-07-29T22:56:59.111166+00:00",
+   "decisive_bound_utc": "2026-09-30T00:00:00+00:00",
+   "anchors": [
+    {
+     "search": "List of public corporations by market capitalization"
+    }
+   ]
+  },
+  {
    "event_key": "polymarket:0xe5acfef8707df2e25a99a6e4d9568d033fa063b006022f68375ab3bbcf376818",
    "split": "test",
    "family": "sweden-elections-2026",
@@ -4858,6 +4922,9 @@
     {
      "from_revid": 1353540405,
      "title": "Nvidia"
+    },
+    {
+     "search": "List of public corporations by market capitalization"
     }
    ]
   },
@@ -5025,6 +5092,32 @@
    "anchors": [
     {
      "search": "2026 Taichung mayoral election"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXCHINAOILINV-26NOV10-T1450",
+   "split": "test",
+   "family": "china-eia-strategic-oil-inventories-q3-2026",
+   "question": "Will China’s strategic oil inventories for Q3 2026 be above 1,450 million barrels?",
+   "window_start_utc": "2026-08-28T23:30:00+00:00",
+   "decisive_bound_utc": "2026-11-10T17:00:00+00:00",
+   "anchors": [
+    {
+     "search": "China strategic petroleum reserve"
+    }
+   ]
+  },
+  {
+   "event_key": "kalshi:KXRKLBLAUNCH-NEUT-26NOV01",
+   "split": "test",
+   "family": "rocket-lab-neutron-first-launch",
+   "question": "When will Rocket Lab Corporation launch Neutron?",
+   "window_start_utc": "2026-06-30T19:38:00+00:00",
+   "decisive_bound_utc": "2026-10-14T00:00:00+00:00",
+   "anchors": [
+    {
+     "search": "Neutron rocket Rocket Lab"
     }
    ]
   },
@@ -5421,16 +5514,6 @@
    "question": "Will above 30000 jobs be added in October 2026? [Yes: Above 30,000]"
   },
   {
-   "event_key": "kalshi:KXLMND-26NOVCUST-3500000",
-   "split": "train",
-   "question": "Will Lemonade Inc. report Above 3.5 million total customers in Q3 2026? [Yes: Above 3.5 million]"
-  },
-  {
-   "event_key": "polymarket:0x537df24dbae425e973a421983b6ee570d582cac06b5fdbebef099d3d07913985",
-   "split": "train",
-   "question": "Will Anthropic have the best AI model at the end of September 2026?"
-  },
-  {
    "event_key": "kalshi:KXCBDECISIONCANADA-26SEP-H0",
    "split": "train",
    "question": "Will Bank of Canada Hike rates by 0bps at their September 2026 meeting?"
@@ -5439,11 +5522,6 @@
    "event_key": "kalshi:KXCBDECISIONENGLAND-26SEP17-HOLD",
    "split": "train",
    "question": "Will the Bank of England Maintain current rate at the September Monetary Policy Committee meeting?"
-  },
-  {
-   "event_key": "kalshi:KXTSLA-26OCTPROD-460000",
-   "split": "train",
-   "question": "Will Tesla Inc. report Above 460000 total production in Q3 2026?"
   },
   {
    "event_key": "kalshi:KXU3-26SEP-T4.1",
@@ -5666,11 +5744,6 @@
    "question": "Will the Bank of Japan Hike 25bps at the September 2026 Monetary Policy Meeting?"
   },
   {
-   "event_key": "polymarket:0x587438c2f391f5ebc41f4994f04bf45514b07f130292a35dc9ec43b293aabb22",
-   "split": "validation",
-   "question": "Will Apple be the second-largest company in the world by market cap on September 30?"
-  },
-  {
    "event_key": "polymarket:0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
    "split": "test",
    "question": "Will the Bank of Israel cut the interest rate at its May 25, 2026 monetary policy meeting?"
@@ -5684,16 +5757,6 @@
    "event_key": "kalshi:KXCBDECISIONENGLAND-26NOV05-H25",
    "split": "test",
    "question": "Will the Bank of England raise its policy rate by 1–25 basis points at its November 2026 meeting?"
-  },
-  {
-   "event_key": "kalshi:KXCHINAOILINV-26NOV10-T1450",
-   "split": "test",
-   "question": "Will China’s strategic oil inventories for Q3 2026 be above 1,450 million barrels?"
-  },
-  {
-   "event_key": "kalshi:KXRKLBLAUNCH-NEUT-26NOV01",
-   "split": "test",
-   "question": "When will Rocket Lab Corporation launch Neutron?"
   },
   {
    "event_key": "kalshi:KXCBDECISIONBRAZIL-26NOV04-HOLD",
