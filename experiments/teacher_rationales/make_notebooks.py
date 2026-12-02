@@ -96,6 +96,7 @@ TEACHER_CANDIDATES = [
     "Qwen/Qwen3.5-9B",              # fallback, full precision (~19 GB)
 ]
 TEACHER = None          # set a repo id here to skip the automatic choice below
+PROMPT_VERSION = "v2"   # "v1": first prompt; "v2": adds the note that the background can be staler than the crowd
 K_SAMPLES = 2           # answers per question, averaged; 2 keeps validation to about an hour
 THINKING = True
 MAX_NEW_TOKENS = 6144   # thinking plus answer; answers cut off at this length count as failures
@@ -104,7 +105,8 @@ SEED = 42
 CHUNK = 50              # questions per save, so an interrupted run resumes where it stopped
 '''
      + SETUP + r'''
-RUN_NAME = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+common.PROMPT_VERSION = PROMPT_VERSION
+RUN_NAME = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + f"_{PROMPT_VERSION}"
 OUTPUT_DIR = REPO_DIR / "runs" / "teacher_rationales" / RUN_NAME
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 print("Output:", OUTPUT_DIR)
