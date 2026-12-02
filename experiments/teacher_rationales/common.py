@@ -176,6 +176,17 @@ def halfway(teacher, crowd):
     return np.where((crowd == 0) | (crowd == 1), crowd, mixed)
 
 
+def halfway_in_band(teacher, crowd, low=0.1, high=0.9):
+    """Halfway between crowd and teacher only where the crowd is between low and high; the crowd elsewhere.
+
+    Fixed on Dec 2 2026 after validation, before any train or test scoring: near-certain crowds are usually
+    close to resolution and know later data than the background (e.g. a weekly gas price), so the teacher
+    should not override them."""
+    crowd = np.asarray(crowd, dtype=float)
+    band = (crowd >= low) & (crowd <= high)
+    return np.where(band, halfway(teacher, crowd), crowd)
+
+
 def platt(train_crowd, train_y, crowd):
     """Platt scaling of the crowd, fitted on train (same as the scalar-LoRA notebooks)."""
     from sklearn.linear_model import LogisticRegression

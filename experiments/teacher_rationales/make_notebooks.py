@@ -229,7 +229,8 @@ def score(split, records):
     crowd = np.array([r["crowd_probability"] for r in rows])
     teacher, valid = teacher_forecasts(records)
     forecasts = {"raw_crowd": crowd, "platt_crowd": common.platt(train_crowd, train_y, crowd),
-                 "teacher": teacher, "teacher_halfway": common.halfway(teacher, crowd)}
+                 "teacher": teacher, "teacher_halfway": common.halfway(teacher, crowd),
+                 "halfway_10_90": common.halfway_in_band(teacher, crowd)}
     describe(records)
     print(f"Questions with no usable answer (crowd used instead): {int((valid == 0).sum())}\n")
     return forecasts, common.report(forecasts, rows, domains[split])
