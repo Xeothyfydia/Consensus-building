@@ -1,0 +1,232 @@
+{
+ "all_claims": {
+  "n": 70,
+  "families": 29,
+  "hit_rate": 0.714,
+  "crowd_implied_rate": 0.619,
+  "excess": 0.095,
+  "excess_ci95_family_bootstrap": [
+   -0.03,
+   0.234
+  ]
+ },
+ "by_split": {
+  "test": {
+   "n": 37,
+   "families": 26,
+   "hit_rate": 0.676,
+   "crowd_implied_rate": 0.647,
+   "excess": 0.029,
+   "excess_ci95_family_bootstrap": [
+    -0.075,
+    0.152
+   ]
+  },
+  "validation": {
+   "n": 33,
+   "families": 3,
+   "hit_rate": 0.758,
+   "crowd_implied_rate": 0.588,
+   "excess": 0.169,
+   "excess_ci95_family_bootstrap": [
+    -0.024,
+    0.584
+   ]
+  }
+ },
+ "by_category": {
+  "conflict / diplomacy": {
+   "n": 4,
+   "families": 2,
+   "hit_rate": 0.75,
+   "crowd_implied_rate": 0.668,
+   "excess": 0.082,
+   "excess_ci95_family_bootstrap": [
+    -0.044,
+    0.46
+   ]
+  },
+  "expert / analyst views": {
+   "n": 7,
+   "families": 5,
+   "hit_rate": 0.857,
+   "crowd_implied_rate": 0.622,
+   "excess": 0.235,
+   "excess_ci95_family_bootstrap": [
+    -0.007,
+    0.398
+   ]
+  },
+  "official statements / schedule": {
+   "n": 9,
+   "families": 6,
+   "hit_rate": 0.667,
+   "crowd_implied_rate": 0.588,
+   "excess": 0.078,
+   "excess_ci95_family_bootstrap": [
+    -0.135,
+    0.346
+   ]
+  },
+  "other": {
+   "n": 7,
+   "families": 6,
+   "hit_rate": 0.429,
+   "crowd_implied_rate": 0.607,
+   "excess": -0.178,
+   "excess_ci95_family_bootstrap": [
+    -0.446,
+    0.154
+   ]
+  },
+  "polls": {
+   "n": 21,
+   "families": 6,
+   "hit_rate": 0.714,
+   "crowd_implied_rate": 0.596,
+   "excess": 0.118,
+   "excess_ci95_family_bootstrap": [
+    -0.247,
+    0.285
+   ]
+  },
+  "prices / data trend": {
+   "n": 10,
+   "families": 8,
+   "hit_rate": 0.8,
+   "crowd_implied_rate": 0.695,
+   "excess": 0.105,
+   "excess_ci95_family_bootstrap": [
+    -0.104,
+    0.301
+   ]
+  },
+  "time remaining / base rate": {
+   "n": 12,
+   "families": 10,
+   "hit_rate": 0.75,
+   "crowd_implied_rate": 0.611,
+   "excess": 0.139,
+   "excess_ci95_family_bootstrap": [
+    -0.189,
+    0.482
+   ]
+  }
+ },
+ "by_weighting": {
+  "overweighted": {
+   "n": 8,
+   "families": 4,
+   "hit_rate": 0.375,
+   "crowd_implied_rate": 0.576,
+   "excess": -0.201,
+   "excess_ci95_family_bootstrap": [
+    -0.447,
+    0.228
+   ]
+  },
+  "underweighted": {
+   "n": 62,
+   "families": 28,
+   "hit_rate": 0.758,
+   "crowd_implied_rate": 0.625,
+   "excess": 0.133,
+   "excess_ci95_family_bootstrap": [
+    -0.008,
+    0.247
+   ]
+  }
+ },
+ "by_political": {
+  "False": {
+   "n": 18,
+   "families": 16,
+   "hit_rate": 0.611,
+   "crowd_implied_rate": 0.582,
+   "excess": 0.029,
+   "excess_ci95_family_bootstrap": [
+    -0.139,
+    0.2
+   ]
+  },
+  "True": {
+   "n": 52,
+   "families": 13,
+   "hit_rate": 0.75,
+   "crowd_implied_rate": 0.632,
+   "excess": 0.118,
+   "excess_ci95_family_bootstrap": [
+    -0.029,
+    0.303
+   ]
+  }
+ },
+ "acted_on": {
+  "n": 70,
+  "families": 29,
+  "hit_rate": 0.714,
+  "crowd_implied_rate": 0.619,
+  "excess": 0.095,
+  "excess_ci95_family_bootstrap": [
+   -0.03,
+   0.234
+  ]
+ },
+ "not_acted_on": null,
+ "expert_lean_all": {
+  "n": 135,
+  "expert_lean_accuracy": 0.733,
+  "crowd_side_accuracy": 0.77,
+  "mean_crowd_confidence": 0.802
+ },
+ "expert_lean_test": {
+  "n": 72,
+  "expert_lean_accuracy": 0.764,
+  "crowd_side_accuracy": 0.806,
+  "mean_crowd_confidence": 0.808
+ },
+ "expert_lean_disagree_with_crowd": {
+  "n": 23,
+  "expert_lean_accuracy": 0.391,
+  "crowd_side_accuracy": 0.609,
+  "mean_crowd_confidence": 0.655
+ },
+ "experts_minus_crowd_by_date": {
+  "before_2026_09_01_test": {
+   "n": 67,
+   "diff": -0.0069731591097924135,
+   "ci95": [
+    -0.02035972877068369,
+    0.0007338460846418051
+   ],
+   "share_better": 0.9466
+  },
+  "before_2026_09_01_combined": {
+   "n": 117,
+   "diff": -0.0052839574391354395,
+   "ci95": [
+    -0.01474015742991707,
+    0.0014995812467820983
+   ],
+   "share_better": 0.9211
+  },
+  "from_2026_09_01_test": {
+   "n": 83,
+   "diff": 0.0028499277108433724,
+   "ci95": [
+    -0.0019215063214396047,
+    0.008330334996793332
+   ],
+   "share_better": 0.1341
+  },
+  "from_2026_09_01_combined": {
+   "n": 133,
+   "diff": 0.0010348872180451106,
+   "ci95": [
+    -0.002455521451740509,
+    0.004816498828124994
+   ],
+   "share_better": 0.2879
+  }
+ }
+}
