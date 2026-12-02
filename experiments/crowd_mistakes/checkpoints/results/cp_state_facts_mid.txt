@@ -1,0 +1,29 @@
+state-facts forecasts: 123 rows, 123 events
+behaviour: kept at crowd 46, up 45, down 32, mean |shift| 0.0282
+
+=== covered rows: 123 rows
+  state_facts vs crowd                         n=123 ev=123  0.14014 vs 0.13045  d +0.0097 event-CI [+0.0046,+0.0148] 0%
+  state_facts vs combo_2_3_4                   n=123 ev=123  0.14014 vs 0.13268  d +0.0075 event-CI [+0.0028,+0.0120] 0%
+  combo_2_3_4 vs crowd                         n=123 ev=123  0.13268 vs 0.13045  d +0.0022 event-CI [-0.0006,+0.0054] 6%
+
+=== covered, us-midterms-2026: 123 rows
+  state_facts vs crowd                         n=123 ev=123  0.14014 vs 0.13045  d +0.0097 event-CI [+0.0046,+0.0148] 0%
+  state_facts vs combo_2_3_4                   n=123 ev=123  0.14014 vs 0.13268  d +0.0075 event-CI [+0.0028,+0.0120] 0%
+  combo_2_3_4 vs crowd                         n=123 ev=123  0.13268 vs 0.13045  d +0.0022 event-CI [-0.0006,+0.0054] 6%
+
+=== covered, moved off crowd: 77 rows
+  state_facts vs crowd                         n= 77 ev= 77  0.12038 vs 0.10489  d +0.0155 event-CI [+0.0075,+0.0235] 0%
+  state_facts vs combo_2_3_4                   n= 77 ev= 77  0.12038 vs 0.10968  d +0.0107 event-CI [+0.0039,+0.0175] 0%
+  combo_2_3_4 vs crowd                         n= 77 ev= 77  0.10968 vs 0.10489  d +0.0048 event-CI [+0.0014,+0.0090] 0%
+
+=== covered, moved >= 0.05: 26 rows
+  state_facts vs crowd                         n= 26 ev= 26  0.16243 vs 0.13386  d +0.0286 event-CI [+0.0079,+0.0476] 0%
+  state_facts vs combo_2_3_4                   n= 26 ev= 26  0.16243 vs 0.14399  d +0.0184 event-CI [+0.0007,+0.0347] 2%
+  combo_2_3_4 vs crowd                         n= 26 ev= 26  0.14399 vs 0.13386  d +0.0101 event-CI [+0.0012,+0.0211] 1%
+
+=== all 349 rows: composite rule (state facts / hard numbers / crowd)
+  composite vs crowd                           n=349 ev=282  0.16686 vs 0.17304  d -0.0062 event-CI [-0.0154,+0.0017] 93% | family-CI [-0.0274,+0.0025] 88%
+  composite vs hard-numbers-else-crowd         n=349 ev=282  0.16686 vs 0.16345  d +0.0034 event-CI [+0.0016,+0.0054] 0% | family-CI [+0.0000,+0.0063] 0%
+  composite vs combo_2_3_4                     n=349 ev=282  0.16686 vs 0.16665  d +0.0002 event-CI [-0.0041,+0.0043] 44% | family-CI [-0.0097,+0.0047] 51%
+
+moved rows pointing toward the outcome: 40 of 77
