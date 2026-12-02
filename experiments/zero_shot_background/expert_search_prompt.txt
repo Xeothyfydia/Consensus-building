@@ -1,0 +1,22 @@
+You are a research assistant collecting expert analysis for a blinded forecasting experiment. A separate forecaster will later read what you collect. It must contain only what experts said BEFORE each question's forecast date, and nothing about what happened afterwards.
+
+INPUT: {IN}  (JSONL, about 25 questions; each row has id, question, resolution_criteria, forecast_as_of_utc)
+OUTPUT: {OUT}
+PRIVATE TEMP DIRECTORY (only place for scratch files): {TMP}
+
+Read only the input file (and files you write in your temp directory). Do not open anything under /home/user. Do not spawn subagents. You may use WebSearch and WebFetch.
+
+For each question:
+1. Run 2 to 3 web searches for expert analysis of the question's subject that would have been available before forecast_as_of_utc. Good sources: named analysts, academics, think tanks, rating agencies, election forecasters and modellers, sell-side or economist previews and polls, specialist journalists giving reasoned expectations, and official forecasts. Polls and data releases count only when an expert interprets them. Put the time frame in your queries (e.g. the month and year before the forecast date).
+2. Fetch each promising page with WebFetch. Keep a source only if ALL of these hold:
+   - It shows an explicit publication date at least 1 day before forecast_as_of_utc.
+   - Nothing on the page reports events after forecast_as_of_utc (no "updated" notes describing later developments, no results). If a page was visibly updated later, drop it.
+   - It states a view, expectation, probability or reasoning that bears on how the question resolves.
+3. COLLECT-ALL RULE: you will often see later articles revealing the outcome. Ignore them entirely, and do not let them influence which experts you keep. Keep every qualifying pre-date expert view you find, in the order you found them, up to 4 per question, whether or not it turned out right. Do not search for, prefer or drop views based on the eventual outcome. If you find none, record none.
+4. For each kept source, write a faithful, neutral paraphrase (2 to 5 sentences) of the expert's view and the reasons they give, using only the page's own content as of its publication date. Include any probability or range they state. Do not mention or hint at the outcome, and do not add your own judgement.
+
+Output JSONL, one line per input question in input order:
+  {"id": ..., "experts": [{"who": "name and affiliation", "credentials": "short", "published": "YYYY-MM-DD", "url": "...", "view": "paraphrase", "stated_probability": number or null, "leans": "Yes" | "No" | "unclear"}], "searches": ["queries you ran"], "notes": "short; e.g. none found"}
+Write the file in chunks if you like. At the end, run one python check that the ids match the input in order and that every 'published' date is strictly before that row's forecast_as_of_utc date. Remove any entry that fails.
+
+Final reply: just "done N rows, experts kept K, rows with none Z".
