@@ -58,7 +58,7 @@ TEACHER_CELLS = [
 This is step 1 of the teacher-rationale experiment (plan: `experiments/teacher_rationales/README.md`). A large open reasoning model (the **teacher**) reads each question, its resolution rules, the verified pre-forecast background and the crowd probability, thinks it through, and writes a short rationale and its own probability.
 
 * **Part A (validation, ~15 to 30 min):** the teacher forecasts the 100 validation questions twice each. This is the go/no-go check: if a 27B reasoning model cannot beat the crowd on validation, a small student trained on its rationales is unlikely to.
-* **Part B (train, ~1 to 2 h):** only if Part A looks promising, the teacher writes 4 rationales for each of the 500 training questions. These are the student's training targets (step 2, `notebooks/train_student_on_rationales_jupyterlab.ipynb`).
+* **Part B (train, ~1 to 2 h):** only if Part A looks promising, the teacher writes `K_SAMPLES` rationales for each of the 500 training questions. These are the student's training targets (step 2, `notebooks/train_student_on_rationales_jupyterlab.ipynb`).
 * **Part C (test):** leave off until the final evaluation. It generates the teacher's test forecasts once, for the final comparison.
 
 Outcomes are never put in a prompt. They are used only to score forecasts.
@@ -273,7 +273,7 @@ for i in np.argsort(-moves)[:3]:
 '''),
     md(r'''
 ## Part B: training rationales (only if Part A looks promising)
-Set `RUN_TRAIN = True` to override the go/no-go result. This writes 4 rationales per training question and takes roughly 1 to 2 hours; the estimate printed after the first chunk is more accurate. If it stops, rerun this cell: finished questions are kept.
+Set `RUN_TRAIN = True` to override the go/no-go result. This writes `K_SAMPLES` rationales per training question and takes several hours; the estimate printed after the first chunk is more accurate. If it stops, rerun this cell: finished questions are kept.
 '''),
     code(r'''
 RUN_TRAIN = GO
