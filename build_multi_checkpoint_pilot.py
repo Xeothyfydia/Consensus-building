@@ -85,6 +85,15 @@ if _r2.exists():
 DIFF_DIRS = [DIFFS_R2, DIFFS]  # first existing file wins; --set full uses wiki_diffs_full only
 
 
+def similar(a, b, threshold):
+    """difflib ratio >= threshold, with cheap upper bounds checked first (same result, much faster)."""
+    la, lb = len(a), len(b)
+    if not la + lb or 2 * min(la, lb) / (la + lb) < threshold:
+        return la + lb == 0
+    m = difflib.SequenceMatcher(None, a, b)
+    return m.real_quick_ratio() >= threshold and m.quick_ratio() >= threshold and m.ratio() >= threshold
+
+
 def load_entries(event_key, audit):
     slug = re.sub(r'[^A-Za-z0-9]+', '_', event_key)[:80]
     path = next((d / f'{slug}.jsonl' for d in DIFF_DIRS if (d / f'{slug}.jsonl').exists()), None)
@@ -118,7 +127,7 @@ def load_entries(event_key, audit):
                     why = 'list_or_boilerplate_section'
                 elif len(s.split()) < MIN_ENTRY_WORDS:
                     why = 'too_short'
-                elif any(difflib.SequenceMatcher(None, raw, old).ratio() >= REWORD_RATIO for old in r['removed']):
+                elif any(similar(raw, old, REWORD_RATIO) for old in r['removed']):
                     why = 'cosmetic_reword'
                 elif later_removed is None:
                     why = 'persistence_unverified'
@@ -142,7 +151,7 @@ def load_entries(event_key, audit):
     # and drop near-duplicates of an earlier entry (a later edit re-wording the same fact)
     unique = []
     for e in sorted(entries, key=lambda e: e['public_at_utc']):
-        if any(difflib.SequenceMatcher(None, e['text'], u['text']).ratio() >= NEAR_DUP_RATIO for u in unique):
+        if any(similar(e['text'], u['text'], NEAR_DUP_RATIO) for u in unique):
             audit.append({'event_key': event_key, 'issue': 'near_duplicate', 'text': e['text'][:200]})
             continue
         unique.append(e)

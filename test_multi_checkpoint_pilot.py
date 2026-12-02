@@ -94,6 +94,17 @@ Intro sentence about the 2026 race in this district.
         self.assertFalse(any('Someone else' in t for t in texts))
         self.assertEqual(rows[1][0], 'District 7 > Polling')
 
+    def test_race_rating_templates_and_abbreviations(self):
+        self.assertEqual(f.keep_ratings('{{USRaceRating|Lean|D|flip}}'), 'Lean D (flip)')
+        self.assertEqual(f.keep_ratings('{{USRaceRating|Safe|R}}'), 'Safe R')
+        self.assertEqual(f.keep_ratings('{{Safe R}}'), 'Safe R')
+        raw = ('=== Predictions ===\n{| class="wikitable"\n!Source\n!Ranking\n!As of\n|-\n'
+               '|align=left|[[Cook Political Report|Cook]]\n|{{USRaceRating|Lean|D|flip}}\n|October 29, 2026\n|}\n'
+               '== Primary ==\nLahn won the primary, defeating U.S. Representative Randy Feenstra. Turnout was low.\n')
+        texts = [t for _, t in f.sentences(raw)]
+        self.assertIn('Table row: Source: Cook, Ranking: Lean D (flip), As of: October 29, 2026', texts)
+        self.assertIn('Lahn won the primary, defeating U.S. Representative Randy Feenstra.', texts)
+
     def test_mediawiki_time_format(self):
         t = dt.datetime(2026, 5, 14, 23, 50, 23, 414537, tzinfo=dt.timezone.utc)
         self.assertEqual(f.mw_time(t), '2026-05-14T23:50:23Z')

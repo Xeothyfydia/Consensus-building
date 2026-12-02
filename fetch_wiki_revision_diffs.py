@@ -128,11 +128,35 @@ EXT = re.compile(r'\[https?://\S+\s*([^\]]*)\]')
 FMT = re.compile(r"'{2,}")
 
 
-RATING = re.compile(r'\{\{\s*(Solid|Safe|Likely|Lean|Tilt|Tossup|Toss-up)\s*(?:\|\s*([A-Za-z]+)\s*)?(?:\|[^{}]*)?\}\}', re.I)
+RATING = re.compile(r'\{\{\s*(?:USRaceRating\s*\|\s*)?(Solid|Safe|Likely|Lean|Tilt|Tossup|Toss-up)'
+                    r'(?:\s*\|\s*|\s+)?([RDI]|[A-Za-z]+)?\s*(\|\s*flip\s*\)?\s*)?(?:\|[^{}]*)?\}\}', re.I)
 
 
 def keep_ratings(text):
-    return RATING.sub(lambda m: (m.group(1).title() + (' ' + m.group(2) if m.group(2) else '')), text)
+    """{{Tossup}}, {{Lean|R}}, {{Safe R}} and {{USRaceRating|Lean|D|flip}} become 'Tossup', 'Lean R', 'Lean D (flip)'."""
+    def repl(m):
+        out = m.group(1).title()
+        if m.group(2) and m.group(2).lower() != 'flip':
+            out += ' ' + m.group(2)
+        if m.group(3) or (m.group(2) or '').lower() == 'flip':
+            out += ' (flip)'
+        return out
+    return RATING.sub(repl, text)
+
+
+ABBREV_END = re.compile(r'(?:\b(?:U\.S|U\.K|U\.N|D\.C|Jr|Sr|St|Gov|Lt|Sen|Rep|Reps|Dr|Mr|Mrs|Ms|Inc|Corp|Co|Ltd|No|Gen|Col|Capt|Rev|vs|Mt|Ft|Pres|Dept|Ave|Jan|Feb|Mar|Apr|Aug|Sept|Sep|Oct|Nov|Dec)'
+                        r'|\b[A-Z])\.$')
+
+
+def split_sentences(line):
+    """Split on sentence ends, but not after abbreviations such as 'U.S.' or 'Jr.' or initials."""
+    out = []
+    for part in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"(])', line):
+        if out and ABBREV_END.search(out[-1]):
+            out[-1] += ' ' + part
+        else:
+            out.append(part)
+    return out
 
 
 def strip_templates(text):
@@ -154,6 +178,7 @@ def strip_templates(text):
 def clean_inline(line):
     line = LINK.sub(r'\1', line)
     line = EXT.sub(r'\1', line)
+    line = line.replace('&nbsp;', ' ').replace('&ndash;', '–').replace('&amp;', '&')
     return ' '.join(FMT.sub('', TAG.sub('', line)).split())
 
 
@@ -174,8 +199,8 @@ def table_rows(lines):
             return
         if header and len(header) == len(cells):
             rows.append(', '.join(f'{h}: {c}' for h, c in zip(header, cells) if c and h))
-        else:
-            rows.append('; '.join(c for c in cells if c))
+        else:  # drop one-letter marker cells such as debate attendance (P/A/N)
+            rows.append('; '.join(c for c in cells if len(c) > 1))
 
     for line in lines:
         if line.startswith('|-') or line.startswith('|}'):
@@ -240,7 +265,7 @@ def sentences(raw, section=None):
         if not line or line.startswith(('[[File:', '[[Image:', '[[Category:', '|', '!')):
             continue
         line = clean_inline(line)
-        for s in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"(])', line):
+        for s in split_sentences(line):
             s = ' '.join(s.split())
             if len(s) >= 25:
                 result.append((path(), s))
