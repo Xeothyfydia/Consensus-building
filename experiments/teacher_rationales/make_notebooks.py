@@ -274,6 +274,24 @@ for i in np.argsort(-moves)[:3]:
     print("Outcome:", "Yes" if row["label"] else "No", "\n")
 '''),
     md(r'''
+### Where does the teacher help?
+Brier by family group and by how extreme the crowd was, then the five questions where the teacher's forecast cost the most against the crowd.
+'''),
+    code(r'''
+vf, rows = val_forecasts, splits["validation"]
+y = np.array([r["label"] for r in rows]); fam = np.array([r["family"] for r in rows]); crowd = vf["raw_crowd"]
+dom = np.array([domains["validation"][f] for f in fam]); big = ["brazil-elections-2026", "us-iran-israel-2026"]
+groups = {"Brazil": fam == big[0], "US-Iran": fam == big[1], "other political": (dom == "political") & ~np.isin(fam, big),
+          "nonpolitical": dom == "nonpolitical", "crowd 10-90%": (crowd >= .1) & (crowd <= .9),
+          "crowd <10% or >90%": (crowd < .1) | (crowd > .9)}
+for name, m in groups.items():
+    print(f"{name:<20}{int(m.sum()):>4}  " + "  ".join(f"{k} {common.brier(vf[k][m], y[m]):.4f}"
+                                                   for k in ("raw_crowd", "teacher", "teacher_halfway", "halfway_10_90")))
+loss = (vf["teacher"] - y) ** 2 - (crowd - y) ** 2
+for i in np.argsort(-loss)[:5]:
+    print(f"\n{rows[i]['input']['question'][:120]}\n  crowd {crowd[i]:.3f} -> teacher {vf['teacher'][i]:.3f}, outcome {y[i]}")
+'''),
+    md(r'''
 ## Part B: training rationales (only if Part A looks promising)
 Set `RUN_TRAIN = True` to override the go/no-go result. This writes `K_SAMPLES` rationales per training question and takes several hours; the estimate printed after the first chunk is more accurate. If it stops, rerun this cell: finished questions are kept.
 '''),
