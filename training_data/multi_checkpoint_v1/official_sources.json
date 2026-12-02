@@ -1,0 +1,6 @@
+{
+ "description": "Maps an event family (or a single event_key) to official-release sources in official/<source>.jsonl, written by fetch_official_releases.py. Optional keys: kinds (release kinds to keep), match (regex on title and sentences), salient_kinds (kinds kept first when trimming; default all).",
+ "map": {
+  "us-monetary-policy-2026": {"sources": ["fed"], "salient_kinds": ["fomc_statement", "fomc_minutes"]}
+ }
+}

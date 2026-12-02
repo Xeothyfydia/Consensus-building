@@ -124,12 +124,12 @@ def same_fact(a, b, threshold):
     return similar(a, b, threshold)
 
 
-def load_entries(event_key, audit):
+def load_entries(event_key, audit, official=None):
     slug = re.sub(r'[^A-Za-z0-9]+', '_', event_key)[:80]
     path = next((d / f'{slug}.jsonl' for d in DIFF_DIRS if (d / f'{slug}.jsonl').exists()), None)
-    if path is None:
+    if path is None and not official:
         return None
-    rows = [json.loads(l) for l in path.read_text(encoding='utf-8').splitlines() if l.strip()]
+    rows = [json.loads(l) for l in path.read_text(encoding='utf-8').splitlines() if l.strip()] if path else []
     by_title = {}
     for r in rows:
         if r.get('title') in EXCLUDE_TITLES.get(event_key, []):
@@ -178,6 +178,22 @@ def load_entries(event_key, audit):
                                 'salient': bool(SALIENT.search(s)),
                                 'source': {'wiki_title': title, 'oldid': r['revid'],
                                            'wikitext_sha256': r['wikitext_sha256']}})
+    for e in official or []:  # dated official-release sentences (fetch_official_releases.py)
+        raw = e['text']
+        if HINDSIGHT.search(raw):
+            why = 'hindsight_wording'
+        elif mentions_future_as_past(raw, utc(e['public_at_utc'])):
+            why = 'date_after_public_at'
+        else:
+            why = None
+        if why:
+            audit.append({'event_key': event_key, 'issue': why, 'url': e['source']['url'], 'text': raw[:200]})
+            continue
+        words = raw.split()
+        e = dict(e, entry_id=f"{event_key}#official#{len(entries)}", event_key=event_key,
+                 text=' '.join(words[:MAX_ENTRY_WORDS]) + (' ...' if len(words) > MAX_ENTRY_WORDS else ''))
+        raw_of[e['entry_id']] = raw
+        entries.append(e)
     # identical sentences added to two anchors: keep the earliest
     # and drop near-duplicates of an earlier entry (a later edit re-wording the same fact)
     unique = []
@@ -187,6 +203,35 @@ def load_entries(event_key, audit):
             continue
         unique.append(e)
     return unique
+
+
+OFFICIAL_DIR = DIR / 'official'
+OFFICIAL_LEAD_DAYS = 45  # releases this long before the window still describe the starting situation
+
+
+def official_entries(ev, mapping):
+    """Sentences from official releases mapped to the event's family (official_sources.json)."""
+    spec = mapping.get(ev['event_key']) or mapping.get(ev['family'])
+    if not spec:
+        return []
+    start = utc(ev['window_start_utc']) - dt.timedelta(days=OFFICIAL_LEAD_DAYS)
+    bound = utc(ev['decisive_bound_utc'])
+    out = []
+    for src in spec['sources']:
+        path = OFFICIAL_DIR / f'{src}.jsonl'
+        if not path.exists():
+            continue
+        for r in map(json.loads, path.read_text(encoding='utf-8').splitlines()):
+            t = utc(r['published_at_utc'])
+            if not start <= t < bound or (spec.get('kinds') and r['kind'] not in spec['kinds']):
+                continue
+            if spec.get('match') and not re.search(spec['match'], r.get('title', '') + ' ' + ' '.join(r['sentences'])):
+                continue
+            for sentence in r['sentences']:
+                out.append({'public_at_utc': r['published_at_utc'].replace('+00:00', 'Z'), 'text': sentence,
+                            'section': f"official:{src}:{r['kind']}", 'salient': r['kind'] in spec.get('salient_kinds', [r['kind']]),
+                            'source': {'url': r['url'], 'sha256': r['sha256'], 'kind': r['kind']}})
+    return out
 
 
 def render(ev, cp, background, lines):
@@ -242,6 +287,7 @@ def main():
         for ev in pilot['events']:
             ev['split'] = pilot['split']
         out = DIR / 'pilot'
+        mapping = {}
     else:
         DIFF_DIRS = [ROOT / 'work/multi_checkpoint/wiki_diffs_v2']
         domains = json.load(open(DIR / 'family_domains.json'))['families']
@@ -251,14 +297,21 @@ def main():
         for split in ('train', 'validation', 'test'):
             for e in json.load(open(DIR / f'candidate_screen_{split}.json'))['events']:
                 screens[e['event_key']] = e
+        mapping = json.load(open(DIR / 'official_sources.json'))['map']
+        events = list(spec['events'])
+        for na in spec['no_anchor_events']:  # central-bank and data-release events: official releases only
+            e = screens[na['event_key']]
+            if mapping.get(e['event_key']) or mapping.get(e['family']):
+                events.append({k: e[k] for k in ('event_key', 'split', 'family', 'question', 'window_start_utc',
+                                                   'decisive_bound_utc')})
         pilot = {'events': [dict(e, domain=domains.get(e['family'], 'unknown'),
-                                 checkpoints=screens[e['event_key']]['checkpoints']) for e in spec['events']]}
+                                 checkpoints=screens[e['event_key']]['checkpoints']) for e in events]}
         out = DIR / 'full'
     out.mkdir(exist_ok=True)
     audit, timelines, checkpoints, missing = [], [], [], []
     for ev in pilot['events']:
         ev = dict(ev, resolution_criteria=criteria.get(ev['event_key'], ''))
-        entries = load_entries(ev['event_key'], audit)
+        entries = load_entries(ev['event_key'], audit, official_entries(ev, mapping))
         if entries is None:
             missing.append(ev['event_key'])
             continue
