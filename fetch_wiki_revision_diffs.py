@@ -98,7 +98,9 @@ def wikitexts(revids, batch=20):
                    'rvprop': 'ids|content', 'rvslots': 'main'})
         for page in obj['query']['pages']:
             for rev in page.get('revisions', []):
-                out[rev['revid']] = rev['slots']['main']['content']
+                content = rev.get('slots', {}).get('main', {}).get('content')
+                if content is not None:  # hidden/suppressed revisions have no content
+                    out[rev['revid']] = content
         for rid in chunk:  # anything the batch skipped (size limits) is fetched alone
             if rid not in out:
                 out[rid] = wikitext(rid)
@@ -111,8 +113,11 @@ def wikitexts(revids, batch=20):
 def wikitext(revid):
     obj = api({'action': 'query', 'prop': 'revisions', 'revids': revid, 'rvprop': 'ids|timestamp|content',
                'rvslots': 'main'})
-    rev = obj['query']['pages'][0]['revisions'][0]
-    return rev['slots']['main']['content']
+    try:
+        rev = obj['query']['pages'][0]['revisions'][0]
+        return rev['slots']['main']['content']
+    except (KeyError, IndexError):
+        return ''  # deleted or suppressed revision: treat as empty rather than stopping the run
 
 
 REF = re.compile(r'<ref[^>/]*/>|<ref[^>]*>.*?</ref>', re.S | re.I)
@@ -272,40 +277,45 @@ def main():
         end = dt.datetime.fromisoformat(ev['decisive_bound_utc'])
         rows = []
         for anchor in ev['anchors']:
-            if not anchor.get('title') and anchor.get('from_revid'):
-                info = api({'action': 'query', 'revids': anchor['from_revid'], 'prop': 'info'})
-                anchor['title'] = info['query']['pages'][0]['title']
-            if not anchor.get('title') and anchor.get('search'):
-                hits = api({'action': 'query', 'list': 'search', 'srsearch': anchor['search'], 'srlimit': 1})
-                hits = hits['query']['search']
-                anchor['title'] = hits[0]['title'] if hits else None
-                anchor['resolved_by_search'] = True
-            if not anchor.get('title'):
-                rows.append({'event_key': ev['event_key'], 'anchor': anchor, 'error': 'unresolved_anchor'})
-                continue
-            title, revs = revisions(anchor['title'], start, end)
-            if title is None:
-                rows.append({'event_key': ev['event_key'], 'title': anchor['title'], 'error': 'missing_page'})
-                continue
-            base = revision_before(title, start)
-            kept = ([base] if base else []) + daily_last(revs)
-            prev = set()
-            texts = wikitexts([r['revid'] for r in kept])
-            for i, r in enumerate(kept):
-                raw = texts[r['revid']]
-                sents = sentences(raw, anchor.get('section'))
-                keys = {s for _, s in sents}
-                added = [{'section': sec, 'text': s} for sec, s in sents if s not in prev]
-                removed = sorted(prev - keys)
-                rows.append({'event_key': ev['event_key'], 'title': title, 'section_filter': anchor.get('section'),
-                             'resolved_by_search': anchor.get('resolved_by_search', False),
-                             'revid': r['revid'], 'timestamp': r['timestamp'], 'baseline': i == 0,
-                             'wikitext_sha256': hashlib.sha256(raw.encode()).hexdigest(),
-                             'edits_that_day': sum(1 for x in revs if x['timestamp'][:10] == r['timestamp'][:10]),
-                             'added': added if i else [], 'removed': removed if i else [],
-                             'sentence_count': len(keys)})
-                prev = keys
-            print(ev['event_key'][:40], title, 'kept revisions', len(kept), flush=True)
+          try:
+              if not anchor.get('title') and anchor.get('from_revid'):
+                  info = api({'action': 'query', 'revids': anchor['from_revid'], 'prop': 'info'})
+                  anchor['title'] = info['query']['pages'][0]['title']
+              if not anchor.get('title') and anchor.get('search'):
+                  hits = api({'action': 'query', 'list': 'search', 'srsearch': anchor['search'], 'srlimit': 1})
+                  hits = hits['query']['search']
+                  anchor['title'] = hits[0]['title'] if hits else None
+                  anchor['resolved_by_search'] = True
+              if not anchor.get('title'):
+                  rows.append({'event_key': ev['event_key'], 'anchor': anchor, 'error': 'unresolved_anchor'})
+                  continue
+              title, revs = revisions(anchor['title'], start, end)
+              if title is None:
+                  rows.append({'event_key': ev['event_key'], 'title': anchor['title'], 'error': 'missing_page'})
+                  continue
+              base = revision_before(title, start)
+              kept = ([base] if base else []) + daily_last(revs)
+              prev = set()
+              texts = wikitexts([r['revid'] for r in kept])
+              for i, r in enumerate(kept):
+                  raw = texts[r['revid']]
+                  sents = sentences(raw, anchor.get('section'))
+                  keys = {s for _, s in sents}
+                  added = [{'section': sec, 'text': s} for sec, s in sents if s not in prev]
+                  removed = sorted(prev - keys)
+                  rows.append({'event_key': ev['event_key'], 'title': title, 'section_filter': anchor.get('section'),
+                               'resolved_by_search': anchor.get('resolved_by_search', False),
+                               'revid': r['revid'], 'timestamp': r['timestamp'], 'baseline': i == 0,
+                               'wikitext_sha256': hashlib.sha256(raw.encode()).hexdigest(),
+                               'edits_that_day': sum(1 for x in revs if x['timestamp'][:10] == r['timestamp'][:10]),
+                               'added': added if i else [], 'removed': removed if i else [],
+                               'sentence_count': len(keys)})
+                  prev = keys
+              print(ev['event_key'][:40], title, 'kept revisions', len(kept), flush=True)
+
+          except Exception as exc:  # one bad anchor must not stop a multi-hour run
+            rows.append({'event_key': ev['event_key'], 'anchor': anchor, 'error': f'{type(exc).__name__}: {exc}'[:300]})
+            print(ev['event_key'][:40], 'anchor failed:', type(exc).__name__, exc, flush=True)
         path.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in rows))
 
 
