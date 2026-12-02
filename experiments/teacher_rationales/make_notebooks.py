@@ -42,6 +42,7 @@ import numpy as np
 DATA_DIR = REPO_DIR / "training_data" / "simple_forecasting_v1" / "verification"
 splits, data_sha256 = common.load_splits(DATA_DIR)
 domains = {
+    "train": json.loads((DATA_DIR / "train_family_domains.json").read_text(encoding="utf-8"))["families"],
     "validation": json.loads((DATA_DIR / "validation_family_domains.json").read_text(encoding="utf-8"))["families"],
     "test": json.loads((DATA_DIR / "test_family_domains.json").read_text(encoding="utf-8"))["families"],
 }
@@ -279,10 +280,11 @@ Set `RUN_TRAIN = True` to override the go/no-go result. This writes `K_SAMPLES` 
 RUN_TRAIN = GO
 if RUN_TRAIN:
     train_records = run_teacher("train")
-    teacher_train, _ = teacher_forecasts(train_records)
-    describe(train_records)
-    print(f"Train Brier (for information; the teacher never saw these outcomes): crowd {common.brier(train_crowd, train_y):.5f}, "
-          f"teacher {common.brier(teacher_train, train_y):.5f}, halfway {common.brier(common.halfway(teacher_train, train_crowd), train_y):.5f}")
+    # The teacher is zero-shot, so the training questions are a second, larger evaluation set for it
+    # (Platt is fitted on these same outcomes, so its row is in-sample here).
+    train_forecasts, train_report = score("train", train_records)
+    (OUTPUT_DIR / "train_summary.json").write_text(json.dumps({"teacher": TEACHER, "revision": TEACHER_REVISION,
+                                                                "report": train_report}, indent=2), encoding="utf-8")
 else:
     print("Skipped: the teacher did not beat the crowd on validation. Set RUN_TRAIN = True to generate anyway.")
 '''),
