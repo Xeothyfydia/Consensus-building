@@ -33,3 +33,26 @@ Token counts use a chars/3.6 estimate; pass `--tokenizer path/to/tokenizer.json`
 Ten thin events were re-fetched (`pilot_round2_anchors.json`, output `work/multi_checkpoint/wiki_diffs_r2/`, which replaces round 1 for those events). The fetcher now keeps subsections under a section filter, flattens wikitable rows (polls, ratings, candidates) and prefixes short list items and table rows with their headings. One search anchor resolved to an unrelated page (Iran war ceasefire for the Russia-Ukraine ceasefire question) and is excluded via `exclude_titles`.
 
 Result: 1,374 entries; 18 of 30 events (16 political, 2 nonpolitical) have at least 5 entries at their median checkpoint; 83 of 146 checkpoints have 5 or more; prompts median 504, max 2,013 estimated tokens. Still thin: Russia-Ukraine ceasefire, SCOTUS mail ballots, Florida Amendment 3, NATO summit (early checkpoints), and all central-bank, oil, Tesla and METR events. Known parser gaps: poll rows lose their candidate header, and race ratings inside templates (e.g. Tossup) are dropped.
+
+## Full build (Dec 2 2026)
+
+`make_multi_checkpoint_anchors.py` writes `full_anchors.json`: Wikipedia anchors for 363 of the 433 eligible events across all three splits (233 train, 61 validation, 69 test). The other 70, mostly central-bank and data-release questions, have no useful Wikipedia page and are listed under `no_anchor_events`; they need official-release timelines. The diffs were pulled on the JupyterLab server into `work/multi_checkpoint/wiki_diffs_v2/` (`work/` is gitignored, so they were pushed with `git add -f`). `python3 build_multi_checkpoint_pilot.py --set full` writes `full/` (about 2 minutes). `family_domains.json` tags every family political or nonpolitical.
+
+Parser and filter fixes found by spot-checking the first full build:
+- Race ratings written as `{{USRaceRating|Lean|D|flip}}` were dropped (all 507 rating rows had no rating); they now read "Ranking: Lean D (flip)".
+- Sentences were split after "U.S.", "Jr." and initials; 321 entries ended mid-sentence.
+- The cosmetic-reword and near-duplicate filters compared table rows as text, so a rating change (Lean R to Tossup) or a new poll from the same pollster looked like a reword and was dropped. Table rows are now the same fact only when every value except the "As of" date matches, ignoring column-header renames.
+- Wikitable leftovers (image sizes, stray cell pipes, debate attendance letters) are removed.
+
+Result: 38,776 entries over 1,778 checkpoints; prompts median 867 and max 2,014 estimated tokens. An event counts as usable when at least 3 of its checkpoints show 5 or more entries:
+
+| Split / domain | Usable events | Families | Checkpoints |
+|---|---|---|---|
+| train political | 161 of 215 | 16 | 795 |
+| train nonpolitical | 9 of 18 | 9 | 43 |
+| validation political | 54 of 61 | 6 | 269 |
+| test political | 37 of 52 | 19 | 180 |
+| test nonpolitical | 10 of 17 | 10 | 48 |
+| total | 271 of 363 | | 1,335 |
+
+Validation has no anchored nonpolitical event (its one nonpolitical eligible event is a data release). Known limits: when a page or district section first appears, all its facts share that first day, so early checkpoints of some House races are empty; old polls added late carry their own poll date but the later revision date; some header-only table rows remain.

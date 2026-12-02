@@ -52,6 +52,13 @@ class PilotBuilderTest(unittest.TestCase):
         self.assertFalse(b.mentions_future_as_past('The election will be held on 3 November 2026.', public))
         self.assertTrue(b.mentions_future_as_past('He won the election on 3 November 2026.', public))
 
+    def test_table_rows_compare_cells(self):
+        a = 'Table row: Source: Cook, Ranking: Lean R, As of: May 7, 2026'
+        self.assertFalse(b.same_fact(a, 'Table row: Source: Cook, Ranking: Tossup, As of: Sept 7, 2026', 0.9))
+        self.assertTrue(b.same_fact(a, 'Table row: Source: Cook, Ranking: Lean R, As of: Sept 7, 2026', 0.9))
+        self.assertTrue(b.same_fact('The candidate announced a run for the seat.',
+                                    'The candidate announced a run for this seat.', 0.9))
+
     def test_trimming_respects_cap(self):
         ev = {'question': 'Q?', 'resolution_criteria': 'R'}
         cp = {'as_of_utc': '2026-05-01T00:00:00+00:00', 'crowd_probability': 0.4}

@@ -82,7 +82,7 @@ EXCLUDE_TITLES = {}
 _r2 = DIR / 'pilot_round2_anchors.json'
 if _r2.exists():
     EXCLUDE_TITLES = json.load(open(_r2)).get('exclude_titles', {})
-DIFF_DIRS = [DIFFS_R2, DIFFS]  # first existing file wins; --set full uses wiki_diffs_full only
+DIFF_DIRS = [DIFFS_R2, DIFFS]  # first existing file wins; --set full uses wiki_diffs_v2 only
 
 
 def similar(a, b, threshold):
@@ -92,6 +92,36 @@ def similar(a, b, threshold):
         return la + lb == 0
     m = difflib.SequenceMatcher(None, a, b)
     return m.real_quick_ratio() >= threshold and m.quick_ratio() >= threshold and m.ratio() >= threshold
+
+
+TABLE_CELL = re.compile(r', (?=[^,:;]{1,60}: )')
+REFRESH_ONLY = re.compile(r'^(as of|last updated|updated|date updated)\s*:', re.I)
+
+
+def table_key(raw):
+    """Cells of a table row minus 'As of'-style columns, or None if raw is not a table row."""
+    if not raw.startswith('Table row: '):
+        return None
+    # values only, so renaming a column header ('Date(s) administered' -> 'Dates administered') is not news
+    return tuple(tidy(c.split(': ', 1)[-1]) for c in TABLE_CELL.split(raw[len('Table row: '):])
+                 if not REFRESH_ONLY.match(c))
+
+
+def tidy(text):
+    """Remove wikitable leftovers: image sizes ('110px'), stray cell pipes, 'nowrap'."""
+    text = re.sub(r'\b\d{2,3}px', '', text)
+    text = re.sub(r'(^|\s)\*(?=\S)', r'\1', text)
+    text = re.sub(r'(^|[\s:;,])(?:nowrap\s*)?\|\s*', r'\1', text)
+    return ' '.join(text.split())
+
+
+def same_fact(a, b, threshold):
+    """Table rows are the same fact only if every cell except the 'As of' date is identical, so a rating
+    moving from Lean R to Tossup, or a new poll, is kept. Prose uses the difflib ratio."""
+    ka, kb = table_key(a), table_key(b)
+    if ka is not None or kb is not None:
+        return ka == kb
+    return similar(a, b, threshold)
 
 
 def load_entries(event_key, audit):
@@ -108,7 +138,7 @@ def load_entries(event_key, audit):
             audit.append({'event_key': event_key, 'issue': r['error'], 'detail': r.get('anchor') or r.get('title')})
             continue
         by_title.setdefault(r['title'], []).append(r)
-    entries = []
+    entries, raw_of = [], {}
     for title, revs in by_title.items():
         revs.sort(key=lambda r: r['timestamp'])
         for i, r in enumerate(revs):
@@ -117,7 +147,7 @@ def load_entries(event_key, audit):
             later_removed = set(revs[i + 1]['removed']) if i + 1 < len(revs) else None
             for a in r['added']:
                 raw = a['text']  # exactly as stored, for comparisons with removed sentences
-                s = raw
+                s = tidy(raw)
                 why = None
                 parts = [x.strip() for x in (a['section'] or '').split('>') if x.strip()]
                 if s.startswith('Table row: ') or len(s.split()) < 12:
@@ -127,7 +157,7 @@ def load_entries(event_key, audit):
                     why = 'list_or_boilerplate_section'
                 elif len(s.split()) < MIN_ENTRY_WORDS:
                     why = 'too_short'
-                elif any(similar(raw, old, REWORD_RATIO) for old in r['removed']):
+                elif any(same_fact(raw, old, REWORD_RATIO) for old in r['removed']):
                     why = 'cosmetic_reword'
                 elif later_removed is None:
                     why = 'persistence_unverified'
@@ -142,6 +172,7 @@ def load_entries(event_key, audit):
                     continue
                 words = s.split()
                 text = ' '.join(words[:MAX_ENTRY_WORDS]) + (' ...' if len(words) > MAX_ENTRY_WORDS else '')
+                raw_of[f"{event_key}#{r['revid']}#{len(entries)}"] = raw
                 entries.append({'entry_id': f"{event_key}#{r['revid']}#{len(entries)}", 'event_key': event_key,
                                 'public_at_utc': r['timestamp'], 'text': text, 'section': a['section'],
                                 'salient': bool(SALIENT.search(s)),
@@ -151,7 +182,7 @@ def load_entries(event_key, audit):
     # and drop near-duplicates of an earlier entry (a later edit re-wording the same fact)
     unique = []
     for e in sorted(entries, key=lambda e: e['public_at_utc']):
-        if any(similar(e['text'], u['text'], NEAR_DUP_RATIO) for u in unique):
+        if any(same_fact(raw_of[e['entry_id']], raw_of[u['entry_id']], NEAR_DUP_RATIO) for u in unique):
             audit.append({'event_key': event_key, 'issue': 'near_duplicate', 'text': e['text'][:200]})
             continue
         unique.append(e)
@@ -193,7 +224,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--tokenizer', default='', help='path to a local Qwen2.5 tokenizer.json for exact counts')
     ap.add_argument('--set', default='pilot', choices=['pilot', 'full'],
-                    help='pilot: 30 pilot events; full: every event in full_anchors.json (diffs from wiki_diffs_full)')
+                    help='pilot: 30 pilot events; full: every event in full_anchors.json (diffs from wiki_diffs_v2)')
     args = ap.parse_args()
     global DIFF_DIRS
     tok = None
@@ -212,7 +243,7 @@ def main():
             ev['split'] = pilot['split']
         out = DIR / 'pilot'
     else:
-        DIFF_DIRS = [ROOT / 'work/multi_checkpoint/wiki_diffs_full']
+        DIFF_DIRS = [ROOT / 'work/multi_checkpoint/wiki_diffs_v2']
         domains = json.load(open(DIR / 'family_domains.json'))['families']
         spec = json.load(open(DIR / 'full_anchors.json'))
         EXCLUDE_TITLES.update(spec.get('exclude_titles', {}))
