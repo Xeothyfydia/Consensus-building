@@ -68,6 +68,9 @@ Outcomes are never put in a prompt. They are used only to score forecasts.
     code(r'''
 # Checks the kernel, the GPU and the disk that will hold the model download.
 import sys, os, shutil
+# The server sets SETUPTOOLS_USE_DISTUTILS=stdlib, but Python 3.12 has no stdlib distutils, so vLLM's
+# import of setuptools fails with "No module named 'distutils'". Use setuptools' own copy instead.
+os.environ["SETUPTOOLS_USE_DISTUTILS"] = "local"
 import torch, vllm
 print("Python", sys.version.split()[0], "| torch", torch.__version__, "| vLLM", vllm.__version__)
 assert torch.cuda.is_available(), "No GPU visible. Choose the kernel 'Python 3.12 (teacher vLLM)'."

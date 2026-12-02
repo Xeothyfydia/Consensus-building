@@ -57,8 +57,9 @@ echo "== Packages ($VLLM_SPEC brings its own PyTorch)"
 install "$VLLM_SPEC" "torch==2.10.0" scikit-learn ipykernel huggingface_hub
 
 echo "== GPU check"
-"$ENV_DIR/bin/python" - <<'EOF'
+SETUPTOOLS_USE_DISTUTILS=local "$ENV_DIR/bin/python" - <<'EOF'
 import torch, vllm
+from vllm import LLM  # imports setuptools, which fails if SETUPTOOLS_USE_DISTUTILS=stdlib on Python 3.12
 assert torch.cuda.is_available(), "PyTorch cannot see the GPU (the driver may be too old for this PyTorch build)"
 x = torch.randn(512, 512, device="cuda", dtype=torch.bfloat16)
 torch.cuda.synchronize(); assert torch.isfinite(x @ x).all()
@@ -67,6 +68,6 @@ EOF
 
 echo "== Jupyter kernel"
 "$ENV_DIR/bin/python" -m ipykernel install --user --name teacher-vllm --display-name "Python 3.12 (teacher vLLM)" \
-  --env HF_HOME "$HF_HOME_DIR" --env VLLM_CACHE_ROOT "$DATA_ROOT/vllm-cache"
+  --env HF_HOME "$HF_HOME_DIR" --env VLLM_CACHE_ROOT "$DATA_ROOT/vllm-cache" --env SETUPTOOLS_USE_DISTUTILS local
 echo "Models will download to $HF_HOME_DIR"
 echo "Done. Open notebooks/teacher_rationales_jupyterlab.ipynb and choose Kernel > Change Kernel > Python 3.12 (teacher vLLM)."
