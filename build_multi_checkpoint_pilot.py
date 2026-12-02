@@ -227,7 +227,7 @@ def official_entries(ev, mapping):
                 continue
             match = spec.get('match')
             match = match.get(src) if isinstance(match, dict) else match  # {source: regex} or one regex for all
-            if match and not re.search(match, r.get('title', '') + ' ' + ' '.join(r['sentences'])):
+            if match and not re.search(match, r.get('title', '')):  # title includes the speaker's byline
                 continue
             for sentence in r['sentences']:
                 out.append({'public_at_utc': r['published_at_utc'].replace('+00:00', 'Z'), 'text': sentence,

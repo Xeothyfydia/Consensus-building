@@ -1,5 +1,5 @@
 {
- "description": "Maps an event family (or a single event_key) to official-release sources in official/<source>.jsonl, written by fetch_official_releases.py. Optional keys: kinds (release kinds to keep), match (regex on title and sentences), salient_kinds (kinds kept first when trimming; default all). match may also be {source: regex} to filter only that source.",
+ "description": "Maps an event family (or a single event_key) to official-release sources in official/<source>.jsonl, written by fetch_official_releases.py. Optional keys: kinds (release kinds to keep), match (regex on the release title; for BIS speeches the title includes the speaker byline), salient_kinds (kinds kept first when trimming; default all). match may also be {source: regex} to filter only that source.",
  "map": {
   "us-monetary-policy-2026": {
    "sources": [

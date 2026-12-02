@@ -28,6 +28,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -63,6 +64,11 @@ def get(url, name):
                 time.sleep(2 ** attempt)
         path.write_bytes(body)
         time.sleep(0.5)
+    if body[:2] == b'\x1f\x8b':  # some archive captures come back gzip-compressed
+        try:
+            body = zlib.decompressobj(16 + zlib.MAX_WBITS).decompress(body)
+        except zlib.error:
+            pass
     return body
 
 
@@ -113,6 +119,7 @@ def split_sentences(text):
             out[-1] += ' ' + part
         else:
             out.append(part)
+    out = [re.sub(r'^\(See (?:table|chart)s? [^)]*\)\s*', '', x) for x in out]
     return [s for s in out if len(s.split()) >= 6]
 
 
@@ -345,6 +352,83 @@ def bea(since, until):
     return rows
 
 
+BIS_MONTH_DATE = re.compile(r'(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|'
+                            r'November|December) (20\d\d)')
+
+
+def bis_row(url, raw, posted_day):
+    page = raw.decode('utf-8', 'replace')
+    meta = {k: html.unescape(v) for k, v in re.findall(r'<meta (?:name|property)="([^"]+)" content="([^"]*)"', page)}
+    title = meta.get('citation_title') or plain(re.search(r'<title>(.*?)</title>', page, re.S).group(1)
+                                                 if '<title>' in page else '').split(' | ')[0]
+    speaker = meta.get('citation_author', '')
+    byline = meta.get('description') or meta.get('og:description', '')
+    # posting day, speech date in the byline and canonical slug date: take the latest, so an entry is never
+    # dated before BIS published it
+    dates = [posted_day] if posted_day else []
+    for d, mo, y in BIS_MONTH_DATE.findall(byline):
+        dates.append(dt.datetime.strptime(f'{d} {mo} {y}', '%d %B %Y'))
+    canon = re.search(r'<link rel="canonical" href="([^"]*/(20\d{6})-[^"]*)"', page)
+    if canon:
+        dates.append(dt.datetime.strptime(canon.group(2), '%Y%m%d'))
+    if not dates:
+        return None
+    posted = max(dates)
+    paras = [plain(x) for x in re.findall(r'<p[^>]*>(.*?)</p>', page, re.S)]
+    body = ' '.join(x for x in paras if len(x.split()) >= 12 and not re.search(
+        r'\bBIS\b|Bank for International Settlements|cookie', x))
+    sents = [x for x in split_sentences(body) if RATE_VIEW.search(x) and len(x.split()) <= 70][:4]
+    return {'source': 'bis', 'kind': 'speech', 'title': f'{title} ({byline})', 'speaker': speaker, 'url': url,
+            'canonical': canon.group(1) if canon else url,
+            'published_at_utc': (posted + dt.timedelta(hours=23, minutes=59)).replace(tzinfo=dt.timezone.utc).isoformat(),
+            'sha256': hashlib.sha256(raw).hexdigest(), 'body_words': len(body.split()),
+            'sentences': [f'{speaker or "Central bank speech"} ("{title[:80]}"): {x}' for x in sents]}
+
+
+def bis_new_scheme_urls(since, until):
+    """Speech pages under bis.org/speeches/YYYYMMDD-slug (the site moved to these in 2026), found via the
+    sitemap and the central-bank speech listing pages."""
+    found = set()
+
+    def harvest(raw):
+        for u in re.findall(r'(?:https://www\.bis\.org)?(/speeches/(20\d{6})-[a-z0-9-]+)(?!\.pdf)', raw.decode(
+                'utf-8', 'replace')):
+            d = dt.datetime.strptime(u[1], '%Y%m%d').replace(tzinfo=dt.timezone.utc)
+            if since <= d <= until:
+                found.add('https://www.bis.org' + u[0])
+    queue, seen = ['https://www.bis.org/sitemap.xml'], set()
+    while queue and len(seen) < 200:
+        u = queue.pop(0)
+        if u in seen:
+            continue
+        seen.add(u)
+        try:
+            raw = get_optional(u, 'bis_sitemap_' + re.sub(r'[^A-Za-z0-9]+', '_', u)[-40:])
+        except Exception:
+            raw = None
+        if raw is None:
+            continue
+        sample('bis_sitemap', u, raw)
+        harvest(raw)
+        queue += [x for x in re.findall(r'<loc>(https://www\.bis\.org/[^<]*sitemap[^<]*)</loc>', raw.decode(
+            'utf-8', 'replace')) if x not in seen]
+    for listing in ('https://www.bis.org/cbspeeches', 'https://www.bis.org/speeches'):
+        for page_no in range(0, 80):
+            u = f'{listing}?page={page_no}'
+            try:
+                raw = get_optional(u, 'bis_list_' + re.sub(r'[^A-Za-z0-9]+', '_', u)[-40:])
+            except Exception:
+                raw = None
+            if raw is None:
+                break
+            sample('bis_listing', u, raw, full=True)
+            before = len(found)
+            harvest(raw)
+            if len(found) == before and page_no > 2:
+                break
+    return sorted(found)
+
+
 def bis(since, until):
     rows = []
     day = since
@@ -355,35 +439,26 @@ def bis(since, until):
             if raw is None:
                 break
             sample('bis_full', url, raw, full=True)
-            page = raw.decode('utf-8', 'replace')
-            meta = {k: html.unescape(v) for k, v in re.findall(
-                r'<meta (?:name|property)="([^"]+)" content="([^"]*)"', page)}
-            title = meta.get('citation_title') or plain(re.search(r'<title>(.*?)</title>', page, re.S).group(1)
-                                                         if '<title>' in page else '').split(' | ')[0]
-            speaker = meta.get('citation_author', '')
-            byline = meta.get('description') or meta.get('og:description', '')
-            # posting day from the URL, the speech date in the byline and the canonical slug: take the latest,
-            # so an entry is never dated before BIS published it
-            dates = [day.replace(tzinfo=None)]
-            for d, mo, y in re.findall(r'(\d{1,2}) (January|February|March|April|May|June|July|August|September|'
-                                       r'October|November|December) (20\d\d)', byline):
-                dates.append(dt.datetime.strptime(f'{d} {mo} {y}', '%d %B %Y'))
-            canon = re.search(r'<link rel="canonical" href="[^"]*/(20\d{6})-', page)
-            if canon:
-                dates.append(dt.datetime.strptime(canon.group(1), '%Y%m%d'))
-            posted = max(dates)
-            paras = [plain(x) for x in re.findall(r'<p[^>]*>(.*?)</p>', page, re.S)]
-            body = ' '.join(x for x in paras if len(x.split()) >= 12 and not re.search(
-                r'\bBIS\b|Bank for International Settlements|cookie', x))
-            sents = [x for x in split_sentences(body) if RATE_VIEW.search(x) and len(x.split()) <= 70][:4]
-            rows.append({'source': 'bis', 'kind': 'speech', 'title': f'{title} ({byline})', 'speaker': speaker,
-                         'url': url, 'published_at_utc': (posted + dt.timedelta(hours=23, minutes=59)).replace(
-                             tzinfo=dt.timezone.utc).isoformat(),
-                         'sha256': hashlib.sha256(raw).hexdigest(), 'body_words': len(body.split()),
-                         'sentences': [f'{speaker or "Central bank speech"} ("{title[:80]}"): {x}' for x in sents]})
+            row = bis_row(url, raw, day.replace(tzinfo=None))
+            if row:
+                rows.append(row)
         day += dt.timedelta(days=1)
         if day.day == 1:
             print('bis', day.date(), len(rows), 'speeches so far', flush=True)
+    known = {r['canonical'].split('://', 1)[-1] for r in rows}
+    new = [u for u in bis_new_scheme_urls(since, until) if u.split('://', 1)[-1] not in known]
+    print('bis new-scheme speech pages found:', len(new), flush=True)
+    for url in new:
+        try:
+            raw = get_optional(url, 'bis_' + url.rsplit('/', 1)[-1][:60])
+        except Exception:
+            continue
+        if raw is None:
+            continue
+        sample('bis_new', url, raw, full=True)
+        row = bis_row(url, raw, None)
+        if row:
+            rows.append(row)
     return rows
 
 
