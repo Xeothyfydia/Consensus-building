@@ -45,3 +45,48 @@ This is the only item with a real signal, but it is not yet a confirmed effect.
 - The price, linked-market, base-rate and rule information is already reflected in the crowd price, so giving it to the model adds nothing.
 - Fresh hard data on numeric questions is the one place where the model found crowd mistakes. This fits the idea that some markets are thin and stale while the underlying number is public.
 - A fair next test is a new, larger set of numeric questions scored only on that slice, since 66 rows is too few to separate a real effect from luck.
+
+## Combining the items
+
+Two ways of combining were tried.
+
+**After the fact.** The five frozen forecast sets were combined for every mix of 2 to 5 items, by averaging or adding each item's shift away from the crowd (`posthoc_combos.py`, `results/posthoc_combos.txt`).
+
+- No mix beat the best single item on both splits.
+- The mix that did best on validation was linked markets + base rates (−0.0045). On test it was worse than the crowd (+0.0033).
+- Every mix that included hard numbers kept part of its test gain and part of its validation loss.
+
+**Blinded forecasters given several items at once.** This used the same setup as the single items, plus one added instruction: weigh the fields together, and say which to trust when they conflict. Two mixes were run:
+
+- All five items.
+- Linked markets + hard numbers + base rates. This mix was chosen by combining the best validation pair (linked markets + base rates) with the best single item on test (hard numbers), so the choice was partly informed by test results.
+
+Brier scores, against the crowd (lower is better):
+
+| Arm | Test (150) | Validation (100) | All 250 |
+|---|---|---|---|
+| Crowd | 0.15344 | 0.15784 | 0.15520 |
+| Platt | 0.15150 | 0.15930 | 0.15462 |
+| Best single item: hard numbers | 0.14682 (−0.0066, 94%) | 0.16264 (+0.0048, 3%) | 0.15315 (−0.0021, 77%) |
+| All five together | 0.15062 (−0.0028, 77%) | 0.15567 (−0.0022, 78%) | 0.15264 (−0.0026, 85%) |
+| **Linked + hard numbers + base rates** | **0.14764 (−0.0058, 95%)** | **0.15618 (−0.0017, 77%)** | **0.15106 (−0.0041 [−0.0095, +0.0002], 97%)** |
+
+Linked + hard numbers + base rates is the first arm that beats the crowd on both test and validation. Head to head with the single items on all 250 rows:
+
+- It beats linked markets alone by −0.0037 (98% of resamples better).
+- It beats base rates alone by −0.0042 (98%).
+- It beats hard numbers alone by −0.0021 (80%). On test it ties with hard numbers alone (+0.0008). On validation it is clearly better (−0.0065, 100%), because the other two fields stopped the large wrong moves on numeric questions.
+- It also beats all five together (−0.0016, 94%). Adding market behaviour and rules made the forecasters move more often, with no gain.
+
+Two other measures:
+
+- Direction skill over all 250 is +0.068 [+0.004, +0.128].
+- Reasons rated "moderate" were right 10 points more often than the crowd implied (77% vs 67%). Reasons rated "strong" were right 13 of 13 times.
+
+Caveats:
+
+- The pooled interval against the crowd still just touches zero.
+- On validation, the earlier long-background arm (0.15354) is still better.
+- Most of the test gain comes before September (−0.013); from September on there is none (+0.0002).
+
+Treat this as the best candidate so far. It is not a confirmed improvement.
