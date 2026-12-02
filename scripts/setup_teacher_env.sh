@@ -7,13 +7,18 @@
 # Usage:  DATA_ROOT=/opt/teacher bash scripts/setup_teacher_env.sh
 # DATA_ROOT holds the environment (~10 GB), uv's cache and the Hugging Face model cache
 # (Qwen3.5-27B-FP8 is ~30 GB), so it must be on the big disk, not the 5 GB home volume.
-# Optional: VLLM_SPEC=vllm==X.Y.Z to pin a version; INDEX_URL=... (default: pip's configured index)
+# Optional: VLLM_SPEC=vllm==X.Y.Z to change the pinned version; INDEX_URL=... (default: pip's configured index)
+#
+# Why vLLM 0.19.1: the server's NVIDIA driver supports CUDA 12.2. vLLM 0.19.1 (April 2026) is the newest
+# release whose PyTorch (2.10.0) is built for CUDA 12.8, which runs on a 12.x driver; vLLM 0.20 and later
+# use PyTorch 2.11+, built for CUDA 13, which fails with "The NVIDIA driver on your system is too old".
+# 0.19.1 already supports Qwen3.5 and runs FP8 checkpoints on the A40 through its Marlin kernels.
 set -euo pipefail
 
 DATA_ROOT="${DATA_ROOT:-/opt/teacher}"
 ENV_DIR="$DATA_ROOT/venv"
 HF_HOME_DIR="$DATA_ROOT/huggingface"
-VLLM_SPEC="${VLLM_SPEC:-vllm}"
+VLLM_SPEC="${VLLM_SPEC:-vllm==0.19.1}"
 export UV_CACHE_DIR="$DATA_ROOT/uv-cache"
 export UV_PYTHON_INSTALL_DIR="$DATA_ROOT/python"
 mkdir -p "$DATA_ROOT" "$HF_HOME_DIR"
@@ -49,7 +54,7 @@ install() {
 }
 
 echo "== Packages ($VLLM_SPEC brings its own PyTorch)"
-install "$VLLM_SPEC" scikit-learn ipykernel huggingface_hub
+install "$VLLM_SPEC" "torch==2.10.0" scikit-learn ipykernel huggingface_hub
 
 echo "== GPU check"
 "$ENV_DIR/bin/python" - <<'EOF'
