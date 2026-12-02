@@ -140,13 +140,16 @@ print(f"\nTeacher: {TEACHER} @ {TEACHER_REVISION[:10]} ({TEACHER_DATE})")
 '''),
     md(r'''
 ## Load the teacher
-The first run downloads the model into the cache on `/opt` (about 30 GB for the FP8 27B; a few minutes). Loading then takes a few more minutes while vLLM compiles. If this cell fails, copy the last 30 lines of the error into the thread, then set `TEACHER` above to the next candidate and rerun from the settings cell (restart the kernel first).
+The model is cached on `/opt` after the first download (about 30 GB for the FP8 27B). Loading then takes about 3 minutes. If this cell fails, copy the last 30 lines of the error into the thread, then set `TEACHER` above to the next candidate and rerun from the settings cell (restart the kernel first).
 '''),
     code(r'''
 from vllm import LLM, SamplingParams
 
+# The server container has only 8 GB of RAM. vLLM's torch.compile step needs more than that and the engine
+# process is killed silently, so run in eager mode (no compilation, no CUDA graphs). Prefix caching is off
+# because vLLM marks it experimental for Qwen3.5's linear-attention layers.
 llm_args = dict(model=TEACHER, revision=TEACHER_REVISION, max_model_len=MAX_NEW_TOKENS + 4096,
-                gpu_memory_utilization=0.92, enable_prefix_caching=True, seed=SEED)
+                gpu_memory_utilization=0.92, enable_prefix_caching=False, enforce_eager=True, seed=SEED)
 try:  # the Qwen3.5 checkpoints include a vision tower; no images are used, so skip its memory
     llm = LLM(**llm_args, limit_mm_per_prompt={"image": 0, "video": 0})
 except (TypeError, ValueError) as exc:
