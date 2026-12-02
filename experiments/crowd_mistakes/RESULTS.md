@@ -90,3 +90,41 @@ Caveats:
 - Most of the test gain comes before September (−0.013); from September on there is none (+0.0002).
 
 Treat this as the best candidate so far. It is not a confirmed improvement.
+
+## Checking the best mix on the checkpoint set
+
+To check whether linked + hard numbers + base rates is really the best mix, the same blinded setup was run on a new set of rows taken from the multi-checkpoint dataset (`checkpoints/`).
+
+- 349 rows from 282 events: one random checkpoint per event, plus every checkpoint (about 5 each) of the 17 events with a numeric target.
+- 225 rows come from 181 train-split events never used in any test. The other 124 rows are 250-question events at different dates (at least 7 days away from the original date).
+- Each row shows the question, rules, a dated timeline up to the checkpoint, and the crowd price at that moment.
+- Items were rebuilt for each checkpoint's own cutoff: linked-market prices at the cutoff (341 rows), base rates from train questions resolved before the cutoff, excluding the row's own event and family (331 rows), and hard numbers gathered on the user's PC for the 84 numeric rows (759 data points, all published before the cutoff date).
+- Four arms: linked, base rates, hard numbers (numeric rows only) and all three together. Forecasts were frozen in git before scoring.
+- Intervals are bootstrapped over events (checkpoints of one event are not independent). Family-clustered intervals are in `checkpoints/results/cp_score.txt` and agree.
+
+Brier, lower is better (`checkpoints/score_cp.py`, `checkpoints/score_cp_extra.py`):
+
+| Arm | All 349 | 225 new-event rows | 84 numeric rows | 265 other rows |
+|---|---|---|---|---|
+| Crowd | 0.17304 | 0.14441 | 0.26839 | 0.14282 |
+| Linked | 0.17263 (−0.0004, 64%) | 0.14312 (−0.0013, 78%) | 0.26669 (−0.0017, 70%) | 0.14282 (+0.0000) |
+| Base rates | 0.17380 (+0.0008, 19%) | 0.14602 (+0.0016, 2%) | 0.27120 (+0.0028, 9%) | 0.14292 (+0.0001) |
+| Hard numbers | — | — | **0.22854 (−0.0398 [−0.073, −0.013], 100%)** | — |
+| Linked + hard numbers + base rates | **0.16665 (−0.0064 [−0.0124, −0.0010], 99%)** | 0.14068 (−0.0037, 98%) | 0.24016 (−0.0282, 100%) | 0.14335 (+0.0005, 34%) |
+| Hard numbers where there are any, crowd elsewhere | **0.16345 (−0.0096 [−0.0185, −0.0023], 100%)** | 0.14104 (−0.0034, 100%) | 0.22854 | 0.14282 |
+
+What this shows:
+
+- The mix beats the crowd again, on rows it has never seen. It also clearly beats linked alone (−0.0060, 99%) and base rates alone (−0.0071, 100%).
+- All of its gain is on the numeric rows. On the 265 other rows it ties the crowd (+0.0005). Linked markets and base rates did nothing on any slice, as in the first test.
+- On the numeric rows, hard numbers alone beat the mix (−0.0116 [−0.026, +0.001], 96%). Here the extra fields watered down the hard-number moves instead of stopping wrong ones, the opposite of what validation suggested.
+- The simplest rule, hard numbers where there are any and the crowd elsewhere, beats the mix by −0.0032 (95%). On the 225 new-event rows the two tie (+0.0004).
+- The hard-number gain is not one or two events. The three largest gains come from Spotify MAU, the Epstein discharge petition and Uber trips. Without those events, hard numbers still beat the crowd by −0.0135 (99%), and the mix by −0.0011 (58%, a tie).
+
+Verdict: the mix is confirmed as better than the crowd and better than linked or base rates alone. It is not confirmed as better than hard numbers alone. Hard data on numeric questions is the active ingredient; linked markets and base rates add nothing on their own and do not reliably help when mixed in.
+
+Caveats:
+
+- Only 17 numeric events (84 rows), 6 of them from the 250-question test families. Event-clustered intervals exclude zero, but this is still a small base.
+- 125 of the 181 new events are US midterm races, which carry most of the non-numeric rows.
+- Hard numbers were gathered by a model with web access, with dates checked against each cutoff. A data point dated before the cutoff can still be described with some hindsight in its note.
