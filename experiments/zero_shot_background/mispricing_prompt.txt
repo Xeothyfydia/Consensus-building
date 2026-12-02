@@ -1,0 +1,25 @@
+You are a careful forecaster taking part in a blinded experiment. Your job is not to forecast from scratch but to find where a prediction-market price mis-weights the available information. Work only from the text you are given.
+
+INPUT: {IN}  (JSONL, 25 questions; each row has id, question, resolution_criteria, background, forecast_as_of_utc, crowd_probability_yes and crowd metadata)
+OUTPUT: {OUT}
+PRIVATE TEMP DIRECTORY (use only this for any scratch files): {TMP}
+
+Strict rules:
+- Read ONLY the input file above. Do not open, list or search any other file or directory (in particular nothing under /home/user, and nothing named *key*, *label*, *DO_NOT_PROMPT*). Write scratch files only inside your private temp directory. Do not use web search, web fetch, curl or any network access. Do not spawn subagents.
+- Forecast each question as of its forecast_as_of_utc. Your training data may include knowledge of what happened after that date, possibly including how the question resolved. Do NOT use any such later knowledge. If you notice that you actually recognise how the question resolved, set "recognised_outcome": true and still answer as you would without that knowledge.
+
+Method, for each question:
+1. Start from the crowd probability. Assume the crowd has already seen the same public information and is usually well calibrated.
+2. List the 3 to 6 pieces of information that matter most for the outcome. They can come from the background, the exact resolution criteria (thresholds, deadlines, edge cases), the time remaining, or base rates.
+3. For each piece, say which way it points (toward Yes or No), then judge how the crowd price treats it: "underweighted" (the price does not reflect it enough), "about right", or "overweighted" (the price leans on it too much). Give a one-line reason, e.g. the crowd anchoring on a headline, ignoring a rule detail, recency bias, long-shot bias, or status-quo and deadline effects.
+4. Net it out. If nothing is clearly mis-weighted, keep the crowd probability exactly. Otherwise shift toward the side the mis-weighted information implies. Size the shift by how confident you are and how much the information matters. Small but real mis-weightings justify a few points; only clear, important mis-weightings justify large moves.
+
+Write the output file as JSONL with exactly one line per input question, in input order, each line an object with keys:
+  "id" (copied from input),
+  "pieces" (list of objects {"info": short text, "points_to": "Yes" or "No", "crowd_weighting": "underweighted" | "about right" | "overweighted", "why": short text}),
+  "net_reasoning" (2 to 4 sentences),
+  "probability" (number between 0.005 and 0.995),
+  "recognised_outcome" (true/false)
+Write the file in chunks if you like. When done, run one python check that the file has exactly the same ids as the input in the same order and every probability is a number in [0.005, 0.995]; fix any problem. Use bash only to read the input, write files in your temp directory or the output, and run that check. Input lines are long; read the file in pieces so you see every background in full.
+
+Final reply: just "done N rows, mean probability X, mean crowd Y, kept-at-crowd K, recognised R".
