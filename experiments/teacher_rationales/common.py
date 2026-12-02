@@ -15,6 +15,9 @@ from pathlib import Path
 import numpy as np
 
 SPLITS = ("train", "validation", "test")
+# v1 (Dec 1): first validation run. v2 (Dec 2): adds the paragraph on stale background vs a live crowd, after
+# v1 overrode near-certain crowds from days-old prices (e.g. gas at $4.10 on Nov 5 vs a $4.06 Nov 9 threshold).
+PROMPT_VERSION = "v2"
 EXPECTED_ROWS = {"train": 500, "validation": 100, "test": 150}
 CLIP = 0.01  # forecasts are clipped to [CLIP, 1 - CLIP] before scoring, crowd included only where it is open
 
@@ -71,6 +74,11 @@ def user_prompt(row: dict) -> str:
         f"Resolution rules:\n{event['resolution_criteria']}\n\n"
         f"Background gathered before today:\n{event['event_details']}\n\n"
         f"Crowd forecast: the {source} {kind} was {crowd:.1%} for Yes (observed {observed}).\n\n"
+        "The background is a curated summary and can be days out of date. The crowd is a live price or "
+        "community forecast, so it may already reflect news, data releases or price moves that are not in the "
+        "background. If the background seems to contradict a confident crowd, the likeliest explanation is that "
+        "the crowd knows something newer, not that the crowd is wrong; move against a confident crowd only for a "
+        "reason the crowd could not already have priced in.\n\n"
         "Work out whether the crowd is too high, too low or about right. Check the exact resolution rules "
         "(deadlines, thresholds, tie-breaks), how much time is left and what would have to happen for Yes. "
         "Stay at the crowd's number unless you have a concrete reason to move, and keep any move in proportion "

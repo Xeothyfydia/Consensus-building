@@ -254,7 +254,7 @@ GO = (val_report[best]["brier"]["overall"] < crowd_val["overall"]
 print(f"\nGo/no-go: {best} {'beats' if GO else 'does not beat'} the raw crowd on both overall and family-weighted validation Brier.")
 (OUTPUT_DIR / "validation_summary.json").write_text(json.dumps({
     "teacher": TEACHER, "revision": TEACHER_REVISION, "revision_date": TEACHER_DATE, "earliest_cutoff": EARLIEST_CUTOFF,
-    "k_samples": K_SAMPLES, "thinking": THINKING, "max_new_tokens": MAX_NEW_TOKENS,
+    "prompt_version": common.PROMPT_VERSION, "k_samples": K_SAMPLES, "thinking": THINKING, "max_new_tokens": MAX_NEW_TOKENS,
     "temperature": TEMPERATURE, "top_p": TOP_P, "top_k": TOP_K, "seed": SEED,
     "data_sha256": data_sha256, "report": val_report, "go": GO}, indent=2), encoding="utf-8")
 '''),
