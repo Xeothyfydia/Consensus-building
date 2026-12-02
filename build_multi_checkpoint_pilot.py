@@ -225,7 +225,9 @@ def official_entries(ev, mapping):
             t = utc(r['published_at_utc'])
             if not start <= t < bound or (spec.get('kinds') and r['kind'] not in spec['kinds']):
                 continue
-            if spec.get('match') and not re.search(spec['match'], r.get('title', '') + ' ' + ' '.join(r['sentences'])):
+            match = spec.get('match')
+            match = match.get(src) if isinstance(match, dict) else match  # {source: regex} or one regex for all
+            if match and not re.search(match, r.get('title', '') + ' ' + ' '.join(r['sentences'])):
                 continue
             for sentence in r['sentences']:
                 out.append({'public_at_utc': r['published_at_utc'].replace('+00:00', 'Z'), 'text': sentence,

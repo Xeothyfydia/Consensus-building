@@ -1,6 +1,396 @@
 {
- "description": "Maps an event family (or a single event_key) to official-release sources in official/<source>.jsonl, written by fetch_official_releases.py. Optional keys: kinds (release kinds to keep), match (regex on title and sentences), salient_kinds (kinds kept first when trimming; default all).",
+ "description": "Maps an event family (or a single event_key) to official-release sources in official/<source>.jsonl, written by fetch_official_releases.py. Optional keys: kinds (release kinds to keep), match (regex on title and sentences), salient_kinds (kinds kept first when trimming; default all). match may also be {source: regex} to filter only that source.",
  "map": {
-  "us-monetary-policy-2026": {"sources": ["fed"], "salient_kinds": ["fomc_statement", "fomc_minutes"]}
+  "us-monetary-policy-2026": {
+   "sources": [
+    "fed",
+    "bis"
+   ],
+   "match": {
+    "bis": "Federal Reserve|FOMC"
+   },
+   "salient_kinds": [
+    "fomc_statement",
+    "fomc_minutes"
+   ]
+  },
+  "bank-of-canada-april-29-2026-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Canada"
+  },
+  "bank-of-canada-july-15-2026-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Canada"
+  },
+  "bank-of-canada-june-10-2026-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Canada"
+  },
+  "bank-of-canada-march-18-2026-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Canada"
+  },
+  "bank-of-canada-october-28-2026-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Canada"
+  },
+  "bank-of-canada-september-2-2026-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Canada"
+  },
+  "bank-of-england-june-2026-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of England"
+  },
+  "bank-of-england-november-2026-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of England"
+  },
+  "bank-of-england-september-2026-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of England"
+  },
+  "bank-of-israel-2026-07-06-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Israel"
+  },
+  "bank-of-israel-2026-09-01-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Israel"
+  },
+  "bank-of-israel-2026-10-21-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Israel"
+  },
+  "bank-of-korea-2026-07-16-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Korea"
+  },
+  "bank-of-korea-2026-10-22-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Korea"
+  },
+  "banxico-2026-03-26-policy-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Mexico|Banco de M[e\u00e9]xico|Banxico"
+  },
+  "banxico-2026-06-25-policy-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Mexico|Banco de M[e\u00e9]xico|Banxico"
+  },
+  "banxico-2026-09-24-policy-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Mexico|Banco de M[e\u00e9]xico|Banxico"
+  },
+  "banxico-2026-11-05-policy-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Mexico|Banco de M[e\u00e9]xico|Banxico"
+  },
+  "boi-may-2026": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Israel"
+  },
+  "brazil-copom-2026-11-04-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Central Bank of Brazil|Banco Central do Brasil"
+  },
+  "ecb-september-10-2026-policy-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "European Central Bank|\\bECB\\b"
+  },
+  "monetary-policy-2026:bank of japan": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Bank of Japan"
+  },
+  "rba-august-2026-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Reserve Bank of Australia"
+  },
+  "rba-september-2026-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Reserve Bank of Australia"
+  },
+  "rbnz-october-2026-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Reserve Bank of New Zealand"
+  },
+  "rbnz-september-2026-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Reserve Bank of New Zealand"
+  },
+  "reserve-bank-of-india-2026-08-05-rate-decision": {
+   "sources": [
+    "bis"
+   ],
+   "match": "Reserve Bank of India"
+  },
+  "us-cpi-april-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "cpi",
+    "ppi"
+   ],
+   "salient_kinds": [
+    "cpi"
+   ]
+  },
+  "us-cpi-july-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "cpi",
+    "ppi"
+   ],
+   "salient_kinds": [
+    "cpi"
+   ]
+  },
+  "us-cpi-june-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "cpi",
+    "ppi"
+   ],
+   "salient_kinds": [
+    "cpi"
+   ]
+  },
+  "us-cpi-may-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "cpi",
+    "ppi"
+   ],
+   "salient_kinds": [
+    "cpi"
+   ]
+  },
+  "us-cpi-october-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "cpi",
+    "ppi"
+   ],
+   "salient_kinds": [
+    "cpi"
+   ]
+  },
+  "us-cpi-september-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "cpi",
+    "ppi"
+   ],
+   "salient_kinds": [
+    "cpi"
+   ]
+  },
+  "us-payrolls-april-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "empsit",
+    "jolts"
+   ],
+   "salient_kinds": [
+    "empsit"
+   ]
+  },
+  "us-payrolls-july-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "empsit",
+    "jolts"
+   ],
+   "salient_kinds": [
+    "empsit"
+   ]
+  },
+  "us-payrolls-june-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "empsit",
+    "jolts"
+   ],
+   "salient_kinds": [
+    "empsit"
+   ]
+  },
+  "us-payrolls-march-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "empsit",
+    "jolts"
+   ],
+   "salient_kinds": [
+    "empsit"
+   ]
+  },
+  "us-payrolls-october-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "empsit",
+    "jolts"
+   ],
+   "salient_kinds": [
+    "empsit"
+   ]
+  },
+  "us-payrolls-september-2026": {
+   "sources": [
+    "bls"
+   ],
+   "kinds": [
+    "empsit",
+    "jolts"
+   ],
+   "salient_kinds": [
+    "empsit"
+   ]
+  },
+  "us-pce-april-2026": {
+   "sources": [
+    "bea",
+    "bls"
+   ],
+   "kinds": [
+    "pce",
+    "cpi",
+    "ppi"
+   ]
+  },
+  "us-pce-august-2026": {
+   "sources": [
+    "bea",
+    "bls"
+   ],
+   "kinds": [
+    "pce",
+    "cpi",
+    "ppi"
+   ]
+  },
+  "us-pce-february-2026": {
+   "sources": [
+    "bea",
+    "bls"
+   ],
+   "kinds": [
+    "pce",
+    "cpi",
+    "ppi"
+   ]
+  },
+  "us-pce-july-2026": {
+   "sources": [
+    "bea",
+    "bls"
+   ],
+   "kinds": [
+    "pce",
+    "cpi",
+    "ppi"
+   ]
+  },
+  "us-pce-june-2026": {
+   "sources": [
+    "bea",
+    "bls"
+   ],
+   "kinds": [
+    "pce",
+    "cpi",
+    "ppi"
+   ]
+  },
+  "us-pce-march-2026": {
+   "sources": [
+    "bea",
+    "bls"
+   ],
+   "kinds": [
+    "pce",
+    "cpi",
+    "ppi"
+   ]
+  },
+  "target:eaf87bf16da1d36d": {
+   "sources": [
+    "bis"
+   ],
+   "match": "European Central Bank|\\bECB\\b"
+  }
  }
 }

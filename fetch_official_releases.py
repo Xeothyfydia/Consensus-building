@@ -6,9 +6,15 @@ The builder (build_multi_checkpoint_pilot.py) maps rows to events via official_s
 the same visibility lag and leak filters as for Wikipedia entries.
 
 Sources
-  fed   federalreserve.gov: FOMC statements, FOMC minutes, Board members' speeches
+  fed   federalreserve.gov: FOMC statements, FOMC minutes, Board members' speeches (cloud can reach it)
+  bls   BLS news releases (CPI, PPI, Employment Situation, JOLTS) via Internet Archive snapshots of
+        bls.gov/news.release/archives/, which keep the first-print numbers; dated by the file name
+  bea   BEA Personal Income and Outlays (PCE) releases via Internet Archive snapshots
+  bis   BIS central bankers' speeches (bis.org/review/rYYMMDDx.htm), every central bank; dated by posting day
 
-Usage: python3 fetch_official_releases.py --source fed [--since 2025-09-01]
+Usage: python3 fetch_official_releases.py --source fed|bls|bea|bis [--since 2025-09-01] [--until 2026-11-15]
+bls, bea and bis need a machine that reaches web.archive.org and bis.org (the JupyterLab server does).
+--samples saves the first raw pages of each kind to work/multi_checkpoint/official_samples/ for parser checks.
 Raw pages are cached under work/multi_checkpoint/official_cache/ (gitignored).
 Output: training_data/multi_checkpoint_v1/official/<source>.jsonl
 """
@@ -19,6 +25,8 @@ import html
 import json
 import re
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -49,13 +57,44 @@ def get(url, name):
                 with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
                     body = r.read()
                 break
-            except Exception:
-                if attempt == 3:
+            except Exception as exc:
+                if attempt == 3 or getattr(exc, 'code', None) in (403, 404, 410):
                     raise
                 time.sleep(2 ** attempt)
         path.write_bytes(body)
         time.sleep(0.5)
     return body
+
+
+class NotFound(Exception):
+    pass
+
+
+def get_optional(url, name):
+    """Like get, but a 404 is cached and returned as None instead of being retried."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path = CACHE / (hashlib.sha256(url.encode()).hexdigest()[:16] + '_' + name)
+    if path.with_suffix('.404').exists():
+        return None
+    try:
+        return get(url, name)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            path.with_suffix('.404').write_text('')
+            return None
+        raise
+
+
+SAMPLES = None  # set by --samples
+
+
+def sample(kind, url, raw):
+    if SAMPLES is None:
+        return
+    SAMPLES.mkdir(parents=True, exist_ok=True)
+    if len(list(SAMPLES.glob(kind + '_*'))) < 2:
+        name = re.sub(r'[^A-Za-z0-9]+', '_', url.split('//', 1)[-1])[-80:]
+        (SAMPLES / f'{kind}_{name}.html').write_bytes(raw[:60000])
 
 
 def plain(fragment):
@@ -160,16 +199,151 @@ def fed(since):
     return rows
 
 
-SOURCES = {'fed': fed}
+RATE_VIEW = re.compile(
+    r'\b(policy rate|interest rates?|key (?:interest |policy )?rates?|Bank Rate|cash rate|Official Cash Rate|OCR|'
+    r'Selic|repo rate|deposit facility rate|base rate|federal funds rate|target range|'
+    r'rate (?:cut|increase|hike|reduction)s?|(?:cut|raise|hike|lower|hold|increase|reduce)\w* (?:the |our )?'
+    r'(?:policy |interest )?rates?|monetary policy stance|policy stance|tighten\w*|restrictive|accommodative|'
+    r'further (?:easing|tightening|increases|cuts))\b', re.I)
+
+
+def wayback_list(prefix, since, until):
+    """Earliest Internet Archive capture of every URL under prefix, captured between since and until+60d."""
+    q = urllib.parse.urlencode({'url': prefix + '*', 'output': 'json', 'fl': 'original,timestamp,statuscode',
+                                'filter': 'statuscode:200', 'collapse': 'urlkey',
+                                'from': since.strftime('%Y%m'), 'to': (until + dt.timedelta(days=60)).strftime('%Y%m')})
+    rows = json.loads(get('https://web.archive.org/cdx/search/cdx?' + q, 'cdx.json') or b'[]')
+    return [dict(zip(rows[0], r)) for r in rows[1:]] if rows else []
+
+
+def wayback_page(capture):
+    url = f"https://web.archive.org/web/{capture['timestamp']}id_/{capture['original']}"
+    return url, get(url, 'wb_' + re.sub(r'[^A-Za-z0-9]+', '_', capture['original'])[-60:])
+
+
+BLS_KINDS = {'cpi': ('Consumer Price Index', 8, 30), 'ppi': ('Producer Price Index', 8, 30),
+             'empsit': ('Employment Situation', 8, 30), 'jolts': ('Job Openings and Labor Turnover', 10, 0)}
+BLS_NEWS = re.compile(r'percent|unemployment rate|payroll employment|job openings|hires|separations', re.I)
+
+
+def headline_sentences(text, start_pattern, keep, limit):
+    """Sentences after the release heading that carry numbers, in page order."""
+    m = re.search(start_pattern, text, re.I)
+    text = text[m.start():] if m else text
+    out = []
+    for s in split_sentences(text):
+        if keep.search(s) and re.search(r'\d', s) and len(s.split()) <= 80:
+            out.append(s)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def bls(since, until):
+    rows = []
+    for kind, (name, hour, minute) in BLS_KINDS.items():
+        for cap in wayback_list(f'www.bls.gov/news.release/archives/{kind}_', since, until):
+            m = re.search(rf'/{kind}_(\d{{2}})(\d{{2}})(\d{{4}})\.htm$', cap['original'])
+            if not m:
+                continue
+            released = dt.datetime(int(m.group(3)), int(m.group(1)), int(m.group(2)), hour, minute)
+            if not since <= released.replace(tzinfo=dt.timezone.utc) <= until:
+                continue
+            url, raw = wayback_page(cap)
+            sample('bls_' + kind, url, raw)
+            text = plain(raw.decode('utf-8', 'replace'))
+            title = re.search(rf'{name}[^.]*?(?:-|–|—)\s*([A-Z]+ \d{{4}})', text, re.I)
+            period = title.group(1).title() if title else ''
+            sents = headline_sentences(text, r'(?:The Consumer Price Index|The Producer Price Index|Total nonfarm|'
+                                             r'The number of job openings|Both the unemployment rate)', BLS_NEWS, 5)
+            rows.append({'source': 'bls', 'kind': kind, 'title': f'{name} {period}'.strip(), 'url': url,
+                         'published_at_utc': eastern_to_utc(released).isoformat(),
+                         'sha256': hashlib.sha256(raw).hexdigest(),
+                         'sentences': [f'BLS {name} release ({period or "see source"}): {s}' for s in sents]})
+    return rows
+
+
+MONTH_DAY_YEAR = re.compile(r'\b(January|February|March|April|May|June|July|August|September|October|November|December)'
+                            r' (\d{1,2}), (20\d\d)\b')
+
+
+def bea(since, until):
+    rows = []
+    for year in sorted({since.year, until.year}):
+        for cap in wayback_list(f'www.bea.gov/news/{year}/personal-income-and-outlays', since, until):
+            if '?' in cap['original'] or cap['original'].endswith(('.pdf', '.xlsx')):
+                continue
+            url, raw = wayback_page(cap)
+            sample('bea_pio', url, raw)
+            text = plain(raw.decode('utf-8', 'replace'))
+            captured = dt.datetime.strptime(cap['timestamp'], '%Y%m%d%H%M%S')
+            dates = [dt.datetime.strptime(' '.join(d), '%B %d %Y') for d in MONTH_DAY_YEAR.findall(text[:20000])]
+            dates = [d for d in dates if d <= captured]
+            # release day: latest date on the page that is not after the capture; 8:30 ET release time
+            released = max(dates).replace(hour=8, minute=30) if dates else captured
+            if not since <= released.replace(tzinfo=dt.timezone.utc) <= until:
+                continue
+            period = re.search(r'personal-income-and-outlays-([a-z]+)-(\d{4})', cap['original'])
+            period = f'{period.group(1).title()} {period.group(2)}' if period else ''
+            sents = headline_sentences(text, r'Personal income (?:increased|decreased|was)',
+                                       re.compile(r'percent|PCE|price index', re.I), 5)
+            rows.append({'source': 'bea', 'kind': 'pce', 'title': f'Personal Income and Outlays {period}', 'url': url,
+                         'published_at_utc': eastern_to_utc(released).isoformat() if dates else
+                         captured.replace(tzinfo=dt.timezone.utc).isoformat(),
+                         'sha256': hashlib.sha256(raw).hexdigest(),
+                         'sentences': [f'BEA Personal Income and Outlays ({period or "see source"}): {s}' for s in sents]})
+    return rows
+
+
+def bis(since, until):
+    rows = []
+    day = since
+    while day <= until:
+        for letter in 'abcdefghijklmnopqrstuvwxyz':
+            url = f"https://www.bis.org/review/r{day.strftime('%y%m%d')}{letter}.htm"
+            raw = get_optional(url, 'bis_' + url.rsplit('/', 1)[-1])
+            if raw is None:
+                break
+            sample('bis', url, raw)
+            page = raw.decode('utf-8', 'replace')
+            h1 = re.search(r'<h1[^>]*>(.*?)</h1>', page, re.S)
+            title = plain(h1.group(1)) if h1 else ''
+            text = ' '.join(p for p in (plain(x) for x in re.findall(r'<p[^>]*>(.*?)</p>', page, re.S)) if p)
+            by = re.search(r'((?:Speech|Remarks|Address|Statement|Opening statement|Introductory statement|Keynote|'
+                            r'Presentation|Lecture|Testimony)[^.]{0,40}? by [^.]{5,250}?\.)', text)
+            byline = by.group(1) if by else ''
+            speaker = title.split(':', 1)[0] if ':' in title else ''
+            sents = [s for s in split_sentences(text) if RATE_VIEW.search(s) and len(s.split()) <= 70
+                     and s != byline][:4]
+            rows.append({'source': 'bis', 'kind': 'speech', 'title': f'{title} ({byline})', 'url': url,
+                         'published_at_utc': (day + dt.timedelta(hours=23, minutes=59)).isoformat(),
+                         'sha256': hashlib.sha256(raw).hexdigest(),
+                         'sentences': [f'{speaker or "Central bank speech"} ({title.split(":", 1)[-1].strip()[:80]}): {s}'
+                                       for s in sents]})
+        day += dt.timedelta(days=1)
+        if day.day == 1:
+            print('bis', day.date(), len(rows), 'speeches so far', flush=True)
+    return rows
+
+
+SOURCES = {'fed': fed, 'bls': bls, 'bea': bea, 'bis': bis}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--source', required=True, choices=sorted(SOURCES))
     ap.add_argument('--since', default='2025-09-01')
+    ap.add_argument('--until', default='2026-11-15')
+    ap.add_argument('--samples', action='store_true')
     args = ap.parse_args()
+    global SAMPLES
+    if args.samples:
+        SAMPLES = ROOT / 'work/multi_checkpoint/official_samples'
     since = dt.datetime.fromisoformat(args.since).replace(tzinfo=dt.timezone.utc)
-    rows = sorted(SOURCES[args.source](since), key=lambda r: r['published_at_utc'])
+    until = dt.datetime.fromisoformat(args.until).replace(tzinfo=dt.timezone.utc)
+    fn = SOURCES[args.source]
+    rows = fn(since) if fn is fed else fn(since, until)
+    rows.sort(key=lambda r: r['published_at_utc'])
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f'{args.source}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows))
     kinds = {}
