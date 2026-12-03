@@ -310,8 +310,10 @@ def main():
                                  checkpoints=screens[e['event_key']]['checkpoints']) for e in events]}
         # extra validation events on new nonpolitical subjects (find_validation_extension.py); they carry
         # their own checkpoints and resolution text
-        ext = DIR / 'validation_extension.json'
-        if ext.exists():
+        # and train expansion events chosen for busy Wikipedia pages (find_expansion_events.py)
+        for ext in (DIR / 'validation_extension.json', DIR / 'expansion_events.json'):
+            if not ext.exists():
+                continue
             for e in json.load(open(ext))['events']:
                 criteria[e['event_key']] = e.get('rules_primary', '')
                 pilot['events'].append(e)

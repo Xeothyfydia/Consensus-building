@@ -54,8 +54,17 @@ def mw_time(t):
     return t.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
+_REVS = {}
+
+
 def revisions(title, start, end):
-    """All revision metadata for title with timestamps in [start, end], oldest first."""
+    """All revision metadata for title with timestamps in [start, end], oldest first (memoized)."""
+    if (title, start, end) not in _REVS:
+        _REVS[(title, start, end)] = _revisions(title, start, end)
+    return _REVS[(title, start, end)]
+
+
+def _revisions(title, start, end):
     out, cont = [], {}
     while True:
         obj = api(dict({'action': 'query', 'prop': 'revisions', 'titles': title, 'rvprop': 'ids|timestamp|size',
@@ -279,11 +288,52 @@ def daily_last(revs):
     return [by_day[d] for d in sorted(by_day)]
 
 
+SCREEN = ROOT / 'work/multi_checkpoint/wiki_screen_failed'
+
+
+def resolve(anchor):
+    if not anchor.get('title') and anchor.get('from_revid'):
+        info = api({'action': 'query', 'revids': anchor['from_revid'], 'prop': 'info'})
+        anchor['title'] = info['query']['pages'][0]['title']
+    if not anchor.get('title') and anchor.get('search'):
+        hits = api({'action': 'query', 'list': 'search', 'srsearch': anchor['search'], 'srlimit': 1})
+        hits = hits['query']['search']
+        anchor['title'] = hits[0]['title'] if hits else None
+        anchor['resolved_by_search'] = True
+    return anchor.get('title')
+
+
+def screen_days(ev, start, end):
+    """Days (UTC) on which any anchor page grew, before the middle checkpoint."""
+    cps = sorted(c['as_of_utc'] for c in ev['checkpoints'])
+    mid = dt.datetime.fromisoformat(cps[len(cps) // 2])
+    days = set()
+    for anchor in ev['anchors']:
+        try:
+            title = resolve(anchor)
+            if not title:
+                continue
+            _, revs = revisions(title, start, end)
+            base = revision_before(title, start)
+            prev = base['size'] if base else 0
+            for r in revs:
+                t = dt.datetime.fromisoformat(r['timestamp'].replace('Z', '+00:00'))
+                if t < mid and r.get('size', 0) > prev:
+                    days.add(r['timestamp'][:10])
+                prev = r.get('size', prev)
+        except Exception as exc:
+            print('screen failed for an anchor:', type(exc).__name__, exc, flush=True)
+    return len(days)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--anchors', required=True)
     ap.add_argument('--only', default='')
     ap.add_argument('--out', default='', help='output folder (default work/multi_checkpoint/wiki_diffs)')
+    ap.add_argument('--min-edit-days', type=int, default=0,
+                    help='screen first: skip events whose anchor pages grew on fewer than this many days before '
+                         'the middle checkpoint (5 days kept 93%% of usable events in the Dec 3 2026 build)')
     args = ap.parse_args()
     global OUT
     if args.out:
@@ -300,17 +350,20 @@ def main():
             continue
         start = dt.datetime.fromisoformat(ev['window_start_utc']) - dt.timedelta(days=1)
         end = dt.datetime.fromisoformat(ev['decisive_bound_utc'])
+        if not ev.get('anchors'):
+            continue
+        if args.min_edit_days and ev.get('checkpoints'):
+            days = screen_days(ev, start, end)
+            if days < args.min_edit_days:
+                SCREEN.mkdir(parents=True, exist_ok=True)
+                (SCREEN / f'{slug}.json').write_text(json.dumps({'event_key': ev['event_key'], 'edit_days': days,
+                                                                 'min_edit_days': args.min_edit_days}) + '\n')
+                print('screened out', ev['event_key'][:40], 'edit days', days, flush=True)
+                continue
         rows = []
         for anchor in ev['anchors']:
           try:
-              if not anchor.get('title') and anchor.get('from_revid'):
-                  info = api({'action': 'query', 'revids': anchor['from_revid'], 'prop': 'info'})
-                  anchor['title'] = info['query']['pages'][0]['title']
-              if not anchor.get('title') and anchor.get('search'):
-                  hits = api({'action': 'query', 'list': 'search', 'srsearch': anchor['search'], 'srlimit': 1})
-                  hits = hits['query']['search']
-                  anchor['title'] = hits[0]['title'] if hits else None
-                  anchor['resolved_by_search'] = True
+              resolve(anchor)
               if not anchor.get('title'):
                   rows.append({'event_key': ev['event_key'], 'anchor': anchor, 'error': 'unresolved_anchor'})
                   continue
