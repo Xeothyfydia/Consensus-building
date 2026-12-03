@@ -17,7 +17,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def main(raw_path):
-    rows = {json.loads(l)['id']: json.loads(l) for l in open(os.path.join(HERE, 'rows.jsonl'), encoding='utf-8')}
+    rows = {}
+    for name in ('rows.jsonl', 'rows_wiki.jsonl'):
+        if os.path.exists(os.path.join(HERE, name)):
+            for l in open(os.path.join(HERE, name), encoding='utf-8'):
+                rows[json.loads(l)['id']] = json.loads(l)
     raw = {}
     for line in open(raw_path, encoding='utf-8'):
         if line.strip():
