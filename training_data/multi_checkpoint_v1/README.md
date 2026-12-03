@@ -90,3 +90,32 @@ What predicts enough checkpoints: in the Dec 3 build, events whose anchor page g
 `fetch_wiki_revision_diffs.py --min-edit-days 5` screens each event's page history (revision sizes only) before downloading text and writes events that fail to `work/multi_checkpoint/wiki_screen_failed/`.
 
 Result: 84 events (45 new families). 56 have Wikipedia anchors: 42 passed the screen and 39 of those are usable (93%, as predicted); 14 failed it (for example, the 98th Academy Awards page was a redirect until the January nominations). Of 28 central-bank events, 8 are usable from BIS speeches; Brazil, Russia, Mexico and Colombia have no BIS speeches, so they have no entries. The Fed-chair event failed the Wikipedia screen but is usable from Fed releases. In total 48 new usable events with 212 checkpoints with 5+ entries. Train usable events: nonpolitical 54 -> 82 (53 families), political 162 -> 182. Usable events overall: 386 (train 264, validation 72, test 50).
+
+## Category balance across splits (Dec 3 2026)
+
+Every family has one of 8 categories (`family_categories.json`, rules in `balance_splits.py`): elections, central banks, macro data, markets and commodities, companies and technology, geopolitics, government and politics, culture and awards. Before balancing, validation was 58% companies/tech and test 53% elections, and neither had macro-data or market families.
+
+Two more expansion batches (`find_expansion_events.py --batch2`, `--batch3`) added events in the short categories: central-bank decisions with good BIS coverage, GDP releases (US, UK, Germany, euro area, Japan, South Korea, Brazil), market questions, policy and geopolitics, song contests and awards, plus a few elections for train. Their new families start as `unassigned`; `balance_splits.py --write` then gives each usable flexible family to the split furthest below the pooled share of its category (train about half the families, validation and test a quarter each). It uses only the category, the subject group and whether the timeline is usable, never outcomes or model results. Rules that keep earlier results valid:
+- single-cutoff families never move;
+- validation-extension families may only stay in validation or move to train;
+- expansion batch 1 (already scored as train rows by other threads) stays in train;
+- a family assigned in an earlier round stays put (`"balanced": true`);
+- families in a subject group (Tesla, OpenAI, a given central bank, ...) follow that group's fixed split when it has one.
+All moves are in `split_moves.json` (38 moves over rounds 2 and 3).
+
+Usable families by category (share of the split):
+
+| category | train | validation | test |
+|---|---|---|---|
+| central banks | 20 (19%) | 2 (6%) | 2 (4%) |
+| companies and tech | 22 (21%) | 8 (25%) | 12 (26%) |
+| culture and awards | 6 (6%) | 3 (9%) | 1 (2%) |
+| elections | 20 (19%) | 4 (12%) | 18 (38%) |
+| geopolitics | 6 (6%) | 2 (6%) | 3 (6%) |
+| government and politics | 7 (7%) | 3 (9%) | 2 (4%) |
+| macro data | 17 (16%) | 7 (22%) | 6 (13%) |
+| markets and commodities | 6 (6%) | 3 (9%) | 3 (6%) |
+| total | 104 | 32 | 47 |
+
+Remaining gaps: test keeps 18 election families from the single-cutoff split; validation and test have few central-bank families because the banks with good BIS speech coverage are used up (others need press-release scrapers). By checkpoints, elections dominate every split (51% / 41% / 55%) because a few election families (US midterms, Brazil, Canada) have many events; family-weighted reporting corrects for this. OpenAI subjects already sat in validation and test before balancing and now span all three splits.
+Usable events: train 286, validation 88, test 66 (440 total).

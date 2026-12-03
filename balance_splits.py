@@ -180,8 +180,8 @@ def main():
             s = max(options, key=deficit)
         split_of[f] = s
         counts[s][c] += 1
-        if g and len(fixed_groups.get(g, ())) <= 1:
-            group_split[g] = s  # later flexible families of this group follow it
+        if g and g not in fixed_groups:
+            group_split.setdefault(g, s)  # later flexible families of this group follow the first one
     for f in flexible:
         split_of.setdefault(f, 'train')  # unusable flexible families: train (they add no checkpoints)
     table(split_of, usable, 'After')
