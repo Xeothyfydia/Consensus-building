@@ -167,3 +167,37 @@ Caveats:
 - Facts were gathered by a model with web access. FEC's API hit a rate limit, so most cash figures come from Wikipedia tables citing FEC. Rating dates are often table "as of" dates, and some poll release dates are upper bounds.
 
 Verdict: state facts do not help on midterm races and should not be used there. Outside the midterms they show a small, fragile gain on political questions that is worth retesting on fresh rows before relying on it.
+
+### Retest on fresh rows
+
+To check whether the non-midterm gain holds, 145 fresh rows were picked and the pass rule was written down before any facts were gathered (`checkpoints/select_fresh_checkpoints.py`). For each of the 142 non-midterm, non-numeric events, one other checkpoint was drawn at random (seed 11): at least 5 timeline entries, at least 14 days from the checkpoint used before, and for validation and test events at least 7 days from the original 250-question cutoff. That gave 135 rows; 10 more came from non-midterm, non-numeric events never used before. Facts were gathered the same way (1,092 facts) and forecasters ran blind, one row at a time in date order, with forecasts frozen in git (`checkpoints/forecasts/state_facts_fresh.jsonl`) before scoring.
+
+Pass rule, fixed in advance: state facts beat the crowd on all 145 rows with the event-clustered 95% interval below zero. Secondary: the same on the political rows.
+
+Brier, lower is better (`checkpoints/score_cp_fresh.py`; full output in `checkpoints/results/cp_state_facts_fresh.txt`):
+
+| Slice | Rows | State facts | Crowd | Difference |
+|---|---|---|---|---|
+| **All fresh rows (primary)** | 145 | 0.14374 | 0.14870 | −0.0050 [−0.0108, +0.0003], 97% (family-clustered 97%) |
+| Political (secondary) | 123 | 0.13917 | 0.14222 | −0.0030 [−0.0080, +0.0018], 89% |
+| Nonpolitical | 22 | 0.16928 | 0.18497 | −0.0157 [−0.0431, +0.0027], 94% |
+| Train-split events | 51 | 0.11780 | 0.12693 | −0.0091 [−0.0169, −0.0025], 100% |
+| Validation-split events | 49 | 0.17028 | 0.17425 | −0.0040, 84% |
+| Test-split events | 45 | 0.14425 | 0.14557 | −0.0013, 54% |
+| New date, same event | 135 | 0.14957 | 0.15227 | −0.0027 [−0.0074, +0.0019], 88% |
+| New event | 10 | 0.06509 | 0.10057 | −0.0355, 100% |
+| Rows moved by 0.05 or more | 30 | 0.09481 | 0.11667 | −0.0219 [−0.0460, −0.0002], 98% |
+
+Forecasters kept the crowd price on 74 rows, moved up on 35 and down on 36 (mean move 0.026). 51 of the 71 moves pointed toward the outcome. By family: Iran–Israel −0.0115 (18 rows), US monetary policy −0.0039 (9), Russia–Ukraine −0.0036 (19), Canada −0.0026 (15), Brazil +0.0023 (26), Germany +0.0021 (5).
+
+Robustness: dropping the single best row cuts the gain to −0.0032, dropping the best 5 to −0.0006, and dropping the best 10 turns it positive (+0.0013).
+
+Pooled with the first 142 rows (287 rows, 152 events; descriptive only, since most events appear in both sets): −0.0044 [−0.0087, −0.0003], 98%; political 247 rows −0.0042, 98%.
+
+Caveats:
+
+- Some poll dates are the date of the Wikipedia revision that first listed the poll, not the poll's release date. A few reused facts cite a Wikipedia revision dated after the cutoff although the fact itself is dated before it (f011, f020, f054, f110).
+- f076 includes the first-round count published on election night, before the cutoff.
+- Facts for f007, f035 and f132 depend on how the question is read. Nine rows have only a few thin facts.
+
+Verdict: the pre-registered test narrowly missed. State facts again came out slightly better than the crowd (97% of resamples), so the direction held, but the interval touches zero. The political gain seen in the first run did not hold up on fresh rows (89%, interval well across zero), and the gain sits in a handful of rows and is close to zero on test-split events. State facts outside the midterms are at best a small help and are not strong enough to rely on or to feed the teacher model.
