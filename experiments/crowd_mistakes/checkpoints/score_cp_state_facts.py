@@ -25,6 +25,7 @@ SF = {}
 for p in sys.argv[2:]:
     SF.update({r["id"]: float(r["probability"]) for r in jl(p)})
 P = {r["id"]: r for r in jl(HERE / "results" / "cp_predictions.jsonl")}
+DOM = {r["id"]: r.get("domain") for r in jl(HERE / "checkpoint_rows.jsonl")}
 lines = []
 
 
@@ -65,6 +66,10 @@ say(f"behaviour: kept at crowd {int((abs(sh) < 0.005).sum())}, up {int((sh >= 0.
 slices = {"covered rows": cov,
           "covered, us-midterms-2026": [i for i in cov if P[i]["family"] == "us-midterms-2026"],
           "covered, other families": [i for i in cov if P[i]["family"] != "us-midterms-2026"],
+          "covered, other families, political": [i for i in cov if P[i]["family"] != "us-midterms-2026"
+                                                  and DOM[i] == "political"],
+          "covered, other families, nonpolitical": [i for i in cov if P[i]["family"] != "us-midterms-2026"
+                                                     and DOM[i] != "political"],
           "covered, moved off crowd": [i for i in cov if abs(SF[i] - P[i]["crowd"]) >= 0.005],
           "covered, moved >= 0.05": [i for i in cov if abs(SF[i] - P[i]["crowd"]) >= 0.05]}
 for nm, ids in slices.items():
@@ -79,6 +84,12 @@ allids = sorted(P)
 cmp("composite vs crowd", allids, comp, crowd)
 cmp("composite vs hard-numbers-else-crowd", allids, comp, hn_else_crowd)
 cmp("composite vs combo_2_3_4", allids, comp, mix)
+if any(P[i]["family"] == "us-midterms-2026" for i in SF):
+    comp_nm = lambda i: SF[i] if i in SF and P[i]["family"] != "us-midterms-2026" else hn_else_crowd(i)
+    say("\n=== all 349 rows: composite without midterm state facts (crowd kept on midterm rows)")
+    cmp("composite-no-midterms vs crowd", allids, comp_nm, crowd)
+    cmp("composite-no-midterms vs hard-numbers-else-crowd", allids, comp_nm, hn_else_crowd)
+    cmp("composite-no-midterms vs combo_2_3_4", allids, comp_nm, mix)
 # direction check on rows that moved
 mv = [i for i in cov if abs(SF[i] - P[i]["crowd"]) >= 0.005]
 if mv:

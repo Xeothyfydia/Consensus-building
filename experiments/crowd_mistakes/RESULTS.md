@@ -128,3 +128,42 @@ Caveats:
 - Only 17 numeric events (84 rows), 6 of them from the 250-question test families. Event-clustered intervals exclude zero, but this is still a small base.
 - 125 of the 181 new events are US midterm races, which carry most of the non-numeric rows.
 - Hard numbers were gathered by a model with web access, with dates checked against each cutoff. A data point dated before the cutoff can still be described with some hindsight in its note.
+
+## State facts for the non-numeric rows
+
+Hard numbers only exist for numeric questions. To try to help the other 265 checkpoint rows, a model with web access on the user's PC gathered dated "state facts" for each row: polls, race ratings, FEC cash figures, candidate filings and withdrawals, official schedules, and diplomatic or battlefield facts. Every fact carries a publication date, and only facts published before the row's cutoff were kept (notes were always dropped). This gave 2,314 facts: 1,064 for the 123 US midterm rows and 1,250 for the 142 other rows. The same blinded setup was used (one row at a time, in date order, forecasts frozen in git before scoring). The midterm rows were run first as a pilot, then the other 142.
+
+Brier, lower is better (`checkpoints/score_cp_state_facts.py`; full output in `checkpoints/results/cp_state_facts_all.txt` and `cp_state_facts_rest.txt`). Brackets are 95% event-clustered intervals; the percentage is the share of resamples where state facts win.
+
+| Slice | Rows | State facts | Crowd | Difference |
+|---|---|---|---|---|
+| US midterms | 123 | 0.14014 | 0.13045 | +0.0097 [+0.0046, +0.0148], 0% |
+| Other rows | 142 | 0.14968 | 0.15353 | −0.0039 [−0.0091, +0.0014], 93% |
+| Other rows, political | 124 | 0.14786 | 0.15315 | −0.0053 [−0.0105, −0.0002], 98% (family-clustered 98%) |
+| Other rows, nonpolitical | 18 | 0.16221 | 0.15616 | +0.0060, 33% |
+| All 265 | 265 | 0.14525 | 0.14282 | +0.0024, 10% |
+
+Over all 349 rows:
+
+| Rule | Brier | vs crowd | vs hard numbers else crowd |
+|---|---|---|---|
+| Crowd | 0.17304 | | |
+| Hard numbers where present, else crowd | 0.16345 | −0.0096, 100% | |
+| State facts on all 265 rows, hard numbers on numeric rows, else crowd | 0.16530 | −0.0077, 97% | +0.0018, 10% |
+| State facts on the 142 non-midterm rows only, hard numbers, else crowd | 0.16188 | −0.0112, 100% | −0.0016 [−0.0037, +0.0006], 93% |
+
+What this shows:
+
+- On the midterms, state facts clearly hurt. Ratings, partisan lean and cash pushed forecasters toward Republicans in a year that broke Democratic. 33 Republican-ward moves cost +0.034 each; only 40 of 77 moves pointed toward the outcome.
+- On the other 142 rows, state facts beat the crowd modestly (93%), and on the 124 political rows among them the interval just excludes zero. 55 of 75 moves pointed toward the outcome. The gain is spread across Brazil (32 rows, −0.0066), Canada (15, −0.0105) and US monetary policy (9, −0.0116); Russia–Ukraine and Iran–Israel are flat.
+- Adding the non-midterm state facts to the hard-numbers rule gives the best Brier on the checkpoint set so far (0.16188), but its edge over hard numbers alone is not significant (93%).
+
+Caveats:
+
+- The gain on the 124 political rows is fragile. Dropping the single best row cuts it from −0.0053 to −0.0040; dropping the best 10 removes it (+0.0003). The largest single gain is one row (k238, "no one leaves the Trump Cabinet before 2027").
+- By split, the gain is −0.0083 on 54 validation-event rows, −0.0049 on 34 train rows and only −0.0012 on 36 test rows.
+- Leaving the midterms out is a choice made after seeing the pilot. The 142-row arm was run and frozen separately, but "use state facts except on midterms" has not been tested on fresh rows.
+- Several slices were checked, so the one interval that excludes zero should be read with that in mind.
+- Facts were gathered by a model with web access. FEC's API hit a rate limit, so most cash figures come from Wikipedia tables citing FEC. Rating dates are often table "as of" dates, and some poll release dates are upper bounds.
+
+Verdict: state facts do not help on midterm races and should not be used there. Outside the midterms they show a small, fragile gain on political questions that is worth retesting on fresh rows before relying on it.
