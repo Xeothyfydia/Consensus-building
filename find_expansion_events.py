@@ -187,6 +187,113 @@ POLYMARKET = {
     'bank-of-colombia-decision-in-march': ('colombia-banrep-2026-03-rate-decision', 'nonpolitical', []),
     'central-bank-of-colombia-decision-in-april': ('colombia-banrep-2026-04-rate-decision', 'nonpolitical', []),
 }
+# Batch 2 (Dec 3 2026, to even out the category mix across splits; see balance_splits.py). Events whose
+# family already exists join that family's split, now including validation and test. Events of new
+# families get split 'unassigned'; balance_splits.py assigns them after the build, by category only.
+POLYMARKET_BATCH2 = {
+    # central banks with good BIS speech coverage
+    'ecb-interest-rates-june-2026': ('ecb-june-11-2026-policy-decision', 'nonpolitical', []),
+    'ecb-interest-rates-october-2026-20260723225848778': ('target:eaf87bf16da1d36d', 'nonpolitical', []),
+    'bank-of-japan-decision-in-april': ('monetary-policy-2026:bank of japan', 'nonpolitical', []),
+    'bank-of-japan-decision-in-june': ('monetary-policy-2026:bank of japan', 'nonpolitical', []),
+    'bank-of-japan-decision-in-july-659': ('monetary-policy-2026:bank of japan', 'nonpolitical', []),
+    'bank-of-england-decision-in-november-20260730150602252': ('bank-of-england-november-2026-decision',
+                                                               'nonpolitical', []),
+    'bank-of-england-decision-in-july': ('bank-of-england-july-2026-decision', 'nonpolitical', []),
+    'bank-of-canada-decision-in-october-20260715203359314': ('bank-of-canada-october-28-2026-rate-decision',
+                                                             'nonpolitical', []),
+    'bank-of-canada-decision-in-june': ('bank-of-canada-june-10-2026-rate-decision', 'nonpolitical', []),
+    'reserve-bank-of-australia-decision-in-november': ('rba-november-2026-decision', 'nonpolitical', []),
+    'reserve-bank-of-australia-decision-in-may': ('rba-may-2026-decision', 'nonpolitical', []),
+    'reserve-bank-of-australia-decision-in-june': ('rba-june-2026-decision', 'nonpolitical', []),
+    'reserve-bank-of-india-decision-in-april': ('reserve-bank-of-india-2026-04-08-rate-decision', 'nonpolitical', []),
+    'bank-of-korea-decision-in-february': ('bank-of-korea-2026-02-26-rate-decision', 'nonpolitical', []),
+    'bank-of-israel-decision-in-march': ('bank-of-israel-2026-03-30-rate-decision', 'nonpolitical', []),
+    'bank-of-israel-decision-in-may': ('bank-of-israel-2026-05-25-rate-decision', 'nonpolitical', []),
+    # GDP releases: central-bank speeches of that economy plus the economy's Wikipedia page
+    'us-gdp-growth-in-q1-2026': ('us-gdp-2026-h1', 'nonpolitical', T('Economy of the United States')),
+    'us-gdp-growth-in-q2-2026': ('us-gdp-2026-h1', 'nonpolitical', T('Economy of the United States')),
+    'us-gdp-growth-in-q3-2026-20260730144539767': ('us-real-gdp-q3-2026', 'nonpolitical',
+                                                   T('Economy of the United States')),
+    'uk-gdp-growth-in-q1-2026-675': ('uk-gdp-2026', 'nonpolitical', T('Economy of the United Kingdom')),
+    'uk-gdp-growth-in-q2-2026-qoq': ('uk-gdp-2026', 'nonpolitical', T('Economy of the United Kingdom')),
+    'uk-gdp-growth-in-q3-2026-qoq-20260813112748100': ('uk-gdp-2026', 'nonpolitical',
+                                                       T('Economy of the United Kingdom')),
+    'germany-gdp-growth-in-q1-2026': ('germany-gdp-2026', 'nonpolitical', T('Economy of Germany')),
+    'germany-gdp-growth-in-q2-2026': ('germany-gdp-2026', 'nonpolitical', T('Economy of Germany')),
+    'germany-gdp-growth-in-q3-2026': ('germany-gdp-2026', 'nonpolitical', T('Economy of Germany')),
+    'eurozone-gdp-growth-in-q2-2026': ('eurozone-gdp-2026', 'nonpolitical', T('Economy of the European Union')),
+    'eurozone-gdp-growth-in-q3-2026': ('eurozone-gdp-2026', 'nonpolitical', T('Economy of the European Union')),
+    'japan-gdp-growth-in-q2-2026-qoq-annualized': ('japan-gdp-2026', 'nonpolitical', T('Economy of Japan')),
+    'japan-gdp-growth-in-q3-2026-qoq-annualized': ('japan-gdp-2026', 'nonpolitical', T('Economy of Japan')),
+    'how-much-revenue-will-the-us-raise-from-tariffs-in-2025': ('us-tariff-revenue-2025', 'nonpolitical',
+        T('Tariffs in the second Trump administration')),
+    'will-tariffs-generate-250b-in-2025': ('us-tariff-revenue-2025', 'nonpolitical',
+        T('Tariffs in the second Trump administration')),
+    'us-recession-in-2025': ('us-recession-2025', 'nonpolitical', T('Economy of the United States')),
+    # markets
+    'largest-company-end-of-march-588': ('largest-company-march-2026', 'nonpolitical',
+        T('List of public corporations by market capitalization', 'Nvidia')),
+    'largest-company-end-of-june-712': ('nvidia-market-cap-june-2026', 'nonpolitical',
+        T('List of public corporations by market capitalization', 'Nvidia')),
+    'largest-company-end-of-september-1785358369147': ('global-equity-cap-ranking-september-2026', 'nonpolitical',
+        T('List of public corporations by market capitalization', 'Nvidia')),
+    'richest-person-on-march-31': ('richest-person-march-2026', 'nonpolitical',
+        T("The World's Billionaires", 'Elon Musk')),
+    'what-will-gpu-rental-prices-h100-hit-by-april-30-967': ('gpu-rental-prices-2026', 'nonpolitical',
+        T('Nvidia', 'Hopper (microarchitecture)')),
+    # geopolitics
+    'thailand-strikes-cambodia-by-966': ('thailand-cambodia-conflict-2026', 'political',
+        S('Cambodia Thailand border conflict')),
+    'thailand-x-cambodia-military-engagement-by-832': ('thailand-cambodia-conflict-2026', 'political',
+        S('Cambodia Thailand border conflict')),
+    'will-trump-visit-china-by': ('us-china-xi-state-visit-september-2026', 'political',
+        T('China–United States relations')),
+    '100-tariff-on-canada-in-effect-by-june-30': ('us-canada-bilateral-tariff-agreement-september-2026',
+        'political', T('Canada–United States trade war')),
+    'which-countries-will-join-the-board-of-peace-by-march-31': ('gaza-board-of-peace-2026', 'political',
+        S('Board of Peace Gaza')),
+    'will-a-new-country-join-the-abraham-accords-by-march-31': ('abraham-accords-expansion-2026', 'political',
+        T('Abraham Accords')),
+    'us-strike-on-nigeria-by': ('us-nigeria-strikes-2026', 'political', S('United States strikes Nigeria 2025')),
+    # government and politics
+    'will-marine-le-pen-win-her-appeal-to-lift-ineligibility-ban': ('marine-le-pen-eligibility-july-2026',
+        'political', T('Marine Le Pen')),
+    'aleksandar-vui-out-as-serbian-president-by': ('serbia-elections-2026', 'political',
+        T('Aleksandar Vučić', '2024–present Serbian anti-corruption protests')),
+    'will-ilhan-omar-resign-by-march-31': ('ilhan-omar-house-vote-after-raid-2026', 'political', T('Ilhan Omar')),
+    'will-netanyahu-be-pardoned-by-february-28': ('netanyahu-trial-pardon-2026', 'political',
+        T('Trial of Benjamin Netanyahu')),
+    'will-nancy-pelosi-announce-her-retirement-by': ('pelosi-retirement-2026', 'political', T('Nancy Pelosi')),
+    'save-america-act-becomes-law-by': ('save-america-act-2026', 'political', S('SAVE Act voter citizenship')),
+    'will-trump-be-impeached-by-june-30': ('trump-impeachment-2026', 'political',
+        S('Efforts to impeach Donald Trump second term')),
+    'federal-gas-tax-suspended-by': ('federal-gas-tax-holiday-2026', 'political', S('Federal gas tax holiday')),
+    'jones-act-domestic-shipping-requirements-removed-by-june-30': ('jones-act-waiver-2026', 'political',
+        T('Merchant Marine Act of 1920')),
+    # culture
+    'melodifestivalen-2026-winner': ('melodifestivalen-2026', 'nonpolitical', T('Melodifestivalen 2026')),
+    'sanremo-2026-winner': ('sanremo-2026', 'nonpolitical', T('Sanremo Music Festival 2026')),
+    'the-actor-awards-winner-best-actor-film': ('actor-awards-2026', 'nonpolitical', S('32nd Actor Awards')),
+    'the-actor-awards-winner-best-actress-film': ('actor-awards-2026', 'nonpolitical', S('32nd Actor Awards')),
+    'highest-domestically-grossing-april-film-on-may-31': ('us-box-office-spring-2026', 'nonpolitical',
+        T('2026 in American films', 'List of 2026 box office number-one films in the United States')),
+    # companies and technology
+    'tim-cook-out-as-apple-ceo-by-march-31': ('apple-ceo-succession-2026', 'nonpolitical', T('Tim Cook', 'Apple Inc.')),
+    'will-new-glenn-flight-3-launch-by': ('new-glenn-flight-3-2026', 'nonpolitical', T('New Glenn')),
+    'spacex-starship-flight-test-11': ('spacex-starship-flight-15-2026', 'nonpolitical', T('SpaceX Starship')),
+    # elections (new families; the balancing step will mostly send these to train)
+    'cyprus-house-of-representatives-election-winner': ('cyprus-legislative-election-2026', 'political',
+        T('2026 Cypriot legislative election')),
+    'ethiopia-parliamentary-election-winner': ('ethiopia-general-election-2026', 'political',
+        T('2026 Ethiopian general election')),
+    'puducherry-legislative-assembly-election-winner': ('puducherry-election-2026', 'political',
+        T('2026 Puducherry Legislative Assembly election')),
+    'which-coalition-will-form-the-next-dutch-government': ('netherlands-government-formation-2026', 'political',
+        S('2025 Dutch cabinet formation')),
+    'farrer-by-election-winner': ('farrer-by-election-2026', 'political', S('2026 Farrer by-election')),
+    'newark-mayoral-election': ('newark-mayoral-election-2026', 'political', S('2026 Newark mayoral election')),
+}
 # BIS byline regex per central bank, for new central-bank families (official_sources.json)
 BIS_MATCH = {
     'ecb-': 'European Central Bank|\\bECB\\b', 'bank-of-england-': 'Bank of England',
@@ -194,7 +301,13 @@ BIS_MATCH = {
     'Bank of Russia|Central Bank of the Russian Federation', 'bank-of-korea-': 'Bank of Korea',
     'colombia-banrep-': 'Central Bank of Colombia|Banco de la Rep[uú]blica',
     'banxico-': 'Bank of Mexico|Banco de M[eé]xico|Banxico',
+    'reserve-bank-of-india-': 'Reserve Bank of India', 'bank-of-israel-': 'Bank of Israel',
+    'rba-': 'Reserve Bank of Australia', 'bank-of-canada-': 'Bank of Canada',
+    'uk-gdp-': 'Bank of England', 'germany-gdp-': 'Deutsche Bundesbank|European Central Bank',
+    'eurozone-gdp-': 'European Central Bank|\\bECB\\b', 'japan-gdp-': 'Bank of Japan',
 }
+# GDP and Fed-linked families also take Fed releases and Fed speeches
+FED_LINKED = ('us-gdp-', 'us-real-gdp-', 'us-recession-')
 
 
 def existing_families():
@@ -252,6 +365,8 @@ def best_market(ev, split, family, domain, anchors):
 
 
 def main():
+    import sys
+    batch2 = '--batch2' in sys.argv
     fam_split = existing_families()
     taken = set()
     for split in ('train', 'validation', 'test'):
@@ -259,9 +374,16 @@ def main():
             taken.add(json.loads(l)['event_key'])
     taken |= {e['event_key'] for e in json.load(open(DIR / 'validation_extension.json'))['events']}
     chosen, labels, per_family, log = [], {}, {}, []
-    for slug, (family, domain, anchors) in POLYMARKET.items():
-        split = fam_split.get(family, 'train')
-        if split != 'train':
+    if batch2:  # append to batch 1
+        chosen = json.load(open(DIR / 'expansion_events.json'))['events']
+        labels = json.load(open(DIR / 'expansion_labels_DO_NOT_PROMPT.json'))
+        taken |= {e['event_key'] for e in chosen}
+        for e in chosen:
+            per_family[e['family']] = per_family.get(e['family'], 0) + 1
+            fam_split.setdefault(e['family'], e['split'])
+    for slug, (family, domain, anchors) in (POLYMARKET_BATCH2 if batch2 else POLYMARKET).items():
+        split = fam_split.get(family, 'unassigned' if batch2 else 'train')
+        if split != 'train' and not batch2:
             log.append((slug, f'skipped: family {family} is in {split}'))
             continue
         if per_family.get(family, 0) >= MAX_PER_FAMILY:
@@ -290,7 +412,10 @@ def main():
     # official-release mapping for new central-bank families
     src = json.load(open(DIR / 'official_sources.json'))
     for e in chosen:
-        if e['anchors'] or e['family'] in src['map']:
+        if e['family'] in src['map']:
+            continue
+        if e['family'].startswith(FED_LINKED):
+            src['map'][e['family']] = {'sources': ['fed', 'bis'], 'match': {'bis': 'Federal Reserve|FOMC'}}
             continue
         for prefix, rx in BIS_MATCH.items():
             if e['family'].startswith(prefix):
