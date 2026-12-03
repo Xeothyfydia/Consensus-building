@@ -69,3 +69,14 @@ Most nonpolitical events (central-bank decisions, CPI, PCE, payrolls) have no us
 `bls`, `bea` and `bis` need a machine that reaches web.archive.org and bis.org (the JupyterLab server). `official_sources.json` maps families to sources, release kinds and a byline regex; the builder merges these sentences into those events (including events with no Wikipedia anchor) under the same 24-hour lag, hindsight, future-date and near-duplicate filters.
 
 Result: train nonpolitical events with at least 3 checkpoints of 5+ entries went from 9 to 54 (36 families), test nonpolitical from 10 to 13; 320 usable events and 1,553 usable checkpoints overall. Still thin: Reserve Bank of New Zealand, Bank of Mexico, Bank of Israel and Banco Central do Brasil (few speeches on BIS), Rocket Lab, Lemonade, China oil inventories, gasoline and crypto price questions. Validation has a single nonpolitical event.
+
+## Validation extension: nonpolitical events from new families (Dec 3 2026)
+
+The single-cutoff validation questions in nonpolitical domains are mostly weekly markets that are too short to carry checkpoints. `find_validation_extension.py` adds long-running Polymarket events on subjects that have no family in any split (space launches, AI model releases, IPOs, mergers, game releases, prizes, two central-bank decisions). These events are used only in the multi-checkpoint validation split; the single-cutoff train/validation/test sets and the epoch-2 follow-up set are unchanged.
+
+- One market per event: the one whose crowd price at the middle checkpoint is nearest 0.5.
+- The decisive bound is the earlier of the market's end date and close time, moved back to the first day from which every daily price stays at or below 0.03 or at or above 0.97.
+- `validation_extension.json` holds the events (anchors, checkpoints, resolution rules). Outcomes are in `validation_extension_labels_DO_NOT_PROMPT.json` and must never go into a prompt.
+- Wikipedia diffs for the anchors were fetched on the server into `work/multi_checkpoint/wiki_diffs_v2`; the builder appends these events with `--set full`.
+
+Result: 26 events from 26 families were built and 18 are usable (at least 3 checkpoints with 5+ entries), so validation nonpolitical went from 1 usable event to 18 usable events in 18 families, with 78 checkpoints with 5+ entries. 7 of the 18 resolved Yes; crowd Brier on those 78 checkpoints is 0.1317. Not usable because their Wikipedia pages say little before the market ends: DeepSeek V4, Kimi K3, US bank failures, Glencore and Rio Tinto, Bank of Russia April decision, Veo 4, Apple TV hardware, Meta Mango. Usable events overall: 338 (train 216, validation 72, test 50).
