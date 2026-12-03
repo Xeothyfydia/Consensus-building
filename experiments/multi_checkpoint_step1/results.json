@@ -1,0 +1,908 @@
+{
+ "usable": {
+  "label": "usable events (320 / 1,553 checkpoints)",
+  "cv": {
+   "crowd": {
+    "overall": 0.16597778682648404,
+    "political": 0.15151751096351732,
+    "nonpolitical": 0.2290718068163265,
+    "event_weighted": 0.16714614912839507,
+    "family_weighted": 0.1995413308062775,
+    "by_position": {
+     "first": 0.19107278962962962,
+     "middle": 0.16770757658914728,
+     "last": 0.13592405337037036
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   },
+   "platt": {
+    "overall": 0.16598432926645218,
+    "political": 0.15152509009744675,
+    "nonpolitical": 0.22907382588550024,
+    "event_weighted": 0.1671529741657176,
+    "family_weighted": 0.19956907781425406,
+    "by_position": {
+     "first": 0.1910775563616786,
+     "middle": 0.16771447069854778,
+     "last": 0.1359313633992183
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   },
+   "horizon_platt": {
+    "overall": 0.1656080256846583,
+    "political": 0.15208818848654218,
+    "nonpolitical": 0.22459866227562209,
+    "event_weighted": 0.1667398351527031,
+    "family_weighted": 0.19724557210554497,
+    "by_position": {
+     "first": 0.1906704037394779,
+     "middle": 0.16733058937944634,
+     "last": 0.13560763170477966
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   },
+   "path_no_horizon": {
+    "overall": 0.16614459656878924,
+    "political": 0.15153976938183564,
+    "nonpolitical": 0.22986933233553788,
+    "event_weighted": 0.16733379846368865,
+    "family_weighted": 0.2001026388544959,
+    "by_position": {
+     "first": 0.19126425925051785,
+     "middle": 0.16786219605881636,
+     "last": 0.13610114868231624
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   },
+   "path_full": {
+    "overall": 0.16609882354733477,
+    "political": 0.15153709508822852,
+    "nonpolitical": 0.22963550813012895,
+    "event_weighted": 0.16728545790325627,
+    "family_weighted": 0.199935132085458,
+    "by_position": {
+     "first": 0.19122130644152113,
+     "middle": 0.1678209440981177,
+     "last": 0.13603959507423735
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   },
+   "horizon_only_leak_check": {
+    "overall": 0.2501126803101902,
+    "political": 0.25010725471468087,
+    "nonpolitical": 0.25013635362284126,
+    "event_weighted": 0.25011548682399937,
+    "family_weighted": 0.25019003084220265,
+    "by_position": {
+     "first": 0.2500976509385556,
+     "middle": 0.25010812729430343,
+     "last": 0.25014076166070026
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   },
+   "gbm_depth2": {
+    "overall": 0.1780317441474408,
+    "political": 0.1658138812559498,
+    "nonpolitical": 0.23134152141684447,
+    "event_weighted": 0.17918048792342278,
+    "family_weighted": 0.20531160406637006,
+    "by_position": {
+     "first": 0.20457860263715452,
+     "middle": 0.17782891200643142,
+     "last": 0.15206633779528744
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   },
+   "base_rate_only": {
+    "overall": 0.25300953444560204,
+    "political": 0.2530234968878197,
+    "nonpolitical": 0.2529486126058848,
+    "event_weighted": 0.2530852686934291,
+    "family_weighted": 0.2545969709421028,
+    "by_position": {
+     "first": 0.25308526869342907,
+     "middle": 0.25295669659828085,
+     "last": 0.25308526869342907
+    },
+    "n_checkpoints": 1314,
+    "n_events": 270,
+    "n_families": 59
+   }
+  },
+  "test": {
+   "crowd": {
+    "overall": 0.18726954811715482,
+    "political": 0.17591205833333337,
+    "nonpolitical": 0.22191951694915255,
+    "event_weighted": 0.19135194824999996,
+    "family_weighted": 0.2194858343489583,
+    "by_position": {
+     "first": 0.202228925,
+     "middle": 0.18996778057553956,
+     "last": 0.164809085
+    },
+    "n_checkpoints": 239,
+    "n_events": 50,
+    "n_families": 32
+   },
+   "platt": {
+    "overall": 0.1872322621545384,
+    "political": 0.1759163594305971,
+    "nonpolitical": 0.22175535521063047,
+    "event_weighted": 0.19130948770687906,
+    "family_weighted": 0.2193867154504566,
+    "by_position": {
+     "first": 0.20216660613456344,
+     "middle": 0.18994499363876252,
+     "last": 0.1647565246483704
+    },
+    "n_checkpoints": 239,
+    "n_events": 50,
+    "n_families": 32
+   },
+   "horizon_platt": {
+    "overall": 0.18537905188251386,
+    "political": 0.1767113525919096,
+    "nonpolitical": 0.21182288022673015,
+    "event_weighted": 0.1890385062998149,
+    "family_weighted": 0.2132193140910642,
+    "by_position": {
+     "first": 0.19745408131983425,
+     "middle": 0.18877852856943114,
+     "last": 0.16385347725556337
+    },
+    "n_checkpoints": 239,
+    "n_events": 50,
+    "n_families": 32
+   },
+   "path_no_horizon": {
+    "overall": 0.18721338445435687,
+    "political": 0.17578499301806866,
+    "nonpolitical": 0.2220796634125242,
+    "event_weighted": 0.1912505298633781,
+    "family_weighted": 0.21906514770037333,
+    "by_position": {
+     "first": 0.20199964713916793,
+     "middle": 0.18992902846418871,
+     "last": 0.16487763142221323
+    },
+    "n_checkpoints": 239,
+    "n_events": 50,
+    "n_families": 32
+   },
+   "path_full": {
+    "overall": 0.18713264003959254,
+    "political": 0.17580539295125627,
+    "nonpolitical": 0.22169034302095741,
+    "event_weighted": 0.19115671320670363,
+    "family_weighted": 0.21882316823996778,
+    "by_position": {
+     "first": 0.20181995803734676,
+     "middle": 0.18987569363023102,
+     "last": 0.16481963305986336
+    },
+    "n_checkpoints": 239,
+    "n_events": 50,
+    "n_families": 32
+   },
+   "horizon_only_leak_check": {
+    "overall": 0.2499920413061391,
+    "political": 0.25000968584565586,
+    "nonpolitical": 0.24993821050761356,
+    "event_weighted": 0.2499855227435739,
+    "family_weighted": 0.24999007145252375,
+    "by_position": {
+     "first": 0.25000167569813236,
+     "middle": 0.24999961508058094,
+     "last": 0.24996135182119775
+    },
+    "n_checkpoints": 239,
+    "n_events": 50,
+    "n_families": 32
+   },
+   "gbm_depth2": {
+    "overall": 0.19546436377472254,
+    "political": 0.1904396578194511,
+    "nonpolitical": 0.21079397516368614,
+    "event_weighted": 0.19843811676623074,
+    "family_weighted": 0.21649575200921092,
+    "by_position": {
+     "first": 0.20602616085734204,
+     "middle": 0.197596839079635,
+     "last": 0.17897428534444643
+    },
+    "n_checkpoints": 239,
+    "n_events": 50,
+    "n_families": 32
+   }
+  },
+  "chosen_lambda": {
+   "platt": 10000,
+   "horizon_platt": 300,
+   "path_no_horizon": 10000,
+   "path_full": 10000,
+   "horizon_only_leak_check": 10000
+  },
+  "coefficients": {
+   "platt": {
+    "const": 0.0004,
+    "L": -0.006
+   },
+   "horizon_platt": {
+    "const": 0.0236,
+    "L": -0.1227,
+    "h": 0.1062,
+    "L*h": -0.129
+   },
+   "path_no_horizon": {
+    "const": 0.0003,
+    "L": -0.006,
+    "d_prev": -0.0034,
+    "d_first": -0.0049,
+    "vol": -0.0013,
+    "first": 0.0017,
+    "kalshi": 0.0028,
+    "manifold": 0.0022,
+    "political": -0.0031,
+    "L*political": -0.0011,
+    "log_entries": -0.0046,
+    "log_new_entries": -0.002,
+    "stale_days": -0.0004
+   },
+   "path_full": {
+    "const": 0.0003,
+    "L": -0.006,
+    "h": 0.0056,
+    "L*h": -0.0061,
+    "d_prev": -0.0034,
+    "d_first": -0.0049,
+    "vol": -0.0012,
+    "first": 0.0016,
+    "kalshi": 0.0028,
+    "manifold": 0.0022,
+    "political": -0.0031,
+    "L*political": -0.0011,
+    "log_entries": -0.0046,
+    "log_new_entries": -0.002,
+    "stale_days": -0.0004
+   },
+   "horizon_only_leak_check": {
+    "const": 0.001,
+    "h": -0.0009
+   }
+  },
+  "bootstrap": {
+   "platt": {
+    "test_vs_crowd": {
+     "diff": -4.246054312089853e-05,
+     "ci95": [
+      -0.0002075560443396708,
+      5.899853026883483e-05
+     ],
+     "share_a_better": 0.7665
+    },
+    "test_vs_platt": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_a_better": 0.0
+    },
+    "cv_vs_crowd": {
+     "diff": 6.825037322525595e-06,
+     "ci95": [
+      -2.830002220431449e-05,
+      6.7695664948045e-05
+     ],
+     "share_a_better": 0.3385
+    }
+   },
+   "horizon_platt": {
+    "test_vs_crowd": {
+     "diff": -0.002313441950185134,
+     "ci95": [
+      -0.011403485700523996,
+      0.0026534499680275726
+     ],
+     "share_a_better": 0.78125
+    },
+    "test_vs_platt": {
+     "diff": -0.0022709814070642352,
+     "ci95": [
+      -0.011189942129726396,
+      0.002624063371485939
+     ],
+     "share_a_better": 0.78175
+    },
+    "cv_vs_crowd": {
+     "diff": -0.00040631397569195236,
+     "ci95": [
+      -0.0036863955362104713,
+      0.002614112476542914
+     ],
+     "share_a_better": 0.6615
+    }
+   },
+   "path_no_horizon": {
+    "test_vs_crowd": {
+     "diff": -0.00010141838662188319,
+     "ci95": [
+      -0.0008862340625492885,
+      0.00034947948694296477
+     ],
+     "share_a_better": 0.64975
+    },
+    "test_vs_platt": {
+     "diff": -5.895784350098467e-05,
+     "ci95": [
+      -0.0007691588158655068,
+      0.00040705712201973834
+     ],
+     "share_a_better": 0.59775
+    },
+    "cv_vs_crowd": {
+     "diff": 0.00018764933529356686,
+     "ci95": [
+      -2.877083384712671e-06,
+      0.0007199351171318194
+     ],
+     "share_a_better": 0.02725
+    }
+   },
+   "path_full": {
+    "test_vs_crowd": {
+     "diff": -0.00019523504329635574,
+     "ci95": [
+      -0.0010932798637180831,
+      0.0002894794802270262
+     ],
+     "share_a_better": 0.7555
+    },
+    "test_vs_platt": {
+     "diff": -0.00015277450017545718,
+     "ci95": [
+      -0.0009734969370247536,
+      0.0003083823928951481
+     ],
+     "share_a_better": 0.71825
+    },
+    "cv_vs_crowd": {
+     "diff": 0.00013930877486118744,
+     "ci95": [
+      -6.629037097216391e-05,
+      0.0006316858855440049
+     ],
+     "share_a_better": 0.0875
+    }
+   },
+   "horizon_only_leak_check": {
+    "test_vs_crowd": {
+     "diff": 0.05863357449357391,
+     "ci95": [
+      -0.02883610985062314,
+      0.11100276801052991
+     ],
+     "share_a_better": 0.08925
+    },
+    "test_vs_platt": {
+     "diff": 0.05867603503669482,
+     "ci95": [
+      -0.02866091907132464,
+      0.1109433169978976
+     ],
+     "share_a_better": 0.08875
+    },
+    "cv_vs_crowd": {
+     "diff": 0.08296933769560431,
+     "ci95": [
+      0.03394713655467933,
+      0.10815199907817157
+     ],
+     "share_a_better": 0.0005
+    },
+    "cv_vs_base_rate": {
+     "diff": -0.0029697818694297486,
+     "ci95": [
+      -0.006905436995808371,
+      -0.0007642098006871651
+     ],
+     "share_a_better": 0.99975
+    }
+   },
+   "gbm_depth2": {
+    "test_vs_crowd": {
+     "diff": 0.007086168516230762,
+     "ci95": [
+      -0.024510637341057726,
+      0.026359790574000248
+     ],
+     "share_a_better": 0.31225
+    },
+    "test_vs_platt": {
+     "diff": 0.007128629059351661,
+     "ci95": [
+      -0.024366116736052965,
+      0.02637264190407531
+     ],
+     "share_a_better": 0.3105
+    },
+    "cv_vs_crowd": {
+     "diff": 0.012034338795027697,
+     "ci95": [
+      -0.00440034875999023,
+      0.020233085599564063
+     ],
+     "share_a_better": 0.07125
+    }
+   }
+  }
+ },
+ "all": {
+  "label": "all events (420 / 2,037 checkpoints)",
+  "cv": {
+   "crowd": {
+    "overall": 0.15622860591232227,
+    "political": 0.14263583986201886,
+    "nonpolitical": 0.2164126536655949,
+    "event_weighted": 0.15728032391834776,
+    "family_weighted": 0.1927093286981749,
+    "by_position": {
+     "first": 0.18066344798270892,
+     "middle": 0.15822891341046277,
+     "last": 0.12606377636887608
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   },
+   "platt": {
+    "overall": 0.15614743433856904,
+    "political": 0.14318771776829262,
+    "nonpolitical": 0.21352855883140065,
+    "event_weighted": 0.15722739412289355,
+    "family_weighted": 0.19177126678233802,
+    "by_position": {
+     "first": 0.1802872401558777,
+     "middle": 0.15812374555246786,
+     "last": 0.12634637968375187
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   },
+   "horizon_platt": {
+    "overall": 0.15601693775781275,
+    "political": 0.14294479861683662,
+    "nonpolitical": 0.21389583035306708,
+    "event_weighted": 0.15706011748664372,
+    "family_weighted": 0.19124712624252946,
+    "by_position": {
+     "first": 0.18033162344244383,
+     "middle": 0.15803538177372206,
+     "last": 0.1259203115780409
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   },
+   "path_no_horizon": {
+    "overall": 0.15592971998430363,
+    "political": 0.14245867660290215,
+    "nonpolitical": 0.21557482202993009,
+    "event_weighted": 0.1570603471461604,
+    "family_weighted": 0.1914460499943391,
+    "by_position": {
+     "first": 0.17974763718482423,
+     "middle": 0.15790563360492216,
+     "last": 0.1264516928734233
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   },
+   "path_full": {
+    "overall": 0.15576087144552517,
+    "political": 0.14267147083585754,
+    "nonpolitical": 0.21371619182980914,
+    "event_weighted": 0.156960834784072,
+    "family_weighted": 0.1896092094784988,
+    "by_position": {
+     "first": 0.17903863326440003,
+     "middle": 0.15765465652974242,
+     "last": 0.12705826128742279
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   },
+   "horizon_only_leak_check": {
+    "overall": 0.25011779993131467,
+    "political": 0.25022969653876886,
+    "nonpolitical": 0.249622360611493,
+    "event_weighted": 0.2501217130315547,
+    "family_weighted": 0.24989342835677708,
+    "by_position": {
+     "first": 0.25008059769314117,
+     "middle": 0.2501090414706809,
+     "last": 0.25018009124692314
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   },
+   "gbm_depth2": {
+    "overall": 0.16697888645918674,
+    "political": 0.1563363714069115,
+    "nonpolitical": 0.214100247317653,
+    "event_weighted": 0.1681767023275097,
+    "family_weighted": 0.19604755294507992,
+    "by_position": {
+     "first": 0.1879594191013146,
+     "middle": 0.16868830239046953,
+     "last": 0.14110164074589152
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   },
+   "base_rate_only": {
+    "overall": 0.253529377637042,
+    "political": 0.2556373075108667,
+    "nonpolitical": 0.24419619616997887,
+    "event_weighted": 0.2536713762691038,
+    "family_weighted": 0.25004141927721024,
+    "by_position": {
+     "first": 0.2536713762691038,
+     "middle": 0.2534302357349787,
+     "last": 0.2536713762691038
+    },
+    "n_checkpoints": 1688,
+    "n_events": 347,
+    "n_families": 79
+   }
+  },
+  "test": {
+   "crowd": {
+    "overall": 0.20591989971346708,
+    "political": 0.20144386067193676,
+    "nonpolitical": 0.21771612760416667,
+    "event_weighted": 0.20726271352739734,
+    "family_weighted": 0.22375818520833335,
+    "by_position": {
+     "first": 0.2309721267123288,
+     "middle": 0.20920524630541873,
+     "last": 0.17173170890410958
+    },
+    "n_checkpoints": 349,
+    "n_events": 73,
+    "n_families": 52
+   },
+   "platt": {
+    "overall": 0.20131536468025982,
+    "political": 0.1970651907584952,
+    "nonpolitical": 0.21251634386991022,
+    "event_weighted": 0.2025148246986211,
+    "family_weighted": 0.2184190567476324,
+    "by_position": {
+     "first": 0.22456833360389064,
+     "middle": 0.20466278013693173,
+     "last": 0.16875382948670564
+    },
+    "n_checkpoints": 349,
+    "n_events": 73,
+    "n_families": 52
+   },
+   "horizon_platt": {
+    "overall": 0.2034862321675048,
+    "political": 0.19963721641833207,
+    "nonpolitical": 0.21362999242313696,
+    "event_weighted": 0.2047072091473715,
+    "family_weighted": 0.2203655990835282,
+    "by_position": {
+     "first": 0.22589027525499628,
+     "middle": 0.2067674055708293,
+     "last": 0.17195783016391908
+    },
+    "n_checkpoints": 349,
+    "n_events": 73,
+    "n_families": 52
+   },
+   "path_no_horizon": {
+    "overall": 0.20314068376221106,
+    "political": 0.19855858824641726,
+    "nonpolitical": 0.21521641465279262,
+    "event_weighted": 0.20421017976524553,
+    "family_weighted": 0.21900854832662184,
+    "by_position": {
+     "first": 0.22601916944951114,
+     "middle": 0.20652470377101126,
+     "last": 0.17085184106413778
+    },
+    "n_checkpoints": 349,
+    "n_events": 73,
+    "n_families": 52
+   },
+   "path_full": {
+    "overall": 0.1992224102198644,
+    "political": 0.19532746143332883,
+    "nonpolitical": 0.20948722316771343,
+    "event_weighted": 0.19989661736209813,
+    "family_weighted": 0.21176129602296803,
+    "by_position": {
+     "first": 0.21846322494814463,
+     "middle": 0.20242146368861544,
+     "last": 0.17108559748944097
+    },
+    "n_checkpoints": 349,
+    "n_events": 73,
+    "n_families": 52
+   },
+   "horizon_only_leak_check": {
+    "overall": 0.24967688818630354,
+    "political": 0.24974563745677655,
+    "nonpolitical": 0.24949570521307782,
+    "event_weighted": 0.249646124024774,
+    "family_weighted": 0.24960838945176073,
+    "by_position": {
+     "first": 0.24988064839833146,
+     "middle": 0.24974492231289364,
+     "last": 0.249283937183895
+    },
+    "n_checkpoints": 349,
+    "n_events": 73,
+    "n_families": 52
+   },
+   "gbm_depth2": {
+    "overall": 0.197373337715415,
+    "political": 0.20038385898515784,
+    "nonpolitical": 0.1894393597857802,
+    "event_weighted": 0.19751729938698978,
+    "family_weighted": 0.20217172213471066,
+    "by_position": {
+     "first": 0.2150983871391097,
+     "middle": 0.20050005587987768,
+     "last": 0.17095344188917339
+    },
+    "n_checkpoints": 349,
+    "n_events": 73,
+    "n_families": 52
+   }
+  },
+  "chosen_lambda": {
+   "platt": 300,
+   "horizon_platt": 1000,
+   "path_no_horizon": 3000,
+   "path_full": 1000,
+   "horizon_only_leak_check": 10000
+  },
+  "coefficients": {
+   "platt": {
+    "const": 0.0881,
+    "L": -0.1566
+   },
+   "horizon_platt": {
+    "const": 0.0387,
+    "L": -0.0503,
+    "h": 0.0473,
+    "L*h": -0.0548
+   },
+   "path_no_horizon": {
+    "const": 0.0111,
+    "L": -0.0201,
+    "d_prev": -0.0131,
+    "d_first": -0.0209,
+    "vol": -0.0084,
+    "first": 0.0092,
+    "kalshi": 0.0246,
+    "manifold": -0.0084,
+    "political": -0.035,
+    "L*political": -0.0026,
+    "log_entries": -0.0242,
+    "log_new_entries": -0.0123,
+    "stale_days": -0.014
+   },
+   "path_full": {
+    "const": 0.0228,
+    "L": -0.0509,
+    "h": 0.0472,
+    "L*h": -0.0551,
+    "d_prev": -0.0274,
+    "d_first": -0.0489,
+    "vol": -0.0141,
+    "first": 0.0144,
+    "kalshi": 0.0513,
+    "manifold": -0.0209,
+    "political": -0.0758,
+    "L*political": -0.0028,
+    "log_entries": -0.0588,
+    "log_new_entries": -0.0322,
+    "stale_days": -0.0354
+   },
+   "horizon_only_leak_check": {
+    "const": 0.006,
+    "h": -0.005
+   }
+  },
+  "bootstrap": {
+   "platt": {
+    "test_vs_crowd": {
+     "diff": -0.00474788882877619,
+     "ci95": [
+      -0.009304077487814042,
+      -0.0011149071114241414
+     ],
+     "share_a_better": 0.99625
+    },
+    "test_vs_platt": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_a_better": 0.0
+    },
+    "cv_vs_crowd": {
+     "diff": -5.2929795454218005e-05,
+     "ci95": [
+      -0.0018792415182924186,
+      0.0015970152579817044
+     ],
+     "share_a_better": 0.54925
+    }
+   },
+   "horizon_platt": {
+    "test_vs_crowd": {
+     "diff": -0.0025555043800257657,
+     "ci95": [
+      -0.005120531269300156,
+      -0.000694299452728196
+     ],
+     "share_a_better": 0.99825
+    },
+    "test_vs_platt": {
+     "diff": 0.0021923844487504243,
+     "ci95": [
+      -0.0006981624844430974,
+      0.005176730954093903
+     ],
+     "share_a_better": 0.06425
+    },
+    "cv_vs_crowd": {
+     "diff": -0.00022020643170401596,
+     "ci95": [
+      -0.0017829927105349442,
+      0.0008077249914104794
+     ],
+     "share_a_better": 0.7215
+    }
+   },
+   "path_no_horizon": {
+    "test_vs_crowd": {
+     "diff": -0.0030525337621517355,
+     "ci95": [
+      -0.007948354911261642,
+      0.000646888338075659
+     ],
+     "share_a_better": 0.946
+    },
+    "test_vs_platt": {
+     "diff": 0.0016953550666244542,
+     "ci95": [
+      -0.0020006045412301696,
+      0.005125351837571671
+     ],
+     "share_a_better": 0.17925
+    },
+    "cv_vs_crowd": {
+     "diff": -0.00021997677218732646,
+     "ci95": [
+      -0.0020092352626290095,
+      0.001216465521156474
+     ],
+     "share_a_better": 0.67075
+    }
+   },
+   "path_full": {
+    "test_vs_crowd": {
+     "diff": -0.007366096165299136,
+     "ci95": [
+      -0.018455497671305512,
+      0.0004691869664042907
+     ],
+     "share_a_better": 0.9685
+    },
+    "test_vs_platt": {
+     "diff": -0.002618207336522948,
+     "ci95": [
+      -0.011317114177460078,
+      0.003757440763155628
+     ],
+     "share_a_better": 0.78675
+    },
+    "cv_vs_crowd": {
+     "diff": -0.00031948913427574157,
+     "ci95": [
+      -0.004359385529123767,
+      0.00243963986169572
+     ],
+     "share_a_better": 0.61425
+    }
+   },
+   "horizon_only_leak_check": {
+    "test_vs_crowd": {
+     "diff": 0.042383410497376754,
+     "ci95": [
+      -0.022866378513939207,
+      0.09248491739399875
+     ],
+     "share_a_better": 0.106
+    },
+    "test_vs_platt": {
+     "diff": 0.04713129932615295,
+     "ci95": [
+      -0.014918485165617557,
+      0.09446263424383784
+     ],
+     "share_a_better": 0.073
+    },
+    "cv_vs_crowd": {
+     "diff": 0.09284138911320693,
+     "ci95": [
+      0.04104124492235804,
+      0.11474921486213935
+     ],
+     "share_a_better": 0.00075
+    },
+    "cv_vs_base_rate": {
+     "diff": -0.003549663237549097,
+     "ci95": [
+      -0.013040218820878977,
+      0.0015674861235657523
+     ],
+     "share_a_better": 0.88125
+    }
+   },
+   "gbm_depth2": {
+    "test_vs_crowd": {
+     "diff": -0.009745414140407485,
+     "ci95": [
+      -0.03769088224831653,
+      0.009787703900602568
+     ],
+     "share_a_better": 0.8235
+    },
+    "test_vs_platt": {
+     "diff": -0.0049975253116312955,
+     "ci95": [
+      -0.029829773797897727,
+      0.011908807243883825
+     ],
+     "share_a_better": 0.7065
+    },
+    "cv_vs_crowd": {
+     "diff": 0.010896378409161972,
+     "ci95": [
+      -0.004358506625656142,
+      0.017222807160064885
+     ],
+     "share_a_better": 0.07425
+    }
+   }
+  }
+ }
+}
