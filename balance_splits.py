@@ -6,6 +6,10 @@ family to the split whose share of that family's category is furthest below targ
 the family's category, its subject group and whether its timeline is usable (3+ checkpoints with 5+
 entries). It never looks at outcomes, crowd accuracy or model results.
 
+Restrictions (so results other threads already scored stay valid): validation-extension families may stay
+in validation or move to train, never to test; expansion batch 1 families stay in train; only batch 2
+families (split 'unassigned') can go anywhere. Every move is written to split_moves.json.
+
 Targets: each split should have the pooled category shares (over all usable families), with train holding
 about half of the usable families and validation and test about a quarter each.
 Subject groups: a flexible family whose subject group (for example Tesla, OpenAI, the Bank of England)
@@ -123,11 +127,22 @@ def main():
     docs = [json.load(open(p)) for p in files]
     current = dict(fixed)
     flexible = set()
-    for d in docs:
+    allowed = {}
+    for p, d in zip(files, docs):
         for e in d['events']:
             if e['family'] not in fixed:
                 flexible.add(e['family'])
                 current[e['family']] = e['split']
+                # Other threads already scored or tuned on the validation extension (cross-validation over
+                # train+validation) and on expansion batch 1 (as fresh train rows). Those families must not
+                # move into test (or batch 1 out of train), so earlier results stay valid.
+                if p.name == 'validation_extension.json':
+                    ok = {'validation', 'train'}
+                elif e.get('batch', 1) == 1:
+                    ok = {'train'}
+                else:
+                    ok = set(SPLITS)
+                allowed[e['family']] = allowed.get(e['family'], ok) & ok
     usable = usable_families()
     table(current, usable, 'Before')
 
@@ -149,12 +164,15 @@ def main():
     order = sorted((f for f in flexible if f in usable), key=lambda f: (pooled[category(f)], f))
     for f in order:
         c, g = category(f), group(f)
-        if g and g in group_split:
+        options = [x for x in SPLITS if x in allowed[f]]
+        if g and g in group_split and group_split[g] in options:
             s = group_split[g]
+        elif g and g in group_split or len(options) == 1:
+            s = current[f] if current[f] in options else options[0]
         else:
             def deficit(s):
                 return share[c] * SIZE[s] * total - counts[s][c], SIZE[s] * total - sum(counts[s].values())
-            s = max(SPLITS, key=deficit)
+            s = max(options, key=deficit)
         split_of[f] = s
         counts[s][c] += 1
         if g and len(fixed_groups.get(g, ())) <= 1:
@@ -176,6 +194,11 @@ def main():
             if e['family'] in flexible:
                 e['split'] = split_of[e['family']]
         p.write_text(json.dumps(d, indent=1, ensure_ascii=False) + '\n')
+    (DIR / 'split_moves.json').write_text(json.dumps({
+        'description': 'Families whose split balance_splits.py changed (Dec 3 2026): family, old split, new split. '
+                       'Single-cutoff families never move; validation-extension families may only move to train; '
+                       'expansion batch 1 stays in train; batch 2 families start unassigned.',
+        'moves': [{'family': f, 'from': a, 'to': b} for f, a, b in moved]}, indent=1) + '\n')
     cats = {f: category(f) for f in sorted(set(split_of) | set(usable))}
     (DIR / 'family_categories.json').write_text(json.dumps(
         {'description': 'Category per family, from the rules in balance_splits.py.', 'families': cats},
