@@ -19,17 +19,26 @@ No event or family appears in `fresh_batch_2026_12.zip` or `fresh_batch_2.zip`;
 | `official_claims_all.jsonl` | Claims for all 514 questions; 112 have 2+ |
 | `label_rule.py` → `official_labels.jsonl` | Fixed vote rule that labels the 112 official-release questions |
 | `news_labels.py` → `news_labels.jsonl` | Hand-written teacher judgments for the 11 news questions with 2+ claims |
-| `build_training.py` | Builds `news_training.zip` once `crowd_prices.jsonl` exists |
+| `crowd_prices.jsonl` | Crowd price at each `snapshot_utc` for all 514 questions (427 found), from the handoff session |
+| `build_training.py` → `news_training.zip` | `train_labels.jsonl` (packet + teacher answer per row), an empty `validation_labels.jsonl`, `manifest.json` |
 
 ## Labels
 
-123 questions in total: 105 train and 18 validation. Shifts are +0.1, −0.1 or 0
-log-odds, and every answer passes `runtime.parse(..., legacy=True)`.
+123 questions were labelled: 112 from official releases and 11 from news. Shifts are
++0.1, −0.1 or 0 log-odds, and every answer passes `runtime.parse(..., legacy=True)`.
 
-| Split | raise | lower | hold |
-| --- | --- | --- | --- |
-| train | 33 | 40 | 32 |
-| validation | 5 | 11 | 2 |
+`news_training.zip` keeps the 70 that have a crowd price at the snapshot inside the
+3–97% band. All 70 are from the train split.
+
+| | raise | lower | hold | questions | families |
+| --- | --- | --- | --- | --- | --- |
+| news_training.zip (train) | 23 | 24 | 23 | 70 | 53 |
+
+53 labelled questions were dropped:
+- **No crowd price (51):** the weekly Kalshi markets (jobless claims, gas, diesel, mortgage rates, MBA) open only about a week before release, so they have no price 21 days before the cutoff.
+- **Outside the 3–97% band (2).**
+
+None of the validation-split questions survived, so the ZIP has no validation rows. Use a slice of the train rows or the fresh batches for validation.
 
 `label_rule.py` gives each in-window release a vote for the YES side:
 - **Weekly series:** the move from the value known at the snapshot to the newest in-window value, above a noise floor.
@@ -45,4 +54,4 @@ The net vote sets the shift. Fed "no change" questions are always held.
 - **Release times:** these come from each publisher's fixed schedule (DOL Thursday 8:30 ET, EIA Monday 5 PM ET with holiday slips, PMMS Thursday noon ET) and from the BLS calendar pages, not from a timestamp on each release.
 - **Proxy series:** some links are indirect. EIA gasoline stands in for the AAA average, and mortgage rates stand in for housing questions.
 - **News claims:** these came from web-fetch quotes, and search-result titles can reveal outcomes, so their selection is not fully blind.
-- **Crowd prices:** they come from the handoff session at each `snapshot_utc`. Packets outside the 3–97% band are dropped.
+- **Crowd prices:** these are Kalshi hourly bid/ask midpoints or Polymarket CLOB prices at or before `snapshot_utc`. No outcomes were recorded.
