@@ -64,6 +64,20 @@ Whole checkpoint set, rule "hard-number forecast where present, else crowd" (eve
 
 For comparison, Platt on usable test is .19131 (no gain); the rule is the best usable-test score in this thread.
 
+## Part D: round 3, fresh holdout of new events (pre-registered)
+
+`hard_numbers_round3/`: the user chose to confirm on events nobody had used. 156 checkpoints of 32 new train events added by the timelines thread (commits 8cf54e8 and 990dc79): 28 central-bank decisions (Fed, ECB, BoE, Brazil, Russia, Korea, Mexico, RBA, BoC, Colombia; 14 of them have no timeline entries) and 4 numeric Wikipedia-based events (Tesla Q1/Q2 deliveries, LMArena leader March/June). Same gathering rules (1,701 points, all before cutoff), same blinded forecasters (6 batches), forecasts frozen (a22092a) before scoring; scorer committed beforehand (68143bf, extended in fb23e01 before any forecast existed).
+
+| Rows | n / events | Crowd | Hard numbers | Difference (95% family bootstrap, share better) | Halfway difference |
+|---|---|---|---|---|---|
+| all (primary) | 156 / 32 | .1941 | .1873 | -.0068 [-.0148, +.0014], 95% | -.0048 [-.0099, -.0001] |
+| central banks | 136 / 28 | .1534 | .1454 | -.0081 [-.0172, +.0015], 95% | -.0056 [-.0113, -.0003] |
+| with timeline | 89 / 18 | .1623 | .1521 | -.0102 [-.0192, -.0025], 99% | -.0068 [-.0136, -.0019] |
+| without timeline | 67 / 14 | .2350 | .2325 | -.0025 [-.0171, +.0135], 63% | |
+| Tesla + LMArena | 20 / 4 | .4788 | .4807 | +.0019 [-.0070, +.0161], 32% | |
+
+The primary interval just touches zero; the halfway rule's interval excludes it. The direction and size match round 2 (-.0125 on 59 events). Pooling all fresh rows from rounds 2 and 3 (466 rows, 101 events, 80 families; not pre-registered) gives -.0107 [-.0211, -.0011], 98%.
+
 ## What this means
 
-Time left and the price path give nothing that transfers. Hard numbers do, and round 2 confirms it on 267 fresh train rows (59 events) that played no part in choosing the method. Test is too small (9 new events) to confirm on its own, but points the same way. The gain is about 0.01 Brier on numeric rows and comes from scheduled releases and company reports, not from prices. Text models (embedding probe, LoRA) are still not justified by anything seen so far.
+Time left and the price path give nothing that transfers. Hard numbers do: round 2 confirms it on 267 fresh train rows (59 events), and round 3 on 32 brand-new events points the same way (-.0068, 95% of resamples; halfway rule significant). Test is too small (9 new events) to confirm on its own, but points the same way. The gain is about 0.01 Brier on numeric rows and comes from scheduled releases and company reports, not from prices. Text models (embedding probe, LoRA) are still not justified by anything seen so far.
