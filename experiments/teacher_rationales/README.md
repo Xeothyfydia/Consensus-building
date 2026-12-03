@@ -1,5 +1,7 @@
 # Teacher rationales: distil a reasoning model's written forecasts into a small student
 
+**Result (Dec 3, 2026): null. The teacher does not beat the crowd, so the student step was not run. See [REPORT.md](REPORT.md).**
+
 ## Why
 
 Every small model trained on outcomes alone has failed to beat the crowd on the 150-question test:
