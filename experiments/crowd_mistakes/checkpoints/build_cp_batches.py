@@ -4,6 +4,7 @@ input (question, rules, timeline, crowd price, verbatim from checkpoints.jsonl) 
 
 Usage: python -X utf8 checkpoints/build_cp_batches.py OUT_DIR [--numeric-only | --ids=IDS_FILE] FIELD=JSONL [FIELD=JSONL ...]
 --ids keeps only the listed row ids (one per line) and splits them into batches of about 25.
+--rows=JSONL reads rows from that file instead of checkpoint_rows.jsonl (use with --ids).
 """
 import json
 import random
@@ -19,7 +20,7 @@ args = sys.argv[2:]
 numeric_only = "--numeric-only" in args
 items = dict(a.split("=", 1) for a in args if "=" in a and not a.startswith("--"))
 data = {f: {r["id"]: r.get(f) for r in jl(p)} for f, p in items.items()}
-rows = jl(HERE / "checkpoint_rows.jsonl")
+rows = jl(next((a.split("=", 1)[1] for a in args if a.startswith("--rows=")), HERE / "checkpoint_rows.jsonl"))
 ids = sorted(r["id"] for r in rows)
 random.Random(11).shuffle(ids)
 nb = 14
