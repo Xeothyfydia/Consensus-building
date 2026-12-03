@@ -16,7 +16,7 @@ CP = Path(__file__).resolve().parent
 sys.path.insert(0, str(CP.parent))
 from common import utc  # noqa: E402
 
-rows = {r["id"]: r for f in ("checkpoint_rows.jsonl", "fresh_rows.jsonl") if (CP / f).exists()
+rows = {r["id"]: r for f in ("checkpoint_rows.jsonl", "fresh_rows.jsonl", "third_rows.jsonl") if (CP / f).exists()
         for r in map(json.loads, (CP / f).read_text(encoding="utf-8").splitlines()) if r}
 raw = {}
 for p in sorted(Path(sys.argv[1]).glob("part_*.jsonl")):
