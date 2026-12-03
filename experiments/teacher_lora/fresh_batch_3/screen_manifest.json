@@ -1,0 +1,31 @@
+{
+ "status": "PARTIAL: Polymarket rows only. Kalshi series sweep still running; Kalshi rows will be added and this manifest replaced.",
+ "screened_on": "2026-12-03",
+ "request": "fresh batch 3 (session_01X7QZvjNDGGWLRTYRZv7kyM), same rules as fresh batch 2",
+ "candidate_count": 16,
+ "candidates_by_source": {
+  "polymarket": 16
+ },
+ "candidates_under_lowered_10k_floor": [
+  "polymarket:0x58008cdb9baff15707f201fce558fc2817ee11dd0b321a2ca326764eb0d939f4",
+  "polymarket:0x1bfb1899b3fb15ac9e5ce9c78490501aa2dc57c8827091e4cf2808cd7aba860b",
+  "polymarket:0x72930461dfd7b3729b29b5d040de9678c6949ae00e8ecd3a5ca5ce8d41b0d62f",
+  "polymarket:0xa7138fe01adfd5a36d38312e1b306a928f26bce6e324269870e4a4068a55a2d0",
+  "polymarket:0x9f916afc35917adf98fa2d4ecca21bd04495e4a1b7c6f6ef8f74ef83f008af4f",
+  "polymarket:0xc2150d5d58c957816dcf137776a3ab002b038c582acfc36510f59547ddbb5f58",
+  "polymarket:0xc5e38d07f297e7fd5151385536f119bb1bdd407f5e37045b62c9893a6ece1fd6",
+  "polymarket:0xbb5b3fce7f11080b5c5b1d89382558e694a5ce55634bec4106acf3405f7f1abf",
+  "polymarket:0x710fe8f847bc1bbe017c577257a9008cc40cea00e296aa354dd8bc4b6ab30a15",
+  "polymarket:0xcb4b6e3a03b1b02985ff394a36ff99d57e936e69747884f3810fa042ce4fcdd5",
+  "polymarket:0x152535dc7d0e961cad58550089338ab78a93b5488bac0371f29a7ddaedb823f0",
+  "polymarket:0x94e04327344ad08198f4f622adcc3be0bcfec8bc3a75124f59d6b5c30798719e",
+  "polymarket:0xf461f2ca1c982950ac5af660f9c6cd52e08c135f546bc659fa2851aa1c0b6db0",
+  "polymarket:0x54e07e491587807126df1cd1715b7fe6693f10b69c73eafab4a61c0474ff4383",
+  "polymarket:0xfcb6dad845ad5ddb7bf17c0bf8263c57addbde0ac91207b263e5f3dcf5cb34e7"
+ ],
+ "notes": [
+  "Volume floor lowered to 10k early for Polymarket only because the 20k pool alone cannot reach 120 (Polymarket gives 2 in-band families at 20k). Rows admitted under 10k are listed above and flagged.",
+  "Eli Lilly excluded as an alias of a used Eli Lilly question; per-company quarterly-results families group earnings-beat and KPI questions.",
+  "Polymarket rows in this partial file are fixed: Kalshi families matching them will be excluded later, not the other way round."
+ ]
+}
