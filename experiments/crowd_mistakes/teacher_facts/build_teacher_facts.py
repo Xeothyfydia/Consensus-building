@@ -83,7 +83,7 @@ def main():
                 new = LATE.sub(lambda m: m.group(0) if m.group(1) < cday else "", str(f["source"]))
                 stats["sources_cleaned"] += new != f["source"]
                 f["source"] = new
-            late = sorted({x for k in ("fact", "value", "note", "observed") for x in ISO.findall(str(f.get(k) or "")) if x >= cday})
+            late = sorted({x for k in ("fact", "value", "note") for x in ISO.findall(str(f.get(k) or "")) if x >= cday})
             if late:
                 text = " ".join(str(f.get(k) or "") for k in ("fact", "value", "note"))
                 allowed = (rid, f.get("fact", "")) in scan_ok or bool(SCHED.search(text))
