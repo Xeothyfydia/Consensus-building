@@ -1,6 +1,6 @@
 # Step 1: calibration and price-path models on the checkpoint dataset (Dec 3 2026)
 
-**Result: null.** No model built only from the crowd price, its movement across earlier checkpoints, platform, timeline-entry counts and time left beats the crowd reliably. Out-of-family cross-validation pushes every penalised model back to the crowd. The one partial exception, horizon-aware Platt, gains a little on nonpolitical events but its interval straddles zero and it uses a feature that may leak.
+**Result: null.** No model built only from the crowd price, its movement across earlier checkpoints, platform, timeline-entry counts and time left beats the crowd reliably. Out-of-family cross-validation pushes every penalised model back to the crowd. The one partial exception, horizon-aware Platt, gains a little on nonpolitical events but its interval straddles zero.
 
 Script: `run_step1.py` (numpy only; scikit-learn optional for the GBM). Runs on CPU in about 30 seconds. Full numbers in `results.json`; test predictions for the usable set in `test_predictions.jsonl`.
 
@@ -47,9 +47,9 @@ CV chose the largest penalty (10,000) for platt and both path models, i.e. "use 
 
 CV gains are again zero within noise (best: path_full -.0003 [-.0044, +.0024]). On test, Platt beats the crowd (-.0047 [-.0093, -.0011]) and path_full looks better still (-.0074 [-.0185, +.0005]), but CV shows no such gain, so this is the same split-dependent tilt seen in the single-cutoff runs, not a skill to rely on.
 
-## Leak check on time left
+## Leak check on time left (corrected Dec 3 2026)
 
-Days to the decisive bound (`forecast_stop_exclusive_utc`) alone, without the crowd, beats the base rate in CV on the usable set (-.0030 [-.0069, -.0008]). The bound is the time of the decisive event, which for "by date" questions can be set by when the event happened, so time left can carry outcome information. Treat `horizon_platt` and `path_full` gains as suspect until the bound is replaced by the question's scheduled deadline.
+The first version of this check compared "days left alone" with a leave-one-family-out base rate and found a small gain. That comparison was flawed: the days-left model was shrunk to a flat 50%, and a flat 50% beats a held-out base rate on its own. Compared properly against a constant-only model with the same penalty search, days left adds nothing (usable set: +.0002 worse, all events: +.0002 worse). So time to the decisive bound does not leak the outcome in a way these models can use. Step 2 (`../multi_checkpoint_step2/`) also reruns the horizon models with time to the scheduled deadline instead, with the same conclusion.
 
 ## What this means
 
