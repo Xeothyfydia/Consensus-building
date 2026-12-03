@@ -35,6 +35,35 @@ Event-weighted Brier, difference vs crowd with 95% family-bootstrap interval:
 - The gain is concentrated: on test, Spotify MAU, the Epstein discharge petition, Uber trips and Q3 GDP carry it; CPI and Reddit are flat or slightly worse. 17 events is small.
 - On test the crowd was unusually wrong for these rows (Brier .40), so the test gain size will not carry over.
 
+## Part C: round 2, hard numbers for 310 more numeric checkpoints (fresh test)
+
+`hard_numbers_round2/`: every checkpoint of the 69 numeric nonpolitical events not covered in round 1 (central-bank decisions, US CPI/PCE/payrolls/unemployment, Fed, company KPIs, prices, METR/LMArena/measles); event-type questions (launches, deals, IPOs) excluded. 310 rows: 267 train, 38 test, 5 validation.
+
+- Gathered on the user's PC with the round-1 rules: 3,231 data points, all published before their row's cutoff (audit in `audit_and_batch.py`; 27 revised Bank of Canada core-inflation values were dropped by the gatherer).
+- 12 blinded forecasters (`prompt_template_cp.txt` + `item3_text.txt`, gate `next_row.py`), one row at a time in date order, no web access; forecasts frozen in git (7dc1ec6) before scoring. The scoring script (`score_round2.py`) was committed before any forecast was read. 181 of 310 rows moved off the crowd; 2 rows flagged as recognised (March payrolls), and dropping them changes nothing.
+
+Event-weighted Brier, hard-number forecast minus crowd, 95% family bootstrap, share of draws where hard numbers win:
+
+| Rows | n / events / families | Crowd | Hard numbers | Difference | Halfway difference |
+|---|---|---|---|---|---|
+| round 2 train (pre-registered primary) | 267 / 59 / 43 | .2186 | .2061 | **-.0125 [-.0235, -.0016], 99%** | -.0072 [-.0132, -.0013] |
+| round 2 test | 38 / 9 / 9 | .1952 | .1837 | -.0115 [-.0998, +.0580], 57% | -.0150 [-.0546, +.0100] |
+| round 1 + 2, all | 394 / 86 / 66 | .2253 | .2076 | -.0177 [-.0316, -.0056], 100% | -.0108 [-.0182, -.0047] |
+| round 1 + 2, test | 67 / 15 / 15 | .2782 | .2372 | -.0410 [-.1019, +.0152], 92% | -.0275 [-.0578, -.0023] |
+
+By group (round 2, all splits): companies -.065 (97%), Fed -.012 (one family), central banks -.010 (81%), US macro -.010 (85%), markets +.008 (20%), other +.006 (40%). Prices and AI/health counts are where it does not help; reported numbers with a known trend (company KPIs, macro prints, rate decisions) are where it does.
+
+Whole checkpoint set, rule "hard-number forecast where present, else crowd" (event-weighted; nonpolitical in brackets):
+
+| Set | Crowd | Rule | Difference |
+|---|---|---|---|
+| usable train (261 rows with hard numbers) | .16079 (.22907) | .15681 (.21579) | -.0040 [-.0156, -.0010] |
+| usable test (45 rows) | .19135 (.22192) | .18479 (.20503) | -.0066 [-.0250, +.0061] |
+| all train (322 rows) | .15125 (.21782) | .14812 (.20697) | -.0031 [-.0131, -.0007] |
+| all test (67 rows) | .20726 (.21772) | .19883 (.19180) | -.0084 [-.0240, +.0027] |
+
+For comparison, Platt on usable test is .19131 (no gain); the rule is the best usable-test score in this thread.
+
 ## What this means
 
-Time left and the price path give nothing that transfers. Hard numbers do, but they cover only 84 checkpoints, out of about 400 nonpolitical checkpoints (2,037 in all). The cheapest way to more skill is more coverage: gather hard numbers for the remaining numeric checkpoints (most nonpolitical events), then rescore with the fixed rule. Text models (embedding probe, LoRA) are still not justified by anything seen so far.
+Time left and the price path give nothing that transfers. Hard numbers do, and round 2 confirms it on 267 fresh train rows (59 events) that played no part in choosing the method. Test is too small (9 new events) to confirm on its own, but points the same way. The gain is about 0.01 Brier on numeric rows and comes from scheduled releases and company reports, not from prices. Text models (embedding probe, LoRA) are still not justified by anything seen so far.
