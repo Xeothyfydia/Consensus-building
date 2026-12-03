@@ -240,3 +240,29 @@ Forecasters kept the crowd on 62 rows, moved up on 27 and down on 28 (mean move 
 Pooled with the two earlier non-midterm sets (404 rows, 152 events; descriptive, events repeat): −0.0056 [−0.0100, −0.0012], 99%; political 341 rows −0.0060 [−0.0103, −0.0017], 100%.
 
 Verdict: the pre-registered test passed, narrowly. Targeted at mid-priced rows before the final checkpoint, state facts beat the crowd, and on political rows the gain is larger and its interval clearly excludes zero; the test-split events gained most. Caveats: the family-clustered interval still touches zero (94%), the gain comes mostly from Canada and Iran–Israel, nonpolitical rows gained nothing, and the targeting rule was chosen from the earlier sets (though it was fixed before this set was gathered). Across all three sets the direction has held every time.
+
+## State facts on new sibling markets (fourth fresh set)
+
+Before restarting any teacher training, the user asked for one more fresh check, on questions the project had never used: other candidates, parties, seat ranges and deadlines in the same races ("sibling markets"). The test was fixed in advance (`checkpoints/select_sibling_checkpoints.py`, `checkpoints/score_cp_sibling.py`, commit 9bb77e5) before any fact was gathered or any label read. Rows: every resolved Polymarket market with at least $10k volume in a gamma event that holds a non-midterm political dataset event, not itself a dataset event, not numeric; one checkpoint per market on a random day with a daily price between 0.10 and 0.90, at least 1 day after opening and 7 days before close; at most 4 markets per parent event and 20 per family (seed 11). That gave 122 rows in 56 parent events. The input reuses the parent's latest earlier timeline where one exists (68 rows). Facts were gathered on the user's PC (874 facts, none failed the date filter). A second scan found 21 sources citing Wikipedia revisions dated after the cutoff (the facts themselves were older); those dates were stripped from the source text (`--strip-late-source-dates`). Forecasters ran blind, one row at a time; forecasts were frozen in git (`checkpoints/forecasts/state_facts_sib.jsonl`, commit 782a67a) before scoring. Output: `checkpoints/results/cp_state_facts_sib.txt`.
+
+Pass rule, fixed in advance: state facts beat the crowd on all 122 rows with the 95% interval clustered by parent event below zero.
+
+| Slice | Rows | State facts | Crowd | Difference |
+|---|---|---|---|---|
+| **All rows (primary)** | 122 | 0.06942 | 0.08093 | **−0.0115 [−0.0219, −0.0017], 99%** (family-clustered [−0.0221, −0.0002], 98%) |
+| Rows with a timeline | 68 | 0.10007 | 0.09922 | +0.0008, 46% |
+| Rows without a timeline | 54 | 0.03083 | 0.05790 | −0.0271 [−0.0413, −0.0151], 100% |
+| Train-split families | 46 | 0.09763 | 0.09904 | −0.0014, 56% |
+| Validation-split families | 49 | 0.04189 | 0.06414 | −0.0222 [−0.0415, −0.0075], 100% |
+| Test-split families | 27 | 0.07132 | 0.08055 | −0.0092 [−0.0183, −0.0024], 100% |
+| Crowd 0.3–0.9 | 30 | 0.14696 | 0.17851 | −0.0315 [−0.0660, −0.0026], 98% |
+| Crowd 0.1–0.3 | 92 | 0.04413 | 0.04911 | −0.0050, 88% |
+| Rows moved off the crowd | 68 | 0.05576 | 0.07641 | −0.0206 [−0.0373, −0.0033], 99% |
+
+Forecasters kept the crowd on 54 rows, moved down on 60 and up on 8 (mean move 0.060). 56 of the 60 down moves pointed toward the outcome; only 2 of the 8 up moves did. Every family with 5+ rows gained: Brazil −0.0383, Germany −0.0275, Iran–Israel −0.0116, Korea −0.0071, Russia–Ukraine −0.0070, Canada −0.0060. Dropping the best 1, 3, 5 and 10 rows leaves −0.0099, −0.0069, −0.0048 and −0.0016.
+
+Descriptive checks written after scoring (`checkpoints/score_sibling_extra.py`, `checkpoints/results/cp_state_facts_sib_extra.txt`): only 14% of these rows resolved Yes against a mean crowd of 0.24, so a plain shrink toward No could look good. It does not explain the result: crowd × 0.9, × 0.8 and × 0.7 gain −0.0019, −0.0021 and −0.0005 (none significant), and state facts beat crowd × 0.8 by −0.0094 [−0.0182, −0.0015]. Three rows (2025 events) were flagged by the forecaster as recognised; without them the result is −0.0100 [−0.0199, −0.0005].
+
+Pooled with the three earlier non-midterm sets (526 rows; descriptive, events repeat): −0.0069 [−0.0110, −0.0028], 100%; political 463 rows −0.0075 [−0.0116, −0.0033], 100%.
+
+Verdict: the pre-registered test passed, with both the event- and family-clustered intervals below zero, and every family gained. The gain comes mainly from facts that a long-shot candidate or option was not actually in the running (not declared, withdrawn, not tested in polls, behind by a wide margin), which the crowd still priced at 10–30%. Caveats: it is mostly downward moves (upward moves were poor, 2 of 8), it is concentrated in rows without a timeline, and it thins out after dropping the best 5–10 rows.
