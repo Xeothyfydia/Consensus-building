@@ -5,10 +5,14 @@ own cutoff (crowd_observed_at_utc):
     the cutoff;
   - the gatherer's free-text "notes" are always dropped;
   - the summary is kept only if no fact was dropped.
-Usage: python -X utf8 checkpoints/build_cp_state_facts.py RAW_DIR OUT_JSONL
+--strip-late-source-dates (added for the sibling set, Dec 3 2026): a fact's "source" may cite a later Wikipedia
+revision of a page that held the fact before the cutoff; that revision date (and any other ISO date on or after the
+cutoff day) is removed from the source text, since even the date says the page was still being updated.
+Usage: python -X utf8 checkpoints/build_cp_state_facts.py RAW_DIR OUT_JSONL [--strip-late-source-dates]
 """
 import html
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -24,7 +28,17 @@ for p in sorted(Path(sys.argv[1]).glob("part_*.jsonl")):
         if line.strip():
             r = json.loads(html.unescape(line))
             raw[r["id"]] = r
-out, stats = {}, {"rows": 0, "facts": 0, "kept": 0, "summaries_dropped": 0}
+STRIP = "--strip-late-source-dates" in sys.argv
+LATE = re.compile(r"\s*\(?(?:rev(?:ision)?\s+)?(20\d\d-\d\d-\d\d)(?:T[\d:]+Z)?\)?")
+
+
+def clean_source(src, cday):
+    if not STRIP or not src:
+        return src
+    return LATE.sub(lambda m: m.group(0) if m.group(1) < cday else "", src)
+
+
+out, stats = {}, {"rows": 0, "facts": 0, "kept": 0, "summaries_dropped": 0, "sources_cleaned": 0}
 for rid, r in raw.items():
     cday = utc(rows[rid]["crowd_observed_at_utc"]).date().isoformat()
     keep = []
@@ -32,7 +46,12 @@ for rid, r in raw.items():
         pub = str(d.get("published") or "")[:10]
         stats["facts"] += 1
         if pub and (pub < cday or (pub == cday and "precedes" in (d.get("note") or ""))):
-            keep.append({k: d[k] for k in ("fact", "source", "value", "observed", "published", "note") if k in d})
+            f = {k: d[k] for k in ("fact", "source", "value", "observed", "published", "note") if k in d}
+            if "source" in f:
+                new = clean_source(f["source"], cday)
+                stats["sources_cleaned"] += new != f["source"]
+                f["source"] = new
+            keep.append(f)
     stats["kept"] += len(keep)
     rec = {"facts": keep}
     if len(keep) == len(r["data"]) and r.get("summary"):
