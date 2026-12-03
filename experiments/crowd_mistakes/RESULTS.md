@@ -201,3 +201,19 @@ Caveats:
 - Facts for f007, f035 and f132 depend on how the question is read. Nine rows have only a few thin facts.
 
 Verdict: the pre-registered test narrowly missed. State facts again came out slightly better than the crowd (97% of resamples), so the direction held, but the interval touches zero. The political gain seen in the first run did not hold up on fresh rows (89%, interval well across zero), and the gain sits in a handful of rows and is close to zero on test-split events. State facts outside the midterms are at best a small help and are not strong enough to rely on or to feed the teacher model.
+
+## Cheap model-free rules
+
+Two rules that need no new gathering were tested on top of the existing forecasts and prices (`checkpoints/score_cheap_rules.py`, `checkpoints/results/cp_cheap_rules.txt`).
+
+**Trust only big moves.** A state-facts move smaller than a threshold T is reset to the crowd price. T was picked on the first 142 rows and checked on the 145 fresh rows, and the other way round. Both times the best threshold was T = 0, so keeping every move is best. Small moves are not where state facts lose.
+
+**Make linked markets add up.** For a target in a mutually exclusive group (same-event siblings on Kalshi or Polymarket), the crowd price is divided by the sum of the group's prices at the crowd time.
+
+- On the 349 checkpoint rows, the version chosen in advance (only groups summing to 0.80–1.25) did nothing: −0.0003, 68%. Dividing by any sum gave −0.0019 [−0.0037, −0.0002], 99%, driven by 8 rows with sums of 1.3 to 2.6.
+- That second version was then pre-registered and retested on every other multi-checkpoint row: 1,482 rows, 357 events, sibling prices fetched and forecasts frozen (`checkpoints/forecasts/rescale_all.jsonl`) before labels were read (`checkpoints/score_rescale_all.py`, `checkpoints/results/cp_rescale_all.txt`).
+- Result: +0.00045 [−0.0016, +0.0027], better in 34% of resamples. On the 15 rows with sums above 1.3 it hurt (+0.033). The shrink-only version was also flat (+0.0003).
+
+Verdict: neither rule helps. The earlier rescaling hint was noise from a few rows. Linked-market prices are already consistent enough that forcing them to add up adds nothing.
+
+**Where state facts help (descriptive, 287 rows pooled, not a test).** The gain sits on uncertain prices: crowd 0.3–0.7 gave −0.0096 (96%) and 0.7–0.9 gave −0.0074 (88%). Near-certain prices gained nothing, and below 0.1 state facts slightly hurt (+0.0017, pushing long shots up). The last checkpoint before resolution gained nothing (+0.0017); the first four gained −0.002 to −0.011. If facts are gathered selectively, mid-priced rows before the final checkpoint are where they pay off. This would need a fresh test before being used as a rule.

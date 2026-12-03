@@ -1,0 +1,18 @@
+1482 rows, 1482 with a label (357 events)
+
+=== PRIMARY: rescale vs crowd, all labelled rows
+  all rows                                 n=1482 ev=357  0.15690 vs 0.15645  d +0.00045 event-CI [-0.00161,+0.00269] 34% | family-CI [-0.00192,+0.00364] 32%
+
+=== secondary
+  shrink-only (sum > 1), all rows          n=1482 ev=357  0.15673 vs 0.15645  d +0.00027 event-CI [-0.00091,+0.00154] 34% | family-CI [-0.00061,+0.00172] 25%
+  changed rows                             n= 955 ev=259  0.16591 vs 0.16521  d +0.00069 event-CI [-0.00247,+0.00412] 34% | family-CI [-0.00377,+0.00685] 33%
+  changed, political                       n= 915 ev=249  0.16768 vs 0.16695  d +0.00073 event-CI [-0.00259,+0.00427] 34% | family-CI [-0.00417,+0.00710] 33%
+  changed, nonpolitical                    n=  40 ev= 10  0.12532 vs 0.12563  d -0.00031 event-CI [-0.00643,+0.00520] 53% | family-CI [-0.01032,+0.00607] 56%
+  changed, split=train                     n= 639 ev=181  0.13498 vs 0.13552  d -0.00054 event-CI [-0.00286,+0.00194] 67% | family-CI [-0.00605,+0.00003] 97%
+  changed, split=validation                n= 145 ev= 36  0.22702 vs 0.22194  d +0.00509 event-CI [-0.00060,+0.01292] 5% | family-CI [-0.00824,+0.00680] 13%
+  changed, split=test                      n= 171 ev= 42  0.22965 vs 0.22810  d +0.00155 event-CI [-0.01298,+0.01721] 45% | family-CI [-0.01537,+0.01866] 41%
+  changed, excluding us-midterms-2026      n= 420 ev=104  0.19721 vs 0.19538  d +0.00183 event-CI [-0.00443,+0.00897] 30% | family-CI [-0.00614,+0.00851] 30%
+  changed, sum in [0, 1)                   n= 516 ev=238  0.14591 vs 0.14542  d +0.00050 event-CI [-0.00466,+0.00619] 43% | family-CI [-0.01199,+0.01506] 45%
+  changed, sum in [1, 1.1)                 n= 388 ev=199  0.19112 vs 0.19170  d -0.00057 event-CI [-0.00236,+0.00111] 75% | family-CI [-0.00329,+0.00227] 67%
+  changed, sum in [1.1, 1.3)               n=  36 ev= 32  0.14639 vs 0.14286  d +0.00353 event-CI [-0.01867,+0.02563] 38% | family-CI [-0.01079,+0.03121] 34%
+  changed, sum in [1.3, 99)                n=  15 ev= 13  0.24816 vs 0.21490  d +0.03326 event-CI [-0.03810,+0.10673] 19% | family-CI [-0.01075,+0.11469] 5%
