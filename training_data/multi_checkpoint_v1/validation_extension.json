@@ -1,0 +1,1157 @@
+{
+ "description": "Find extra nonpolitical events for the multi-checkpoint VALIDATION split, from subjects that have no\nfamily in any single-cutoff split. See find_validation_extension.py for the rules.",
+ "screened_markets": 0,
+ "events": [
+  {
+   "event_key": "polymarket:0xf1050a8b0233348a95d75083825b1dd360e332557b15517a89fb4b0f05708ad2",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "nasa-artemis-ii-launch-2026",
+   "subject": "NASA Artemis II",
+   "question": "Will Artemis II launch by April 30?",
+   "rules_primary": "If the Artemis II rocket successfully launches from its launch pad by April 30, 2026, 11:59 PM ET, this market will resolve to “Yes”. Otherwise, this market will resolve to “No.”\n\nThe outcome of any launch will be corroborated by examining official video provided by NASA (https://www.youtube.com/nasa), as well as secondary video feeds and/or written reports if necessary.\n\nAny subsequent anomaly (e.g., an explosion) after the launch will have no bearing on the outcome. Any name change of the Artemis II with another vehicle will have no bearing on the outcome of the market.",
+   "market_open_utc": "2026-02-05T15:29:44.994000+00:00",
+   "close_utc": "2026-03-31T00:00:00+00:00",
+   "decisive_bound_utc": "2026-03-31T00:00:00+00:00",
+   "window_start_utc": "2026-02-05T15:29:44.994000+00:00",
+   "anchors": [
+    {
+     "title": "Artemis II"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-02-10T00:00:00+00:00",
+     "crowd_probability": 0.62,
+     "crowd_observed_at_utc": "2026-02-09T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-21T00:00:00+00:00",
+     "crowd_probability": 0.715,
+     "crowd_observed_at_utc": "2026-02-20T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-03T00:00:00+00:00",
+     "crowd_probability": 0.415,
+     "crowd_observed_at_utc": "2026-03-02T00:00:42+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-14T00:00:00+00:00",
+     "crowd_probability": 0.59,
+     "crowd_observed_at_utc": "2026-03-13T00:00:48+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-24T00:00:00+00:00",
+     "crowd_probability": 0.635,
+     "crowd_observed_at_utc": "2026-03-23T00:00:37+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x9fa5a9291e907fa7bb271f7a130571236c2e4121d9f4a48db6172dea4ca03bc3",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "deepseek-v4-release-2026",
+   "subject": "DeepSeek V4 released by...?",
+   "question": "DeepSeek V4 released by March 31?",
+   "rules_primary": "This market will resolve to \"Yes\" if the next DeepSeek V model is made available to the general public by March 31, 2026, at 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nIntermediate versions (e.g., DeepSeek-V3.5) will not count; however, versions such as DeepSeek V4 or V5 would count.\n\nFor this market to resolve to \"Yes,\" the next DeepSeek V model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must be clearly defined and publicly announced by DeepSeek as being accessible to the general public.\n\nThe \"next DeepSeek V model\" refers to the next major release in the DeepSeek V series, explicitly named as such or clearly positioned as a successor to DeepSeek-V3.\n\nThe primary resolution source for this market will be official information from DeepSeek, with additional verification from a consensus of credible reporting.",
+   "market_open_utc": "2026-01-13T16:02:36.061000+00:00",
+   "close_utc": "2026-03-31T00:00:00+00:00",
+   "decisive_bound_utc": "2026-03-27T00:00:44+00:00",
+   "window_start_utc": "2026-01-13T16:02:36.061000+00:00",
+   "anchors": [
+    {
+     "search": "DeepSeek"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-20T00:00:00+00:00",
+     "crowd_probability": 0.88,
+     "crowd_observed_at_utc": "2026-01-19T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-04T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-02-03T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-18T00:00:00+00:00",
+     "crowd_probability": 0.78,
+     "crowd_observed_at_utc": "2026-02-17T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-04T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-03-03T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-18T00:00:00+00:00",
+     "crowd_probability": 0.07,
+     "crowd_observed_at_utc": "2026-03-17T00:00:26+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x31ff4152662e8e50faff8ad80ff5561054753b27a5a4801aa95d3b08ccd2494e",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "fields-medal-2026",
+   "subject": "Who will win the 2026 Fields Medal?",
+   "question": "Will Jack Thorne win the 2026 Fields Medal?",
+   "rules_primary": "The Fields Medal is a prize regarded as the top award in the field of mathematics worldwide. It is awarded to two, three, or four mathematicians under 40 years of age at the International Congress of the International Mathematical Union (IMU), a meeting that takes place every four years. The International Congress of Mathematicians 2026 (ICM 2026) is scheduled to take place from July 23 to July 30, 2026.\n\nThis market will resolve according to the winners of the 2026 Fields medal.\n\nIf the 2026 Fields medalists are not announced by August 15, 2026, 11:59PM ET, this market will resolve to \"Other\".\n\nThe primary resolution source for this market will be official information from the IMU (https://www.mathunion.org/imu-awards/fields-medal), however other credible reporting may be used.",
+   "market_open_utc": "2026-01-06T19:00:29.698885+00:00",
+   "close_utc": "2026-07-23T20:17:58+00:00",
+   "decisive_bound_utc": "2026-07-23T20:17:58+00:00",
+   "window_start_utc": "2026-01-24T20:17:58+00:00",
+   "anchors": [
+    {
+     "title": "Fields Medal"
+    },
+    {
+     "search": "International Congress of Mathematicians 2026"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-02-11T00:00:00+00:00",
+     "crowd_probability": 0.205,
+     "crowd_observed_at_utc": "2026-02-10T00:00:39+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-19T00:00:00+00:00",
+     "crowd_probability": 0.43,
+     "crowd_observed_at_utc": "2026-03-18T00:00:36+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-24T00:00:00+00:00",
+     "crowd_probability": 0.49,
+     "crowd_observed_at_utc": "2026-04-23T00:00:05+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-30T00:00:00+00:00",
+     "crowd_probability": 0.585,
+     "crowd_observed_at_utc": "2026-05-29T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-04T00:00:00+00:00",
+     "crowd_probability": 0.31,
+     "crowd_observed_at_utc": "2026-07-03T00:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x652293940a98a7ec9b1d2b23fb9e8399728d1a461dce61523fa2fcce8d844e21",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "gta-6-release-date-2026",
+   "subject": "GTA 6 launch postponed again?",
+   "question": "GTA 6 launch postponed again?",
+   "rules_primary": "On November 6, 2025, Take-Two Interactive, the parent company of Rockstar Games, announced that the launch of Grand Theft Auto VI (GTA VI) would be postponed from its previously scheduled release date of May 26, 2026, to a new release date of November 19, 2026.\n\nThis market will resolve to \"Yes\" if by November 19, 2026, 11:59 PM ET, Rockstar Games or its parent company, Take-Two Interactive, officially announces that Grand Theft Auto VI will not be released by November 19, 2026, or if Grand Theft Auto VI is otherwise not released in the US by November 19, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"release\" refers to the game becoming publicly available for purchase or download in the US. Early access, beta versions, other forms of pre-release availability, or leaks will not count as an official release. If the release is only for certain consoles (e.g. Xbox Series X/S) it will count.\n\nThe resolution source will be official information from Rockstar Games or its parent company, Take-Two Interactive; however a consensus of credible reporting may also be used.\n",
+   "market_open_utc": "2025-11-07T20:11:11.409896+00:00",
+   "close_utc": "2026-11-19T07:15:21.255943+00:00",
+   "decisive_bound_utc": "2026-11-03T00:00:28+00:00",
+   "window_start_utc": "2026-05-07T00:00:28+00:00",
+   "anchors": [
+    {
+     "title": "Grand Theft Auto VI"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.075,
+     "crowd_observed_at_utc": "2026-06-28T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.105,
+     "crowd_observed_at_utc": "2026-08-03T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.065,
+     "crowd_observed_at_utc": "2026-09-08T00:00:16+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.04,
+     "crowd_observed_at_utc": "2026-10-14T00:00:34+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x8a201719828d30a8cd1c002306a433033ff7b87d42e528644b4d05f1d47174f7",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "waymo-city-launches-june-2026",
+   "subject": "Which cities will Waymo launch in by June 30?",
+   "question": "Will Waymo launch in Nashville by June 30 2026?",
+   "rules_primary": "This market will resolve to “Yes” if Waymo begins offering its ride-hailing service to the general public within the listed city by June 30, 2026, 11:59 PM ET. Otherwise this market will resolve to \"No\".\n\nAny taxi service available to the general public which operates without a human driver actively controlling the vehicle will count, regardless of membership or other financial restrictions.\n\nA qualifying launch requires the general public be able to hail a Waymo vehicle within the listed city \\ through the Waymo One app or another official Waymo platform (such as a dedicated website or integrated partner app like Uber). \n\nLimited pilot programs, internal employee testing, or invite-only service will not qualify.\n\nThe primary resolution source is official information from Waymo (see: https://waymo.com/rides/c), however a consensus of credible reporting may also be used.",
+   "market_open_utc": "2025-11-10T23:57:26.891804+00:00",
+   "close_utc": "2026-06-25T22:43:47+00:00",
+   "decisive_bound_utc": "2026-06-25T22:43:47+00:00",
+   "window_start_utc": "2025-12-27T22:43:47+00:00",
+   "anchors": [
+    {
+     "title": "Waymo"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-14T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-01-13T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-19T00:00:00+00:00",
+     "crowd_probability": 0.73,
+     "crowd_observed_at_utc": "2026-02-18T00:00:52+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-27T00:00:00+00:00",
+     "crowd_probability": 0.715,
+     "crowd_observed_at_utc": "2026-03-26T00:00:52+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-02T00:00:00+00:00",
+     "crowd_probability": 0.88,
+     "crowd_observed_at_utc": "2026-05-01T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-07T00:00:00+00:00",
+     "crowd_probability": 0.3,
+     "crowd_observed_at_utc": "2026-06-06T00:00:03+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x05854770e1cb3657fffffc0ee4b21768262b7083bd30015247ed4e257cb35a4d",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "tesla-robotaxi-california-june-2026",
+   "subject": "Will Tesla launch robotaxis in California by June 30?",
+   "question": "Will Tesla launch robotaxis in California by June 30?",
+   "rules_primary": "This market will resolve to \"Yes\" if Tesla publicly launches a self-driving taxi service in California by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nAny taxi service available to the general public which operates without a human driver actively controlling the vehicle will count, regardless of membership or other financial restrictions. \n\nServices which are limited to Tesla employees or a limited test group without general access will not qualify. \n\nThis market's resolution source will be a consensus of credible reporting.",
+   "market_open_utc": "2025-11-12T22:06:20.775662+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-24T00:00:10+00:00",
+   "window_start_utc": "2025-12-26T00:00:10+00:00",
+   "anchors": [
+    {
+     "search": "Tesla Robotaxi"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-12T00:00:00+00:00",
+     "crowd_probability": 0.375,
+     "crowd_observed_at_utc": "2026-01-11T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-17T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-02-16T00:00:51+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-25T00:00:00+00:00",
+     "crowd_probability": 0.13,
+     "crowd_observed_at_utc": "2026-03-24T00:00:26+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-30T00:00:00+00:00",
+     "crowd_probability": 0.135,
+     "crowd_observed_at_utc": "2026-04-29T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-05T00:00:00+00:00",
+     "crowd_probability": 0.055,
+     "crowd_observed_at_utc": "2026-06-04T00:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x05b17e1cc6355acaa598fe3e6ff5d4755d230539f74dc87e4980aa2c0aeb3b2a",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "apple-airtag-2-release-2026",
+   "subject": "Will Apple release AirTag 2 by June 30?",
+   "question": "Will Apple release AirTag 2 by June 30?",
+   "rules_primary": "This market will resolve to \"Yes\" if Apple releases a new AirTag product by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying product must be named \"AirTag\" and be recognized as a successor to the original AirTag product, similar to the relationship between iPhone 14 and iPhone 15. A new AirTag product released without a number, under a designation other than AirTag 2 will qualify if it retains the original functions of the AirTag and expands on them in such a way that it is clear that this product is a successor.\n\nIn order to be considered released, the product must be available for purchase by the general public within the specified timeframe. An announcement or unveiling alone is not sufficient.\n\nThe primary resolution source for this market will be official statements from Apple. However, a consensus of credible reporting may also be used.",
+   "market_open_utc": "2025-12-12T23:22:09.481161+00:00",
+   "close_utc": "2026-01-26T16:18:57+00:00",
+   "decisive_bound_utc": "2026-01-26T16:18:57+00:00",
+   "window_start_utc": "2025-12-12T23:22:09.481161+00:00",
+   "anchors": [
+    {
+     "title": "AirTag"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-17T00:00:00+00:00",
+     "crowd_probability": 0.875,
+     "crowd_observed_at_utc": "2025-12-16T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2025-12-26T00:00:00+00:00",
+     "crowd_probability": 0.71,
+     "crowd_observed_at_utc": "2025-12-25T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-03T00:00:00+00:00",
+     "crowd_probability": 0.71,
+     "crowd_observed_at_utc": "2026-01-02T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-12T00:00:00+00:00",
+     "crowd_probability": 0.75,
+     "crowd_observed_at_utc": "2026-01-11T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-21T00:00:00+00:00",
+     "crowd_probability": 0.755,
+     "crowd_observed_at_utc": "2026-01-20T00:00:17+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xd357984e8f297cddb0d877592b1ae67455c7f624a6123a98d636bdc76149ff5f",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "kimi-k3-release-2026",
+   "subject": "Kimi K3 released by…?",
+   "question": "Will Moonshot AI’s Kimi K3 model be released by June 30, 2026?",
+   "rules_primary": "This market will resolve to \"Yes\" if Moonshot AI’s Kimi K3 model is made available to the general public by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nKimi K3 refers to a product explicitly named Kimi K3 (e.g., Kimi K3.0 would count), or one that is recognized as the new flagship model or a successor to Kimi K2.5, consistent with the progression from Kimi K2 to Kimi K2.5. The release of any model within the Kimi K3 family will qualify as “Kimi K3”.\n\nProducts labeled as Kimi K2.6 or similar incremental versions will not count for this market’s resolution.\n\nFor this market to resolve to \"Yes,\" Moonshot AI’s Kimi K3 must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must be clearly defined and publicly announced by Moonshot AI as being accessible to the general public.\n\nIf a qualifying model is made publicly accessible and explicitly labeled with the relevant version name within the company’s official website, this will qualify as “publicly announced”. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public under the rules will not qualify.\n\nThe primary resolution source for this market will be official information from Moonshot AI, with additional verification from a consensus of credible reporting.",
+   "market_open_utc": "2026-04-02T22:14:19.067000+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-27T00:00:10+00:00",
+   "window_start_utc": "2026-04-02T22:14:19.067000+00:00",
+   "anchors": [
+    {
+     "search": "Moonshot AI Kimi"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-11T00:00:00+00:00",
+     "crowd_probability": 0.395,
+     "crowd_observed_at_utc": "2026-04-09T00:00:28+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-28T00:00:00+00:00",
+     "crowd_probability": 0.53,
+     "crowd_observed_at_utc": "2026-04-27T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-14T00:00:00+00:00",
+     "crowd_probability": 0.105,
+     "crowd_observed_at_utc": "2026-05-13T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-31T00:00:00+00:00",
+     "crowd_probability": 0.24,
+     "crowd_observed_at_utc": "2026-05-30T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-17T00:00:00+00:00",
+     "crowd_probability": 0.027,
+     "crowd_observed_at_utc": "2026-06-16T00:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xc274a9b32eb25394b720734b045820b7109e3ddd0de16ba577b10225fe924146",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "grok-5-release-2026",
+   "subject": "Grok 5 released by...?",
+   "question": "Grok 5 released by December 31?",
+   "rules_primary": "This market will resolve to \"Yes\" if xAI's Grok 5 model is made available to the general public by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nFor this market to resolve to \"Yes,\" Grok 5 must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must be clearly defined and publicly announced by xAI as being accessible to the general public.\n\nGrok 5 refers to a product explicitly named Grok 5 (e.g. Grok 5.0 would count), or one that is recognized as a successor to Grok 4 similar to the progression from Grok 2 to Grok 3. Products labeled as Grok 4.5 or similar will not count for this market's resolution.\n\nThe primary resolution source for this market will be official information from xAI, with additional verification from a consensus of credible reporting.",
+   "market_open_utc": "2025-08-07T20:35:15.036000+00:00",
+   "close_utc": "2026-01-01T09:33:33+00:00",
+   "decisive_bound_utc": "2025-11-29T00:00:08+00:00",
+   "window_start_utc": "2025-08-07T20:35:15.036000+00:00",
+   "anchors": [
+    {
+     "search": "Grok chatbot xAI"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-08-19T00:00:00+00:00",
+     "crowd_probability": 0.68,
+     "crowd_observed_at_utc": "2025-08-18T00:00:02+00:00"
+    },
+    {
+     "as_of_utc": "2025-09-10T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2025-09-09T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2025-10-02T00:00:00+00:00",
+     "crowd_probability": 0.32,
+     "crowd_observed_at_utc": "2025-10-01T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2025-10-25T00:00:00+00:00",
+     "crowd_probability": 0.3,
+     "crowd_observed_at_utc": "2025-10-24T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2025-11-16T00:00:00+00:00",
+     "crowd_probability": 0.095,
+     "crowd_observed_at_utc": "2025-11-15T00:00:07+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x8b2d2cdbda04bea88bb689424d8e070f650e239d11efc82a3ea76e6c074fbca8",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "us-bank-failures-june-2026",
+   "subject": "Which banks will fail by June 30?",
+   "question": "Will UBS fail by June 30, 2026?",
+   "rules_primary": "This market will resolve to “Yes” if the listed bank fails between market creation and June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No.”\n\nFor the purposes of this market, the listed bank will be considered to have “failed” if, within the listed date range, any of the following occurs under the bank’s applicable legal or regulatory framework:\n\n- The listed bank’s primary banking regulator formally declares the institution insolvent or non-viable, or withdraws or revokes the bank’s license or authorization, and such determination initiates or directly results in resolution, liquidation, wind-down, or transfer actions.\n- The listed bank enters a court-ordered liquidation, statutory resolution regime, or regulator-mandated wind-down, including the use of resolution tools such as bail-ins, forced asset transfers, or the establishment of a bridge bank.\n- A government or resolution authority intervenes in a manner that wipes out or subordinates existing equity of the listed bank and transfers effective control of the bank to the state or a designated resolution authority, with continued operations dependent on official intervention.\n- The listed bank publicly defaults on a payment obligation, including derivatives margin, repo, or physical commodity delivery, and such default is formally acknowledged by the bank’s primary regulator or resolution authority and directly results in the initiation of resolution, liquidation, license withdrawal, or regulator-mandated transfer of the bank.\n- The listed bank is subject to a compulsory merger, acquisition, or transfer of all or substantially all of its assets and liabilities ordered or directed by its primary banking regulator or resolution authority due to the bank’s financial condition or to prevent failure, regardless of whether a formal insolvency declaration or immediate equity wipeout is publicly announced at the time of transfer.\n\nIf there is a potential failure of the listed bank within this market’s date range and a qualifying regulatory or court action has occurred but has not yet been fully published by the relevant authority, this market may remain open  to allow for confirmation. If no qualifying failure is confirmed by that date, this market will resolve to “No.”\n\nThe primary resolution source for this market will be official statements, filings, or actions by the listed bank’s primary banking regulator or resolution authority; however, a consensus of credible reporting may also be used.",
+   "market_open_utc": "2025-12-31T02:51:03.578532+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-03-10T00:00:39+00:00",
+   "window_start_utc": "2025-12-31T02:51:03.578532+00:00",
+   "anchors": [
+    {
+     "search": "List of bank failures in the United States 2008 present"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-06T00:00:00+00:00",
+     "crowd_probability": 0.022,
+     "crowd_observed_at_utc": "2026-01-05T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-20T00:00:00+00:00",
+     "crowd_probability": 0.047,
+     "crowd_observed_at_utc": "2026-01-19T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-03T00:00:00+00:00",
+     "crowd_probability": 0.0455,
+     "crowd_observed_at_utc": "2026-02-02T00:00:26+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-16T00:00:00+00:00",
+     "crowd_probability": 0.0365,
+     "crowd_observed_at_utc": "2026-02-15T00:00:37+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-02T00:00:00+00:00",
+     "crowd_probability": 0.0345,
+     "crowd_observed_at_utc": "2026-03-01T00:00:52+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xb57cab2941546609df2c77672a535ba8374c5c2042f921fdcf3c1f072baf57dc",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "discord-ipo-2026",
+   "subject": "Discord IPO Closing Market Cap",
+   "question": "Will Discord not IPO by June 30, 2026?",
+   "rules_primary": "This market will resolve based on Discord's market capitalization at the closing price on its first day of trading.\n\nIf no IPO occurs by June 30, 2026, 11:59 PM ET, the market will resolve to \"No IPO by June 30, 2026\".\n\nMarket capitalization expresses the monetary value of a company’s outstanding shares, stated in its pricing currency. It is calculated as the number of shares outstanding multiplied by the closing share price on the first trading day.\n\nIf the relevant value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nResolution will be based on the primary exchange’s official listing page. In the event that the relevant figure is not displayed, another reliable source will be used.\n\nIn the event of an interruption in the course of the normal trading session on Discord’s first day of trading (e.g., a circuit breaker or half-day), the market will resolve according to the official closing price of the abbreviated session. If no such official closing price is published, the market will resolve according to the next trading day on which an official closing price is published, treating that as the first day of trading for purposes of this market.",
+   "market_open_utc": "2025-09-23T00:22:47.825650+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-07T00:00:13+00:00",
+   "window_start_utc": "2025-12-09T00:00:13+00:00",
+   "anchors": [
+    {
+     "title": "Discord"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-31T00:00:00+00:00",
+     "crowd_probability": 0.15,
+     "crowd_observed_at_utc": "2026-01-30T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-08T00:00:00+00:00",
+     "crowd_probability": 0.255,
+     "crowd_observed_at_utc": "2026-03-07T00:00:38+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-13T00:00:00+00:00",
+     "crowd_probability": 0.755,
+     "crowd_observed_at_utc": "2026-04-09T00:00:25+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-19T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-05-18T00:00:07+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x4a3fec7d1056cb56f28fb7b67d02caefd0e7644f5fc01ee2d1378ce407aa79e4",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "databricks-ipo-2026",
+   "subject": "Databricks IPO Closing Market Cap",
+   "question": "Will Databricks not IPO by June 30, 2026?",
+   "rules_primary": "This market will resolve based on Databricks' market capitalization at the closing price on its first day of trading.\n\nIf no IPO occurs by June 30, 2026, 11:59 PM ET, the market will resolve to \"No IPO by June 30, 2026\".\n\nMarket capitalization expresses the monetary value of a company’s outstanding shares, stated in its pricing currency. It is calculated as the number of shares outstanding multiplied by the closing share price on the first trading day.\n\nIf the relevant value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nResolution will be based on the primary exchange’s official listing page. In the event that the relevant figure is not displayed, another reliable source will be used.\n\nIn the event of an interruption in the course of the normal trading session on Databricks’ first day of trading (e.g., a circuit breaker or half-day), the market will resolve according to the official closing price of the abbreviated session. If no such official closing price is published, the market will resolve according to the next trading day on which an official closing price is published, treating that as the first day of trading for purposes of this market.",
+   "market_open_utc": "2025-09-23T00:18:19.033350+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-05T00:00:19+00:00",
+   "window_start_utc": "2025-12-07T00:00:19+00:00",
+   "anchors": [
+    {
+     "title": "Databricks"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-29T00:00:00+00:00",
+     "crowd_probability": 0.87,
+     "crowd_observed_at_utc": "2026-01-28T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-06T00:00:00+00:00",
+     "crowd_probability": 0.9215,
+     "crowd_observed_at_utc": "2026-03-05T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-11T00:00:00+00:00",
+     "crowd_probability": 0.919,
+     "crowd_observed_at_utc": "2026-04-09T00:00:35+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-17T00:00:00+00:00",
+     "crowd_probability": 0.855,
+     "crowd_observed_at_utc": "2026-05-16T00:00:16+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x1d36cf8059fa5a71c79bc41bdc7233fa9e505085ce359b6d01f3fc15f98c3b96",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "glencore-rio-tinto-merger-2026",
+   "subject": "Glencore and Rio Tinto sale/merger announced by June 30?",
+   "question": "Glencore and Rio Tinto sale/merger announced by June 30?",
+   "rules_primary": "This market will resolve to \"Yes\" if it is announced that Glencore (GLEN.L) will be, has been, or is being acquired by or merged with Rio Tinto (RIO.L) , or vice versa, by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nAn announcement by Glencore or Rio Tinto will qualify for a \"Yes\" resolution, regardless of whether the announced acquisition/merger actually occurs.\n\nPartial sales may count, as long as the acquiring company acquires a controlling interest in the other company. A “controlling interest” refers to a change in ownership sufficient to control the company’s strategic decisions (typically more than 50% of equity, or equivalent control via voting and governance rights). Transactions or investments that do not result in a transfer of controlling interest will not count.\n\nThe primary resolution source for this market will be official information from Glencore or Rio Tinto; however, a consensus of credible reporting may also be used.\n",
+   "market_open_utc": "2026-01-12T21:18:29.145970+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-05-07T00:00:09+00:00",
+   "window_start_utc": "2026-01-12T21:18:29.145970+00:00",
+   "anchors": [
+    {
+     "title": "Glencore"
+    },
+    {
+     "title": "Rio Tinto"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-24T00:00:00+00:00",
+     "crowd_probability": 0.735,
+     "crowd_observed_at_utc": "2026-01-23T00:00:34+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-15T00:00:00+00:00",
+     "crowd_probability": 0.1455,
+     "crowd_observed_at_utc": "2026-02-14T00:00:33+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-10T00:00:00+00:00",
+     "crowd_probability": 0.064,
+     "crowd_observed_at_utc": "2026-03-09T00:00:28+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-02T00:00:00+00:00",
+     "crowd_probability": 0.064,
+     "crowd_observed_at_utc": "2026-03-28T00:00:56+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-24T00:00:00+00:00",
+     "crowd_probability": 0.049,
+     "crowd_observed_at_utc": "2026-04-23T00:00:13+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xc49487996b94574c24dfc6250a0dfe01815485c679784822fee6a359022cae0f",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "tesla-xai-merger-2026",
+   "subject": "Tesla and xAI merger officially announced by June 30?",
+   "question": "Tesla and xAI merger officially announced by June 30?",
+   "rules_primary": "This market will resolve to \"Yes\" if it is officially announced that Tesla, Inc. will be, has been, or is being acquired by or merged with xAI, or vice versa, by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nAn announcement by Tesla or xAI within this market's timeframe will qualify for a \"Yes\" resolution, regardless of whether or when the announced acquisition/merger actually occurs.\n\nAnnouncements of partial sales may count, as long as the acquiring company acquires a controlling interest in the other company. A “controlling interest” refers to a change in ownership sufficient to control the company’s strategic decisions (typically more than 50% of equity, or equivalent control via voting and governance rights). Transactions or investments that do not result in a transfer of controlling interest will not count.\n\nThe primary resolution source for this market will be official information from Tesla or xAI; however, a consensus of credible reporting may also be used.",
+   "market_open_utc": "2026-01-29T22:31:28.036843+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-18T00:00:23+00:00",
+   "window_start_utc": "2026-01-29T22:31:28.036843+00:00",
+   "anchors": [
+    {
+     "title": "XAI (company)"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-02-12T00:00:00+00:00",
+     "crowd_probability": 0.085,
+     "crowd_observed_at_utc": "2026-02-11T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-12T00:00:00+00:00",
+     "crowd_probability": 0.09,
+     "crowd_observed_at_utc": "2026-03-11T00:00:28+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-08T00:00:00+00:00",
+     "crowd_probability": 0.065,
+     "crowd_observed_at_utc": "2026-04-05T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-06T00:00:00+00:00",
+     "crowd_probability": 0.036,
+     "crowd_observed_at_utc": "2026-05-05T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-03T00:00:00+00:00",
+     "crowd_probability": 0.0185,
+     "crowd_observed_at_utc": "2026-06-02T00:00:08+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x4a3ae5bc03b849fa2aae19b687428cc9cbf27ce27a966bacdc879fa067a62a2d",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "humanitys-last-exam-claude-june-2026",
+   "subject": "Claude score on Humanity’s Last Exam by June 30?",
+   "question": "Will an Anthropic Claude model score at least 45% on Humanity’s Last Exam?",
+   "rules_primary": "This market will resolve to \"Yes\" if the Humanity’s Last Exam leaderboard lists any Anthropic Claude model with a score of at least the specified score by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe resolution source will be the official Humanity’s Last Exam leaderboard https://scale.com/leaderboard/humanitys_last_exam.",
+   "market_open_utc": "2026-01-30T05:02:39.580062+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-29T00:00:03+00:00",
+   "window_start_utc": "2026-01-30T05:02:39.580062+00:00",
+   "anchors": [
+    {
+     "search": "Humanity's Last Exam benchmark"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-02-14T00:00:00+00:00",
+     "crowd_probability": 0.51,
+     "crowd_observed_at_utc": "2026-02-13T00:00:48+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-15T00:00:00+00:00",
+     "crowd_probability": 0.395,
+     "crowd_observed_at_utc": "2026-03-12T00:00:58+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-14T00:00:00+00:00",
+     "crowd_probability": 0.745,
+     "crowd_observed_at_utc": "2026-04-09T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-14T00:00:00+00:00",
+     "crowd_probability": 0.17,
+     "crowd_observed_at_utc": "2026-05-13T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-13T00:00:00+00:00",
+     "crowd_probability": 0.61,
+     "crowd_observed_at_utc": "2026-06-12T00:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x331ef908bdfd259bb5e6b018c9beb9323224b54c1a53aeeea6d2363de19426f6",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "chatgpt-ads-2026",
+   "subject": "GPT ads by...?",
+   "question": "GPT ads by March 31?",
+   "rules_primary": "This market will resolve to \"Yes\" if OpenAI integrates advertisements into ChatGPT, GPT-4, GPT-4.1, GPT-5, or any successor general-purpose GPT model made publicly available by March 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nLimited advertisement releases restricted to a specific region, model, or user group will qualify. The release must be publicly announced as accessible to the relevant users. Closed betas or fully private testing do not count.\n\nOnce implemented, the market will resolve to “Yes” immediately, regardless of whether the integration is later removed.\n\nAn announcement will not suffice to resolve this market to \"Yes\"; only the release of the advertisement integration will trigger a \"Yes\" resolution for this market.\n\nThe primary resolution source for this market will be official information from OpenAI; however, a consensus of credible reporting will also be used.",
+   "market_open_utc": "2025-12-05T20:57:56.329000+00:00",
+   "close_utc": "2026-02-10T15:42:45+00:00",
+   "decisive_bound_utc": "2026-02-10T00:00:37+00:00",
+   "window_start_utc": "2025-12-05T20:57:56.329000+00:00",
+   "anchors": [
+    {
+     "title": "ChatGPT"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-12T00:00:00+00:00",
+     "crowd_probability": 0.335,
+     "crowd_observed_at_utc": "2025-12-11T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2025-12-25T00:00:00+00:00",
+     "crowd_probability": 0.22,
+     "crowd_observed_at_utc": "2025-12-24T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-07T00:00:00+00:00",
+     "crowd_probability": 0.2,
+     "crowd_observed_at_utc": "2026-01-06T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-20T00:00:00+00:00",
+     "crowd_probability": 0.9495,
+     "crowd_observed_at_utc": "2026-01-19T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-02T00:00:00+00:00",
+     "crowd_probability": 0.9245,
+     "crowd_observed_at_utc": "2026-02-01T00:00:33+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x1448b6fb6823233b69a6f1226bddb952542c794059f94b720b30ae36fe702c28",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "bank-of-russia-april-2026-decision",
+   "subject": "Bank of Russia decision in April?",
+   "question": "Will the Bank of Russia decrease the key rate after the April Meeting?",
+   "rules_primary": "This market will resolve according to the change in the key rate resulting from the Bank of Russia’s April meeting, relative to the level it was prior to this meeting.\n\nThe resolution source for this market is information released by the Bank of Russia after its April 24, 2026 meeting as listed on the official Bank of Russia calendar: https://www.cbr.ru/eng/dkp/cal_mp/#t13\n\nThis market may resolve as soon as the Bank of Russia’s press release for their April 24, 2026 meeting with relevant data is issued. If no decision on the key rate is issued by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+   "market_open_utc": "2026-02-13T22:02:58.974757+00:00",
+   "close_utc": "2026-04-24T00:00:00+00:00",
+   "decisive_bound_utc": "2026-04-24T00:00:00+00:00",
+   "window_start_utc": "2026-02-13T22:02:58.974757+00:00",
+   "anchors": [
+    {
+     "title": "Central Bank of Russia"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-02-20T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-02-19T00:00:49+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-06T00:00:00+00:00",
+     "crowd_probability": 0.665,
+     "crowd_observed_at_utc": "2026-03-05T00:00:45+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-19T00:00:00+00:00",
+     "crowd_probability": 0.705,
+     "crowd_observed_at_utc": "2026-03-18T00:00:36+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-02T00:00:00+00:00",
+     "crowd_probability": 0.845,
+     "crowd_observed_at_utc": "2026-03-28T00:00:57+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-16T00:00:00+00:00",
+     "crowd_probability": 0.9165,
+     "crowd_observed_at_utc": "2026-04-12T00:00:13+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x9f8245922fe1050600f7fc8f48bf1b72647370806896989b13340f79ae135e7e",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "swiss-national-bank-march-2026-decision",
+   "subject": "Swiss National Bank decision in March?",
+   "question": "No change in Swiss National Bank policy rate after March Meeting?",
+   "rules_primary": "The Swiss National Bank (SNB) is scheduled to issue a press release for its in March 2026 Monetary Policy Assessment, including a decision on the SNB Policy Rate, on March 19, 2026 (https://www.snb.ch/en/services-events/digital-services/event-schedule).\n\nThis market will resolve according to the change in the upper bound of the SNB Policy Rate as a result of the decision of this assessment versus the level it was prior to the SNB March 2026 Monetary Policy Assessment.\n\nThe resolution source for this market will be official information from the Swiss National Bank released after its March 2026 Monetary Policy Assessment (https://www.snb.ch/en/the-snb/mandates-goals/monetary-policy/decisions); however, a consensus of credible reporting may also be used.\n\nThis market may resolve as soon as the Swiss National Banks's press release for the specified meeting with relevant data is issued. If no SNB policy rate decision is issued by the end date of their next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+   "market_open_utc": "2025-12-23T23:02:11.461996+00:00",
+   "close_utc": "2026-03-19T00:00:00+00:00",
+   "decisive_bound_utc": "2026-03-17T00:00:43+00:00",
+   "window_start_utc": "2025-12-23T23:02:11.461996+00:00",
+   "anchors": [
+    {
+     "title": "Swiss National Bank"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-01T00:00:00+00:00",
+     "crowd_probability": 0.645,
+     "crowd_observed_at_utc": "2025-12-31T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-17T00:00:00+00:00",
+     "crowd_probability": 0.89,
+     "crowd_observed_at_utc": "2026-01-16T00:00:20+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-02T00:00:00+00:00",
+     "crowd_probability": 0.925,
+     "crowd_observed_at_utc": "2026-02-01T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-19T00:00:00+00:00",
+     "crowd_probability": 0.955,
+     "crowd_observed_at_utc": "2026-02-18T00:00:34+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-07T00:00:00+00:00",
+     "crowd_probability": 0.962,
+     "crowd_observed_at_utc": "2026-03-06T00:00:34+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x3f426bad519776f3154ba11aa1050d8cc48cf756a14c0b3633cc5aad8f96fa83",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "google-veo-4-release-2026",
+   "subject": "VEO 4 released by...?",
+   "question": "VEO 4 released by June 30, 2026?",
+   "rules_primary": "This market will resolve to \"Yes\" if  Google DeepMind's Veo 4 model is made available to the general public by the listed date (ET). \n\nFor this market to resolve to \"Yes,\" Veo 4 must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must be clearly defined and publicly announced by Google as being accessible to the general public.\n\nVeo 4 refers to a product explicitly named Veo 4, Veo 4.0, or one that is recognized as a successor to Veo 3, similar to the progression from Veo 2 to Veo 3. Products labeled as Veo 3.2, Veo 3.5, or similar will not count for this market's resolution.\n\nThe primary resolution source for this market will be official information from Google, with additional verification from a consensus of credible reporting.",
+   "market_open_utc": "2026-04-28T20:08:25.842088+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "window_start_utc": "2026-04-28T20:08:25.842088+00:00",
+   "anchors": [
+    {
+     "search": "Veo text-to-video model Google"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-04T00:00:00+00:00",
+     "crowd_probability": 0.155,
+     "crowd_observed_at_utc": "2026-05-03T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-17T00:00:00+00:00",
+     "crowd_probability": 0.385,
+     "crowd_observed_at_utc": "2026-05-16T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-29T00:00:00+00:00",
+     "crowd_probability": 0.425,
+     "crowd_observed_at_utc": "2026-05-28T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-10T00:00:00+00:00",
+     "crowd_probability": 0.485,
+     "crowd_observed_at_utc": "2026-06-09T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-22T00:00:00+00:00",
+     "crowd_probability": 0.19,
+     "crowd_observed_at_utc": "2026-06-21T00:00:12+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x887de9a87677e35cd95826401bc060cfcd90f36825e8dbfa4b1a3c4a7058319a",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "apple-tv-hardware-march-2026",
+   "subject": "Will Apple release a new version of the Apple TV by March 31?",
+   "question": "Will Apple release a new version of the Apple TV by March 31?",
+   "rules_primary": "This market will resolve to \"Yes\" if Apple releases a new Apple TV product by March 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying product must be named \"Apple TV\" and be recognized as a successor to the original Apple TV, similar to the relationship between iPhone 14 and iPhone 15. A new Apple TV product released without a number, under a designation other than Apple TV 2 will qualify if it retains the original functions of the Apple TV and expands on them in such a way that it is clear that this product is a successor.\n\nIn order to be considered released, the product must be officially announced by Apple, or otherwise available for purchase by the general public within the specified timeframe. An announcement or unveiling alone, for example during a WWDC event, will be sufficient to resolve this market to \"Yes\".\n\nThe primary resolution source for this market will be official statements from Apple. However, a consensus of credible reporting may also be used.",
+   "market_open_utc": "2025-12-12T23:22:10.579491+00:00",
+   "close_utc": "2026-03-31T00:00:00+00:00",
+   "decisive_bound_utc": "2026-03-25T00:00:29+00:00",
+   "window_start_utc": "2025-12-12T23:22:10.579491+00:00",
+   "anchors": [
+    {
+     "search": "Apple TV digital media player"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-23T00:00:00+00:00",
+     "crowd_probability": 0.645,
+     "crowd_observed_at_utc": "2025-12-22T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-12T00:00:00+00:00",
+     "crowd_probability": 0.35,
+     "crowd_observed_at_utc": "2026-01-11T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-01T00:00:00+00:00",
+     "crowd_probability": 0.455,
+     "crowd_observed_at_utc": "2026-01-31T00:00:29+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-21T00:00:00+00:00",
+     "crowd_probability": 0.4,
+     "crowd_observed_at_utc": "2026-02-20T00:00:47+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-13T00:00:00+00:00",
+     "crowd_probability": 0.053,
+     "crowd_observed_at_utc": "2026-03-12T00:00:48+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xe2b3aca20d136af79f908b7c9cba9832b338e2c02083aa114444f273621b17b4",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "meta-mango-model-release-2026",
+   "subject": "Meta \"Mango\" model released by...?",
+   "question": "Meta \"Mango\" model released by June 30?",
+   "rules_primary": "Meta is developing a new frontier image and video-focused AI model codenamed “Mango”. You can read more about that here: https://finance.yahoo.com/news/meta-bets-mango-avocado-ai-224956071.html\n\nThis market will resolve to \"Yes\" if Meta makes a new frontier AI model for image and video generation, or any model confirmed by Meta to be the model codenamed “Mango” during development, available to the general public by the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nA frontier AI image and video model refers to a newly released Meta model that Meta describes as one of its most capable or next-generation, general-purpose flagship models for both image and video generation.\n\nA qualifying model must be a general purpose model for image and video generation. Models which are focused on a specific aspect of image or video creation (e.g. computer vision or video segmentation) will not qualify.\n\nUpgrades or successors to previous Meta models (e.g. Emu or SAM) will not count unless explicitly confirmed by Meta to be the model codenamed “Mango” during development or described by Meta as a frontier AI model for both image and video generation. \n\nFor this market to resolve to \"Yes,\" the relevant model must be launched and publicly accessible, including via open beta or open rolling free waitlist signups. A closed beta or any form of private access will not suffice. The release must be clearly defined and publicly announced by Meta as being accessible to the general public. \n\nA publicly-confirmed integration of a qualifying model into one of Meta’s primary AI buttons or portals (e.g. Instagram or Whatsapp) will qualify as a public release.\n\nThe primary resolution source for this market will be official information from Meta, with additional verification from a consensus of credible reporting.",
+   "market_open_utc": "2025-12-22T18:29:42.965076+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "window_start_utc": "2026-01-01T00:00:00+00:00",
+   "anchors": [
+    {
+     "search": "Meta AI Superintelligence Labs"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-18T00:00:00+00:00",
+     "crowd_probability": 0.865,
+     "crowd_observed_at_utc": "2026-01-17T00:00:24+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-23T00:00:00+00:00",
+     "crowd_probability": 0.86,
+     "crowd_observed_at_utc": "2026-02-22T00:00:33+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-31T00:00:00+00:00",
+     "crowd_probability": 0.44,
+     "crowd_observed_at_utc": "2026-03-30T00:00:59+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-06T00:00:00+00:00",
+     "crowd_probability": 0.25,
+     "crowd_observed_at_utc": "2026-05-05T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-11T00:00:00+00:00",
+     "crowd_probability": 0.13,
+     "crowd_observed_at_utc": "2026-06-10T00:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x4f4e779ccc54934157a3dde6882fc7a44448b7f65075897fe68fd92491e2f6f5",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "new-half-life-game-2026",
+   "subject": "New Half-Life game by...?",
+   "question": "New Half-Life game by March 31?",
+   "rules_primary": "This market will resolve to if Valve publicly and explicitly announces that a new Half-Life game is in production by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nTo qualify for a \"Yes\" resolution, the game must be explicitly acknowledged by Valve to be an installment of the Half-Life franchise or have the words \"Half-Life\" in the title. Updates to and expansion packs for already-released games will not be sufficient to resolve this market to \"Yes\". An announcement by Valve of a new qualifying game before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced game becomes available to the public. \n\nThe resolution source for this market will be official information from Valve or a consensus of credible sources.",
+   "market_open_utc": "2025-11-20T20:38:58.536255+00:00",
+   "close_utc": "2026-04-01T08:26:07+00:00",
+   "decisive_bound_utc": "2026-03-30T00:00:51+00:00",
+   "window_start_utc": "2025-11-20T20:38:58.536255+00:00",
+   "anchors": [
+    {
+     "title": "Half-Life (series)"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-03T00:00:00+00:00",
+     "crowd_probability": 0.55,
+     "crowd_observed_at_utc": "2025-12-02T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2025-12-29T00:00:00+00:00",
+     "crowd_probability": 0.475,
+     "crowd_observed_at_utc": "2025-12-28T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-23T00:00:00+00:00",
+     "crowd_probability": 0.48,
+     "crowd_observed_at_utc": "2026-01-22T00:00:25+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-18T00:00:00+00:00",
+     "crowd_probability": 0.32,
+     "crowd_observed_at_utc": "2026-02-17T00:00:34+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-16T00:00:00+00:00",
+     "crowd_probability": 0.15,
+     "crowd_observed_at_utc": "2026-03-15T00:00:58+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x971617659e97edf90f31fb60f676944dda5526ff15b25a5a6d2dcce5476fd339",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "ubisoft-bankruptcy-june-2026",
+   "subject": "Will Ubisoft announce bankruptcy by June 30?",
+   "question": "Will Ubisoft announce bankruptcy by June 30?",
+   "rules_primary": "This market will resolve to \"Yes\" if Ubisoft announces that it will file for bankruptcy or has filed for bankruptcy of any variety by June 30, 2026, 11:59 PM ET.\n\nAn announcement will suffice for a \"Yes\" resolution, regardless of if or when the actual filing occurs.\n\nThe announcement must be made through any of their official or verified channels, as a recorded or written statement by their CEO, legal representation, or other individual or team which officially represents Ubisoft.\n\nA definitive consensus of credible reporting may also be used.",
+   "market_open_utc": "2025-11-20T16:58:40.643123+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-11T00:00:12+00:00",
+   "window_start_utc": "2025-12-13T00:00:12+00:00",
+   "anchors": [
+    {
+     "title": "Ubisoft"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-02-04T00:00:00+00:00",
+     "crowd_probability": 0.0595,
+     "crowd_observed_at_utc": "2026-02-03T00:00:40+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-12T00:00:00+00:00",
+     "crowd_probability": 0.0645,
+     "crowd_observed_at_utc": "2026-03-11T00:00:57+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-23T00:00:00+00:00",
+     "crowd_probability": 0.0315,
+     "crowd_observed_at_utc": "2026-05-22T00:00:24+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xbb3097da94d7eaf185196f9b384c8e37499248ada1fcd0465b30531cca30d269",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "sam-altman-openai-equity-2026",
+   "subject": "Will Sam Altman get OpenAI equity by June 30?",
+   "question": "Will Sam Altman get OpenAI equity by June 30?",
+   "rules_primary": "This market will resolve to \"Yes\" if Sam Altman formally takes equity in OpenAI by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nTaking equity is defined as Sam Altman acquiring or being granted shares, stock options, or any other form of ownership interest in OpenAI.\n\nAny pre-existing interest held through Y Combinator's investment fund or other indirect holdings made prior to Altman becoming full-time at OpenAI will not count toward this market's resolution.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+   "market_open_utc": "2025-11-12T22:15:20.749229+00:00",
+   "close_utc": "2026-06-30T00:00:00+00:00",
+   "decisive_bound_utc": "2026-06-29T00:00:10+00:00",
+   "window_start_utc": "2025-12-31T00:00:10+00:00",
+   "anchors": [
+    {
+     "title": "Sam Altman"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-17T00:00:00+00:00",
+     "crowd_probability": 0.525,
+     "crowd_observed_at_utc": "2026-01-16T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-22T00:00:00+00:00",
+     "crowd_probability": 0.48,
+     "crowd_observed_at_utc": "2026-02-21T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-30T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-03-28T00:00:59+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-05T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-05-04T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-10T00:00:00+00:00",
+     "crowd_probability": 0.125,
+     "crowd_observed_at_utc": "2026-06-09T00:00:08+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0x9c40fa8814530a49242da117f909c226c79ac6ddbfecd5caa793593b81635f58",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "apple-cellular-macbook-2026",
+   "subject": "Will Apple release a MacBook with cellular connectivity by June 30?",
+   "question": "Will Apple release a MacBook with cellular connectivity by June 30?",
+   "rules_primary": "This market will resolve to \"Yes\" if Apple officially releases a \"MacBook\" product with cellular connectivity by June 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying product must be named \"MacBook\". A product that would accomplish a similar function will not qualify, the name must actually be \"MacBook\".\n\nIn order to be considered released, the product must be available for purchase by the general public within the specified timeframe. An announcement or unveiling alone is not sufficient.\n\nThe primary resolution source for this market will be official statements from Apple. However, a consensus of credible reporting may also be used.",
+   "market_open_utc": "2025-09-25T21:39:12.755188+00:00",
+   "close_utc": "2026-06-30T23:00:00+00:00",
+   "decisive_bound_utc": "2026-06-16T00:00:06+00:00",
+   "window_start_utc": "2025-12-18T00:00:06+00:00",
+   "anchors": [
+    {
+     "title": "MacBook Pro"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-04T00:00:00+00:00",
+     "crowd_probability": 0.31,
+     "crowd_observed_at_utc": "2026-01-03T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-09T00:00:00+00:00",
+     "crowd_probability": 0.455,
+     "crowd_observed_at_utc": "2026-02-08T00:00:31+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-17T00:00:00+00:00",
+     "crowd_probability": 0.065,
+     "crowd_observed_at_utc": "2026-03-15T00:00:59+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-22T00:00:00+00:00",
+     "crowd_probability": 0.037,
+     "crowd_observed_at_utc": "2026-04-19T00:00:59+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-28T00:00:00+00:00",
+     "crowd_probability": 0.065,
+     "crowd_observed_at_utc": "2026-05-27T00:00:05+00:00"
+    }
+   ]
+  },
+  {
+   "event_key": "polymarket:0xc90b05e8a6236f68d2a36f6a1225bd56c66b3d16ea05bc2029d0ad2107cd7d6a",
+   "split": "validation",
+   "domain": "nonpolitical",
+   "family": "openai-1t-valuation",
+   "subject": "OpenAI $1T+ valuation in 2025?",
+   "question": "OpenAI $1T+ valuation in 2025?",
+   "rules_primary": "This market will resolve to \"Yes\" if OpenAI achieves a public valuation of $1 trillion USD or more, or raises a private funding round that values the company at $1 trillion or more between June 22 and December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nTo qualify, the valuation must be explicitly confirmed by OpenAI or an overwhelming consensus of credible reporting. \n\nThe resolution source will be OpenAI’s official communications, however a consensus of credible reporting may also be used.",
+   "market_open_utc": "2025-06-23T16:38:16.988000+00:00",
+   "close_utc": "2026-01-01T10:25:17+00:00",
+   "decisive_bound_utc": "2025-12-13T00:00:21+00:00",
+   "window_start_utc": "2025-06-23T16:38:16.988000+00:00",
+   "anchors": [
+    {
+     "title": "OpenAI"
+    }
+   ],
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-07-10T00:00:00+00:00",
+     "crowd_probability": 0.075,
+     "crowd_observed_at_utc": "2025-07-09T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2025-08-14T00:00:00+00:00",
+     "crowd_probability": 0.085,
+     "crowd_observed_at_utc": "2025-08-13T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2025-09-17T00:00:00+00:00",
+     "crowd_probability": 0.105,
+     "crowd_observed_at_utc": "2025-09-16T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2025-10-21T00:00:00+00:00",
+     "crowd_probability": 0.08,
+     "crowd_observed_at_utc": "2025-10-20T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2025-11-24T00:00:00+00:00",
+     "crowd_probability": 0.0175,
+     "crowd_observed_at_utc": "2025-11-23T00:00:19+00:00"
+    }
+   ]
+  }
+ ]
+}

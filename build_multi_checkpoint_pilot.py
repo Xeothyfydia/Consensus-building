@@ -308,6 +308,13 @@ def main():
                                                    'decisive_bound_utc')})
         pilot = {'events': [dict(e, domain=domains.get(e['family'], 'unknown'),
                                  checkpoints=screens[e['event_key']]['checkpoints']) for e in events]}
+        # extra validation events on new nonpolitical subjects (find_validation_extension.py); they carry
+        # their own checkpoints and resolution text
+        ext = DIR / 'validation_extension.json'
+        if ext.exists():
+            for e in json.load(open(ext))['events']:
+                criteria[e['event_key']] = e.get('rules_primary', '')
+                pilot['events'].append(e)
         out = DIR / 'full'
     out.mkdir(exist_ok=True)
     audit, timelines, checkpoints, missing = [], [], [], []
