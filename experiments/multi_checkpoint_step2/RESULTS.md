@@ -30,11 +30,11 @@ Event-weighted Brier, difference vs crowd with 95% family-bootstrap interval:
 | test, 29 rows / 6 events | .4029 | .3175, -.0854 [-.1575, -.0189] | .3566, -.0463 [-.0846, -.0105] | .4018 (w = 0.02 from train), -.0011 [-.0092, +.0070] |
 | all 84, leave one family out | .2699 | .2308, -.0391 [-.0746, -.0122] | .2488, -.0211 [-.0404, -.0066] | .2257 (w unstable, 3.45 on all rows), -.0442 [-.1137, +.0158] |
 
-- Using the hard-number forecast directly beats the crowd on train and on test separately, with both intervals excluding zero. This is the first item in the project to do so on checkpoint rows from both splits.
+- Using the hard-number forecast directly beats the crowd on train and on test separately, with both intervals excluding zero.
 - A learned weight does not work with this little data: cross-validation within the 8 train families shrank it to almost zero, while fitting on all rows pushed it far past 1. The fixed rule "hard-number forecast where present, else crowd" is better than any fitted blend.
 - The gain is concentrated: on test, Spotify MAU, the Epstein discharge petition, Uber trips and Q3 GDP carry it; CPI and Reddit are flat or slightly worse. 17 events is small.
 - On test the crowd was unusually wrong for these rows (Brier .40), so the test gain size will not carry over.
 
 ## What this means
 
-Time left and the price path give nothing that transfers. Hard numbers do, but they cover only 84 of 1,553 checkpoints. The cheapest way to more skill is more coverage: gather hard numbers for the remaining numeric checkpoints (most nonpolitical events), then rescore with the fixed rule. Text models (embedding probe, LoRA) are still not justified by anything seen so far.
+Time left and the price path give nothing that transfers. Hard numbers do, but they cover only 84 checkpoints, out of about 400 nonpolitical checkpoints (2,037 in all). The cheapest way to more skill is more coverage: gather hard numbers for the remaining numeric checkpoints (most nonpolitical events), then rescore with the fixed rule. Text models (embedding probe, LoRA) are still not justified by anything seen so far.
