@@ -294,6 +294,60 @@ POLYMARKET_BATCH2 = {
     'farrer-by-election-winner': ('farrer-by-election-2026', 'political', S('2026 Farrer by-election')),
     'newark-mayoral-election': ('newark-mayoral-election-2026', 'political', S('2026 Newark mayoral election')),
 }
+# Batch 3 (Dec 3 2026): mostly non-election subjects, so test (18 fixed election families) and validation
+# can be evened out. Same rules as batch 2.
+POLYMARKET_BATCH3 = {
+    'openais-valuation-end-of-october-2026': ('openai-valuation-october-2026', 'nonpolitical', T('OpenAI')),
+    'openai-receives-federal-backstop-for-infrastructure-before-july': ('openai-federal-backstop-2026',
+        'nonpolitical', T('OpenAI', 'Stargate LLC')),
+    'anthropic-ipo-closing-market-cap': ('anthropic-s1-july-2026', 'nonpolitical', T('Anthropic')),
+    'will-anthropic-provide-mythos-to-the-us-government-by-june-30': ('anthropic-pentagon-agreement-june-2026',
+        'nonpolitical', T('Anthropic')),
+    'gemini-3pt5-released-by-june-30': ('gemini-four-public-release-2026', 'nonpolitical', T('Gemini (language model)')),
+    'new-gemini-reasoning-flagship-released-by': ('gemini-four-public-release-2026', 'nonpolitical',
+        T('Gemini (language model)')),
+    'deel-ipo-by-march-31': ('deel-ipo-2026', 'nonpolitical', T('Deel (company)')),
+    'us-takes-a-stake-in-spirit-airlines-by-may-31': ('spirit-airlines-stake-2026', 'nonpolitical', T('Spirit Airlines')),
+    'nasdaq-round-the-clock-trading-by-june-30': ('nasdaq-24h-trading-2026', 'nonpolitical', T('Nasdaq')),
+    'robinhood-launches-prediction-market-through-miaxdx-by-march-31': ('robinhood-prediction-markets-2026',
+        'nonpolitical', T('Robinhood Markets')),
+    'trump-media-x-tae-technologies-merger-closed-by-march-31': ('trump-media-tae-merger-2026', 'nonpolitical',
+        T('Trump Media & Technology Group')),
+    'will-trump-mobile-release-a-phone-by': ('trump-mobile-phone-2026', 'nonpolitical', S('Trump Mobile T1 phone')),
+    'how-much-will-iphone-17-cost': ('apple-iphone-17-pricing-2025', 'nonpolitical', T('iPhone 17')),
+    'which-companies-added-to-sp-500-in-q1-2026': ('sp500-additions-q1-2026', 'nonpolitical',
+        T('List of S&P 500 companies')),
+    'spx-hit-jun-2026': ('sp500-level-june-2026', 'nonpolitical', T('S&P 500')),
+    'how-high-will-10-year-treasury-yield-go-by-march-31': ('us-10-year-treasury-yield-march-2026', 'nonpolitical',
+        T('United States Treasury security')),
+    '2k-container-ship-transits-of-suez-canal-in-h1-2026': ('suez-canal-transits-2026-h1', 'nonpolitical',
+        T('Suez Canal', 'Red Sea crisis')),
+    '1k-container-ship-transits-of-suez-canal-in-q1-2026': ('suez-canal-transits-2026-h1', 'nonpolitical',
+        T('Suez Canal', 'Red Sea crisis')),
+    'south-korea-gdp-growth-in-q1-2026': ('south-korea-gdp-2026', 'nonpolitical', T('Economy of South Korea')),
+    'south-korea-gdp-growth-yoy-in-q2-2026': ('south-korea-gdp-2026', 'nonpolitical', T('Economy of South Korea')),
+    'south-korea-gdp-growth-yoy-in-q3-2026-20260723231127764': ('south-korea-gdp-2026', 'nonpolitical',
+        T('Economy of South Korea')),
+    'mexico-gdp-growth-in-q2-2026': ('mexico-gdp-2026', 'nonpolitical', T('Economy of Mexico')),
+    'mexico-gdp-growth-in-q3-2026': ('mexico-gdp-2026', 'nonpolitical', T('Economy of Mexico')),
+    'brazil-gdp-growth-in-q1-2026': ('brazil-gdp-2026', 'nonpolitical', T('Economy of Brazil')),
+    'brazil-gdp-growth-in-q2-2026-qoq': ('brazil-gdp-2026', 'nonpolitical', T('Economy of Brazil')),
+    'will-trump-denaturalize-any-citizen-by-june-30': ('us-denaturalization-2026', 'political',
+        S('Denaturalization United States Trump administration')),
+    'park-sung-jae-in-jail-by-march-31': ('korea-martial-law-prosecutions-2026', 'political', S('Park Sung-jae')),
+    'steve-bannon-exonerated-by-april-30': ('bannon-conviction-2026', 'political', T('Steve Bannon')),
+    'will-trump-create-a-tariff-dividend-by-june-30': ('tariff-dividend-2026', 'political',
+        T('Tariffs in the second Trump administration')),
+    'us-strike-on-syria-by': ('us-syria-strikes-2026', 'political', S('United States strikes in Syria 2026')),
+    'will-trump-visit-north-korea-by-april-30': ('trump-north-korea-visit-2026', 'political',
+        T('North Korea–United States relations')),
+    'will-israel-annex-syrian-territory-before-july': ('israel-syria-territory-2026', 'political',
+        S('Israeli invasion of Syria 2024')),
+    'will-olivia-rodrigo-release-a-new-original-album-by-august-31': ('olivia-rodrigo-album-2026', 'nonpolitical',
+        T('Olivia Rodrigo')),
+    'will-justin-bieber-drop-out-as-a-coachella-2026-headliner': ('coachella-2026', 'nonpolitical',
+        T('Coachella Valley Music and Arts Festival')),
+}
 # BIS byline regex per central bank, for new central-bank families (official_sources.json)
 BIS_MATCH = {
     'ecb-': 'European Central Bank|\\bECB\\b', 'bank-of-england-': 'Bank of England',
@@ -305,6 +359,8 @@ BIS_MATCH = {
     'rba-': 'Reserve Bank of Australia', 'bank-of-canada-': 'Bank of Canada',
     'uk-gdp-': 'Bank of England', 'germany-gdp-': 'Deutsche Bundesbank|European Central Bank',
     'eurozone-gdp-': 'European Central Bank|\\bECB\\b', 'japan-gdp-': 'Bank of Japan',
+    'south-korea-gdp-': 'Bank of Korea', 'mexico-gdp-': 'Bank of Mexico|Banco de M[eé]xico|Banxico',
+    'brazil-gdp-': 'Central Bank of Brazil|Banco Central do Brasil',
 }
 # GDP and Fed-linked families also take Fed releases and Fed speeches
 FED_LINKED = ('us-gdp-', 'us-real-gdp-', 'us-recession-')
@@ -366,7 +422,8 @@ def best_market(ev, split, family, domain, anchors):
 
 def main():
     import sys
-    batch2 = '--batch2' in sys.argv
+    batch = 3 if '--batch3' in sys.argv else 2 if '--batch2' in sys.argv else 1
+    batch2 = batch > 1
     fam_split = existing_families()
     taken = set()
     for split in ('train', 'validation', 'test'):
@@ -381,7 +438,7 @@ def main():
         for e in chosen:
             per_family[e['family']] = per_family.get(e['family'], 0) + 1
             fam_split.setdefault(e['family'], e['split'])
-    for slug, (family, domain, anchors) in (POLYMARKET_BATCH2 if batch2 else POLYMARKET).items():
+    for slug, (family, domain, anchors) in {1: POLYMARKET, 2: POLYMARKET_BATCH2, 3: POLYMARKET_BATCH3}[batch].items():
         split = fam_split.get(family, 'unassigned' if batch2 else 'train')
         if split != 'train' and not batch2:
             log.append((slug, f'skipped: family {family} is in {split}'))
@@ -397,6 +454,7 @@ def main():
         if not best or best[1]['event_key'] in taken:
             log.append((slug, 'not eligible' if not best else 'already used'))
             continue
+        best[1]['batch'] = batch
         chosen.append(best[1])
         labels[best[1]['event_key']] = best[2]
         taken.add(best[1]['event_key'])

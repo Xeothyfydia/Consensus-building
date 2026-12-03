@@ -8,7 +8,8 @@ entries). It never looks at outcomes, crowd accuracy or model results.
 
 Restrictions (so results other threads already scored stay valid): validation-extension families may stay
 in validation or move to train, never to test; expansion batch 1 families stay in train; only batch 2
-families (split 'unassigned') can go anywhere. Every move is written to split_moves.json.
+families (split 'unassigned') can go anywhere. A family assigned in an earlier balancing round ("balanced": true) stays put. Every move is written to
+split_moves.json (latest round; earlier rounds are in git history).
 
 Targets: each split should have the pooled category shares (over all usable families), with train holding
 about half of the usable families and validation and test about a quarter each.
@@ -74,7 +75,9 @@ GROUPS = {
     'tariffs': r'tariff', 'song-contests': r'eurovision|melodifestivalen|sanremo',
     'screen-awards': r'academy|actor-awards|emmy|grammy', 'gta': r'gta', 'xai': r'xai|grok',
     'bank-of-russia': r'bank-of-russia', 'israel': r'israel|netanyahu|abraham|board-of-peace|iran',
-    'venezuela': r'venezuela|machado', 'canada': r'canada', 'serbia': r'serbia|vucic', 'le-pen': r'le-pen',
+    'venezuela': r'venezuela|machado', 'google': r'gemini|google', 'sp500': r'sp500|bloom-energy',
+    'suez': r'suez', 'treasury': r'treasury', 'china-gdp': r'china-gdp', 'north-korea': r'north-korea|658ff48997b9350e',
+    'denaturalization': r'denaturaliz|02c4c5372f564e44', 'epstein': r'epstein', 'canada': r'canada', 'serbia': r'serbia|vucic', 'le-pen': r'le-pen',
 }
 
 
@@ -136,7 +139,9 @@ def main():
                 # Other threads already scored or tuned on the validation extension (cross-validation over
                 # train+validation) and on expansion batch 1 (as fresh train rows). Those families must not
                 # move into test (or batch 1 out of train), so earlier results stay valid.
-                if p.name == 'validation_extension.json':
+                if e['split'] in SPLITS and e.get('balanced'):
+                    ok = {e['split']}  # assigned in an earlier balancing round: stays put
+                elif p.name == 'validation_extension.json':
                     ok = {'validation', 'train'}
                 elif e.get('batch', 1) == 1:
                     ok = {'train'}
@@ -193,6 +198,7 @@ def main():
         for e in d['events']:
             if e['family'] in flexible:
                 e['split'] = split_of[e['family']]
+                e['balanced'] = True
         p.write_text(json.dumps(d, indent=1, ensure_ascii=False) + '\n')
     (DIR / 'split_moves.json').write_text(json.dumps({
         'description': 'Families whose split balance_splits.py changed (Dec 3 2026): family, old split, new split. '
