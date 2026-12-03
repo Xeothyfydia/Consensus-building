@@ -1,4 +1,5 @@
-"""Score round 3 (fresh holdout, 28 central-bank events). Pre-registered before any forecast was read.
+"""Score round 3 (fresh holdout: 28 central-bank events, plus round 3b = 4 numeric Wikipedia-based events
+(Tesla Q1/Q2 deliveries, LMArena March/June), added before any forecast existed). Pre-registered.
 
 Primary: blinded hard-number forecast vs crowd, event-weighted Brier, family bootstrap (families as
 assigned by the timelines thread), all 136 rows. Secondary: halfway rule; rows with vs without timeline.
@@ -30,7 +31,10 @@ def main(fdir):
                 r = json.loads(line)
                 f[r['id']] = r
     rows = []
-    for line in open(os.path.join(HERE, 'rows.jsonl'), encoding='utf-8'):
+    lines = open(os.path.join(HERE, 'rows.jsonl'), encoding='utf-8').read().splitlines()
+    if os.path.exists(os.path.join(HERE, 'rows_wiki.jsonl')):
+        lines += open(os.path.join(HERE, 'rows_wiki.jsonl'), encoding='utf-8').read().splitlines()
+    for line in lines:
         r = json.loads(line)
         L = lab[r['event_key']]
         yes = float(L['outcome_prices'][L['outcomes'].index('Yes')])
@@ -55,6 +59,9 @@ def main(fdir):
     out['all'] = block(rows)
     out['with_timeline'] = block([r for r in rows if r['has_timeline']])
     out['without_timeline'] = block([r for r in rows if not r['has_timeline']])
+    out['central_banks'] = block([r for r in rows if r['id'].startswith('c')])
+    if any(r['id'].startswith('w') for r in rows):
+        out['wiki_numeric'] = block([r for r in rows if r['id'].startswith('w')])
     out['recognised'] = sum(r['rec'] for r in rows)
     json.dump(out, open(os.path.join(HERE, 'score_round3.json'), 'w'), indent=1)
     for k, b in out.items():
