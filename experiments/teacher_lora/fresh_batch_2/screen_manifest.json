@@ -1,0 +1,172 @@
+{
+ "screened_on": "2026-12-02",
+ "request": "Fresh batch 2 candidate screen (requested by the \"Resolve the data blocker\" project thread).",
+ "candidate_count": 101,
+ "candidates_by_source": {
+  "polymarket": 40,
+  "kalshi_live": 44,
+  "kalshi_archive": 17
+ },
+ "screened": {
+  "kalshi_events_listed": 92835,
+  "kalshi_archive_events_fetched": 134,
+  "polymarket_events_listed": 5519
+ },
+ "excluded_by_reason": {
+  "kalshi_event_filters": {
+   "volume_below_20000_contracts": 2320,
+   "no_binary_settled_market": 1436,
+   "category_Financials": 32913,
+   "used_event_key": 150,
+   "noise_series": 5198,
+   "settled_outside_window": 23,
+   "category_Mentions": 407,
+   "category_Commodities": 37644
+  },
+  "polymarket_event_filters": {
+   "first_tag_pull": {
+    "settled_outside_window": 216,
+    "used_event_key": 183,
+    "no_resolved_market_with_20k_volume": 1842,
+    "noise_series": 608
+   },
+   "second_tag_pull": {
+    "noise_series": 196,
+    "settled_outside_window": 18,
+    "used_event_key": 2,
+    "no_resolved_market_with_20k_volume": 465
+   }
+  },
+  "alias_and_noise_review": {
+   "kalshi_series_excluded": {
+    "midterm, leadership or race-derived alias (us-midterms-2026, house-republican-leadership)": "KXENDORSEAOC KXOBAMARALLY KXFLMAILVOTE KXGENERALCOUNTY KXGOPSIXSENATE KXRUNBYMIDTERM KXFUNDRAISING KXHOUSEGOPLEADRUN KXSENATEDEMLEAD KXSENDEMLEADRUN KXSENDEMLEADVOTE KXSENGOPLEADRUN KXTALARICODROPOUT KXTHUNEELECT KXTXAGCOM KXSTATELEG KXLA13",
+    "israel-legislative-election-2026 alias": "KXISRAELANYSEAT KXISRAELBLOCMAJ KXISRAELBLOCMOST",
+    "used family (handoff list or 2 Dec screen) alias": "KXCABALLOTMEASURES KXCABILLIONAIRETAX KXWEALTHTAXEFFECT KXWAYMOCITY KXKEVCOUNT KXSUEZWEEKLY KXPANAMAWEEKLY KXBUILDPERMS KXEGGS KXOER KXELECTIONEMERGENCY KXGUILFOYLEOUT KXTRUMPADMINLEAVE KXGOETTINGENMAYOR KXOTTAWAMAYOR KXHOLBORNBYPARTY KXHOLBORNPLACE3RD KXCHIPBURRITO KXDDCOLDBREW KXTBCRUNCHWRAP",
+    "AI model/lab or OpenRouter/Vercel share alias": "KXAGICO KXAISPIKE KXLLM1 KXTRUMPAIMEET KXTRUMPAIRENAME KXUSCHINAAIHOTLINE KXUSCHINAAISAFETY KXGOOGVREQ KXGOOGVSPEND KXOSSPEND KXOPENSOURCESHARE",
+    "GTA VI / Billboard / streaming families alias": "KXFEATURE KXGTA6SONGS KXMC KXPUREALBUMS KXGAMERELEASE KX10SONG KX20SONG KXARTISTSTREAMSY KXWEEKSNUM1 KXTOPALBUMBYTAYLORSWIFT KXALBUMEQUIV KXSONGRELEASE KXALBUMRELEASE",
+    "trump-votehub-approval alias": "KXAPRPOTUS KXTRUMPAPPROVE KXTRUMPAPPROVALBELOW",
+    "noise: travel/meeting counts, combos, mention-like": "KXDCGOLFVISITCOUNT KXLAGODAYS KXLAGOVISITCOUNT KXNJGOLFVISITCOUNT KXTRUMPNUMSTATES KXTRUMPSTATES KXTRUMPSTATESMON KXTRUMPMEETING KXWHVISIT KXTRUMPCHINA KXTRUMPBULLCASECOMBO KXWHPRESSBANEND KXZACHARIANEXTBRIEF KXIDHB932 KXRIEMANNRES KXSTEAMTOPSELLER",
+    "price/rate ticker or weather-driven": "KXSOFRD KXUSTYLD KXTGAW KXTRUEV KXTXERCOTPEAKD KXFLYCANCJFK KXMACYSBALLOONS",
+    "sports or sports business": "KXTRUMPUFC KXLOCALLAW"
+   },
+   "polymarket_events_excluded": {
+    "us-midterms-2026 alias": 7,
+    "used family california-wealth-tax (target:bdc1f882b05df717)": 2,
+    "pending Waymo candidate alias": 1,
+    "us-iran-israel-2026 / israel election alias": 9,
+    "banxico / pboc used families": 2,
+    "new-zealand-general-election-2026 alias": 1,
+    "french-socialist-presidential-primary-2026 alias": 1,
+    "south african / italian municipal (johannesburg-mayor, venice-mayor) alias": 3,
+    "us-unemployment-august-2026 alias (same release)": 1,
+    "senate-banking-clarity-markup-may-2026 alias": 1,
+    "billboard chart families alias": 2,
+    "turkey (target:84cb6e036a31461e) alias": 1,
+    "china-taiwan-2026 alias": 1,
+    "congress member departure / us-cabinet alias": 2,
+    "sports or sports business": 4,
+    "noise: mention-style or private-individual question": 2
+   },
+   "note": "Kalshi series and Polymarket events not mapped to a family in k_families/k_arch_families/pm_families were excluded as alias of a used family or noise after title review; regex rules are in aliases.py."
+  },
+  "snapshot_stage": {
+   "kalshi_live": {
+    "no_two_sided_quote_at_snapshot": 123,
+    "market_not_open_at_snapshot": 431,
+    "family_no_snapshot": 9,
+    "settled_before_snapshot": 45,
+    "family_lost_after_cutoff_move": 2
+   },
+   "kalshi_archive": {
+    "settled_before_snapshot": 99,
+    "market_not_open_at_snapshot": 189,
+    "family_no_snapshot": 12,
+    "no_two_sided_quote_at_snapshot": 132
+   },
+   "polymarket": {
+    "market_not_open_at_snapshot": 54,
+    "family_no_snapshot": 21,
+    "settled_before_snapshot": 3
+   }
+  },
+  "final_stage": {
+   "manual_alias_exclusions": {
+    "us-midterms-2026 alias (3 Nov US candidate race; Collin County Judge is in that family)": 12,
+    "alias of a used Harris 2028 announcement question": 1,
+    "alias of a used Tony nominations question": 1,
+    "alias of used question \"Trump out as President before GTA VI?\"": 1
+   },
+   "families_merged_across_sources": 10,
+   "outside_3_97_band": 20
+  }
+ },
+ "overlap_sources_checked": [
+  "origin/main:experiments/teacher_lora/additional_holdout/additional_holdout.zip",
+  "origin/main:experiments/teacher_lora/expanded_fresh_family_holdout/expanded_fresh_family_holdout.zip",
+  "origin/main:experiments/teacher_lora/expanded_labels.jsonl",
+  "origin/main:experiments/teacher_lora/expanded_labels_33.jsonl",
+  "origin/main:experiments/teacher_lora/exports/replacement_scalar/scalar-replacement-t2nglrh9/replacement-crowd-lora.zip",
+  "origin/main:experiments/teacher_lora/fresh_batch_2026_12/crowd_prices.jsonl",
+  "origin/main:experiments/teacher_lora/fresh_batch_2026_12/drafts/draft_packets.jsonl",
+  "origin/main:experiments/teacher_lora/fresh_batch_2026_12/fresh_batch_2026_12.zip",
+  "origin/main:experiments/teacher_lora/fresh_family_holdout/fresh_family_holdout.zip",
+  "origin/main:experiments/teacher_lora/fresh_holdout/packets.jsonl",
+  "origin/main:experiments/teacher_lora/fresh_holdout/scores.jsonl",
+  "origin/main:experiments/teacher_lora/next_fresh_family_holdout/next_fresh_family_holdout.zip",
+  "origin/main:experiments/teacher_lora/pilot_labels.jsonl",
+  "origin/main:experiments/teacher_lora/shift_support_labels_51.jsonl",
+  "origin/main:experiments/teacher_lora/supplemental_holdout/supplemental_holdout.zip",
+  "origin/main:experiments/teacher_lora/teacher-packets.zip",
+  "origin/main:experiments/teacher_lora/updated_dataset/teacher_label_additions.jsonl",
+  "origin/main:experiments/teacher_lora/updated_dataset/updated_teacher_packets.zip",
+  "origin/main:training_data/simple_forecasting_v1/approved_training_export.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/event_inputs.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/provenance_and_labels_DO_NOT_PROMPT.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/rejections_DO_NOT_PROMPT.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/scope_inventory_REVIEW_ONLY.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/test.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/train.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/validation.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/approved_training_export.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/btf3_candidates_DO_NOT_PROMPT.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/btf3_crowd_catalog_search_DO_NOT_PROMPT.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/btf3_crowd_search_audit_DO_NOT_PROMPT.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/btf3_expansion_preview_DO_NOT_PROMPT.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/btf3_supplemental_search_DO_NOT_PROMPT.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/epoch2_followup_test.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/event_inputs.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/pending_events_REVIEW_ONLY.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/test.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/train.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/train_with_unverified.jsonl",
+  "origin/main:training_data/simple_forecasting_v1/verification/validation.jsonl",
+  "claude/eager-goldberg-oymsz8:training_data/simple_forecasting_v1/verification/fresh_batch_candidates_2026-12-02_DO_NOT_PROMPT.json"
+ ],
+ "overlap_counts": {
+  "families": 459,
+  "event_keys": 1152,
+  "question_texts": 2586
+ },
+ "method": {
+  "pool": "Kalshi events and Polymarket markets (volume >= $20k; Kalshi event volume >= 20,000 contracts) settling 2026-06-01 to 2026-12-01. Excluded sports, crypto, weather, price-ticker, mention and chart series.",
+  "cutoff": "10:00 UTC three days before the latest market close in the event (Polymarket: earlier of latest close and scheduled end date). Moved earlier to the day before a date in the Kalshi event ticker, and capped at 2026-11-02 10:00 UTC for questions decided by the 3 Nov US election.",
+  "snapshot": "cutoff minus 21 days. Kalshi: hourly yes bid/ask midpoint at the last candle at or before the snapshot with both a bid (>0) and an ask (<1). Polymarket: last CLOB price-history point (fidelity 60) at or before the snapshot.",
+  "selection": "One market per family, closest to 0.5 at its snapshot, among markets open at the snapshot. Outcomes were not used.",
+  "extra_exclusions": [
+   "market settled at or before its snapshot",
+   "Kalshi market without a two-sided quote at the snapshot (Polymarket history has no bid/ask, so this check is Kalshi-only)",
+   "3-97% crowd band applied last, after all other exclusions"
+  ],
+  "early_settlement_rule": "If the chosen market settled before its default cutoff, the cutoff was moved to 3 days before settlement and the snapshot re-taken (flagged in review_flag). Early settlement correlates with Yes outcomes, so this step uses settlement timing, though not the outcome itself.",
+  "alias_rule": "Exclude any family matching or plausibly aliasing a used family, by family name, event key and question text (regex rules plus word-overlap check against all used question texts, reviewed by hand)."
+ },
+ "coverage_limits": [
+  "Kalshi markets settled before 2026-10-02 are in Kalshi's historical archive. Events were listed back into mid-September 2026 (and some earlier archived events appeared in the listing); their markets were fetched from the archive by event. A full June-September Kalshi sweep was not completed because of API rate limits.",
+  "Polymarket events were pulled by topic tag; events without a matching tag were not seen.",
+  "The batch is short of the ~150 target mainly because most high-volume June-November questions belong to used families (US midterms, Iran/Israel, Russia/Ukraine, central banks, monthly US data releases, Brazil/Israel/Taiwan/Korea elections, AI model rankings)."
+ ],
+ "files": {
+  "candidates": "candidates.jsonl (no outcome field)",
+  "outcomes": "outcomes_DO_NOT_PROMPT.jsonl (event_key, outcome, settled_utc; scoring only)"
+ }
+}
