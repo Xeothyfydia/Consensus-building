@@ -217,3 +217,26 @@ Two rules that need no new gathering were tested on top of the existing forecast
 Verdict: neither rule helps. The earlier rescaling hint was noise from a few rows. Linked-market prices are already consistent enough that forcing them to add up adds nothing.
 
 **Where state facts help (descriptive, 287 rows pooled, not a test).** The gain sits on uncertain prices: crowd 0.3–0.7 gave −0.0096 (96%) and 0.7–0.9 gave −0.0074 (88%). Near-certain prices gained nothing, and below 0.1 state facts slightly hurt (+0.0017, pushing long shots up). The last checkpoint before resolution gained nothing (+0.0017); the first four gained −0.002 to −0.011. If facts are gathered selectively, mid-priced rows before the final checkpoint are where they pay off. This would need a fresh test before being used as a rule.
+
+## Targeted state facts on a third fresh set
+
+The descriptive finding above (state facts gain on mid-priced rows before the final checkpoint) was turned into a pre-registered test on new rows (`checkpoints/select_third_checkpoints.py`). Every unused checkpoint of a non-midterm, non-numeric event was eligible if it had 5+ timeline entries, a crowd price between 0.10 and 0.90, was not the event's last checkpoint, and was at least 14 days from any checkpoint of that event used before (7 days from the original 250-question cutoff for validation and test events). At most 2 rows per event were drawn (seed 11): 117 rows, 74 events. Facts were gathered on the user's PC (917 facts; none failed the leak filter, and a second scan removed two notes that mentioned later events). Forecasters ran blind, one row at a time, and forecasts were frozen in git (`checkpoints/forecasts/state_facts_third.jsonl`) before scoring (`checkpoints/score_cp_third.py`, output in `checkpoints/results/cp_state_facts_third.txt`).
+
+Pass rule, fixed in advance: state facts beat the crowd on all 117 rows with the event-clustered 95% interval below zero.
+
+| Slice | Rows | State facts | Crowd | Difference |
+|---|---|---|---|---|
+| **All rows (primary)** | 117 | 0.17892 | 0.18727 | **−0.0083 [−0.0162, −0.0002], 98%** (family-clustered [−0.0193, +0.0016], 94%) |
+| Political (secondary) | 94 | 0.16141 | 0.17232 | −0.0109 [−0.0189, −0.0027], 99% (family-clustered 97%) |
+| Nonpolitical | 23 | 0.25050 | 0.24835 | +0.0022, 43% |
+| Train-split events | 45 | 0.21231 | 0.21239 | −0.0001, 51% |
+| Validation-split events | 34 | 0.18703 | 0.19808 | −0.0110, 92% |
+| Test-split events | 38 | 0.13214 | 0.14785 | −0.0157 [−0.0275, −0.0031], 99% |
+| Crowd 0.3–0.9 | 86 | 0.19661 | 0.20646 | −0.0099, 97% |
+| Rows moved off the crowd | 55 | 0.16934 | 0.18709 | −0.0177, 98% |
+
+Forecasters kept the crowd on 62 rows, moved up on 27 and down on 28 (mean move 0.031); 40 of 55 moves pointed toward the outcome. By family: Canada −0.0358 (19 rows), Iran–Israel −0.0214 (11), Russia–Ukraine −0.0022 (14), Brazil +0.0021 (19), US monetary policy +0.0085 (13). Dropping the best 1, 3, 5 and 10 rows leaves −0.0073, −0.0055, −0.0040 and −0.0008.
+
+Pooled with the two earlier non-midterm sets (404 rows, 152 events; descriptive, events repeat): −0.0056 [−0.0100, −0.0012], 99%; political 341 rows −0.0060 [−0.0103, −0.0017], 100%.
+
+Verdict: the pre-registered test passed, narrowly. Targeted at mid-priced rows before the final checkpoint, state facts beat the crowd, and on political rows the gain is larger and its interval clearly excludes zero; the test-split events gained most. Caveats: the family-clustered interval still touches zero (94%), the gain comes mostly from Canada and Iran–Israel, nonpolitical rows gained nothing, and the targeting rule was chosen from the earlier sets (though it was fixed before this set was gathered). Across all three sets the direction has held every time.

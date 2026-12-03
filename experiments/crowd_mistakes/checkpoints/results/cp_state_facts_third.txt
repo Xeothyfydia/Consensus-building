@@ -1,0 +1,35 @@
+third-set rows: 117; kept at crowd 62, up 27, down 28, mean |shift| 0.0312
+
+=== PRIMARY: state facts vs crowd, all third-set rows
+  all third set                            n=117 ev= 74  0.17892 vs 0.18727  d -0.0083 event-CI [-0.0162,-0.0002] 98% | family-CI [-0.0193,+0.0016] 94%
+
+=== SECONDARY: political third-set rows
+  political                                n= 94 ev= 61  0.16141 vs 0.17232  d -0.0109 event-CI [-0.0189,-0.0027] 99% | family-CI [-0.0224,+0.0004] 97%
+
+=== other slices (third set)
+  nonpolitical                             n= 23 ev= 13  0.25050 vs 0.24835  d +0.0022 event-CI [-0.0200,+0.0248] 43% | family-CI [-0.0172,+0.0109] 39%
+  split=train                              n= 45 ev= 26  0.21231 vs 0.21239  d -0.0001 event-CI [-0.0121,+0.0128] 51% | family-CI [-0.0088,+0.0061] 53%
+  split=validation                         n= 34 ev= 24  0.18703 vs 0.19808  d -0.0110 event-CI [-0.0261,+0.0050] 92% | family-CI [-0.0517,-0.0002] 98%
+  split=test                               n= 38 ev= 24  0.13214 vs 0.14785  d -0.0157 event-CI [-0.0275,-0.0031] 99% | family-CI [-0.0279,+0.0127] 72%
+  crowd 0.3-0.9                            n= 86 ev= 55  0.19661 vs 0.20646  d -0.0099 event-CI [-0.0198,+0.0004] 97% | family-CI [-0.0226,+0.0022] 93%
+  crowd 0.1-0.3                            n= 31 ev= 26  0.12987 vs 0.13402  d -0.0042 event-CI [-0.0118,+0.0037] 84% | family-CI [-0.0119,+0.0049] 83%
+  moved off crowd (>=0.005)                n= 55 ev= 44  0.16934 vs 0.18709  d -0.0177 event-CI [-0.0334,-0.0008] 98% | family-CI [-0.0374,+0.0033] 94%
+  moved >= 0.05                            n= 35 ev= 27  0.13804 vs 0.15958  d -0.0215 event-CI [-0.0433,+0.0029] 96% | family-CI [-0.0487,+0.0076] 89%
+  moved rows pointing toward the outcome: 40 of 55
+
+=== by family (fresh, families with 5+ rows)
+  canada-elections-2026            n= 19 d -0.0358
+  brazil-elections-2026            n= 19 d +0.0021
+  russia-ukraine-2026              n= 14 d -0.0022
+  us-monetary-policy-2026          n= 13 d +0.0085
+  us-iran-israel-2026              n= 11 d -0.0214
+
+=== robustness: drop the k best rows for state facts (third set)
+  drop  1: d -0.0073
+  drop  3: d -0.0055
+  drop  5: d -0.0040
+  drop 10: d -0.0008
+
+=== descriptive: earlier non-midterm state-facts rows + third set pooled (events repeat across sets)
+  pooled                                   n=404 ev=152  0.15602 vs 0.16157  d -0.0056 event-CI [-0.0100,-0.0012] 99% | family-CI [-0.0106,-0.0008] 99%
+  pooled political                         n=341 ev=130  0.14846 vs 0.15449  d -0.0060 event-CI [-0.0103,-0.0017] 100% | family-CI [-0.0118,-0.0009] 99%

@@ -59,7 +59,7 @@ def cmp(name, ids):
 
 
 sh = np.array([SF[i] - c[i] for i in fresh])
-say(f"fresh rows: {len(third set)}; kept at crowd {int((abs(sh) < 0.005).sum())}, up {int((sh >= 0.005).sum())}, "
+say(f"third-set rows: {len(fresh)}; kept at crowd {int((abs(sh) < 0.005).sum())}, up {int((sh >= 0.005).sum())}, "
     f"down {int((sh <= -0.005).sum())}, mean |shift| {abs(sh).mean():.4f}")
 say("\n=== PRIMARY: state facts vs crowd, all third-set rows")
 cmp("all third set", fresh)
