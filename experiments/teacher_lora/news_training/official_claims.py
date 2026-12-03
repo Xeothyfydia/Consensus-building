@@ -1,7 +1,7 @@
 """Turn weekly official releases (FRED copies) into dated claims for slice questions.
 Release times follow each publisher's fixed weekly schedule; only releases strictly
 between snapshot and cutoff are kept. Values are FRED's current vintage."""
-import csv, json, datetime as dt
+import csv, json, sys, datetime as dt
 from zoneinfo import ZoneInfo
 ET = ZoneInfo('America/New_York'); UTC = dt.timezone.utc
 HOL_MON = {'2026-05-25', '2026-09-07', '2026-10-12'}  # EIA Monday releases slip to Tuesday
@@ -45,33 +45,42 @@ def monthly_text(kind, m):
         return None if v is None else f"BLS JOLTS: job openings were {int(v)/1000:.2f} million in {MN(m)}."
 SCHED = [l.split() for l in open('fred/bls_schedule_2026.txt') if l.strip()]
 MONTHLY = [('KXCPI', ['PPI']), ('KXPCE', ['CPI', 'PPI']), ('KXPAYROLLS', ['JOLTS']), ('KXU3', ['JOLTS']),
-           ('KXJOLTSOPEN', ['ES']), ('KXUSRETAIL', ['CPI']), ('FED', ['CPI', 'ES', 'PPI'])]
-out = []
-for q in json.load(open('slice.json')):
-    k = q['event_key']
-    ser = next((s for p, s in MAP if k.startswith('kalshi:' + p)), None)
-    isfed = k.startswith('polymarket:') and ' Fed ' in ' ' + q['question'] + ' '
-    kinds = next((ks for p, ks in MONTHLY if (p == 'FED' and isfed) or k.startswith('kalshi:' + p)), [])
-    if not ser and not kinds: continue
-    snap = dt.datetime.fromisoformat(q['snapshot_utc']); cut = dt.datetime.fromisoformat(q['forecast_as_of_utc'])
-    rows = load(ser) if ser else []; claims = []
-    for kind, m, d, t in SCHED:
-        if kind not in kinds: continue
-        h, mi = map(int, t.split(':')); r = at(d, 0, h, mi)
-        txt = monthly_text(kind, m)
-        if txt and snap < r < cut:
-            sid = {'CPI': 'CPIAUCSL', 'PPI': 'PPIFIS', 'ES': 'PAYEMS', 'JOLTS': 'JTSJOL'}[kind]
-            claims.append(dict(text=txt, url=f'https://fred.stlouisfed.org/series/{sid}', pub=r.strftime('%Y-%m-%dT%H:%M:%SZ'),
-                               source=f'BLS {kind} release (values: FRED {sid}, current vintage)', kind='official_release'))
-    for i, (d, v) in enumerate(rows):
-        r = SER[ser]['rel'](d)
-        if snap < r < cut:
-            p = rows[i - 1][1] if i and (dt.date.fromisoformat(d) - dt.date.fromisoformat(rows[i-1][0])).days == 7 else None
-            claims.append(dict(text=SER[ser]['fmt'](d, v, p), url=f'https://fred.stlouisfed.org/series/{ser}',
-                               pub=r.strftime('%Y-%m-%dT%H:%M:%SZ'), source=SER[ser]['name'], kind='official_release'))
-    assert all(snap < dt.datetime.fromisoformat(c['pub'].replace('Z', '+00:00')) < cut for c in claims)
-    claims.sort(key=lambda c: c['pub'])
-    out.append(dict(event_key=k, series=ser, monthly=kinds, claims=claims))
-with open('official_claims.jsonl', 'w') as f:
-    for r in out: f.write(json.dumps(r) + '\n')
-for r in out: print(len(r['claims']), r['series'], r['monthly'], r['event_key'][:60])
+           ('KXJOLTSOPEN', ['ES']), ('KXUSPPIYOY', ['CPI']), ('KXUSRETAIL', ['CPI']), ('FED', ['CPI', 'ES', 'PPI'])]
+
+def main():
+    out = []
+    SRC = sys.argv[1] if len(sys.argv) > 1 else 'slice.json'
+    OUT = sys.argv[2] if len(sys.argv) > 2 else 'official_claims.jsonl'
+    QS = json.load(open(SRC)) if SRC.endswith('.json') else [json.loads(l) for l in open(SRC)]
+    for q in QS:
+        k = q['event_key']
+        ser = next((s for p, s in MAP if k.startswith('kalshi:' + p)), None)
+        isfed = k.startswith('polymarket:') and ' Fed ' in ' ' + q['question'] + ' '
+        kinds = next((ks for p, ks in MONTHLY if (p == 'FED' and isfed) or k.startswith('kalshi:' + p)), [])
+        if not ser and not kinds: continue
+        snap = dt.datetime.fromisoformat(q['snapshot_utc']); cut = dt.datetime.fromisoformat(q['forecast_as_of_utc'])
+        rows = load(ser) if ser else []; claims = []
+        for kind, m, d, t in SCHED:
+            if kind not in kinds: continue
+            h, mi = map(int, t.split(':')); r = at(d, 0, h, mi)
+            txt = monthly_text(kind, m)
+            if txt and snap < r < cut:
+                sid = {'CPI': 'CPIAUCSL', 'PPI': 'PPIFIS', 'ES': 'PAYEMS', 'JOLTS': 'JTSJOL'}[kind]
+                claims.append(dict(text=txt, url=f'https://fred.stlouisfed.org/series/{sid}', pub=r.strftime('%Y-%m-%dT%H:%M:%SZ'),
+                                   source=f'BLS {kind} release (values: FRED {sid}, current vintage)', kind='official_release'))
+        for i, (d, v) in enumerate(rows):
+            r = SER[ser]['rel'](d)
+            if snap < r < cut:
+                p = rows[i - 1][1] if i and (dt.date.fromisoformat(d) - dt.date.fromisoformat(rows[i-1][0])).days == 7 else None
+                claims.append(dict(text=SER[ser]['fmt'](d, v, p), url=f'https://fred.stlouisfed.org/series/{ser}',
+                                   pub=r.strftime('%Y-%m-%dT%H:%M:%SZ'), source=SER[ser]['name'], kind='official_release'))
+        assert all(snap < dt.datetime.fromisoformat(c['pub'].replace('Z', '+00:00')) < cut for c in claims)
+        claims.sort(key=lambda c: c['pub'])
+        out.append(dict(event_key=k, series=ser, monthly=kinds, claims=claims))
+    with open(OUT, 'w') as f:
+        for r in out: f.write(json.dumps(r) + '\n')
+    for r in out: print(len(r['claims']), r['series'], r['monthly'], r['event_key'][:60])
+
+
+if __name__ == '__main__':
+    main()
