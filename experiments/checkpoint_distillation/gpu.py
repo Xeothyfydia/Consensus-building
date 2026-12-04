@@ -35,10 +35,16 @@ def load_model(repo, pin, train=False):
     if not torch.cuda.is_available():
         raise RuntimeError("This notebook requires one CUDA GPU.")
     tokenizer = AutoTokenizer.from_pretrained(repo, revision=pin)
-    model = AutoModelForCausalLM.from_pretrained(
-        repo, revision=pin, torch_dtype=torch.float16, device_map={"": 0} if train else "auto",
-        **({} if train else {"max_memory": {0: "14GiB", "cpu": "12GiB"}, "offload_folder": "offload"}),
-    )
+    placement = {"device_map": {"": 0}}
+    if not train:
+        # Leave space for the 7B model's generation cache, activations and offload transfers.
+        gpu_weight_budget = "11GiB" if repo == ALTERNATE_TEACHER else "14GiB"
+        placement = {
+            "device_map": "auto",
+            "max_memory": {0: gpu_weight_budget, "cpu": "12GiB"},
+            "offload_folder": "offload",
+        }
+    model = AutoModelForCausalLM.from_pretrained(repo, revision=pin, torch_dtype=torch.float16, **placement)
     return model, tokenizer
 
 
