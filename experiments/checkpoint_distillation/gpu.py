@@ -127,15 +127,18 @@ class TeacherRunner:
         )
         self.entries = timeline_index()
 
-    def run(self, rows, output):
+    def run(self, rows, output, progress=False):
         output = Path(output)
         diagnostic_path = output.with_name(output.stem + "_diagnostics.json")
         results = json.loads(output.read_text()) if output.exists() else {}
         diagnostics = json.loads(diagnostic_path.read_text()) if diagnostic_path.exists() else {}
-        for row in rows:
+        pending = [row for row in rows if results.get(row["checkpoint_id"]) is None]
+        if progress:
+            print(f"{len(rows) - len(pending)}/{len(rows)} forecasts already saved.", flush=True)
+        for index, row in enumerate(pending, 1):
             identifier = row["checkpoint_id"]
-            if results.get(identifier) is not None:
-                continue
+            if progress:
+                print(f"Generating forecast {index}/{len(pending)}: {identifier}", flush=True)
             limit = 896
             prompt = messages(row, self.entries, "rationale", self.student_tokenizer, limit=limit)
             while len(token_ids(self.prompt_tokenizer, prompt)) > 896:
@@ -156,6 +159,8 @@ class TeacherRunner:
                                  "hit_token_limit": count >= budget, "error": error})
                 save(diagnostic_path, diagnostics)
                 save(output, results)
+                if progress:
+                    print(f"  Saved {count} generated tokens: {error or 'valid forecast'}", flush=True)
                 if error is None:
                     break
         return results
