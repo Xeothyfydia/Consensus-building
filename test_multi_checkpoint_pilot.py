@@ -52,6 +52,17 @@ class PilotBuilderTest(unittest.TestCase):
         self.assertFalse(b.mentions_future_as_past('The election will be held on 3 November 2026.', public))
         self.assertTrue(b.mentions_future_as_past('He won the election on 3 November 2026.', public))
 
+    def test_evidence_dates(self):
+        published = b.utc('2026-03-02T10:00:00Z')
+        item = dict(kind='hard_number', text='Reported rate was 3%.', source_url='https://example.org/report',
+                    published_at_utc=published.isoformat(), observed='2026-03-01')
+        as_of = published + dt.timedelta(days=1)
+        b.validate_evidence('test', item, as_of, as_of)
+        for observed, quote, cutoff in [('2026-03-03', as_of, as_of), ('2026-03-01', published, as_of),
+                                        ('2026-03-01', as_of, as_of - dt.timedelta(seconds=1))]:
+            with self.subTest(observed=observed, quote=quote, cutoff=cutoff), self.assertRaises(ValueError):
+                b.validate_evidence('test', dict(item, observed=observed), quote, cutoff)
+
     def test_table_rows_compare_cells(self):
         a = 'Table row: Source: Cook, Ranking: Lean R, As of: May 7, 2026'
         self.assertFalse(b.same_fact(a, 'Table row: Source: Cook, Ranking: Tossup, As of: Sept 7, 2026', 0.9))

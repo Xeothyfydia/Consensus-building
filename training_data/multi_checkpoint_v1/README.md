@@ -119,3 +119,19 @@ Usable families by category (share of the split):
 
 Remaining gaps: test keeps 18 election families from the single-cutoff split; validation and test have few central-bank families because the banks with good BIS speech coverage are used up (others need press-release scrapers). By checkpoints, elections dominate every split (51% / 41% / 55%) because a few election families (US midterms, Brazil, Canada) have many events; family-weighted reporting corrects for this. OpenAI subjects already sat in validation and test before balancing and now span all three splits.
 Usable events: train 286, validation 88, test 66 (440 total).
+
+### December 2026 training expansion
+
+The full build now contains **3,013 checkpoints across 622 events**. This pass added 217 checkpoints on 45 previously unbuilt training events. Forty-four already appeared in project screening or expansion manifests. The additional 2024 US presidential market has four timestamped YES quotes from an archived Polymarket CLOB series. Only one sibling contract was available in that archive. Its manifest documents the selection limitation and marks the event for historical training only.
+
+| Measure | Before | After |
+| --- | ---: | ---: |
+| Stored checkpoints | 2,796 | 3,013 |
+| Events with at least three checkpoints showing five or more timeline entries | 443 | 489 |
+| Checkpoints with five or more entries on those events | 1,909 | 2,124 |
+
+Of the 217 additions, 210 have at least five retained entries themselves. Five existing Bank of Russia April training checkpoints gained dated evidence and now meet the five-entry threshold. Existing validation and test checkpoint records compare equal to the previous build. No families moved splits in this pass.
+
+The checkpoint-specific evidence file contains 612 evidence items across 222 checkpoint records, including repeated use of a release while it was still available at successive checkpoints. Each record cites the publication, the publication timestamp and the observation or reference period. The builder checks that the publication predates the crowd quote and that 24 hours have elapsed by the checkpoint. The timeline retains its existing 24-hour publication lag. Transcribed source rows carry a SHA-256 hash of their curated text. Historical examples require model-specific training cutoff checks before any closed-book evaluation.
+
+The separate pending market-history inventory contains 160 further Kalshi parent events with sufficiently long listing windows. Historical quote retrieval returned HTTP 503 during collection. These candidates contribute zero checkpoints until historical prices, contract identity, spacing, pre-resolution bounds and dated evidence can be verified.

@@ -8128,6 +8128,57 @@
    ],
    "batch": 3,
    "balanced": true
+  },
+  {
+   "event_key": "polymarket:0xdd22472e552920b8438158ea7238bfadfa4f736aa4cee91a6b86c39ead110917",
+   "split": "train",
+   "domain": "political",
+   "family": "us-presidential-election-2024",
+   "subject": "2024 United States presidential election",
+   "polymarket_slug": "presidential-election-winner-2024",
+   "question": "Will Donald Trump win the 2024 US Presidential Election?",
+   "rules_primary": "Resolves Yes if Donald J. Trump wins the 2024 US presidential election. Associated Press, Fox News and NBC must all call the race for the same candidate. If they have not done so by January 20, 2025, the person inaugurated determines resolution.",
+   "market_open_utc": "2024-01-04T17:33:51.332000+00:00",
+   "close_utc": "2024-11-05T12:00:00+00:00",
+   "decisive_bound_utc": "2024-11-05T12:00:00+00:00",
+   "window_start_utc": "2024-05-09T12:00:00+00:00",
+   "anchors": [],
+   "checkpoints": [
+    {
+     "as_of_utc": "2024-07-02T00:00:00+00:00",
+     "crowd_probability": 0.625,
+     "crowd_observed_at_utc": "2024-07-01T23:00:02+00:00"
+    },
+    {
+     "as_of_utc": "2024-08-07T00:00:00+00:00",
+     "crowd_probability": 0.515,
+     "crowd_observed_at_utc": "2024-08-06T23:00:02+00:00"
+    },
+    {
+     "as_of_utc": "2024-09-11T00:00:00+00:00",
+     "crowd_probability": 0.519,
+     "crowd_observed_at_utc": "2024-09-10T23:00:01+00:00"
+    },
+    {
+     "as_of_utc": "2024-10-17T00:00:00+00:00",
+     "crowd_probability": 0.5835,
+     "crowd_observed_at_utc": "2024-10-16T23:00:02+00:00"
+    }
+   ],
+   "batch": "dated_market_archives",
+   "model_eligibility": "Historical training only. Exclude from closed-book evaluation for model revisions trained on or after the outcome.",
+   "price_history": {
+    "source": "Polymarket CLOB hourly YES token quotes archived in eventclock",
+    "url": "https://github.com/SSToeckl/eventclock/blob/502cf1a77f0d84fa5a26553bb8ca9868c7f288f9/data/polymarket2024.rda",
+    "sha256": "c69bab3a39849bd6185e368394775ea391005147d119aeb67f51fcd580be2f73",
+    "yes_token": "21742633143463906290569050155826241533067272736897614950488156847949938836455",
+    "market_metadata_url": "https://huggingface.co/datasets/calld-io/polymarket-resolution-archive-teaser",
+    "rules_url": "https://polymarket.com/event/presidential-election-winner-2024/will-donald-trump-win-the-2024-us-presidential-election",
+    "quote_method": "Direct CLOB prices-history t and p for YES, sampled at a requested 60-minute fidelity; the upstream R script merges and deduplicates responses and writes the original UTC timestamps and prices. No interpolation or daily aggregation.",
+    "selection": "Only binary contract in a previously published archival data artifact, independently chosen by its publisher. No sibling price histories in that artifact were eligible for comparison; this is archive-availability selection, not a verified closest-to-0.5 choice across the entire original venue parent.",
+    "archive_build_script": "https://github.com/SSToeckl/eventclock/blob/502cf1a77f0d84fa5a26553bb8ca9868c7f288f9/data-raw/01-fetch-polymarket.R",
+    "extract": "In R: load(\"polymarket2024.rda\"); observations are polymarket2024$time (UTC POSIXct) and polymarket2024$q (YES price). The native market metadata records lifetime volume of 1531479284.504353 USD."
+   }
   }
  ]
 }

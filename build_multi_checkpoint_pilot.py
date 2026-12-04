@@ -17,6 +17,7 @@ Labels are not read here; join them at training time from the verified set.
 import argparse
 import datetime as dt
 import difflib
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -229,11 +230,42 @@ def official_entries(ev, mapping):
             match = match.get(src) if isinstance(match, dict) else match  # {source: regex} or one regex for all
             if match and not re.search(match, r.get('title', '')):  # title includes the speaker's byline
                 continue
+            source = {'url': r['url']}
+            if 'sha256' in r:
+                source['sha256'] = r['sha256']
+            else:
+                digest = hashlib.sha256('\n'.join(r['sentences']).encode('utf-8')).hexdigest()
+                if digest != r['sentences_sha256']:
+                    raise ValueError(f"Source transcription checksum mismatch: {r['url']}")
+                source['sentences_sha256'] = digest
+            source['kind'] = r['kind']
             for sentence in r['sentences']:
                 out.append({'public_at_utc': r['published_at_utc'].replace('+00:00', 'Z'), 'text': sentence,
                             'section': f"official:{src}:{r['kind']}", 'salient': r['kind'] in spec.get('salient_kinds', [r['kind']]),
-                            'source': {'url': r['url'], 'sha256': r['sha256'], 'kind': r['kind']}})
+                            'source': source})
     return out
+
+
+def load_checkpoint_evidence(path):
+    evidence = {}
+    if path.exists():
+        for line in path.read_text(encoding='utf-8').splitlines():
+            record = json.loads(line)
+            key = record['checkpoint_id']
+            if key in evidence:
+                raise ValueError(f'Duplicate evidence record: {key}')
+            evidence[key] = record['evidence']
+    return evidence
+
+
+def validate_evidence(checkpoint_id, item, crowd_observed, as_of):
+    published = utc(item['published_at_utc'])
+    observed_dates = re.findall(r'\b\d{4}-\d{2}-\d{2}\b', item.get('observed', ''))
+    if (any(dt.date.fromisoformat(day) > published.date() for day in observed_dates)
+            or published >= crowd_observed or published + VISIBILITY_LAG > as_of
+            or item['kind'] not in ('hard_number', 'state_fact')
+            or not item['source_url'].startswith(('https://', 'http://')) or not item['text'].strip()):
+        raise ValueError(f'Invalid or late evidence for {checkpoint_id}: {item}')
 
 
 def render(ev, cp, background, lines):
@@ -243,6 +275,9 @@ def render(ev, cp, background, lines):
     if background:
         parts.append(f"Background: {background}")
     parts.append('Timeline (oldest first):\n' + ('\n'.join(lines) if lines else '- No recorded changes yet.'))
+    for item in cp.get('evidence', []):
+        kind = {'hard_number': 'Hard number', 'state_fact': 'State fact'}[item['kind']]
+        parts.append(f"{kind} (published {item['published_at_utc'][:10]}): {item['text']}")
     as_of = cp['as_of_utc'][:10]
     parts.append(f"As of {as_of}, the crowd probability is {cp['crowd_probability']:.3f}.")
     return '\n\n'.join(parts)
@@ -320,6 +355,7 @@ def main():
         out = DIR / 'full'
     out.mkdir(exist_ok=True)
     audit, timelines, checkpoints, missing = [], [], [], []
+    evidence = load_checkpoint_evidence(DIR / 'expansion_evidence.jsonl') if args.set == 'full' else {}
     for ev in pilot['events']:
         ev = dict(ev, resolution_criteria=criteria.get(ev['event_key'], ''))
         entries = load_entries(ev['event_key'], audit, official_entries(ev, mapping))
@@ -333,19 +369,30 @@ def main():
             if as_of >= bound or utc(cp['crowd_observed_at_utc']) > as_of:
                 audit.append({'event_key': ev['event_key'], 'issue': 'checkpoint_time', 'as_of_utc': cp['as_of_utc']})
                 continue
+            checkpoint_id = f"{ev['event_key']}@{as_of:%Y%m%d}"
+            items = evidence.pop(checkpoint_id, None)
+            if items is not None:
+                for item in items:
+                    validate_evidence(checkpoint_id, item, utc(cp['crowd_observed_at_utc']), as_of)
+                cp = dict(cp, evidence=items)
             visible = [e for e in entries if utc(e['public_at_utc']) + VISIBILITY_LAG <= as_of]
             background = ''  # pinned pre-window background is added in a later pass
             kept, dropped = select_lines(ev, cp, background, visible, tok)
             lines = [f"- {e['public_at_utc'][:10]}: {e['text']}" for e in kept]
             prompt = render(ev, cp, background, lines)
+            if items and count_tokens(prompt, tok) > TOKEN_CAP:
+                raise ValueError(f'Evidence exceeds prompt token cap for {checkpoint_id}')
             checkpoints.append({
-                'checkpoint_id': f"{ev['event_key']}@{cp['as_of_utc'][:10].replace('-', '')}",
+                'checkpoint_id': checkpoint_id,
+                **({'evidence': items} if items is not None else {}),
                 'event_key': ev['event_key'], 'family': ev['family'], 'domain': ev['domain'], 'split': ev['split'],
                 'position': pos, 'of': len(ev['checkpoints']), 'as_of_utc': cp['as_of_utc'],
                 'crowd_probability': cp['crowd_probability'], 'crowd_observed_at_utc': cp['crowd_observed_at_utc'],
                 'visible_entry_ids': [e['entry_id'] for e in kept], 'trimmed_entry_ids': dropped,
                 'prompt_tokens': count_tokens(prompt, tok), 'token_count_method': 'tokenizer' if tok else 'chars/3.6',
                 'input': prompt})
+    if evidence:
+        raise ValueError(f'Evidence for unknown checkpoints: {sorted(evidence)[:3]}')
     (out / 'timelines.jsonl').write_text(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in timelines))
     (out / 'checkpoints.jsonl').write_text(''.join(json.dumps(c, ensure_ascii=False) + '\n' for c in checkpoints))
     issues = {}

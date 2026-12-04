@@ -1,0 +1,4074 @@
+{
+ "description": "Unbuilt market-history research queue. Direct Kalshi metadata; grouped contracts span at least 42 calendar days between listed open and close. These Kalshi parent tickers are absent from the existing candidate splits and expansion manifests. Cross-venue and related-series comparisons still required. This inventory does not establish that any event or checkpoint qualifies and is not input to the dataset build.",
+ "history_access": "Historical and current Kalshi candlestick API retrieval could not be verified during the collection run; the venue returned HTTP 503 on repeated availability checks. Absence of a quote is not a negative eligibility finding. Retry candlesticks for each contract before choosing one per parent. Exclude windows truncated by early resolution and enforce all canonical rules.",
+ "historical_candlestick_template": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/{ticker}/candlesticks?start_ts={start_epoch_s}&end_ts={end_epoch_s}&period_interval=1440",
+ "current_candlestick_template": "https://api.elections.kalshi.com/trade-api/v2/series/{series}/markets/{ticker}/candlesticks?start_ts={start_epoch_s}&end_ts={end_epoch_s}&period_interval=1440",
+ "events": [
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-23DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-23DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2023-11-28T21:45:00Z",
+     "close_time_utc": "2024-01-11T13:25:00Z",
+     "tickers": [
+      "CPI-23DEC-T0.0",
+      "CPI-23DEC-T0.1",
+      "CPI-23DEC-T0.2",
+      "CPI-23DEC-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-03-13T14:00:00Z",
+     "close_time_utc": "2024-05-15T12:25:00Z",
+     "tickers": [
+      "CPI-24APR-T0.0",
+      "CPI-24APR-T0.1",
+      "CPI-24APR-T0.2",
+      "CPI-24APR-T0.3",
+      "CPI-24APR-T0.4",
+      "CPI-24APR-T0.5",
+      "CPI-24APR-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-12T14:00:00Z",
+     "close_time_utc": "2024-09-11T12:25:00Z",
+     "tickers": [
+      "CPI-24AUG-T-0.1",
+      "CPI-24AUG-T0.0",
+      "CPI-24AUG-T0.1",
+      "CPI-24AUG-T0.2",
+      "CPI-24AUG-T0.4",
+      "CPI-24AUG-T0.5",
+      "CPI-24AUG-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-01-11T16:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPI-24FEB-T0.0",
+      "CPI-24FEB-T0.1",
+      "CPI-24FEB-T0.2",
+      "CPI-24FEB-T0.3",
+      "CPI-24FEB-T0.4",
+      "CPI-24FEB-T0.5",
+      "CPI-24FEB-T0.6"
+     ]
+    },
+    {
+     "open_time_utc": "2024-01-12T22:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPI-24FEB-T-0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-06-13T14:00:00Z",
+     "close_time_utc": "2024-08-14T12:25:00Z",
+     "tickers": [
+      "CPI-24JUL-T-0.1",
+      "CPI-24JUL-T0.0",
+      "CPI-24JUL-T0.1",
+      "CPI-24JUL-T0.2",
+      "CPI-24JUL-T0.3",
+      "CPI-24JUL-T0.4",
+      "CPI-24JUL-T0.5",
+      "CPI-24JUL-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-05-16T14:00:00Z",
+     "close_time_utc": "2024-07-11T12:25:00Z",
+     "tickers": [
+      "CPI-24JUN-T-0.1",
+      "CPI-24JUN-T0.0",
+      "CPI-24JUN-T0.1",
+      "CPI-24JUN-T0.3",
+      "CPI-24JUN-T0.4",
+      "CPI-24JUN-T0.5",
+      "CPI-24JUN-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-02-13T13:00:00Z",
+     "close_time_utc": "2024-04-10T12:25:00Z",
+     "tickers": [
+      "CPI-24MAR-T0.0",
+      "CPI-24MAR-T0.1",
+      "CPI-24MAR-T0.2",
+      "CPI-24MAR-T0.3",
+      "CPI-24MAR-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-11T14:00:00Z",
+     "close_time_utc": "2024-06-12T12:25:00Z",
+     "tickers": [
+      "CPI-24MAY-T-0.1",
+      "CPI-24MAY-T0.0",
+      "CPI-24MAY-T0.1",
+      "CPI-24MAY-T0.2",
+      "CPI-24MAY-T0.3",
+      "CPI-24MAY-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-09-12T14:00:00Z",
+     "close_time_utc": "2024-11-13T13:25:00Z",
+     "tickers": [
+      "CPI-24OCT-T-0.1",
+      "CPI-24OCT-T0.0",
+      "CPI-24OCT-T0.1",
+      "CPI-24OCT-T0.2",
+      "CPI-24OCT-T0.3",
+      "CPI-24OCT-T0.5",
+      "CPI-24OCT-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPI",
+   "event_ticker": "CPI-24SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPI-24SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-08-15T14:00:00Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPI-24SEP-T-0.1",
+      "CPI-24SEP-T0.0",
+      "CPI-24SEP-T0.1",
+      "CPI-24SEP-T0.2",
+      "CPI-24SEP-T0.3",
+      "CPI-24SEP-T0.4",
+      "CPI-24SEP-T0.5",
+      "CPI-24SEP-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-23DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-23DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2023-11-28T21:45:00Z",
+     "close_time_utc": "2024-01-11T13:25:00Z",
+     "tickers": [
+      "CPICORE-23DEC-T0.1",
+      "CPICORE-23DEC-T0.2",
+      "CPICORE-23DEC-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-03-13T14:00:00Z",
+     "close_time_utc": "2024-05-15T12:25:00Z",
+     "tickers": [
+      "CPICORE-24APR-T0.1",
+      "CPICORE-24APR-T0.2",
+      "CPICORE-24APR-T0.3",
+      "CPICORE-24APR-T0.4",
+      "CPICORE-24APR-T0.5",
+      "CPICORE-24APR-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-12T14:00:00Z",
+     "close_time_utc": "2024-09-11T12:25:00Z",
+     "tickers": [
+      "CPICORE-24AUG-T0.0",
+      "CPICORE-24AUG-T0.1",
+      "CPICORE-24AUG-T0.2",
+      "CPICORE-24AUG-T0.4",
+      "CPICORE-24AUG-T0.5",
+      "CPICORE-24AUG-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-01-11T16:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPICORE-24FEB-T0.0",
+      "CPICORE-24FEB-T0.1",
+      "CPICORE-24FEB-T0.2",
+      "CPICORE-24FEB-T0.3",
+      "CPICORE-24FEB-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-06-13T14:00:00Z",
+     "close_time_utc": "2024-08-14T12:25:00Z",
+     "tickers": [
+      "CPICORE-24JUL-T0.0",
+      "CPICORE-24JUL-T0.1",
+      "CPICORE-24JUL-T0.2",
+      "CPICORE-24JUL-T0.4",
+      "CPICORE-24JUL-T0.5",
+      "CPICORE-24JUL-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-05-16T14:00:00Z",
+     "close_time_utc": "2024-07-11T12:25:00Z",
+     "tickers": [
+      "CPICORE-24JUN-T0.0",
+      "CPICORE-24JUN-T0.1",
+      "CPICORE-24JUN-T0.2",
+      "CPICORE-24JUN-T0.3",
+      "CPICORE-24JUN-T0.4",
+      "CPICORE-24JUN-T0.5",
+      "CPICORE-24JUN-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-02-13T13:00:00Z",
+     "close_time_utc": "2024-04-10T12:25:00Z",
+     "tickers": [
+      "CPICORE-24MAR-T0.0",
+      "CPICORE-24MAR-T0.1",
+      "CPICORE-24MAR-T0.2",
+      "CPICORE-24MAR-T0.3",
+      "CPICORE-24MAR-T0.4",
+      "CPICORE-24MAR-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-11T14:00:00Z",
+     "close_time_utc": "2024-06-12T12:25:00Z",
+     "tickers": [
+      "CPICORE-24MAY-T0.1",
+      "CPICORE-24MAY-T0.2",
+      "CPICORE-24MAY-T0.3",
+      "CPICORE-24MAY-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-09-12T14:00:00Z",
+     "close_time_utc": "2024-11-13T13:25:00Z",
+     "tickers": [
+      "CPICORE-24OCT-T0.0",
+      "CPICORE-24OCT-T0.1",
+      "CPICORE-24OCT-T0.2",
+      "CPICORE-24OCT-T0.3",
+      "CPICORE-24OCT-T0.4",
+      "CPICORE-24OCT-T0.5",
+      "CPICORE-24OCT-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICORE",
+   "event_ticker": "CPICORE-24SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICORE-24SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-08-15T14:00:00Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPICORE-24SEP-T0.0",
+      "CPICORE-24SEP-T0.1",
+      "CPICORE-24SEP-T0.2",
+      "CPICORE-24SEP-T0.3",
+      "CPICORE-24SEP-T0.4",
+      "CPICORE-24SEP-T0.5",
+      "CPICORE-24SEP-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-23DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-23DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2023-11-28T21:45:00Z",
+     "close_time_utc": "2024-01-11T13:25:00Z",
+     "tickers": [
+      "CPICOREYOY-23DEC-T3.9"
+     ]
+    },
+    {
+     "open_time_utc": "2023-11-29T18:00:00Z",
+     "close_time_utc": "2024-01-11T13:25:00Z",
+     "tickers": [
+      "CPICOREYOY-23DEC-T3.6",
+      "CPICOREYOY-23DEC-T3.7"
+     ]
+    },
+    {
+     "open_time_utc": "2023-11-29T18:01:00Z",
+     "close_time_utc": "2024-01-11T13:25:00Z",
+     "tickers": [
+      "CPICOREYOY-23DEC-T3.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-03-13T14:00:00Z",
+     "close_time_utc": "2024-05-15T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24APR-T3.1",
+      "CPICOREYOY-24APR-T3.3",
+      "CPICOREYOY-24APR-T3.4",
+      "CPICOREYOY-24APR-T3.5",
+      "CPICOREYOY-24APR-T3.6",
+      "CPICOREYOY-24APR-T3.7",
+      "CPICOREYOY-24APR-T3.8",
+      "CPICOREYOY-24APR-T3.9"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-12T14:00:00Z",
+     "close_time_utc": "2024-09-11T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24AUG-T2.7",
+      "CPICOREYOY-24AUG-T2.8",
+      "CPICOREYOY-24AUG-T2.9",
+      "CPICOREYOY-24AUG-T3.0",
+      "CPICOREYOY-24AUG-T3.1",
+      "CPICOREYOY-24AUG-T3.2",
+      "CPICOREYOY-24AUG-T3.3",
+      "CPICOREYOY-24AUG-T3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-01-11T16:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24FEB-T3.6",
+      "CPICOREYOY-24FEB-T3.7",
+      "CPICOREYOY-24FEB-T3.8",
+      "CPICOREYOY-24FEB-T3.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-01-12T22:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24FEB-T3.4",
+      "CPICOREYOY-24FEB-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-06-13T14:00:00Z",
+     "close_time_utc": "2024-08-14T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24JUL-T3.0",
+      "CPICOREYOY-24JUL-T3.1",
+      "CPICOREYOY-24JUL-T3.2",
+      "CPICOREYOY-24JUL-T3.3",
+      "CPICOREYOY-24JUL-T3.4",
+      "CPICOREYOY-24JUL-T3.5",
+      "CPICOREYOY-24JUL-T3.6",
+      "CPICOREYOY-24JUL-T3.7",
+      "CPICOREYOY-24JUL-T3.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-05-16T14:00:00Z",
+     "close_time_utc": "2024-07-11T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24JUN-T3.3",
+      "CPICOREYOY-24JUN-T3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-02-13T13:00:00Z",
+     "close_time_utc": "2024-04-10T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24MAR-T3.4",
+      "CPICOREYOY-24MAR-T3.5",
+      "CPICOREYOY-24MAR-T3.6",
+      "CPICOREYOY-24MAR-T3.7",
+      "CPICOREYOY-24MAR-T3.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-11T14:00:00Z",
+     "close_time_utc": "2024-06-12T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24MAY-T3.3",
+      "CPICOREYOY-24MAY-T3.4",
+      "CPICOREYOY-24MAY-T3.5",
+      "CPICOREYOY-24MAY-T3.6",
+      "CPICOREYOY-24MAY-T3.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-09-12T14:00:00Z",
+     "close_time_utc": "2024-11-13T13:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24OCT-T2.9",
+      "CPICOREYOY-24OCT-T3.0",
+      "CPICOREYOY-24OCT-T3.1",
+      "CPICOREYOY-24OCT-T3.2",
+      "CPICOREYOY-24OCT-T3.3",
+      "CPICOREYOY-24OCT-T3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPICOREYOY",
+   "event_ticker": "CPICOREYOY-24SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPICOREYOY-24SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-08-15T14:00:00Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPICOREYOY-24SEP-T2.6",
+      "CPICOREYOY-24SEP-T2.7",
+      "CPICOREYOY-24SEP-T2.8",
+      "CPICOREYOY-24SEP-T2.9",
+      "CPICOREYOY-24SEP-T3.0",
+      "CPICOREYOY-24SEP-T3.1",
+      "CPICOREYOY-24SEP-T3.2",
+      "CPICOREYOY-24SEP-T3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-03-14T14:00:00Z",
+     "close_time_utc": "2024-05-15T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24APR-T0.3",
+      "CPISHELTER-24APR-T0.4",
+      "CPISHELTER-24APR-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-13T14:00:00Z",
+     "close_time_utc": "2024-09-11T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24AUG-T0.2",
+      "CPISHELTER-24AUG-T0.3",
+      "CPISHELTER-24AUG-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-01-11T16:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24FEB-T0.2",
+      "CPISHELTER-24FEB-T0.3",
+      "CPISHELTER-24FEB-T0.4",
+      "CPISHELTER-24FEB-T0.5",
+      "CPISHELTER-24FEB-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-06-14T14:00:00Z",
+     "close_time_utc": "2024-08-14T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24JUL-T0.3",
+      "CPISHELTER-24JUL-T0.4",
+      "CPISHELTER-24JUL-T0.5",
+      "CPISHELTER-24JUL-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-05-17T14:00:00Z",
+     "close_time_utc": "2024-07-11T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24JUN-T0.3",
+      "CPISHELTER-24JUN-T0.4"
+     ]
+    },
+    {
+     "open_time_utc": "2024-05-29T20:30:00Z",
+     "close_time_utc": "2024-07-11T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24JUN-T0.2"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-02-13T13:00:00Z",
+     "close_time_utc": "2024-04-10T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24MAR-T0.2",
+      "CPISHELTER-24MAR-T0.3",
+      "CPISHELTER-24MAR-T0.4",
+      "CPISHELTER-24MAR-T0.5",
+      "CPISHELTER-24MAR-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-12T14:00:00Z",
+     "close_time_utc": "2024-06-12T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24MAY-T0.3",
+      "CPISHELTER-24MAY-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-09-13T14:00:00Z",
+     "close_time_utc": "2024-11-13T13:25:00Z",
+     "tickers": [
+      "CPISHELTER-24OCT-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPISHELTER",
+   "event_ticker": "CPISHELTER-24SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPISHELTER-24SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-08-16T14:00:00Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24SEP-T0.3",
+      "CPISHELTER-24SEP-T0.4",
+      "CPISHELTER-24SEP-T0.5"
+     ]
+    },
+    {
+     "open_time_utc": "2024-08-18T02:00:11Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24SEP-T0.1"
+     ]
+    },
+    {
+     "open_time_utc": "2024-08-18T02:00:36Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPISHELTER-24SEP-T0.2"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-23DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-23DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2023-11-28T21:45:00Z",
+     "close_time_utc": "2024-01-11T13:25:00Z",
+     "tickers": [
+      "CPIYOY-23DEC-T3.0",
+      "CPIYOY-23DEC-T3.1",
+      "CPIYOY-23DEC-T3.2",
+      "CPIYOY-23DEC-T3.3",
+      "CPIYOY-23DEC-T3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-03-13T14:00:00Z",
+     "close_time_utc": "2024-05-15T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24APR-T3.0",
+      "CPIYOY-24APR-T3.1",
+      "CPIYOY-24APR-T3.2",
+      "CPIYOY-24APR-T3.3",
+      "CPIYOY-24APR-T3.4",
+      "CPIYOY-24APR-T3.5",
+      "CPIYOY-24APR-T3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-12T14:00:00Z",
+     "close_time_utc": "2024-09-11T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24AUG-T2.3",
+      "CPIYOY-24AUG-T2.4",
+      "CPIYOY-24AUG-T2.5",
+      "CPIYOY-24AUG-T2.6",
+      "CPIYOY-24AUG-T2.7",
+      "CPIYOY-24AUG-T2.8",
+      "CPIYOY-24AUG-T2.9",
+      "CPIYOY-24AUG-T3.0",
+      "CPIYOY-24AUG-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-01-11T16:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24FEB-T3.1",
+      "CPIYOY-24FEB-T3.2",
+      "CPIYOY-24FEB-T3.3",
+      "CPIYOY-24FEB-T3.4"
+     ]
+    },
+    {
+     "open_time_utc": "2024-01-12T22:00:00Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24FEB-T2.7",
+      "CPIYOY-24FEB-T2.8",
+      "CPIYOY-24FEB-T2.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-01-12T22:00:45Z",
+     "close_time_utc": "2024-03-12T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24FEB-T3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-06-13T14:00:00Z",
+     "close_time_utc": "2024-08-14T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24JUL-T3.0",
+      "CPIYOY-24JUL-T3.1",
+      "CPIYOY-24JUL-T3.2",
+      "CPIYOY-24JUL-T3.3",
+      "CPIYOY-24JUL-T3.4",
+      "CPIYOY-24JUL-T3.5",
+      "CPIYOY-24JUL-T3.6",
+      "CPIYOY-24JUL-T3.7",
+      "CPIYOY-24JUL-T3.8"
+     ]
+    },
+    {
+     "open_time_utc": "2024-06-13T21:00:00Z",
+     "close_time_utc": "2024-08-14T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24JUL-T2.8",
+      "CPIYOY-24JUL-T2.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-06-13T21:00:01Z",
+     "close_time_utc": "2024-08-14T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24JUL-T2.7"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-05-16T14:00:00Z",
+     "close_time_utc": "2024-07-11T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24JUN-T3.0",
+      "CPIYOY-24JUN-T3.1",
+      "CPIYOY-24JUN-T3.2",
+      "CPIYOY-24JUN-T3.3",
+      "CPIYOY-24JUN-T3.4",
+      "CPIYOY-24JUN-T3.5",
+      "CPIYOY-24JUN-T3.6",
+      "CPIYOY-24JUN-T3.7",
+      "CPIYOY-24JUN-T3.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-02-13T13:00:00Z",
+     "close_time_utc": "2024-04-10T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24MAR-T2.9",
+      "CPIYOY-24MAR-T3.0",
+      "CPIYOY-24MAR-T3.1",
+      "CPIYOY-24MAR-T3.2",
+      "CPIYOY-24MAR-T3.3",
+      "CPIYOY-24MAR-T3.4",
+      "CPIYOY-24MAR-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-11T14:00:00Z",
+     "close_time_utc": "2024-06-12T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24MAY-T3.1",
+      "CPIYOY-24MAY-T3.2",
+      "CPIYOY-24MAY-T3.3",
+      "CPIYOY-24MAY-T3.4",
+      "CPIYOY-24MAY-T3.5",
+      "CPIYOY-24MAY-T3.6",
+      "CPIYOY-24MAY-T3.7",
+      "CPIYOY-24MAY-T3.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-09-12T14:00:00Z",
+     "close_time_utc": "2024-11-13T13:25:00Z",
+     "tickers": [
+      "CPIYOY-24OCT-T2.3",
+      "CPIYOY-24OCT-T2.4",
+      "CPIYOY-24OCT-T2.5",
+      "CPIYOY-24OCT-T2.6",
+      "CPIYOY-24OCT-T2.7",
+      "CPIYOY-24OCT-T2.8",
+      "CPIYOY-24OCT-T2.9",
+      "CPIYOY-24OCT-T3.0",
+      "CPIYOY-24OCT-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "CPIYOY",
+   "event_ticker": "CPIYOY-24SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/CPIYOY-24SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-08-15T14:00:00Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24SEP-T2.1",
+      "CPIYOY-24SEP-T2.2",
+      "CPIYOY-24SEP-T2.3",
+      "CPIYOY-24SEP-T2.4",
+      "CPIYOY-24SEP-T2.5",
+      "CPIYOY-24SEP-T2.6",
+      "CPIYOY-24SEP-T2.7",
+      "CPIYOY-24SEP-T2.8",
+      "CPIYOY-24SEP-T2.9",
+      "CPIYOY-24SEP-T3.0",
+      "CPIYOY-24SEP-T3.1"
+     ]
+    },
+    {
+     "open_time_utc": "2024-08-15T14:00:21Z",
+     "close_time_utc": "2024-10-10T12:25:00Z",
+     "tickers": [
+      "CPIYOY-24SEP-T2.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "GDP",
+   "event_ticker": "GDP-24APR25",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/GDP-24APR25",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-01-23T15:00:00Z",
+     "close_time_utc": "2024-04-25T12:25:00Z",
+     "tickers": [
+      "GDP-24APR25-T-0.1",
+      "GDP-24APR25-T-0.6",
+      "GDP-24APR25-T0.4",
+      "GDP-24APR25-T0.9",
+      "GDP-24APR25-T1.4",
+      "GDP-24APR25-T1.9",
+      "GDP-24APR25-T2.4",
+      "GDP-24APR25-T2.9",
+      "GDP-24APR25-T3.4",
+      "GDP-24APR25-T3.9",
+      "GDP-24APR25-T4.4",
+      "GDP-24APR25-T4.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-01-25T13:40:00Z",
+     "close_time_utc": "2024-04-25T12:25:00Z",
+     "tickers": [
+      "GDP-24APR25-T3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "GDP",
+   "event_ticker": "GDP-24JAN26",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/GDP-24JAN26",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:09.185729Z",
+     "tickers": [
+      "GDP-24JAN26-T-0.6"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:10.159494Z",
+     "tickers": [
+      "GDP-24JAN26-T-0.1"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:11.944186Z",
+     "tickers": [
+      "GDP-24JAN26-T0.4"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:13.91633Z",
+     "tickers": [
+      "GDP-24JAN26-T0.9"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:16.415508Z",
+     "tickers": [
+      "GDP-24JAN26-T1.4"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:22.086332Z",
+     "tickers": [
+      "GDP-24JAN26-T1.9"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:27.004748Z",
+     "tickers": [
+      "GDP-24JAN26-T2.4"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:29.257175Z",
+     "tickers": [
+      "GDP-24JAN26-T2.9"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:33.316786Z",
+     "tickers": [
+      "GDP-24JAN26-T3.4"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:34.93867Z",
+     "tickers": [
+      "GDP-24JAN26-T3.9"
+     ]
+    },
+    {
+     "open_time_utc": "2023-10-26T14:00:00Z",
+     "close_time_utc": "2024-01-25T15:01:36.848477Z",
+     "tickers": [
+      "GDP-24JAN26-T4.4"
+     ]
+    },
+    {
+     "open_time_utc": "2023-12-05T23:40:00Z",
+     "close_time_utc": "2024-01-25T15:01:19.3703Z",
+     "tickers": [
+      "GDP-24JAN26-T1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "GDP",
+   "event_ticker": "GDP-24JUL25",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/GDP-24JUL25",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-23T14:00:00Z",
+     "close_time_utc": "2024-07-25T12:25:00Z",
+     "tickers": [
+      "GDP-24JUL25-T0.9",
+      "GDP-24JUL25-T1.4",
+      "GDP-24JUL25-T1.9",
+      "GDP-24JUL25-T2.4",
+      "GDP-24JUL25-T2.9",
+      "GDP-24JUL25-T3.4",
+      "GDP-24JUL25-T3.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-04-25T12:35:00Z",
+     "close_time_utc": "2024-07-25T12:25:00Z",
+     "tickers": [
+      "GDP-24JUL25-T1.6"
+     ]
+    },
+    {
+     "open_time_utc": "2024-04-26T19:00:00Z",
+     "close_time_utc": "2024-07-25T12:25:00Z",
+     "tickers": [
+      "GDP-24JUL25-T4.4",
+      "GDP-24JUL25-T4.9"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "GDP",
+   "event_ticker": "GDP-24OCT30",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/GDP-24OCT30",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-23T14:00:00Z",
+     "close_time_utc": "2024-10-30T12:25:00Z",
+     "tickers": [
+      "GDP-24OCT30-T0.9",
+      "GDP-24OCT30-T1.4",
+      "GDP-24OCT30-T1.9",
+      "GDP-24OCT30-T2.4",
+      "GDP-24OCT30-T2.9",
+      "GDP-24OCT30-T3.4",
+      "GDP-24OCT30-T3.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-07-25T12:31:00Z",
+     "close_time_utc": "2024-10-30T12:25:00Z",
+     "tickers": [
+      "GDP-24OCT30-T2.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-24NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-24NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2024-12-11T13:25:00Z",
+     "tickers": [
+      "KXCPI-24NOV-T-0.1",
+      "KXCPI-24NOV-T0.0",
+      "KXCPI-24NOV-T0.1",
+      "KXCPI-24NOV-T0.2",
+      "KXCPI-24NOV-T0.3",
+      "KXCPI-24NOV-T0.4",
+      "KXCPI-24NOV-T0.5",
+      "KXCPI-24NOV-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-03-13T14:00:00Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPI-25APR-T-0.1",
+      "KXCPI-25APR-T0.0",
+      "KXCPI-25APR-T0.1",
+      "KXCPI-25APR-T0.2",
+      "KXCPI-25APR-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-03-26T17:19:36Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPI-25APR-T0.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-03-26T17:20:23Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPI-25APR-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-07-16T14:00:00Z",
+     "close_time_utc": "2025-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-25AUG-T-0.1",
+      "KXCPI-25AUG-T0.0",
+      "KXCPI-25AUG-T0.1",
+      "KXCPI-25AUG-T0.2",
+      "KXCPI-25AUG-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-07-29T19:45:54Z",
+     "close_time_utc": "2025-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-25AUG-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-01-16T15:00:00Z",
+     "close_time_utc": "2025-03-12T12:25:00Z",
+     "tickers": [
+      "KXCPI-25FEB-T0.0",
+      "KXCPI-25FEB-T0.1",
+      "KXCPI-25FEB-T0.2",
+      "KXCPI-25FEB-T0.3",
+      "KXCPI-25FEB-T0.4",
+      "KXCPI-25FEB-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25JAN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25JAN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-12-12T15:00:00Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPI-25JAN-T-0.1",
+      "KXCPI-25JAN-T0.0",
+      "KXCPI-25JAN-T0.1",
+      "KXCPI-25JAN-T0.2",
+      "KXCPI-25JAN-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-06-12T14:00:00Z",
+     "close_time_utc": "2025-08-12T12:29:00Z",
+     "tickers": [
+      "KXCPI-25JUL-T-0.1",
+      "KXCPI-25JUL-T0.0",
+      "KXCPI-25JUL-T0.1",
+      "KXCPI-25JUL-T0.2",
+      "KXCPI-25JUL-T0.3",
+      "KXCPI-25JUL-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-05-14T14:00:00Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPI-25JUN-T-0.1",
+      "KXCPI-25JUN-T0.0",
+      "KXCPI-25JUN-T0.1",
+      "KXCPI-25JUN-T0.2",
+      "KXCPI-25JUN-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-14T14:00:02Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPI-25JUN-T0.6"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-14T14:00:35Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPI-25JUN-T0.4"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-14T14:00:50Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPI-25JUN-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-02-13T15:00:00Z",
+     "close_time_utc": "2025-04-10T12:25:00Z",
+     "tickers": [
+      "KXCPI-25MAR-T-0.1",
+      "KXCPI-25MAR-T0.0",
+      "KXCPI-25MAR-T0.1",
+      "KXCPI-25MAR-T0.2",
+      "KXCPI-25MAR-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-04-11T14:00:00Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-25MAY-T-0.1",
+      "KXCPI-25MAY-T0.0",
+      "KXCPI-25MAY-T0.1",
+      "KXCPI-25MAY-T0.2",
+      "KXCPI-25MAY-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-24T16:00:59Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-25MAY-T0.4"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-30T11:00:26Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-25MAY-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-16T14:00:00Z",
+     "close_time_utc": "2025-12-18T13:29:00Z",
+     "tickers": [
+      "KXCPI-25NOV-T-0.1",
+      "KXCPI-25NOV-T0.0",
+      "KXCPI-25NOV-T0.1",
+      "KXCPI-25NOV-T0.2",
+      "KXCPI-25NOV-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-09-12T14:00:00Z",
+     "close_time_utc": "2025-11-13T13:29:00Z",
+     "tickers": [
+      "KXCPI-25OCT-T-0.1",
+      "KXCPI-25OCT-T0.0",
+      "KXCPI-25OCT-T0.1",
+      "KXCPI-25OCT-T0.2",
+      "KXCPI-25OCT-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-09-16T15:25:22Z",
+     "close_time_utc": "2025-11-13T13:29:00Z",
+     "tickers": [
+      "KXCPI-25OCT-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-25SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-25SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-08-13T14:00:00Z",
+     "close_time_utc": "2025-10-15T12:29:00Z",
+     "tickers": [
+      "KXCPI-25SEP-T-0.1",
+      "KXCPI-25SEP-T0.0",
+      "KXCPI-25SEP-T0.1",
+      "KXCPI-25SEP-T0.2",
+      "KXCPI-25SEP-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-08-22T16:00:49Z",
+     "close_time_utc": "2025-10-15T12:29:00Z",
+     "tickers": [
+      "KXCPI-25SEP-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-26AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-26AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-02-20T15:00:00Z",
+     "close_time_utc": "2026-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-26AUG-T-0.1",
+      "KXCPI-26AUG-T0.0",
+      "KXCPI-26AUG-T0.1",
+      "KXCPI-26AUG-T0.2",
+      "KXCPI-26AUG-T0.3",
+      "KXCPI-26AUG-T0.4",
+      "KXCPI-26AUG-T0.5"
+     ]
+    },
+    {
+     "open_time_utc": "2026-07-20T18:00:00Z",
+     "close_time_utc": "2026-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-26AUG-T-0.2",
+      "KXCPI-26AUG-T-0.3",
+      "KXCPI-26AUG-T-0.4"
+     ]
+    },
+    {
+     "open_time_utc": "2026-07-23T21:00:00Z",
+     "close_time_utc": "2026-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPI-26AUG-T0.6",
+      "KXCPI-26AUG-T0.7",
+      "KXCPI-26AUG-T0.8",
+      "KXCPI-26AUG-T0.9",
+      "KXCPI-26AUG-T1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPI",
+   "event_ticker": "KXCPI-26FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPI-26FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-01-13T21:00:00Z",
+     "close_time_utc": "2026-03-11T12:29:00Z",
+     "tickers": [
+      "KXCPI-26FEB-T-0.1",
+      "KXCPI-26FEB-T0.0",
+      "KXCPI-26FEB-T0.1",
+      "KXCPI-26FEB-T0.2",
+      "KXCPI-26FEB-T0.3",
+      "KXCPI-26FEB-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-24DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-24DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-11-14T15:00:00Z",
+     "close_time_utc": "2025-01-15T13:25:00Z",
+     "tickers": [
+      "KXCPICORE-24DEC-T0.0",
+      "KXCPICORE-24DEC-T0.1",
+      "KXCPICORE-24DEC-T0.2",
+      "KXCPICORE-24DEC-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-24NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-24NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2024-12-11T13:25:00Z",
+     "tickers": [
+      "KXCPICORE-24NOV-T0.0",
+      "KXCPICORE-24NOV-T0.1",
+      "KXCPICORE-24NOV-T0.2",
+      "KXCPICORE-24NOV-T0.3",
+      "KXCPICORE-24NOV-T0.4",
+      "KXCPICORE-24NOV-T0.5",
+      "KXCPICORE-24NOV-T0.6"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-03-13T14:00:00Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25APR-T0.1",
+      "KXCPICORE-25APR-T0.2",
+      "KXCPICORE-25APR-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-03-29T13:30:02Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25APR-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-07-16T14:00:00Z",
+     "close_time_utc": "2025-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25AUG-T0.1",
+      "KXCPICORE-25AUG-T0.2",
+      "KXCPICORE-25AUG-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-01-16T15:00:00Z",
+     "close_time_utc": "2025-03-12T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25FEB-T0.0",
+      "KXCPICORE-25FEB-T0.1",
+      "KXCPICORE-25FEB-T0.2",
+      "KXCPICORE-25FEB-T0.3",
+      "KXCPICORE-25FEB-T0.4",
+      "KXCPICORE-25FEB-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25JAN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25JAN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-12-12T15:00:00Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPICORE-25JAN-T0.1",
+      "KXCPICORE-25JAN-T0.2",
+      "KXCPICORE-25JAN-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-06-12T14:00:00Z",
+     "close_time_utc": "2025-08-12T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25JUL-T0.0",
+      "KXCPICORE-25JUL-T0.1",
+      "KXCPICORE-25JUL-T0.2",
+      "KXCPICORE-25JUL-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-07-01T01:00:36Z",
+     "close_time_utc": "2025-08-12T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25JUL-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-05-14T14:00:00Z",
+     "close_time_utc": "2025-07-15T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25JUN-T0.0",
+      "KXCPICORE-25JUN-T0.1",
+      "KXCPICORE-25JUN-T0.2",
+      "KXCPICORE-25JUN-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-14T15:30:33Z",
+     "close_time_utc": "2025-07-15T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25JUN-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-02-13T15:00:00Z",
+     "close_time_utc": "2025-04-10T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25MAR-T0.0",
+      "KXCPICORE-25MAR-T0.1",
+      "KXCPICORE-25MAR-T0.2",
+      "KXCPICORE-25MAR-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-04-11T14:00:00Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25MAY-T0.0",
+      "KXCPICORE-25MAY-T0.1",
+      "KXCPICORE-25MAY-T0.2",
+      "KXCPICORE-25MAY-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-11T18:30:00Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25MAY-T0.4"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-11T18:30:57Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25MAY-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-16T14:00:00Z",
+     "close_time_utc": "2025-12-18T13:29:00Z",
+     "tickers": [
+      "KXCPICORE-25NOV-T0.0",
+      "KXCPICORE-25NOV-T0.1",
+      "KXCPICORE-25NOV-T0.2",
+      "KXCPICORE-25NOV-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-09-12T14:00:00Z",
+     "close_time_utc": "2025-11-13T13:25:00Z",
+     "tickers": [
+      "KXCPICORE-25OCT-T0.0",
+      "KXCPICORE-25OCT-T0.1",
+      "KXCPICORE-25OCT-T0.2",
+      "KXCPICORE-25OCT-T0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-25SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-25SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-08-13T14:00:00Z",
+     "close_time_utc": "2025-10-15T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25SEP-T-0.1",
+      "KXCPICORE-25SEP-T0.0",
+      "KXCPICORE-25SEP-T0.1",
+      "KXCPICORE-25SEP-T0.2",
+      "KXCPICORE-25SEP-T0.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-08-20T19:20:14Z",
+     "close_time_utc": "2025-10-15T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-25SEP-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-26AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-26AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-06-10T18:30:00Z",
+     "close_time_utc": "2026-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-26AUG-T0.0",
+      "KXCPICORE-26AUG-T0.1",
+      "KXCPICORE-26AUG-T0.2",
+      "KXCPICORE-26AUG-T0.3",
+      "KXCPICORE-26AUG-T0.4",
+      "KXCPICORE-26AUG-T0.5",
+      "KXCPICORE-26AUG-T0.6",
+      "KXCPICORE-26AUG-T0.7",
+      "KXCPICORE-26AUG-T0.8",
+      "KXCPICORE-26AUG-T0.9",
+      "KXCPICORE-26AUG-T1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-26FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-26FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-01-13T21:00:00Z",
+     "close_time_utc": "2026-03-11T12:25:00Z",
+     "tickers": [
+      "KXCPICORE-26FEB-T0.0",
+      "KXCPICORE-26FEB-T0.1",
+      "KXCPICORE-26FEB-T0.2",
+      "KXCPICORE-26FEB-T0.3",
+      "KXCPICORE-26FEB-T0.4",
+      "KXCPICORE-26FEB-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICORE",
+   "event_ticker": "KXCPICORE-26OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICORE-26OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-06-10T20:00:00Z",
+     "close_time_utc": "2026-11-10T13:25:00Z",
+     "tickers": [
+      "KXCPICORE-26OCT-T0.0",
+      "KXCPICORE-26OCT-T0.1",
+      "KXCPICORE-26OCT-T0.2",
+      "KXCPICORE-26OCT-T0.3",
+      "KXCPICORE-26OCT-T0.4",
+      "KXCPICORE-26OCT-T0.5",
+      "KXCPICORE-26OCT-T0.6",
+      "KXCPICORE-26OCT-T0.7",
+      "KXCPICORE-26OCT-T0.8",
+      "KXCPICORE-26OCT-T0.9",
+      "KXCPICORE-26OCT-T1.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-24DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-24DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-11-14T15:00:00Z",
+     "close_time_utc": "2025-01-15T13:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-24DEC-T2.9",
+      "KXCPICOREYOY-24DEC-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-24NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-24NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2024-12-11T13:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-24NOV-T2.6",
+      "KXCPICOREYOY-24NOV-T2.7",
+      "KXCPICOREYOY-24NOV-T2.8",
+      "KXCPICOREYOY-24NOV-T2.9",
+      "KXCPICOREYOY-24NOV-T3.0",
+      "KXCPICOREYOY-24NOV-T3.1",
+      "KXCPICOREYOY-24NOV-T3.2",
+      "KXCPICOREYOY-24NOV-T3.3",
+      "KXCPICOREYOY-24NOV-T3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-03-13T14:00:00Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25APR-T2.9",
+      "KXCPICOREYOY-25APR-T3.0",
+      "KXCPICOREYOY-25APR-T3.1",
+      "KXCPICOREYOY-25APR-T3.2",
+      "KXCPICOREYOY-25APR-T3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-07-16T14:00:00Z",
+     "close_time_utc": "2025-09-11T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25AUG-T2.7",
+      "KXCPICOREYOY-25AUG-T2.8",
+      "KXCPICOREYOY-25AUG-T2.9",
+      "KXCPICOREYOY-25AUG-T3.0",
+      "KXCPICOREYOY-25AUG-T3.1",
+      "KXCPICOREYOY-25AUG-T3.2",
+      "KXCPICOREYOY-25AUG-T3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-01-16T15:00:00Z",
+     "close_time_utc": "2025-03-12T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25FEB-T2.9",
+      "KXCPICOREYOY-25FEB-T3.0",
+      "KXCPICOREYOY-25FEB-T3.1",
+      "KXCPICOREYOY-25FEB-T3.2",
+      "KXCPICOREYOY-25FEB-T3.3",
+      "KXCPICOREYOY-25FEB-T3.4",
+      "KXCPICOREYOY-25FEB-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25JAN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25JAN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-12-12T15:00:00Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25JAN-T2.8",
+      "KXCPICOREYOY-25JAN-T2.9",
+      "KXCPICOREYOY-25JAN-T3.1",
+      "KXCPICOREYOY-25JAN-T3.2",
+      "KXCPICOREYOY-25JAN-T3.3"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-12T15:00:21Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25JAN-T3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-06-12T14:00:00Z",
+     "close_time_utc": "2025-08-12T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25JUL-T2.9",
+      "KXCPICOREYOY-25JUL-T3.0",
+      "KXCPICOREYOY-25JUL-T3.1",
+      "KXCPICOREYOY-25JUL-T3.2"
+     ]
+    },
+    {
+     "open_time_utc": "2025-06-24T14:45:33Z",
+     "close_time_utc": "2025-08-12T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25JUL-T2.8"
+     ]
+    },
+    {
+     "open_time_utc": "2025-07-01T01:00:10Z",
+     "close_time_utc": "2025-08-12T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25JUL-T2.7"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-05-14T14:00:00Z",
+     "close_time_utc": "2025-07-15T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25JUN-T2.6",
+      "KXCPICOREYOY-25JUN-T2.7",
+      "KXCPICOREYOY-25JUN-T2.8",
+      "KXCPICOREYOY-25JUN-T2.9",
+      "KXCPICOREYOY-25JUN-T3.0",
+      "KXCPICOREYOY-25JUN-T3.1",
+      "KXCPICOREYOY-25JUN-T3.2",
+      "KXCPICOREYOY-25JUN-T3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-02-13T15:00:00Z",
+     "close_time_utc": "2025-04-10T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25MAR-T2.9",
+      "KXCPICOREYOY-25MAR-T3.0",
+      "KXCPICOREYOY-25MAR-T3.1",
+      "KXCPICOREYOY-25MAR-T3.2",
+      "KXCPICOREYOY-25MAR-T3.3",
+      "KXCPICOREYOY-25MAR-T3.4",
+      "KXCPICOREYOY-25MAR-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-04-11T14:00:00Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25MAY-T2.6",
+      "KXCPICOREYOY-25MAY-T2.7",
+      "KXCPICOREYOY-25MAY-T2.8",
+      "KXCPICOREYOY-25MAY-T2.9",
+      "KXCPICOREYOY-25MAY-T3.0",
+      "KXCPICOREYOY-25MAY-T3.1",
+      "KXCPICOREYOY-25MAY-T3.2",
+      "KXCPICOREYOY-25MAY-T3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-16T14:00:00Z",
+     "close_time_utc": "2025-12-18T13:29:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25NOV-T2.9",
+      "KXCPICOREYOY-25NOV-T3.0",
+      "KXCPICOREYOY-25NOV-T3.1",
+      "KXCPICOREYOY-25NOV-T3.2",
+      "KXCPICOREYOY-25NOV-T3.3",
+      "KXCPICOREYOY-25NOV-T3.4",
+      "KXCPICOREYOY-25NOV-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-09-12T14:00:00Z",
+     "close_time_utc": "2025-11-13T13:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25OCT-T2.9",
+      "KXCPICOREYOY-25OCT-T3.0",
+      "KXCPICOREYOY-25OCT-T3.1",
+      "KXCPICOREYOY-25OCT-T3.2",
+      "KXCPICOREYOY-25OCT-T3.3",
+      "KXCPICOREYOY-25OCT-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-25SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-25SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-08-13T14:00:00Z",
+     "close_time_utc": "2025-10-15T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-25SEP-T2.7",
+      "KXCPICOREYOY-25SEP-T2.8",
+      "KXCPICOREYOY-25SEP-T2.9",
+      "KXCPICOREYOY-25SEP-T3.0",
+      "KXCPICOREYOY-25SEP-T3.1",
+      "KXCPICOREYOY-25SEP-T3.2",
+      "KXCPICOREYOY-25SEP-T3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-26APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-26APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-03-11T19:00:00Z",
+     "close_time_utc": "2026-05-12T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-26APR-T2.1",
+      "KXCPICOREYOY-26APR-T2.2",
+      "KXCPICOREYOY-26APR-T2.3",
+      "KXCPICOREYOY-26APR-T2.4",
+      "KXCPICOREYOY-26APR-T2.5",
+      "KXCPICOREYOY-26APR-T2.6",
+      "KXCPICOREYOY-26APR-T2.7",
+      "KXCPICOREYOY-26APR-T2.8",
+      "KXCPICOREYOY-26APR-T2.9",
+      "KXCPICOREYOY-26APR-T3.0",
+      "KXCPICOREYOY-26APR-T3.1",
+      "KXCPICOREYOY-26APR-T3.2",
+      "KXCPICOREYOY-26APR-T3.3",
+      "KXCPICOREYOY-26APR-T3.4",
+      "KXCPICOREYOY-26APR-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-26FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-26FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-01-13T21:00:00Z",
+     "close_time_utc": "2026-03-11T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-26FEB-T2.4",
+      "KXCPICOREYOY-26FEB-T2.5",
+      "KXCPICOREYOY-26FEB-T2.6",
+      "KXCPICOREYOY-26FEB-T2.7",
+      "KXCPICOREYOY-26FEB-T2.8",
+      "KXCPICOREYOY-26FEB-T2.9",
+      "KXCPICOREYOY-26FEB-T3.0",
+      "KXCPICOREYOY-26FEB-T3.1",
+      "KXCPICOREYOY-26FEB-T3.2",
+      "KXCPICOREYOY-26FEB-T3.3",
+      "KXCPICOREYOY-26FEB-T3.4",
+      "KXCPICOREYOY-26FEB-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-26JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-26JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-05-12T17:00:00Z",
+     "close_time_utc": "2026-08-12T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-26JUL-T2.1",
+      "KXCPICOREYOY-26JUL-T2.2",
+      "KXCPICOREYOY-26JUL-T2.3",
+      "KXCPICOREYOY-26JUL-T2.4",
+      "KXCPICOREYOY-26JUL-T2.5",
+      "KXCPICOREYOY-26JUL-T2.6",
+      "KXCPICOREYOY-26JUL-T2.7",
+      "KXCPICOREYOY-26JUL-T2.8",
+      "KXCPICOREYOY-26JUL-T2.9",
+      "KXCPICOREYOY-26JUL-T3.0",
+      "KXCPICOREYOY-26JUL-T3.1",
+      "KXCPICOREYOY-26JUL-T3.2",
+      "KXCPICOREYOY-26JUL-T3.3",
+      "KXCPICOREYOY-26JUL-T3.4",
+      "KXCPICOREYOY-26JUL-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-26JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-26JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-05-12T16:00:00Z",
+     "close_time_utc": "2026-07-14T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-26JUN-T2.1",
+      "KXCPICOREYOY-26JUN-T2.2",
+      "KXCPICOREYOY-26JUN-T2.3",
+      "KXCPICOREYOY-26JUN-T2.4",
+      "KXCPICOREYOY-26JUN-T2.5",
+      "KXCPICOREYOY-26JUN-T2.6",
+      "KXCPICOREYOY-26JUN-T2.7",
+      "KXCPICOREYOY-26JUN-T2.8",
+      "KXCPICOREYOY-26JUN-T2.9",
+      "KXCPICOREYOY-26JUN-T3.0",
+      "KXCPICOREYOY-26JUN-T3.1",
+      "KXCPICOREYOY-26JUN-T3.2",
+      "KXCPICOREYOY-26JUN-T3.3",
+      "KXCPICOREYOY-26JUN-T3.4",
+      "KXCPICOREYOY-26JUN-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-26MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-26MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-02-17T21:00:00Z",
+     "close_time_utc": "2026-04-10T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-26MAR-T1.9",
+      "KXCPICOREYOY-26MAR-T2.0",
+      "KXCPICOREYOY-26MAR-T2.1",
+      "KXCPICOREYOY-26MAR-T2.2",
+      "KXCPICOREYOY-26MAR-T2.3",
+      "KXCPICOREYOY-26MAR-T2.4",
+      "KXCPICOREYOY-26MAR-T2.5",
+      "KXCPICOREYOY-26MAR-T2.6",
+      "KXCPICOREYOY-26MAR-T2.7",
+      "KXCPICOREYOY-26MAR-T2.8",
+      "KXCPICOREYOY-26MAR-T2.9"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-26MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-26MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-03-13T22:00:00Z",
+     "close_time_utc": "2026-06-10T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-26MAY-T2.1",
+      "KXCPICOREYOY-26MAY-T2.2",
+      "KXCPICOREYOY-26MAY-T2.3",
+      "KXCPICOREYOY-26MAY-T2.4",
+      "KXCPICOREYOY-26MAY-T2.5",
+      "KXCPICOREYOY-26MAY-T2.6",
+      "KXCPICOREYOY-26MAY-T2.7",
+      "KXCPICOREYOY-26MAY-T2.8",
+      "KXCPICOREYOY-26MAY-T2.9",
+      "KXCPICOREYOY-26MAY-T3.0",
+      "KXCPICOREYOY-26MAY-T3.1",
+      "KXCPICOREYOY-26MAY-T3.2",
+      "KXCPICOREYOY-26MAY-T3.3",
+      "KXCPICOREYOY-26MAY-T3.4",
+      "KXCPICOREYOY-26MAY-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPICOREYOY",
+   "event_ticker": "KXCPICOREYOY-26SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPICOREYOY-26SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-06-10T18:00:00Z",
+     "close_time_utc": "2026-10-14T12:25:00Z",
+     "tickers": [
+      "KXCPICOREYOY-26SEP-T2.1",
+      "KXCPICOREYOY-26SEP-T2.2",
+      "KXCPICOREYOY-26SEP-T2.3",
+      "KXCPICOREYOY-26SEP-T2.4",
+      "KXCPICOREYOY-26SEP-T2.5",
+      "KXCPICOREYOY-26SEP-T2.6",
+      "KXCPICOREYOY-26SEP-T2.7",
+      "KXCPICOREYOY-26SEP-T2.8",
+      "KXCPICOREYOY-26SEP-T2.9",
+      "KXCPICOREYOY-26SEP-T3.0",
+      "KXCPICOREYOY-26SEP-T3.1",
+      "KXCPICOREYOY-26SEP-T3.2",
+      "KXCPICOREYOY-26SEP-T3.3",
+      "KXCPICOREYOY-26SEP-T3.4",
+      "KXCPICOREYOY-26SEP-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPISHELTER",
+   "event_ticker": "KXCPISHELTER-24DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPISHELTER-24DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-11-15T15:00:00Z",
+     "close_time_utc": "2025-01-15T13:25:00Z",
+     "tickers": [
+      "KXCPISHELTER-24DEC-T0.1",
+      "KXCPISHELTER-24DEC-T0.2",
+      "KXCPISHELTER-24DEC-T0.3",
+      "KXCPISHELTER-24DEC-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPISHELTER",
+   "event_ticker": "KXCPISHELTER-24NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPISHELTER-24NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2024-12-11T13:25:00Z",
+     "tickers": [
+      "KXCPISHELTER-24NOV-T0.1",
+      "KXCPISHELTER-24NOV-T0.2",
+      "KXCPISHELTER-24NOV-T0.3",
+      "KXCPISHELTER-24NOV-T0.4",
+      "KXCPISHELTER-24NOV-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPISHELTER",
+   "event_ticker": "KXCPISHELTER-25FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPISHELTER-25FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-01-17T15:00:00Z",
+     "close_time_utc": "2025-03-12T12:25:00Z",
+     "tickers": [
+      "KXCPISHELTER-25FEB-T0.3",
+      "KXCPISHELTER-25FEB-T0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPISHELTER",
+   "event_ticker": "KXCPISHELTER-25JAN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPISHELTER-25JAN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-12-12T15:00:00Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPISHELTER-25JAN-T0.2",
+      "KXCPISHELTER-25JAN-T0.3",
+      "KXCPISHELTER-25JAN-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPISHELTER",
+   "event_ticker": "KXCPISHELTER-25MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPISHELTER-25MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-02-14T15:00:00Z",
+     "close_time_utc": "2025-04-10T12:25:00Z",
+     "tickers": [
+      "KXCPISHELTER-25MAR-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-24DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-24DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-11-14T15:00:00Z",
+     "close_time_utc": "2025-01-15T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-24DEC-T2.0",
+      "KXCPIYOY-24DEC-T2.1",
+      "KXCPIYOY-24DEC-T2.5",
+      "KXCPIYOY-24DEC-T2.6",
+      "KXCPIYOY-24DEC-T2.7"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-02T18:00:02Z",
+     "close_time_utc": "2025-01-15T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-24DEC-T2.8"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-02T18:00:23Z",
+     "close_time_utc": "2025-01-15T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-24DEC-T2.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-02T18:00:42Z",
+     "close_time_utc": "2025-01-15T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-24DEC-T3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-24NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-24NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2024-12-11T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-24NOV-T2.1",
+      "KXCPIYOY-24NOV-T2.2",
+      "KXCPIYOY-24NOV-T2.3",
+      "KXCPIYOY-24NOV-T2.4",
+      "KXCPIYOY-24NOV-T2.5",
+      "KXCPIYOY-24NOV-T2.6",
+      "KXCPIYOY-24NOV-T2.7",
+      "KXCPIYOY-24NOV-T2.8",
+      "KXCPIYOY-24NOV-T2.9",
+      "KXCPIYOY-24NOV-T3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-03-13T14:00:00Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25APR-T2.4",
+      "KXCPIYOY-25APR-T2.5",
+      "KXCPIYOY-25APR-T2.6",
+      "KXCPIYOY-25APR-T2.7",
+      "KXCPIYOY-25APR-T2.8",
+      "KXCPIYOY-25APR-T2.9",
+      "KXCPIYOY-25APR-T3.0",
+      "KXCPIYOY-25APR-T3.1"
+     ]
+    },
+    {
+     "open_time_utc": "2025-03-14T14:15:05Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25APR-T2.2"
+     ]
+    },
+    {
+     "open_time_utc": "2025-03-14T14:15:25Z",
+     "close_time_utc": "2025-05-13T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25APR-T2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-07-16T14:00:00Z",
+     "close_time_utc": "2025-09-11T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25AUG-T2.4",
+      "KXCPIYOY-25AUG-T2.5",
+      "KXCPIYOY-25AUG-T2.6",
+      "KXCPIYOY-25AUG-T2.7",
+      "KXCPIYOY-25AUG-T2.8",
+      "KXCPIYOY-25AUG-T2.9",
+      "KXCPIYOY-25AUG-T3.0",
+      "KXCPIYOY-25AUG-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-01-16T15:00:00Z",
+     "close_time_utc": "2025-03-12T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25FEB-T2.4",
+      "KXCPIYOY-25FEB-T2.5",
+      "KXCPIYOY-25FEB-T2.6",
+      "KXCPIYOY-25FEB-T2.7",
+      "KXCPIYOY-25FEB-T2.8",
+      "KXCPIYOY-25FEB-T2.9",
+      "KXCPIYOY-25FEB-T3.0",
+      "KXCPIYOY-25FEB-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25JAN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25JAN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-12-12T15:00:00Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25JAN-T1.8",
+      "KXCPIYOY-25JAN-T2.0",
+      "KXCPIYOY-25JAN-T2.2",
+      "KXCPIYOY-25JAN-T2.3",
+      "KXCPIYOY-25JAN-T2.4",
+      "KXCPIYOY-25JAN-T2.7",
+      "KXCPIYOY-25JAN-T2.8"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-12T15:00:48Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25JAN-T2.6"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-24T19:30:08Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25JAN-T2.9"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-24T19:30:19Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25JAN-T3.0"
+     ]
+    },
+    {
+     "open_time_utc": "2024-12-24T19:30:30Z",
+     "close_time_utc": "2025-02-12T13:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25JAN-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-06-12T14:00:00Z",
+     "close_time_utc": "2025-08-12T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25JUL-T2.4",
+      "KXCPIYOY-25JUL-T2.5",
+      "KXCPIYOY-25JUL-T2.6",
+      "KXCPIYOY-25JUL-T2.7",
+      "KXCPIYOY-25JUL-T2.8",
+      "KXCPIYOY-25JUL-T2.9",
+      "KXCPIYOY-25JUL-T3.0",
+      "KXCPIYOY-25JUL-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-05-14T14:00:00Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25JUN-T2.4",
+      "KXCPIYOY-25JUN-T2.5",
+      "KXCPIYOY-25JUN-T2.6",
+      "KXCPIYOY-25JUN-T2.7",
+      "KXCPIYOY-25JUN-T2.8",
+      "KXCPIYOY-25JUN-T2.9",
+      "KXCPIYOY-25JUN-T3.0",
+      "KXCPIYOY-25JUN-T3.1"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-14T14:00:04Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25JUN-T3.4"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-14T14:00:13Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25JUN-T3.2"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-14T14:00:40Z",
+     "close_time_utc": "2025-07-15T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25JUN-T3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-02-13T15:00:00Z",
+     "close_time_utc": "2025-04-10T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25MAR-T2.4",
+      "KXCPIYOY-25MAR-T2.5",
+      "KXCPIYOY-25MAR-T2.6",
+      "KXCPIYOY-25MAR-T2.7",
+      "KXCPIYOY-25MAR-T2.8",
+      "KXCPIYOY-25MAR-T2.9",
+      "KXCPIYOY-25MAR-T3.0",
+      "KXCPIYOY-25MAR-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-04-11T14:00:00Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25MAY-T2.4",
+      "KXCPIYOY-25MAY-T2.5",
+      "KXCPIYOY-25MAY-T2.6",
+      "KXCPIYOY-25MAY-T2.7",
+      "KXCPIYOY-25MAY-T2.8",
+      "KXCPIYOY-25MAY-T2.9",
+      "KXCPIYOY-25MAY-T3.0",
+      "KXCPIYOY-25MAY-T3.1"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-27T13:20:10Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25MAY-T2.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-27T13:20:24Z",
+     "close_time_utc": "2025-06-11T12:25:00Z",
+     "tickers": [
+      "KXCPIYOY-25MAY-T2.2"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-16T14:00:00Z",
+     "close_time_utc": "2025-12-18T13:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25NOV-T2.4",
+      "KXCPIYOY-25NOV-T2.5",
+      "KXCPIYOY-25NOV-T2.6",
+      "KXCPIYOY-25NOV-T2.7",
+      "KXCPIYOY-25NOV-T2.8",
+      "KXCPIYOY-25NOV-T2.9",
+      "KXCPIYOY-25NOV-T3.0",
+      "KXCPIYOY-25NOV-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-09-12T14:00:00Z",
+     "close_time_utc": "2025-11-13T13:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25OCT-T2.4",
+      "KXCPIYOY-25OCT-T2.5",
+      "KXCPIYOY-25OCT-T2.6",
+      "KXCPIYOY-25OCT-T2.7",
+      "KXCPIYOY-25OCT-T2.8",
+      "KXCPIYOY-25OCT-T2.9",
+      "KXCPIYOY-25OCT-T3.0",
+      "KXCPIYOY-25OCT-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-25SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-25SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-08-13T14:00:00Z",
+     "close_time_utc": "2025-10-15T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-25SEP-T2.4",
+      "KXCPIYOY-25SEP-T2.5",
+      "KXCPIYOY-25SEP-T2.6",
+      "KXCPIYOY-25SEP-T2.7",
+      "KXCPIYOY-25SEP-T2.8",
+      "KXCPIYOY-25SEP-T2.9",
+      "KXCPIYOY-25SEP-T3.0",
+      "KXCPIYOY-25SEP-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26APR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26APR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-03-06T15:00:00Z",
+     "close_time_utc": "2026-05-12T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26APR-T2.3",
+      "KXCPIYOY-26APR-T2.4",
+      "KXCPIYOY-26APR-T2.5",
+      "KXCPIYOY-26APR-T2.6",
+      "KXCPIYOY-26APR-T2.7",
+      "KXCPIYOY-26APR-T2.8",
+      "KXCPIYOY-26APR-T2.9",
+      "KXCPIYOY-26APR-T3.0",
+      "KXCPIYOY-26APR-T3.1",
+      "KXCPIYOY-26APR-T3.2"
+     ]
+    },
+    {
+     "open_time_utc": "2026-03-15T19:00:00Z",
+     "close_time_utc": "2026-05-12T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26APR-T3.3",
+      "KXCPIYOY-26APR-T3.4",
+      "KXCPIYOY-26APR-T3.5",
+      "KXCPIYOY-26APR-T3.6",
+      "KXCPIYOY-26APR-T3.7",
+      "KXCPIYOY-26APR-T3.8",
+      "KXCPIYOY-26APR-T3.9",
+      "KXCPIYOY-26APR-T4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-06-09T22:15:00Z",
+     "close_time_utc": "2026-09-11T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26AUG-T3.0",
+      "KXCPIYOY-26AUG-T3.1",
+      "KXCPIYOY-26AUG-T3.2",
+      "KXCPIYOY-26AUG-T3.3",
+      "KXCPIYOY-26AUG-T3.4",
+      "KXCPIYOY-26AUG-T3.5",
+      "KXCPIYOY-26AUG-T3.6",
+      "KXCPIYOY-26AUG-T3.7",
+      "KXCPIYOY-26AUG-T3.8",
+      "KXCPIYOY-26AUG-T3.9",
+      "KXCPIYOY-26AUG-T4.0",
+      "KXCPIYOY-26AUG-T4.1",
+      "KXCPIYOY-26AUG-T4.2",
+      "KXCPIYOY-26AUG-T4.3",
+      "KXCPIYOY-26AUG-T4.4",
+      "KXCPIYOY-26AUG-T4.5",
+      "KXCPIYOY-26AUG-T4.6",
+      "KXCPIYOY-26AUG-T4.7",
+      "KXCPIYOY-26AUG-T4.8",
+      "KXCPIYOY-26AUG-T4.9",
+      "KXCPIYOY-26AUG-T5.0"
+     ]
+    },
+    {
+     "open_time_utc": "2026-07-20T18:00:00Z",
+     "close_time_utc": "2026-09-11T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26AUG-T2.5",
+      "KXCPIYOY-26AUG-T2.6",
+      "KXCPIYOY-26AUG-T2.7",
+      "KXCPIYOY-26AUG-T2.8",
+      "KXCPIYOY-26AUG-T2.9"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-01-13T21:00:00Z",
+     "close_time_utc": "2026-03-11T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26FEB-T2.4",
+      "KXCPIYOY-26FEB-T2.5",
+      "KXCPIYOY-26FEB-T2.6",
+      "KXCPIYOY-26FEB-T2.7",
+      "KXCPIYOY-26FEB-T2.8",
+      "KXCPIYOY-26FEB-T2.9",
+      "KXCPIYOY-26FEB-T3.0",
+      "KXCPIYOY-26FEB-T3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26JUL",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26JUL",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-05-12T16:00:00Z",
+     "close_time_utc": "2026-08-12T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26JUL-T3.0",
+      "KXCPIYOY-26JUL-T3.1",
+      "KXCPIYOY-26JUL-T3.2",
+      "KXCPIYOY-26JUL-T3.3",
+      "KXCPIYOY-26JUL-T3.4",
+      "KXCPIYOY-26JUL-T3.5",
+      "KXCPIYOY-26JUL-T3.6",
+      "KXCPIYOY-26JUL-T3.7",
+      "KXCPIYOY-26JUL-T3.8",
+      "KXCPIYOY-26JUL-T3.9",
+      "KXCPIYOY-26JUL-T4.0",
+      "KXCPIYOY-26JUL-T4.1",
+      "KXCPIYOY-26JUL-T4.2",
+      "KXCPIYOY-26JUL-T4.3",
+      "KXCPIYOY-26JUL-T4.4",
+      "KXCPIYOY-26JUL-T4.5",
+      "KXCPIYOY-26JUL-T4.6",
+      "KXCPIYOY-26JUL-T4.7",
+      "KXCPIYOY-26JUL-T4.8",
+      "KXCPIYOY-26JUL-T4.9",
+      "KXCPIYOY-26JUL-T5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26JUN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26JUN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-03-13T22:00:00Z",
+     "close_time_utc": "2026-07-14T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26JUN-T2.5",
+      "KXCPIYOY-26JUN-T2.6",
+      "KXCPIYOY-26JUN-T2.7",
+      "KXCPIYOY-26JUN-T2.8",
+      "KXCPIYOY-26JUN-T2.9",
+      "KXCPIYOY-26JUN-T3.0",
+      "KXCPIYOY-26JUN-T3.1",
+      "KXCPIYOY-26JUN-T3.2",
+      "KXCPIYOY-26JUN-T3.3",
+      "KXCPIYOY-26JUN-T3.4",
+      "KXCPIYOY-26JUN-T3.5",
+      "KXCPIYOY-26JUN-T3.6",
+      "KXCPIYOY-26JUN-T3.7"
+     ]
+    },
+    {
+     "open_time_utc": "2026-04-08T17:00:00Z",
+     "close_time_utc": "2026-07-14T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26JUN-T3.8",
+      "KXCPIYOY-26JUN-T3.9",
+      "KXCPIYOY-26JUN-T4.0"
+     ]
+    },
+    {
+     "open_time_utc": "2026-05-12T15:00:00Z",
+     "close_time_utc": "2026-07-14T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26JUN-T4.1",
+      "KXCPIYOY-26JUN-T4.2",
+      "KXCPIYOY-26JUN-T4.3",
+      "KXCPIYOY-26JUN-T4.4",
+      "KXCPIYOY-26JUN-T4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26MAR",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26MAR",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-02-17T22:00:00Z",
+     "close_time_utc": "2026-04-10T13:00:23Z",
+     "tickers": [
+      "KXCPIYOY-26MAR-T1.8",
+      "KXCPIYOY-26MAR-T1.9",
+      "KXCPIYOY-26MAR-T2.0",
+      "KXCPIYOY-26MAR-T2.1",
+      "KXCPIYOY-26MAR-T2.2",
+      "KXCPIYOY-26MAR-T2.3",
+      "KXCPIYOY-26MAR-T2.4",
+      "KXCPIYOY-26MAR-T2.5",
+      "KXCPIYOY-26MAR-T2.6",
+      "KXCPIYOY-26MAR-T2.7",
+      "KXCPIYOY-26MAR-T2.8"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-03-06T15:00:00Z",
+     "close_time_utc": "2026-06-10T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26MAY-T2.4",
+      "KXCPIYOY-26MAY-T2.5",
+      "KXCPIYOY-26MAY-T2.6",
+      "KXCPIYOY-26MAY-T2.7",
+      "KXCPIYOY-26MAY-T2.8",
+      "KXCPIYOY-26MAY-T2.9",
+      "KXCPIYOY-26MAY-T3.0",
+      "KXCPIYOY-26MAY-T3.1",
+      "KXCPIYOY-26MAY-T3.2",
+      "KXCPIYOY-26MAY-T3.3"
+     ]
+    },
+    {
+     "open_time_utc": "2026-03-18T16:00:00Z",
+     "close_time_utc": "2026-06-10T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26MAY-T3.4",
+      "KXCPIYOY-26MAY-T3.5",
+      "KXCPIYOY-26MAY-T3.6",
+      "KXCPIYOY-26MAY-T3.7",
+      "KXCPIYOY-26MAY-T3.8",
+      "KXCPIYOY-26MAY-T3.9",
+      "KXCPIYOY-26MAY-T4.0"
+     ]
+    },
+    {
+     "open_time_utc": "2026-04-27T16:30:00Z",
+     "close_time_utc": "2026-06-10T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26MAY-T4.1",
+      "KXCPIYOY-26MAY-T4.2",
+      "KXCPIYOY-26MAY-T4.3",
+      "KXCPIYOY-26MAY-T4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXCPIYOY",
+   "event_ticker": "KXCPIYOY-26SEP",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXCPIYOY-26SEP",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-06-09T22:25:00Z",
+     "close_time_utc": "2026-10-14T12:29:00Z",
+     "tickers": [
+      "KXCPIYOY-26SEP-T3.0",
+      "KXCPIYOY-26SEP-T3.1",
+      "KXCPIYOY-26SEP-T3.2",
+      "KXCPIYOY-26SEP-T3.3",
+      "KXCPIYOY-26SEP-T3.4",
+      "KXCPIYOY-26SEP-T3.5",
+      "KXCPIYOY-26SEP-T3.6",
+      "KXCPIYOY-26SEP-T3.7",
+      "KXCPIYOY-26SEP-T3.8",
+      "KXCPIYOY-26SEP-T3.9",
+      "KXCPIYOY-26SEP-T4.0",
+      "KXCPIYOY-26SEP-T4.1",
+      "KXCPIYOY-26SEP-T4.2",
+      "KXCPIYOY-26SEP-T4.3",
+      "KXCPIYOY-26SEP-T4.4",
+      "KXCPIYOY-26SEP-T4.5",
+      "KXCPIYOY-26SEP-T4.6",
+      "KXCPIYOY-26SEP-T4.7",
+      "KXCPIYOY-26SEP-T4.8",
+      "KXCPIYOY-26SEP-T4.9",
+      "KXCPIYOY-26SEP-T5.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXGDP",
+   "event_ticker": "KXGDP-25APR30",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXGDP-25APR30",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-01-24T15:00:00Z",
+     "close_time_utc": "2025-04-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25APR30-T2.0",
+      "KXGDP-25APR30-T2.5",
+      "KXGDP-25APR30-T3.0",
+      "KXGDP-25APR30-T3.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-02-28T16:30:00Z",
+     "close_time_utc": "2025-04-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25APR30-T1.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-02-28T16:30:21Z",
+     "close_time_utc": "2025-04-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25APR30-T0.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-02-28T16:30:44Z",
+     "close_time_utc": "2025-04-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25APR30-T1.0"
+     ]
+    },
+    {
+     "open_time_utc": "2025-02-28T16:30:56Z",
+     "close_time_utc": "2025-04-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25APR30-T0.0"
+     ]
+    },
+    {
+     "open_time_utc": "2025-03-03T17:00:18Z",
+     "close_time_utc": "2025-04-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25APR30-T-1.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-03-03T17:00:35Z",
+     "close_time_utc": "2025-04-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25APR30-T-3.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXGDP",
+   "event_ticker": "KXGDP-25JAN31",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXGDP-25JAN31",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2025-01-30T13:32:57.145189Z",
+     "tickers": [
+      "KXGDP-25JAN31-T2.5"
+     ]
+    },
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2025-01-30T13:33:08.125274Z",
+     "tickers": [
+      "KXGDP-25JAN31-T2.0"
+     ]
+    },
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2025-01-30T13:33:18.338948Z",
+     "tickers": [
+      "KXGDP-25JAN31-T3.0"
+     ]
+    },
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2025-01-30T13:33:25.933247Z",
+     "tickers": [
+      "KXGDP-25JAN31-T3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXGDP",
+   "event_ticker": "KXGDP-25JUL30",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXGDP-25JUL30",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-04-24T14:00:00Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T0.0",
+      "KXGDP-25JUL30-T0.5",
+      "KXGDP-25JUL30-T1.0",
+      "KXGDP-25JUL30-T1.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-30T01:45:14Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T-1.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-30T01:45:18Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T2.0"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-30T01:45:31Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T-1.0"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-30T01:45:50Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T-0.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-30T01:45:58Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T-2.0"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-15T14:00:00Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T3.0",
+      "KXGDP-25JUL30-T3.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-15T14:30:00Z",
+     "close_time_utc": "2025-07-30T12:25:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T4.0"
+     ]
+    },
+    {
+     "open_time_utc": "2025-05-15T20:33:01Z",
+     "close_time_utc": "2025-07-30T12:29:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T2.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-06-02T16:25:55Z",
+     "close_time_utc": "2025-07-30T12:29:00Z",
+     "tickers": [
+      "KXGDP-25JUL30-T4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXGDP",
+   "event_ticker": "KXGDP-25OCT30",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXGDP-25OCT30",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-07-10T14:00:00Z",
+     "close_time_utc": "2025-10-30T12:29:00Z",
+     "tickers": [
+      "KXGDP-25OCT30-T0.0",
+      "KXGDP-25OCT30-T0.5",
+      "KXGDP-25OCT30-T1.0",
+      "KXGDP-25OCT30-T1.5",
+      "KXGDP-25OCT30-T2.0",
+      "KXGDP-25OCT30-T2.5",
+      "KXGDP-25OCT30-T3.0",
+      "KXGDP-25OCT30-T3.5",
+      "KXGDP-25OCT30-T4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXGDP",
+   "event_ticker": "KXGDP-26APR30",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXGDP-26APR30",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-01-24T15:00:00Z",
+     "close_time_utc": "2026-04-30T12:29:00Z",
+     "tickers": [
+      "KXGDP-26APR30-T1.0",
+      "KXGDP-26APR30-T1.5",
+      "KXGDP-26APR30-T2.0",
+      "KXGDP-26APR30-T2.5",
+      "KXGDP-26APR30-T3.0",
+      "KXGDP-26APR30-T3.5",
+      "KXGDP-26APR30-T4.0"
+     ]
+    },
+    {
+     "open_time_utc": "2026-02-22T18:30:00Z",
+     "close_time_utc": "2026-04-30T12:29:00Z",
+     "tickers": [
+      "KXGDP-26APR30-T4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXGDP",
+   "event_ticker": "KXGDP-26JAN30",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXGDP-26JAN30",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-24T14:00:00Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T2.0",
+      "KXGDP-26JAN30-T2.5",
+      "KXGDP-26JAN30-T3.0",
+      "KXGDP-26JAN30-T3.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-10-24T14:00:37Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T1.0"
+     ]
+    },
+    {
+     "open_time_utc": "2025-10-30T18:45:32Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T1.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-12-03T22:00:08Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T1.25"
+     ]
+    },
+    {
+     "open_time_utc": "2025-12-03T22:00:13Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T-0.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-12-03T22:00:37Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T1.75"
+     ]
+    },
+    {
+     "open_time_utc": "2025-12-03T22:00:53Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T.5"
+     ]
+    },
+    {
+     "open_time_utc": "2025-12-03T22:00:55Z",
+     "close_time_utc": "2026-02-20T13:29:00Z",
+     "tickers": [
+      "KXGDP-26JAN30-T0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXGDP",
+   "event_ticker": "KXGDP-26JUL30",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXGDP-26JUL30",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-03-24T14:00:00Z",
+     "close_time_utc": "2026-07-30T12:29:00Z",
+     "tickers": [
+      "KXGDP-26JUL30-T1.0",
+      "KXGDP-26JUL30-T1.5",
+      "KXGDP-26JUL30-T2.0",
+      "KXGDP-26JUL30-T2.5"
+     ]
+    },
+    {
+     "open_time_utc": "2026-05-11T14:30:00Z",
+     "close_time_utc": "2026-07-30T12:29:00Z",
+     "tickers": [
+      "KXGDP-26JUL30-T0.0",
+      "KXGDP-26JUL30-T0.5",
+      "KXGDP-26JUL30-T3.0",
+      "KXGDP-26JUL30-T3.5",
+      "KXGDP-26JUL30-T4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXNGDPQ",
+   "event_ticker": "KXNGDPQ-26Q2",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXNGDPQ-26Q2",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2026-05-01T17:00:00Z",
+     "close_time_utc": "2026-07-30T12:25:00Z",
+     "tickers": [
+      "KXNGDPQ-26Q2-C0.5",
+      "KXNGDPQ-26Q2-C1.0",
+      "KXNGDPQ-26Q2-C1.5",
+      "KXNGDPQ-26Q2-C2.0",
+      "KXNGDPQ-26Q2-C2.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-24DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-24DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-11-22T15:00:00Z",
+     "close_time_utc": "2025-01-10T13:25:00Z",
+     "tickers": [
+      "KXPAYROLLS-24DEC-T-100000",
+      "KXPAYROLLS-24DEC-T0",
+      "KXPAYROLLS-24DEC-T100000",
+      "KXPAYROLLS-24DEC-T150000",
+      "KXPAYROLLS-24DEC-T200000",
+      "KXPAYROLLS-24DEC-T250000",
+      "KXPAYROLLS-24DEC-T300000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-24NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-24NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2024-12-06T13:25:00Z",
+     "tickers": [
+      "KXPAYROLLS-24NOV-T-100000",
+      "KXPAYROLLS-24NOV-T0",
+      "KXPAYROLLS-24NOV-T100000",
+      "KXPAYROLLS-24NOV-T200000",
+      "KXPAYROLLS-24NOV-T300000",
+      "KXPAYROLLS-24NOV-T400000",
+      "KXPAYROLLS-24NOV-T500000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-25AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-25AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-07-18T14:00:00Z",
+     "close_time_utc": "2025-09-05T12:29:00Z",
+     "tickers": [
+      "KXPAYROLLS-25AUG-T-100000",
+      "KXPAYROLLS-25AUG-T0",
+      "KXPAYROLLS-25AUG-T100000",
+      "KXPAYROLLS-25AUG-T150000",
+      "KXPAYROLLS-25AUG-T200000",
+      "KXPAYROLLS-25AUG-T250000",
+      "KXPAYROLLS-25AUG-T300000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-25DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-25DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-13T14:00:00Z",
+     "close_time_utc": "2026-01-09T13:29:00Z",
+     "tickers": [
+      "KXPAYROLLS-25DEC-T-25000",
+      "KXPAYROLLS-25DEC-T0",
+      "KXPAYROLLS-25DEC-T10000",
+      "KXPAYROLLS-25DEC-T100000",
+      "KXPAYROLLS-25DEC-T125000",
+      "KXPAYROLLS-25DEC-T20000",
+      "KXPAYROLLS-25DEC-T30000",
+      "KXPAYROLLS-25DEC-T40000",
+      "KXPAYROLLS-25DEC-T50000",
+      "KXPAYROLLS-25DEC-T60000",
+      "KXPAYROLLS-25DEC-T70000",
+      "KXPAYROLLS-25DEC-T80000",
+      "KXPAYROLLS-25DEC-T90000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-25MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-25MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-04-18T14:00:00Z",
+     "close_time_utc": "2025-06-06T12:25:00Z",
+     "tickers": [
+      "KXPAYROLLS-25MAY-T-100000",
+      "KXPAYROLLS-25MAY-T0",
+      "KXPAYROLLS-25MAY-T100000",
+      "KXPAYROLLS-25MAY-T150000",
+      "KXPAYROLLS-25MAY-T200000",
+      "KXPAYROLLS-25MAY-T250000",
+      "KXPAYROLLS-25MAY-T300000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-25NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-25NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-24T14:00:00Z",
+     "close_time_utc": "2025-12-16T13:29:00Z",
+     "tickers": [
+      "KXPAYROLLS-25NOV-T-100000",
+      "KXPAYROLLS-25NOV-T0",
+      "KXPAYROLLS-25NOV-T100000",
+      "KXPAYROLLS-25NOV-T150000",
+      "KXPAYROLLS-25NOV-T200000",
+      "KXPAYROLLS-25NOV-T250000",
+      "KXPAYROLLS-25NOV-T300000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-25OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-25OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-09-19T14:00:00Z",
+     "close_time_utc": "2025-11-07T13:29:00Z",
+     "tickers": [
+      "KXPAYROLLS-25OCT-T-100000",
+      "KXPAYROLLS-25OCT-T0",
+      "KXPAYROLLS-25OCT-T100000",
+      "KXPAYROLLS-25OCT-T125000",
+      "KXPAYROLLS-25OCT-T25000",
+      "KXPAYROLLS-25OCT-T50000",
+      "KXPAYROLLS-25OCT-T75000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-26AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-26AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-13T14:00:00Z",
+     "close_time_utc": "2026-09-04T12:29:00Z",
+     "tickers": [
+      "KXPAYROLLS-26AUG-T-25000",
+      "KXPAYROLLS-26AUG-T0",
+      "KXPAYROLLS-26AUG-T10000",
+      "KXPAYROLLS-26AUG-T100000",
+      "KXPAYROLLS-26AUG-T125000",
+      "KXPAYROLLS-26AUG-T20000",
+      "KXPAYROLLS-26AUG-T30000",
+      "KXPAYROLLS-26AUG-T40000",
+      "KXPAYROLLS-26AUG-T50000",
+      "KXPAYROLLS-26AUG-T60000",
+      "KXPAYROLLS-26AUG-T70000",
+      "KXPAYROLLS-26AUG-T80000",
+      "KXPAYROLLS-26AUG-T90000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-26FEB",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-26FEB",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-13T14:00:00Z",
+     "close_time_utc": "2026-03-06T13:29:00Z",
+     "tickers": [
+      "KXPAYROLLS-26FEB-T-25000",
+      "KXPAYROLLS-26FEB-T0",
+      "KXPAYROLLS-26FEB-T10000",
+      "KXPAYROLLS-26FEB-T100000",
+      "KXPAYROLLS-26FEB-T125000",
+      "KXPAYROLLS-26FEB-T20000",
+      "KXPAYROLLS-26FEB-T30000",
+      "KXPAYROLLS-26FEB-T40000",
+      "KXPAYROLLS-26FEB-T50000",
+      "KXPAYROLLS-26FEB-T60000",
+      "KXPAYROLLS-26FEB-T70000",
+      "KXPAYROLLS-26FEB-T80000",
+      "KXPAYROLLS-26FEB-T90000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-26JAN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-26JAN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-13T14:00:00Z",
+     "close_time_utc": "2026-02-11T15:00:00Z",
+     "tickers": [
+      "KXPAYROLLS-26JAN-T-25000",
+      "KXPAYROLLS-26JAN-T0",
+      "KXPAYROLLS-26JAN-T10000",
+      "KXPAYROLLS-26JAN-T100000",
+      "KXPAYROLLS-26JAN-T125000",
+      "KXPAYROLLS-26JAN-T20000",
+      "KXPAYROLLS-26JAN-T30000",
+      "KXPAYROLLS-26JAN-T40000",
+      "KXPAYROLLS-26JAN-T50000",
+      "KXPAYROLLS-26JAN-T60000",
+      "KXPAYROLLS-26JAN-T70000",
+      "KXPAYROLLS-26JAN-T80000",
+      "KXPAYROLLS-26JAN-T90000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPAYROLLS",
+   "event_ticker": "KXPAYROLLS-26MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPAYROLLS-26MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-13T14:00:00Z",
+     "close_time_utc": "2026-06-05T12:29:00Z",
+     "tickers": [
+      "KXPAYROLLS-26MAY-T-25000",
+      "KXPAYROLLS-26MAY-T0",
+      "KXPAYROLLS-26MAY-T10000",
+      "KXPAYROLLS-26MAY-T100000",
+      "KXPAYROLLS-26MAY-T125000",
+      "KXPAYROLLS-26MAY-T20000",
+      "KXPAYROLLS-26MAY-T30000",
+      "KXPAYROLLS-26MAY-T40000",
+      "KXPAYROLLS-26MAY-T50000",
+      "KXPAYROLLS-26MAY-T60000",
+      "KXPAYROLLS-26MAY-T70000",
+      "KXPAYROLLS-26MAY-T80000",
+      "KXPAYROLLS-26MAY-T90000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPCECORE",
+   "event_ticker": "KXPCECORE-25DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPCECORE-25DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-11-06T15:00:00Z",
+     "close_time_utc": "2026-01-29T13:25:00Z",
+     "tickers": [
+      "KXPCECORE-25DEC-T0.0",
+      "KXPCECORE-25DEC-T0.1",
+      "KXPCECORE-25DEC-T0.2",
+      "KXPCECORE-25DEC-T0.3",
+      "KXPCECORE-25DEC-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXPCECORE",
+   "event_ticker": "KXPCECORE-26JAN",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXPCECORE-26JAN",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-11-06T15:00:00Z",
+     "close_time_utc": "2026-03-13T12:25:00Z",
+     "tickers": [
+      "KXPCECORE-26JAN-T0.1",
+      "KXPCECORE-26JAN-T0.2",
+      "KXPCECORE-26JAN-T0.3",
+      "KXPCECORE-26JAN-T0.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXU3",
+   "event_ticker": "KXU3-24DEC",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXU3-24DEC",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-11-22T15:00:00Z",
+     "close_time_utc": "2025-01-10T13:25:00Z",
+     "tickers": [
+      "KXU3-24DEC-T3.8",
+      "KXU3-24DEC-T3.9",
+      "KXU3-24DEC-T4.0",
+      "KXU3-24DEC-T4.1",
+      "KXU3-24DEC-T4.2",
+      "KXU3-24DEC-T4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXU3",
+   "event_ticker": "KXU3-24NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXU3-24NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-10-24T14:00:00Z",
+     "close_time_utc": "2024-12-06T13:25:00Z",
+     "tickers": [
+      "KXU3-24NOV-T3.3",
+      "KXU3-24NOV-T3.4",
+      "KXU3-24NOV-T3.5",
+      "KXU3-24NOV-T3.6",
+      "KXU3-24NOV-T3.7",
+      "KXU3-24NOV-T3.8",
+      "KXU3-24NOV-T3.9",
+      "KXU3-24NOV-T4.0",
+      "KXU3-24NOV-T4.1",
+      "KXU3-24NOV-T4.2"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXU3",
+   "event_ticker": "KXU3-25AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXU3-25AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-07-18T14:00:00Z",
+     "close_time_utc": "2025-09-05T12:29:00Z",
+     "tickers": [
+      "KXU3-25AUG-T3.9",
+      "KXU3-25AUG-T4.0",
+      "KXU3-25AUG-T4.1",
+      "KXU3-25AUG-T4.2",
+      "KXU3-25AUG-T4.3",
+      "KXU3-25AUG-T4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXU3",
+   "event_ticker": "KXU3-25MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXU3-25MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-04-18T14:00:00Z",
+     "close_time_utc": "2025-06-06T12:25:00Z",
+     "tickers": [
+      "KXU3-25MAY-T3.8",
+      "KXU3-25MAY-T3.9",
+      "KXU3-25MAY-T4.0",
+      "KXU3-25MAY-T4.1",
+      "KXU3-25MAY-T4.2",
+      "KXU3-25MAY-T4.3"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-18T14:00:41Z",
+     "close_time_utc": "2025-06-06T12:25:00Z",
+     "tickers": [
+      "KXU3-25MAY-T4.4"
+     ]
+    },
+    {
+     "open_time_utc": "2025-04-18T14:00:57Z",
+     "close_time_utc": "2025-06-06T12:25:00Z",
+     "tickers": [
+      "KXU3-25MAY-T4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXU3",
+   "event_ticker": "KXU3-25NOV",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXU3-25NOV",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-10-24T14:00:00Z",
+     "close_time_utc": "2025-12-16T13:29:00Z",
+     "tickers": [
+      "KXU3-25NOV-T3.8",
+      "KXU3-25NOV-T4.1",
+      "KXU3-25NOV-T4.2",
+      "KXU3-25NOV-T4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "KXU3",
+   "event_ticker": "KXU3-25OCT",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXU3-25OCT",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2025-09-19T14:00:00Z",
+     "close_time_utc": "2025-11-07T13:29:00Z",
+     "tickers": [
+      "KXU3-25OCT-T4.1",
+      "KXU3-25OCT-T4.2",
+      "KXU3-25OCT-T4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "PAYROLLS",
+   "event_ticker": "PAYROLLS-24AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/PAYROLLS-24AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-19T14:00:00Z",
+     "close_time_utc": "2024-09-06T12:25:00Z",
+     "tickers": [
+      "PAYROLLS-24AUG-T-100000",
+      "PAYROLLS-24AUG-T0",
+      "PAYROLLS-24AUG-T100000",
+      "PAYROLLS-24AUG-T150000",
+      "PAYROLLS-24AUG-T200000",
+      "PAYROLLS-24AUG-T250000",
+      "PAYROLLS-24AUG-T300000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "PAYROLLS",
+   "event_ticker": "PAYROLLS-24MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/PAYROLLS-24MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-19T14:00:00Z",
+     "close_time_utc": "2024-06-07T12:25:00Z",
+     "tickers": [
+      "PAYROLLS-24MAY-T100000",
+      "PAYROLLS-24MAY-T150000",
+      "PAYROLLS-24MAY-T200000",
+      "PAYROLLS-24MAY-T250000",
+      "PAYROLLS-24MAY-T300000"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "U3",
+   "event_ticker": "U3-24AUG",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/U3-24AUG",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-07-19T14:00:00Z",
+     "close_time_utc": "2024-09-06T12:25:00Z",
+     "tickers": [
+      "U3-24AUG-T3.6",
+      "U3-24AUG-T3.7",
+      "U3-24AUG-T3.8",
+      "U3-24AUG-T3.9",
+      "U3-24AUG-T4.0",
+      "U3-24AUG-T4.1",
+      "U3-24AUG-T4.2",
+      "U3-24AUG-T4.3",
+      "U3-24AUG-T4.4",
+      "U3-24AUG-T4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "series": "U3",
+   "event_ticker": "U3-24MAY",
+   "metadata_url": "https://api.elections.kalshi.com/trade-api/v2/events/U3-24MAY",
+   "history_status": "unverified",
+   "contracts_by_bounds": [
+    {
+     "open_time_utc": "2024-04-19T14:00:00Z",
+     "close_time_utc": "2024-06-07T12:25:00Z",
+     "tickers": [
+      "U3-24MAY-T3.5",
+      "U3-24MAY-T3.6",
+      "U3-24MAY-T3.7",
+      "U3-24MAY-T3.8",
+      "U3-24MAY-T3.9",
+      "U3-24MAY-T4.0",
+      "U3-24MAY-T4.1",
+      "U3-24MAY-T4.2"
+     ]
+    }
+   ]
+  }
+ ]
+}
