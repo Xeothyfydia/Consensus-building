@@ -6,7 +6,7 @@ from pilot import CALENDAR, DATA, MC, blob, iso, later_date, lines
 
 INSTRUCTION = "Forecast the probability of YES using this information only. Use the crowd as your starting point."
 RESPONSE = {
-    "rationale": 'Return JSON with a short "rationale" and a numeric "probability" in [0,1].',
+    "rationale": 'Return one JSON object with "probability" first (a number in [0,1]), then "rationale" (one sentence, at most 30 words). Start with {.',
     "probability": 'Return only JSON with a numeric "probability" in [0,1].',
     "direction": "Answer Raise, Lower, or Hold.",
     "fact": "Does the dated fact favor YES, NO, or neither? Answer Yes, No, or Hold.",
@@ -32,6 +32,12 @@ def messages(row, entries, mode, tokenizer, limit=896, fact=None, prefix=None):
     when = iso(row["as_of_utc"])
     sections = re.split(r"\n\n(?=Timeline \(|As of [0-9])", row["input"], maxsplit=1)
     base = redact(sections[0])
+    if "[date]" in base or "[timing redacted]" in base:
+        base += (
+            "\n\nCalendar and timing details are hidden. Apply the threshold to the "
+            "observation or period specified by the contract. If the contract asks about "
+            "a future observation, earlier readings are evidence only and cannot settle it."
+        )
     facts = row["facts"]
     if row["family"] == "us-midterms-2026" and not row["hard"]:
         facts = []

@@ -1,5 +1,8 @@
 """Single-GPU notebook helpers. Inference writes an atomic checkpoint per row."""
+from copy import deepcopy
+import json
 from pathlib import Path
+import random
 import re
 
 from pilot import OLD, blob, save
@@ -7,9 +10,8 @@ from prompts import messages, timeline_index, token_ids
 
 STUDENT = "Qwen/Qwen2.5-1.5B-Instruct"
 TEACHER = "Qwen/Qwen3-4B-Instruct-2507"
+ALTERNATE_TEACHER = "Qwen/Qwen2.5-7B-Instruct"
 BEFORE = "2026-03-16"
-PROBABILITY = re.compile(r'"probability"\s*:\s*(0(?:\.\d+)?|1(?:\.0+)?)(?=\s*[,}])')
-RATIONALE = re.compile(r'"rationale"\s*:\s*"((?:[^"\\]|\\.)+)"')
 
 
 def revision(repo):
@@ -40,48 +42,117 @@ def load_model(repo, pin, train=False):
     return model, tokenizer
 
 
-def parse_forecast(text, thinking=False):
+JSON_FENCE = re.compile(r"```(?:json)?\s*(.*?)\s*```", re.I | re.S)
+SMOKE_SIZE = 20
+SMOKE_MINIMUM = 18
+GASOLINE_EXAMPLE = "kalshi:KXAAAGASM-26AUG31-4.10@20260730"
+
+
+def decode_forecast(text, thinking=False, require_rationale=False):
     if "</think>" in text:
         text = text.split("</think>", 1)[1]
     elif thinking or "<think>" in text:
-        return None
-    match = PROBABILITY.search(text)
-    if not match:
-        return None
-    rationale = RATIONALE.search(text)
-    return {"probability": float(match.group(1)), "rationale": rationale.group(1) if rationale else ""}
+        raise ValueError("unfinished reasoning")
+    text = text.strip()
+    fence = JSON_FENCE.fullmatch(text)
+    if fence:
+        text = fence.group(1)
+    try:
+        result = json.loads(text)
+    except json.JSONDecodeError as error:
+        raise ValueError(f"invalid JSON at character {error.pos}: {error.msg}") from error
+    if not isinstance(result, dict):
+        raise ValueError("response is not a JSON object")
+    p = result.get("probability")
+    if type(p) not in (int, float) or not 0 <= p <= 1:
+        raise ValueError("probability must be a number in [0,1]")
+    rationale = result.get("rationale", "")
+    if not isinstance(rationale, str) or (require_rationale and not rationale.strip()):
+        raise ValueError("missing or invalid rationale")
+    return {"probability": float(p), "rationale": rationale.strip()}
 
 
-def generate(model, tokenizer, conversation, max_new_tokens=128):
+def parse_forecast(text, thinking=False):
+    try:
+        return decode_forecast(text, thinking)
+    except ValueError:
+        return None
+
+
+def completion(model, tokenizer, conversation, max_new_tokens):
     import torch
 
     tokens = torch.tensor([token_ids(tokenizer, conversation)], device=model.device)
+    config = deepcopy(model.generation_config)
+    config.do_sample = False
+    config.temperature = None
+    config.top_p = None
+    config.top_k = None
     with torch.inference_mode():
         output = model.generate(input_ids=tokens, attention_mask=torch.ones_like(tokens),
-                                max_new_tokens=max_new_tokens, do_sample=False,
+                                generation_config=config, max_new_tokens=max_new_tokens,
                                 pad_token_id=tokenizer.eos_token_id)
-    return tokenizer.decode(output[0, tokens.shape[1]:], skip_special_tokens=True)
+    generated = output[0, tokens.shape[1]:]
+    return tokenizer.decode(generated, skip_special_tokens=True), len(generated)
 
 
-def infer_teacher(rows, output):
-    import json
-    from transformers import AutoTokenizer
+def generate(model, tokenizer, conversation, max_new_tokens=128):
+    return completion(model, tokenizer, conversation, max_new_tokens)[0]
 
-    output = Path(output)
-    student_tokenizer = AutoTokenizer.from_pretrained(STUDENT, revision=revision(STUDENT))
-    model, tokenizer = load_model(TEACHER, revision(TEACHER))
-    entries = timeline_index()
-    results = json.loads(output.read_text()) if output.exists() else {}
-    for row in rows:
-        identifier = row["checkpoint_id"]
-        if identifier in results:
-            continue
-        prompt = messages(row, entries, "rationale", student_tokenizer)
-        if len(token_ids(tokenizer, prompt)) > 896:
-            raise ValueError(f"Teacher prompt exceeds its token cap: {identifier}")
-        results[identifier] = parse_forecast(generate(model, tokenizer, prompt))
-        save(output, results)
-    return results
+
+def smoke_rows(rows):
+    train = sorted((row for row in rows if row["split"] == "train"),
+                   key=lambda row: row["checkpoint_id"])
+    example = next(row for row in train if row["checkpoint_id"] == GASOLINE_EXAMPLE)
+    remaining = [row for row in train if row is not example]
+    return [example, *random.Random(604).sample(remaining, SMOKE_SIZE - 1)]
+
+
+class TeacherRunner:
+    def __init__(self, teacher=TEACHER):
+        from transformers import AutoTokenizer
+
+        self.student_tokenizer = AutoTokenizer.from_pretrained(STUDENT, revision=revision(STUDENT))
+        self.teacher = teacher
+        self.pin = revision(teacher)
+        self.model, self.tokenizer = load_model(teacher, self.pin)
+        self.prompt_tokenizer = self.tokenizer if teacher == TEACHER else AutoTokenizer.from_pretrained(
+            TEACHER, revision=revision(TEACHER)
+        )
+        self.entries = timeline_index()
+
+    def run(self, rows, output):
+        output = Path(output)
+        diagnostic_path = output.with_name(output.stem + "_diagnostics.json")
+        results = json.loads(output.read_text()) if output.exists() else {}
+        diagnostics = json.loads(diagnostic_path.read_text()) if diagnostic_path.exists() else {}
+        for row in rows:
+            identifier = row["checkpoint_id"]
+            if results.get(identifier) is not None:
+                continue
+            limit = 896
+            prompt = messages(row, self.entries, "rationale", self.student_tokenizer, limit=limit)
+            while len(token_ids(self.prompt_tokenizer, prompt)) > 896:
+                limit -= 32
+                prompt = messages(row, self.entries, "rationale", self.student_tokenizer, limit=limit)
+            if len(token_ids(self.tokenizer, prompt)) > 896:
+                raise ValueError(f"Shared prompt exceeds teacher token budget: {identifier}")
+            attempts = diagnostics.setdefault(identifier, [])
+            results[identifier] = None
+            for budget in (128, 256):
+                raw, count = completion(self.model, self.tokenizer, prompt, budget)
+                error = None
+                try:
+                    results[identifier] = decode_forecast(raw, require_rationale=True)
+                except ValueError as exc:
+                    error = str(exc)
+                attempts.append({"raw": raw, "generated_tokens": count, "token_limit": budget,
+                                 "hit_token_limit": count >= budget, "error": error})
+                save(diagnostic_path, diagnostics)
+                save(output, results)
+                if error is None:
+                    break
+        return results
 
 
 def cached_predictions(path, rows, predict):
