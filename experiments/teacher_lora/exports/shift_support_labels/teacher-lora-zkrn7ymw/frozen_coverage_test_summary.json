@@ -1,0 +1,40 @@
+{
+  "mode": "forecast_replay",
+  "questions": 23,
+  "label_permutations_per_question": 6,
+  "optimizer_steps": 0,
+  "arms": {
+    "no_evidence": {
+      "direction_counts": {
+        "lower": 6,
+        "hold": 7,
+        "raise": 10
+      }
+    },
+    "coverage_rule": {
+      "direction_counts": {
+        "raise": 12,
+        "lower": 5,
+        "hold": 6
+      }
+    }
+  },
+  "larger_checkpoint": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  },
+  "holdout_sha256": "7e63ce344cbf78774bee1d83b69bc448d0506b994327e6f6d5ca2770cf0a65ea",
+  "families": 23,
+  "evidence_input": "full packet for two or more claims; otherwise empty",
+  "direction_shifts": {
+    "raise": 0.1,
+    "lower": -0.1,
+    "hold": 0.0
+  },
+  "brier": {
+    "raw_crowd": 0.27762727173913043,
+    "fixed_constant_shift": 0.2605371322942064,
+    "no_evidence": 0.2834488360796367,
+    "coverage_rule": 0.27995206384775145
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "mode": "forecast_replay",
+  "questions": 92,
+  "label_permutations_per_question": 6,
+  "optimizer_steps": 145,
+  "arms": {
+    "no_evidence": {
+      "direction_counts": {
+        "hold": 52,
+        "raise": 27,
+        "lower": 13
+      }
+    },
+    "coverage_rule": {
+      "direction_counts": {
+        "hold": 35,
+        "raise": 34,
+        "lower": 23
+      }
+    },
+    "coverage_lora": {
+      "direction_counts": {
+        "hold": 35,
+        "raise": 34,
+        "lower": 23
+      }
+    }
+  },
+  "larger_checkpoint": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  },
+  "holdout_sha256": "92909be5f3da023d6ae9ce4b900cc251f84ae20d87854ca23f5cdd2113065749",
+  "families": 92,
+  "evidence_input": "full packet for two or more claims; otherwise empty. coverage_lora applies the adapter only to two-or-more-claim packets.",
+  "news_lora": {
+    "training_zip_sha256": "7768db0d253977632bdf7483f31cd0de5175dd807a6b5a28ae053b7962161237",
+    "fit_questions": 56,
+    "validation_questions": 14,
+    "validation_families": [
+      "bank-of-korea-2026-08-27-rate-decision",
+      "us-cpi-march-2026",
+      "us-cpi-september-2026",
+      "us-existing-home-sales-may-2026",
+      "us-housing-starts-march-2026",
+      "us-monetary-policy-2026",
+      "us-new-home-sales-august-2026",
+      "us-payrolls-march-2026"
+    ],
+    "fit_direction_counts": {
+      "lower": 18,
+      "hold": 21,
+      "raise": 17
+    },
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ]
+    },
+    "validation_accuracy_base": 0.35714285714285715,
+    "epoch_1_mean_loss": 2.931529552455843,
+    "validation_accuracy_epoch_1": 0.2857142857142857,
+    "epoch_2_mean_loss": 1.3805205105857437,
+    "validation_accuracy_epoch_2": 0.5
+  },
+  "multi_claim": {
+    "questions": 30,
+    "families": 30,
+    "brier": {
+      "raw_crowd": 0.18223774166666665,
+      "fixed_constant_shift": 0.18842251888404146,
+      "no_evidence": 0.18567884465259935,
+      "coverage_rule": 0.17611646362971284,
+      "coverage_lora": 0.17611646362971284
+    },
+    "comparisons": {
+      "coverage_lora_minus_coverage_rule": {
+        "mean": 0.0,
+        "family_bootstrap_95pct": [
+          0.0,
+          0.0
+        ]
+      },
+      "coverage_lora_minus_no_evidence": {
+        "mean": -0.009562381022886493,
+        "family_bootstrap_95pct": [
+          -0.015536482269931963,
+          -0.0034769898628752133
+        ]
+      },
+      "coverage_lora_minus_raw_crowd": {
+        "mean": -0.00612127803695381,
+        "family_bootstrap_95pct": [
+          -0.011726944184855047,
+          -0.0001758249825513631
+        ]
+      },
+      "coverage_lora_minus_fixed_constant_shift": {
+        "mean": -0.01230605525432862,
+        "family_bootstrap_95pct": [
+          -0.029374894025839083,
+          0.0037020701895289264
+        ]
+      }
+    },
+    "decisions_changed_vs_coverage_rule": 0
+  },
+  "direction_shifts": {
+    "raise": 0.1,
+    "lower": -0.1,
+    "hold": 0.0
+  },
+  "brier": {
+    "raw_crowd": 0.20807886956521737,
+    "fixed_constant_shift": 0.20511314033326294,
+    "no_evidence": 0.20961598093515874,
+    "coverage_rule": 0.20649781321030444,
+    "coverage_lora": 0.20649781321030444
+  }
+}
