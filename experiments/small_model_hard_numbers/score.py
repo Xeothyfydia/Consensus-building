@@ -11,7 +11,8 @@ round (1, 2, 3), split (train, test), group, and on rows dated after the model's
 cannot know those outcomes); answer errors and cut-offs; how often moves of 2+ points went the right way.
 Reference: the blinded Claude forecasters' hard-number forecasts on the same rows.
 
-python -X utf8 score.py            (scores every model under outputs/, writes score.json)
+python -X utf8 score.py [OUTPUTS_DIR]   (default outputs/; scores every model under it, writes score.json
+                                        or score_<dir>.json)
 """
 import collections
 import glob
@@ -157,11 +158,14 @@ def main():
     y = labels(meta.values())
     claude = claude_forecasts()
     res = {}
-    for run_dir in sorted(glob.glob(os.path.join(HERE, 'outputs', '*'))):
+    odir = sys.argv[1] if len(sys.argv) > 1 else 'outputs'
+    for run_dir in sorted(glob.glob(os.path.join(HERE, odir, '*'))):
         if not os.path.exists(os.path.join(run_dir, 'forecasts.jsonl')):
             continue
         r = res[os.path.basename(run_dir)] = score_model(run_dir, inputs, meta, y, claude)
         a = r['all']
+        if 'mode' in json.load(open(os.path.join(run_dir, 'run_info.json'), encoding='utf-8')):
+            r['model'] = os.path.basename(run_dir)
         print(f"\n{r['model']} (revision {r['revision_date']}, k={r['k']}): {r['rows_scored']} rows, "
               f"{a['events']} events; answers {r['answers']}; median tokens {r['tokens_median']}")
         print('  Brier ' + ', '.join(f'{k} {v:.4f}' for k, v in a['brier'].items()))
@@ -174,7 +178,8 @@ def main():
             if blk:
                 print(f"  {name:<15} n={blk['n']:<4} with-no {fmt(blk['with_hn_vs_no_hn'])} | with-crowd "
                       f"{fmt(blk['with_hn_vs_crowd'])}")
-    json.dump(res, open(os.path.join(HERE, 'score.json'), 'w', encoding='utf-8'), indent=1)
+    name = 'score.json' if odir == 'outputs' else f'score_{os.path.basename(odir.rstrip("/"))}.json'
+    json.dump(res, open(os.path.join(HERE, name), 'w', encoding='utf-8'), indent=1)
 
 
 if __name__ == '__main__':

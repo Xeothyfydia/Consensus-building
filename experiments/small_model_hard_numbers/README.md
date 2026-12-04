@@ -18,3 +18,27 @@ in the hard numbers.
   no_hn minus crowd, halfway rules, by round, split and group, rows dated after the model's revision, answer
   failures, direction of moves. Reference on the same rows: Claude with hard numbers, -0.0148
   [-0.0251, -0.0055] vs crowd (event-weighted Brier .2021 vs .2168).
+
+## First run (Dec 3-4 2026): inconclusive, the token cap was too small
+
+Outputs in `outputs/` (pushed from the server, ccce2b3), scored with the pre-registered `score.py` (`score.json`).
+Event-weighted Brier on all 550 rows; crowd .2168, Claude with hard numbers .2021.
+
+| Model | with_hn | no_hn | with_hn minus no_hn | with_hn minus crowd |
+|---|---|---|---|---|
+| Qwen3.5-2B | .2181 | .2198 | -.0017 [-.0084, +.0057], 64% | +.0012 [-.0018, +.0044], 22% |
+| Qwen3.5-4B | .2140 | .2220 | -.0080 [-.0165, +.0010], 96% | -.0028 [-.0129, +.0057], 72% |
+| Qwen3.5-9B | .2136 | .2152 | -.0016 [-.0081, +.0047], 68% | -.0032 [-.0103, +.0034], 82% |
+
+No model beats the crowd with or without hard numbers; the 4B gains most from them (96% of resamples), mostly on
+round 1 and test rows. **But the run does not measure what it was meant to.** Most answers hit the 6,144-token cap
+while still thinking: with hard numbers, 1,097 of 1,100 samples for the 2B, 986 for the 4B and 853 for the 9B
+(without: 975, 445, 343). The chat template puts the opening think tag in the prompt, so the parser did not see the
+thinking as unfinished and read the last PROBABILITY line inside it, usually a draft or the crowd copied from the
+answer template. Counting only samples that finished within the cap, the 2B has a finished answer with hard numbers
+on 3 rows, the 4B on 98 and the 9B on 200, and every difference is within ±.002 of zero (all intervals cover zero).
+
+Second run (`run_model_v2.py`, `notebooks/small_model_hard_numbers_v2_jupyterlab.ipynb`, outputs in `outputs_v2/`,
+scored with `python -X utf8 score.py outputs_v2`, same primary comparisons): thinking off (`nothink`), and thinking
+with a 4,096-token budget after which the thinking is closed and the model must answer (`budget`), so every sample
+ends in a real answer.
