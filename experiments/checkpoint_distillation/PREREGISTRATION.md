@@ -1,0 +1,31 @@
+# Checkpoint teacher pilot
+
+Use the pinned upstream files and outcome-blind selection in `pilot.py`. Prefer hard
+numbers, then reusable blinded labels, with a seeded order within each tier. Cap
+each event at two checkpoints and each split at 150 train and 60 validation.
+Use the inherited split. Drop records with no eligible fact, and log their IDs.
+
+The primary teacher gate is paired on covered train checkpoints. Compare legacy
+Claude probability and a 50% log-odds blend with the crowd within the inclusive
+10–90% crowd band, retaining crowd outside the band. Each candidate must have
+lower event-weighted Brier than raw crowd, Platt and scheduled horizon-Platt.
+The calibration pilots use fixed L2 logistic regression (C=1) with event and
+family weights, leave-one-family-out train predictions and train-only validation
+fits. Bootstrap families 4,000 times for paired 95% intervals. Direction, rather
+than interval exclusion, is the gate. This pilot cannot establish a result.
+Report coverage and crowd fallback for uncovered rows on the full pilot as well.
+
+Legacy forecasts were generated before this pilot using their original blinded
+hard-number inputs. Their gate is evidence about reuse of those forecasts only.
+If they pass, audit their original timing, deadline exposure and rationale text
+before using them as student targets or changing the teacher. No test scoring.
+
+For the student phase, preselect Qwen2.5-1.5B-Instruct, pinned before 2026-03-16.
+Use a single fp16 GPU, gradient checkpointing, LoRA rank 8 on q/v, batch size 1,
+gradient accumulation 8, 1,024 total tokens and two epochs. Select each arm's
+epoch by overall validation Brier, with earlier epoch breaking a tie. Retain
+only if family-weighted Brier beats crowd and overall validation Brier improves
+on direct teacher with crowd fallback. Apply the same validation criteria to
+frozen, probability-only, outcome-filtered, per-fact and direct outcome arms.
+Outcome-filtered targets are selected using training outcomes only. Outcomes
+never appear in an input prompt.
