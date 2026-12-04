@@ -1,5 +1,6 @@
 """Only this module reads outcome sources. Score frozen pilot predictions."""
 from collections import Counter, defaultdict
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -101,6 +102,14 @@ def report(rows, arms):
             for arm in arms}
 
 
+FRESH_MINIMUM = {"train": 135, "validation": 54}
+FRESH_EXPECTED = {"train": 150, "validation": 60}
+
+
+def forecast_digest(forecasts):
+    return hashlib.sha256(json.dumps(forecasts, sort_keys=True).encode()).hexdigest()
+
+
 def gate(directory, fresh=None):
     rows = load(directory, fresh)
     calibrate(rows)
@@ -108,17 +117,30 @@ def gate(directory, fresh=None):
                 for row in json.loads((directory / "pilot_rows.json").read_text())}
     if fresh is not None:
         coverage = {identifier: fresh.get(identifier) is not None for identifier in coverage}
+    splits = ("train", "validation")
+    totals = Counter(row["split"] for row in rows)
+    valid = Counter(row["split"] for row in rows if coverage[row["checkpoint_id"]])
+    adequate = fresh is None or (totals == FRESH_EXPECTED and all(
+        valid[split] >= FRESH_MINIMUM[split] for split in splits
+    ))
     covered = [row for row in rows if row["split"] == "train" and coverage[row["checkpoint_id"]]]
     candidates = {
         arm: {ref: paired(covered, arm, ref, "event_key") for ref in ("crowd", "platt", "horizon_platt")}
         for arm in ("teacher", "halfway_10_90")
     }
     passing = [arm for arm, comparisons in candidates.items()
-               if all(result and result["delta"] < 0 for result in comparisons.values())]
+               if adequate and all(result and result["delta"] < 0 for result in comparisons.values())]
     result = {"passing": passing, "gate": candidates,
               "reports": {split: report([row for row in rows if row["split"] == split], ARMS)
                           for split in ("train", "validation")},
               "covered_train": report(covered, ARMS)}
+    if fresh is not None:
+        result.update(
+            status="inconclusive_coverage" if not adequate else ("passed" if passing else "failed"),
+            coverage={split: {"total": totals[split], "valid": valid[split],
+                              "minimum": FRESH_MINIMUM[split]} for split in splits},
+            forecast_digest=forecast_digest(fresh),
+        )
     save(directory / ("teacher_scores.json" if fresh is None else "fresh_teacher_scores.json"), result)
     return result
 

@@ -29,3 +29,19 @@ on direct teacher with crowd fallback. Apply the same validation criteria to
 frozen, probability-only, outcome-filtered, per-fact and direct outcome arms.
 Outcome-filtered targets are selected using training outcomes only. Outcomes
 never appear in an input prompt.
+
+## Recovery run after the 3-of-210 response failure
+
+Before any new outcome scoring, run a fixed diagnostic smoke test of 20 train
+checkpoints. Include the gasoline case from the failure analysis and sample 19
+other train checkpoints using seed 604. Proceed only with at least 18 valid
+probability-and-rationale responses and after checking that the gasoline
+rationale distinguishes the earlier quote from the future contract observation.
+The smoke step does not read outcomes or compute Brier.
+
+For the fresh 210-row rerun, require at least 135/150 train and 54/60 validation
+forecasts. Below either threshold, report the scores descriptively and mark the
+gate inconclusive. The existing event-weighted paired Brier rule and crowd
+fallback reporting still apply. Save raw responses locally for diagnosis and
+publish parsed forecasts and aggregate scores. Both the publisher and student
+check that the score file matches the forecasts being used.
