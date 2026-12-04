@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import random
 import re
+from time import monotonic
 
 from pilot import OLD, blob, save
 from prompts import messages, timeline_index, token_ids
@@ -11,6 +12,7 @@ from prompts import messages, timeline_index, token_ids
 STUDENT = "Qwen/Qwen2.5-1.5B-Instruct"
 TEACHER = "Qwen/Qwen3-4B-Instruct-2507"
 ALTERNATE_TEACHER = "Qwen/Qwen2.5-7B-Instruct"
+PHI_TEACHER = "microsoft/Phi-4-mini-instruct"
 BEFORE = "2026-03-16"
 
 
@@ -121,6 +123,7 @@ class TeacherRunner:
         self.student_tokenizer = AutoTokenizer.from_pretrained(STUDENT, revision=revision(STUDENT))
         self.teacher = teacher
         self.pin = revision(teacher)
+        self.input_token_limit = 1536 if teacher == PHI_TEACHER else 896
         self.model, self.tokenizer = load_model(teacher, self.pin)
         self.prompt_tokenizer = self.tokenizer if teacher == TEACHER else AutoTokenizer.from_pretrained(
             TEACHER, revision=revision(TEACHER)
@@ -135,6 +138,7 @@ class TeacherRunner:
         pending = [row for row in rows if results.get(row["checkpoint_id"]) is None]
         if progress:
             print(f"{len(rows) - len(pending)}/{len(rows)} forecasts already saved.", flush=True)
+        started = monotonic()
         for index, row in enumerate(pending, 1):
             identifier = row["checkpoint_id"]
             if progress:
@@ -144,7 +148,7 @@ class TeacherRunner:
             while len(token_ids(self.prompt_tokenizer, prompt)) > 896:
                 limit -= 32
                 prompt = messages(row, self.entries, "rationale", self.student_tokenizer, limit=limit)
-            if len(token_ids(self.tokenizer, prompt)) > 896:
+            if len(token_ids(self.tokenizer, prompt)) > self.input_token_limit:
                 raise ValueError(f"Shared prompt exceeds teacher token budget: {identifier}")
             attempts = diagnostics.setdefault(identifier, [])
             results[identifier] = None
@@ -163,6 +167,13 @@ class TeacherRunner:
                     print(f"  Saved {count} generated tokens: {error or 'valid forecast'}", flush=True)
                 if error is None:
                     break
+            if progress:
+                elapsed = monotonic() - started
+                processed = len(rows) - len(pending) + index
+                estimate = f" | ETA {elapsed / index * (len(pending) - index) / 60:.1f}m" if index >= 3 else ""
+                status = "saved" if error is None else "saved null (retry on resume)"
+                print(f"{processed}/{len(rows)} processed | {status} | elapsed {elapsed / 60:.1f}m{estimate}",
+                      flush=True)
         return results
 
 

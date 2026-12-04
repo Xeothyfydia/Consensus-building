@@ -110,7 +110,7 @@ def forecast_digest(forecasts):
     return hashlib.sha256(json.dumps(forecasts, sort_keys=True).encode()).hexdigest()
 
 
-def gate(directory, fresh=None, previous_teacher=None, teacher_model=None):
+def gate(directory, fresh=None, previous_teacher=None, teacher_model=None, qwen25_teacher=None):
     rows = load(directory, fresh)
     calibrate(rows)
     coverage = {row["checkpoint_id"]: row["teacher"] is not None
@@ -143,16 +143,18 @@ def gate(directory, fresh=None, previous_teacher=None, teacher_model=None):
         )
     if teacher_model:
         result["teacher_model"] = teacher_model
-    if previous_teacher is not None:
-        if set(previous_teacher) != {row["checkpoint_id"] for row in rows} or any(
-            value is None for value in previous_teacher.values()
+    for name, reference in (("qwen3_4b", previous_teacher), ("qwen25_7b", qwen25_teacher)):
+        if reference is None:
+            continue
+        if set(reference) != {row["checkpoint_id"] for row in rows} or any(
+            value is None for value in reference.values()
         ):
-            raise ValueError("Expected the complete published 4B forecast set.")
+            raise ValueError(f"Expected a complete forecast set for {name}.")
         for row in rows:
-            row["qwen3_4b"] = previous_teacher[row["checkpoint_id"]]["probability"]
-        result["vs_qwen3_4b"] = {
+            row[name] = reference[row["checkpoint_id"]]["probability"]
+        result[f"vs_{name}"] = {
             split: report([row for row in rows if row["split"] == split],
-                          ("teacher",), ("qwen3_4b",))["teacher"]["qwen3_4b"]
+                          ("teacher",), (name,))["teacher"][name]
             for split in splits
         }
     save(directory / ("teacher_scores.json" if fresh is None else "fresh_teacher_scores.json"), result)

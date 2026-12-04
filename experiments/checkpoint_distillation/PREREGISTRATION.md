@@ -58,3 +58,14 @@ Use crowd fallback on missing rows for this comparison. Improvement over
 the first teacher alone does not qualify for student training. Test remains
 deferred. The review of large moves did not use row outcomes and was not
 used to select or alter comparison prompts.
+
+## Phi-4-mini comparison
+
+Run Microsoft Phi-4-mini-Instruct on a single free GPU in fp16, pinned to
+the last revision before 2026-03-16. Reuse the same 210 checkpoints, prompt
+text, reference trimming tokenizers, generation caps, smoke test and gates.
+Phi uses its native chat template and a 1,536-token input ceiling to allow
+for tokenizer differences without shortening the shared text. Report paired
+Brier and family-bootstrap intervals against both published Qwen teachers.
+The train gate still requires beating crowd, Platt and horizon-Platt with
+the existing coverage requirements. Test scoring remains deferred.
