@@ -27,7 +27,7 @@ def sigmoid(x):
     return float(1 / (1 + np.exp(-x)))
 
 
-def load(directory):
+def load(directory, fresh=None):
     rows = json.loads((directory / "pilot_rows.json").read_text())
     outcomes = outcome_map()
     deadlines = json.loads(blob(BASELINES, STEP + "deadlines.json"))
@@ -38,6 +38,8 @@ def load(directory):
         row["logit"] = logit(row["crowd"])
         end = iso(deadlines[event]["deadline"] + "T00:00:00+00:00")
         row["horizon"] = np.log1p(max(0, (end - iso(row["as_of_utc"])).total_seconds() / 86400))
+        if fresh is not None:
+            row["teacher"] = fresh.get(row["checkpoint_id"])
         teacher = row["teacher"]["probability"] if row["teacher"] else row["crowd"]
         row["teacher"] = teacher
         row["halfway_10_90"] = (
@@ -99,11 +101,13 @@ def report(rows, arms):
             for arm in arms}
 
 
-def gate(directory):
-    rows = load(directory)
+def gate(directory, fresh=None):
+    rows = load(directory, fresh)
     calibrate(rows)
     coverage = {row["checkpoint_id"]: row["teacher"] is not None
                 for row in json.loads((directory / "pilot_rows.json").read_text())}
+    if fresh is not None:
+        coverage = {identifier: fresh.get(identifier) is not None for identifier in coverage}
     covered = [row for row in rows if row["split"] == "train" and coverage[row["checkpoint_id"]]]
     candidates = {
         arm: {ref: paired(covered, arm, ref, "event_key") for ref in ("crowd", "platt", "horizon_platt")}
@@ -115,9 +119,39 @@ def gate(directory):
               "reports": {split: report([row for row in rows if row["split"] == split], ARMS)
                           for split in ("train", "validation")},
               "covered_train": report(covered, ARMS)}
-    save(directory / "teacher_scores.json", result)
+    save(directory / ("teacher_scores.json" if fresh is None else "fresh_teacher_scores.json"), result)
     return result
 
 
 if __name__ == "__main__":
     print(json.dumps(gate(Path(sys.argv[1]))["gate"], indent=2))
+
+
+def training_targets(rows):
+    outcomes = outcome_map()
+    return {row["checkpoint_id"]: outcomes[row["event_key"]] for row in rows if row["split"] == "train"}
+
+
+def compare_students(directory, fresh):
+    rows = load(directory, fresh)
+    calibrate(rows)
+    validation = [row for row in rows if row["split"] == "validation"]
+    arms = ("imitation", "probe", "probability_only", "outcome_filtered", "per_fact", "direct_outcome")
+    selections = {}
+    results = {"teacher": report(validation, ("teacher",))["teacher"]}
+    for arm in arms:
+        paths = [directory / f"{arm}.json"] if arm in {"probe", "per_fact"} else [
+            directory / f"{arm}_epoch{epoch}.json" for epoch in (1, 2)]
+        for path in paths:
+            predictions = json.loads(path.read_text())
+            for row in validation:
+                row[path.stem] = predictions[row["checkpoint_id"]]
+        winner = min(paths, key=lambda path: paired(validation, path.stem, "crowd")["brier"]).stem
+        selections[arm] = winner
+        results[arm] = {path.stem: report(validation, (path.stem,))[path.stem] for path in paths}
+    eligible = [arm for arm, winner in selections.items()
+                if paired(validation, winner, "crowd", "family")["delta"] < 0
+                and paired(validation, winner, "teacher")["delta"] < 0]
+    result = {"selection": selections, "eligible": eligible, "validation": results}
+    save(directory / "student_scores.json", result)
+    return result
