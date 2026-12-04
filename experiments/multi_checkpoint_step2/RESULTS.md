@@ -81,3 +81,10 @@ The primary interval just touches zero; the halfway rule's interval excludes it.
 ## What this means
 
 Time left and the price path give nothing that transfers. Hard numbers do: round 2 confirms it on 267 fresh train rows (59 events), and round 3 on 32 brand-new events points the same way (-.0068, 95% of resamples; halfway rule significant). Test is too small (9 new events) to confirm on its own, but points the same way. The gain is about 0.01 Brier on numeric rows and comes from scheduled releases and company reports, not from prices. Text models (embedding probe, LoRA) are still not justified by anything seen so far.
+
+## Part E: where hard numbers helped most and least
+
+`where_it_helps/README.md` breaks the 550 rows down after scoring (descriptive only). Most help: company-reported
+figures (-.065, 23 of 28 moves right) and crowds between 30% and 70% (-.027). Modest: macro prints and central
+banks (about -.01). None: market prices (+.001) and government counts (+.016). Harm: crowds above 90% (+.018, 3 of
+15 moves right).
