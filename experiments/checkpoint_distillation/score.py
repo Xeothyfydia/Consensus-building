@@ -90,7 +90,7 @@ def paired(rows, arm, reference, weight_by=None):
             "ci95": np.quantile((samples[:, 1] - samples[:, 2]) / samples[:, 0], [.025, .975]).tolist()}
 
 
-def report(rows, arms):
+def report(rows, arms, references=("crowd", "platt", "horizon_platt", "teacher")):
     slices = {"overall": (rows, None), "event_weighted": (rows, "event_key"),
               "family_weighted": (rows, "family")}
     for field, values in (("domain", ("political", "nonpolitical")), ("position", range(1, 6))):
@@ -98,7 +98,7 @@ def report(rows, arms):
             slices[str(value)] = ([row for row in rows if row[field] == value], None)
     return {arm: {reference: {name: paired(group, arm, reference, weight)
                                for name, (group, weight) in slices.items()}
-                  for reference in ("crowd", "platt", "horizon_platt", "teacher") if reference != arm}
+                  for reference in references if reference != arm}
             for arm in arms}
 
 
@@ -110,7 +110,7 @@ def forecast_digest(forecasts):
     return hashlib.sha256(json.dumps(forecasts, sort_keys=True).encode()).hexdigest()
 
 
-def gate(directory, fresh=None):
+def gate(directory, fresh=None, previous_teacher=None, teacher_model=None):
     rows = load(directory, fresh)
     calibrate(rows)
     coverage = {row["checkpoint_id"]: row["teacher"] is not None
@@ -141,6 +141,20 @@ def gate(directory, fresh=None):
                               "minimum": FRESH_MINIMUM[split]} for split in splits},
             forecast_digest=forecast_digest(fresh),
         )
+    if teacher_model:
+        result["teacher_model"] = teacher_model
+    if previous_teacher is not None:
+        if set(previous_teacher) != {row["checkpoint_id"] for row in rows} or any(
+            value is None for value in previous_teacher.values()
+        ):
+            raise ValueError("Expected the complete published 4B forecast set.")
+        for row in rows:
+            row["qwen3_4b"] = previous_teacher[row["checkpoint_id"]]["probability"]
+        result["vs_qwen3_4b"] = {
+            split: report([row for row in rows if row["split"] == split],
+                          ("teacher",), ("qwen3_4b",))["teacher"]["qwen3_4b"]
+            for split in splits
+        }
     save(directory / ("teacher_scores.json" if fresh is None else "fresh_teacher_scores.json"), result)
     return result
 

@@ -45,3 +45,16 @@ gate inconclusive. The existing event-weighted paired Brier rule and crowd
 fallback reporting still apply. Save raw responses locally for diagnosis and
 publish parsed forecasts and aggregate scores. Both the publisher and student
 check that the score file matches the forecasts being used.
+
+## Second teacher comparison
+
+Run Qwen2.5-7B-Instruct in fp16 on a single free T4/P100 with CPU offload
+if needed. Pin it to the last revision before 2026-03-16. Use the recovery
+pilot's same 210 rows, prompt text and trimming tokenizer, smoke test,
+generation limits, and Brier and coverage gates. Each model uses its native
+chat template. Compare event- and family-weighted Brier with the published
+Qwen3-4B run and report paired family intervals on all the same slices.
+Use crowd fallback on missing rows for this comparison. Improvement over
+the first teacher alone does not qualify for student training. Test remains
+deferred. The review of large moves did not use row outcomes and was not
+used to select or alter comparison prompts.

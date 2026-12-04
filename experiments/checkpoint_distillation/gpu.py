@@ -10,6 +10,7 @@ from prompts import messages, timeline_index, token_ids
 
 STUDENT = "Qwen/Qwen2.5-1.5B-Instruct"
 TEACHER = "Qwen/Qwen3-4B-Instruct-2507"
+ALTERNATE_TEACHER = "Qwen/Qwen2.5-7B-Instruct"
 BEFORE = "2026-03-16"
 
 
@@ -108,11 +109,16 @@ def smoke_rows(rows):
 
 
 class TeacherRunner:
-    def __init__(self):
+    def __init__(self, teacher=TEACHER):
         from transformers import AutoTokenizer
 
         self.student_tokenizer = AutoTokenizer.from_pretrained(STUDENT, revision=revision(STUDENT))
-        self.model, self.tokenizer = load_model(TEACHER, revision(TEACHER))
+        self.teacher = teacher
+        self.pin = revision(teacher)
+        self.model, self.tokenizer = load_model(teacher, self.pin)
+        self.prompt_tokenizer = self.tokenizer if teacher == TEACHER else AutoTokenizer.from_pretrained(
+            TEACHER, revision=revision(TEACHER)
+        )
         self.entries = timeline_index()
 
     def run(self, rows, output):
@@ -126,9 +132,11 @@ class TeacherRunner:
                 continue
             limit = 896
             prompt = messages(row, self.entries, "rationale", self.student_tokenizer, limit=limit)
-            while len(token_ids(self.tokenizer, prompt)) > 896:
+            while len(token_ids(self.prompt_tokenizer, prompt)) > 896:
                 limit -= 32
                 prompt = messages(row, self.entries, "rationale", self.student_tokenizer, limit=limit)
+            if len(token_ids(self.tokenizer, prompt)) > 896:
+                raise ValueError(f"Shared prompt exceeds teacher token budget: {identifier}")
             attempts = diagnostics.setdefault(identifier, [])
             results[identifier] = None
             for budget in (128, 256):
