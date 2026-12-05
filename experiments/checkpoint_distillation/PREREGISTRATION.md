@@ -89,3 +89,24 @@ result promising only with adequate coverage, lower event-weighted validation
 Brier than all four references, and lower family-weighted validation Brier
 than crowd. The validation split was inspected in earlier experiments, so
 any signal requires confirmation on fresh families. Test remains deferred.
+
+## CPU numeric threshold baseline
+
+Use exact Kalshi question formats for headline/core monthly CPI, payrolls,
+U-3 unemployment and AAA regular gasoline, with approved source series and
+units in numeric_features.py. Start from the pinned audited hard numbers.
+Require observed date no later than publication, publication before the
+checkpoint day, and no detected later dates in the fact. Carry observations
+forward only from earlier checkpoints of the same event. Use distance to
+the threshold and change from the previous distinct observation, scaled by
+fixed metric constants and clipped to ±4. Use zero trend when unavailable
+and keep crowd unchanged when the latest observation is absent. Include
+supported rows with missing readings in the comparisons.
+
+Fit two nonnegative crowd log-odds offset coefficients bounded by 2, with
+event-weighted logistic loss plus 0.05 times squared coefficient norm.
+Generate leave-one-family-out training forecasts and compare them to crowd,
+Platt and horizon-Platt with paired family-bootstrap intervals. Preserve
+existing validation and test assignments. The pinned dataset has no matched
+validation rows for these question formats, so report training diagnostics
+only and leave deployment and fresh-family confirmation unresolved.
