@@ -69,3 +69,23 @@ for tokenizer differences without shortening the shared text. Report paired
 Brier and family-bootstrap intervals against both published Qwen teachers.
 The train gate still requires beating crowd, Platt and horizon-Platt with
 the existing coverage requirements. Test scoring remains deferred.
+
+## Phi evidence-scoring follow-up
+
+Use the same pinned Phi revision and 210 checkpoints, with an outcome-blind
+prompt asking for raise, lower, or hold rather than a probability. A move must
+cite a displayed numbered fact. Show up to eight already filtered dated facts
+alongside existing prompt context. Hold when no eligible fact is displayed.
+Keep model failures separately visible and use crowd fallback for them. Use
+the same smoke selection and coverage minima as the direct teacher pilot.
+Report successful model ratings separately from deliberate no-evidence holds.
+
+Fit logit(crowd) + beta × direction with beta constrained to [0, 2], an
+event-weighted logistic loss and fixed 0.05 × beta² penalty. Hold leaves crowd
+unchanged. Report train with leave-one-family-out fits and validation with a
+train-only fit. Compare to crowd, Platt, horizon-Platt and direct Phi using
+paired family-bootstrap intervals and the existing reporting slices. Call the
+result promising only with adequate coverage, lower event-weighted validation
+Brier than all four references, and lower family-weighted validation Brier
+than crowd. The validation split was inspected in earlier experiments, so
+any signal requires confirmation on fresh families. Test remains deferred.

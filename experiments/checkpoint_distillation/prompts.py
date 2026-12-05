@@ -10,6 +10,13 @@ RESPONSE = {
     "probability": 'Return only JSON with a numeric "probability" in [0,1].',
     "direction": "Answer Raise, Lower, or Hold.",
     "fact": "Does the dated fact favor YES, NO, or neither? Answer Yes, No, or Hold.",
+    "evidence": (
+        'Return one JSON object with "direction" ("raise", "lower", or "hold"), '
+        '"fact" (the integer ID of one numbered fact, or null for hold), and '
+        '"rationale" (one sentence). Raise or lower only when a numbered fact '
+        'supports moving the crowd forecast. Other context may help interpret the fact. '
+        'A past reading cannot settle a future observation.'
+    ),
     "outcome": "Answer Yes or No.",
 }
 OUTCOME_SOURCE = re.compile(r"\bOutcome verified from\b.*", re.I)
@@ -41,6 +48,8 @@ def messages(row, entries, mode, tokenizer, limit=896, fact=None, prefix=None):
     facts = row["facts"]
     if row["family"] == "us-midterms-2026" and not row["hard"]:
         facts = []
+    if mode == "evidence":
+        facts = [f"[Fact {index}] {text}" for index, text in enumerate(facts[:8], 1)]
     if mode == "fact":
         facts = [fact]
     timeline = []
