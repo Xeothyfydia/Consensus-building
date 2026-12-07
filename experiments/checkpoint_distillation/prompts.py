@@ -11,11 +11,11 @@ RESPONSE = {
     "direction": "Answer Raise, Lower, or Hold.",
     "fact": "Does the dated fact favor YES, NO, or neither? Answer Yes, No, or Hold.",
     "evidence": (
-        'Return one JSON object with "direction" ("raise", "lower", or "hold"), '
-        '"fact" (the integer ID of one numbered fact, or null for hold), and '
-        '"rationale" (one sentence). Raise or lower only when a numbered fact '
-        'supports moving the crowd forecast. Other context may help interpret the fact. '
-        'A past reading cannot settle a future observation.'
+        'Return only one JSON object with "direction" ("hold", "lower", or "raise"), '
+        '"fact" (integer ID of one displayed fact, or null for hold), "rationale" '
+        '(one sentence; for a move, explain why the current crowd probability is '
+        'too high or too low), and "counterpoint" (one short sentence stating the '
+        'strongest reason to leave the crowd unchanged, or null for hold).'
     ),
     "outcome": "Answer Yes or No.",
 }

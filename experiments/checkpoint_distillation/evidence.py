@@ -9,9 +9,16 @@ from pilot import save
 from prompts import messages, token_ids
 
 INSTRUCTION = (
-    "Assess whether dated evidence supports raising, lowering, or holding the current "
-    "probability of YES. Consider the exact resolution condition and the crowd probability. "
-    "Identify evidence and direction only."
+    "Look for a reason the current crowd probability of YES is mispriced. Start from hold. "
+    "First check that the fact concerns the exact person or entity, metric and target period "
+    "in the YES contract. For thresholds, check the units, the inequality and any rounding rule. "
+    "An earlier release above a threshold does not settle a later release. Hold if the redacted "
+    "rules prevent you from matching the period. "
+    "A fact favoring YES is not by itself a reason to raise: it may already justify the current "
+    "price. Apply the same standard to NO. Consider the strongest reason the crowd could be right. "
+    "Raise only when the cited fact supports a specific reason the given YES probability is too low. "
+    "Lower only when it supports a specific reason the given YES probability is too high. "
+    "If that case is weak, mixed, or depends on guessing what traders know, hold."
 )
 
 
@@ -24,6 +31,7 @@ def parse_rating(raw, fact_ids):
     direction = result.get("direction")
     fact = result.get("fact")
     rationale = result.get("rationale")
+    counterpoint = result.get("counterpoint")
     if direction not in ("raise", "lower", "hold"):
         raise ValueError("Expected raise, lower, or hold.")
     if (direction == "hold" and fact is not None) or (
@@ -32,7 +40,12 @@ def parse_rating(raw, fact_ids):
         raise ValueError("Expected a displayed fact ID for a move, or null for hold.")
     if not isinstance(rationale, str) or not rationale.strip():
         raise ValueError("Expected a rationale.")
-    return {"direction": direction, "fact": fact, "rationale": rationale.strip()}
+    if direction != "hold" and (not isinstance(counterpoint, str) or not counterpoint.strip()):
+        raise ValueError("A proposed move must state a counterpoint.")
+    if direction == "hold" and counterpoint is not None:
+        raise ValueError("Expected a null counterpoint for hold.")
+    return {"direction": direction, "fact": fact, "rationale": rationale.strip(),
+            "counterpoint": counterpoint.strip() if counterpoint else None}
 
 
 def rate_rows(runner, rows, output):

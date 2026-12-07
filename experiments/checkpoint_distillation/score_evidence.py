@@ -43,9 +43,15 @@ def score_evidence(directory, ratings, phi_direct, model):
         valid = sum(ratings[row["checkpoint_id"]] is not None for row in group)
         rated = sum((ratings[row["checkpoint_id"]] or {}).get("source") == "phi" for row in group)
         coverage[split] = {"total": len(group), "valid": valid, "rated_by_phi": rated,
-                           "moves": sum(row["direction"] != 0 for row in group)}
+                           "moves": sum(row["direction"] != 0 for row in group),
+                           "direction_counts": {name: sum(row["direction"] == sign for row in group)
+                                                for name, sign in DIRECTION.items()}}
     print("Fitting family-held-out train offsets and the train-only validation offset…", flush=True)
     beta = fit_offset(train)
+    counts = Counter(row["event_key"] for row in train)
+    # Derivative at zero of event-weighted unpenalized log loss.
+    slope = sum(row["direction"] * (sigmoid(row["logit"]) - row["y"]) / counts[row["event_key"]]
+                for row in train) / len(counts)
     by_family = {family: fit_offset([row for row in train if row["family"] != family])
                  for family in sorted({row["family"] for row in train})}
     for row in rows:
@@ -66,7 +72,7 @@ def score_evidence(directory, ratings, phi_direct, model):
         "status": "inconclusive_coverage" if not adequate else ("promising" if promising else "failed"),
         "teacher_model": model, "coverage": coverage, "reports": reports, "beta": beta,
         "forecast_digest": forecast_digest(forecasts), "ratings_digest": forecast_digest(ratings),
-        "evaluation": "exploratory_reused_validation",
+        "evaluation": "exploratory_reused_validation", "train_loss_slope_at_zero": slope,
     }
     save(directory / "evidence_forecasts.json", forecasts)
     save(directory / "evidence_scores.json", result)

@@ -89,3 +89,15 @@ result promising only with adequate coverage, lower event-weighted validation
 Brier than all four references, and lower family-weighted validation Brier
 than crowd. The validation split was inspected in earlier experiments, so
 any signal requires confirmation on fresh families. Test remains deferred.
+
+## Phi evidence prompt revision
+
+Keep the pinned model, rows, split, fit, coverage requirement and Brier
+criteria. Change the rating prompt to default to hold and require a cited
+fact to explain why the quoted YES probability is too high or too low.
+Before recommending a move, check the target entity, period, units, and
+inequality, and give the strongest case for keeping the crowd price.
+Save the revision in a separate output directory. Report direction counts
+and the unpenalized train loss derivative at zero. This is a prompt
+iteration on reused families. Treat results as exploratory and keep test
+deferred.
