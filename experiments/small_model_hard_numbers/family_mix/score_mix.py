@@ -10,6 +10,34 @@ from build_packets import HERE, read
 sys.path.insert(0,str(HERE.parent))
 from score import aggregate
 
+def checkpoint_mix(manifest, losses, population):
+    """Use family checkpoint volume within domain, then restore full domain shares."""
+    volumes = Counter((r["domain"], r["family"]) for r in population)
+    totals = Counter(r["domain"] for r in population)
+    point = np.zeros(3)
+    simulations = np.zeros((4000, 3))
+    rng = np.random.default_rng(0)
+    for domain, total in sorted(totals.items()):
+        ids = [i for i, row in enumerate(manifest) if row["domain"] == domain]
+        mass = np.array([volumes[domain, manifest[i]["family"]] for i in ids])
+        if not len(ids) or np.any(mass == 0):
+            raise ValueError(f"Missing checkpoint coverage for {domain}")
+        values = losses[ids] * mass[:, None]
+        share = total / len(population)
+        point += share * values.sum(axis=0) / mass.sum()
+        # One manifest row per family. Keep paired losses together in each draw.
+        draw = rng.integers(len(ids), size=(len(simulations), len(ids)))
+        simulations += share * values[draw].sum(axis=1) / mass[draw].sum(axis=1)[:, None]
+    names = ["crowd", "with_hn", "no_hn"]
+    result = {"target_checkpoints": dict(totals), "brier": dict(zip(names, point))}
+    for i, j in ((1, 0), (2, 0), (1, 2)):
+        result[f"{names[i]}_minus_{names[j]}"] = {
+            "diff": point[i] - point[j],
+            "ci95": np.percentile(simulations[:, i] - simulations[:, j], [2.5, 97.5]).tolist()
+        }
+    return result
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("dataset", type=Path, help="Directory containing the pinned training_data")
@@ -57,6 +85,8 @@ def main():
             for i,j in ((1,0),(2,0),(1,2)):
                 result[f'{names[i]}_minus_{names[j]}']={'diff':point[i]-point[j],'ci95':np.percentile(sims[:,i]-sims[:,j],[2.5,97.5]).tolist()}
             dres[domain]=result
+        population = read(args.dataset / "multi_checkpoint_v1/full/checkpoints.jsonl")
+        dres["checkpoint_weighted_overall"] = checkpoint_mix(manifest, losses, population)
         report[d.name]=dres
     if not report: raise SystemExit('No completed 9B run to score')
     print(json.dumps(report,indent=2))
