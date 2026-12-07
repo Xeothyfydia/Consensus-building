@@ -1,0 +1,132 @@
+{
+ "train_to_test": {
+  "lambda_": 100,
+  "b": 0.04067799992158367,
+  "w": 0.022356134622383665,
+  "scores": {
+   "crowd": {
+    "overall": 0.40304396551724136,
+    "event_weighted": 0.40285229166666675,
+    "family_weighted": 0.40285229166666675,
+    "n_checkpoints": 29,
+    "n_events": 6,
+    "n_families": 6
+   },
+   "hard_numbers": {
+    "overall": 0.31382672413793106,
+    "event_weighted": 0.3174577083333333,
+    "family_weighted": 0.3174577083333333,
+    "n_checkpoints": 29,
+    "n_events": 6,
+    "n_families": 6
+   },
+   "halfway": {
+    "overall": 0.35474479698141076,
+    "event_weighted": 0.35658252840450044,
+    "family_weighted": 0.35658252840450044,
+    "n_checkpoints": 29,
+    "n_events": 6,
+    "n_families": 6
+   },
+   "learned_blend": {
+    "overall": 0.40225665931937643,
+    "event_weighted": 0.4017531204282927,
+    "family_weighted": 0.4017531204282927,
+    "n_checkpoints": 29,
+    "n_events": 6,
+    "n_families": 6
+   }
+  },
+  "boot": {
+   "learned_vs_crowd": {
+    "diff": -0.001099171238373873,
+    "ci95": [
+     -0.009154267032602265,
+     0.006957555139347344
+    ],
+    "share_a_better": 0.6205
+   },
+   "hard_numbers_vs_crowd": {
+    "diff": -0.08539458333333332,
+    "ci95": [
+     -0.1575379166666666,
+     -0.01893208333333331
+    ],
+    "share_a_better": 0.996
+   },
+   "halfway_vs_crowd": {
+    "diff": -0.04626976326216617,
+    "ci95": [
+     -0.08461663168005157,
+     -0.010458134854238202
+    ],
+    "share_a_better": 0.996
+   }
+  }
+ },
+ "lofo_all": {
+  "lambda_": 0.3,
+  "b_full": 0.2438533409086087,
+  "w_full": 3.4501462745664653,
+  "scores": {
+   "crowd": {
+    "overall": 0.26838848809523813,
+    "event_weighted": 0.2699050205882354,
+    "family_weighted": 0.29564691309523816,
+    "n_checkpoints": 84,
+    "n_events": 17,
+    "n_families": 14
+   },
+   "hard_numbers": {
+    "overall": 0.2285418601190477,
+    "event_weighted": 0.2308267352941178,
+    "family_weighted": 0.25037753809523816,
+    "n_checkpoints": 84,
+    "n_events": 17,
+    "n_families": 14
+   },
+   "halfway": {
+    "overall": 0.24692238677241962,
+    "event_weighted": 0.2488394968065571,
+    "family_weighted": 0.2712857507346568,
+    "n_checkpoints": 84,
+    "n_events": 17,
+    "n_families": 14
+   },
+   "learned_blend": {
+    "overall": 0.22250709547820482,
+    "event_weighted": 0.22574943511631934,
+    "family_weighted": 0.2429399498200475,
+    "n_checkpoints": 84,
+    "n_events": 17,
+    "n_families": 14
+   }
+  },
+  "boot": {
+   "learned_vs_crowd": {
+    "diff": -0.044155585471916045,
+    "ci95": [
+     -0.11367517202588659,
+     0.015844667373775347
+    ],
+    "share_a_better": 0.92125
+   },
+   "hard_numbers_vs_crowd": {
+    "diff": -0.039078285294117644,
+    "ci95": [
+     -0.07463146840476188,
+     -0.012214596423319308
+    ],
+    "share_a_better": 0.9995
+   },
+   "halfway_vs_crowd": {
+    "diff": -0.021065523781678308,
+    "ci95": [
+     -0.040419813392278806,
+     -0.006593554404731831
+    ],
+    "share_a_better": 0.99975
+   }
+  }
+ }
+}
