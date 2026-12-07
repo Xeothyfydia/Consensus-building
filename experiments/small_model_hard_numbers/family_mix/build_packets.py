@@ -20,6 +20,9 @@ def utc(s):
 def build(data, extra):
     meta = {r["id"]: r["checkpoint_id"] for r in read(EXP / "meta.jsonl")}
     known = {meta[r["id"]]:r for r in read(EXP / "inputs.jsonl")}
+    history = defaultdict(list)
+    for k, row in known.items():
+        history[k.rsplit("@", 1)[0]].append(row)
     timeline = {r["entry_id"]: r for r in read(data / "full/timelines.jsonl")}
     packets = {}
     for cp in read(data / "full/checkpoints.jsonl"):
@@ -30,18 +33,23 @@ def build(data, extra):
         entries = [timeline[i] for i in cp["visible_entry_ids"] if utc(timeline[i]["public_at_utc"]) < quote]
         timeline_text = [f"- {e['public_at_utc'][:10]}: {e['text']}" for e in entries]
         points = []
-        if key in known:
-            for p in known[key]["hard_numbers"]["data_points"]:
+        eligible = [r for r in history[cp["event_key"]] if utc(r["forecast_as_of_utc"]) <= at]
+        if eligible:
+            previous = max(eligible, key=lambda r: r["forecast_as_of_utc"])
+            for p in previous["hard_numbers"]["data_points"]:
                 # Treat a date-only publication as available after the end of that UTC day.
                 published = p["published"]
                 end = utc(published[:10] + "T00:00:00Z") + timedelta(days=1)
                 if end < quote:
                     points.append(p)
+        visible_text = {" ".join(e["text"].casefold().split()) for e in entries}
         for e in cp.get("evidence", []) + extra.get(key, []):
             posted = utc(e["published_at_utc"])
             if posted >= quote or posted + timedelta(days=1) > at:
                 continue
             if e["kind"] == "hard_number":
+                if " ".join(e["text"].casefold().split()) in visible_text or e.get("already_in_control"):
+                    continue
                 points.append(dict(series=e["text"], source=e["source_url"], published=e["published_at_utc"],
                                    value="", unit="", observed=e.get("observed", ""), note=""))
             else:
