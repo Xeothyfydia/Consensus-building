@@ -62,7 +62,7 @@ def rate_rows(runner, rows, output):
         print(f"Rating {saved + index}/{len(rows)}: {key}", flush=True)
         prompt = messages(row, runner.entries, "evidence", runner.student_tokenizer, prefix=INSTRUCTION)
         if len(token_ids(runner.tokenizer, prompt)) > runner.input_token_limit:
-            raise ValueError(f"Input exceeds Phi's token budget: {key}")
+            raise ValueError(f"Input exceeds the teacher token budget: {key}")
         displayed = re.findall(r"^\[Fact (\d+)\] (.+)$", prompt[0]["content"], re.M)
         facts = {int(number): text for number, text in displayed}
         ratings[key] = None

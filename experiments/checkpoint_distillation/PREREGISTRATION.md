@@ -101,3 +101,12 @@ Save the revision in a separate output directory. Report direction counts
 and the unpenalized train loss derivative at zero. This is a prompt
 iteration on reused families. Treat results as exploratory and keep test
 deferred.
+
+## Gemma 3 evidence comparison
+
+Use google/gemma-3-4b-it at the latest model revision before 2026-03-16.
+Keep the revised Phi evidence instructions, dated fact selection, 210 rows,
+smoke and coverage requirements, and scorer. Use Gemma's native chat
+template with a 1,536-token safety limit on the unchanged prompt text.
+Run in fp16 on one GPU. The pinned validation families have already
+been used, so treat this comparison as exploratory. Test remains deferred.

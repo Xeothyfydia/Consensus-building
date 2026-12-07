@@ -13,6 +13,7 @@ STUDENT = "Qwen/Qwen2.5-1.5B-Instruct"
 TEACHER = "Qwen/Qwen3-4B-Instruct-2507"
 ALTERNATE_TEACHER = "Qwen/Qwen2.5-7B-Instruct"
 PHI_TEACHER = "microsoft/Phi-4-mini-instruct"
+GEMMA_TEACHER = "google/gemma-3-4b-it"
 BEFORE = "2026-03-16"
 
 
@@ -37,6 +38,13 @@ def load_model(repo, pin, train=False):
     if not torch.cuda.is_available():
         raise RuntimeError("This notebook requires one CUDA GPU.")
     tokenizer = AutoTokenizer.from_pretrained(repo, revision=pin)
+    model_class = AutoModelForCausalLM
+    if repo == GEMMA_TEACHER:
+        from transformers import AutoModelForImageTextToText, AutoProcessor
+
+        model_class = AutoModelForImageTextToText
+        if not tokenizer.chat_template:
+            tokenizer.chat_template = AutoProcessor.from_pretrained(repo, revision=pin).chat_template
     placement = {"device_map": {"": 0}}
     if not train:
         # Leave space for the 7B model's generation cache, activations and offload transfers.
@@ -46,7 +54,7 @@ def load_model(repo, pin, train=False):
             "max_memory": {0: gpu_weight_budget, "cpu": "12GiB"},
             "offload_folder": "offload",
         }
-    model = AutoModelForCausalLM.from_pretrained(repo, revision=pin, torch_dtype=torch.float16, **placement)
+    model = model_class.from_pretrained(repo, revision=pin, torch_dtype=torch.float16, **placement)
     return model, tokenizer
 
 
@@ -123,7 +131,7 @@ class TeacherRunner:
         self.student_tokenizer = AutoTokenizer.from_pretrained(STUDENT, revision=revision(STUDENT))
         self.teacher = teacher
         self.pin = revision(teacher)
-        self.input_token_limit = 1536 if teacher == PHI_TEACHER else 896
+        self.input_token_limit = 1536 if teacher in (PHI_TEACHER, GEMMA_TEACHER) else 896
         self.model, self.tokenizer = load_model(teacher, self.pin)
         self.prompt_tokenizer = self.tokenizer if teacher == TEACHER else AutoTokenizer.from_pretrained(
             TEACHER, revision=revision(TEACHER)
