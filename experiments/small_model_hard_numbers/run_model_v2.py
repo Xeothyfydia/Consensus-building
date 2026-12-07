@@ -39,13 +39,17 @@ def main():
     ap.add_argument("--chunk", type=int, default=64)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--gpu-mem", type=float, default=0.90)
+    ap.add_argument("--inputs", type=Path, default=HERE / "inputs.jsonl")
+    ap.add_argument("--output-root", type=Path, default=HERE / "outputs_v2")
     args = ap.parse_args()
+    if args.inputs.resolve() != (HERE / "inputs.jsonl").resolve() and args.output_root.resolve() == (HERE / "outputs_v2").resolve():
+        ap.error("Choose a separate --output-root for a new input set")
 
-    rows = [json.loads(l) for l in (HERE / "inputs.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    rows = [json.loads(l) for l in args.inputs.read_text(encoding="utf-8").splitlines() if l.strip()]
     rows.sort(key=lambda r: r["id"])
     if args.limit:
         rows = rows[:args.limit]
-    out_dir = HERE / "outputs_v2" / f"{args.model.split('/')[-1]}__{args.mode}"
+    out_dir = args.output_root / f"{args.model.split('/')[-1]}__{args.mode}"
     out_dir.mkdir(parents=True, exist_ok=True)
     fpath, tpath = out_dir / "forecasts.jsonl", out_dir / "thinking.jsonl"
     done = set()
