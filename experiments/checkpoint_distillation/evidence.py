@@ -42,10 +42,8 @@ def parse_rating(raw, fact_ids):
         raise ValueError("Expected a rationale.")
     if direction != "hold" and (not isinstance(counterpoint, str) or not counterpoint.strip()):
         raise ValueError("A proposed move must state a counterpoint.")
-    if direction == "hold" and counterpoint is not None:
-        raise ValueError("Expected a null counterpoint for hold.")
     return {"direction": direction, "fact": fact, "rationale": rationale.strip(),
-            "counterpoint": counterpoint.strip() if counterpoint else None}
+            "counterpoint": counterpoint.strip() if direction != "hold" else None}
 
 
 def rate_rows(runner, rows, output):
@@ -70,20 +68,38 @@ def rate_rows(runner, rows, output):
             ratings[key] = {"direction": "hold", "fact": None,
                             "rationale": "No eligible numbered fact was displayed.", "source": "fallback"}
         else:
-            for budget in (128, 256):
-                raw, count = completion(runner.model, runner.tokenizer, prompt, budget)
-                error = None
+            attempts = diagnostics.setdefault(key, [])
+            recovering = bool(attempts)
+            for attempt in reversed(attempts):
                 try:
-                    ratings[key] = parse_rating(raw, facts)
-                    ratings[key]["source"] = "phi"
-                    ratings[key]["cited_fact"] = facts.get(ratings[key]["fact"])
-                except ValueError as exc:
-                    error = str(exc)
-                diagnostics.setdefault(key, []).append({"raw": raw, "tokens": count, "limit": budget, "error": error})
-                save(diagnostic_path, diagnostics)
-                save(output, ratings)
-                if error is None:
-                    break
+                    ratings[key] = parse_rating(attempt["raw"], facts)
+                except ValueError:
+                    continue
+                print("  Recovered a valid rating from saved text.", flush=True)
+                break
+            if ratings[key] is None:
+                retry_prompt = [{"role": "user", "content": prompt[0]["content"] + (
+                    "\n\nFormat reminder: start with { and return only JSON. "
+                    "Always include a nonempty one-sentence rationale. "
+                    'For hold, set "fact" and "counterpoint" to null.'
+                )}]
+                if len(token_ids(runner.tokenizer, retry_prompt)) > runner.input_token_limit:
+                    retry_prompt = prompt
+                plans = ((256, retry_prompt),) if recovering else ((128, prompt), (256, retry_prompt))
+                for budget, attempt_prompt in plans:
+                    raw, count = completion(runner.model, runner.tokenizer, attempt_prompt, budget)
+                    error = None
+                    try:
+                        ratings[key] = parse_rating(raw, facts)
+                    except ValueError as exc:
+                        error = str(exc)
+                    attempts.append({"raw": raw, "tokens": count, "limit": budget, "error": error})
+                    save(diagnostic_path, diagnostics)
+                    if error is None:
+                        break
+            if ratings[key] is not None:
+                ratings[key]["source"] = "phi"
+                ratings[key]["cited_fact"] = facts.get(ratings[key]["fact"])
         save(output, ratings)
         elapsed = monotonic() - started
         eta = f" | ETA {elapsed / index * (len(pending) - index) / 60:.1f}m" if index >= 3 else ""
