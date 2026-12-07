@@ -14,6 +14,7 @@ TEACHER = "Qwen/Qwen3-4B-Instruct-2507"
 ALTERNATE_TEACHER = "Qwen/Qwen2.5-7B-Instruct"
 PHI_TEACHER = "microsoft/Phi-4-mini-instruct"
 GEMMA_TEACHER = "google/gemma-3-4b-it"
+SMOLLM_TEACHER = "HuggingFaceTB/SmolLM3-3B"
 BEFORE = "2026-03-16"
 
 
@@ -38,6 +39,8 @@ def load_model(repo, pin, train=False):
     if not torch.cuda.is_available():
         raise RuntimeError("This notebook requires one CUDA GPU.")
     tokenizer = AutoTokenizer.from_pretrained(repo, revision=pin)
+    if repo == SMOLLM_TEACHER:
+        tokenizer.forecasting_no_think = True
     model_class = AutoModelForCausalLM
     if repo == GEMMA_TEACHER:
         from transformers import AutoModelForImageTextToText, AutoProcessor
@@ -131,7 +134,7 @@ class TeacherRunner:
         self.student_tokenizer = AutoTokenizer.from_pretrained(STUDENT, revision=revision(STUDENT))
         self.teacher = teacher
         self.pin = revision(teacher)
-        self.input_token_limit = 1536 if teacher in (PHI_TEACHER, GEMMA_TEACHER) else 896
+        self.input_token_limit = 1536 if teacher in (PHI_TEACHER, GEMMA_TEACHER, SMOLLM_TEACHER) else 896
         self.model, self.tokenizer = load_model(teacher, self.pin)
         self.prompt_tokenizer = self.tokenizer if teacher == TEACHER else AutoTokenizer.from_pretrained(
             TEACHER, revision=revision(TEACHER)

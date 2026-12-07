@@ -79,5 +79,6 @@ def messages(row, entries, mode, tokenizer, limit=896, fact=None, prefix=None):
 
 
 def token_ids(tokenizer, conversation, generation=True):
+    options = {"enable_thinking": False} if getattr(tokenizer, "forecasting_no_think", False) else {}
     return tokenizer.apply_chat_template(conversation, tokenize=True, add_generation_prompt=generation,
-                                         return_dict=False)
+                                         return_dict=False, **options)

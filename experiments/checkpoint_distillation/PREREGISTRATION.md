@@ -110,3 +110,11 @@ smoke and coverage requirements, and scorer. Use Gemma's native chat
 template with a 1,536-token safety limit on the unchanged prompt text.
 Run in fp16 on one GPU. The pinned validation families have already
 been used, so treat this comparison as exploratory. Test remains deferred.
+
+## SmolLM3 evidence comparison
+
+Use HuggingFaceTB/SmolLM3-3B at the latest revision before 2026-03-16,
+with the same evidence prompt, rows, coverage and scoring criteria as
+the revised Phi/Gemma notebook. Use its native chat template with thinking
+disabled, fp16 on one GPU and a 1,536-token safety limit for unchanged
+prompt text. The public model is ungated. Keep the test split deferred.
