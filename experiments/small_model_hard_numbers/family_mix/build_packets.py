@@ -48,7 +48,7 @@ def build(data, extra):
             if posted >= quote or posted + timedelta(days=1) > at:
                 continue
             if e["kind"] == "hard_number":
-                if " ".join(e["text"].casefold().split()) in visible_text or e.get("already_in_control"):
+                if " ".join(e["text"].casefold().split()) in visible_text or e.get("already_in_control") or e.get("duplicate_of_common_timeline"):
                     continue
                 points.append(dict(series=e["text"], source=e["source_url"], published=e["published_at_utc"],
                                    value="", unit="", observed=e.get("observed", ""), note=""))
