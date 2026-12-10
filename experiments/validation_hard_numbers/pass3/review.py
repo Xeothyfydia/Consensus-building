@@ -72,3 +72,47 @@ if __name__ == "__main__":
     rows, _ = baseline()
     write(ROOT / "inventory.jsonl", rows)
     print(dict(Counter(row["status"] for row in rows)))
+
+
+def run_batch(folder, rows, prompts):
+    settings = json.loads((folder / "searches.json").read_text())
+    facts = read(folder / "sources.jsonl")
+    unresolved = {row["checkpoint_id"]: row for row in rows if row["status"] == "unresolved"}
+    prior = {row["checkpoint_id"]: row for row in read(LEGACY / "pass2/coverage_pass2.jsonl")}
+    coverage, evidence = [], []
+    for key, row in unresolved.items():
+        question = prior[key]["question"]
+        search = settings.get(question)
+        if not search:
+            continue
+        cutoff = min(time(row["as_of_utc"]), time(row["crowd_observed_at_utc"]))
+        prompt = normalize(next(message["content"] for message in prompts[key]["messages"]
+                                if message["role"] == "user"))
+        matched, rejected = [], []
+        for fact in facts:
+            if fact["question"] != question:
+                continue
+            reason = None
+            if time(fact["published_at_utc"]) >= cutoff or fact["observed"] >= cutoff.date().isoformat():
+                reason = "Publication or observation fails the conservative cutoff."
+            elif any(normalize(probe) in prompt for probe in fact["duplicates"]):
+                reason = "Fact appears in the frozen preflight prompt."
+            if reason:
+                rejected.append(dict(series=fact["series"], source_url=fact["source_url"], reason=reason))
+            else:
+                matched.append({k: v for k, v in fact.items() if k not in {"question", "duplicates"}})
+        coverage.append(dict(**row, question=question, search=search,
+                             pass3_status="qualified" if matched else "no_qualifying_measure",
+                             accepted_count=len(matched), rejected=rejected))
+        if matched:
+            evidence.append(dict(checkpoint_id=key, evidence=matched))
+    assert {r["question"] for r in coverage} == settings.keys()
+    write(folder / "coverage.jsonl", coverage)
+    write(folder / "evidence.jsonl", evidence)
+    print(folder.name, len(coverage), len(evidence))
+
+
+if __name__ == "__main__":
+    import sys
+    for name in sys.argv[1:]:
+        run_batch(ROOT / name, rows, baseline()[1])
