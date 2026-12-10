@@ -91,3 +91,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 21: California-49 exact prior result
 
 `zero_event_political_ca49_exact_result_batch21.jsonl` adds official 2024 CA-49 House totals to five checkpoints for the question whether Republicans win the seat in 2026. Democrat Mike Levin received 197,397 votes to Republican Matt Gunderson’s 180,950, a 16,447-vote Levin margin. The prompt already gives Levin’s 52.2% share; the exact totals and margin are additional precision. This is a 2024 result under the district boundaries then in effect, not a 2026 preference poll. Source publication and availability precede the quote and checkpoint cutoffs. Per-checkpoint checks are in `zero_event_political_ca49_exact_result_coverage_batch21.jsonl`.
+
+## Batch 22: California-45 exact prior result
+
+`zero_event_political_ca45_exact_result_batch22.jsonl` adds official 2024 CA-45 totals to five checkpoints for the 2026 House seat question: Democrat Derek Tran received 158,264 votes and Republican Michelle Steel 157,611, a 653-vote Tran margin. The timeline already gives Tran’s 50.1% share, so the counts and exact margin add precision. This is explicitly a 2024 result under the boundaries then in force, not a current preference poll. Source publication and availability precede the quote and checkpoint cutoffs. Per-checkpoint checks are in `zero_event_political_ca45_exact_result_coverage_batch22.jsonl`.
