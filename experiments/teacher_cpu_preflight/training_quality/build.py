@@ -2,8 +2,9 @@
 import csv
 import gzip
 import json
+import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
 
@@ -16,7 +17,9 @@ def main(canonical_file):
         records = list(map(json.loads, stream))
     assert len(records) == len(canonical) == 2071
     assert {r["checkpoint_id"] for r in records} == set(canonical)
-    evidence = {e["family"]: e for e in json.loads((HERE/"publisher_evidence.json").read_text())}
+    evidence = defaultdict(list)
+    for item in json.loads((HERE/"publisher_evidence.json").read_text()):
+        evidence[item["family"]].append(item)
     with (HERE/"reporting_corrections.csv").open() as stream:
         corrections = {r["checkpoint_id"]: r for r in csv.DictReader(stream)}
     additions = []
@@ -28,12 +31,17 @@ def main(canonical_file):
             fix = corrections[key]
             assert (r["family"],r["domain"]) == (fix["original_family"],fix["original_domain"])
             r.update(family=fix["reporting_family"],domain=fix["reporting_domain"])
-        item = evidence.get(r["family"])
-        if item is None or r["evidence_class"] != "neither":
+        if r["evidence_class"] == "hard_numbers":
             continue
-        available = datetime.fromisoformat(item["available_by_utc"])
-        if available >= min(datetime.fromisoformat(meta[f]) for f in ("as_of_utc","crowd_observed_at_utc")):
+        cutoff = min(datetime.fromisoformat(meta[f]) for f in ("as_of_utc","crowd_observed_at_utc"))
+        eligible = [item for item in evidence[r["family"]] if datetime.fromisoformat(item["available_by_utc"]) < cutoff]
+        if not eligible:
             continue
+        item = max(eligible, key=lambda e: e["available_by_utc"])
+        if r["evidence_class"] == "timeline_only":
+            duplicate_pattern = item.get("timeline_exclude_regex")
+            if not duplicate_pattern or re.search(duplicate_pattern, r["messages"][-1]["content"]):
+                continue
         user = r["messages"][-1]
         marker = "The crowd probability for Yes is "
         assert user["role"] == "user" and user["content"].count(marker) == 1
