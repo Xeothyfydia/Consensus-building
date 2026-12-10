@@ -157,5 +157,29 @@
       }
     ],
     "timeline_exclude_regex": "2\\.25"
+  },
+  {
+    "family": "stripe-ipo-2026",
+    "text": "On February 24, 2026, Stripe announced an employee tender offer at a $159 billion valuation. This provided a private liquidity route.",
+    "available_by_utc": "2026-02-26T00:00:00Z",
+    "sources": [
+      {
+        "url": "https://stripe.com/newsroom/news/stripe-2025-update",
+        "quote": "tender offer at a $159B (€135B) valuation"
+      }
+    ],
+    "timeline_exclude_regex": "159 ?(?:billion|[bB])"
+  },
+  {
+    "family": "tesla-xai-merger-2026",
+    "text": "In its January 2026 Form 10-K, Tesla disclosed an agreement for an approximately $2 billion minority investment in xAI Series E preferred shares. The disclosed transaction was a financing round.",
+    "available_by_utc": "2026-01-30T00:00:00Z",
+    "sources": [
+      {
+        "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf",
+        "quote": "invest approximately $2 billion to acquire shares of Series E Preferred Stock"
+      }
+    ],
+    "timeline_exclude_regex": "(?i)(?:\\$2\\s*(?:billion|bn)|series E preferred)"
   }
 ]
