@@ -34,7 +34,8 @@ def main(canonical_file):
         if r["evidence_class"] == "hard_numbers":
             continue
         cutoff = min(datetime.fromisoformat(meta[f]) for f in ("as_of_utc","crowd_observed_at_utc"))
-        eligible = [item for item in evidence[r["family"]] if datetime.fromisoformat(item["available_by_utc"]) < cutoff]
+        eligible = [item for item in evidence[r["family"]] if datetime.fromisoformat(item["available_by_utc"]) < cutoff
+                    and ("event_keys" not in item or r["event_key"] in item["event_keys"])]
         if not eligible:
             continue
         item = max(eligible, key=lambda e: e["available_by_utc"])
