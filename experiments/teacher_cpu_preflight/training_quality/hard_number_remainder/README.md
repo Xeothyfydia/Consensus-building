@@ -83,3 +83,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 19: Andy Biggs prior district result
 
 `zero_event_political_andy_biggs_prior_result_batch19.jsonl` adds official 2024 Arizona-05 general-election totals to four checkpoints for Andy Biggs’s 2026 Arizona Republican gubernatorial-primary market: Biggs received 255,628 votes and Katrina Schaffner 167,680 (an 87,948-vote margin). The evidence is explicitly a prior congressional-district result under the 2024 boundaries, not a statewide primary poll or direct measure of current gubernatorial preference. Source publication and availability precede all quote and checkpoint timestamps, and the exact totals are absent from the rendered timelines. Per-checkpoint checks are in `zero_event_political_andy_biggs_prior_result_coverage_batch19.jsonl`.
+
+## Batch 20: John Rose prior district result
+
+`zero_event_political_john_rose_prior_result_batch20.jsonl` adds official 2024 Tennessee-06 general-election totals to five checkpoints for John Rose’s 2026 Tennessee Republican gubernatorial-primary market: Rose received 225,543 votes and Lore Bergman 106,144 (a 119,399-vote margin). This is clearly labeled as prior congressional-district support under 2024 boundaries, not a statewide primary poll. Both source dates precede every quote and checkpoint; exact totals are absent from the rendered timelines. Per-checkpoint checks are in `zero_event_political_john_rose_prior_result_coverage_batch20.jsonl`.
