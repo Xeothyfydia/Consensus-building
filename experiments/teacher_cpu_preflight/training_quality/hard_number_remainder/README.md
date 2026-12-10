@@ -71,3 +71,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 16: Senate opening composition baseline
 
 `zero_event_political_senate_composition_batch16.jsonl` adds the official Senate party division at the opening of the 119th Congress to five zero-integrated Senate control or seat-count events (23 checkpoint records): 53 Republicans, 45 Democrats, 2 Other, 0 vacancies, 100 total. The exact composition is absent from the rendered prompts. The evidence is a dated starting baseline, not a forecast of the 2026 result. Publication and availability are conservatively bounded to the end of the Congress-opening date, January 3, 2025, in Washington time. Per-checkpoint coverage is in `zero_event_political_senate_composition_coverage_batch16.jsonl`.
+
+## Batch 17: preceding Russian Duma election baseline
+
+`zero_event_political_russia_2021_baseline_batch17.jsonl` adds the preceding nationwide State Duma result to five checkpoints for the 2026 United Russia all-regions question: 28,064,200 federal-list votes (49.82%) and 324 of 450 seats in 2021. It is explicitly a national historical baseline and does not claim United Russia won every federal subject. The pinned May 11, 2026 revision cites the Central Election Commission's results; the archived CEC endpoint returned 503 in this environment, so the accessible pinned revision is documented as the verification source. Companion coverage is in `zero_event_political_russia_2021_baseline_coverage_batch17.jsonl`.
