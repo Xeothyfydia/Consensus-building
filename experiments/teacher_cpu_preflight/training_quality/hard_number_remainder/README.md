@@ -19,3 +19,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 3: Venezuela election audit context
 
 `zero_event_political_prior_evidence_batch3.jsonl` adds the Carter Center's audited 2024 Venezuelan presidential-election result-form count and candidate totals to five checkpoints for the Machado physical-entry market. The report analyzed 24,532 polling-station result forms, 81.7% of stations; it reported 7,156,462 votes for Edmundo González and 3,241,461 for Nicolás Maduro from those forms. This is prior electoral context and does not measure travel or border entry. The report publication timestamp and the PDF's 2025-05-23 Last-Modified timestamp both precede every cutoff. The figures are absent from the frozen timelines. The companion coverage file records the five rows and their strict cutoff checks.
+
+## Batch 4: prior primary results
+
+`zero_event_political_primary_results_batch4.jsonl` adds pinned, pre-cutoff results from earlier same-party primaries for Mike Rogers (Michigan U.S. Senate, 2024), Shri Thanedar (MI-13, 2024), and Thomas Massie (KY-04, 2024), covering 15 checkpoints across three zero-integrated events. The historical vote totals and shares are not current polls and do not imply unchanged electorates. The source URLs pin Wikipedia revisions dated January–February 2025; each revision timestamp precedes both checkpoint cutoffs, and the exact values are absent from the rendered timelines. `zero_event_political_primary_results_coverage_batch4.jsonl` records the 15 row-level checks.
