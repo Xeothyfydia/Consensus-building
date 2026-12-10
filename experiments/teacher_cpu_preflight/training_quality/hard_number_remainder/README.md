@@ -155,3 +155,7 @@ zero_event_nonpolitical_chalamet_prior_best_actor_nominations_batch36.jsonl adds
 ## Batch 37: Sam Altman’s 2023 equity statement
 
 zero_event_nonpolitical_altman_2023_equity_statement_batch37.jsonl adds Altman’s direct May 16, 2023 hearing statement that he had no equity in OpenAI to five timeline-empty checkpoints. The source is a dated transcript of the Senate Judiciary Subcommittee hearing; the official Senate committee page confirms the hearing date and lists Samuel Altman as a witness. The statement is individual-level historical context only and does not establish his 2026 ownership status. Publication/availability precede all quote/checkpoint cutoffs. Per-checkpoint checks are in zero_event_nonpolitical_altman_2023_equity_statement_coverage_batch37.jsonl. This is one newly covered zero-integrated-HN event key.
+
+## Batch 38: Trump Mobile’s original T1 price and schedule
+
+zero_event_nonpolitical_trump_mobile_2025_price_schedule_batch38.jsonl adds the official Trump Mobile T1 page’s advertised $499 price, $100 down payment, and September 2025 availability target to two checkpoints for a June 2026 phone-release question. The figures come from June 18, 2025 Wayback captures of the company’s own product and home pages. They document the original marketing plan only, not delivery or a current schedule. Both captures predate the crowd quotes and checkpoints. Per-checkpoint checks are in zero_event_nonpolitical_trump_mobile_2025_price_schedule_coverage_batch38.jsonl. This is one newly covered zero-integrated-HN event key.
