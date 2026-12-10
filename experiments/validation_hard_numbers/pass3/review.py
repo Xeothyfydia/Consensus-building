@@ -3,9 +3,11 @@
 from collections import Counter
 from datetime import datetime
 import gzip
+import hashlib
 import json
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parent
 LEGACY = ROOT.parent
@@ -68,12 +70,6 @@ def baseline():
     return rows, prompts
 
 
-if __name__ == "__main__":
-    rows, _ = baseline()
-    write(ROOT / "inventory.jsonl", rows)
-    print(dict(Counter(row["status"] for row in rows)))
-
-
 def run_batch(folder, rows, prompts):
     settings = json.loads((folder / "searches.json").read_text())
     facts = read(folder / "sources.jsonl")
@@ -112,7 +108,45 @@ def run_batch(folder, rows, prompts):
     print(folder.name, len(coverage), len(evidence))
 
 
+
+def verify_completed_inventory(rows):
+    unresolved = {row["checkpoint_id"] for row in rows if row["status"] == "unresolved"}
+    covered, accepted = set(), set()
+    artifacts = []
+    for folder in sorted(ROOT.glob("batch_*")):
+        by_id = {row["checkpoint_id"]: row["evidence"] for row in read(folder / "evidence.jsonl")}
+        coverage = read(folder / "coverage.jsonl")
+        batch_ids = {row["checkpoint_id"] for row in coverage}
+        assert len(batch_ids) == len(coverage)
+        assert not covered & batch_ids and by_id.keys() <= batch_ids <= unresolved
+        for row in coverage:
+            facts = by_id.get(row["checkpoint_id"], [])
+            assert len(facts) == row["accepted_count"]
+            assert bool(facts) == (row["pass3_status"] == "qualified")
+            cutoff = min(time(row["as_of_utc"]), time(row["crowd_observed_at_utc"]))
+            assert all(fact["kind"] == "hard_number" and time(fact["published_at_utc"]) < cutoff
+                       for fact in facts)
+        covered.update(batch_ids)
+        accepted.update(by_id)
+        artifacts.extend(folder / name for name in ("coverage.jsonl", "evidence.jsonl", "sources.jsonl",
+                                                     "searches.json"))
+    assert covered == unresolved
+    totals = Counter(row["status"] for row in rows)
+    summary = dict(checkpoints=len(rows), original_rendered=totals["rendered_hard_numbers"],
+                   audited_pass1=totals["audited_pass1"], audited_pass2=totals["audited_pass2"],
+                   pass3_reviewed=len(covered), pass3_qualified=len(accepted),
+                   total_with_hard_numbers=len(rows) - len(covered - accepted),
+                   no_find_ids=sorted(covered - accepted),
+                   sha256={str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest()
+                           for path in artifacts})
+    (ROOT / "manifest.json").write_text(json.dumps(summary, indent=2) + "\n")
+    return summary
+
+
 if __name__ == "__main__":
-    import sys
+    rows, prompts = baseline()
+    write(ROOT / "inventory.jsonl", rows)
     for name in sys.argv[1:]:
-        run_batch(ROOT / name, rows, baseline()[1])
+        run_batch(ROOT / name, rows, prompts)
+    summary = verify_completed_inventory(rows)
+    print({key: value for key, value in summary.items() if key not in {"sha256", "no_find_ids"}})
