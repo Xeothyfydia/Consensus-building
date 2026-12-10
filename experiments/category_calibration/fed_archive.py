@@ -43,19 +43,24 @@ def observations(m):
                      datetime.fromtimestamp(c["end_period_ts"], timezone.utc).isoformat(), bid, ask, p, q, int(m["result"]=="yes")))
     return rows
 
-markets = []
-for year in (24, 25):
-    for month in "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split():
-        page = fetch("", event_ticker=f"FED-{year}{month}", limit=100)
-        assert not page["cursor"]
-        markets.extend(m for m in page["markets"] if m["result"] in ("yes","no") and "upper bound" in m["title"].lower() and "above" in m["title"].lower())
-with ThreadPoolExecutor(max_workers=5) as pool:
-    rows = [r for group in pool.map(observations, markets) for r in group]
-best = {}
-for row in sorted(rows, key=lambda r: (round(abs(r[7]-.5), 6), r[2])):
-    best.setdefault(row[:2], row)
-with Path(__file__).with_name("fed_archive.csv").open("w") as f:
-    writer = csv.writer(f)
-    writer.writerow("meeting,days,ticker,market_close,candle_end,bid,ask,crowd,adjusted,yes".split(","))
-    writer.writerows(sorted(best.values()))
-print(len(markets), len(best))
+def collect(markets, filename):
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        rows = [r for group in pool.map(observations, markets) for r in group]
+    best = {}
+    for row in sorted(rows, key=lambda r: (round(abs(r[7]-.5), 6), r[2])):
+        best.setdefault(row[:2], row)
+    with Path(__file__).with_name(filename).open("w") as f:
+        writer = csv.writer(f)
+        writer.writerow("meeting,days,ticker,market_close,candle_end,bid,ask,crowd,adjusted,yes".split(","))
+        writer.writerows(sorted(best.values()))
+    print(len(markets), len(best))
+
+
+if __name__ == "__main__":
+    markets = []
+    for year in (24, 25):
+        for month in "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split():
+            page = fetch("", event_ticker=f"FED-{year}{month}", limit=100)
+            assert not page["cursor"]
+            markets.extend(m for m in page["markets"] if m["result"] in ("yes","no") and "upper bound" in m["title"].lower() and "above" in m["title"].lower())
+    collect(markets, "fed_archive.csv")

@@ -67,3 +67,17 @@ We screened Kalshi's historical FED series across all months of 2024 and 2025. T
 | Meeting | .05369 | .05250 | +.00120 | −.00376 to +.00453 |
 
 Sharpening helped at 15 of 16 meetings. Its September 2024 loss of .03113 Brier per checkpoint was large relative to the typical gain. The positive average replicates on this historical sample, but both intervals include zero. These meetings share one institution and policy cycle. Keep the rule as a research candidate pending evidence across additional banks and policy cycles. [Archived quotes and settlements](experiments/category_calibration/fed_archive.csv) · [Collection](experiments/category_calibration/fed_archive.py) · [Paired scoring](experiments/category_calibration/score_fed_archive.py)
+
+## Non-Fed central-bank replication
+
+We applied the frozen Fed quote-selection and two-point sharpening rules to Bank of England and European Central Bank threshold markets from 2023–2025, outside the training and validation meeting families. Of 53 settled above-threshold contracts screened, nine checkpoint quotes from seven meetings passed. Sparse trading limits the sample. The pooled checkpoint Brier fell from .136203 to .135042 (gain +.001161, 95% meeting-bootstrap interval −.008192 to +.007733). With equal meeting weights it fell from .172750 to .172016 (gain +.000734, interval −.010475 to +.008889).
+
+| Subset | Quotes / meetings | Checkpoint gain | Meeting gain |
+|---|---:|---:|---:|
+| ECB | 7 / 5 | +.004918 | +.005822 |
+| Bank of England | 2 / 2 | −.011987 | −.011987 |
+| 2023 tightening (ECB) | 3 / 2 | +.007342 | +.009606 |
+| 2024 transition and easing (both banks) | 4 / 4 | −.004144 | −.004144 |
+| September 2025 pause (ECB) | 2 / 1 | +.002500 | +.002500 |
+
+The gain changes sign across banks and periods. The year groups describe historical phases; bank composition differs across phases. Keep the crowd baseline when central-bank category alone would trigger the adjustment. [Quotes and settlements](experiments/category_calibration/nonfed_archive.csv) · [Collector](experiments/category_calibration/nonfed_archive.py) · [Scoring](experiments/category_calibration/score_nonfed.py)
