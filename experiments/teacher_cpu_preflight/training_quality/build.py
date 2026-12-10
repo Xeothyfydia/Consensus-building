@@ -29,6 +29,10 @@ def main(canonical_file):
         fact, = row["evidence"]
         assert key in canonical and key not in house
         house[key] = fact
+    decisions = json.loads((HERE / "international_batch1_audit.json").read_text())
+    batch = HERE.parent / "timeline_only_political_research/political_international_batch1_evidence.jsonl"
+    international = {row["checkpoint_id"]: row["evidence"][0] for row in map(json.loads, batch.read_text().splitlines())
+                     if decisions[row["checkpoint_id"]] == "accepted"}
     additions = []
     for r in records:
         key = r["checkpoint_id"]
@@ -52,10 +56,16 @@ def main(canonical_file):
                                  sources=[{"url": fact["source_url"]}],
                                  timeline_exclude_regex="|".join(r"(?<![0-9])" + re.escape(n) + r"(?![0-9])"
                                      for v in fact["value"] for n in (str(v["votes"]), format(v["votes"], ",")))))
+        if key in international:
+            fact = international[key]
+            assert not eligible and r["evidence_class"] == "timeline_only"
+            assert datetime.fromisoformat(fact["available_at_utc"]) < cutoff
+            eligible.append(dict(text=fact["text"], available_by_utc=fact["available_at_utc"],
+                                 sources=[{"url": fact["source_url"]}]))
         if not eligible:
             continue
         item = max(eligible, key=lambda e: e["available_by_utc"])
-        if r["evidence_class"] == "timeline_only":
+        if r["evidence_class"] == "timeline_only" and key not in international:
             duplicate_pattern = item.get("timeline_exclude_regex")
             timeline = r["messages"][-1]["content"].partition("Timeline (oldest first):")[2].partition("\nAs of ")[0]
             if not duplicate_pattern or re.search(duplicate_pattern, timeline):
@@ -68,7 +78,7 @@ def main(canonical_file):
         user["content"] = user["content"].replace(marker,block+marker)
         r["evidence_class"] = "hard_numbers"
         additions.append(key)
-    assert set(house) <= set(additions)
+    assert set(house) | set(international) <= set(additions)
     with (HERE/"train.jsonl.gz").open("wb") as raw, gzip.GzipFile(fileobj=raw,mode="wb",mtime=0) as output:
         for r in records:
             output.write((json.dumps(r,ensure_ascii=False)+"\n").encode())
