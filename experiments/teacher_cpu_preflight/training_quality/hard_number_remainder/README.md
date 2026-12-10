@@ -135,3 +135,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 32: Marie Gluesenkamp Perez’s 2024 WA-03 primary
 
 `zero_event_political_wa03_perez_2024_primary_batch32.jsonl` adds the Washington Secretary of State’s official 2024 WA-03 top-two primary results to four checkpoints asking whether Marie Gluesenkamp Perez advances in the 2026 primary. Perez received 97,274 votes (45.86%) to Joe Kent’s 83,389 (39.31%), finishing first among four candidates; total votes were 212,123. The page was last updated August 20, 2024 at 5:17 PM Pacific, before all quotes/checkpoints. This is explicitly a prior primary result under 2024 district boundaries, not a current poll or a claim about unchanged electorates. Per-checkpoint checks are in `zero_event_political_wa03_perez_2024_primary_coverage_batch32.jsonl`.
+
+## Batch 33: Senate Class II potential incumbent pool
+
+`zero_event_political_senate_class_ii_pool_apr2026_batch33.jsonl` adds the April 1, 2026 archived U.S. Senate Class II roster to four checkpoints for the question whether exactly one Democratic senator loses a 2026 primary. Of 33 Class II senators whose terms expire in 2027, 13 were Democrats and 20 Republicans in the roster. This is an upper bound on the Democratic incumbent pool, not a count of those planning to run; retirements and eligibility criteria reduce it. The exact counts are absent from the prompt timeline, which gives Delaware partisan history. Per-checkpoint checks are in `zero_event_political_senate_class_ii_pool_apr2026_coverage_batch33.jsonl`.
