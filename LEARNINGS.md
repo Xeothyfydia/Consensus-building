@@ -44,3 +44,9 @@ The table shows the change in Brier when moving two percentage points toward 50%
 **Candidate for a forward test.** On macroeconomic data releases, compare the crowd with a forecast two points closer to 50%. A quoted 80% becomes 78%, and 20% becomes 22%. Elections supplied nearly half the checkpoints but showed little average benefit from this adjustment. Central bank decisions had a different pattern from macroeconomic releases, so keep the two categories distinct.
 
 This exploratory screen compares multiple slices and both adjustment directions. Its intervals are pointwise, and a band represented by one family cannot estimate between-family uncertainty. Use the crowd as the calibration default pending a time-ordered replication on separate families. The category-only candidate is simpler to test than selecting the best-performing confidence band afterward. [Results for each category, confidence band and direction](experiments/category_calibration/screen.csv) · [Reproduction script](experiments/category_calibration/screen.py)
+
+## Macroeconomic validation decision
+
+Keep the two-point softening rule out of the 27B prompt. Across all 79 validation checkpoints in seven separate macro families, it raised checkpoint Brier from 0.14941 to 0.15349 and equal-family Brier from 0.15863 to 0.16117.
+
+For the chronological comparison, require both the checkpoint and its crowd quote to follow the latest discovery-set macro checkpoint (October 31, 2026, 00:00 UTC). Only Japan GDP on November 6 qualified. The quote was 26% Yes, the rule gave 28%, and the outcome was No. Brier rose from 0.06760 to 0.07840. The November 2 UK GDP checkpoint carried an October 30 quote. One qualifying family cannot support a family-level uncertainty estimate. This ordering uses checkpoint dates; it does not establish that all discovery outcomes were already public at the later quote. [Reproduction script](experiments/category_calibration/later_macro.py)
