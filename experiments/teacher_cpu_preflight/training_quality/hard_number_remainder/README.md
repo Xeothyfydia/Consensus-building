@@ -67,3 +67,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 15: Chris Pappas prior general result
 
 `zero_event_political_pappas_prior_general_batch15.jsonl` adds Chris Pappas's official 2024 NH-01 U.S. House result to five checkpoints for the New Hampshire Senate nomination event: 218,577 votes versus Russell Prescott's 185,936. This is prior district general-election support, not statewide Senate polling; the rendered prompt already contains more recent 2026 polls, while the exact vote totals are absent. Source publication and availability bounds precede every cutoff. Per-checkpoint coverage is in `zero_event_political_pappas_prior_general_coverage_batch15.jsonl`.
+
+## Batch 16: Senate opening composition baseline
+
+`zero_event_political_senate_composition_batch16.jsonl` adds the official Senate party division at the opening of the 119th Congress to five zero-integrated Senate control or seat-count events (23 checkpoint records): 53 Republicans, 45 Democrats, 2 Other, 0 vacancies, 100 total. The exact composition is absent from the rendered prompts. The evidence is a dated starting baseline, not a forecast of the 2026 result. Publication and availability are conservatively bounded to the end of the Congress-opening date, January 3, 2025, in Washington time. Per-checkpoint coverage is in `zero_event_political_senate_composition_coverage_batch16.jsonl`.
