@@ -45,7 +45,7 @@ def main(canonical_file):
         user = r["messages"][-1]
         marker = "The crowd probability for Yes is "
         assert user["role"] == "user" and user["content"].count(marker) == 1
-        urls = ", ".join(source["url"] for source in item["sources"])
+        urls = ", ".join(dict.fromkeys(source["url"] for source in item["sources"]))
         block = f"Additional dated evidence:\n- {item['text']} (available by {item['available_by_utc']}; sources {urls})\n\n"
         user["content"] = user["content"].replace(marker,block+marker)
         r["evidence_class"] = "hard_numbers"
