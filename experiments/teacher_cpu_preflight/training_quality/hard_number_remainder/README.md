@@ -43,3 +43,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 9: CA-04 prior House result
 
 `zero_event_political_house_district_results_batch9.jsonl` adds the official 2024 CA-04 general-election totals (Mike Thompson, 227,730; John Munn, 114,950) to five checkpoints for a zero-integrated 2026 House race event. Exact candidate totals are absent from rendered timelines. The report's publication and PDF availability bounds precede every cutoff; the evidence is labeled as prior 2024 district context, not current polling or an unchanged-electorate claim. Per-checkpoint coverage is in `zero_event_political_house_district_results_coverage_batch9.jsonl`.
+
+## Batch 10: prior House district results in five events
+
+`zero_event_political_house_results_batch10.jsonl` adds official 2024 district vote totals to five zero-integrated events (24 checkpoint records): MO-05, two distinct MO-06 Republican-primary candidate markets, FL-06, and ME-02. These identify the prior district general-election context; the MO-06 and FL-06 facts do not measure primary candidates' support. ME-02 is explicitly first-choice ranked-choice voting data, with continuing/exhausted ballot counts retained in the source quote; it is not presented as a final round total. The report publication and PDF availability bounds precede all cutoffs. The companion coverage file records strict date and novelty checks.
