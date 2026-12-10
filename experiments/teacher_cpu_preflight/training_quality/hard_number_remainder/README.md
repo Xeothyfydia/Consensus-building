@@ -87,3 +87,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 20: John Rose prior district result
 
 `zero_event_political_john_rose_prior_result_batch20.jsonl` adds official 2024 Tennessee-06 general-election totals to five checkpoints for John Rose’s 2026 Tennessee Republican gubernatorial-primary market: Rose received 225,543 votes and Lore Bergman 106,144 (a 119,399-vote margin). This is clearly labeled as prior congressional-district support under 2024 boundaries, not a statewide primary poll. Both source dates precede every quote and checkpoint; exact totals are absent from the rendered timelines. Per-checkpoint checks are in `zero_event_political_john_rose_prior_result_coverage_batch20.jsonl`.
+
+## Batch 21: California-49 exact prior result
+
+`zero_event_political_ca49_exact_result_batch21.jsonl` adds official 2024 CA-49 House totals to five checkpoints for the question whether Republicans win the seat in 2026. Democrat Mike Levin received 197,397 votes to Republican Matt Gunderson’s 180,950, a 16,447-vote Levin margin. The prompt already gives Levin’s 52.2% share; the exact totals and margin are additional precision. This is a 2024 result under the district boundaries then in effect, not a 2026 preference poll. Source publication and availability precede the quote and checkpoint cutoffs. Per-checkpoint checks are in `zero_event_political_ca49_exact_result_coverage_batch21.jsonl`.
