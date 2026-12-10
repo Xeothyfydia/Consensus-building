@@ -20,10 +20,10 @@ def pilot_rows():
     return [rows[k] for k in ids]
 
 
-def main(out):
+def main(out, rows=None):
     from vllm import LLM, SamplingParams
 
-    rows = pilot_rows()
+    rows = pilot_rows() if rows is None else rows
     out.mkdir(parents=True, exist_ok=True)
     pending = []
     for row in rows:
@@ -66,7 +66,7 @@ def main(out):
             tmp.write_text(json.dumps(record) + "\n")
             os.replace(tmp, path)
         start += len(batch)
-        print(f"{64-len(pending)+start}/64 saved", flush=True)
+        print(f"{len(rows)-len(pending)+start}/{len(rows)} saved", flush=True)
 
 
 if __name__ == "__main__":
