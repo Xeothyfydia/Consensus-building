@@ -107,3 +107,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 25: Stripe 2024 payment volume
 
 `zero_event_nonpolitical_stripe_2024_volume_batch25.jsonl` adds Stripe’s primary-source 2024 annual-letter scale metrics to three IPO-timing checkpoints: $1.4 trillion total payment volume, up 38% year over year, equivalent to around 1.3% of global GDP as the letter describes it. The metric is processing volume rather than revenue or valuation, and it is not an IPO announcement. The letter is dated February 27, 2025; publication and availability are conservatively bounded to end-of-day Pacific time and precede all quote/checkpoint times. Exact values do not appear in the rendered timelines. Per-checkpoint checks are in `zero_event_nonpolitical_stripe_2024_volume_coverage_batch25.jsonl`.
+
+## Batch 26: California-07 prior result
+
+`zero_event_political_ca07_exact_result_batch26.jsonl` adds official 2024 CA-07 House totals to five checkpoints for Doris Matsui’s 2026 seat market: Matsui received 197,429 votes and Republican Tom Silva 98,341, a 99,088-vote margin. The prompt gives a Safe D rating but not exact prior vote counts. The comparison is explicitly under 2024 district boundaries, with no assumption of an unchanged electorate. Publication and availability predate all quote/checkpoint cutoffs. Per-checkpoint checks are in `zero_event_political_ca07_exact_result_coverage_batch26.jsonl`.
