@@ -22,6 +22,13 @@ def main(canonical_file):
         evidence[item["family"]].append(item)
     with (HERE/"reporting_corrections.csv").open() as stream:
         corrections = {r["checkpoint_id"]: r for r in csv.DictReader(stream)}
+    house = {}
+    path = HERE.parent / "timeline_only_political_research/house_evidence_batch1.jsonl"
+    for row in map(json.loads, path.read_text().splitlines()):
+        key = row["checkpoint_id"]
+        fact, = row["evidence"]
+        assert key in canonical and key not in house
+        house[key] = fact
     additions = []
     for r in records:
         key = r["checkpoint_id"]
@@ -37,12 +44,21 @@ def main(canonical_file):
         eligible = [item for item in evidence[r["family"]] if datetime.fromisoformat(item["available_by_utc"]) < cutoff
                     and ("use_before_utc" not in item or datetime.fromisoformat(meta["as_of_utc"]) < datetime.fromisoformat(item["use_before_utc"]))
                     and ("event_keys" not in item or r["event_key"] in item["event_keys"])]
+        if key in house:
+            fact = house[key]
+            assert not eligible and r["evidence_class"] == "timeline_only"
+            assert datetime.fromisoformat(fact["published_at_utc"]) <= datetime.fromisoformat(fact["available_at_utc"]) < cutoff
+            eligible.append(dict(text=fact["text"], available_by_utc=fact["available_at_utc"],
+                                 sources=[{"url": fact["source_url"]}],
+                                 timeline_exclude_regex="|".join(r"(?<![0-9])" + re.escape(n) + r"(?![0-9])"
+                                     for v in fact["value"] for n in (str(v["votes"]), format(v["votes"], ",")))))
         if not eligible:
             continue
         item = max(eligible, key=lambda e: e["available_by_utc"])
         if r["evidence_class"] == "timeline_only":
             duplicate_pattern = item.get("timeline_exclude_regex")
-            if not duplicate_pattern or re.search(duplicate_pattern, r["messages"][-1]["content"]):
+            timeline = r["messages"][-1]["content"].partition("Timeline (oldest first):")[2].partition("\nAs of ")[0]
+            if not duplicate_pattern or re.search(duplicate_pattern, timeline):
                 continue
         user = r["messages"][-1]
         marker = "The crowd probability for Yes is "
@@ -52,6 +68,7 @@ def main(canonical_file):
         user["content"] = user["content"].replace(marker,block+marker)
         r["evidence_class"] = "hard_numbers"
         additions.append(key)
+    assert set(house) <= set(additions)
     with (HERE/"train.jsonl.gz").open("wb") as raw, gzip.GzipFile(fileobj=raw,mode="wb",mtime=0) as output:
         for r in records:
             output.write((json.dumps(r,ensure_ascii=False)+"\n").encode())
