@@ -39,3 +39,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 8: prior House district results
 
 `zero_event_political_house_district_results_batch8.jsonl` adds official 2024 U.S. House candidate vote totals for four zero-integrated California district events (20 checkpoint records): CA-45, CA-48, CA-49, and CA-07. Exact candidate totals were screened against every rendered timeline; rounded 2024 shares or winner references may already appear there. The report identifies 2024 districts and is framed as historical context, not current polling or a claim that the electorate stayed unchanged. Publication is conservatively bounded to the end of the report's March 10, 2025 publication date in Washington time; the source PDF's March 19 ModDate supplies the later availability bound. Both precede the crowd quote and checkpoint timestamps. Companion coverage is in `zero_event_political_house_district_results_coverage_batch8.jsonl`.
+
+## Batch 9: CA-04 prior House result
+
+`zero_event_political_house_district_results_batch9.jsonl` adds the official 2024 CA-04 general-election totals (Mike Thompson, 227,730; John Munn, 114,950) to five checkpoints for a zero-integrated 2026 House race event. Exact candidate totals are absent from rendered timelines. The report's publication and PDF availability bounds precede every cutoff; the evidence is labeled as prior 2024 district context, not current polling or an unchanged-electorate claim. Per-checkpoint coverage is in `zero_event_political_house_district_results_coverage_batch9.jsonl`.
