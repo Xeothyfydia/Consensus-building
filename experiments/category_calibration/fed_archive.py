@@ -20,12 +20,12 @@ def fetch(path, **params):
                 raise
             time.sleep(2**attempt)
 
-def observations(m):
+def observations(m, horizons=(7, 14, 28)):
     close = int(datetime.fromisoformat(m["close_time"]).timestamp())
     candles = fetch("/" + m["ticker"] + "/candlesticks", start_ts=close-30*DAY,
-                    end_ts=close-6*DAY, period_interval=1440)["candlesticks"]
+                    end_ts=close-(min(horizons)-1)*DAY, period_interval=1440)["candlesticks"]
     rows = []
-    for horizon in (7, 14, 28):
+    for horizon in horizons:
         cutoff = close - horizon*DAY
         recent = [c for c in candles if cutoff-DAY < c["end_period_ts"] <= cutoff and float(c["volume"]) > 0]
         if not recent:
@@ -43,9 +43,10 @@ def observations(m):
                      datetime.fromtimestamp(c["end_period_ts"], timezone.utc).isoformat(), bid, ask, p, q, int(m["result"]=="yes")))
     return rows
 
-def collect(markets, filename):
+def collect(markets, filename, horizons=(7, 14, 28)):
+    from functools import partial
     with ThreadPoolExecutor(max_workers=5) as pool:
-        rows = [r for group in pool.map(observations, markets) for r in group]
+        rows = [r for group in pool.map(partial(observations, horizons=horizons), markets) for r in group]
     best = {}
     for row in sorted(rows, key=lambda r: (round(abs(r[7]-.5), 6), r[2])):
         best.setdefault(row[:2], row)

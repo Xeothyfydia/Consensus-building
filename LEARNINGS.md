@@ -81,3 +81,11 @@ We applied the frozen Fed quote-selection and two-point sharpening rules to Bank
 | September 2025 pause (ECB) | 2 / 1 | +.002500 | +.002500 |
 
 The gain changes sign across banks and periods. The year groups describe historical phases; bank composition differs across phases. Keep the crowd baseline when central-bank category alone would trigger the adjustment. [Quotes and settlements](experiments/category_calibration/nonfed_archive.csv) · [Collector](experiments/category_calibration/nonfed_archive.py) · [Scoring](experiments/category_calibration/score_nonfed.py)
+
+## ECB and BoE within policy cycles
+
+Five additional meetings qualified beyond the seven in the preceding replication: November 2024 and December 2025 BoE, December 2025 ECB, and the May and September 2023 BoE decisions on Manifold. The expanded pre-2026 Kalshi sample uses 1-, 3-, 7-, 14- and 28-day horizons, adding the first two to address sparse trading. The two December 2025 decision series include directional contracts. Select among eligible contracts by proximity to 50% before settlement. Manifold supplies separate play-money hike probabilities from trades in the prior 24 hours, with no bid–ask spread test.
+
+Classify each quote from the most recent effective policy-rate change strictly before its date. A hike denotes tightening, a cut denotes easing, and more than 183 days since the change denotes a pause. A meeting can straddle the pause boundary across horizons. This rule describes recent policy history rather than predicting the next decision. [BoE rate history](https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp) · [ECB key rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)
+
+Easing gains were positive for both institutions, with two BoE and three ECB meetings. Tightening gains were positive for the ECB on Kalshi and negative for the BoE on Manifold. The tightening comparison confounds institution and venue. Restricting Kalshi to the original horizons left just one BoE easing meeting. These small samples support retaining the crowd baseline pending broader replication. [Scores, including original-horizon sensitivity](experiments/category_calibration/cycle_scores.csv) · [Kalshi observations](experiments/category_calibration/bank_cycles.csv)
