@@ -95,3 +95,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 22: California-45 exact prior result
 
 `zero_event_political_ca45_exact_result_batch22.jsonl` adds official 2024 CA-45 totals to five checkpoints for the 2026 House seat question: Democrat Derek Tran received 158,264 votes and Republican Michelle Steel 157,611, a 653-vote Tran margin. The timeline already gives Tran’s 50.1% share, so the counts and exact margin add precision. This is explicitly a 2024 result under the boundaries then in force, not a current preference poll. Source publication and availability precede the quote and checkpoint cutoffs. Per-checkpoint checks are in `zero_event_political_ca45_exact_result_coverage_batch22.jsonl`.
+
+## Batch 23: Senate opening composition
+
+`zero_event_political_senate_opening_composition_batch23.jsonl` adds the official 119th Congress starting composition (53 Republicans, 45 Democrats, 2 Other, 0 vacancies; 100 seats) to eight checkpoints across two uncovered Senate-control/seat-count event markets. The Senate’s 119th Congress row supplies the dated January 3, 2025 snapshot; exact figures are absent from these rendered timelines. “Other” is retained as the source’s category. The facts establish the starting point only, with no inference about 2026 outcomes or caucusing. The publication/availability bound precedes all quotes and checkpoints. Per-checkpoint checks are in `zero_event_political_senate_opening_composition_coverage_batch23.jsonl`.
