@@ -13,6 +13,9 @@ def audit(full):
         source={r["entry_id"]:r for r in map(json.loads,f)}
     with (full/"checkpoints.jsonl").open() as f:
         metadata={r["checkpoint_id"]:r for r in map(json.loads,f)}
+    with (full.parent/"expansion_evidence.jsonl").open() as f:
+        additions={r["checkpoint_id"]:r["evidence"] for r in map(json.loads,f)}
+    mapped=[]
     checks=Counter()
     review=[]
     for r in load(HERE/"train.jsonl.gz"):
@@ -32,9 +35,16 @@ def audit(full):
                 raise ValueError(f"Source entry is later than cutoff for {k}")
             if valid:
                 checks["matched_visible_source_before_quote"]+=1
+            elif any(e["text"]==fact for e in additions.get(k,[])):
+                item=next(e for e in additions[k] if e["text"]==fact)
+                assert item["source_url"] and datetime.fromisoformat(item["published_at_utc"]) < cutoff
+                mapped.append([k,day,fact,item["source_url"],item["published_at_utc"]])
+                checks["matched_expansion_evidence_before_quote"]+=1
             else:
                 checks["rendered_date_before_quote_needs_source_mapping"]+=1
                 review.append([k,day,fact])
+    with (HERE/"timeline_expansion_lineage.csv").open("w") as f:
+        w=csv.writer(f);w.writerow(["checkpoint_id","rendered_date","rendered_fact","source_url","published_at_utc"]);w.writerows(mapped)
     with (HERE/"timeline_source_review.csv").open("w") as f:
         w=csv.writer(f);w.writerow(["checkpoint_id","rendered_date","rendered_fact"]);w.writerows(review)
     result=dict(checks,review_checkpoints=len({r[0] for r in review}),review_unique_lines=len({tuple(r[1:]) for r in review}))
