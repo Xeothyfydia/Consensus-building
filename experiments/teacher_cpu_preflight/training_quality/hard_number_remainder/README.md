@@ -55,3 +55,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 12: Benoît Payan prior sector result
 
 `zero_event_political_marseille_payan_result_batch12.jsonl` adds official 2020 Marseille Sector 2 second-round results to five checkpoints for the Marseille mayor event: Payan's list received 4,452 votes (46.28% of expressed votes) and won 12 sector-council seats. This is explicitly sector-level list performance, not a direct citywide mayoral vote. Publication and availability are conservatively bounded to the end of June 29, 2020, in Paris time; the exact totals are absent from the prompt. Per-checkpoint coverage is in `zero_event_political_marseille_payan_result_coverage_batch12.jsonl`.
+
+## Batch 13: Charles Booker prior primary result
+
+`zero_event_political_charles_booker_prior_primary_batch13.jsonl` adds Charles Booker's 2022 Kentucky Democratic U.S. Senate primary result to five checkpoints for the endorsement event: 214,245 votes (73.29% of 292,310 reported votes). The pinned April 25, 2026 revision cites the Kentucky Secretary of State's official primary-results PDF; that PDF returned 403 from this environment, so the candidate totals were checked in the cited pinned revision. The revision timestamp precedes all cutoffs, and exact figures are absent from the timelines. The evidence is prior candidate support, not a current endorsement poll. Coverage is in `zero_event_political_charles_booker_prior_primary_coverage_batch13.jsonl`.
