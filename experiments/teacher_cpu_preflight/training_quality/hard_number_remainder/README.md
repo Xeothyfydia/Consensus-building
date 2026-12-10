@@ -111,3 +111,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 26: California-07 prior result
 
 `zero_event_political_ca07_exact_result_batch26.jsonl` adds official 2024 CA-07 House totals to five checkpoints for Doris Matsui’s 2026 seat market: Matsui received 197,429 votes and Republican Tom Silva 98,341, a 99,088-vote margin. The prompt gives a Safe D rating but not exact prior vote counts. The comparison is explicitly under 2024 district boundaries, with no assumption of an unchanged electorate. Publication and availability predate all quote/checkpoint cutoffs. Per-checkpoint checks are in `zero_event_political_ca07_exact_result_coverage_batch26.jsonl`.
+
+## Batch 27: 2019 Putin-Zelenskyy summit precedent
+
+`zero_event_political_putin_zelensky_2019_meeting_batch27.jsonl` adds the December 9, 2019 face-to-face peace meeting between Putin and Zelenskyy to four checkpoints asking about future leader-level talks. A contemporary Atlantic Council article describes it as the first direct meeting between the presidents during peace talks and identifies the four Normandy summit leaders: Putin, Zelenskyy, Emmanuel Macron, and Angela Merkel. The fact is prior diplomatic precedent, not a prediction or claim about later meetings. The dated article precedes all quote/checkpoint cutoffs, and the 2019 meeting does not appear in the rendered timelines. Per-checkpoint checks are in `zero_event_political_putin_zelensky_2019_meeting_coverage_batch27.jsonl`.
