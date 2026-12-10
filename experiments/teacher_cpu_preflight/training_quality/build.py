@@ -35,6 +35,7 @@ def main(canonical_file):
             continue
         cutoff = min(datetime.fromisoformat(meta[f]) for f in ("as_of_utc","crowd_observed_at_utc"))
         eligible = [item for item in evidence[r["family"]] if datetime.fromisoformat(item["available_by_utc"]) < cutoff
+                    and ("use_before_utc" not in item or datetime.fromisoformat(meta["as_of_utc"]) < datetime.fromisoformat(item["use_before_utc"]))
                     and ("event_keys" not in item or r["event_key"] in item["event_keys"])]
         if not eligible:
             continue
