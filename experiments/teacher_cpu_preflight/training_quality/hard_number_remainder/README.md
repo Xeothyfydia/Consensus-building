@@ -59,3 +59,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 13: Charles Booker prior primary result
 
 `zero_event_political_charles_booker_prior_primary_batch13.jsonl` adds Charles Booker's 2022 Kentucky Democratic U.S. Senate primary result to five checkpoints for the endorsement event: 214,245 votes (73.29% of 292,310 reported votes). The pinned April 25, 2026 revision cites the Kentucky Secretary of State's official primary-results PDF; that PDF returned 403 from this environment, so the candidate totals were checked in the cited pinned revision. The revision timestamp precedes all cutoffs, and exact figures are absent from the timelines. The evidence is prior candidate support, not a current endorsement poll. Coverage is in `zero_event_political_charles_booker_prior_primary_coverage_batch13.jsonl`.
+
+## Batch 14: Micah Lasher prior primary result
+
+`zero_event_political_micah_lasher_primary_batch14.jsonl` adds the NYC Board of Elections certified 2024 Democratic primary for State Assembly District 69 to five checkpoints for the NY-12 nominee event: Micah Lasher received 7,410 of 14,081 reported votes, with Eli Northrup at 4,839. This is prior state-legislative primary support in Manhattan, explicitly distinguished from the congressional primary. The report says it was certified July 16, 2024; the source Last-Modified timestamp and conservative publication bound precede every cutoff. Exact totals are absent from the prompt. Coverage is in `zero_event_political_micah_lasher_primary_coverage_batch14.jsonl`.
