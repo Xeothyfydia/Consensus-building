@@ -63,3 +63,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 14: Micah Lasher prior primary result
 
 `zero_event_political_micah_lasher_primary_batch14.jsonl` adds the NYC Board of Elections certified 2024 Democratic primary for State Assembly District 69 to five checkpoints for the NY-12 nominee event: Micah Lasher received 7,410 of 14,081 reported votes, with Eli Northrup at 4,839. This is prior state-legislative primary support in Manhattan, explicitly distinguished from the congressional primary. The report says it was certified July 16, 2024; the source Last-Modified timestamp and conservative publication bound precede every cutoff. Exact totals are absent from the prompt. Coverage is in `zero_event_political_micah_lasher_primary_coverage_batch14.jsonl`.
+
+## Batch 15: Chris Pappas prior general result
+
+`zero_event_political_pappas_prior_general_batch15.jsonl` adds Chris Pappas's official 2024 NH-01 U.S. House result to five checkpoints for the New Hampshire Senate nomination event: 218,577 votes versus Russell Prescott's 185,936. This is prior district general-election support, not statewide Senate polling; the rendered prompt already contains more recent 2026 polls, while the exact vote totals are absent. Source publication and availability bounds precede every cutoff. Per-checkpoint coverage is in `zero_event_political_pappas_prior_general_coverage_batch15.jsonl`.
