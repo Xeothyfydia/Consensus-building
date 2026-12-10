@@ -30,6 +30,6 @@ for r in sorted((r for r in rows(DATA/"multi_checkpoint_v1/full/checkpoints.json
     capped = max(-.05,min(.05,t-c))
     out.append(dict(id=k,event=e,family=r["family"],domain=r["domain"],crowd=c,teacher=t,
                     momentum=max(0,min(1,c+direction)),capped=c+capped,
-                    combined=c+max(-.05,min(.05,capped+direction))))
+                    combined=max(0,min(1,c+max(-.05,min(.05,capped+direction))))))
 assert len(out)==len(teacher)==499
 (HERE/"predictions.jsonl").write_text("".join(json.dumps(r)+"\n" for r in out))
