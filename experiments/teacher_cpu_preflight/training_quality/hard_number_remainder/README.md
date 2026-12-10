@@ -175,3 +175,7 @@ zero_event_political_becerra_2018_attorney_general_result_batch39.jsonl adds Bec
 ## Batch 42: Robinhood Prediction Markets Hub volume
 
 `zero_event_nonpolitical_robinhood_contract_volume_batch42.jsonl` adds Robinhood’s disclosed Q3 and October 2025 event-contract volumes to five timeline-empty checkpoints for the proposed MIAXdx prediction-market launch. The company reported 2.3 billion contracts in Q3 2025 (more than double sequentially) and 2.5 billion in October. The release was published November 5, 2025 at 21:05:28 UTC, before all quotes/checkpoints. These are overall Robinhood Prediction Markets Hub totals, not MIAXdx-specific volume or a launch-date indicator. Per-checkpoint checks are in `zero_event_nonpolitical_robinhood_contract_volume_coverage_batch42.jsonl`. This is one newly covered zero-integrated-HN event key.
+
+## Batch 43: prior DeepSeek model-release interval
+
+`zero_event_nonpolitical_deepseek_prior_release_interval_batch43.jsonl` adds two dated prior DeepSeek model-page releases to the timeline-empty V4 checkpoints. Archived official Hugging Face pages record DeepSeek-V3.1’s public repository creation on August 21, 2025 and V3.2’s on December 1, 2025, 102 calendar days apart. The date-pinned snapshots were available before every quote/checkpoint. This is a two-release historical interval, not a cadence promise or a V4 date claim. Per-checkpoint checks are in `zero_event_nonpolitical_deepseek_prior_release_interval_coverage_batch43.jsonl`. This is one newly covered zero-integrated-HN event key.
