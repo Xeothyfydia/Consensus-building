@@ -51,3 +51,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 11: Arizona prior House seat count
 
 `zero_event_political_arizona_house_baseline_batch11.jsonl` adds the official 2024 baseline for the 2026 Arizona House-seat count question (five checkpoint records): Democrats won three of nine districts, AZ-03, AZ-04, and AZ-07, while Republicans won the other six. The count is calculated from the report's candidate vote totals; the exact count and district list are absent from the prompt timelines. The source report and file availability bounds precede every cutoff. Companion coverage is in `zero_event_political_arizona_house_baseline_coverage_batch11.jsonl`.
+
+## Batch 12: Benoît Payan prior sector result
+
+`zero_event_political_marseille_payan_result_batch12.jsonl` adds official 2020 Marseille Sector 2 second-round results to five checkpoints for the Marseille mayor event: Payan's list received 4,452 votes (46.28% of expressed votes) and won 12 sector-council seats. This is explicitly sector-level list performance, not a direct citywide mayoral vote. Publication and availability are conservatively bounded to the end of June 29, 2020, in Paris time; the exact totals are absent from the prompt. Per-checkpoint coverage is in `zero_event_political_marseille_payan_result_coverage_batch12.jsonl`.
