@@ -47,3 +47,7 @@ Each record points to prior artifact paths and statuses, includes the canonical 
 ## Batch 10: prior House district results in five events
 
 `zero_event_political_house_results_batch10.jsonl` adds official 2024 district vote totals to five zero-integrated events (24 checkpoint records): MO-05, two distinct MO-06 Republican-primary candidate markets, FL-06, and ME-02. These identify the prior district general-election context; the MO-06 and FL-06 facts do not measure primary candidates' support. ME-02 is explicitly first-choice ranked-choice voting data, with continuing/exhausted ballot counts retained in the source quote; it is not presented as a final round total. The report publication and PDF availability bounds precede all cutoffs. The companion coverage file records strict date and novelty checks.
+
+## Batch 11: Arizona prior House seat count
+
+`zero_event_political_arizona_house_baseline_batch11.jsonl` adds the official 2024 baseline for the 2026 Arizona House-seat count question (five checkpoint records): Democrats won three of nine districts, AZ-03, AZ-04, and AZ-07, while Republicans won the other six. The count is calculated from the report's candidate vote totals; the exact count and district list are absent from the prompt timelines. The source report and file availability bounds precede every cutoff. Companion coverage is in `zero_event_political_arizona_house_baseline_coverage_batch11.jsonl`.
