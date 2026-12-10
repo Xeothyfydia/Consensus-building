@@ -56,3 +56,14 @@ For the chronological comparison, require both the checkpoint and its crowd quot
 Retain the quoted probability as the default when category membership is the only reason to move it. We applied the direction with the higher category-wide equal-family training gain from the original screen, keeping the adjustment at two points. For geopolitics both training directions had negative equal-family gain, so sharpening was exploratory. We compared both forecasts on identical quotes, excluding discovery families and events. The resulting 420 validation checkpoints span 26 families. This tests transfer across families within the existing validation period.
 
 Central banks showed a positive average under both weightings. Sharpening gained 0.00030 per checkpoint and 0.00408 per family across 30 quotes. Two of three families improved. Omitting any single family left a positive equal-family gain, but the family-bootstrap 95% interval spanned −0.00348 to +0.01112. Keep it as a candidate for additional independent central-bank decisions. Election softening gained 0.00258 per checkpoint and lost 0.00246 per family. The other five categories lost under both weightings. None supports adding a category-based probability shift to the teacher prompt. [All category results and sensitivity checks](experiments/category_calibration/validation.csv) · [Scoring script](experiments/category_calibration/validate_categories.py)
+
+## External replication on Federal Reserve meetings
+
+We screened Kalshi's historical FED series across all months of 2024 and 2025. The 149 settled upper-bound threshold markets supplied 47 checkpoint quotes across 16 distinct meetings outside the category discovery and validation families. At 7, 14 and 28 days before market close, use a completed daily candle within the preceding 24 hours with positive trading volume and a closing bid–ask spread of at most ten points. Select one threshold per meeting and horizon by midpoint closest to 50%, breaking ties by ticker. Use the Yes midpoint for both forecasts and Kalshi's final settlement for scoring.
+
+| Weighting | Crowd Brier | Two points away from 50% | Gain | 95% meeting-bootstrap interval |
+|---|---:|---:|---:|---:|
+| Checkpoint | .05481 | .05360 | +.00121 | −.00386 to +.00459 |
+| Meeting | .05369 | .05250 | +.00120 | −.00376 to +.00453 |
+
+Sharpening helped at 15 of 16 meetings. Its September 2024 loss of .03113 Brier per checkpoint was large relative to the typical gain. The positive average replicates on this historical sample, but both intervals include zero. These meetings share one institution and policy cycle. Keep the rule as a research candidate pending evidence across additional banks and policy cycles. [Archived quotes and settlements](experiments/category_calibration/fed_archive.csv) · [Collection](experiments/category_calibration/fed_archive.py) · [Paired scoring](experiments/category_calibration/score_fed_archive.py)
