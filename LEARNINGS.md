@@ -23,3 +23,24 @@ This descriptive screen provides no positive evidence for routinely sharpening t
 ## How a conditional rule earns a place
 
 Record the domain, time to scheduled close as known at the quote, direction, adjustment size, event and family support, and paired Brier gain. Evaluate a candidate on later quotes using only outcomes already public before those quotes and holding entire event families apart. Compare against the unchanged crowd under checkpoint and equal-family weighting with family-bootstrap intervals. Freeze the resulting file before comparing otherwise identical teacher prompts with and without it. The horizon-specific and forward tests are pending.
+
+## Calibration by market characteristics
+
+At each checkpoint, identify what resolves the contract and how confident the market is. Use the project's eight subject categories and three bands for the more likely side's quoted probability (50% to under 70%, 70% to under 90%, and 90% through 100%). A single election and its repeated quotes retain their family membership for uncertainty estimates. All 2,061 eligible checkpoints mapped to a category.
+
+The table shows the change in Brier when moving two percentage points toward 50%, stopping at 50%. Positive gain favors that adjustment. Each interval resamples whole families 10,000 times and applies to the equal-family gain.
+
+| Category | Checkpoints | Families | Checkpoint gain | Equal-family gain | 95% interval |
+|---|---:|---:|---:|---:|---:|
+| Central banks | 347 | 52 | −.00204 | −.00221 | −.00511 to +.00102 |
+| Companies and technology | 225 | 45 | +.00336 | +.00364 | −.00010 to +.00750 |
+| Culture and awards | 85 | 9 | +.00033 | +.00106 | −.00420 to +.00697 |
+| Elections | 975 | 26 | +.00021 | +.00014 | −.00473 to +.00509 |
+| Geopolitics | 181 | 7 | −.00367 | −.00064 | −.00694 to +.01015 |
+| Government and politics | 71 | 14 | +.00256 | +.00060 | −.00366 to +.00575 |
+| Macroeconomic data | 126 | 21 | +.00828 | +.00880 | +.00234 to +.01549 |
+| Markets and commodities | 51 | 10 | +.00437 | +.00497 | −.00095 to +.01080 |
+
+**Candidate for a forward test.** On macroeconomic data releases, compare the crowd with a forecast two points closer to 50%. A quoted 80% becomes 78%, and 20% becomes 22%. Elections supplied nearly half the checkpoints but showed little average benefit from this adjustment. Central bank decisions had a different pattern from macroeconomic releases, so keep the two categories distinct.
+
+This exploratory screen compares multiple slices and both adjustment directions. Its intervals are pointwise, and a band represented by one family cannot estimate between-family uncertainty. Use the crowd as the calibration default pending a time-ordered replication on separate families. The category-only candidate is simpler to test than selecting the best-performing confidence band afterward. [Results for each category, confidence band and direction](experiments/category_calibration/screen.csv) · [Reproduction script](experiments/category_calibration/screen.py)
