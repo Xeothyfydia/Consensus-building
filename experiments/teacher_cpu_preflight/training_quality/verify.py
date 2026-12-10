@@ -31,6 +31,7 @@ def verify(canonical_path):
         split_groups[key].add(r["split"])
     audit=json.loads((HERE/"audit.json").read_text())
     expected=set(audit["added_evidence_ids"])
+    batch=json.loads((HERE/"batch_review.json").read_text())
     changed=set()
     shared=[]
     for a,b in zip(before,after,strict=True):
@@ -47,7 +48,10 @@ def verify(canonical_path):
             # Remove the new block, then compare all original prompt bytes.
             original,n=re.subn(r'Additional dated evidence:\n- [^\n]+\n\n(?=The crowd probability for Yes is )','',text)
             assert n==1 and original==a["messages"][1]["content"]
-            assert b["evidence_class"]=="hard_numbers"
+            expected_class = "hard_numbers"
+            if k in batch and not batch[k]["hard_numbers"]:
+                expected_class = "dated_fallback" if a["evidence_class"] == "neither" else a["evidence_class"]
+            assert b["evidence_class"] == expected_class
         else:
             assert b["evidence_class"]==a["evidence_class"]
         assert (b["family"],b["domain"]) == ((fixes[k]["reporting_family"],fixes[k]["reporting_domain"]) if k in fixes else (a["family"],a["domain"]))

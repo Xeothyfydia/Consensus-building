@@ -33,6 +33,9 @@ def main(canonical_file):
     batch = HERE.parent / "timeline_only_political_research/political_international_batch1_evidence.jsonl"
     international = {row["checkpoint_id"]: row["evidence"][0] for row in map(json.loads, batch.read_text().splitlines())
                      if decisions[row["checkpoint_id"]] == "accepted"}
+    from batch_review import review
+    reviewed = review({r["checkpoint_id"]: r for r in records}, canonical)
+    batch_audit = {}
     additions = []
     for r in records:
         key = r["checkpoint_id"]
@@ -62,10 +65,20 @@ def main(canonical_file):
             assert datetime.fromisoformat(fact["available_at_utc"]) < cutoff
             eligible.append(dict(text=fact["text"], available_by_utc=fact["available_at_utc"],
                                  sources=[{"url": fact["source_url"]}]))
+        if key in reviewed:
+            kept, withheld = reviewed[key]
+            assert r["evidence_class"] in {"timeline_only", "neither"}
+            eligible = []  # These IDs had no eligible novel publisher fact in the preceding build.
+            batch_audit[key] = dict(accepted=len(kept), withheld=withheld,
+                                    hard_numbers=any(f["kind"] == "hard_number" for f in kept))
+            if kept:
+                eligible.append(dict(text=" ".join(f["text"] for f in kept),
+                                     available_by_utc=max(f["available_at_utc"] for f in kept),
+                                     sources=[{"url": f["source_url"]} for f in kept]))
         if not eligible:
             continue
         item = max(eligible, key=lambda e: e["available_by_utc"])
-        if r["evidence_class"] == "timeline_only" and key not in international:
+        if r["evidence_class"] == "timeline_only" and key not in international and key not in reviewed:
             duplicate_pattern = item.get("timeline_exclude_regex")
             timeline = r["messages"][-1]["content"].partition("Timeline (oldest first):")[2].partition("\nAs of ")[0]
             if not duplicate_pattern or re.search(duplicate_pattern, timeline):
@@ -76,12 +89,17 @@ def main(canonical_file):
         urls = ", ".join(dict.fromkeys(source["url"] for source in item["sources"]))
         block = f"Additional dated evidence:\n- {item['text']} (available by {item['available_by_utc']}; sources {urls})\n\n"
         user["content"] = user["content"].replace(marker,block+marker)
-        r["evidence_class"] = "hard_numbers"
+        if key in batch_audit and not batch_audit[key]["hard_numbers"]:
+            if r["evidence_class"] == "neither":
+                r["evidence_class"] = "dated_fallback"
+        else:
+            r["evidence_class"] = "hard_numbers"
         additions.append(key)
     assert set(house) | set(international) <= set(additions)
     with (HERE/"train.jsonl.gz").open("wb") as raw, gzip.GzipFile(fileobj=raw,mode="wb",mtime=0) as output:
         for r in records:
             output.write((json.dumps(r,ensure_ascii=False)+"\n").encode())
+    (HERE/"batch_review.json").write_text(json.dumps(batch_audit, indent=2)+"\n")
     counts = Counter((r["domain"],r["evidence_class"]) for r in records)
     report = dict(added_evidence_ids=additions,coverage={f"{d}/{c}":n for (d,c),n in sorted(counts.items())})
     (HERE/"audit.json").write_text(json.dumps(report,indent=2)+"\n")
