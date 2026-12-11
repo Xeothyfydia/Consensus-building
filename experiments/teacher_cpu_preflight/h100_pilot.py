@@ -20,7 +20,7 @@ def pilot_rows():
     return [rows[k] for k in ids]
 
 
-def main(out, rows=None):
+def main(out, rows=None, *, gpu_memory_utilization=0.85):
     from vllm import LLM, SamplingParams
 
     rows = pilot_rows() if rows is None else rows
@@ -36,7 +36,7 @@ def main(out, rows=None):
             pending.append((row, path))
     if not pending:
         return
-    model = LLM(model=MODEL, revision=REV, seed=42, gpu_memory_utilization=0.85,
+    model = LLM(model=MODEL, revision=REV, seed=42, gpu_memory_utilization=gpu_memory_utilization,
                 gdn_prefill_backend="triton",
                 max_model_len=10240, max_num_seqs=16, limit_mm_per_prompt={"image": 0, "video": 0})
     tokenizer = model.get_tokenizer()

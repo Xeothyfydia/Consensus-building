@@ -44,7 +44,7 @@ def run(output, pilot):
                 tmp = output / (name + ".tmp")
                 tmp.write_bytes(raw)
                 tmp.replace(output / name)
-        main(output, rows=rows)
+        main(output, rows=rows, gpu_memory_utilization=0.80)
 
 
 if __name__ == "__main__":
