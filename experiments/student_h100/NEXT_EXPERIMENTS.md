@@ -13,6 +13,10 @@ Snapshot following [784](job784/) and [785](job785/). Run one at a time and reco
 
 - E28 · [Blinded Codex review](e28/README.md). Higher written quality across 499 pairs. Adjustment justification remains uncertain.
 
+- E20, E30, E33 · [Calibration and teacher transfer](cpu/README.md). Student movements have little correlation with teacher movements.
+- E32 · [Consistency](cpu/E32.md). Fewer zero scores, more partial explanations.
+- E31 · [Adjustment size](cpu/E31.md). Large base departures account for most of the student advantage.
+
 ## Remaining work
 
 IDs stay fixed when priority changes. Rank 1 runs next. After each result, record the decision and re-rank the remaining work. Add a study only when it can change a decision or resolve an ambiguity in the evidence.
@@ -24,7 +28,7 @@ IDs stay fixed when priority changes. Rank 1 runs next. After each result, recor
 | 3 | E24 | Contract scope and polarity. Audit all validation contracts blind to outcomes for missing start dates and ambiguous option wording. Compare frozen vs verified pre-quote start times and explicit Yes labels separately and jointly across eligible families. Preserve old evidence with dates. Score paired Brier and contradictions. Treat the two motivating contracts as diagnostics. | CPU + inference |
 | 4 | E27 | Poll share substitution. On all eligible election rows, audit exact candidate share matches and rationale errors under natural prices. Compare unchanged prompts with a reminder distinguishing vote share from qualification or victory probability. Separate the motivating cases and report paired losses by family. | CPU + inference |
 | 5 | E19 | Prompt and target alignment. Audit the 953 changed training prompts against their original Codex targets before more SFT. Separate formatting, added evidence, removed support and contradictions. Review a stratified sample blind to outcomes, with unchanged controls. Report rates by family. | CPU + review |
-| 6 | E20 | Simple crowd control. Can a market-only calibration reproduce the student gain? Fit a single logistic recalibration on training quotes and labels with strict family exclusions. Freeze it before scoring validation. Compare with raw crowd and student, including equal-event and equal-family scores and results outside Brazil. | CPU |
+| 6 | E35 | Compare first, last and random single checkpoints per event with event and family weights. Include a displayed-quote sensitivity for direction. | CPU |
 | 7 | E21 | Fresh versus repeated evidence. Pair successive checkpoints within each event. Compare the student’s change in adjustment relative to the crowd with the teacher’s. Separate new measurements, revisions, repeated data and timeline changes. Use job 785 removal effects to check where new data help. Report first checkpoints separately. | VM CPU + review |
 | 8 | E12 | Do rationales add value? Train probability-only 2B on the same 2,061 pairs with matched controls. | H100 |
 | 9 | E04 | What is reproducible under current Codex settings? Freeze a contemporaneous single-pass control on existing packets. Record exact prompts and model information. | Codex |
@@ -46,7 +50,7 @@ IDs stay fixed when priority changes. Rank 1 runs next. After each result, recor
 
 ## Why this order
 
-E26 comes first because all six lowest responses shown in E18 involve exact endpoints. E19 checks what the student actually saw before attributing improvements to rationale supervision. E20 tests a cheap alternative explanation for performance. E21 identifies where updated evidence deserves attention. E12 moves ahead of teacher redesign because it directly tests the value of the training target. Match the requested output format across the two training arms where possible and document unavoidable differences.
+E26 comes first because all six lowest responses shown in E18 involve exact endpoints. E19 checks what the student actually saw before attributing improvements to rationale supervision. E35 checks the sensitivity of gains to repeated observations. E21 identifies where updated evidence deserves attention. E12 moves ahead of teacher redesign because it directly tests the value of the training target. Match the requested output format across the two training arms where possible and document unavoidable differences.
 
 E04–E07 form a single controlled comparison and should run consecutively. E22 addresses the missing-data marker in the prior ablation. E23 tests an interaction that the two separate job 785 experiments cannot estimate. Use E19 findings to plan any new training arms, preserving the original E12 control. E10 and E11 address secondary questions. E15–E17 stay last to protect confirmation and testing.
 
@@ -55,3 +59,8 @@ E04–E07 form a single controlled comparison and should run consecutively. E22 
 For E01 use 462 common evidence rows with the original fallback policy and intersect valid quote pairs before comparing. Resample whole families jointly for both models with 10,000 draws. Report both weights and paired intervals. Marginal intervals alone cannot test the difference. Preserve the outcome-blind stage of each new forecast and use only information available before both quote and checkpoint. Treat the GDPNow pilot and five derived Yemen rows as diagnostics. Predeclare confirmation endpoints and multiplicity handling before seeing fresh outcomes.
 
 Already completed or screened separately: original Claude evidence comparisons, 550-row Qwen run 2, explicit-Yes pilots, 27B generation, Codex student SFT, paired validation, adjustment caps and blends, family omissions, price perturbations, data removal, market momentum, category and central-bank rule screens, and the external frontier comparison. The original 27B-to-2B job skipped training after failing the validation gate. A new prompt or specialist trial does not retroactively change that decision.
+
+
+## CPU follow-ups and additional training control
+
+After the ranked CPU audits, prioritize E38 (independent family power simulation), E34 (selective forecasting using only observable inputs), E37 (teacher error propagation beyond the E33 table), then E36 (age and horizon conditional on evidence type). E39 is a separate signed-adjustment target arm after E12, using matched IDs and the same training budget. The E31 bands are exploratory and must not serve as a tuned test rule.
