@@ -12,3 +12,11 @@ Brier gain on 462 checkpoints is loss with a missing-data marker minus original 
 Both displayed quotes moved by ±5 percentage points, clipped at 0 and 1. Response is the forecast difference divided by the actual displayed difference. One denotes one-for-one movement on average. This measures sensitivity, not the fraction of reasoning attributable to prices. Base had 499 paired responses and student 498. One student raised-price response failed. Overall 2,919/2,920 new outputs parsed.
 
 The individual generations remain on the VM. Aggregate consistency checks do not reproduce inference. Validation has informed experiment design, so subsequent findings on these rows are exploratory.
+
+## Experiment 1 · Paired model comparison
+
+[VM results](paired.csv) from paired_effects.py at 530d8c3. The run reproduced job 785's marginal estimates, intervals and parse counts. Each difference is student minus base, computed before rounding. Both models use the same 498 quote pairs after excluding the missing raised-price answer, so the base response differs from summary.json. Each difference uses 10,000 paired family bootstrap draws with seed 42. All four intervals include zero. The data leave both improvement in the benefit of numerical evidence and change in quote sensitivity uncertain.
+
+## Experiment 2 · Exploratory subgroup analysis
+
+Run category_effects.py on the same VM. It verifies the four rows above, then reports matched estimates and unadjusted family bootstrap intervals for overlapping groups. A positive gain means lower Brier with the numerical data. Higher quote response means more sensitivity, with no automatic implication for accuracy. Evidence class follows the original prompt metadata. Only hard-number rows were eligible for removal. Individual families and leave-one-out estimates are descriptive. No test outcomes enter either analysis.
