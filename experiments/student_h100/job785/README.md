@@ -20,3 +20,12 @@ The individual generations remain on the VM. Aggregate consistency checks do not
 ## Experiment 2 · Exploratory subgroup analysis
 
 Run category_effects.py on the same VM. It verifies the four rows above, then reports matched estimates and unadjusted family bootstrap intervals for overlapping groups. A positive gain means lower Brier with the numerical data. Higher quote response means more sensitivity, with no automatic implication for accuracy. Evidence class follows the original prompt metadata. Only hard-number rows were eligible for removal. Individual families and leave-one-out estimates are descriptive. No test outcomes enter either analysis.
+
+[Experiment 2 results](categories.csv) transcribed from the VM run at 463a3c4 after experiment 1 verification. The intervals compare models, not each model against zero. The student's own checkpoint gain changes from +0.00180 to −0.00280 without Brazil elections. The political response difference of +0.45010 falls to approximately +0.27332 excluding 26 timeline-only rows (20 US–Iran–Israel, 6 Brazil elections), using (323 × 0.45010 − 26 × 2.46942) / 297. This excludes rows, not entire families. No interval was reported for that restriction.
+
+| Leave-one-family-out difference | Minimum (omitted) | Maximum (omitted) |
+|---|---|---|
+| Numbers, checkpoint | +0.01904 Brazil elections | +0.02944 Bank of Japan |
+| Numbers, family | +0.00570 Apple AirTag 2 | +0.02329 target:1df40c0aca5f8ad8 |
+| Quote response, checkpoint | +0.15317 Brazil elections | +0.32664 Bank of Japan |
+| Quote response, family | −0.05551 Trump Media TAE merger | +0.14922 GTA 6 release |
