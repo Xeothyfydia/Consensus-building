@@ -9,13 +9,15 @@ Snapshot following [784](job784/) and [785](job785/). Run one at a time and reco
 
 - E03 · [27B failure review](job784/E03.md). Eight repeated errors expose a missing contract start date.
 
+- E18 · [Political reversals](job785/E18.md). Extreme jumps fell from 37 to 3. All three student jumps occurred at a clipped upper quote.
+
 ## Remaining work
 
 IDs stay fixed when priority changes. Rank 1 runs next. After each result, record the decision and re-rank the remaining work. Add a study only when it can change a decision or resolve an ambiguity in the evidence.
 
 | Rank | ID | Question and comparison | Resource |
 |---:|---|---|---|
-| 1 | E18 | Political quote reversals. Trace each original/up/down triple from jobs 784 and 785. Report median response, fraction moving opposite the quote, extreme jumps and Brier contribution. Separate clipped quotes, timeline-only cases and the two dominant families. Inspect abrupt flips before interpreting the mean. | VM CPU + review |
+| 1 | E26 | Quote endpoints. First audit original and perturbed answers at exact 0 and 1 against interior quotes. Then compare 0 vs .001 and 1 vs .999 on the same eligible prompts with both models. Separate clipping, polarity and parse errors. | VM CPU then H100 |
 | 2 | E24 | Contract scope and polarity. Audit all validation contracts blind to outcomes for missing start dates and ambiguous option wording. Compare frozen vs verified pre-quote start times and explicit Yes labels separately and jointly across eligible families. Preserve old evidence with dates. Score paired Brier and contradictions. Treat the two motivating contracts as diagnostics. | CPU + inference |
 | 3 | E19 | Prompt and target alignment. Audit the 953 changed training prompts against their original Codex targets before more SFT. Separate formatting, added evidence, removed support and contradictions. Review a stratified sample blind to outcomes, with unchanged controls. Report rates by family. | CPU + review |
 | 4 | E20 | Simple crowd control. Can a market-only calibration reproduce the student gain? Fit a single logistic recalibration on training quotes and labels with strict family exclusions. Freeze it before scoring validation. Compare with raw crowd and student, including equal-event and equal-family scores and results outside Brazil. | CPU |
@@ -40,7 +42,7 @@ IDs stay fixed when priority changes. Rank 1 runs next. After each result, recor
 
 ## Why this order
 
-E18 checks whether a few extreme responses drive the political result, extending the timeline-only exclusion already included in E03. E19 checks what the student actually saw before attributing improvements to rationale supervision. E20 tests a cheap alternative explanation for performance. E21 identifies where updated evidence deserves attention. E12 moves ahead of teacher redesign because it directly tests the value of the training target. Match the requested output format across the two training arms where possible and document unavoidable differences.
+E26 comes first because all six lowest responses shown in E18 involve exact endpoints. E19 checks what the student actually saw before attributing improvements to rationale supervision. E20 tests a cheap alternative explanation for performance. E21 identifies where updated evidence deserves attention. E12 moves ahead of teacher redesign because it directly tests the value of the training target. Match the requested output format across the two training arms where possible and document unavoidable differences.
 
 E04–E07 form a single controlled comparison and should run consecutively. E22 addresses the missing-data marker in the prior ablation. E23 tests an interaction that the two separate job 785 experiments cannot estimate. Use E19 findings to plan any new training arms, preserving the original E12 control. E10 and E11 address secondary questions. E15–E17 stay last to protect confirmation and testing.
 
