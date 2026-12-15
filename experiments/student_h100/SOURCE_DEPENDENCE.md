@@ -15,3 +15,17 @@ Packet preparation verified 33 pairs with SHA256 1319eecc3d2b155fbd02353f7414511
 ## Prespecified worker amendment before generation
 
 The CLI produced no answers. Use separate Codex workers without inherited history, two workers at most concurrently. Each arm gets a separate fresh worker for each small identical batch, families in sorted order distributed round-robin over six batches of five or six. The sole instruction difference remains NOTE. Workers can only read their own isolated packet and write their own response file, no external retrieval or prior forecasts. Validate output counts, archive session IDs, assign exact prompt hashes and freeze before opening validation labels. Same scoring and exclusions. CLI medium effort and model snapshot cannot be confirmed for workers. Interaction between different questions within one batch remains possible. No pooling with other experiments.
+
+## Worker results
+
+All 66 answers parsed and were frozen at 67c69b8 before joining validation labels. Reproduce with `python -B source_workers.py score`. Each worker had a unique task path, saved as worker in each record. No platform session UUID was available. Workers received these instructions with their own directory substituted for DIR.
+
+> Read only DIR/packet.json with shell, no other resources. Answer each supplied historical forecasting prompt independently, as of its date only, no outcomes or external lookup. Write answers in order in DIR/out.json as JSON array of strings each containing exactly the two requested RATIONALE and PROBABILITY lines. Report count only.
+
+| Measure | Brier | Gain vs comparator | Paired 95% interval | Minimum gain after one omission |
+|---|---:|---:|---:|---:|
+| Dependence prompt | 0.132718 | | | |
+| Control | 0.133546 | +0.000828 | [−0.001128, +0.003923] | −0.000495 |
+| Crowd | 0.141157 | +0.008439 | [−0.000111, +0.020961] | +0.003278 |
+
+The treatment's small improvement over control reverses under one family omission. Both intervals include zero. Do not replace existing teacher rationales on this evidence. These intervals address family sampling, without accounting for variability across worker sessions.
