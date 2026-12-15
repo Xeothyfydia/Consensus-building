@@ -237,3 +237,7 @@ Of 2,071 training IDs across 428 events, 1,503 already have integrated numbers. 
 ## Batch 56
 
 106 direct context candidates across 28 House events. Run `python search.py /path/to/2024election.pdf` with the cited House Clerk PDF and Poppler. The cover publication date (end of March 10 Eastern) and PDF modification time (March 19 UTC, used as an availability proxy as in batch 55) precede both cutoffs. No aggregate appears verbatim in the corresponding prompt after comma normalization. Statewide totals for 101 district questions avoid claims about redrawn boundaries. National votes for five majority questions do not imply seat allocations. Treat as coarse prior context only, subject to review.
+
+## Batch 57
+
+Eight historical container traffic mix candidates (UNCTAD publication listing dated February 22, 2024) and five separate benchmark candidates (Anthropic announcement dated February 5, 2026). Both public dates are bounded at noon UTC the following day to handle unknown publication times anywhere on Earth. Availability uses these public release dates, without independent archival captures. Neither source measures the contract's current value. The benchmark is vendor-reported and should be withheld if only Arena scores are desired. The search script reconstructs these rows from manual transcriptions and checks the cutoffs and quoted numbers against the prompts.

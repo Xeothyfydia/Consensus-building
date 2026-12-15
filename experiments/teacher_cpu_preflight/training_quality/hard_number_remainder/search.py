@@ -47,3 +47,37 @@ def house(pdf):
 
 if __name__=='__main__':
     house(Path(sys.argv[1]))
+
+
+def context():
+    result=[]
+    for r in targets:
+        if 'Suez Canal' in r['question']:
+            e=dict(kind='hard_number',series='2023 Suez Canal traffic mix',
+                   text='UNCTAD reported around 26,000 Suez crossings in 2023, with container ships accounting for 23% of traffic by vessel count. This full-year historical mix predates much of the shipping disruption.',
+                   source_url='https://unctad.org/system/files/official-document/osginf2024d2_en.pdf',
+                   source_title='UNCTAD, Navigating troubled waters, p. 5',
+                   source_quote='In 2023, around 26,000 vessels crossed the Suez Canal. Bulk carriers accounted for 28 per cent of the total traffic, followed by oil tankers (24 per cent) and container ships (23 per cent per cent).',
+                   sha256='d7211c85a5905b7209cad1a99dbbe80727c8f37a614aa8db2960f2ba84cc2ab2',
+                   published_at_utc='2024-02-23T12:00:00Z',available_at_utc='2024-02-23T12:00:00Z',
+                   observed='2023',value=dict(approximate_vessels=26000,container_percent=23))
+            assert not re.search(r'26,?000|23 ?%|23 per cent',prompts[r['checkpoint_id']])
+        elif 'Anthropic' in r['question']:
+            e=dict(kind='hard_number',series='Anthropic-reported GDPval-AA comparison',
+                   text='Anthropic reported an approximately 144 Elo point advantage for Opus 4.6 over GPT-5.2 on GDPval-AA in February 2026. This measures knowledge work on a separate benchmark and gives no Arena rank.',
+                   source_url='https://www.anthropic.com/news/claude-opus-4-6',
+                   source_title='Anthropic, Introducing Claude Opus 4.6',
+                   source_quote='Opus 4.6 outperforms the industry’s next-best model (OpenAI’s GPT-5.2) by around 144 Elo points',
+                   published_at_utc='2026-02-06T12:00:00Z',available_at_utc='2026-02-06T12:00:00Z',
+                   observed='2026-02-05',value=dict(approximate_elo_lead=144))
+            assert '144' not in prompts[r['checkpoint_id']]
+        else:
+            continue
+        check(r,e)
+        result.append(dict(**base(r),status='direct_context_candidate',evidence=[e]))
+    assert len(result)==13
+    save('publisher_context_batch57.jsonl',result)
+    return result
+
+if __name__=='__main__':
+    context()
