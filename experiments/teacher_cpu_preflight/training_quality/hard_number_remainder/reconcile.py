@@ -41,7 +41,7 @@ def reconcile(path):
                          as_of_utc=r['as_of_utc'], crowd_observed_at_utc=m['crowd_observed_at_utc'],
                          frozen_class=r['evidence_class'], prior=[], strict_candidates=[])
     files = sorted(BASE.glob('*/*.jsonl')) + sorted((BASE/'nonpolitical_train_research').glob('*/*.jsonl'))
-    files += sorted(HERE.glob('*batch*.jsonl')) + sorted(MIX.glob('*evidence*.jsonl')) + sorted(MIX.glob('inputs*.jsonl'))
+    files += sorted(p for p in HERE.glob('*batch*.jsonl') if int(p.stem.split('batch')[-1]) <= 55) + sorted(MIX.glob('*evidence*.jsonl')) + sorted(MIX.glob('inputs*.jsonl'))
     for p in files:
         for line,r in enumerate(rows(p),1):
             ref = f'{p.relative_to(BASE.parent)}:{line}'
