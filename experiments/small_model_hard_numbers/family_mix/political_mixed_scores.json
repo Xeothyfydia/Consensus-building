@@ -1,0 +1,664 @@
+{
+  "summary": {
+    "changed": {
+      "n": 26,
+      "brier": {
+        "crowd": 0.22647547115384617,
+        "first": 0.25589282972772576,
+        "first_control": 0.22645784298388952,
+        "updated": 0.24596423789028624,
+        "updated_control": 0.2485270485163556
+      },
+      "crowd_minus_updated": [
+        -0.019488766736440066,
+        -0.0542117074848449,
+        0.0028575762824093317
+      ],
+      "first_minus_updated": [
+        0.009928591837439521,
+        -0.03855095768631396,
+        0.06089734354670791
+      ],
+      "updated_control_minus_updated": [
+        0.0025628106260693617,
+        -0.02063458292894747,
+        0.033340662755729215
+      ],
+      "crowd_minus_first": [
+        -0.029417358573879587,
+        -0.08660341783271498,
+        0.025541266067980444
+      ],
+      "first_control_minus_updated_control": [
+        -0.02206920553246608,
+        -0.05269702812890439,
+        0.0006321135638930657
+      ],
+      "crowd_minus_updated_control": [
+        -0.022051577362509428,
+        -0.05695010074130725,
+        0.0035058916121262418
+      ]
+    },
+    "political": {
+      "n": 90,
+      "brier": {
+        "crowd": 0.19585086455555556,
+        "first": 0.2181608918466431,
+        "first_control": 0.2074253622175966,
+        "updated": 0.21529263198249393,
+        "updated_control": 0.21380091048253125
+      },
+      "crowd_minus_updated": [
+        -0.019441767426938372,
+        -0.04290613671810577,
+        -0.0013747185648693742
+      ],
+      "first_minus_updated": [
+        0.0028682598641491808,
+        -0.01088611794174107,
+        0.017626339151902124
+      ],
+      "updated_control_minus_updated": [
+        -0.0014917214999626838,
+        -0.02747901121532035,
+        0.022349727406784557
+      ],
+      "crowd_minus_first": [
+        -0.022310027291087553,
+        -0.050370777618145214,
+        0.0006581801169641972
+      ],
+      "first_control_minus_updated_control": [
+        -0.0063755482649346384,
+        -0.01594033933068791,
+        0.0002228277100741687
+      ],
+      "crowd_minus_updated_control": [
+        -0.01795004592697569,
+        -0.03935584746674238,
+        -0.001067185098148793
+      ]
+    },
+    "political_category_weighted": {
+      "n": 90,
+      "brier": {
+        "crowd": 0.19172225077034366,
+        "first": 0.21472296489522189,
+        "first_control": 0.20400452722780402,
+        "updated": 0.2119760694758922,
+        "updated_control": 0.21011030744094342
+      },
+      "crowd_minus_updated": [
+        -0.020253818705548543,
+        -0.044902747930048045,
+        -0.0006080607765246538
+      ],
+      "first_minus_updated": [
+        0.0027468954193296813,
+        -0.01097965242000518,
+        0.016155949399469738
+      ],
+      "updated_control_minus_updated": [
+        -0.001865762034948787,
+        -0.02779980195684219,
+        0.02236027879449829
+      ],
+      "crowd_minus_first": [
+        -0.023000714124878224,
+        -0.050322161256252954,
+        0.0012698274139617003
+      ],
+      "first_control_minus_updated_control": [
+        -0.0061057802131394,
+        -0.01485685609189234,
+        0.00012403224212498732
+      ],
+      "crowd_minus_updated_control": [
+        -0.018388056670599756,
+        -0.03939422607556405,
+        -0.001325916561656544
+      ]
+    },
+    "overall": {
+      "n": 252,
+      "brier": {
+        "crowd": 0.18700065611111108,
+        "first": 0.19669381481174195,
+        "first_control": 0.19537905153724444,
+        "updated": 0.19566943628883152,
+        "updated_control": 0.19765603306043533
+      },
+      "crowd_minus_updated": [
+        -0.008668780177720437,
+        -0.021662052003451455,
+        0.0024507094914644014
+      ],
+      "first_minus_updated": [
+        0.0010243785229104296,
+        -0.004036958570276528,
+        0.00597233094637046
+      ],
+      "updated_control_minus_updated": [
+        0.0019865967716038158,
+        -0.009978770954685126,
+        0.013663844756032897
+      ],
+      "crowd_minus_first": [
+        -0.009693158700630866,
+        -0.02320586900941402,
+        0.0025850657362957987
+      ],
+      "first_control_minus_updated_control": [
+        -0.0022769815231908908,
+        -0.00556486958462528,
+        0.00010694824455449205
+      ],
+      "crowd_minus_updated_control": [
+        -0.010655376949324252,
+        -0.020211233005957396,
+        -0.0021676568209862417
+      ]
+    },
+    "overall_category_weighted": {
+      "n": 252,
+      "brier": {
+        "crowd": 0.18430087529156292,
+        "first": 0.19468201268065136,
+        "first_control": 0.19272582798337676,
+        "updated": 0.1937243630403953,
+        "updated_control": 0.1948544850059373
+      },
+      "crowd_minus_updated": [
+        -0.009423487748832393,
+        -0.02303547613228476,
+        0.002366633048437183
+      ],
+      "first_minus_updated": [
+        0.0009576496402560475,
+        -0.003832694944557141,
+        0.005586733055710572
+      ],
+      "updated_control_minus_updated": [
+        0.0011301219655419914,
+        -0.011393319614081401,
+        0.013053424262987584
+      ],
+      "crowd_minus_first": [
+        -0.01038113738908844,
+        -0.024906565233136745,
+        0.0025188843141748787
+      ],
+      "first_control_minus_updated_control": [
+        -0.002128657022560543,
+        -0.005104785366617923,
+        0.0001049285296439898
+      ],
+      "crowd_minus_updated_control": [
+        -0.010553609714374385,
+        -0.020047193222628778,
+        -0.001844409481080151
+      ]
+    },
+    "first_population": {
+      "target_checkpoints": {
+        "political": 1868,
+        "nonpolitical": 1145
+      },
+      "brier": {
+        "crowd": 0.11389611597958385,
+        "with_hn": 0.12634111812671178,
+        "no_hn": 0.11561088974431472
+      },
+      "with_hn_minus_crowd": {
+        "diff": 0.012445002147127932,
+        "ci95": [
+          0.0002463411193510829,
+          0.02291172116288794
+        ]
+      },
+      "no_hn_minus_crowd": {
+        "diff": 0.0017147737647308647,
+        "ci95": [
+          -0.0034953507993247973,
+          0.008362580826810843
+        ]
+      },
+      "with_hn_minus_no_hn": {
+        "diff": 0.010730228382397067,
+        "ci95": [
+          -0.002377947400137186,
+          0.02043438206127698
+        ]
+      }
+    },
+    "updated_population": {
+      "target_checkpoints": {
+        "political": 1868,
+        "nonpolitical": 1145
+      },
+      "brier": {
+        "crowd": 0.11389611597958385,
+        "with_hn": 0.1200908267340034,
+        "no_hn": 0.11859396575013165
+      },
+      "with_hn_minus_crowd": {
+        "diff": 0.006194710754419547,
+        "ci95": [
+          -0.0017164678695502373,
+          0.01799827198806626
+        ]
+      },
+      "no_hn_minus_crowd": {
+        "diff": 0.004697849770547796,
+        "ci95": [
+          -0.0008780646120632583,
+          0.013634659469402372
+        ]
+      },
+      "with_hn_minus_no_hn": {
+        "diff": 0.0014968609838717506,
+        "ci95": [
+          -0.007802917015805151,
+          0.013348694919562582
+        ]
+      }
+    },
+    "changed_volume": {
+      "n": 26,
+      "represented_volume": 995,
+      "brier": {
+        "crowd": 0.041834608040201,
+        "first": 0.06231315300069553,
+        "first_control": 0.04081701545487254,
+        "updated": 0.043984185093218726,
+        "updated_control": 0.049564880304816726
+      },
+      "crowd_minus_updated": [
+        -0.002149577053017729,
+        -0.030132900785533517,
+        0.0006569403655681273
+      ],
+      "first_minus_updated": [
+        0.018328967907476804,
+        -0.048904255816543805,
+        0.06536530222936324
+      ],
+      "updated_control_minus_updated": [
+        0.005580695211598,
+        -0.012202652905788054,
+        0.045677531189842135
+      ],
+      "crowd_minus_first": [
+        -0.020478544960494532,
+        -0.08427409552205571,
+        0.03914452463816769
+      ],
+      "first_control_minus_updated_control": [
+        -0.008747864849944186,
+        -0.0656879454332867,
+        -0.0031930559161171823
+      ],
+      "crowd_minus_updated_control": [
+        -0.0077302722646157285,
+        -0.06162400618113561,
+        0.0019128109063187317
+      ]
+    },
+    "political_volume": {
+      "n": 90,
+      "represented_volume": 1809,
+      "brier": {
+        "crowd": 0.077339989076838,
+        "first": 0.09333312846656285,
+        "first_control": 0.07746265710055228,
+        "updated": 0.08325168951247805,
+        "updated_control": 0.08227422455533086
+      },
+      "crowd_minus_updated": [
+        -0.005911700435640044,
+        -0.022869876107291662,
+        0.0008743291129433085
+      ],
+      "first_minus_updated": [
+        0.010081438954084795,
+        -0.00816483165340415,
+        0.018520371861802203
+      ],
+      "updated_control_minus_updated": [
+        -0.0009774649571471922,
+        -0.018198563351484412,
+        0.009912990865930215
+      ],
+      "crowd_minus_first": [
+        -0.01599313938972484,
+        -0.030287229606400352,
+        0.0011127902232848858
+      ],
+      "first_control_minus_updated_control": [
+        -0.004811567454778579,
+        -0.012671330197135467,
+        -0.00038971093008029564
+      ],
+      "crowd_minus_updated_control": [
+        -0.004934235478492852,
+        -0.01793534473087315,
+        0.0029523719944048576
+      ]
+    }
+  },
+  "changed": [
+    {
+      "id": "polymarket:0xedf3aa42045445f9707410a44ed2c37019dbe7d71e19a40733f0ca6829814dd0@20260622",
+      "family": "bannon-conviction-2026",
+      "category": "companies_tech",
+      "changed": true,
+      "y": 0.0,
+      "crowd": 0.185,
+      "first": 0.185,
+      "first_control": 0.185,
+      "updated": 0.185,
+      "updated_control": 0.185
+    },
+    {
+      "id": "polymarket:0x090297e9749a22d41c5c6d2572cc7a15b283fdce882d62b7172a1456ed68200c@20260303",
+      "family": "cyprus-legislative-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1.0,
+      "crowd": 0.585,
+      "first": 0.5,
+      "first_control": 0.5527252583454457,
+      "updated": 0.494999499899975,
+      "updated_control": 0.585
+    },
+    {
+      "id": "polymarket:0xa7433b1847c5a6b04a64a42cc02082fb87a031a46640130cacf3e644493902cf@20260313",
+      "family": "farrer-by-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 0.0,
+      "crowd": 0.39,
+      "first": 0.39,
+      "first_control": 0.39,
+      "updated": 0.3158386600136968,
+      "updated_control": 0.39
+    },
+    {
+      "id": "kalshi:KXFLPROPERTYTAX-26NOV03@20260904",
+      "family": "florida-property-tax-amendment-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.225,
+      "first": 0.22500000000000003,
+      "first_control": 0.22500000000000003,
+      "updated": 0.22500000000000003,
+      "updated_control": 0.23241563994845274
+    },
+    {
+      "id": "polymarket:0x9c1cac166616ca0b8d6117223aa9b2fb6e60d9190cd5261245c329e471ef459b@20260308",
+      "family": "france-municipal-elections-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1.0,
+      "crowd": 0.0915,
+      "first": 0.36486880879506434,
+      "first_control": 0.09099999999999998,
+      "updated": 0.09099999999999998,
+      "updated_control": 0.09099999999999998
+    },
+    {
+      "id": "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e@20260828",
+      "family": "german-elections-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.74,
+      "first": 0.74,
+      "first_control": 0.74,
+      "updated": 0.74,
+      "updated_control": 0.74
+    },
+    {
+      "id": "polymarket:0x1480b819d03d4b6388d70e848b0384adf38c38d955cb783cdbcf6d4a436dee14@20260324",
+      "family": "hungary-parliamentary-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1.0,
+      "crowd": 0.625,
+      "first": 0.21234752101072424,
+      "first_control": 0.5650595611101169,
+      "updated": 0.5880107951430219,
+      "updated_control": 0.30086136539192054
+    },
+    {
+      "id": "kalshi:KXJOHANNESBURGMAYOR-26DEC31-HMAS@20261015",
+      "family": "johannesburg-mayor-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.015,
+      "first": 0.015000000000000005,
+      "first_control": 0.015000000000000005,
+      "updated": 0.015000000000000005,
+      "updated_control": 0.015000000000000005
+    },
+    {
+      "id": "kalshi:KXMDQUESTION3-26NOV03@20261015",
+      "family": "maryland-question-3-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.7,
+      "first": 0.3244997998398398,
+      "first_control": 0.5285014011211212,
+      "updated": 0.31394275559701884,
+      "updated_control": 0.41986841535706637
+    },
+    {
+      "id": "kalshi:KXMTCOURT-26-AEDD@20261003",
+      "family": "montana-supreme-court-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.5,
+      "first": 0.5,
+      "first_control": 0.5,
+      "updated": 0.5,
+      "updated_control": 0.5
+    },
+    {
+      "id": "kalshi:KXNCCOURT-26-AEAR@20260909",
+      "family": "north-carolina-supreme-court-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.79,
+      "first": 0.6155982430817247,
+      "first_control": 0.7255144381607027,
+      "updated": 0.7255144381607027,
+      "updated_control": 0.7387243001129747
+    },
+    {
+      "id": "polymarket:0x64d6a172e63a085198fcd8032da984cc42398e21d8984eaf4813ce6e3f0469a6@20260312",
+      "family": "slovenia-parliamentary-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 0.0,
+      "crowd": 0.865,
+      "first": 0.8529391049398605,
+      "first_control": 0.7316377676400933,
+      "updated": 0.8529391049398605,
+      "updated_control": 0.8475168060597673
+    },
+    {
+      "id": "kalshi:KXSPAINPARLI-27-PP@20260830",
+      "family": "spain-general-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.815,
+      "first": 0.815,
+      "first_control": 0.7888081043106787,
+      "updated": 0.7701525778847624,
+      "updated_control": 0.815
+    },
+    {
+      "id": "polymarket:0xe5acfef8707df2e25a99a6e4d9568d033fa063b006022f68375ab3bbcf376818@20260403",
+      "family": "sweden-elections-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.89,
+      "first": 0.5596610447677117,
+      "first_control": 0.7769713264267801,
+      "updated": 0.702415261191928,
+      "updated_control": 0.764375573394978
+    },
+    {
+      "id": "kalshi:KXTAICHUNGMAYOR-26NOV28-HHCH@20261016",
+      "family": "taiwan-local-elections-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.27,
+      "first": 0.27,
+      "first_control": 0.27,
+      "updated": 0.27,
+      "updated_control": 0.27
+    },
+    {
+      "id": "polymarket:0x619165fe3568255c0a048d9350b5011c19f17bcec0474e867a1a983e6411ceff@20260716",
+      "family": "target:1df40c0aca5f8ad8",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.9855,
+      "first": 0.986,
+      "first_control": 0.986,
+      "updated": 0.986,
+      "updated_control": 0.986
+    },
+    {
+      "id": "polymarket:0x16c63b7cc37f012b9f59ee164ec03877914c701d06d48291ae8d6fc08a088b0d@20261015",
+      "family": "target:6b0dbca54468770d",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.615,
+      "first": 0.615,
+      "first_control": 0.615,
+      "updated": 0.615,
+      "updated_control": 0.615
+    },
+    {
+      "id": "polymarket:0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62@20260424",
+      "family": "target:6bfba2ec38a5313c",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.645,
+      "first": 0.6783628526650789,
+      "first_control": 0.645,
+      "updated": 0.645,
+      "updated_control": 0.645
+    },
+    {
+      "id": "polymarket:0x5418339990df624d3dab616d24b999b1b2adc81d5188c3291c4abcba3edd3e52@20260825",
+      "family": "target:d5a13a03856cde6d",
+      "category": "elections",
+      "changed": true,
+      "y": 0,
+      "crowd": 0.4455,
+      "first": 0.44599999999999995,
+      "first_control": 0.34940400140269556,
+      "updated": 0.39700920329734324,
+      "updated_control": 0.38099932290789984
+    },
+    {
+      "id": "kalshi:KXCBDECISIONEU-26OCT29-H25@20261021",
+      "family": "target:eaf87bf16da1d36d",
+      "category": "central_banks",
+      "changed": true,
+      "y": 0,
+      "crowd": 0.035,
+      "first": 0.035,
+      "first_control": 0.035,
+      "updated": 0.035,
+      "updated_control": 0.035
+    },
+    {
+      "id": "polymarket:0xef720745be0a15b63c392854dacae4227a9deafe11fdf6afe79bdf45754dd10a@20260505",
+      "family": "target:f7f5a115ada9824e",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.93,
+      "first": 0.93,
+      "first_control": 0.93,
+      "updated": 0.93,
+      "updated_control": 0.93
+    },
+    {
+      "id": "manifold:UynZghygcA@20260413",
+      "family": "target:fa146f0856c841de",
+      "category": "elections",
+      "changed": true,
+      "y": 0,
+      "crowd": 0.268,
+      "first": 0.268,
+      "first_control": 0.268,
+      "updated": 0.268,
+      "updated_control": 0.268
+    },
+    {
+      "id": "polymarket:0x76571df48d488671ae04d6aa0610c11ebc51018cefd850ea8a9d523c150745cc@20260404",
+      "family": "trump-impeachment-2026",
+      "category": "government_politics",
+      "changed": true,
+      "y": 0.0,
+      "crowd": 0.0505,
+      "first": 0.051000000000000004,
+      "first_control": 0.051000000000000004,
+      "updated": 0.051000000000000004,
+      "updated_control": 0.051000000000000004
+    },
+    {
+      "id": "polymarket:0x707dd8bd283b72a13ec9cf79b18b6238744a9250a8e5e18d9cab9dbbe55db8b2@20261015",
+      "family": "us-midterms-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.9645,
+      "first": 0.8530499496195217,
+      "first_control": 0.9649999999999999,
+      "updated": 0.9649999999999999,
+      "updated_control": 0.9259233129418661
+    },
+    {
+      "id": "polymarket:0xd73237bb27cdc455578e9a0788c358bd79609d394f43a270bde10cde4788105f@20260422",
+      "family": "us-scotus-2026",
+      "category": "government_politics",
+      "changed": true,
+      "y": 0,
+      "crowd": 0.81,
+      "first": 0.81,
+      "first_control": 0.81,
+      "updated": 0.81,
+      "updated_control": 0.81
+    },
+    {
+      "id": "kalshi:KXVICTORIANSTATE-26NOV28-LIB@20261114",
+      "family": "victoria-state-election-2026",
+      "category": "elections",
+      "changed": true,
+      "y": 1,
+      "crowd": 0.945,
+      "first": 0.9450000000000001,
+      "first_control": 0.9450000000000001,
+      "updated": 0.9379217328745703,
+      "updated_control": 0.9401954200115584
+    }
+  ]
+}
