@@ -21,7 +21,7 @@ Snapshot following [784](job784/) and [785](job785/). Run one at a time and reco
 - E35 · [Single-checkpoint sensitivity](cpu/E35.md). Timing and family weights matter.
 - E38 · [Independent family power scenarios](cpu/E38.md).
 
-- [E40, E27, E19B](validation_dec15/) · Jobs 827–829. Keep the crowd quote, original instructions and current adapter. Retrieve omitted robustness checks first.
+- [E40, E27, E19B](validation_dec15/) · Jobs 827–829. Keep the crowd quote, original instructions and current adapter. Robustness checks complete. E19B checkpoint gains vanish outside Brazil. E12 is next.
 - [E11](https://github.com/Xeothyfydia/Consensus-building/commit/0ab67ea) · Political 9B rerun complete. No clear benefit over the no-numbers control.
 - [E28B](e28/E28B.md) and [objective checks](e28/QUANTITATIVE.md) · Judge disagreement persists. E28C is available as an independent sensitivity check.
 

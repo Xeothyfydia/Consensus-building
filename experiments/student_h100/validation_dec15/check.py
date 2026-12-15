@@ -9,10 +9,19 @@ def check(interval, gain):
 
 for experiment in ['E40','E27','E19B']:
     report = json.loads(Path(__file__).with_name(experiment+'.json').read_text())
+    special = dict(low=66,high=18,motivating=3,other_upper=15)
+    if experiment=='E27':
+        for group,n in special.items():
+            assert report[group]['n']==report[group]['common']==n
+        for arm in report['parsed']['natural']:
+            for metric in ['jumps_50pp','mean_abs_pp']:
+                def total(k):
+                    return report[k][metric][arm]*(special[k] if metric=='mean_abs_pp' else 1)
+                assert isclose(total('high'),total('motivating')+total('other_upper'))
     for group,g in report.items():
-        if group=='parsed':
+        if group=='parsed' or group in special:
             continue
-        assert g['n']==dict(political=323,nonpolitical=176).get(group,499)
+        assert g['n']==dict(political=323,nonpolitical=176,extreme=141,without_brazil=334,exclude_indirect=493).get(group,499)
         if experiment=='E19B':
             assert g['complete_only']==g['crowd_fallback']
         for mode in ['checkpoint','family']:
