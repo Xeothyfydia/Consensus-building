@@ -1,4 +1,4 @@
-# Ordered experiment queue · 14 December 2026
+# Ordered experiment queue · 15 December 2026
 
 Snapshot following [784](job784/) and [785](job785/). Run one at a time and record each decision. Separate validation exploration from confirmation. Retain the original forecasts, splits, adapter and frozen follow-up. No new job was submitted with this queue.
 
@@ -21,13 +21,10 @@ Snapshot following [784](job784/) and [785](job785/). Run one at a time and reco
 - E35 · [Single-checkpoint sensitivity](cpu/E35.md). Timing and family weights matter.
 - E38 · [Independent family power scenarios](cpu/E38.md).
 
-## Submitted on the VM
+- [E40, E27, E19B](validation_dec15/) · Jobs 827–829. Keep the crowd quote, original instructions and current adapter. Retrieve omitted robustness checks first.
+- [E11](https://github.com/Xeothyfydia/Consensus-building/commit/0ab67ea) · Political 9B rerun complete. No clear benefit over the no-numbers control.
+- [E28B](e28/E28B.md) and [objective checks](e28/QUANTITATIVE.md) · Judge disagreement persists. E28C is available as an independent sensitivity check.
 
-- [E40](E40.md) job 827 and [E27](E27.md) job 828 await results. Preserve their frozen designs.
-
-## Prepared
-
-- [E19B](e19b/README.md) replaces 172 stale targets. Train two students on identical full-precision prices before attributing a change to target quality. GPU comparison pending.
 - [E21 paired removal](cpu/E21.md) completed on the VM. The student gain on new measurements is concentrated in Brazil elections.
 
 ## Remaining work
@@ -36,10 +33,10 @@ IDs stay fixed when priority changes. Rank 1 runs next. After each result, recor
 
 | Rank | ID | Question and comparison | Resource |
 |---:|---|---|---|
-| 1 | E29 | [48 blinded pairs ready](e29/README.md). Independent human agreement. Freeze a stratified sample of families, domains and holds versus moves. Two raters independently score randomized answers before seeing Codex judgments. Report ordinal agreement and paired effects, especially adjustment justification and probability consistency. | Human + CPU |
+| 1 | E12 | Do rationales add value? Train probability-only 2B on the same 2,061 pairs with matched controls. | H100 |
 | 2 | E24 | [Screen ready](cpu/E24.md). Inference pending. Contract scope and polarity. Audit all validation contracts blind to outcomes for missing start dates and ambiguous option wording. Compare frozen vs verified pre-quote start times and explicit Yes labels separately and jointly across eligible families. Preserve old evidence with dates. Score paired Brier and contradictions. Treat the two motivating contracts as diagnostics. | CPU + inference |
 | 3 | E19 | [Audit ready](cpu/E19.md). Review remaining flagged claims beyond E19B. Prompt and target alignment. Audit the 953 changed training prompts against their original Codex targets before more SFT. Separate formatting, added evidence, removed support and contradictions. Review a stratified sample blind to outcomes, with unchanged controls. Report rates by family. | CPU + review |
-| 4 | E12 | Do rationales add value? Train probability-only 2B on the same 2,061 pairs with matched controls. | H100 |
+| 4 | E29 | [48 blinded pairs ready](e29/README.md). Independent human agreement. Freeze a stratified sample of families, domains and holds versus moves. Two raters independently score randomized answers before seeing Codex judgments. Report ordinal agreement and paired effects, especially adjustment justification and probability consistency. | Human + CPU |
 | 5 | E04 | What is reproducible under current Codex settings? Freeze a contemporaneous single-pass control on existing packets. Record exact prompts and model information. | Codex |
 | 6 | E05 | V2 prompt only. Hide both prices, assess the settlement metric, contrary evidence and changes since the last checkpoint, then reveal the quote and check whether the signal is already priced. | Codex |
 | 7 | E06 | V3 evidence only. Audit target-period nowcasts, first-release uncertainty and comparable data. Pilot GDPNow on eight candidate US GDP rows against the same-ID control. Extend to independent families. | CPU + Codex |
@@ -52,18 +49,17 @@ IDs stay fixed when priority changes. Rank 1 runs next. After each result, recor
 | 14 | E13 | Does family-balanced sampling improve generalisation? Hold teacher, training budget and model fixed. | H100 |
 | 15 | E14 | Does explicit numerical reasoning or category-specific supervision transfer? Compare each with ordinary rationale SFT. | Codex + H100 |
 | 16 | E10 | Does a 27B specialist add value? Independently check GDP selection and the 25% blend against crowd and Codex before considering selective targets. Original 27B student remains gated. | CPU first |
-| 17 | E11 | Finish the interrupted 26-checkpoint political 9B follow-up. Verify recovery and compare against original same-ID 9B and crowd. | Kaggle GPUs |
-| 18 | E15 | Confirm the selected teacher on independent families reserved for confirmation, separate from final testing. Require paired improvement over Codex and crowd under both weights and check family influence. | Codex + CPU |
-| 19 | E16 | Only if qualified, regenerate aligned teacher rationales and train a replacement 2B. Repeat paired validation, removal and price sensitivity. | Codex + H100 |
-| 20 | E17 | Freeze decisions and evaluate once on untouched test data. Report the new independent extension separately. | H100 + CPU |
+| 17 | E15 | Confirm the selected teacher on independent families reserved for confirmation, separate from final testing. Require paired improvement over Codex and crowd under both weights and check family influence. | Codex + CPU |
+| 18 | E16 | Only if qualified, regenerate aligned teacher rationales and train a replacement 2B. Repeat paired validation, removal and price sensitivity. | Codex + H100 |
+| 19 | E17 | Freeze decisions and evaluate once on untouched test data. Report the new independent extension separately. | H100 + CPU |
 
 ## Why this order
 
-E19B is ready for the next matched training comparison. E19 checks what the student actually saw before attributing improvements to rationale supervision. E35 checks the sensitivity of gains to repeated observations. E21 identifies where updated evidence deserves attention. E12 moves ahead of teacher redesign because it directly tests the value of the training target. Match the requested output format across the two training arms where possible and document unavoidable differences.
+Use the E19B full-precision control as the reference for E12. E19 checks what the student actually saw before attributing improvements to rationale supervision. E35 checks the sensitivity of gains to repeated observations. E21 identifies where updated evidence deserves attention. E12 moves ahead of teacher redesign because it directly tests the value of the training target. Match the requested output format across the two training arms where possible and document unavoidable differences.
 
 E04–E07 form a single controlled comparison and should run consecutively. E22 addresses the missing-data marker in the prior ablation. E23 tests an interaction that the two separate job 785 experiments cannot estimate. Use E19 findings to plan any new training arms, preserving the original E12 control. E10 and E11 address secondary questions. E15–E17 stay last to protect confirmation and testing.
 
-## E40 paired crowd baseline
+## E40 paired crowd baseline (completed protocol)
 
 Job 785 changed the quote but always showed one. E40 tests whether access to it helps. Run both frozen 2B models on the same 499 validation checkpoints in two new conditions each (1,996 forecasts). Use identical neutral instructions, evidence, dates, decoding and output format. Remove instructions to retain or adjust the crowd forecast in both arms. Use one field containing either the contemporaneous Yes probability or an unavailable marker. Audit repeated target quotes, complements and prior target prices in the packet before inference. Preserve independent numerical evidence in both arms. Freeze prompt diffs and report any unresolved leaks separately.
 
