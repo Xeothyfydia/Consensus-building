@@ -241,3 +241,11 @@ Of 2,071 training IDs across 428 events, 1,503 already have integrated numbers. 
 ## Batch 57
 
 Eight historical container traffic mix candidates (UNCTAD publication listing dated February 22, 2024) and five separate benchmark candidates (Anthropic announcement dated February 5, 2026). Both public dates are bounded at noon UTC the following day to handle unknown publication times anywhere on Earth. Availability uses these public release dates, without independent archival captures. Neither source measures the contract's current value. The benchmark is vendor-reported and should be withheld if only Arena scores are desired. The search script reconstructs these rows from manual transcriptions and checks the cutoffs and quoted numbers against the prompts.
+
+## Batch 58 and post-search index
+
+Rebuild batches 56–58 with `python search.py /path/to/2024election.pdf /path/to/c71f235/training_data/multi_checkpoint_v1/full/timelines.jsonl` after running reconcile.py. The search scans same-event archive entries published strictly before both bounds for the 99 remaining checkpoints, using the listed case-insensitive regex and at least one digit. It compares against the exact rendered prompt and logs all outside-prompt matching entry IDs. 74 had no such matches and 25 had matches screened out after review. This is an archive search, not exhaustive web coverage. Preserve prior withholds including Bolojan's resolution boundary.
+
+Of these 99, 22 have separate derived features, never new direct evidence. Poll differences use one visible named Republican primary survey per checkpoint (most recently archived qualifying row, not necessarily most recent fieldwork). Elapsed UTC calendar days are measured to the quote date, without assuming continued service or a pending case. The 77 others have no proposed additions from this search.
+
+Join post_search.jsonl to reconciliation.jsonl by checkpoint_id for all 2,071 training IDs. 1,503 integrated, 350 prior batches 1–55 candidates, 119 additional direct context candidates and 99 without a fresh direct candidate. Candidate totals are research leads, not a revised coverage claim. No frozen inputs, labels, model outputs or split assignments changed.
