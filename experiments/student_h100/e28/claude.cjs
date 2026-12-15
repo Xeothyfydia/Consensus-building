@@ -147,4 +147,5 @@ async function main(){
  if(!fs.existsSync(target))save(target,await api(path+'/results',null,true))
  console.log('Validated',Object.keys(completed(part)).length,'ratings in',target)
 }
-main().catch(e=>{console.error(e.message);process.exitCode=1})
+module.exports={rows,requests,digest,analyze}
+if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1})
