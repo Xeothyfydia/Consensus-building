@@ -1,0 +1,9 @@
+# Source dependence pilot
+
+Question: does discounting repeated mentions of a single observation improve Codex forecasts? A measurement may appear in the timeline, as a data point and in a derived comparison. Repetition could be mistaken for independent corroboration. We test one instruction without removing facts or hiding the price.
+
+Freeze one validation checkpoint per family by minimum SHA256 of dependence-v1/ followed by ID. Include families even if no repetitions occur. The sample targets average family performance at one checkpoint per family. It cannot estimate checkpoint-weighted performance across all 499. No test data. Use both exact crowd mentions and the frozen job 784 messages. The sole intervention inserts NOTE in source_dependence.py before the output instructions. Both arms use the same Codex CLI, medium effort, one fresh ephemeral thread per forecast and no tools. Hash determines order per ID. No imputation. Freeze all 66 responses before opening validation labels.
+
+Primary gain is control Brier minus intervention Brier. Secondary comparison is crowd minus intervention. Paired bootstrap whole families 10,000 times with seed 42. One checkpoint per family gives identical checkpoint and equal-family weights. Inspect minimum leave-one-out gains. A positive lower bound for both and positive gains under every single omission justify only independent confirmation, never automatic replacement. Model recollection, prior validation exploration and limited power remain. Original Codex invocation settings are unknown so the matched control is a new baseline.
+
+Run from experiments/student_h100 with Python 3.10+ and NumPy. Run python -B source_dependence.py to verify packets without labels. With authenticated CLI use python -B source_dependence.py --model gpt-5.4 --out "$HOME/source-dependence-v1". One process only. The alias cannot guarantee the underlying snapshot.
