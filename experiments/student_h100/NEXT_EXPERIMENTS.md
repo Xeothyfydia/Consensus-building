@@ -33,7 +33,7 @@ IDs stay fixed when priority changes. Rank 1 runs next. After each result, recor
 
 | Rank | ID | Question and comparison | Resource |
 |---:|---|---|---|
-| 1 | E12 | Do rationales add value? Train probability-only 2B on the same 2,061 pairs with matched controls. | H100 |
+| 1 | E12 | [Ready for Slurm](e12/README.md). Do rationales add value? Train probability-only 2B on the same 2,061 pairs with matched controls. | H100 |
 | 2 | E24 | [Screen ready](cpu/E24.md). Inference pending. Contract scope and polarity. Audit all validation contracts blind to outcomes for missing start dates and ambiguous option wording. Compare frozen vs verified pre-quote start times and explicit Yes labels separately and jointly across eligible families. Preserve old evidence with dates. Score paired Brier and contradictions. Treat the two motivating contracts as diagnostics. | CPU + inference |
 | 3 | E19 | [Audit ready](cpu/E19.md). Review remaining flagged claims beyond E19B. Prompt and target alignment. Audit the 953 changed training prompts against their original Codex targets before more SFT. Separate formatting, added evidence, removed support and contradictions. Review a stratified sample blind to outcomes, with unchanged controls. Report rates by family. | CPU + review |
 | 4 | E29 | [48 blinded pairs ready](e29/README.md). Independent human agreement. Freeze a stratified sample of families, domains and holds versus moves. Two raters independently score randomized answers before seeing Codex judgments. Report ordinal agreement and paired effects, especially adjustment justification and probability consistency. | Human + CPU |
