@@ -72,7 +72,7 @@ def run(args):
     manifest.write_text(fingerprint+"\n")
     if (out/"complete").exists():
         return
-    set_seed(42)
+    set_seed(getattr(args,"seed",42))
     tok = AutoTokenizer.from_pretrained(MODEL,revision=REV)
     items = []
     for msgs,target in examples:
@@ -87,7 +87,7 @@ def run(args):
     config = TrainingArguments(output_dir=str(out),num_train_epochs=3,per_device_train_batch_size=2,
         gradient_accumulation_steps=8,learning_rate=1e-4,weight_decay=0,bf16=True,
         gradient_checkpointing=True,gradient_checkpointing_kwargs={"use_reentrant":False},
-        save_strategy="steps",save_steps=25,save_total_limit=3,logging_steps=10,report_to="none",seed=42)
+        save_strategy="steps",save_steps=25,save_total_limit=3,logging_steps=10,report_to="none",seed=getattr(args,"seed",42))
     trainer = Trainer(model=model,args=config,train_dataset=items,
         data_collator=DataCollatorForSeq2Seq(tok,pad_to_multiple_of=8))
     checkpoints = [p for p in out.glob("checkpoint-*") if all((p/f).is_file() for f in

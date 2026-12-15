@@ -1,0 +1,10 @@
+# Overnight 2B validation studies
+
+Run bash experiments/student_h100/overnight/submit.sh from this checkout with FORECAST_SCRATCH pointing to the original H100 scratch folder. Requires existing E19B control and E12 predictions in ~/forecast-results, cached 2B snapshot and student-venv. CPU preflight checks each requested arm. Each job gets one GPU for at most four hours. The array permits one running task, in scheduler order, after the user's active 880 and 888 finish regardless of exit status. No automatic requeue. Run the same script again after the array exits to resume unfinished tasks from complete training checkpoints every 25 steps and saved validation batches. Keep the worktree and scratch intact.
+
+All tasks use the original 2,061 training examples, 499 full-precision validation inputs, LoRA settings, three epochs and 387 steps. No test or fresh teacher records. Outputs go to ~/forecast-results/overnight-2b-v1/<arm> including adapter, predictions and scores. Scratch training files go under FORECAST_SCRATCH/overnight-2b-v1.
+
+* Task 0, e39, seed 42. Replace E12's absolute probability target with signed teacher minus crowd in probability units. Only the requested output line changes. Require signed decimal, EOS and valid reconstructed probability. The raw validation cache uses the original absolute parser, so use predictions.json for decoded adjustments. Primary gain is E12 probability-only loss minus E39 loss.
+* Tasks 1 and 2, rationale and probability, seed 137. Repeat E19B control and E12. Per-arm scores compare against the original rationale control at seed 42. The main paired-seed137.json compares the two new arms directly after both complete. Positive gain favors probability-only. Compare its direction to the original seed 42 gain of +0.001221. Two seeds are insufficient to estimate training variance precisely.
+
+Primary metric is checkpoint Brier with crowd fallback. Report parse counts, complete cases, family means, domains and excluding Brazil. Whole-family paired bootstrap intervals use 10,000 draws and seed 42. Validation is exploratory and reused. Run python test_cpu.py in this directory for local checks.
