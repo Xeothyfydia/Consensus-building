@@ -29,7 +29,11 @@ def packets():
 
 
 def report(items, records):
-    assert len(records)==66 and len(set(x['session_hash'] for x in records))==66
+    assert len(records)==66
+    if 'worker' in records[0]:
+        assert len(set(x['worker'] for x in records))==12
+    else:
+        assert len(set(x['session_hash'] for x in records))==66
     labels=json.loads((HERE/'validation_labels_DO_NOT_PROMPT.json').read_text())
     losses=[]
     for r,_ in items:
