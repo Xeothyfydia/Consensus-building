@@ -11,3 +11,7 @@ Run from experiments/student_h100 with Python 3.10+ and NumPy. Run python -B sou
 ## Hosted execution status
 
 Packet preparation verified 33 pairs with SHA256 1319eecc3d2b155fbd02353f741451159bcc1534901d40535d911ef203f065cf. The first call stopped before any model output with "Error: failed to initialize in-process app-server client: Read-only file system (os error 30)". The default CLI home reports a ChatGPT login but is read-only. An isolated writable CLI home returned "Not logged in". No authentication files were transferred. No forecast, label join or Brier comparison occurred. Resume in an authenticated writable CLI environment. No evidence yet warrants changing the teacher targets.
+
+## Prespecified worker amendment before generation
+
+The CLI produced no answers. Use separate Codex workers without inherited history, two workers at most concurrently. Each arm gets a separate fresh worker for each small identical batch, families in sorted order distributed round-robin over six batches of five or six. The sole instruction difference remains NOTE. Workers can only read their own isolated packet and write their own response file, no external retrieval or prior forecasts. Validate output counts, archive session IDs, assign exact prompt hashes and freeze before opening validation labels. Same scoring and exclusions. CLI medium effort and model snapshot cannot be confirmed for workers. Interaction between different questions within one batch remains possible. No pooling with other experiments.
