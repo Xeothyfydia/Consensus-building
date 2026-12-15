@@ -1,0 +1,9 @@
+# E22 · Numerical placebo on one A40
+
+Use notebooks/e22_a40.ipynb in ~/Consensus-a40-e22. The original Qwen3.5-2B and the frozen Codex adapter each receive three versions of 456 validation checkpoints (285 political, 171 nonpolitical, 32 families). No training. Each uses the same full-precision crowd probability, instructions, timeline and contract. All three arms run anew on the same hardware. The removed arm reproduces the job 785 no-data marker with the precision correction. Historical predictions are not pooled.
+
+The mask dictionary replaces measurement spans, including quantities in words, with [MASK]. Keep field dates, citations, names, units, survey design and context. Of 462 hard-number rows, six have no eligible changes. Date-only evidence and rule text remain intact. Residual clues include ordering, directional phrases, URL slugs, implied quantities such as counts of named parties and duplicate information in the timeline. A sensitivity analysis excludes 114 possible literal overlaps with timeline tokens. This check can flag coincidences and miss paraphrases. Masking may itself change model behavior.
+
+The smoke test covers two checkpoints in fixed hashed order (South Korean GDP and Brazilian elections). Its 12 answers count toward 2,736. Answers are cached per model, arm and batch. Restart with the same versions and saved manifest. The primary contrast is student masked Brier minus full Brier, equal checkpoint weights, restricted to complete six-way matches. Report parse counts, equal-family results, paired whole-family bootstrap intervals (10,000 draws, seed 42), the difference in effects, movements from full, removal contrasts, domains, possible overlap exclusion and exclusion of Brazilian elections. Findings are exploratory. Sensitivity to a number does not establish correct interpretation.
+
+Run python test_e22.py in experiments/student_h100 to verify paired inputs and the synthetic scoring/export path without a GPU.
