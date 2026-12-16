@@ -12,6 +12,10 @@ def stamp(s):
     return d
 def cutoff(r):
     return min(stamp(r[f]) for f in ('as_of_utc','crowd_observed_at_utc'))
+def visible(x,r):
+    published=stamp(x["published_by"])
+    return published<cutoff(r) and published+timedelta(days=1)<=stamp(r["as_of_utc"])
+
 def measure(x):
     s=x['series']
     return ('US real GDP growth' if s.startswith('US real GDP growth,') else s,x['unit'])
@@ -24,7 +28,7 @@ inv=read('inventory.jsonl')
 assert len(inv)==len({r['checkpoint_id'] for r in inv})==443
 facts=defaultdict(list)
 unique=set()
-for section in ['markets','macro','elections']:
+for section in ['markets','macro','elections','price2','company','polls2']:
     for x in read(section+'/facts.jsonl'):
         assert x['url'].startswith('https://') and x['proof'] and x['period'] and math.isfinite(x['value'])
         key=(x['event_key'],x['url'],x['series'],x['period'])
@@ -38,13 +42,13 @@ used=set()
 for r in sorted(inv,key=lambda x:(x['event_key'],x['as_of_utc'])):
     k=r['event_key']
     prior=prev.get(k)
-    block=sorted([x for x in facts[k] if stamp(x['published_by'])<cutoff(r)],key=lambda x:(x['published_by'],x['url']))
+    block=sorted([x for x in facts[k] if visible(x,r)],key=lambda x:(x['published_by'],x['url']))
     assert all(stamp(x["published_by"])+timedelta(days=1)<=stamp(r["as_of_utc"]) for x in block)
     used.update(map(id,block))
     if prior:
         last,old=prior
         assert cutoff(last)<cutoff(r)
-        new=[x for x in block if stamp(x['published_by'])>=cutoff(last)]
+        new=[x for x in block if not visible(x,last)]
         a,b=latest(old),latest(block)
         moved=sorted(s for s,u in a.keys()&b.keys() if a[s,u]!=b[s,u])
     else:
