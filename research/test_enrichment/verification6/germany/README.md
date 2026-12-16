@@ -1,0 +1,3 @@
+# German polling cross-check
+
+From this directory run `python3 -B check.py "$(mktemp -d)"` with curl and assertions enabled. Each line number refers to elections/facts.jsonl. Check only cited poll rows by exact fragment on three Wahlrecht.de pages. Validate state, agency, survey description including sample and fieldwork, Datum, party header, percentage and noon UTC next-day availability bound. The 55 linked values came from 33 distinct survey anchors. Matching a dated entry on a live secondary table does not establish its first online appearance or original poll questionnaire. Dynamic pages may change hashes. Survey releases are not independent for different parties in the same poll.
