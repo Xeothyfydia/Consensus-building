@@ -1,0 +1,15 @@
+import sys
+sys.path.insert(0,"../new_events")
+from inventory import *
+import queue
+import concurrent.futures
+sys.path.insert(0,str(R))
+import screen as s
+s.root=Path.cwd()
+Path('candles').mkdir(exist_ok=True)
+ms=list(map(json.loads,open("markets.txt")))
+with concurrent.futures.ThreadPoolExecutor(8) as ex:
+ for m,v in zip(ms,ex.map(s.score,ms)):
+  if v:
+   print(v['event_key'],[c['as_of_utc'][:10] for c in v['checkpoints']],flush=True)
+   Path(v['event_key'][7:]+'.json').write_text(json.dumps(v))

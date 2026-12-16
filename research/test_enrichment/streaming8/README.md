@@ -1,0 +1,5 @@
+# US streaming album chart
+
+The 2026 Spotify Wrapped US album question adds a culture target. Weekly US Billboard Top Streaming Albums ranks are multi-platform proxies. They cannot measure cumulative Spotify-only streams. Spotify corporate user counts already appear in the prior test. Group by platform as a sensitivity check. Seven qualifying siblings were ranked using the existing middle-quote rule. Daily candle snapshots cover 20 screened siblings.
+
+The rank extract spans 28 consecutive chart weeks from May 2 through November 7. The displayed chart date is the date reference. Availability is conservatively set to two days later at midnight UTC. Historical page versions are unverified. Run python -B build.py for offline replay. Run python -B refresh.py to fetch the cited pages and compare chart dates, artist, title and ranks with ranks.jsonl. Page hashes can change with advertising and layout. The extract retains ranks, URLs and original response hashes only. The latest rank sometimes returns to its previous value after moving during an interval.
