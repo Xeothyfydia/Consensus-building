@@ -22,13 +22,14 @@ def measure(x):
 def latest(facts):
     groups=defaultdict(list)
     for x in facts:
+        if x['unit']=='version' or x['series'].startswith('Starship test flight number'):continue
         groups[measure(x)].append(x)
-    return {k:sorted(x['value'] for x in g if x['published_by']==max(t['published_by'] for t in g)) for k,g in groups.items()}
+    return {k:sorted(x['value'] for x in g if stamp(x['published_by'])==max(stamp(t['published_by']) for t in g)) for k,g in groups.items()}
 inv=read('inventory.jsonl')
 assert len(inv)==len({r['checkpoint_id'] for r in inv})==443
 facts=defaultdict(list)
 unique=set()
-for section in ['markets','macro','elections','price2','company','polls2']:
+for section in sorted(p.parent.name for p in root.glob('*/facts.jsonl')):
     for x in read(section+'/facts.jsonl'):
         assert x['url'].startswith('https://') and x['proof'] and x['period'] and math.isfinite(x['value'])
         key=(x['event_key'],x['url'],x['series'],x['period'])
@@ -42,7 +43,7 @@ used=set()
 for r in sorted(inv,key=lambda x:(x['event_key'],x['as_of_utc'])):
     k=r['event_key']
     prior=prev.get(k)
-    block=sorted([x for x in facts[k] if visible(x,r)],key=lambda x:(x['published_by'],x['url']))
+    block=sorted([x for x in facts[k] if visible(x,r)],key=lambda x:(stamp(x['published_by']),x['url']))
     assert all(stamp(x["published_by"])+timedelta(days=1)<=stamp(r["as_of_utc"]) for x in block)
     used.update(map(id,block))
     if prior:

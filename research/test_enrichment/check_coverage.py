@@ -29,8 +29,7 @@ for r in inv:
         assert len(eligible)-len(before)==current['new_releases']
     else:
         assert not current['new_releases']
-polls={x['event_key'] for f in ('polls2','elections') for x in records(f+'/facts.jsonl')}
 for field in ('supplement','new_releases','changed_series'):
     g=[r for r in rows if r[field]]
-    print(field,len(g),'polling',sum(r['checkpoint_id'].rsplit('@',1)[0] in polls for r in g))
+    print(field,len(g))
 print('After-first intervals',sum(bool(r['previous']) for r in rows))
