@@ -9,7 +9,7 @@ OUT=Path.home()/'forecast-results/a40-e17b-v1'
 paths={'old':D.parent/'reproducibility-v1/adapter','fresh':D/'fresh'}
 weights={'old':'716caddb996332ce4c27a64610c808df150b0638c6495818fd5ce2f89021c1c8',
          'fresh':'eb540ed4f1ec3fe29d54b6175356bb9fcb6bb79863cc9abe381af2e1a2ab45ac'}
-arms={'A':('old','original'),'B':('fresh','original'),'C':('old','standard'),'D':('fresh','standard')}
+arms={'A':['old','original'],'B':['fresh','original'],'C':['old','standard'],'D':['fresh','standard']}
 SYSTEM='You are a careful forecaster. Estimate the probability that the specified event resolves Yes using only the supplied information.'
 END="""Check the resolution criteria, deadline and relevant evidence. Estimate the probability of Yes.
 
@@ -41,6 +41,18 @@ def prepare():
 def once(f,obj):
     if not f.exists(): v.save(f,obj)
     assert json.loads(f.read_text())==obj, f
+def save_manifest(path,manifest):
+    # The initial release failed on its first readback, before generating any answers.
+    legacy='e377b372e9ebccb9b300c045423fe70ba8f6297975967e520b2cd74b602c60b5'
+    if path.exists() and json.loads(path.read_text()).get('code')==legacy:
+        prior=json.loads(path.read_text())
+        assert prior==dict(manifest,code=legacy), 'Unexpected changes to legacy manifest'
+        assert not any(path.parent.glob('[ABCD]*.json')), 'Existing forecasts require review'
+        assert not any((path.parent/n).exists() for n in ('scores.json','freeze.json','e17b.zip'))
+        once(path.with_name('manifest-before-fix.json'),prior)
+        v.save(path,manifest)
+    once(path,manifest)
+
 def verify(batch,answers):
     for r,t in zip(batch,answers,strict=True):
         assert t['id']==r['id'] and type(t['cutoff'])==bool and t['p']==v.parse(t['answer'],not t['cutoff'])
@@ -103,7 +115,7 @@ def main():
     manifest=dict(arms=arms,model=v.MODEL,revision=v.REV,weights=weights,code=sha(Path(__file__)),parser=sha(Path(v.__file__)),
                   prompts=digest(rows),torch=str(torch.__version__),transformers=transformers.__version__,peft=peft.__version__,
                   gpu=torch.cuda.get_device_name(),cuda=torch.version.cuda,batch=6,max_new_tokens=512,thinking=False,sample=False)
-    once(OUT/'manifest.json',manifest)
+    save_manifest(OUT/'manifest.json',manifest)
     model=None
     pred={}
     files=['manifest.json']

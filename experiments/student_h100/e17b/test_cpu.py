@@ -31,3 +31,24 @@ with tempfile.TemporaryDirectory() as d:
  except AssertionError:pass
  else:raise RuntimeError('tamper test failed')
 print('CPU checks passed')
+run.check_adapters()
+with tempfile.TemporaryDirectory() as d:
+    f=Path(d)/'manifest.json'
+    meta=dict(arms=run.arms,code=run.sha(Path(run.__file__)),prompts=run.digest(r))
+    initial=dict(meta,code='e377b372e9ebccb9b300c045423fe70ba8f6297975967e520b2cd74b602c60b5')
+    run.once(f,initial)
+    block=Path(d)/'A-000.json'
+    block.write_text('[]')
+    try:run.save_manifest(f,meta)
+    except AssertionError:pass
+    else:raise RuntimeError('existing forecast ignored')
+    block.unlink()
+    run.save_manifest(f,meta)
+    assert json.loads((Path(d)/'manifest-before-fix.json').read_text())==initial
+    run.save_manifest(f,meta)
+    try:run.save_manifest(f,dict(meta,prompts='different'))
+    except AssertionError:pass
+    else:raise RuntimeError('changed manifest accepted')
+    f.unlink()
+    run.save_manifest(f,meta)
+print('Manifest write, migration, resume and mismatch checks passed')
