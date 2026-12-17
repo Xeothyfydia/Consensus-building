@@ -55,12 +55,13 @@ def prepare(teacher, directory):
     return examples
 
 
-def run(args):
+def run(args, *, examples=None, model_id=MODEL, revision=REV):
     import torch
     from peft import LoraConfig, get_peft_model
     from transformers import (AutoModelForImageTextToText, AutoTokenizer, DataCollatorForSeq2Seq,
                               Trainer, TrainingArguments, set_seed)
-    examples = prepare(args.teacher,args.forecasts)
+    if examples is None:
+        examples = prepare(args.teacher,args.forecasts)
     if not examples:
         return
     out = args.output / args.teacher
@@ -73,14 +74,14 @@ def run(args):
     if (out/"complete").exists():
         return
     set_seed(42)
-    tok = AutoTokenizer.from_pretrained(MODEL,revision=REV)
+    tok = AutoTokenizer.from_pretrained(model_id,revision=revision)
     items = []
     for msgs,target in examples:
         prompt = tok.apply_chat_template(msgs,enable_thinking=False,tokenize=False,add_generation_prompt=True)
         ids = tok(prompt,add_special_tokens=False).input_ids
         answer = tok(target,add_special_tokens=False).input_ids + [tok.convert_tokens_to_ids("<|im_end|>")]
         items.append({"input_ids":ids+answer,"labels":[-100]*len(ids)+answer})
-    model = AutoModelForImageTextToText.from_pretrained(MODEL,revision=REV,dtype=torch.bfloat16)
+    model = AutoModelForImageTextToText.from_pretrained(model_id,revision=revision,dtype=torch.bfloat16)
     model.config.use_cache = False
     model = get_peft_model(model,LoraConfig(task_type="CAUSAL_LM",r=16,lora_alpha=32,lora_dropout=.05,
         target_modules=r".*\.layers\.\d+\..*(q_proj|v_proj|in_proj_qkv)"))

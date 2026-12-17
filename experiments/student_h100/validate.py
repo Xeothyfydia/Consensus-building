@@ -49,24 +49,26 @@ def references(rows, directory):
     return result
 
 
-def generate(rows):
+def generate(rows, *, model_id=MODEL, revision=REV, adapter=None, out=None, batch_size=16):
+    adapter = ADAPTER if adapter is None else adapter
+    out = OUT if out is None else out
     import torch
     from peft import PeftModel
     from transformers import AutoModelForImageTextToText, AutoTokenizer
 
-    tok = AutoTokenizer.from_pretrained(MODEL, revision=REV, padding_side="left")
-    base = AutoModelForImageTextToText.from_pretrained(MODEL, revision=REV, dtype=torch.bfloat16)
-    model = PeftModel.from_pretrained(base, ADAPTER).to("cuda").eval()
+    tok = AutoTokenizer.from_pretrained(model_id, revision=revision, padding_side="left")
+    base = AutoModelForImageTextToText.from_pretrained(model_id, revision=revision, dtype=torch.bfloat16)
+    model = PeftModel.from_pretrained(base, adapter).to("cuda").eval()
     eos = base.generation_config.eos_token_id
     stops = set(eos if isinstance(eos, list) else [eos])
-    for start in range(0, len(rows), 16):
-        batch = rows[start:start+16]
+    for start in range(0, len(rows), batch_size):
+        batch = rows[start:start+batch_size]
         prompts = [tok.apply_chat_template(r["messages"], tokenize=False,
                    enable_thinking=False, add_generation_prompt=True) for r in batch]
         inputs = tok(prompts, padding=True, add_special_tokens=False,
                      return_token_type_ids=False, return_tensors="pt").to("cuda")
         for arm in ("base", "student"):
-            path = OUT / f"{arm}-{start}.json"
+            path = out / f"{arm}-{start}.json"
             if path.exists():
                 records = json.loads(path.read_text())
             else:
@@ -83,7 +85,7 @@ def generate(rows):
             assert [x["id"] for x in records] == [r["checkpoint_id"] for r in batch]
             for item in records:
                 yield arm, item
-        print(f"{start+len(batch)}/499 paired saved")
+        print(f"{start+len(batch)}/{len(rows)} paired saved")
 
 
 def score(rows, predictions):
