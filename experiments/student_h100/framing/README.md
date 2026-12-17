@@ -1,0 +1,7 @@
+# A40 validation prompt comparison
+
+From the checkout root run bash experiments/student_h100/framing/launch.sh in the Political 9B A40 environment. Use --check for preflight. Restart the same command to resume. Outputs under ~/forecast-results/a40-framing-v1. For CPU tests run python experiments/student_h100/framing/check.py.
+
+This exploratory study uses the original and fresh Qwen3.5-2B adapters on the same 499 validation checkpoints. Primary comparison is C versus B on equal-family Brier. Both show the full stored market quote once and request an absolute probability. C adds guidance to start at the quote and move only for specific evidence. D retains that guidance and requests signed probability changes in decimal units. Add to the quote and clip to [0,1]. A hides the explicit quote in B. Six rows have possible proxies. All use the current evidence from E40 without E09 routing. Each run uses greedy BF16, thinking off, six cases per batch and 512 new tokens.
+
+Positive gains favor the first arm. The full comparison uses crowd fallback on parse failure, which can benefit A artificially. Check BC_valid and common_valid plus parse counts before interpreting. no_proxy excludes six flagged rows. Direction counts exclude failures and ignore differences below rounding precision of 12 decimal places. Intervals use 10,000 paired family bootstrap draws, seed 42, without multiplicity correction. Validation has already informed prompt development. Leave the locked test untouched.
