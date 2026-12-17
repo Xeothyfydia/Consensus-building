@@ -1,0 +1,9 @@
+# E17D and E17E · exploratory A40 baselines
+
+Use the same Jupyter server as E17B. Run bash launch.sh --check for local checks, or bash launch.sh to wait for E17B and run both baselines. The watcher polls for e17b.zip every 30 seconds, waits for the writer lock, checks archive integrity, frozen hashes, code, input, adapter, runtime, all predictions and parse fields. It requires the fixed b4763973 version. A stopped E17B with no archive leaves it waiting. Re-run after interruption to resume saved batches. Outputs go to ~/forecast-results/a40-e17de-v1. No training.
+
+E17B A is original adapter with original E09R instructions. Reuse its prediction on the identical route. Generate the other route for each case with the same adapter, six-case batch order, precision and decoding settings. Changing the evidence within batches also changes padding. E17D always supplies the current numerical facts, E17E always substitutes [No data supplied.] in that block. Neither removes the timeline or crowd quote. E09P is derived by using the quote on repeated cases. No A40/H100 pooling.
+
+Rebuild the repeated blocks with python build.py /path/to/checkout at 6e64d74d7a3248b76901a88d426630ccc12f7ae1 with d701229f available. The pinned renderer must reproduce all 350 original prompts. The 206 repeated blocks are precomputed here. Run python test_cpu.py for synthetic checks.
+
+Report 149 primary and 201 earlier-exposure forecasts separately, split further by full (changed) and removed (repeated) routes. Positive X_vs_Y gain means lower Brier loss for X. Use crowd fallback for failed parses. Report exact matches and parse counts separately from policy substitutions. Use 10,000 paired family bootstrap draws, seed 42. E17 has already been inspected. These comparisons are post hoc and leave the original endpoint unchanged.
