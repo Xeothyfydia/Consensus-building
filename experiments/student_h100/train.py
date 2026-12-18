@@ -55,6 +55,19 @@ def prepare(teacher, directory):
     return examples
 
 
+def append_feedback(tok,item,question,verdict):
+    # Keep the original response and its end token unchanged. Only supervise
+    # the verdict and its end token in the auxiliary Qwen chat turn.
+    assert verdict in ("HELPED","HURT")
+    eos=tok.convert_tokens_to_ids("<|im_end|>")
+    assert item["labels"][-1]==item["input_ids"][-1]==eos
+    suffix="\n<|im_start|>user\n"+question+"<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    context=tok(suffix,add_special_tokens=False).input_ids
+    target=tok(verdict,add_special_tokens=False).input_ids+[eos]
+    item["input_ids"].extend(context+target)
+    item["labels"].extend([-100]*len(context)+target)
+
+
 def run(args, *, examples=None, model_id=MODEL, revision=REV):
     import torch
     from peft import LoraConfig, get_peft_model
@@ -76,11 +89,16 @@ def run(args, *, examples=None, model_id=MODEL, revision=REV):
     set_seed(42)
     tok = AutoTokenizer.from_pretrained(model_id,revision=revision)
     items = []
-    for msgs,target in examples:
+    for msgs,target,*extra in examples:
         prompt = tok.apply_chat_template(msgs,enable_thinking=False,tokenize=False,add_generation_prompt=True)
         ids = tok(prompt,add_special_tokens=False).input_ids
         answer = tok(target,add_special_tokens=False).input_ids + [tok.convert_tokens_to_ids("<|im_end|>")]
-        items.append({"input_ids":ids+answer,"labels":[-100]*len(ids)+answer})
+        item={"input_ids":ids+answer,"labels":[-100]*len(ids)+answer}
+        if extra:
+            assert len(extra)==1
+            if extra[0] is not None:
+                append_feedback(tok,item,*extra[0])
+        items.append(item)
     model = AutoModelForImageTextToText.from_pretrained(model_id,revision=revision,dtype=torch.bfloat16)
     model.config.use_cache = False
     model = get_peft_model(model,LoraConfig(task_type="CAUSAL_LM",r=16,lora_alpha=32,lora_dropout=.05,
