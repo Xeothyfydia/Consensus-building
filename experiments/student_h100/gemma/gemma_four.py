@@ -237,7 +237,7 @@ def main():
         for k in [2,4]:
             lengths=[len(encode(tok,x)['input_ids']) for x in sets[k]]
             print(NAMES[k],'maximum training tokens',max(lengths))
-            assert max(lengths)<=load(SNAP/'config.json')['text_config']['max_position_embeddings']
+            assert max(lengths)<=tr.AutoConfig.from_pretrained(SNAP,local_files_only=True).text_config.max_position_embeddings
         print('Gemma cache, chat template, labels and evaluation cohorts verified.')
         return
     k=int(sys.argv[2])
