@@ -1,0 +1,90 @@
+all family 149 34 original crowd 0.202365 0.001966 -0.000394 0.006335
+all family 149 34 fresh crowd 0.197193 0.007138 -0.002827 0.019492
+all family 149 34 E17D crowd 0.205451 -0.00112 -0.006497 0.003946
+all family 149 34 E17E crowd 0.204352 -2.1e-05 -0.00055 0.000493
+all family 149 34 fresh original 0.197193 0.005172 -0.002916 0.014143
+all family 149 34 E17D E17E 0.205451 -0.001099 -0.006445 0.003879
+all family 149 34 original E17D 0.202365 0.003086 -0.001988 0.008722
+all checkpoint 149 34 original crowd 0.232584 0.001813 -0.000293 0.006237
+all checkpoint 149 34 fresh crowd 0.224181 0.010216 -0.001234 0.022778
+all checkpoint 149 34 E17D crowd 0.235756 -0.001359 -0.005676 0.0033
+all checkpoint 149 34 E17E crowd 0.234383 1.4e-05 -0.000382 0.000444
+all checkpoint 149 34 fresh original 0.224181 0.008403 -0.001566 0.018479
+all checkpoint 149 34 E17D E17E 0.235756 -0.001373 -0.005649 0.003224
+all checkpoint 149 34 original E17D 0.232584 0.003172 -0.0014 0.00781
+changed family 46 20 original crowd 0.154998 -0.000194 -0.00067 7.6e-05
+changed family 46 20 fresh crowd 0.153648 0.001156 -0.009752 0.013445
+changed family 46 20 E17D crowd 0.160749 -0.005946 -0.01439 0.001349
+changed family 46 20 E17E crowd 0.155109 -0.000305 -0.00092 5e-06
+changed family 46 20 fresh original 0.153648 0.00135 -0.009545 0.013614
+changed family 46 20 E17D E17E 0.160749 -0.00564 -0.013962 0.001572
+changed family 46 20 original E17D 0.154998 0.005751 -0.001496 0.014073
+repeated family 103 27 original crowd 0.246548 0.002608 -0.00015 0.007974
+repeated family 103 27 fresh crowd 0.24294 0.006216 -0.006525 0.021984
+repeated family 103 27 E17D crowd 0.247181 0.001974 -0.001563 0.006527
+repeated family 103 27 E17E crowd 0.248945 0.000211 -3.4e-05 0.00066
+repeated family 103 27 fresh original 0.24294 0.003608 -0.006642 0.015076
+repeated family 103 27 E17D E17E 0.247181 0.001764 -0.001843 0.006393
+repeated family 103 27 original E17D 0.246548 0.000633 -0.004212 0.005487
+numeric family 36 16 original crowd 0.165648 -0.000383 -0.001266 9.5e-05
+numeric family 36 16 fresh crowd 0.16303 0.002234 -0.010463 0.017254
+numeric family 36 16 E17D crowd 0.169643 -0.004378 -0.01448 0.004214
+numeric family 36 16 E17E crowd 0.165836 -0.000571 -0.001725 1.1e-05
+numeric family 36 16 fresh original 0.16303 0.002618 -0.010059 0.017576
+numeric family 36 16 E17D E17E 0.169643 -0.003807 -0.013753 0.004476
+numeric family 36 16 original E17D 0.165648 0.003995 -0.004334 0.014017
+other change family 10 8 original crowd 0.070488 0.0 0.0 0.0
+other change family 10 8 fresh crowd 0.072891 -0.002404 -0.012429 0.005897
+other change family 10 8 E17D crowd 0.078981 -0.008494 -0.016081 -0.001593
+other change family 10 8 E17E crowd 0.070488 0.0 0.0 0.0
+other change family 10 8 fresh original 0.072891 -0.002404 -0.012429 0.005897
+other change family 10 8 E17D E17E 0.078981 -0.008494 -0.016081 -0.001593
+other change family 10 8 original E17D 0.070488 0.008494 0.001593 0.016081
+      Subset     Model  Cases  Helped  Hurt  Unchanged  Mean_abs_pp
+0        all  original    149       9     3        137     0.256040
+1        all     fresh    149      88    55          6     3.063423
+2        all      E17D    149      38    59         52     1.360738
+3        all      E17E    149       5     5        139     0.069463
+4    changed  original     46       5     1         40     0.264130
+5    changed     fresh     46      33    11          2     2.443478
+6    changed      E17D     46      15    24          7     2.117391
+7    changed      E17E     46       1     1         44     0.088043
+8   repeated  original    103       4     2         97     0.252427
+9   repeated     fresh    103      55    44          4     3.340291
+10  repeated      E17D    103      23    35         45     1.022816
+11  repeated      E17E    103       4     4         95     0.061165
+changed family
+wti-front-month-november-3-2026   -0.061342
+serbia-elections-2026              0.027225
+Name: D_vs_crowd, dtype: float64 -0.0030299791666666552
+repeated family
+rba-november-2026-decision   -0.012577
+venice-mayor-2026             0.044175
+Name: D_vs_crowd, dtype: float64 0.00035138942307693164
+validation E17D ['validation', 'E17D', 0.01392646857226107, -0.0059662198017193515, np.float64(0.01989268837398042), np.float64(0.0070216997218252855), np.float64(0.035894001391596916)]           count      mean
+group                    
+changed     103  0.007507
+repeated    221 -0.003161
+changed 45 41 0.0337572491111111 -0.018191634146341465
+repeated 77 77 0.013560337532467525 -0.02263353688311687
+test E17D ['test', 'E17D', -0.005945563541666657, 0.001974486111111109, np.float64(-0.007920049652777766), np.float64(-0.017703624030691537), np.float64(0.0002453768217193442)]           count      mean
+group                    
+changed      46 -0.007028
+repeated    103  0.001173
+changed 15 24 0.0067878999999999995 -0.017712395833333325
+repeated 23 35 0.023499771739130423 -0.011991028571428572
+test original ['test', 'original', -0.0001942000000000002, 0.002607870370370369, np.float64(-0.002802070370370369), np.float64(-0.008899654799641145), np.float64(0.00012767429956896546)]           count      mean
+group                    
+changed      46 -0.000220
+repeated    103  0.002721
+changed 5 1 0.00067515 -0.013500000000000012
+repeated 4 2 0.07176249999999997 -0.003375000000000003
+test fresh ['test', 'fresh', 0.0011560125000000085, 0.006216199074074071, np.float64(-0.005060186574074062), np.float64(-0.02371645084716353), np.float64(0.013233756788401113)]           count      mean
+group                    
+changed      46  0.003058
+repeated    103  0.013413
+changed 33 11 0.01123172727272727 -0.02090681818181817
+repeated 55 44 0.04250390909090908 -0.021731551136363634
+test minus validation -0.02781273802675819 [-0.0462583  -0.01205424]
+within 10 0.020744920123733142 [0.00483045 0.03952063]
+within 13 -0.0015074615384615296 [-0.00834412  0.00592209]

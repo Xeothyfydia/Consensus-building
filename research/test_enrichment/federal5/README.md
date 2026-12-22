@@ -1,0 +1,5 @@
+# Federal payroll employment, 2026
+
+The single available contract for this parent qualifies at five checkpoints. Rebuild from this directory with python -B build.py. Six archived BLS releases add at least one new release between consecutive checkpoints. The March 13 JOLTS release came after the March 13 quote. Conversion uses America/New_York on each release day. Quits and layoffs are components of separations. Job openings, hires and separations provide context only.
+
+The [contract](https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXFEDEMPLOYEES-27FEB-50000) gives a December estimate of 2.738 million at issuance. BLS Table B-1 revised that baseline to 2.720 million in February and 2.722 million in March. Do not compute changes across vintages. January's 2.686 million is 52,000 below the initial level and only 34,000 below its own vintage baseline. This affects whether the threshold might already have been crossed. Quarantine pending rule review. General payroll and JOLTS releases also cover related economic activity in other splits. No labels are attached.

@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "adapters": {
+    "old": {
+      "adapter_model.safetensors": "716caddb996332ce4c27a64610c808df150b0638c6495818fd5ce2f89021c1c8",
+      "adapter_config.json": "1627e06c2ababd103d34c987601834257ba0a411c60866c6fc46d12c00633849"
+    },
+    "fresh": {
+      "adapter_model.safetensors": "eb540ed4f1ec3fe29d54b6175356bb9fcb6bb79863cc9abe381af2e1a2ab45ac",
+      "adapter_config.json": "1627e06c2ababd103d34c987601834257ba0a411c60866c6fc46d12c00633849"
+    }
+  },
+  "code": "0292c100232c08c5fe1b2bf4096b71d080e42bdb6bca737de2663b4e2ae44195",
+  "prompts": "fd766a43e48c17ec0856f5db9715495488c8367b207c006772996c240f232646",
+  "torch": "2.10.0+cu128",
+  "transformers": "5.5.4",
+  "peft": "0.19.1",
+  "gpu": "NVIDIA H100 NVL",
+  "cuda": "12.8",
+  "parser": "a8ee5177a1c9cdde765096a2f36f5c462968ad5fccda57f4173b2ad76578e319",
+  "batch": 6,
+  "max_new_tokens": 512,
+  "thinking": false,
+  "sample": false
+}

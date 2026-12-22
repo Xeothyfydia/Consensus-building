@@ -1,0 +1,7 @@
+# Dated price and box office evidence
+
+Run `python collect.py` with curl, pdfinfo, pdftotext, Python and the local inventory. The script keeps observations eligible for at least one checkpoint. For each checkpoint, require published_by strictly before crowd_observed_at_utc and at least 24 hours before as_of_utc.
+
+- EIA Weekly Petroleum Status Report Table 11 supplies the latest numeric daily Cushing WTI spot observation in each of 28 dated releases. The archive index and each PDF's modification date agree. Visibility starts at 08:00 UTC the next day to cover the entire US reporting day. Spot prices provide context for front-month futures. These rows supersede the undated WTI series in markets/proxies.jsonl.
+- Boxoffice Pro weekend articles supply 9 cumulative domestic estimates for two films. The period is the Sunday of the weekend. Visibility uses the exact JSON-LD dateModified timestamp, which in some cases is days after initial publication. Dollar amounts come from the Cume column. These are provisional estimates and may differ from later totals in markets/proxies.jsonl. Use this series separately and avoid adding overlapping cumulative values.
+Only the April releases Michael and The Super Mario Galaxy Movie enter the evidence. Project Hail Mary opened in March and was excluded. Boxoffice Pro supplies interim estimates. The market names The Numbers as its primary resolution source.

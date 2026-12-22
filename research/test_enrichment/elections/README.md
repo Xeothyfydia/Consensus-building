@@ -1,0 +1,7 @@
+# Election poll evidence
+
+The 109 records link 54 dated releases to 15 inventory events. They cover 69 checkpoints when joined on event_key with published_by strictly earlier than both the crowd observation and checkpoint. Apply that test separately for every join. A release linked to several events is a single poll. No source domain here appeared in the baseline evidence batches.
+
+The period is the release date. Wahlrecht.de tables give the poll date in Datum separately from fieldwork in Befragte. Each URL identifies a specific poll row and proof records the pollster, survey details and column. The tables are live secondary compilations, so the date refers to the poll release and does not establish when the web page was archived. Three different Mecklenburg-Vorpommern surveys share September 10. For Canada, publication metadata on the original Liaison Strategies and Léger releases supplies the date. UTC metadata for the June Ottawa and July Toronto releases falls one day after their local datelines. All bounds use noon UTC the following day.
+
+These percentages measure voting intentions. Candidate lists and treatment of leaning voters can differ between surveys. The Quebec premier market uses the Parti Québécois voting share as contextual evidence. Alberta uses the legal-process question only. No seat conversion or interpolation was applied. Coverage is limited to Berlin, Saxony-Anhalt, Mecklenburg-Vorpommern, Toronto, Ottawa, Quebec and Alberta.
