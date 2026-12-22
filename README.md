@@ -1,3 +1,24 @@
+# Improving crowd forecasts with small language models
+
+**SSEF research archive** · [Start here](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1) · [Study data and methods](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF) · [Student results (PDF)](https://github.com/Xeothyfydia/Consensus-building/blob/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF/tables/Student-results.pdf)
+
+We tested whether small language models could improve prediction-market probabilities by using dated evidence, withholding repeated information and limiting large adjustments.
+
+| Find | Open |
+|---|---|
+| Dataset | [Checkpoint IDs, events, families and splits](https://github.com/Xeothyfydia/Consensus-building/blob/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF/data/checkpoints.csv) |
+| Primary experiment | [Locked E17 protocol](https://github.com/Xeothyfydia/Consensus-building/blob/5aef6ab3d9809980543e91031f4afaaea9ffaac1/experiments/student_h100/weekend/PROTOCOL.md) and [predictions and scores](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1/experiments/student_h100/final-results-v1/e17) |
+| Additional experiments | [Results by model and strategy](https://github.com/Xeothyfydia/Consensus-building/blob/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF/data/models.csv), [paired effects](https://github.com/Xeothyfydia/Consensus-building/blob/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF/data/effects.csv) and [workbooks](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF/tables) |
+| Reproduction | [CPU instructions](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1#check-the-results-on-a-cpu), [experiment guide](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF) and [source revisions](https://github.com/Xeothyfydia/Consensus-building/blob/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF/CATALOG.md) |
+
+**Primary finding.** On 34 held-out event families the original evidence-gated Qwen3.5-2B student scored 0.206778 versus 0.204331 for the crowd. Lower Brier scores are better. The 95% interval for the gain included zero. Later tests of adjustment limits and other students are exploratory.
+
+For the full study files, select the [ssef-reproduction branch](https://github.com/Xeothyfydia/Consensus-building/tree/ssef-reproduction). The links above pin the version used for this report.
+
+---
+
+## Earlier research and pilot documentation
+
 # Consensus building: ForecastBench pilot
 
 Research into whether dated human commentary and consensus-informed revisions improve AI event forecasts. The current work builds a retrospective politics/current-events training corpus from BTF-3, alongside earlier ForecastBench pilots.
