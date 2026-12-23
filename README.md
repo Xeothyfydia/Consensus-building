@@ -22,9 +22,9 @@ These **exploratory A40** results compare the same original Qwen3.5-2B student o
 | Gate evidence (E09R) | 0.107730 | 0.206984 |
 | Gate evidence and cap | 0.108054 | 0.205629 |
 
-Across 11 student configurations, gating and capping together reduced the mean family Brier score relative to always showing evidence by **3.39% on validation** and **1.66% on test**. Both 95% intervals for the absolute gain included zero. These percentages compare strategies within models. They do not measure improvement over the crowd.
+Across 13 student configurations, gating and capping together reduced the mean family Brier score relative to always showing evidence by **3.25% on validation** and **1.58% on test**. Both 95% intervals for the absolute gain included zero. These percentages compare strategies within models. They do not measure improvement over the crowd.
 
-[Scores by configuration](SSEF/data/models.csv) · [Paired effects and intervals](SSEF/data/effects.csv) · [Full A40 ablations](SSEF/tables/Qwen-2B-A40-ablations.xlsx)
+[Updated Llama comparison and cap sweep](SSEF/tables/Students-13.xlsx) · [Scores by configuration](SSEF/data/models.csv) · [Paired effects and intervals](SSEF/data/effects.csv) · [Full A40 ablations](SSEF/tables/Qwen-2B-A40-ablations.xlsx)
 
 ## Check the results on a CPU
 

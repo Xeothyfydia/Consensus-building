@@ -42,7 +42,16 @@ Teacher follow-ups E17F/G are exploratory. Original and revised identify prompt 
 
 In [models.csv](data/models.csv), 2B is the original Qwen3.5-2B KD student on A40. G, Q and L denote Gemma 3 4B, Qwen3.5-4B and Llama 3.2 3B on H100. S denotes Qwen3.5-0.8B in the wider archive. Suffixes 0–4 indicate base, original KD, original OAKD, revised KD and revised OAKD, respectively.
 
-The conservative-prompt summary uses 2B, G1–4, Q1–4, L1 and L3. It excludes base models and the 0.8B experiments. These are 11 configurations sharing data and architectures. Each configuration receives equal weight. The percentage reduction is 100 × (mean baseline loss − mean strategy loss) / mean baseline loss. The [replay](reproduce.py) resamples entire families jointly across configurations 10,000 times with seed 42. The low and high columns are percentile limits for absolute Brier gain. The improved column counts configurations with a lower score.
+The conservative-prompt summary uses 2B, G1–4, Q1–4 and L1–4. It excludes base models and the 0.8B experiments. These are 13 configurations sharing data and architectures. Each configuration receives equal weight. The percentage reduction is 100 × (mean baseline loss − mean strategy loss) / mean baseline loss. The [replay](reproduce.py) resamples entire families jointly across configurations 10,000 times with seed 42. The low and high columns are percentile limits for absolute Brier gain. The improved column counts configurations with a lower score.
+
+### December 23 update
+
+The [13-configuration workbook](tables/Students-13.xlsx) adds the [L2 and L4 archives](../experiments/student_h100/llama-oakd-results) to the original 11. Historical workbooks and the pinned [previous release](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1) retain their original scope.
+
+- [Strategy contrasts](data/effects.csv) and [individual results](data/individual.csv) use conservative prompts. Full means all eligible evidence. E09R means evidence gating. A suffix of _cap denotes 5 pp and _cap1 through _cap4 denote 1–4 pp. Each maximum of k pp gives a limit of 0.04 × k × p(1−p). The heading significant indicates a pointwise interval excluding zero in either direction.
+- [KD comparisons](data/kd.csv) use KD as the baseline and OAKD as the alternative. Llama both weights the two teacher pairs equally. All matched pools six pairs across Gemma 4B, Qwen 4B and Llama 3B. The 2B entry has no matched OAKD run in this analysis. [Llama scores](data/llama.csv) include both prompts and parse counts.
+- The combined 5 pp strategy improved mean Brier by 3.25% on validation and 1.58% on test relative to full evidence. Neither interval excludes zero. Compared with uncapped gating the cap improved validation by 3.68% and test by 0.85%. Both intervals include zero.
+- All intervals are exploratory and unadjusted for multiple comparisons. A [200,000-draw numerical check](data/sensitivity200k.csv) of borderline validation contrasts changes the lower limit for L4 versus L3 with gating from −0.000008 to +0.000066. The pooled Llama gain remains positive and the 13-configuration cap interval still includes zero. These draws measure resampling sensitivity on the same data.
 
 ## 5. Rerun an experiment
 
@@ -56,4 +65,4 @@ git worktree add --detach ../e17c-replay 37d3d46351b8f3490ad07673d2fe798c8342e33
 
 GPU launchers assume the original cluster layout. Review the cache, scratch paths, job dependencies and Slurm settings before submission. See [Gemma](../experiments/student_h100/gemma), [Qwen 4B](../experiments/student_h100/qwen4), [Llama and Qwen 0.8B](../experiments/student_h100/smallpair), [revised Qwen 2B](../experiments/student_h100/fresh_student) and [outcome feedback](../experiments/student_h100/feedback). The H100 environment used Transformers 5.5.4, PyTorch 2.10 and PEFT 0.19.1. Obtain base weights separately, including gated model access where required. Hardware and decoding differences can change outputs. Archived analysis ZIPs may refer to original workspace paths.
 
-**Coverage limits.** The archive contains the results available at publication. No completed archive was located for Llama L2/L4, the A40 ungated Qwen 2B OAKD comparison or the A40 base 2B test. Qwen 0.8B S4 was cancelled. Missing results are excluded from the summary. No new GPU training or held-out model selection was performed for this archive.
+**Coverage limits.** The archive contains the results available at publication. No completed archive was located for the A40 ungated Qwen 2B OAKD comparison or the A40 base 2B test. Qwen 0.8B S4 was cancelled. Missing results are excluded from the summary. No new GPU training or held-out model selection was performed for this archive.

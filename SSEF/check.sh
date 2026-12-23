@@ -10,7 +10,7 @@ python SSEF/reproduce.py --out "$scratch/results"
 python - "$scratch/results" <<'PY'
 import sys, pandas as pd
 from pathlib import Path
-for name in ('models.csv', 'effects.csv', 'checkpoints.csv'):
+for name in ('models.csv', 'effects.csv', 'checkpoints.csv', 'individual.csv', 'kd.csv', 'llama.csv', 'sensitivity200k.csv'):
     pd.testing.assert_frame_equal(pd.read_csv(Path(sys.argv[1])/name),
                                   pd.read_csv(Path('SSEF/data')/name), rtol=0, atol=1e-12)
 PY
