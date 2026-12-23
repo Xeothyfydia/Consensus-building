@@ -1,5 +1,7 @@
 # Improving crowd forecasts with small language models
 
+**Updated analysis** · [13 student configurations including Llama OAKD](https://github.com/Xeothyfydia/Consensus-building/tree/912cd32ddf7a1207c7e4f5d0b03808622d199638/SSEF) · [Comparison workbook](https://github.com/Xeothyfydia/Consensus-building/blob/912cd32ddf7a1207c7e4f5d0b03808622d199638/SSEF/tables/Students-13.xlsx)
+
 **SSEF research archive** · [Start here](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1) · [Study data and methods](https://github.com/Xeothyfydia/Consensus-building/tree/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF) · [Student results (PDF)](https://github.com/Xeothyfydia/Consensus-building/blob/5aef6ab3d9809980543e91031f4afaaea9ffaac1/SSEF/tables/Student-results.pdf)
 
 We tested whether small language models could improve prediction-market probabilities by using dated evidence, withholding repeated information and limiting large adjustments.
