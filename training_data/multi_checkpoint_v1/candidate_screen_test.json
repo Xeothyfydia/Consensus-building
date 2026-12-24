@@ -1,0 +1,4472 @@
+{
+ "split": "test",
+ "screened": 126,
+ "eligible": 75,
+ "errors": 0,
+ "rules": {
+  "fractions": [
+   0.1,
+   0.3,
+   0.5,
+   0.7,
+   0.9
+  ],
+  "max_lookback_days": 180,
+  "min_gap_days": 7,
+  "min_checkpoints": 3,
+  "min_window_days": 42,
+  "max_price_age_days": 7,
+  "max_spread_kalshi": 0.1
+ },
+ "events": [
+  {
+   "event_key": "polymarket:0xe5acfef8707df2e25a99a6e4d9568d033fa063b006022f68375ab3bbcf376818",
+   "family": "sweden-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will the Swedish Social Democratic Party (S) win the most seats in the 2026 Swedish parliamentary election?",
+   "decisive_bound_utc": "2026-09-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-04T16:52:20.855000+00:00",
+   "window_start_utc": "2026-03-17T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 161,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-03T00:00:00+00:00",
+     "crowd_probability": 0.89,
+     "crowd_observed_at_utc": "2026-04-02T00:00:54+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-09T00:00:00+00:00",
+     "crowd_probability": 0.905,
+     "crowd_observed_at_utc": "2026-05-08T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-14T00:00:00+00:00",
+     "crowd_probability": 0.905,
+     "crowd_observed_at_utc": "2026-06-13T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-20T00:00:00+00:00",
+     "crowd_probability": 0.966,
+     "crowd_observed_at_utc": "2026-07-19T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-25T00:00:00+00:00",
+     "crowd_probability": 0.9765,
+     "crowd_observed_at_utc": "2026-08-24T00:00:24+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031",
+   "family": "sweden-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will the Left Party (V) win the fourth most seats in the 2026 Swedish parliamentary election?",
+   "decisive_bound_utc": "2026-09-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-13T09:05:21+00:00",
+   "window_start_utc": "2026-08-13T09:05:21+00:00",
+   "window_days": 29.6,
+   "daily_prices_in_window": 29,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-16T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-08-15T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-28T00:00:00+00:00",
+     "crowd_probability": 0.29,
+     "crowd_observed_at_utc": "2026-08-27T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.37,
+     "crowd_observed_at_utc": "2026-09-08T00:00:16+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "polymarket:0x71a21eab87c301a53f2f33fad4dca7a1e7da8911b847c82ca37ed49d859a17a0",
+   "family": "german-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will CDU win the most seats in the 2026 Berlin state elections?",
+   "decisive_bound_utc": "2026-09-20T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-02T11:38:43.858000+00:00",
+   "window_start_utc": "2026-03-24T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 159,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-10T00:00:00+00:00",
+     "crowd_probability": 0.585,
+     "crowd_observed_at_utc": "2026-04-09T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-05-15T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-21T00:00:00+00:00",
+     "crowd_probability": 0.325,
+     "crowd_observed_at_utc": "2026-06-20T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.265,
+     "crowd_observed_at_utc": "2026-07-26T00:00:31+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.27,
+     "crowd_observed_at_utc": "2026-08-31T00:00:22+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xda4fbe6eec3d6cc6f6d14785f25f86823514b0b4b37c63227af5b2670f2627f4",
+   "family": "german-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Linke win the most seats in the 2026 Berlin state elections?",
+   "decisive_bound_utc": "2026-09-20T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-02T11:38:45.384000+00:00",
+   "window_start_utc": "2026-03-24T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 159,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-10T00:00:00+00:00",
+     "crowd_probability": 0.125,
+     "crowd_observed_at_utc": "2026-04-09T00:00:34+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.2,
+     "crowd_observed_at_utc": "2026-05-15T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-21T00:00:00+00:00",
+     "crowd_probability": 0.215,
+     "crowd_observed_at_utc": "2026-06-20T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.325,
+     "crowd_observed_at_utc": "2026-07-26T00:00:41+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.615,
+     "crowd_observed_at_utc": "2026-08-31T00:00:24+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x8aaaca6ea5c037d3cdfe85272ab9029b7165694dcae8af0de5071f01a1a944f0",
+   "family": "german-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will AfD win the most seats in the 2026 Berlin state elections?",
+   "decisive_bound_utc": "2026-09-20T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-02T11:38:43.603000+00:00",
+   "window_start_utc": "2026-03-24T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 161,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-10T00:00:00+00:00",
+     "crowd_probability": 0.112,
+     "crowd_observed_at_utc": "2026-04-09T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.1845,
+     "crowd_observed_at_utc": "2026-05-15T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-21T00:00:00+00:00",
+     "crowd_probability": 0.167,
+     "crowd_observed_at_utc": "2026-06-20T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.214,
+     "crowd_observed_at_utc": "2026-07-26T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.085,
+     "crowd_observed_at_utc": "2026-08-31T00:00:18+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xbb333a67a021476c97c9ac368e9d280ca43fe09782042d3ada92e48955c6a90c",
+   "family": "german-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will CDU win the second most seats in the 2026 Sachsen-Anhalt parliamentary elections?",
+   "decisive_bound_utc": "2026-09-06T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-03-10T03:19:21.022870+00:00",
+   "window_start_utc": "2026-03-10T03:19:21.022870+00:00",
+   "window_days": 178.9,
+   "daily_prices_in_window": 151,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-03-28T00:00:00+00:00",
+     "crowd_probability": 0.845,
+     "crowd_observed_at_utc": "2026-03-27T00:00:56+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-02T00:00:00+00:00",
+     "crowd_probability": 0.86,
+     "crowd_observed_at_utc": "2026-05-01T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-07T00:00:00+00:00",
+     "crowd_probability": 0.915,
+     "crowd_observed_at_utc": "2026-06-06T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-13T00:00:00+00:00",
+     "crowd_probability": 0.915,
+     "crowd_observed_at_utc": "2026-07-12T00:00:20+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-18T00:00:00+00:00",
+     "crowd_probability": 0.9815,
+     "crowd_observed_at_utc": "2026-08-17T00:00:20+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x2df4a16c84f992f8406eff2e8485ba4ec066e1f28826eeb39854c7f9f2af773c",
+   "family": "german-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will AfD win 32-35 seats in the 2026 Mecklenburg-Vorpommern parliamentary elections?",
+   "decisive_bound_utc": "2026-09-20T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-07T01:03:23.913736+00:00",
+   "window_start_utc": "2026-08-07T01:03:23.913736+00:00",
+   "window_days": 43.0,
+   "daily_prices_in_window": 42,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-11T00:00:00+00:00",
+     "crowd_probability": 0.28,
+     "crowd_observed_at_utc": "2026-08-10T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-19T00:00:00+00:00",
+     "crowd_probability": 0.115,
+     "crowd_observed_at_utc": "2026-08-18T00:00:35+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-28T00:00:00+00:00",
+     "crowd_probability": 0.5,
+     "crowd_observed_at_utc": "2026-08-27T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-06T00:00:00+00:00",
+     "crowd_probability": 0.265,
+     "crowd_observed_at_utc": "2026-09-05T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-14T00:00:00+00:00",
+     "crowd_probability": 0.265,
+     "crowd_observed_at_utc": "2026-09-13T00:00:23+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x1b1a75d6305f5edee255b3f368cca945bde401fea4b2a7e34f2fcca3b3e56cf0",
+   "family": "korea-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Chong Won-oh win the 2026 Seoul Mayoral Election",
+   "decisive_bound_utc": "2026-06-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-11-13T00:40:13.753000+00:00",
+   "window_start_utc": "2025-12-05T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 167,
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-22T00:00:00+00:00",
+     "crowd_probability": 0.475,
+     "crowd_observed_at_utc": "2025-12-21T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-27T00:00:00+00:00",
+     "crowd_probability": 0.585,
+     "crowd_observed_at_utc": "2026-01-26T00:00:35+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-04T00:00:00+00:00",
+     "crowd_probability": 0.77,
+     "crowd_observed_at_utc": "2026-03-03T00:00:37+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-09T00:00:00+00:00",
+     "crowd_probability": 0.755,
+     "crowd_observed_at_utc": "2026-04-07T00:00:53+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-15T00:00:00+00:00",
+     "crowd_probability": 0.835,
+     "crowd_observed_at_utc": "2026-05-14T00:00:18+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xc587bda904f031a973ad3cb57128ca011bfab0f45e6cb3734ed2227c4d4be419",
+   "family": "korea-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Oh Se-hoon win the 2026 Seoul Mayoral Election",
+   "decisive_bound_utc": "2026-06-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-11-13T00:40:09.883000+00:00",
+   "window_start_utc": "2025-12-05T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 172,
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-22T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2025-12-21T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-27T00:00:00+00:00",
+     "crowd_probability": 0.27,
+     "crowd_observed_at_utc": "2026-01-26T00:00:36+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-04T00:00:00+00:00",
+     "crowd_probability": 0.145,
+     "crowd_observed_at_utc": "2026-03-03T00:00:39+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-09T00:00:00+00:00",
+     "crowd_probability": 0.105,
+     "crowd_observed_at_utc": "2026-04-08T00:00:53+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-15T00:00:00+00:00",
+     "crowd_probability": 0.155,
+     "crowd_observed_at_utc": "2026-05-14T00:00:18+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xda4a7d85a3c1abaf52bb4dd561d45c1cb33e7f76f76a21069a0d10d4668aefa6",
+   "family": "serbia-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Aleksandar Vučić – United Serbia win the most seats in the 2026 Serbian parliamentary election?",
+   "decisive_bound_utc": "2026-10-25T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-21T22:57:07+00:00",
+   "window_start_utc": "2026-09-21T22:57:07+00:00",
+   "window_days": 32.0,
+   "daily_prices_in_window": 31,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-25T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-09-24T00:00:28+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-07T00:00:00+00:00",
+     "crowd_probability": 0.635,
+     "crowd_observed_at_utc": "2026-10-06T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-14T00:00:00+00:00",
+     "crowd_probability": 0.625,
+     "crowd_observed_at_utc": "2026-10-13T00:00:30+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "polymarket:0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5",
+   "family": "serbia-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will voter turnout in the 2026 Serbian parliamentary election be 62-66%?",
+   "decisive_bound_utc": "2026-10-25T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-25T20:26:58+00:00",
+   "window_start_utc": "2026-09-25T20:26:58+00:00",
+   "window_days": 28.1,
+   "daily_prices_in_window": 26,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-09-27T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-09T00:00:00+00:00",
+     "crowd_probability": 0.425,
+     "crowd_observed_at_utc": "2026-10-08T00:00:37+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-21T00:00:00+00:00",
+     "crowd_probability": 0.355,
+     "crowd_observed_at_utc": "2026-10-20T00:00:32+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "polymarket:0x30d4a64f70d80faee66508a797b347ef65e63913e4200bca954718fc824ea10e",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Parti Québécois win the most seats in the 2026 Quebec general election?",
+   "decisive_bound_utc": "2026-10-05T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-02T17:15:34.146034+00:00",
+   "window_start_utc": "2026-04-08T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 166,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-25T00:00:00+00:00",
+     "crowd_probability": 0.57,
+     "crowd_observed_at_utc": "2026-04-24T00:00:32+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-31T00:00:00+00:00",
+     "crowd_probability": 0.56,
+     "crowd_observed_at_utc": "2026-05-30T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-06T00:00:00+00:00",
+     "crowd_probability": 0.625,
+     "crowd_observed_at_utc": "2026-07-05T00:00:09+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-11T00:00:00+00:00",
+     "crowd_probability": 0.725,
+     "crowd_observed_at_utc": "2026-08-10T00:00:20+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-16T00:00:00+00:00",
+     "crowd_probability": 0.81,
+     "crowd_observed_at_utc": "2026-09-15T00:00:17+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xc7bc5d759ecbd05cfbf3b41ec98f1cd7ab306234bf76fd6c1768d3be1d6b9e76",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Coalition Avenir Québec win the most seats in the 2026 Quebec general election?",
+   "decisive_bound_utc": "2026-10-05T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-02T17:15:34.401840+00:00",
+   "window_start_utc": "2026-04-08T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 169,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-25T00:00:00+00:00",
+     "crowd_probability": 0.075,
+     "crowd_observed_at_utc": "2026-04-24T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-31T00:00:00+00:00",
+     "crowd_probability": 0.175,
+     "crowd_observed_at_utc": "2026-05-30T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-06T00:00:00+00:00",
+     "crowd_probability": 0.22,
+     "crowd_observed_at_utc": "2026-07-05T00:00:03+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-11T00:00:00+00:00",
+     "crowd_probability": 0.18,
+     "crowd_observed_at_utc": "2026-08-10T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-16T00:00:00+00:00",
+     "crowd_probability": 0.155,
+     "crowd_observed_at_utc": "2026-09-15T00:00:13+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x9b609d94cd0e303bf36f68a422a93f7dad9f58a2f8e4212eef51eed93480f323",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Parti libéral du Québec win the most seats in the 2026 Quebec general election?",
+   "decisive_bound_utc": "2026-10-05T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-02T17:15:37.004989+00:00",
+   "window_start_utc": "2026-04-08T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 165,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-25T00:00:00+00:00",
+     "crowd_probability": 0.35,
+     "crowd_observed_at_utc": "2026-04-24T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-31T00:00:00+00:00",
+     "crowd_probability": 0.245,
+     "crowd_observed_at_utc": "2026-05-30T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-06T00:00:00+00:00",
+     "crowd_probability": 0.12,
+     "crowd_observed_at_utc": "2026-07-05T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-11T00:00:00+00:00",
+     "crowd_probability": 0.11,
+     "crowd_observed_at_utc": "2026-08-10T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-16T00:00:00+00:00",
+     "crowd_probability": 0.0345,
+     "crowd_observed_at_utc": "2026-09-15T00:00:15+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXQUEBECASSEMBLY-26OCT05-PQ",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will PQ win the 2026 Quebec National Assembly election?",
+   "decisive_bound_utc": "2026-10-05T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-02-02T15:00:00+00:00",
+   "window_start_utc": "2026-04-08T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 133,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-25T00:00:00+00:00",
+     "crowd_probability": 0.575,
+     "crowd_observed_at_utc": "2026-04-21T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-31T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-05-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-06T00:00:00+00:00",
+     "crowd_probability": 0.62,
+     "crowd_observed_at_utc": "2026-07-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-11T00:00:00+00:00",
+     "crowd_probability": 0.665,
+     "crowd_observed_at_utc": "2026-08-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-16T00:00:00+00:00",
+     "crowd_probability": 0.775,
+     "crowd_observed_at_utc": "2026-09-15T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Paul St-Pierre Plamondon be the next Premier of Quebec following the 2026 Quebec general election?",
+   "decisive_bound_utc": "2026-10-21T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-01T22:32:04.019314+00:00",
+   "window_start_utc": "2026-05-01T22:32:04.019314+00:00",
+   "window_days": 171.1,
+   "daily_prices_in_window": 168,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-19T00:00:00+00:00",
+     "crowd_probability": 0.655,
+     "crowd_observed_at_utc": "2026-05-18T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-22T00:00:00+00:00",
+     "crowd_probability": 0.615,
+     "crowd_observed_at_utc": "2026-06-21T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-26T00:00:00+00:00",
+     "crowd_probability": 0.7,
+     "crowd_observed_at_utc": "2026-07-25T00:00:42+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-29T00:00:00+00:00",
+     "crowd_probability": 0.685,
+     "crowd_observed_at_utc": "2026-08-28T00:00:26+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-02T00:00:00+00:00",
+     "crowd_probability": 0.935,
+     "crowd_observed_at_utc": "2026-10-01T00:00:26+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x7441be9aee85e1c6d85961ca75a9439c0c377f721069e0a93db018cd0220fc14",
+   "family": "korea-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Kim Doo-kyum win the 2026 Ulsan mayoral election?",
+   "decisive_bound_utc": "2026-06-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-23T22:14:16.256141+00:00",
+   "window_start_utc": "2026-04-23T22:14:16.256141+00:00",
+   "window_days": 39.1,
+   "daily_prices_in_window": 39,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-27T00:00:00+00:00",
+     "crowd_probability": 0.415,
+     "crowd_observed_at_utc": "2026-04-26T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-05T00:00:00+00:00",
+     "crowd_probability": 0.255,
+     "crowd_observed_at_utc": "2026-05-04T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-13T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-05-12T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-21T00:00:00+00:00",
+     "crowd_probability": 0.555,
+     "crowd_observed_at_utc": "2026-05-20T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-29T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-05-28T00:00:05+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "polymarket:0xdeb647fdf84101019b915355e56168e6f629e2399763b2c32f86ce63476d8252",
+   "family": "korea-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Kim Sang-wook win the 2026 Ulsan mayoral election?",
+   "decisive_bound_utc": "2026-06-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-23T22:14:18.072904+00:00",
+   "window_start_utc": "2026-04-23T22:14:18.072904+00:00",
+   "window_days": 39.1,
+   "daily_prices_in_window": 39,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-27T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-04-26T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-05T00:00:00+00:00",
+     "crowd_probability": 0.76,
+     "crowd_observed_at_utc": "2026-05-04T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-13T00:00:00+00:00",
+     "crowd_probability": 0.35,
+     "crowd_observed_at_utc": "2026-05-12T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-21T00:00:00+00:00",
+     "crowd_probability": 0.445,
+     "crowd_observed_at_utc": "2026-05-20T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-29T00:00:00+00:00",
+     "crowd_probability": 0.605,
+     "crowd_observed_at_utc": "2026-05-28T00:00:13+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "polymarket:0xdade564249db4b9daad8e06c21e06e2760c7c640b2be1c7016baa48bbfef83d9",
+   "family": "korea-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Woo Sang-ho win the 2026 Gangwon Province gubernatorial election?",
+   "decisive_bound_utc": "2026-06-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-11-18T17:21:47.911142+00:00",
+   "window_start_utc": "2025-12-05T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 160,
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-22T00:00:00+00:00",
+     "crowd_probability": 0.4,
+     "crowd_observed_at_utc": "2025-12-21T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-01-27T00:00:00+00:00",
+     "crowd_probability": 0.765,
+     "crowd_observed_at_utc": "2026-01-26T00:00:37+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-04T00:00:00+00:00",
+     "crowd_probability": 0.875,
+     "crowd_observed_at_utc": "2026-03-03T00:00:41+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-09T00:00:00+00:00",
+     "crowd_probability": 0.87,
+     "crowd_observed_at_utc": "2026-04-05T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-15T00:00:00+00:00",
+     "crowd_probability": 0.905,
+     "crowd_observed_at_utc": "2026-05-14T00:00:22+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x5418339990df624d3dab616d24b999b1b2adc81d5188c3291c4abcba3edd3e52",
+   "family": "target:d5a13a03856cde6d",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will PI get the second-most number of seats in the next Moroccan legislative elections?",
+   "decisive_bound_utc": "2026-09-23T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-29T22:32:40.769162+00:00",
+   "window_start_utc": "2026-07-29T22:32:40.769162+00:00",
+   "window_days": 54.1,
+   "daily_prices_in_window": 54,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.095,
+     "crowd_observed_at_utc": "2026-08-03T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-15T00:00:00+00:00",
+     "crowd_probability": 0.31,
+     "crowd_observed_at_utc": "2026-08-14T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-25T00:00:00+00:00",
+     "crowd_probability": 0.4455,
+     "crowd_observed_at_utc": "2026-08-24T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-05T00:00:00+00:00",
+     "crowd_probability": 0.2965,
+     "crowd_observed_at_utc": "2026-09-04T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-16T00:00:00+00:00",
+     "crowd_probability": 0.2825,
+     "crowd_observed_at_utc": "2026-09-15T00:00:19+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x6b2696a265decb06d8b9cd4c2316f8d19e20b0faaebdfbf89008d79443e42898",
+   "family": "target:558089059ad66de0",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Daniel Noboa out as President of Ecuador by June 30?",
+   "decisive_bound_utc": "2026-07-01T05:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-03-19T18:12:34.736067+00:00",
+   "window_start_utc": "2026-03-19T18:12:34.736067+00:00",
+   "window_days": 102.4,
+   "daily_prices_in_window": 83,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-03-30T00:00:00+00:00",
+     "crowd_probability": 0.075,
+     "crowd_observed_at_utc": "2026-03-28T00:00:59+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-19T00:00:00+00:00",
+     "crowd_probability": 0.05,
+     "crowd_observed_at_utc": "2026-04-18T00:00:32+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-09T00:00:00+00:00",
+     "crowd_probability": 0.055,
+     "crowd_observed_at_utc": "2026-05-08T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-30T00:00:00+00:00",
+     "crowd_probability": 0.046,
+     "crowd_observed_at_utc": "2026-05-29T00:00:18+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-19T00:00:00+00:00",
+     "crowd_probability": 0.0105,
+     "crowd_observed_at_utc": "2026-06-18T00:00:29+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x403a2992ce3adb0df0af7054074191b5dffe20fbd3bdcd4b993224529f6d4e4b",
+   "family": "target:17cdfaf7681d8126",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Romanian parliament dissolved by July 31?",
+   "decisive_bound_utc": "2026-08-01T04:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-04T20:06:05.971000+00:00",
+   "window_start_utc": "2026-05-04T20:06:05.971000+00:00",
+   "window_days": 87.3,
+   "daily_prices_in_window": 87,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-13T00:00:00+00:00",
+     "crowd_probability": 0.1,
+     "crowd_observed_at_utc": "2026-05-12T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-31T00:00:00+00:00",
+     "crowd_probability": 0.061,
+     "crowd_observed_at_utc": "2026-05-30T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-17T00:00:00+00:00",
+     "crowd_probability": 0.0795,
+     "crowd_observed_at_utc": "2026-06-16T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-04T00:00:00+00:00",
+     "crowd_probability": 0.0265,
+     "crowd_observed_at_utc": "2026-07-03T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-22T00:00:00+00:00",
+     "crowd_probability": 0.0145,
+     "crowd_observed_at_utc": "2026-07-21T00:00:15+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Kareem Allam win the 2026 Vancouver mayoral election?",
+   "decisive_bound_utc": "2026-10-17T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-02T20:25:00.516113+00:00",
+   "window_start_utc": "2026-04-20T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 179,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-07T00:00:00+00:00",
+     "crowd_probability": 0.33,
+     "crowd_observed_at_utc": "2026-05-06T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-12T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-06-11T00:00:05+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-18T00:00:00+00:00",
+     "crowd_probability": 0.515,
+     "crowd_observed_at_utc": "2026-07-17T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-23T00:00:00+00:00",
+     "crowd_probability": 0.135,
+     "crowd_observed_at_utc": "2026-08-22T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.025,
+     "crowd_observed_at_utc": "2026-09-27T00:00:15+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Ken Sim win the 2026 Vancouver mayoral election?",
+   "decisive_bound_utc": "2026-10-17T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-02T20:24:52.704939+00:00",
+   "window_start_utc": "2026-04-20T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 176,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-07T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-05-06T00:00:09+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-12T00:00:00+00:00",
+     "crowd_probability": 0.275,
+     "crowd_observed_at_utc": "2026-06-11T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-18T00:00:00+00:00",
+     "crowd_probability": 0.285,
+     "crowd_observed_at_utc": "2026-07-17T00:00:13+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-23T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-08-22T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.31,
+     "crowd_observed_at_utc": "2026-09-27T00:00:19+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Pete Fry win the 2026 Vancouver mayoral election?",
+   "decisive_bound_utc": "2026-10-17T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-02T20:25:21.357089+00:00",
+   "window_start_utc": "2026-04-20T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 179,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-07T00:00:00+00:00",
+     "crowd_probability": 0.136,
+     "crowd_observed_at_utc": "2026-05-06T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-12T00:00:00+00:00",
+     "crowd_probability": 0.092,
+     "crowd_observed_at_utc": "2026-06-11T00:00:05+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-18T00:00:00+00:00",
+     "crowd_probability": 0.097,
+     "crowd_observed_at_utc": "2026-07-17T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-23T00:00:00+00:00",
+     "crowd_probability": 0.29,
+     "crowd_observed_at_utc": "2026-08-22T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.6675,
+     "crowd_observed_at_utc": "2026-09-27T00:00:15+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXVANCOUVERMAYOR-26OCT17-JCOU",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will John Coupar win the 2026 Vancouver mayoral election?",
+   "decisive_bound_utc": "2026-10-17T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-16T15:00:00+00:00",
+   "window_start_utc": "2026-04-20T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 155,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-07T00:00:00+00:00",
+     "crowd_probability": 0.05,
+     "crowd_observed_at_utc": "2026-05-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-12T00:00:00+00:00",
+     "crowd_probability": 0.016,
+     "crowd_observed_at_utc": "2026-06-11T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-18T00:00:00+00:00",
+     "crowd_probability": 0.03,
+     "crowd_observed_at_utc": "2026-07-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-23T00:00:00+00:00",
+     "crowd_probability": 0.029,
+     "crowd_observed_at_utc": "2026-08-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.02,
+     "crowd_observed_at_utc": "2026-09-27T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Brad Bradford win the 2026 Toronto mayoral election?",
+   "decisive_bound_utc": "2026-10-26T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-01T18:40:20.636484+00:00",
+   "window_start_utc": "2026-04-29T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 175,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.2,
+     "crowd_observed_at_utc": "2026-05-15T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-21T00:00:00+00:00",
+     "crowd_probability": 0.23,
+     "crowd_observed_at_utc": "2026-06-20T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.185,
+     "crowd_observed_at_utc": "2026-07-26T00:00:33+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.115,
+     "crowd_observed_at_utc": "2026-08-31T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-07T00:00:00+00:00",
+     "crowd_probability": 0.115,
+     "crowd_observed_at_utc": "2026-10-06T00:00:26+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXTORONTOMAYOR-26OCT26-OCHO",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Olivia Chow win the 2026 Toronto mayoral election?",
+   "decisive_bound_utc": "2026-10-26T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-16T15:00:00+00:00",
+   "window_start_utc": "2026-04-29T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 169,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.81,
+     "crowd_observed_at_utc": "2026-05-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-21T00:00:00+00:00",
+     "crowd_probability": 0.785,
+     "crowd_observed_at_utc": "2026-06-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.78,
+     "crowd_observed_at_utc": "2026-07-25T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.85,
+     "crowd_observed_at_utc": "2026-08-31T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-07T00:00:00+00:00",
+     "crowd_probability": 0.897,
+     "crowd_observed_at_utc": "2026-10-06T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Mark Sutcliffe win the 2026 Ottawa mayoral election?",
+   "decisive_bound_utc": "2026-10-26T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-02T20:44:29.492549+00:00",
+   "window_start_utc": "2026-04-29T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 174,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.715,
+     "crowd_observed_at_utc": "2026-05-15T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-21T00:00:00+00:00",
+     "crowd_probability": 0.77,
+     "crowd_observed_at_utc": "2026-06-20T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-07-26T00:00:38+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.645,
+     "crowd_observed_at_utc": "2026-08-31T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-07T00:00:00+00:00",
+     "crowd_probability": 0.83,
+     "crowd_observed_at_utc": "2026-10-06T00:00:27+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Neil Saravanamuttoo win the 2026 Ottawa mayoral election?",
+   "decisive_bound_utc": "2026-10-26T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-02T20:44:49.733471+00:00",
+   "window_start_utc": "2026-04-29T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 174,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.0175,
+     "crowd_observed_at_utc": "2026-05-15T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-21T00:00:00+00:00",
+     "crowd_probability": 0.007,
+     "crowd_observed_at_utc": "2026-06-20T00:00:08+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-27T00:00:00+00:00",
+     "crowd_probability": 0.048,
+     "crowd_observed_at_utc": "2026-07-26T00:00:37+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.0185,
+     "crowd_observed_at_utc": "2026-08-31T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-07T00:00:00+00:00",
+     "crowd_probability": 0.0145,
+     "crowd_observed_at_utc": "2026-10-06T00:00:26+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Keanin Loomis win the 2026 Hamilton, Ontario mayoral election?",
+   "decisive_bound_utc": "2026-10-26T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-11T04:41:53.129352+00:00",
+   "window_start_utc": "2026-08-11T04:41:53.129352+00:00",
+   "window_days": 74.8,
+   "daily_prices_in_window": 73,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-18T00:00:00+00:00",
+     "crowd_probability": 0.3,
+     "crowd_observed_at_utc": "2026-08-17T00:00:17+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-02T00:00:00+00:00",
+     "crowd_probability": 0.615,
+     "crowd_observed_at_utc": "2026-09-01T00:00:28+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-17T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-09-16T00:00:16+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-02T00:00:00+00:00",
+     "crowd_probability": 0.565,
+     "crowd_observed_at_utc": "2026-10-01T00:00:20+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-17T00:00:00+00:00",
+     "crowd_probability": 0.61,
+     "crowd_observed_at_utc": "2026-10-16T00:00:31+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+   "family": "german-elections-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Katharina Pötter win the next Osnabrück mayoral election?",
+   "decisive_bound_utc": "2026-09-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-24T23:12:44.762270+00:00",
+   "window_start_utc": "2026-07-24T23:12:44.762270+00:00",
+   "window_days": 49.0,
+   "daily_prices_in_window": 48,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-29T00:00:00+00:00",
+     "crowd_probability": 0.76,
+     "crowd_observed_at_utc": "2026-07-28T00:00:24+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-08T00:00:00+00:00",
+     "crowd_probability": 0.525,
+     "crowd_observed_at_utc": "2026-08-07T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-18T00:00:00+00:00",
+     "crowd_probability": 0.635,
+     "crowd_observed_at_utc": "2026-08-17T00:00:20+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-28T00:00:00+00:00",
+     "crowd_probability": 0.74,
+     "crowd_observed_at_utc": "2026-08-27T00:00:21+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-07T00:00:00+00:00",
+     "crowd_probability": 0.685,
+     "crowd_observed_at_utc": "2026-09-06T00:00:24+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXALBERTASEPREF-26",
+   "family": "canada-elections-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the option in Alberta’s 2026 referendum asking whether the Government of Alberta should commence the legal process required under the Canadian Constitution to hold a binding provincial referendum on whether Alberta should separate from Canada pass?",
+   "decisive_bound_utc": "2026-10-19T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-27T14:00:00+00:00",
+   "window_start_utc": "2026-05-27T14:00:00+00:00",
+   "window_days": 143.4,
+   "daily_prices_in_window": 126,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-06-10T00:00:00+00:00",
+     "crowd_probability": 0.215,
+     "crowd_observed_at_utc": "2026-06-09T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-09T00:00:00+00:00",
+     "crowd_probability": 0.13,
+     "crowd_observed_at_utc": "2026-07-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-07T00:00:00+00:00",
+     "crowd_probability": 0.085,
+     "crowd_observed_at_utc": "2026-08-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-04T00:00:00+00:00",
+     "crowd_probability": 0.075,
+     "crowd_observed_at_utc": "2026-09-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-03T00:00:00+00:00",
+     "crowd_probability": 0.035,
+     "crowd_observed_at_utc": "2026-10-02T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCAWEALTHTAX-26",
+   "family": "target:bdc1f882b05df717",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will a one-time tax on billionaires ballot initiative in California pass?",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-29T15:00:00+00:00",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 179,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-05-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-06-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.35,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.33,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.275,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x04f1a10e79a106d18dc45e6087f0757456197ec5c6ffec2506cd066e8215fc62",
+   "family": "target:6bfba2ec38a5313c",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Billionaire one-time wealth tax on California ballot?",
+   "decisive_bound_utc": "2026-06-18T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-10-24T19:48:59.245874+00:00",
+   "window_start_utc": "2025-12-20T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 172,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-06T00:00:00+00:00",
+     "crowd_probability": 0.73,
+     "crowd_observed_at_utc": "2026-01-05T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-11T00:00:00+00:00",
+     "crowd_probability": 0.535,
+     "crowd_observed_at_utc": "2026-02-10T00:00:24+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-19T00:00:00+00:00",
+     "crowd_probability": 0.65,
+     "crowd_observed_at_utc": "2026-03-18T00:00:30+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-24T00:00:00+00:00",
+     "crowd_probability": 0.645,
+     "crowd_observed_at_utc": "2026-04-23T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-30T00:00:00+00:00",
+     "crowd_probability": 0.895,
+     "crowd_observed_at_utc": "2026-05-29T00:00:11+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x02031465497d820bbdcc2a75d3c93d39e0ff7cbfa50d314707d71c6952f2db3a",
+   "family": "venice-mayor-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Andrea Martella win the 2026 Venice mayoral election?",
+   "decisive_bound_utc": "2026-05-24T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-06T22:17:02.846150+00:00",
+   "window_start_utc": "2026-04-06T22:17:02.846150+00:00",
+   "window_days": 46.1,
+   "daily_prices_in_window": 39,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-11T00:00:00+00:00",
+     "crowd_probability": 0.395,
+     "crowd_observed_at_utc": "2026-04-09T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-20T00:00:00+00:00",
+     "crowd_probability": 0.445,
+     "crowd_observed_at_utc": "2026-04-19T00:00:47+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-29T00:00:00+00:00",
+     "crowd_probability": 0.715,
+     "crowd_observed_at_utc": "2026-04-28T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-09T00:00:00+00:00",
+     "crowd_probability": 0.665,
+     "crowd_observed_at_utc": "2026-05-08T00:00:03+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-18T00:00:00+00:00",
+     "crowd_probability": 0.845,
+     "crowd_observed_at_utc": "2026-05-17T00:00:23+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x5d861bb608d5f9e41dee2ec7180d6c6f1d115182d3e3092a9173f6051872e6c1",
+   "family": "bc-conservative-leadership-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Caroline Elliott win the 2026 British Columbia Conservative Party leadership election?",
+   "decisive_bound_utc": "2026-05-30T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-06T23:45:16.821969+00:00",
+   "window_start_utc": "2026-04-06T23:45:16.821969+00:00",
+   "window_days": 52.0,
+   "daily_prices_in_window": 50,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-12T00:00:00+00:00",
+     "crowd_probability": 0.41,
+     "crowd_observed_at_utc": "2026-04-11T00:00:43+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-22T00:00:00+00:00",
+     "crowd_probability": 0.46,
+     "crowd_observed_at_utc": "2026-04-21T00:00:43+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-02T00:00:00+00:00",
+     "crowd_probability": 0.28,
+     "crowd_observed_at_utc": "2026-05-01T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-13T00:00:00+00:00",
+     "crowd_probability": 0.745,
+     "crowd_observed_at_utc": "2026-05-12T00:00:04+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-23T00:00:00+00:00",
+     "crowd_probability": 0.805,
+     "crowd_observed_at_utc": "2026-05-22T00:00:09+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x47381a493e81772f69e695d4de92695602eb353caa4a7a3bbf3b5df2ffa7ec74",
+   "family": "boi-may-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will the Bank of Israel cut the interest rate at its May 25, 2026 monetary policy meeting?",
+   "decisive_bound_utc": "2026-05-25T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-02-25T16:26:59.338358+00:00",
+   "window_start_utc": "2026-02-25T16:26:59.338358+00:00",
+   "window_days": 87.3,
+   "daily_prices_in_window": 64,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-03-06T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-03-05T00:00:39+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-23T00:00:00+00:00",
+     "crowd_probability": 0.24,
+     "crowd_observed_at_utc": "2026-03-22T00:00:47+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-10T00:00:00+00:00",
+     "crowd_probability": 0.105,
+     "crowd_observed_at_utc": "2026-04-09T00:00:40+00:00"
+    },
+    {
+     "as_of_utc": "2026-04-27T00:00:00+00:00",
+     "crowd_probability": 0.4,
+     "crowd_observed_at_utc": "2026-04-26T00:00:10+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-15T00:00:00+00:00",
+     "crowd_probability": 0.62,
+     "crowd_observed_at_utc": "2026-05-14T00:00:23+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+   "family": "us-canada-bilateral-tariff-agreement-september-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "US-Canada diplomatic agreement to lower tariffs by September 30?",
+   "decisive_bound_utc": "2026-10-01T03:59:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-26T09:49:55.841091+00:00",
+   "window_start_utc": "2026-08-26T09:49:55.841091+00:00",
+   "window_days": 34.8,
+   "daily_prices_in_window": 35,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-29T00:00:00+00:00",
+     "crowd_probability": 0.235,
+     "crowd_observed_at_utc": "2026-08-28T00:00:27+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-05T00:00:00+00:00",
+     "crowd_probability": 0.055,
+     "crowd_observed_at_utc": "2026-09-04T00:00:22+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-12T00:00:00+00:00",
+     "crowd_probability": 0.175,
+     "crowd_observed_at_utc": "2026-09-11T00:00:24+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-19T00:00:00+00:00",
+     "crowd_probability": 0.095,
+     "crowd_observed_at_utc": "2026-09-18T00:00:25+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-26T00:00:00+00:00",
+     "crowd_probability": 0.03,
+     "crowd_observed_at_utc": "2026-09-25T00:00:29+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXBULGARIAPRES-26NOV15-IYOT",
+   "family": "bulgaria-presidential-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Iliana Yotova win the 2026 Bulgarian presidential election?",
+   "decisive_bound_utc": "2026-10-25T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-17T15:00:00+00:00",
+   "window_start_utc": "2026-04-28T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 172,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-15T00:00:00+00:00",
+     "crowd_probability": 0.62,
+     "crowd_observed_at_utc": "2026-05-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-20T00:00:00+00:00",
+     "crowd_probability": 0.53,
+     "crowd_observed_at_utc": "2026-06-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-26T00:00:00+00:00",
+     "crowd_probability": 0.515,
+     "crowd_observed_at_utc": "2026-07-25T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-31T00:00:00+00:00",
+     "crowd_probability": 0.755,
+     "crowd_observed_at_utc": "2026-08-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-06T00:00:00+00:00",
+     "crowd_probability": 0.885,
+     "crowd_observed_at_utc": "2026-10-05T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x79afea6a94f0b3dffb5e0886fa1dbd740d688029f7aba351dc46911bcb1b1f95",
+   "family": "nvidia-market-cap-june-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will NVIDIA be the largest company in the world by market cap on June 30?",
+   "decisive_bound_utc": "2026-06-30T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-10-10T21:52:43.171772+00:00",
+   "window_start_utc": "2026-01-01T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 144,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-18T00:00:00+00:00",
+     "crowd_probability": 0.62,
+     "crowd_observed_at_utc": "2026-01-17T00:00:30+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-23T00:00:00+00:00",
+     "crowd_probability": 0.725,
+     "crowd_observed_at_utc": "2026-02-22T00:00:40+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-31T00:00:00+00:00",
+     "crowd_probability": 0.78,
+     "crowd_observed_at_utc": "2026-03-29T00:00:52+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-06T00:00:00+00:00",
+     "crowd_probability": 0.645,
+     "crowd_observed_at_utc": "2026-05-05T00:00:20+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-11T00:00:00+00:00",
+     "crowd_probability": 0.94,
+     "crowd_observed_at_utc": "2026-06-10T00:00:08+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x0e4dccd37c5ff002a8896ab8a5003331f83be9f2dc1bbafc4856235cb0a5eedc",
+   "family": "anthropic-pentagon-agreement-june-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Anthropic make a deal with the Pentagon by June 30?",
+   "decisive_bound_utc": "2026-07-01T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-04-20T16:11:20.350000+00:00",
+   "window_start_utc": "2026-04-20T16:11:20.350000+00:00",
+   "window_days": 70.3,
+   "daily_prices_in_window": 69,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-04-27T00:00:00+00:00",
+     "crowd_probability": 0.545,
+     "crowd_observed_at_utc": "2026-04-26T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-11T00:00:00+00:00",
+     "crowd_probability": 0.26,
+     "crowd_observed_at_utc": "2026-05-10T00:00:09+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-25T00:00:00+00:00",
+     "crowd_probability": 0.295,
+     "crowd_observed_at_utc": "2026-05-24T00:00:06+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-08T00:00:00+00:00",
+     "crowd_probability": 0.15,
+     "crowd_observed_at_utc": "2026-06-07T00:00:15+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-22T00:00:00+00:00",
+     "crowd_probability": 0.095,
+     "crowd_observed_at_utc": "2026-06-21T00:00:10+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0xc8a898fa8ce2121e3bba1ee52120ed8ab4f8ea7ed5a6dcd9b138fe7b9e454c0b",
+   "family": "spacex-ipo-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "SpaceX (Space Exploration Technologies Corp.) IPO before 2027?",
+   "decisive_bound_utc": "2026-06-12T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-11-12T21:28:46.063710+00:00",
+   "window_start_utc": "2025-12-14T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 166,
+   "checkpoints": [
+    {
+     "as_of_utc": "2025-12-31T00:00:00+00:00",
+     "crowd_probability": 0.745,
+     "crowd_observed_at_utc": "2025-12-30T00:00:14+00:00"
+    },
+    {
+     "as_of_utc": "2026-02-05T00:00:00+00:00",
+     "crowd_probability": 0.855,
+     "crowd_observed_at_utc": "2026-02-04T00:00:30+00:00"
+    },
+    {
+     "as_of_utc": "2026-03-13T00:00:00+00:00",
+     "crowd_probability": 0.865,
+     "crowd_observed_at_utc": "2026-03-12T00:00:30+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.9855,
+     "crowd_observed_at_utc": "2026-05-23T00:00:06+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68",
+   "family": "apple-foldable-iphone-release-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Will Apple release a foldable iPhone before 2027?",
+   "decisive_bound_utc": "2026-10-23T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-12T18:29:58.307000+00:00",
+   "window_start_utc": "2026-04-26T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 177,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-13T00:00:00+00:00",
+     "crowd_probability": 0.835,
+     "crowd_observed_at_utc": "2026-05-12T00:00:16+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-18T00:00:00+00:00",
+     "crowd_probability": 0.865,
+     "crowd_observed_at_utc": "2026-06-17T00:00:11+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-24T00:00:00+00:00",
+     "crowd_probability": 0.875,
+     "crowd_observed_at_utc": "2026-07-23T00:00:19+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-29T00:00:00+00:00",
+     "crowd_probability": 0.982,
+     "crowd_observed_at_utc": "2026-08-28T00:00:25+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-04T00:00:00+00:00",
+     "crowd_probability": 0.9935,
+     "crowd_observed_at_utc": "2026-10-03T00:00:27+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x58412e1ecbb05d8351f7fa6d81ab733a06f3734d3f67d06aea35db61b6d21f9b",
+   "family": "solana-all-time-high-september-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Solana all time high by September 30, 2026?",
+   "decisive_bound_utc": "2026-10-01T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-16T22:00:08.164000+00:00",
+   "window_start_utc": "2026-04-04T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 163,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-27T00:00:00+00:00",
+     "crowd_probability": 0.038,
+     "crowd_observed_at_utc": "2026-05-26T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-02T00:00:00+00:00",
+     "crowd_probability": 0.0195,
+     "crowd_observed_at_utc": "2026-07-01T00:00:07+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-07T00:00:00+00:00",
+     "crowd_probability": 0.0085,
+     "crowd_observed_at_utc": "2026-08-06T00:00:12+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-12T00:00:00+00:00",
+     "crowd_probability": 0.01,
+     "crowd_observed_at_utc": "2026-09-11T00:00:21+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXSPACEXCOUNT-26AUG-14",
+   "family": "spacex-august-launch-count-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "How many launches will SpaceX have in Aug 2026? [Yes: Above 14]",
+   "decisive_bound_utc": "2026-09-01T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-28T14:00:00+00:00",
+   "window_start_utc": "2026-07-28T14:00:00+00:00",
+   "window_days": 33.4,
+   "daily_prices_in_window": 33,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-31T00:00:00+00:00",
+     "crowd_probability": 0.175,
+     "crowd_observed_at_utc": "2026-07-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-07T00:00:00+00:00",
+     "crowd_probability": 0.145,
+     "crowd_observed_at_utc": "2026-08-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-14T00:00:00+00:00",
+     "crowd_probability": 0.155,
+     "crowd_observed_at_utc": "2026-08-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-27T00:00:00+00:00",
+     "crowd_probability": 0.015,
+     "crowd_observed_at_utc": "2026-08-26T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXU3-26AUG-T4.0",
+   "family": "us-unemployment-august-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the unemployment rate (U-3) be above 4.0% in August?",
+   "decisive_bound_utc": "2026-09-04T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-06-06T17:40:00+00:00",
+   "window_start_utc": "2026-06-06T17:40:00+00:00",
+   "window_days": 88.3,
+   "daily_prices_in_window": 84,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-06-15T00:00:00+00:00",
+     "crowd_probability": 0.84,
+     "crowd_observed_at_utc": "2026-06-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-20T00:00:00+00:00",
+     "crowd_probability": 0.865,
+     "crowd_observed_at_utc": "2026-07-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-07T00:00:00+00:00",
+     "crowd_probability": 0.87,
+     "crowd_observed_at_utc": "2026-08-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-25T00:00:00+00:00",
+     "crowd_probability": 0.83,
+     "crowd_observed_at_utc": "2026-08-24T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXWTI-26NOV03-T79.99",
+   "family": "wti-front-month-november-3-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the WTI front-month settle oil price  be >79.99 on Nov 3, 2026?",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-06T21:10:00+00:00",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 178,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.545,
+     "crowd_observed_at_utc": "2026-05-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-06-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.485,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.935,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXSP500ADDQ-26SEP30-BE",
+   "family": "bloom-energy-sp500-addition-q3-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Bloom Energy be added to the S&P 500 in Q3 2026?",
+   "decisive_bound_utc": "2026-09-08T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-02T00:00:00+00:00",
+   "window_start_utc": "2026-07-02T00:00:00+00:00",
+   "window_days": 67.0,
+   "daily_prices_in_window": 61,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-08T00:00:00+00:00",
+     "crowd_probability": 0.29,
+     "crowd_observed_at_utc": "2026-07-07T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-22T00:00:00+00:00",
+     "crowd_probability": 0.125,
+     "crowd_observed_at_utc": "2026-07-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-17T00:00:00+00:00",
+     "crowd_probability": 0.27,
+     "crowd_observed_at_utc": "2026-08-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-31T00:00:00+00:00",
+     "crowd_probability": 0.5,
+     "crowd_observed_at_utc": "2026-08-30T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXBRENTMON-26AUG3117-T84.99",
+   "family": "brent-oil-august-close-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the brent crude oil close price be above 84.99 USD/Bbl on August 31, 2026 at 5:00 PM EDT?",
+   "decisive_bound_utc": "2026-08-31T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-01T10:00:00+00:00",
+   "window_start_utc": "2026-08-01T10:00:00+00:00",
+   "window_days": 28.6,
+   "daily_prices_in_window": 28,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-15T00:00:00+00:00",
+     "crowd_probability": 0.53,
+     "crowd_observed_at_utc": "2026-08-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-27T00:00:00+00:00",
+     "crowd_probability": 0.54,
+     "crowd_observed_at_utc": "2026-08-26T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXGDP-26OCT30-T3.0",
+   "family": "us-real-gdp-q3-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will **real GDP** increase by more than 3.0% in Q3 2026?",
+   "decisive_bound_utc": "2026-10-29T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-28T16:30:00+00:00",
+   "window_start_utc": "2026-07-28T16:30:00+00:00",
+   "window_days": 91.3,
+   "daily_prices_in_window": 91,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-06T00:00:00+00:00",
+     "crowd_probability": 0.545,
+     "crowd_observed_at_utc": "2026-08-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-25T00:00:00+00:00",
+     "crowd_probability": 0.355,
+     "crowd_observed_at_utc": "2026-08-24T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-12T00:00:00+00:00",
+     "crowd_probability": 0.435,
+     "crowd_observed_at_utc": "2026-09-11T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-30T00:00:00+00:00",
+     "crowd_probability": 0.695,
+     "crowd_observed_at_utc": "2026-09-29T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-18T00:00:00+00:00",
+     "crowd_probability": 0.68,
+     "crowd_observed_at_utc": "2026-10-17T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCPI-26OCT-T0.3",
+   "family": "us-cpi-october-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will CPI rise more than 0.3% in October 2026? [Yes: Above 0.3%]",
+   "decisive_bound_utc": "2026-11-10T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-02-20T15:00:00+00:00",
+   "window_start_utc": "2026-05-14T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 161,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-31T00:00:00+00:00",
+     "crowd_probability": 0.475,
+     "crowd_observed_at_utc": "2026-05-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-06T00:00:00+00:00",
+     "crowd_probability": 0.43,
+     "crowd_observed_at_utc": "2026-07-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-16T00:00:00+00:00",
+     "crowd_probability": 0.445,
+     "crowd_observed_at_utc": "2026-09-15T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-22T00:00:00+00:00",
+     "crowd_probability": 0.175,
+     "crowd_observed_at_utc": "2026-10-21T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCPICOREYOY-26AUG-T2.1",
+   "family": "us-core-inflation-august-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the rate of core CPI inflation be above 2.1% for the year ending in August 2026?",
+   "decisive_bound_utc": "2026-09-11T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-06-10T17:45:00+00:00",
+   "window_start_utc": "2026-06-10T17:45:00+00:00",
+   "window_days": 91.3,
+   "daily_prices_in_window": 65,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-06-19T00:00:00+00:00",
+     "crowd_probability": 0.975,
+     "crowd_observed_at_utc": "2026-06-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-08T00:00:00+00:00",
+     "crowd_probability": 0.98,
+     "crowd_observed_at_utc": "2026-07-07T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-31T00:00:00+00:00",
+     "crowd_probability": 0.98,
+     "crowd_observed_at_utc": "2026-08-30T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "polymarket:0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2",
+   "family": "gemini-four-public-release-2026",
+   "split": "test",
+   "source": "polymarket",
+   "question": "Gemini 4.0 released by November 30, 2026?",
+   "decisive_bound_utc": "2026-10-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-17T15:00:45.595509+00:00",
+   "window_start_utc": "2026-08-17T15:00:45.595509+00:00",
+   "window_days": 55.4,
+   "daily_prices_in_window": 54,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-23T00:00:00+00:00",
+     "crowd_probability": 0.84,
+     "crowd_observed_at_utc": "2026-08-22T00:00:25+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-03T00:00:00+00:00",
+     "crowd_probability": 0.915,
+     "crowd_observed_at_utc": "2026-09-02T00:00:25+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-14T00:00:00+00:00",
+     "crowd_probability": 0.895,
+     "crowd_observed_at_utc": "2026-09-13T00:00:23+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-25T00:00:00+00:00",
+     "crowd_probability": 0.94,
+     "crowd_observed_at_utc": "2026-09-24T00:00:36+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-06T00:00:00+00:00",
+     "crowd_probability": 0.9755,
+     "crowd_observed_at_utc": "2026-10-05T00:00:30+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "manifold:sdpIcSuEhh",
+   "family": "apple-wwdc-june-2026-keynote",
+   "split": "test",
+   "source": "manifold",
+   "question": "Will Apple mention Google or Gemini in its WWDC 2026 keynote?",
+   "decisive_bound_utc": "2026-06-08T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-16T17:16:47.342000+00:00",
+   "window_start_utc": "2026-05-16T17:16:47.342000+00:00",
+   "window_days": 21.3,
+   "daily_prices_in_window": 11,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-18T00:00:00+00:00",
+     "crowd_probability": 0.6078,
+     "crowd_observed_at_utc": "2026-05-17T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-27T00:00:00+00:00",
+     "crowd_probability": 0.7973,
+     "crowd_observed_at_utc": "2026-05-27T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-04T00:00:00+00:00",
+     "crowd_probability": 0.8038,
+     "crowd_observed_at_utc": "2026-06-04T00:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "manifold:SLggQd2AEp",
+   "family": "cisa-kev-catalog-may-2026-count",
+   "split": "test",
+   "source": "manifold",
+   "question": "Will CISA add at least 25 vulnerabilities to the KEV catalog in May 2026?",
+   "decisive_bound_utc": "2026-06-01T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-14T10:29:18.985000+00:00",
+   "window_start_utc": "2026-05-14T10:29:18.985000+00:00",
+   "window_days": 16.6,
+   "daily_prices_in_window": 7,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-16T00:00:00+00:00",
+     "crowd_probability": 0.2,
+     "crowd_observed_at_utc": "2026-05-16T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-26T00:00:00+00:00",
+     "crowd_probability": 0.0591,
+     "crowd_observed_at_utc": "2026-05-20T00:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "manifold:yQ565yCAc8",
+   "family": "us-may-2026-core-cpi-release",
+   "split": "test",
+   "source": "manifold",
+   "question": "Will the May 2026 US Core CPI be reported at 0.3% or higher (MoM)?",
+   "decisive_bound_utc": "2026-06-10T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-06-03T00:24:43.473000+00:00",
+   "window_start_utc": "2026-06-03T00:24:43.473000+00:00",
+   "window_days": 6.0,
+   "daily_prices_in_window": 4,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-06-04T00:00:00+00:00",
+     "crowd_probability": 0.3942,
+     "crowd_observed_at_utc": "2026-06-04T00:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "manifold:nuLNPLQpnQ",
+   "family": "apple-macbook-neo-entry-price-2026",
+   "split": "test",
+   "source": "manifold",
+   "question": "Will Apple stop selling the $599 MacBook Neo SKU before the end of 2026?",
+   "decisive_bound_utc": "2026-06-25T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-08T02:27:05.477000+00:00",
+   "window_start_utc": "2026-05-08T02:27:05.477000+00:00",
+   "window_days": 46.9,
+   "daily_prices_in_window": 3,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-12T00:00:00+00:00",
+     "crowd_probability": 0.2809,
+     "crowd_observed_at_utc": "2026-05-09T00:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXCBDECISIONCANADA-26OCT-H25",
+   "family": "bank-of-canada-october-28-2026-rate-decision",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Bank of Canada raise its policy rate by 25 basis points on October 28, 2026?",
+   "decisive_bound_utc": "2026-10-28T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-10-13T14:00:00+00:00",
+   "window_start_utc": "2026-05-01T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 163,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-18T00:00:00+00:00",
+     "crowd_probability": 0.975,
+     "crowd_observed_at_utc": "2026-05-11T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-23T00:00:00+00:00",
+     "crowd_probability": 0.245,
+     "crowd_observed_at_utc": "2026-06-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-03T00:00:00+00:00",
+     "crowd_probability": 0.09,
+     "crowd_observed_at_utc": "2026-09-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-09T00:00:00+00:00",
+     "crowd_probability": 0.2,
+     "crowd_observed_at_utc": "2026-10-08T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCBDSWEDEN-26NOV04-H25",
+   "family": "sweden-riksbank-november-2026-decision",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Sveriges Riksbank raise its policy rate by 1–25 basis points at its November 2026 meeting?",
+   "decisive_bound_utc": "2026-11-04T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-24T14:00:00+00:00",
+   "window_start_utc": "2026-09-24T14:00:00+00:00",
+   "window_days": 39.4,
+   "daily_prices_in_window": 39,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.31,
+     "crowd_observed_at_utc": "2026-09-26T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-30T00:00:00+00:00",
+     "crowd_probability": 0.805,
+     "crowd_observed_at_utc": "2026-10-29T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXCBDECISIONENGLAND-26NOV05-H25",
+   "family": "bank-of-england-november-2026-decision",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Bank of England raise its policy rate by 1–25 basis points at its November 2026 meeting?",
+   "decisive_bound_utc": "2026-11-05T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-25T19:00:00+00:00",
+   "window_start_utc": "2026-08-25T19:00:00+00:00",
+   "window_days": 70.2,
+   "daily_prices_in_window": 70,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-01T00:00:00+00:00",
+     "crowd_probability": 0.11,
+     "crowd_observed_at_utc": "2026-08-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-29T00:00:00+00:00",
+     "crowd_probability": 0.825,
+     "crowd_observed_at_utc": "2026-09-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-13T00:00:00+00:00",
+     "crowd_probability": 0.89,
+     "crowd_observed_at_utc": "2026-10-12T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-27T00:00:00+00:00",
+     "crowd_probability": 0.965,
+     "crowd_observed_at_utc": "2026-10-26T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCBDECISIONAUSTRALIA-26NOV02-H25",
+   "family": "rba-november-2026-decision",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Reserve Bank of Australia raise its policy rate by 1–25 basis points at its November 2026 meeting?",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-29T17:00:00+00:00",
+   "window_start_utc": "2026-09-29T17:00:00+00:00",
+   "window_days": 33.3,
+   "daily_prices_in_window": 33,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-03T00:00:00+00:00",
+     "crowd_probability": 0.315,
+     "crowd_observed_at_utc": "2026-10-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-16T00:00:00+00:00",
+     "crowd_probability": 0.25,
+     "crowd_observed_at_utc": "2026-10-15T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-23T00:00:00+00:00",
+     "crowd_probability": 0.575,
+     "crowd_observed_at_utc": "2026-10-22T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXTAICHUNGMAYOR-26NOV28-HHCH",
+   "family": "taiwan-local-elections-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Ho Hsin-chun win the 2026 Taichung mayoral election?",
+   "decisive_bound_utc": "2026-11-28T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-05T02:30:00+00:00",
+   "window_start_utc": "2026-09-05T02:30:00+00:00",
+   "window_days": 82.9,
+   "daily_prices_in_window": 75,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-13T00:00:00+00:00",
+     "crowd_probability": 0.115,
+     "crowd_observed_at_utc": "2026-09-12T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-29T00:00:00+00:00",
+     "crowd_probability": 0.1,
+     "crowd_observed_at_utc": "2026-09-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-16T00:00:00+00:00",
+     "crowd_probability": 0.27,
+     "crowd_observed_at_utc": "2026-10-15T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-02T00:00:00+00:00",
+     "crowd_probability": 0.17,
+     "crowd_observed_at_utc": "2026-11-01T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-18T00:00:00+00:00",
+     "crowd_probability": 0.24,
+     "crowd_observed_at_utc": "2026-11-17T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXTAOYUANMAYOR-26NOV28-CCHA",
+   "family": "taiwan-local-elections-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Chang San-cheng win the 2026 Taoyuan mayoral election?",
+   "decisive_bound_utc": "2026-11-28T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-27T19:30:00+00:00",
+   "window_start_utc": "2026-11-27T19:30:00+00:00",
+   "window_days": -0.8,
+   "daily_prices_in_window": 0,
+   "checkpoints": [],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXBERLINANYSEAT-26SEP20-BSW",
+   "family": "berlin-state-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will BSW win at least 1 seat in the 2026 Berlin state election?",
+   "decisive_bound_utc": "2026-09-20T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-17T16:30:00+00:00",
+   "window_start_utc": "2026-09-17T16:30:00+00:00",
+   "window_days": 1.3,
+   "daily_prices_in_window": 1,
+   "checkpoints": [],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXLJUBLJANAMAYOR-26NOV15-AROP",
+   "family": "slovenia-ljubljana-mayoral-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Anton Rop win the 2026 Ljubljana mayoral election?",
+   "decisive_bound_utc": "2026-11-15T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-05T21:00:00+00:00",
+   "window_start_utc": "2026-10-05T21:00:00+00:00",
+   "window_days": 39.1,
+   "daily_prices_in_window": 30,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-09T00:00:00+00:00",
+     "crowd_probability": 0.125,
+     "crowd_observed_at_utc": "2026-10-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-17T00:00:00+00:00",
+     "crowd_probability": 0.085,
+     "crowd_observed_at_utc": "2026-10-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-25T00:00:00+00:00",
+     "crowd_probability": 0.03,
+     "crowd_observed_at_utc": "2026-10-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-02T00:00:00+00:00",
+     "crowd_probability": 0.015,
+     "crowd_observed_at_utc": "2026-10-31T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-10T00:00:00+00:00",
+     "crowd_probability": 0.015,
+     "crowd_observed_at_utc": "2026-11-09T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXCHINAOILINV-26NOV10-T1450",
+   "family": "china-eia-strategic-oil-inventories-q3-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will China’s strategic oil inventories for Q3 2026 be above 1,450 million barrels?",
+   "decisive_bound_utc": "2026-11-10T17:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-28T23:30:00+00:00",
+   "window_start_utc": "2026-08-28T23:30:00+00:00",
+   "window_days": 72.7,
+   "daily_prices_in_window": 47,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-05T00:00:00+00:00",
+     "crowd_probability": 0.56,
+     "crowd_observed_at_utc": "2026-09-04T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-19T00:00:00+00:00",
+     "crowd_probability": 0.56,
+     "crowd_observed_at_utc": "2026-09-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-04T00:00:00+00:00",
+     "crowd_probability": 0.56,
+     "crowd_observed_at_utc": "2026-10-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-18T00:00:00+00:00",
+     "crowd_probability": 0.56,
+     "crowd_observed_at_utc": "2026-10-17T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-02T00:00:00+00:00",
+     "crowd_probability": 0.61,
+     "crowd_observed_at_utc": "2026-10-31T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCHICKENWINGM-26NOV27-T100",
+   "family": "us-usda-wholesale-chicken-wings-november-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the average U.S. wholesale price of whole chicken wings in November 2026 be above 100¢ per pound?",
+   "decisive_bound_utc": "2026-11-27T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-01T18:00:00+00:00",
+   "window_start_utc": "2026-11-01T18:00:00+00:00",
+   "window_days": 24.2,
+   "daily_prices_in_window": 21,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-04T00:00:00+00:00",
+     "crowd_probability": 0.51,
+     "crowd_observed_at_utc": "2026-11-03T05:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-13T00:00:00+00:00",
+     "crowd_probability": 0.71,
+     "crowd_observed_at_utc": "2026-11-12T05:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-23T00:00:00+00:00",
+     "crowd_probability": 0.84,
+     "crowd_observed_at_utc": "2026-11-19T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "manifold:OcSuStph6L",
+   "family": "us-china-xi-state-visit-september-2026",
+   "split": "test",
+   "source": "manifold",
+   "question": "Will Xi Jingping visit US before 2027?",
+   "decisive_bound_utc": "2026-09-23T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-05-11T07:31:23.589000+00:00",
+   "window_start_utc": "2026-05-11T07:31:23.589000+00:00",
+   "window_days": 133.7,
+   "daily_prices_in_window": 23,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.8669,
+     "crowd_observed_at_utc": "2026-05-24T00:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "manifold:ECdCgusP8y",
+   "family": "uk-x-online-safety-access-june-2026",
+   "split": "test",
+   "source": "manifold",
+   "question": "Will X.com be accessible in the UK on 30th June?",
+   "decisive_bound_utc": "2026-06-29T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-01-11T08:02:37.514000+00:00",
+   "window_start_utc": "2026-01-11T08:02:37.514000+00:00",
+   "window_days": 167.7,
+   "daily_prices_in_window": 20,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-01-28T00:00:00+00:00",
+     "crowd_probability": 0.9343,
+     "crowd_observed_at_utc": "2026-01-26T00:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-05-08T00:00:00+00:00",
+     "crowd_probability": 0.9669,
+     "crowd_observed_at_utc": "2026-05-01T00:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXRKLBLAUNCH-NEUT-26NOV01",
+   "family": "rocket-lab-neutron-first-launch",
+   "split": "test",
+   "source": "kalshi",
+   "question": "When will Rocket Lab Corporation launch Neutron?",
+   "decisive_bound_utc": "2026-10-14T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-06-30T19:38:00+00:00",
+   "window_start_utc": "2026-06-30T19:38:00+00:00",
+   "window_days": 104.2,
+   "daily_prices_in_window": 80,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-11T00:00:00+00:00",
+     "crowd_probability": 0.08,
+     "crowd_observed_at_utc": "2026-07-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-01T00:00:00+00:00",
+     "crowd_probability": 0.065,
+     "crowd_observed_at_utc": "2026-07-31T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-21T00:00:00+00:00",
+     "crowd_probability": 0.035,
+     "crowd_observed_at_utc": "2026-08-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-11T00:00:00+00:00",
+     "crowd_probability": 0.065,
+     "crowd_observed_at_utc": "2026-09-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-02T00:00:00+00:00",
+     "crowd_probability": 0.05,
+     "crowd_observed_at_utc": "2026-10-01T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXOPENADOPT-26OCT17-T39.9",
+   "family": "ramp-ai-adoption-index-september-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Ramp AI Index OpenAI model adoption rate for September 2026 be above 39.9%?",
+   "decisive_bound_utc": "2026-10-14T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-10T01:00:00+00:00",
+   "window_start_utc": "2026-09-10T01:00:00+00:00",
+   "window_days": 33.0,
+   "daily_prices_in_window": 33,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-13T00:00:00+00:00",
+     "crowd_probability": 0.475,
+     "crowd_observed_at_utc": "2026-09-12T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-26T00:00:00+00:00",
+     "crowd_probability": 0.48,
+     "crowd_observed_at_utc": "2026-09-25T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-03T00:00:00+00:00",
+     "crowd_probability": 0.49,
+     "crowd_observed_at_utc": "2026-10-02T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXJPSGINFL-26NOV24-JPVSG",
+   "family": "japan-singapore-october-2026-inflation-comparison",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Japan Inflation Rate YoY exceed Singapore Inflation Rate YoY for October 2026?",
+   "decisive_bound_utc": "2026-11-19T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-22T21:00:00+00:00",
+   "window_start_utc": "2026-10-22T21:00:00+00:00",
+   "window_days": 26.1,
+   "daily_prices_in_window": 18,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-30T00:00:00+00:00",
+     "crowd_probability": 0.285,
+     "crowd_observed_at_utc": "2026-10-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-10T00:00:00+00:00",
+     "crowd_probability": 0.455,
+     "crowd_observed_at_utc": "2026-11-09T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXLLM1-26NOV23-GOOG",
+   "family": "lmarena-leader-november-23-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Best AI this week",
+   "decisive_bound_utc": "2026-11-22T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-16T17:00:00+00:00",
+   "window_start_utc": "2026-11-16T17:00:00+00:00",
+   "window_days": 4.3,
+   "daily_prices_in_window": 4,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-18T00:00:00+00:00",
+     "crowd_probability": 0.94,
+     "crowd_observed_at_utc": "2026-11-17T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXCANEUINFL-26NOV16-CANVEU",
+   "family": "canada-euro-area-october-2026-inflation-comparison",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Canada Inflation Rate YoY exceed Euro Area Inflation Rate YoY for October 2026?",
+   "decisive_bound_utc": "2026-11-16T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-19T18:15:00+00:00",
+   "window_start_utc": "2026-10-19T18:15:00+00:00",
+   "window_days": 26.2,
+   "daily_prices_in_window": 19,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-22T00:00:00+00:00",
+     "crowd_probability": 0.075,
+     "crowd_observed_at_utc": "2026-10-21T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-01T00:00:00+00:00",
+     "crowd_probability": 0.015,
+     "crowd_observed_at_utc": "2026-10-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-12T00:00:00+00:00",
+     "crowd_probability": 0.015,
+     "crowd_observed_at_utc": "2026-11-11T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXCBDECISIONBRAZIL-26NOV04-HOLD",
+   "family": "brazil-copom-2026-11-04-rate-decision",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Central Bank of Brazil maintain current rate at the November Monetary Policy Meeting?",
+   "decisive_bound_utc": "2026-11-04T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-17T21:00:00+00:00",
+   "window_start_utc": "2026-09-17T21:00:00+00:00",
+   "window_days": 46.1,
+   "daily_prices_in_window": 46,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-22T00:00:00+00:00",
+     "crowd_probability": 0.31,
+     "crowd_observed_at_utc": "2026-09-21T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-01T00:00:00+00:00",
+     "crowd_probability": 0.25,
+     "crowd_observed_at_utc": "2026-09-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-10T00:00:00+00:00",
+     "crowd_probability": 0.05,
+     "crowd_observed_at_utc": "2026-10-09T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-20T00:00:00+00:00",
+     "crowd_probability": 0.09,
+     "crowd_observed_at_utc": "2026-10-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-29T00:00:00+00:00",
+     "crowd_probability": 0.7,
+     "crowd_observed_at_utc": "2026-10-28T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXISRSPEAKERDATE-27JAN01-26NOV18",
+   "family": "israel-legislative-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Knesset elect a Speaker before Nov 18, 2026?",
+   "decisive_bound_utc": "2026-11-17T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-06T18:00:00+00:00",
+   "window_start_utc": "2026-11-06T18:00:00+00:00",
+   "window_days": 9.2,
+   "daily_prices_in_window": 9,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-09T00:00:00+00:00",
+     "crowd_probability": 0.5,
+     "crowd_observed_at_utc": "2026-11-07T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXDATACENTCON-26NOV02-T92.5",
+   "family": "us-private-data-center-construction-september-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will U.S. private data center construction spending for September 2026 be above $92.5B?",
+   "decisive_bound_utc": "2026-11-02T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-01T17:00:00+00:00",
+   "window_start_utc": "2026-10-01T17:00:00+00:00",
+   "window_days": 30.3,
+   "daily_prices_in_window": 22,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-04T00:00:00+00:00",
+     "crowd_probability": 0.315,
+     "crowd_observed_at_utc": "2026-10-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-16T00:00:00+00:00",
+     "crowd_probability": 0.445,
+     "crowd_observed_at_utc": "2026-10-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-28T00:00:00+00:00",
+     "crowd_probability": 0.445,
+     "crowd_observed_at_utc": "2026-10-27T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXSWEDENPMVOTE-27JUL01-26NOV13",
+   "family": "sweden-elections-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Riksdag approve a new Prime Minister before Nov 13, 2026?",
+   "decisive_bound_utc": "2026-11-06T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-19T23:00:00+00:00",
+   "window_start_utc": "2026-10-19T23:00:00+00:00",
+   "window_days": 16.0,
+   "daily_prices_in_window": 16,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-21T00:00:00+00:00",
+     "crowd_probability": 0.195,
+     "crowd_observed_at_utc": "2026-10-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-31T00:00:00+00:00",
+     "crowd_probability": 0.14,
+     "crowd_observed_at_utc": "2026-10-30T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXDATACENTCON-26OCT01-T82.5",
+   "family": "us-private-data-center-construction-august-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will U.S. private data center construction spending for August 2026 be above $82.5B?",
+   "decisive_bound_utc": "2026-10-01T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-01T18:45:00+00:00",
+   "window_start_utc": "2026-09-01T18:45:00+00:00",
+   "window_days": 28.2,
+   "daily_prices_in_window": 27,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-04T00:00:00+00:00",
+     "crowd_probability": 0.18,
+     "crowd_observed_at_utc": "2026-09-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-15T00:00:00+00:00",
+     "crowd_probability": 0.165,
+     "crowd_observed_at_utc": "2026-09-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-27T00:00:00+00:00",
+     "crowd_probability": 0.215,
+     "crowd_observed_at_utc": "2026-09-26T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXSWISSNOVREF-26NOV29-WARACT",
+   "family": "switzerland-federal-referendums-november-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will War Materiel Act amendment pass?",
+   "decisive_bound_utc": "2026-11-29T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-05T02:30:00+00:00",
+   "window_start_utc": "2026-09-05T02:30:00+00:00",
+   "window_days": 83.9,
+   "daily_prices_in_window": 77,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-13T00:00:00+00:00",
+     "crowd_probability": 0.365,
+     "crowd_observed_at_utc": "2026-09-12T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-30T00:00:00+00:00",
+     "crowd_probability": 0.41,
+     "crowd_observed_at_utc": "2026-09-29T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-17T00:00:00+00:00",
+     "crowd_probability": 0.44,
+     "crowd_observed_at_utc": "2026-10-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-02T00:00:00+00:00",
+     "crowd_probability": 0.38,
+     "crowd_observed_at_utc": "2026-11-01T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-19T00:00:00+00:00",
+     "crowd_probability": 0.465,
+     "crowd_observed_at_utc": "2026-11-18T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCAPEVERDEPRES-26NOV15-PAICV",
+   "family": "cape-verde-presidential-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will PAICV win the 2026 Cape Verde presidential election?",
+   "decisive_bound_utc": "2026-11-15T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-08T21:37:00+00:00",
+   "window_start_utc": "2026-07-08T21:37:00+00:00",
+   "window_days": 128.1,
+   "daily_prices_in_window": 112,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-21T00:00:00+00:00",
+     "crowd_probability": 0.63,
+     "crowd_observed_at_utc": "2026-07-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-16T00:00:00+00:00",
+     "crowd_probability": 0.645,
+     "crowd_observed_at_utc": "2026-08-15T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-10T00:00:00+00:00",
+     "crowd_probability": 0.855,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-06T00:00:00+00:00",
+     "crowd_probability": 0.85,
+     "crowd_observed_at_utc": "2026-10-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-01T00:00:00+00:00",
+     "crowd_probability": 0.85,
+     "crowd_observed_at_utc": "2026-10-30T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXHUONMAYOR-26OCT27-AMCK",
+   "family": "tasmania-huon-valley-mayoral-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Abby McKibben win the 2026 Huon Valley mayoral election?",
+   "decisive_bound_utc": "2026-10-27T03:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-14T21:00:00+00:00",
+   "window_start_utc": "2026-09-14T21:00:00+00:00",
+   "window_days": 41.2,
+   "daily_prices_in_window": 41,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-19T00:00:00+00:00",
+     "crowd_probability": 0.265,
+     "crowd_observed_at_utc": "2026-09-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-27T00:00:00+00:00",
+     "crowd_probability": 0.315,
+     "crowd_observed_at_utc": "2026-09-26T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-05T00:00:00+00:00",
+     "crowd_probability": 0.32,
+     "crowd_observed_at_utc": "2026-10-04T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-13T00:00:00+00:00",
+     "crowd_probability": 0.325,
+     "crowd_observed_at_utc": "2026-10-12T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-22T00:00:00+00:00",
+     "crowd_probability": 0.345,
+     "crowd_observed_at_utc": "2026-10-21T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXHANNOVERMAYOR-26SEP13-GRE",
+   "family": "hannover-mayoral-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Greens win the 2026 Hannover mayoral election?",
+   "decisive_bound_utc": "2026-09-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-03T23:32:00+00:00",
+   "window_start_utc": "2026-08-03T23:32:00+00:00",
+   "window_days": 39.0,
+   "daily_prices_in_window": 38,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-07T00:00:00+00:00",
+     "crowd_probability": 0.485,
+     "crowd_observed_at_utc": "2026-08-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-15T00:00:00+00:00",
+     "crowd_probability": 0.49,
+     "crowd_observed_at_utc": "2026-08-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-23T00:00:00+00:00",
+     "crowd_probability": 0.515,
+     "crowd_observed_at_utc": "2026-08-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-31T00:00:00+00:00",
+     "crowd_probability": 0.77,
+     "crowd_observed_at_utc": "2026-08-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-08T00:00:00+00:00",
+     "crowd_probability": 0.75,
+     "crowd_observed_at_utc": "2026-09-07T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXPRAGUEMAYOR-26OCT10-PHLA",
+   "family": "prague-mayoral-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Petr Hlaváček win the first Prague mayoral election following the October 2026 municipal election?",
+   "decisive_bound_utc": "2026-10-09T12:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-08T23:00:00+00:00",
+   "window_start_utc": "2026-09-08T23:00:00+00:00",
+   "window_days": 29.5,
+   "daily_prices_in_window": 28,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-11T00:00:00+00:00",
+     "crowd_probability": 0.44,
+     "crowd_observed_at_utc": "2026-09-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-23T00:00:00+00:00",
+     "crowd_probability": 0.49,
+     "crowd_observed_at_utc": "2026-09-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-05T00:00:00+00:00",
+     "crowd_probability": 0.415,
+     "crowd_observed_at_utc": "2026-10-04T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXSRPSKAPRES-26OCT04-BBLA",
+   "family": "bosnia-republika-srpska-presidential-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Branko Blanusa win the 2026 Republika Srpska presidential election?",
+   "decisive_bound_utc": "2026-10-04T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-02T02:00:00+00:00",
+   "window_start_utc": "2026-09-02T02:00:00+00:00",
+   "window_days": 30.9,
+   "daily_prices_in_window": 27,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-05T00:00:00+00:00",
+     "crowd_probability": 0.45,
+     "crowd_observed_at_utc": "2026-09-04T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-17T00:00:00+00:00",
+     "crowd_probability": 0.35,
+     "crowd_observed_at_utc": "2026-09-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-29T00:00:00+00:00",
+     "crowd_probability": 0.36,
+     "crowd_observed_at_utc": "2026-09-28T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXYOKOHAMAMAYOR-26OCT18-AHAR",
+   "family": "yokohama-mayoral-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Atsumi Harasawa win the 2026 Yokohama mayoral election?",
+   "decisive_bound_utc": "2026-10-18T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-10T00:00:00+00:00",
+   "window_start_utc": "2026-10-10T00:00:00+00:00",
+   "window_days": 7.0,
+   "daily_prices_in_window": 7,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-12T00:00:00+00:00",
+     "crowd_probability": 0.565,
+     "crowd_observed_at_utc": "2026-10-11T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXSPAINPARLI-27-PP",
+   "family": "spain-general-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Who will win the next Spanish general election? [Yes: People's Party]",
+   "decisive_bound_utc": "2026-11-29T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-07-15T14:00:00+00:00",
+   "window_start_utc": "2026-06-02T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 163,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-06-19T00:00:00+00:00",
+     "crowd_probability": 0.785,
+     "crowd_observed_at_utc": "2026-06-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-07-25T00:00:00+00:00",
+     "crowd_probability": 0.78,
+     "crowd_observed_at_utc": "2026-07-24T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-30T00:00:00+00:00",
+     "crowd_probability": 0.815,
+     "crowd_observed_at_utc": "2026-08-29T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-05T00:00:00+00:00",
+     "crowd_probability": 0.87,
+     "crowd_observed_at_utc": "2026-10-04T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-10T00:00:00+00:00",
+     "crowd_probability": 0.88,
+     "crowd_observed_at_utc": "2026-11-09T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXVICTORIANSTATE-26NOV28-LIB",
+   "family": "victoria-state-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Liberals and Nationals win the 2026 Victorian state election?",
+   "decisive_bound_utc": "2026-11-28T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-20T16:21:00+00:00",
+   "window_start_utc": "2026-07-20T16:21:00+00:00",
+   "window_days": 129.3,
+   "daily_prices_in_window": 118,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-02T00:00:00+00:00",
+     "crowd_probability": 0.46,
+     "crowd_observed_at_utc": "2026-07-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-28T00:00:00+00:00",
+     "crowd_probability": 0.705,
+     "crowd_observed_at_utc": "2026-08-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-23T00:00:00+00:00",
+     "crowd_probability": 0.7,
+     "crowd_observed_at_utc": "2026-09-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-19T00:00:00+00:00",
+     "crowd_probability": 0.655,
+     "crowd_observed_at_utc": "2026-10-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-14T00:00:00+00:00",
+     "crowd_probability": 0.945,
+     "crowd_observed_at_utc": "2026-11-13T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXBCPREMIER-26OCT24-LDOE",
+   "family": "british-columbia-general-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Lorne Doerkson become Premier of British Columbia following the 2026 British Columbia general election?",
+   "decisive_bound_utc": "2026-10-24T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-23T20:00:00+00:00",
+   "window_start_utc": "2026-09-23T20:00:00+00:00",
+   "window_days": 29.2,
+   "daily_prices_in_window": 29,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-26T00:00:00+00:00",
+     "crowd_probability": 0.405,
+     "crowd_observed_at_utc": "2026-09-25T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-08T00:00:00+00:00",
+     "crowd_probability": 0.515,
+     "crowd_observed_at_utc": "2026-10-07T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-20T00:00:00+00:00",
+     "crowd_probability": 0.765,
+     "crowd_observed_at_utc": "2026-10-19T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXNAVAJOPRES-26NOV03-JJON",
+   "family": "navajo-nation-presidential-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Justin Jones win the 2026 Navajo Nation presidential election?",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-08T21:23:00+00:00",
+   "window_start_utc": "2026-07-08T21:23:00+00:00",
+   "window_days": 116.1,
+   "daily_prices_in_window": 112,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-20T00:00:00+00:00",
+     "crowd_probability": 0.125,
+     "crowd_observed_at_utc": "2026-07-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-12T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-08-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-04T00:00:00+00:00",
+     "crowd_probability": 0.54,
+     "crowd_observed_at_utc": "2026-09-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.545,
+     "crowd_observed_at_utc": "2026-09-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-21T00:00:00+00:00",
+     "crowd_probability": 0.59,
+     "crowd_observed_at_utc": "2026-10-20T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXONTLIBLEAD-26NOV21-LFAI",
+   "family": "ontario-liberal-leadership-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Lee Fairclough win the 2026 Ontario Liberal Party leadership election?",
+   "decisive_bound_utc": "2026-11-21T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-11T15:27:00+00:00",
+   "window_start_utc": "2026-08-11T15:27:00+00:00",
+   "window_days": 100.4,
+   "daily_prices_in_window": 90,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-21T00:00:00+00:00",
+     "crowd_probability": 0.1,
+     "crowd_observed_at_utc": "2026-08-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-10T00:00:00+00:00",
+     "crowd_probability": 0.19,
+     "crowd_observed_at_utc": "2026-09-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-30T00:00:00+00:00",
+     "crowd_probability": 0.35,
+     "crowd_observed_at_utc": "2026-09-29T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-20T00:00:00+00:00",
+     "crowd_probability": 0.475,
+     "crowd_observed_at_utc": "2026-10-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-09T00:00:00+00:00",
+     "crowd_probability": 0.645,
+     "crowd_observed_at_utc": "2026-11-08T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXFRPSNOM-26OCT01-RGLU",
+   "family": "french-socialist-presidential-primary-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Raphaël Glucksmann win the primary to select the French pôle socialiste’s candidate for the 2027 presidential election?",
+   "decisive_bound_utc": "2026-10-09T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-10T14:00:00+00:00",
+   "window_start_utc": "2026-07-10T14:00:00+00:00",
+   "window_days": 89.4,
+   "daily_prices_in_window": 86,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-19T00:00:00+00:00",
+     "crowd_probability": 0.11,
+     "crowd_observed_at_utc": "2026-07-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-06T00:00:00+00:00",
+     "crowd_probability": 0.265,
+     "crowd_observed_at_utc": "2026-08-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-24T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-08-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-11T00:00:00+00:00",
+     "crowd_probability": 0.69,
+     "crowd_observed_at_utc": "2026-09-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-29T00:00:00+00:00",
+     "crowd_probability": 0.765,
+     "crowd_observed_at_utc": "2026-09-28T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXEFTA2SIGS-27JAN03-AL218",
+   "family": "epstein-files-transparency-act-ii-discharge-petition-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Discharge Petition No. 27's highest official signature count be at least 218 before 12:00 PM ET on Jan 3, 2027?",
+   "decisive_bound_utc": "2026-11-12T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-03T22:00:00+00:00",
+   "window_start_utc": "2026-09-03T22:00:00+00:00",
+   "window_days": 68.1,
+   "daily_prices_in_window": 57,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-10T00:00:00+00:00",
+     "crowd_probability": 0.22,
+     "crowd_observed_at_utc": "2026-09-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-24T00:00:00+00:00",
+     "crowd_probability": 0.225,
+     "crowd_observed_at_utc": "2026-09-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-07T00:00:00+00:00",
+     "crowd_probability": 0.465,
+     "crowd_observed_at_utc": "2026-10-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-21T00:00:00+00:00",
+     "crowd_probability": 0.51,
+     "crowd_observed_at_utc": "2026-10-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-04T00:00:00+00:00",
+     "crowd_probability": 0.525,
+     "crowd_observed_at_utc": "2026-11-03T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXMINLEAD120-26NOV30-JJOR",
+   "family": "house-republican-leadership-election-120th-congress",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Jim Jordan win the House Minority Leader election for the 120th Congress?",
+   "decisive_bound_utc": "2026-11-10T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-23T14:00:00+00:00",
+   "window_start_utc": "2026-08-23T14:00:00+00:00",
+   "window_days": 77.4,
+   "daily_prices_in_window": 64,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-31T00:00:00+00:00",
+     "crowd_probability": 0.22,
+     "crowd_observed_at_utc": "2026-08-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-15T00:00:00+00:00",
+     "crowd_probability": 0.31,
+     "crowd_observed_at_utc": "2026-09-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-01T00:00:00+00:00",
+     "crowd_probability": 0.265,
+     "crowd_observed_at_utc": "2026-09-30T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-16T00:00:00+00:00",
+     "crowd_probability": 0.305,
+     "crowd_observed_at_utc": "2026-10-15T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-01T00:00:00+00:00",
+     "crowd_probability": 0.395,
+     "crowd_observed_at_utc": "2026-10-31T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXENTITYLIST-26NOV-SPEEDMATRIX",
+   "family": "us-entity-list-megaspeed-speedmatrix-november-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the United States Department of Commerce announce the addition of Speedmatrix as an expressly named entity to the Entity List before Jan 1, 2028?",
+   "decisive_bound_utc": "2026-11-23T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-09T21:00:00+00:00",
+   "window_start_utc": "2026-11-09T21:00:00+00:00",
+   "window_days": 12.1,
+   "daily_prices_in_window": 12,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-11T00:00:00+00:00",
+     "crowd_probability": 0.11,
+     "crowd_observed_at_utc": "2026-11-10T05:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-18T00:00:00+00:00",
+     "crowd_probability": 0.445,
+     "crowd_observed_at_utc": "2026-11-17T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXSPACEXSTARSHIP-15-26NOV27",
+   "family": "spacex-starship-flight-15-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will SpaceX launch another Starship before Nov 27, 2026?",
+   "decisive_bound_utc": "2026-11-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-29T15:30:00+00:00",
+   "window_start_utc": "2026-09-29T15:30:00+00:00",
+   "window_days": 43.4,
+   "daily_prices_in_window": 43,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-03T00:00:00+00:00",
+     "crowd_probability": 0.875,
+     "crowd_observed_at_utc": "2026-10-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-12T00:00:00+00:00",
+     "crowd_probability": 0.835,
+     "crowd_observed_at_utc": "2026-10-11T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-21T00:00:00+00:00",
+     "crowd_probability": 0.755,
+     "crowd_observed_at_utc": "2026-10-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-29T00:00:00+00:00",
+     "crowd_probability": 0.73,
+     "crowd_observed_at_utc": "2026-10-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-07T00:00:00+00:00",
+     "crowd_probability": 0.885,
+     "crowd_observed_at_utc": "2026-11-06T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXUSLEI-26NOV19-T-0.1",
+   "family": "us-conference-board-lei-october-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the MoM percent change in The Conference Board Leading Economic Index for the U.S. for October 2026 be above -0.1%?",
+   "decisive_bound_utc": "2026-11-19T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-22T19:00:00+00:00",
+   "window_start_utc": "2026-10-22T19:00:00+00:00",
+   "window_days": 26.2,
+   "daily_prices_in_window": 20,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-25T00:00:00+00:00",
+     "crowd_probability": 0.705,
+     "crowd_observed_at_utc": "2026-10-24T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-04T00:00:00+00:00",
+     "crowd_probability": 0.48,
+     "crowd_observed_at_utc": "2026-11-03T05:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-15T00:00:00+00:00",
+     "crowd_probability": 0.54,
+     "crowd_observed_at_utc": "2026-11-14T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXESTPRES-27JAN01-UMAD",
+   "family": "estonia-presidential-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Ülle Madise be the next President of Estonia before Jan 1, 2027?",
+   "decisive_bound_utc": "2026-09-02T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-03T23:18:00+00:00",
+   "window_start_utc": "2026-08-03T23:18:00+00:00",
+   "window_days": 28.0,
+   "daily_prices_in_window": 26,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-06T00:00:00+00:00",
+     "crowd_probability": 0.635,
+     "crowd_observed_at_utc": "2026-08-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-17T00:00:00+00:00",
+     "crowd_probability": 0.735,
+     "crowd_observed_at_utc": "2026-08-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-29T00:00:00+00:00",
+     "crowd_probability": 0.96,
+     "crowd_observed_at_utc": "2026-08-28T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXJOHANNESBURGMAYOR-26DEC31-HMAS",
+   "family": "johannesburg-mayor-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Herman Mashaba win the next Johannesburg mayoral election following the 2026 municipal elections?",
+   "decisive_bound_utc": "2026-11-27T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-09T20:00:00+00:00",
+   "window_start_utc": "2026-07-09T20:00:00+00:00",
+   "window_days": 139.2,
+   "daily_prices_in_window": 77,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-23T00:00:00+00:00",
+     "crowd_probability": 0.125,
+     "crowd_observed_at_utc": "2026-07-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-20T00:00:00+00:00",
+     "crowd_probability": 0.095,
+     "crowd_observed_at_utc": "2026-08-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.015,
+     "crowd_observed_at_utc": "2026-10-13T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXFCCLICENSECASE-ABC27",
+   "family": "fcc-abc-license-renewal-litigation-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will any federal court rule issues a preliminary or permanent injunction, vacatur, or stay halting all or part of the FCC's early ABC license renewal proceedings?",
+   "decisive_bound_utc": "2026-11-25T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-20T14:00:00+00:00",
+   "window_start_utc": "2026-08-20T14:00:00+00:00",
+   "window_days": 95.4,
+   "daily_prices_in_window": 85,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-30T00:00:00+00:00",
+     "crowd_probability": 0.55,
+     "crowd_observed_at_utc": "2026-08-24T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-18T00:00:00+00:00",
+     "crowd_probability": 0.695,
+     "crowd_observed_at_utc": "2026-09-17T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-07T00:00:00+00:00",
+     "crowd_probability": 0.67,
+     "crowd_observed_at_utc": "2026-10-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-26T00:00:00+00:00",
+     "crowd_probability": 0.7,
+     "crowd_observed_at_utc": "2026-10-25T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-14T00:00:00+00:00",
+     "crowd_probability": 0.495,
+     "crowd_observed_at_utc": "2026-11-13T05:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCAATSA-26JUL-26OCT01",
+   "family": "us-turkey-caatsa-sanctions-relief-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the White House, the U.S. Department of State, or the U.S. Department of the Treasury announce the completion of a sanctions-relief action, through a waiver, license, termination, revocation, delisting, or equivalent mechanism, that removes or suspends any sanction imposed on December 14, 2020, under CAATSA Section 231 against Turkey’s Presidency of Defense Industries (SSB) or any Turkish official named in that action, or authorizes conduct otherwise prohibited by any such sanction before Oct 1, 2026?",
+   "decisive_bound_utc": "2026-10-01T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-28T16:15:00+00:00",
+   "window_start_utc": "2026-07-28T16:15:00+00:00",
+   "window_days": 63.3,
+   "daily_prices_in_window": 62,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-04T00:00:00+00:00",
+     "crowd_probability": 0.25,
+     "crowd_observed_at_utc": "2026-08-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-16T00:00:00+00:00",
+     "crowd_probability": 0.225,
+     "crowd_observed_at_utc": "2026-08-15T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-29T00:00:00+00:00",
+     "crowd_probability": 0.2,
+     "crowd_observed_at_utc": "2026-08-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-11T00:00:00+00:00",
+     "crowd_probability": 0.205,
+     "crowd_observed_at_utc": "2026-09-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-23T00:00:00+00:00",
+     "crowd_probability": 0.14,
+     "crowd_observed_at_utc": "2026-09-22T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXBARMMCM-26OCT30-AMAC",
+   "family": "bangsamoro-chief-minister-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Abdulraof Macacua win the 2026 Bangsamoro Chief Minister election?",
+   "decisive_bound_utc": "2026-10-30T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-12T14:00:00+00:00",
+   "window_start_utc": "2026-10-12T14:00:00+00:00",
+   "window_days": 16.4,
+   "daily_prices_in_window": 10,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-14T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-10-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-24T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-10-23T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXSUEZWEEKLY-26NOV15-T330",
+   "family": "suez-canal-weekly-transits-nov-9-15-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will there be more than 330 transit calls through the Suez Canal from Nov 9, 2026 to Nov 15, 2026?",
+   "decisive_bound_utc": "2026-11-17T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-06T16:31:40+00:00",
+   "window_start_utc": "2026-11-06T16:31:40+00:00",
+   "window_days": 9.3,
+   "daily_prices_in_window": 9,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-09T00:00:00+00:00",
+     "crowd_probability": 0.055,
+     "crowd_observed_at_utc": "2026-11-08T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXPANAMAWEEKLY-26NOV15-T200",
+   "family": "panama-canal-weekly-transits-nov-9-15-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will there be more than 200 transit calls through the Panama Canal from Nov 9, 2026 to Nov 15, 2026?",
+   "decisive_bound_utc": "2026-11-17T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-06T16:31:40+00:00",
+   "window_start_utc": "2026-11-06T16:31:40+00:00",
+   "window_days": 9.3,
+   "daily_prices_in_window": 9,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-09T00:00:00+00:00",
+     "crowd_probability": 0.155,
+     "crowd_observed_at_utc": "2026-11-08T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXGRENADA-26NOV05-NDC",
+   "family": "grenada-general-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will NDC win the 2026 Grenadian general election?",
+   "decisive_bound_utc": "2026-11-05T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-12T14:00:00+00:00",
+   "window_start_utc": "2026-10-12T14:00:00+00:00",
+   "window_days": 22.4,
+   "daily_prices_in_window": 16,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-14T00:00:00+00:00",
+     "crowd_probability": 0.57,
+     "crowd_observed_at_utc": "2026-10-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-23T00:00:00+00:00",
+     "crowd_probability": 0.575,
+     "crowd_observed_at_utc": "2026-10-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-01T00:00:00+00:00",
+     "crowd_probability": 0.655,
+     "crowd_observed_at_utc": "2026-10-31T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXMALACCA-26NOV14-BN",
+   "family": "malacca-state-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will BN win the 2026 Malacca state election?",
+   "decisive_bound_utc": "2026-11-14T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-12T14:00:00+00:00",
+   "window_start_utc": "2026-10-12T14:00:00+00:00",
+   "window_days": 31.4,
+   "daily_prices_in_window": 20,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.8,
+     "crowd_observed_at_utc": "2026-10-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-22T00:00:00+00:00",
+     "crowd_probability": 0.8,
+     "crowd_observed_at_utc": "2026-10-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-03T00:00:00+00:00",
+     "crowd_probability": 0.8,
+     "crowd_observed_at_utc": "2026-11-02T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXBAYAREATRANSIT-26NOV03",
+   "family": "bay-area-regional-transit-measure-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the Bay Area Regional Transit Measure pass?",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-08T02:00:00+00:00",
+   "window_start_utc": "2026-10-08T02:00:00+00:00",
+   "window_days": 24.9,
+   "daily_prices_in_window": 25,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-30T00:00:00+00:00",
+     "crowd_probability": 0.55,
+     "crowd_observed_at_utc": "2026-10-29T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXMDQUESTION3-26NOV03",
+   "family": "maryland-question-3-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Maryland Question 3 pass?",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-04T00:30:00+00:00",
+   "window_start_utc": "2026-09-04T00:30:00+00:00",
+   "window_days": 59.0,
+   "daily_prices_in_window": 48,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-21T00:00:00+00:00",
+     "crowd_probability": 0.855,
+     "crowd_observed_at_utc": "2026-09-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-03T00:00:00+00:00",
+     "crowd_probability": 0.85,
+     "crowd_observed_at_utc": "2026-10-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.7,
+     "crowd_observed_at_utc": "2026-10-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-27T00:00:00+00:00",
+     "crowd_probability": 0.73,
+     "crowd_observed_at_utc": "2026-10-26T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXMOPROPA-26NOV03-YES",
+   "family": "missouri-proposition-a-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Missouri Proposition A pass?",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-05T02:30:00+00:00",
+   "window_start_utc": "2026-09-05T02:30:00+00:00",
+   "window_days": 57.9,
+   "daily_prices_in_window": 53,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-22T00:00:00+00:00",
+     "crowd_probability": 0.465,
+     "crowd_observed_at_utc": "2026-09-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-04T00:00:00+00:00",
+     "crowd_probability": 0.455,
+     "crowd_observed_at_utc": "2026-10-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.405,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-27T00:00:00+00:00",
+     "crowd_probability": 0.47,
+     "crowd_observed_at_utc": "2026-10-26T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXNCCOURT-26-AEAR",
+   "family": "north-carolina-supreme-court-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Who will win the Supreme Court race in North Carolina? [Yes: Anita Earls]",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-07-17T14:00:00+00:00",
+   "window_start_utc": "2026-05-07T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 102,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-05-24T00:00:00+00:00",
+     "crowd_probability": 0.67,
+     "crowd_observed_at_utc": "2026-05-19T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-06-29T00:00:00+00:00",
+     "crowd_probability": 0.765,
+     "crowd_observed_at_utc": "2026-06-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.845,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXMTCOURT-26-AEDD",
+   "family": "montana-supreme-court-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Who will win the Supreme Court race in Montana? [Yes: Amy Eddy]",
+   "decisive_bound_utc": "2026-11-03T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-04T23:00:00+00:00",
+   "window_start_utc": "2026-09-04T23:00:00+00:00",
+   "window_days": 58.0,
+   "daily_prices_in_window": 49,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-22T00:00:00+00:00",
+     "crowd_probability": 0.5,
+     "crowd_observed_at_utc": "2026-09-18T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-03T00:00:00+00:00",
+     "crowd_probability": 0.5,
+     "crowd_observed_at_utc": "2026-10-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-15T00:00:00+00:00",
+     "crowd_probability": 0.565,
+     "crowd_observed_at_utc": "2026-10-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-27T00:00:00+00:00",
+     "crowd_probability": 0.61,
+     "crowd_observed_at_utc": "2026-10-25T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXTOKENUSE-26NOV09-T207",
+   "family": "openrouter-weekly-token-usage-nov-2-8-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will OpenRouter token usage for Nov 2–8, 2026 be above 207T tokens?",
+   "decisive_bound_utc": "2026-11-09T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-02T17:00:00+00:00",
+   "window_start_utc": "2026-11-02T17:00:00+00:00",
+   "window_days": 5.3,
+   "daily_prices_in_window": 5,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-05T00:00:00+00:00",
+     "crowd_probability": 0.76,
+     "crowd_observed_at_utc": "2026-11-04T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXCBDSA-26NOV19-HOLD",
+   "family": "south-african-reserve-bank-november-2026-decision",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the South African Reserve Bank maintain the current rate at the November Monetary Policy Committee meeting?",
+   "decisive_bound_utc": "2026-11-19T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-09-22T22:30:00+00:00",
+   "window_start_utc": "2026-09-22T22:30:00+00:00",
+   "window_days": 56.1,
+   "daily_prices_in_window": 56,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-09-28T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-09-27T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-12T00:00:00+00:00",
+     "crowd_probability": 0.89,
+     "crowd_observed_at_utc": "2026-11-11T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXCBDINDONESIA-26NOV18-HOLD",
+   "family": "bank-indonesia-november-2026-decision",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Bank Indonesia maintain the current rate at the November Board of Governors Meeting?",
+   "decisive_bound_utc": "2026-11-18T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-19T20:50:00+00:00",
+   "window_start_utc": "2026-10-19T20:50:00+00:00",
+   "window_days": 28.1,
+   "daily_prices_in_window": 24,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-02T00:00:00+00:00",
+     "crowd_probability": 0.6,
+     "crowd_observed_at_utc": "2026-11-01T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-14T00:00:00+00:00",
+     "crowd_probability": 0.595,
+     "crowd_observed_at_utc": "2026-11-13T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXPOWERKWH-26NOV10-T19.2",
+   "family": "us-average-electricity-price-october-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the average price of electricity per kilowatt-hour in the U.S. city average for October 2026 be above 19.2¢?",
+   "decisive_bound_utc": "2026-11-10T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-21T20:00:00+00:00",
+   "window_start_utc": "2026-10-21T20:00:00+00:00",
+   "window_days": 18.2,
+   "daily_prices_in_window": 14,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-23T00:00:00+00:00",
+     "crowd_probability": 0.915,
+     "crowd_observed_at_utc": "2026-10-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-30T00:00:00+00:00",
+     "crowd_probability": 0.915,
+     "crowd_observed_at_utc": "2026-10-24T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-07T00:00:00+00:00",
+     "crowd_probability": 0.635,
+     "crowd_observed_at_utc": "2026-11-06T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXVHAPRPOTUS-26NOV13-B38.5",
+   "family": "trump-votehub-approval-nov-13-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Donald Trump's VoteHub approval polling average be between 38.4 and 38.6 at 10:00 AM ET on Nov 13, 2026?",
+   "decisive_bound_utc": "2026-11-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-11-06T20:20:00+00:00",
+   "window_start_utc": "2026-11-06T20:20:00+00:00",
+   "window_days": 5.2,
+   "daily_prices_in_window": 4,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-11-08T00:00:00+00:00",
+     "crowd_probability": 0.28,
+     "crowd_observed_at_utc": "2026-11-07T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXSPOT-26OCTMAU-790000000",
+   "family": "spotify-q3-2026-monthly-active-users",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Spotify Technology S.A. report Above 790 million monthly active users in Q3 2026?",
+   "decisive_bound_utc": "2026-10-22T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-29T01:28:00+00:00",
+   "window_start_utc": "2026-07-29T01:28:00+00:00",
+   "window_days": 83.9,
+   "daily_prices_in_window": 82,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-06T00:00:00+00:00",
+     "crowd_probability": 0.725,
+     "crowd_observed_at_utc": "2026-08-04T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-23T00:00:00+00:00",
+     "crowd_probability": 0.73,
+     "crowd_observed_at_utc": "2026-08-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-09T00:00:00+00:00",
+     "crowd_probability": 0.73,
+     "crowd_observed_at_utc": "2026-09-08T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-25T00:00:00+00:00",
+     "crowd_probability": 0.725,
+     "crowd_observed_at_utc": "2026-09-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-12T00:00:00+00:00",
+     "crowd_probability": 0.63,
+     "crowd_observed_at_utc": "2026-10-11T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXRDDT-26OCTDAU-134000000",
+   "family": "reddit-q3-2026-daily-active-uniques",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Reddit Inc. report Above 134 million daily active uniques in Q3 2026?",
+   "decisive_bound_utc": "2026-10-29T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-04T02:56:00+00:00",
+   "window_start_utc": "2026-08-04T02:56:00+00:00",
+   "window_days": 84.9,
+   "daily_prices_in_window": 57,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-12T00:00:00+00:00",
+     "crowd_probability": 0.685,
+     "crowd_observed_at_utc": "2026-08-10T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-29T00:00:00+00:00",
+     "crowd_probability": 0.705,
+     "crowd_observed_at_utc": "2026-08-28T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-15T00:00:00+00:00",
+     "crowd_probability": 0.705,
+     "crowd_observed_at_utc": "2026-09-13T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-02T00:00:00+00:00",
+     "crowd_probability": 0.705,
+     "crowd_observed_at_utc": "2026-10-01T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-19T00:00:00+00:00",
+     "crowd_probability": 0.735,
+     "crowd_observed_at_utc": "2026-10-18T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXCRWV-26NOVCENTERS-55",
+   "family": "coreweave-q3-2026-data-centers",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will CoreWeave, Inc. report Above 55 data centers in Q3 2026?",
+   "decisive_bound_utc": "2026-11-10T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-07T19:39:00+00:00",
+   "window_start_utc": "2026-08-07T19:39:00+00:00",
+   "window_days": 93.2,
+   "daily_prices_in_window": 84,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-17T00:00:00+00:00",
+     "crowd_probability": 0.795,
+     "crowd_observed_at_utc": "2026-08-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-04T00:00:00+00:00",
+     "crowd_probability": 0.79,
+     "crowd_observed_at_utc": "2026-09-03T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-23T00:00:00+00:00",
+     "crowd_probability": 0.715,
+     "crowd_observed_at_utc": "2026-09-22T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-12T00:00:00+00:00",
+     "crowd_probability": 0.715,
+     "crowd_observed_at_utc": "2026-10-11T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-30T00:00:00+00:00",
+     "crowd_probability": 0.58,
+     "crowd_observed_at_utc": "2026-10-29T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXUBER-26NOVTRIPS-4099999999.9999995",
+   "family": "uber-q3-2026-trips",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Uber Technologies Inc. report Above 4.1 billion total trips in Q3 2026?",
+   "decisive_bound_utc": "2026-11-04T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-07-29T14:36:00+00:00",
+   "window_start_utc": "2026-07-29T14:36:00+00:00",
+   "window_days": 96.4,
+   "daily_prices_in_window": 90,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-08T00:00:00+00:00",
+     "crowd_probability": 0.64,
+     "crowd_observed_at_utc": "2026-08-07T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-27T00:00:00+00:00",
+     "crowd_probability": 0.65,
+     "crowd_observed_at_utc": "2026-08-26T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-15T00:00:00+00:00",
+     "crowd_probability": 0.635,
+     "crowd_observed_at_utc": "2026-09-14T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-05T00:00:00+00:00",
+     "crowd_probability": 0.6,
+     "crowd_observed_at_utc": "2026-10-04T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-24T00:00:00+00:00",
+     "crowd_probability": 0.625,
+     "crowd_observed_at_utc": "2026-10-23T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXNEWZEALANDPARLI-26DEC31-NAT",
+   "family": "new-zealand-general-election-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will National win the next New Zealand general election?",
+   "decisive_bound_utc": "2026-11-07T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2025-12-16T15:00:00+00:00",
+   "window_start_utc": "2026-05-11T00:00:00+00:00",
+   "window_days": 179.0,
+   "daily_prices_in_window": 145,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-07-03T00:00:00+00:00",
+     "crowd_probability": 0.4,
+     "crowd_observed_at_utc": "2026-07-02T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-08T00:00:00+00:00",
+     "crowd_probability": 0.395,
+     "crowd_observed_at_utc": "2026-08-07T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-13T00:00:00+00:00",
+     "crowd_probability": 0.42,
+     "crowd_observed_at_utc": "2026-09-12T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-19T00:00:00+00:00",
+     "crowd_probability": 0.42,
+     "crowd_observed_at_utc": "2026-10-18T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXISLEMINISTER-26SEP24-CTHO",
+   "family": "isle-of-man-chief-minister-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will Chris Thomas become Chief Minister of Isle of Man following the 2026 Manx general election?",
+   "decisive_bound_utc": "2026-10-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-03T23:25:00+00:00",
+   "window_start_utc": "2026-08-03T23:25:00+00:00",
+   "window_days": 69.0,
+   "daily_prices_in_window": 69,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-10T00:00:00+00:00",
+     "crowd_probability": 0.085,
+     "crowd_observed_at_utc": "2026-08-09T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-24T00:00:00+00:00",
+     "crowd_probability": 0.205,
+     "crowd_observed_at_utc": "2026-08-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-07T00:00:00+00:00",
+     "crowd_probability": 0.225,
+     "crowd_observed_at_utc": "2026-09-06T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-21T00:00:00+00:00",
+     "crowd_probability": 0.22,
+     "crowd_observed_at_utc": "2026-09-20T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-10-05T00:00:00+00:00",
+     "crowd_probability": 0.355,
+     "crowd_observed_at_utc": "2026-10-04T04:00:00+00:00"
+    }
+   ],
+   "eligible": true
+  },
+  {
+   "event_key": "kalshi:KXBA-26OCTDELIV-161",
+   "family": "boeing-q3-2026-commercial-deliveries",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will The Boeing Company report above 161 commercial deliveries in Q3 2026?",
+   "decisive_bound_utc": "2026-10-13T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-06T17:10:00+00:00",
+   "window_start_utc": "2026-10-06T17:10:00+00:00",
+   "window_days": 5.3,
+   "daily_prices_in_window": 5,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-09T00:00:00+00:00",
+     "crowd_probability": 0.42,
+     "crowd_observed_at_utc": "2026-10-08T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXMAMDANIPOLL-26AUG13-AL64",
+   "family": "mamdani-siena-favorability-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will the percentage of New York City respondents who say they have a favorable opinion of Zohran Mamdani in Siena University’s poll be at least 64 in the first such poll released after Aug 13, 2026?",
+   "decisive_bound_utc": "2026-09-23T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-08-13T14:30:00+00:00",
+   "window_start_utc": "2026-08-13T14:30:00+00:00",
+   "window_days": 39.4,
+   "daily_prices_in_window": 24,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-08-17T00:00:00+00:00",
+     "crowd_probability": 0.55,
+     "crowd_observed_at_utc": "2026-08-16T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-08-25T00:00:00+00:00",
+     "crowd_probability": 0.545,
+     "crowd_observed_at_utc": "2026-08-23T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-02T00:00:00+00:00",
+     "crowd_probability": 0.555,
+     "crowd_observed_at_utc": "2026-09-01T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-10T00:00:00+00:00",
+     "crowd_probability": 0.545,
+     "crowd_observed_at_utc": "2026-09-05T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-09-18T00:00:00+00:00",
+     "crowd_probability": 0.545,
+     "crowd_observed_at_utc": "2026-09-15T04:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  },
+  {
+   "event_key": "kalshi:KXOMARVOTE-26",
+   "family": "ilhan-omar-house-vote-after-raid-2026",
+   "split": "test",
+   "source": "kalshi",
+   "question": "Will it be reported by the Clerk of the U.S. House of Representatives that Ilhan Omar casts a recorded vote in the U.S. House of Representatives before Dec 1, 2026?",
+   "decisive_bound_utc": "2026-11-09T00:00:00+00:00",
+   "error": null,
+   "market_open_utc": "2026-10-23T04:00:00+00:00",
+   "window_start_utc": "2026-10-23T04:00:00+00:00",
+   "window_days": 15.8,
+   "daily_prices_in_window": 15,
+   "checkpoints": [
+    {
+     "as_of_utc": "2026-10-27T00:00:00+00:00",
+     "crowd_probability": 0.7,
+     "crowd_observed_at_utc": "2026-10-26T04:00:00+00:00"
+    },
+    {
+     "as_of_utc": "2026-11-03T00:00:00+00:00",
+     "crowd_probability": 0.695,
+     "crowd_observed_at_utc": "2026-11-02T05:00:00+00:00"
+    }
+   ],
+   "eligible": false
+  }
+ ]
+}
