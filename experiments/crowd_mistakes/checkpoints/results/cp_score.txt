@@ -1,0 +1,94 @@
+
+=== all: 349 rows
+  linked vs crowd              n=349 ev=282 fam=60  0.17263 vs 0.17304  d -0.0004 event-CI [-0.0029,+0.0024] 64% | family-CI [-0.0027,+0.0020] 66%
+  base_rates vs crowd          n=349 ev=282 fam=60  0.17380 vs 0.17304  d +0.0008 event-CI [-0.0009,+0.0025] 19% | family-CI [-0.0017,+0.0023] 24%
+  hard_numbers vs crowd        n= 84 ev= 17 fam=14  0.22854 vs 0.26839  d -0.0398 event-CI [-0.0727,-0.0127] 100% | family-CI [-0.0767,-0.0126] 100%
+  combo_2_3_4 vs crowd         n=349 ev=282 fam=60  0.16665 vs 0.17304  d -0.0064 event-CI [-0.0124,-0.0010] 99% | family-CI [-0.0189,-0.0011] 100%
+  linked vs base_rates         n=349 ev=282 fam=60  0.17263 vs 0.17380  d -0.0012 event-CI [-0.0036,+0.0013] 82% | family-CI [-0.0033,+0.0022] 78%
+  linked vs hard_numbers       n= 84 ev= 17 fam=14  0.26669 vs 0.22854  d +0.0381 event-CI [+0.0096,+0.0720] 0% | family-CI [+0.0101,+0.0747] 0%
+  linked vs combo_2_3_4        n=349 ev=282 fam=60  0.17263 vs 0.16665  d +0.0060 event-CI [+0.0007,+0.0121] 1% | family-CI [+0.0005,+0.0183] 1%
+  base_rates vs hard_numbers   n= 84 ev= 17 fam=14  0.27120 vs 0.22854  d +0.0427 event-CI [+0.0141,+0.0773] 0% | family-CI [+0.0142,+0.0814] 0%
+  base_rates vs combo_2_3_4    n=349 ev=282 fam=60  0.17380 vs 0.16665  d +0.0071 event-CI [+0.0013,+0.0137] 0% | family-CI [+0.0014,+0.0199] 1%
+  hard_numbers vs combo_2_3_4  n= 84 ev= 17 fam=14  0.22854 vs 0.24016  d -0.0116 event-CI [-0.0257,+0.0011] 96% | family-CI [-0.0284,+0.0008] 96%
+
+=== new events (train split): 225 rows
+  linked vs crowd              n=225 ev=181 fam=25  0.14312 vs 0.14441  d -0.0013 event-CI [-0.0042,+0.0024] 78% | family-CI [-0.0059,+0.0019] 86%
+  base_rates vs crowd          n=225 ev=181 fam=25  0.14602 vs 0.14441  d +0.0016 event-CI [+0.0000,+0.0034] 2% | family-CI [-0.0013,+0.0032] 9%
+  hard_numbers vs crowd        n= 55 ev= 11 fam= 8  0.18357 vs 0.19739  d -0.0138 event-CI [-0.0262,-0.0040] 100% | family-CI [-0.0281,-0.0036] 100%
+  combo_2_3_4 vs crowd         n=225 ev=181 fam=25  0.14068 vs 0.14441  d -0.0037 event-CI [-0.0075,-0.0001] 98% | family-CI [-0.0163,-0.0005] 99%
+  linked vs base_rates         n=225 ev=181 fam=25  0.14312 vs 0.14602  d -0.0029 event-CI [-0.0054,-0.0001] 98% | family-CI [-0.0056,-0.0005] 99%
+  linked vs hard_numbers       n= 55 ev= 11 fam= 8  0.19479 vs 0.18357  d +0.0112 event-CI [-0.0031,+0.0293] 8% | family-CI [-0.0029,+0.0253] 6%
+  linked vs combo_2_3_4        n=225 ev=181 fam=25  0.14312 vs 0.14068  d +0.0024 event-CI [-0.0013,+0.0072] 13% | family-CI [-0.0012,+0.0143] 14%
+  base_rates vs hard_numbers   n= 55 ev= 11 fam= 8  0.19975 vs 0.18357  d +0.0162 event-CI [+0.0061,+0.0285] 0% | family-CI [+0.0071,+0.0295] 0%
+  base_rates vs combo_2_3_4    n=225 ev=181 fam=25  0.14602 vs 0.14068  d +0.0053 event-CI [+0.0016,+0.0092] 0% | family-CI [+0.0019,+0.0174] 0%
+  hard_numbers vs combo_2_3_4  n= 55 ev= 11 fam= 8  0.18357 vs 0.17968  d +0.0039 event-CI [-0.0050,+0.0111] 16% | family-CI [-0.0057,+0.0111] 17%
+
+=== 250-question events at other dates: 124 rows
+  linked vs crowd              n=124 ev=101 fam=35  0.22618 vs 0.22498  d +0.0012 event-CI [-0.0029,+0.0054] 29% | family-CI [-0.0033,+0.0041] 26%
+  base_rates vs crowd          n=124 ev=101 fam=35  0.22420 vs 0.22498  d -0.0008 event-CI [-0.0042,+0.0028] 68% | family-CI [-0.0041,+0.0031] 68%
+  hard_numbers vs crowd        n= 29 ev=  6 fam= 6  0.31383 vs 0.40304  d -0.0892 event-CI [-0.1578,-0.0222] 100% | family-CI [-0.1572,-0.0218] 100%
+  combo_2_3_4 vs crowd         n=124 ev=101 fam=35  0.21379 vs 0.22498  d -0.0112 event-CI [-0.0261,+0.0024] 94% | family-CI [-0.0342,+0.0017] 94%
+  linked vs base_rates         n=124 ev=101 fam=35  0.22618 vs 0.22420  d +0.0020 event-CI [-0.0028,+0.0070] 22% | family-CI [-0.0034,+0.0057] 21%
+  linked vs hard_numbers       n= 29 ev=  6 fam= 6  0.40304 vs 0.31383  d +0.0892 event-CI [+0.0222,+0.1578] 0% | family-CI [+0.0218,+0.1572] 0%
+  linked vs combo_2_3_4        n=124 ev=101 fam=35  0.22618 vs 0.21379  d +0.0124 event-CI [-0.0005,+0.0267] 3% | family-CI [-0.0000,+0.0340] 2%
+  base_rates vs hard_numbers   n= 29 ev=  6 fam= 6  0.40671 vs 0.31383  d +0.0929 event-CI [+0.0227,+0.1663] 0% | family-CI [+0.0194,+0.1641] 0%
+  base_rates vs combo_2_3_4    n=124 ev=101 fam=35  0.22420 vs 0.21379  d +0.0104 event-CI [-0.0044,+0.0266] 11% | family-CI [-0.0037,+0.0354] 10%
+  hard_numbers vs combo_2_3_4  n= 29 ev=  6 fam= 6  0.31383 vs 0.35488  d -0.0411 event-CI [-0.0612,-0.0231] 100% | family-CI [-0.0609,-0.0223] 100%
+
+=== political: 272 rows
+  linked vs crowd              n=272 ev=252 fam=41  0.14867 vs 0.14934  d -0.0007 event-CI [-0.0031,+0.0019] 71% | family-CI [-0.0034,+0.0023] 73%
+  base_rates vs crowd          n=272 ev=252 fam=41  0.14967 vs 0.14934  d +0.0003 event-CI [-0.0015,+0.0022] 38% | family-CI [-0.0034,+0.0022] 43%
+  hard_numbers vs crowd        n= 25 ev=  5 fam= 4  0.17085 vs 0.22337  d -0.0525 event-CI [-0.1135,-0.0074] 100% | family-CI [-0.1256,-0.0093] 100%
+  combo_2_3_4 vs crowd         n=272 ev=252 fam=41  0.14637 vs 0.14934  d -0.0030 event-CI [-0.0086,+0.0015] 88% | family-CI [-0.0162,+0.0007] 92%
+  linked vs base_rates         n=272 ev=252 fam=41  0.14867 vs 0.14967  d -0.0010 event-CI [-0.0036,+0.0017] 77% | family-CI [-0.0036,+0.0040] 68%
+  linked vs hard_numbers       n= 25 ev=  5 fam= 4  0.21249 vs 0.17085  d +0.0416 event-CI [-0.0110,+0.1105] 8% | family-CI [-0.0088,+0.1218] 6%
+  linked vs combo_2_3_4        n=272 ev=252 fam=41  0.14867 vs 0.14637  d +0.0023 event-CI [-0.0011,+0.0073] 17% | family-CI [-0.0011,+0.0150] 18%
+  base_rates vs hard_numbers   n= 25 ev=  5 fam= 4  0.22765 vs 0.17085  d +0.0568 event-CI [+0.0053,+0.1295] 0% | family-CI [+0.0076,+0.1456] 0%
+  base_rates vs combo_2_3_4    n=272 ev=252 fam=41  0.14967 vs 0.14637  d +0.0033 event-CI [-0.0016,+0.0097] 13% | family-CI [-0.0021,+0.0165] 12%
+  hard_numbers vs combo_2_3_4  n= 25 ev=  5 fam= 4  0.17085 vs 0.18395  d -0.0131 event-CI [-0.0357,+0.0069] 91% | family-CI [-0.0417,+0.0060] 92%
+
+=== nonpolitical: 77 rows
+  linked vs crowd              n= 77 ev= 30 fam=19  0.25729 vs 0.25677  d +0.0005 event-CI [-0.0065,+0.0092] 49% | family-CI [-0.0054,+0.0041] 44%
+  base_rates vs crowd          n= 77 ev= 30 fam=19  0.25902 vs 0.25677  d +0.0023 event-CI [-0.0008,+0.0059] 9% | family-CI [-0.0007,+0.0046] 8%
+  hard_numbers vs crowd        n= 59 ev= 12 fam=10  0.25299 vs 0.28746  d -0.0345 event-CI [-0.0750,-0.0048] 100% | family-CI [-0.0810,-0.0051] 100%
+  combo_2_3_4 vs crowd         n= 77 ev= 30 fam=19  0.23829 vs 0.25677  d -0.0185 event-CI [-0.0376,-0.0019] 99% | family-CI [-0.0420,-0.0012] 98%
+  linked vs base_rates         n= 77 ev= 30 fam=19  0.25729 vs 0.25902  d -0.0017 event-CI [-0.0076,+0.0046] 73% | family-CI [-0.0065,+0.0011] 85%
+  linked vs hard_numbers       n= 59 ev= 12 fam=10  0.28965 vs 0.25299  d +0.0367 event-CI [+0.0055,+0.0772] 0% | family-CI [+0.0072,+0.0805] 0%
+  linked vs combo_2_3_4        n= 77 ev= 30 fam=19  0.25729 vs 0.23829  d +0.0190 event-CI [+0.0007,+0.0395] 2% | family-CI [+0.0007,+0.0404] 2%
+  base_rates vs hard_numbers   n= 59 ev= 12 fam=10  0.28965 vs 0.25299  d +0.0367 event-CI [+0.0071,+0.0767] 0% | family-CI [+0.0077,+0.0819] 0%
+  base_rates vs combo_2_3_4    n= 77 ev= 30 fam=19  0.25902 vs 0.23829  d +0.0207 event-CI [+0.0032,+0.0402] 1% | family-CI [+0.0027,+0.0432] 1%
+  hard_numbers vs combo_2_3_4  n= 59 ev= 12 fam=10  0.25299 vs 0.26399  d -0.0110 event-CI [-0.0291,+0.0042] 91% | family-CI [-0.0322,+0.0038] 91%
+
+=== numeric: 84 rows
+  linked vs crowd              n= 84 ev= 17 fam=14  0.26669 vs 0.26839  d -0.0017 event-CI [-0.0086,+0.0070] 70% | family-CI [-0.0091,+0.0050] 69%
+  base_rates vs crowd          n= 84 ev= 17 fam=14  0.27120 vs 0.26839  d +0.0028 event-CI [-0.0010,+0.0073] 9% | family-CI [-0.0005,+0.0070] 6%
+  hard_numbers vs crowd        n= 84 ev= 17 fam=14  0.22854 vs 0.26839  d -0.0398 event-CI [-0.0727,-0.0127] 100% | family-CI [-0.0767,-0.0126] 100%
+  combo_2_3_4 vs crowd         n= 84 ev= 17 fam=14  0.24016 vs 0.26839  d -0.0282 event-CI [-0.0494,-0.0097] 100% | family-CI [-0.0509,-0.0100] 100%
+  linked vs base_rates         n= 84 ev= 17 fam=14  0.26669 vs 0.27120  d -0.0045 event-CI [-0.0107,+0.0024] 91% | family-CI [-0.0115,+0.0019] 91%
+  linked vs hard_numbers       n= 84 ev= 17 fam=14  0.26669 vs 0.22854  d +0.0381 event-CI [+0.0096,+0.0720] 0% | family-CI [+0.0101,+0.0747] 0%
+  linked vs combo_2_3_4        n= 84 ev= 17 fam=14  0.26669 vs 0.24016  d +0.0265 event-CI [+0.0065,+0.0492] 0% | family-CI [+0.0076,+0.0486] 0%
+  base_rates vs hard_numbers   n= 84 ev= 17 fam=14  0.27120 vs 0.22854  d +0.0427 event-CI [+0.0141,+0.0773] 0% | family-CI [+0.0142,+0.0814] 0%
+  base_rates vs combo_2_3_4    n= 84 ev= 17 fam=14  0.27120 vs 0.24016  d +0.0310 event-CI [+0.0107,+0.0542] 0% | family-CI [+0.0115,+0.0556] 0%
+  hard_numbers vs combo_2_3_4  n= 84 ev= 17 fam=14  0.22854 vs 0.24016  d -0.0116 event-CI [-0.0257,+0.0011] 96% | family-CI [-0.0284,+0.0008] 96%
+
+=== non-numeric: 265 rows
+  linked vs crowd              n=265 ev=265 fam=49  0.14282 vs 0.14282  d +0.0000 event-CI [-0.0023,+0.0024] 50% | family-CI [-0.0036,+0.0020] 50%
+  base_rates vs crowd          n=265 ev=265 fam=49  0.14292 vs 0.14282  d +0.0001 event-CI [-0.0016,+0.0018] 44% | family-CI [-0.0037,+0.0017] 51%
+  combo_2_3_4 vs crowd         n=265 ev=265 fam=49  0.14335 vs 0.14282  d +0.0005 event-CI [-0.0020,+0.0032] 34% | family-CI [-0.0041,+0.0023] 36%
+  linked vs base_rates         n=265 ev=265 fam=49  0.14282 vs 0.14292  d -0.0001 event-CI [-0.0025,+0.0025] 54% | family-CI [-0.0024,+0.0041] 52%
+  linked vs combo_2_3_4        n=265 ev=265 fam=49  0.14282 vs 0.14335  d -0.0005 event-CI [-0.0018,+0.0007] 81% | family-CI [-0.0017,+0.0018] 67%
+  base_rates vs combo_2_3_4    n=265 ev=265 fam=49  0.14292 vs 0.14335  d -0.0004 event-CI [-0.0030,+0.0020] 63% | family-CI [-0.0034,+0.0023] 67%
+
+=== excluding us-midterms-2026: 216 rows
+  linked vs crowd              n=216 ev=157 fam=59  0.19734 vs 0.19729  d +0.0000 event-CI [-0.0035,+0.0040] 50% | family-CI [-0.0033,+0.0026] 50%
+  base_rates vs crowd          n=216 ev=157 fam=59  0.19732 vs 0.19729  d +0.0000 event-CI [-0.0024,+0.0024] 50% | family-CI [-0.0023,+0.0025] 51%
+  hard_numbers vs crowd        n= 74 ev= 15 fam=13  0.23836 vs 0.28127  d -0.0429 event-CI [-0.0803,-0.0122] 100% | family-CI [-0.0855,-0.0122] 100%
+  combo_2_3_4 vs crowd         n=216 ev=157 fam=59  0.18677 vs 0.19729  d -0.0105 event-CI [-0.0196,-0.0020] 100% | family-CI [-0.0223,-0.0022] 100%
+  linked vs base_rates         n=216 ev=157 fam=59  0.19734 vs 0.19732  d +0.0000 event-CI [-0.0034,+0.0038] 49% | family-CI [-0.0035,+0.0029] 52%
+  linked vs hard_numbers       n= 74 ev= 15 fam=13  0.28199 vs 0.23836  d +0.0436 event-CI [+0.0117,+0.0817] 0% | family-CI [+0.0126,+0.0845] 0%
+  linked vs combo_2_3_4        n=216 ev=157 fam=59  0.19734 vs 0.18677  d +0.0106 event-CI [+0.0021,+0.0197] 0% | family-CI [+0.0022,+0.0216] 0%
+  base_rates vs hard_numbers   n= 74 ev= 15 fam=13  0.28481 vs 0.23836  d +0.0465 event-CI [+0.0144,+0.0853] 0% | family-CI [+0.0146,+0.0909] 0%
+  base_rates vs combo_2_3_4    n=216 ev=157 fam=59  0.19732 vs 0.18677  d +0.0105 event-CI [+0.0013,+0.0206] 1% | family-CI [+0.0012,+0.0235] 1%
+  hard_numbers vs combo_2_3_4  n= 74 ev= 15 fam=13  0.23836 vs 0.25236  d -0.0140 event-CI [-0.0295,+0.0001] 97% | family-CI [-0.0324,-0.0002] 98%
+
+behaviour: {'linked': {'rows': 349, 'kept': 206, 'up': 65, 'down': 78, 'mean_abs_shift': 0.0131}, 'base_rates': {'rows': 349, 'kept': 245, 'up': 34, 'down': 70, 'mean_abs_shift': 0.0087}, 'hard_numbers': {'rows': 84, 'kept': 32, 'up': 24, 'down': 28, 'mean_abs_shift': 0.0518}, 'combo_2_3_4': {'rows': 349, 'kept': 173, 'up': 80, 'down': 96, 'mean_abs_shift': 0.0211}}

@@ -1,0 +1,34 @@
+sibling rows: 122; kept at crowd 54, up 8, down 60, mean |shift| 0.0599
+
+=== PRIMARY: state facts vs crowd, all sibling rows (cluster = parent event)
+  all sibling rows                         n=122 cl= 56  0.06942 vs 0.08093  d -0.0115 event-CI [-0.0219,-0.0017] 99% | family-CI [-0.0221,-0.0002] 98%
+
+=== other slices (sibling rows)
+  with a timeline                          n= 68 cl= 36  0.10007 vs 0.09922  d +0.0008 event-CI [-0.0123,+0.0136] 46% | family-CI [-0.0111,+0.0133] 44%
+  without a timeline                       n= 54 cl= 31  0.03083 vs 0.05790  d -0.0271 event-CI [-0.0413,-0.0151] 100% | family-CI [-0.0372,-0.0158] 100%
+  split=train                              n= 46 cl= 19  0.09763 vs 0.09904  d -0.0014 event-CI [-0.0196,+0.0170] 56% | family-CI [-0.0115,+0.0156] 61%
+  split=validation                         n= 49 cl= 24  0.04189 vs 0.06414  d -0.0222 event-CI [-0.0415,-0.0075] 100% | family-CI [-0.0422,-0.0014] 98%
+  split=test                               n= 27 cl= 13  0.07132 vs 0.08055  d -0.0092 event-CI [-0.0183,-0.0024] 100% | family-CI [-0.0183,-0.0030] 100%
+  crowd 0.3-0.9                            n= 30 cl= 23  0.14696 vs 0.17851  d -0.0315 event-CI [-0.0660,-0.0026] 98% | family-CI [-0.0595,+0.0006] 97%
+  crowd 0.1-0.3                            n= 92 cl= 41  0.04413 vs 0.04911  d -0.0050 event-CI [-0.0126,+0.0038] 88% | family-CI [-0.0132,+0.0038] 86%
+  moved off crowd (>=0.005)                n= 68 cl= 40  0.05576 vs 0.07641  d -0.0206 event-CI [-0.0373,-0.0033] 99% | family-CI [-0.0355,-0.0015] 98%
+  moved >= 0.05                            n= 58 cl= 36  0.06169 vs 0.08586  d -0.0242 event-CI [-0.0429,-0.0051] 99% | family-CI [-0.0396,-0.0011] 98%
+  moved rows pointing toward the outcome: 58 of 68
+
+=== by family (sibling rows, families with 5+ rows)
+  us-iran-israel-2026              n= 20 d -0.0116
+  brazil-elections-2026            n= 20 d -0.0383
+  russia-ukraine-2026              n= 20 d -0.0070
+  korea-elections-2026             n=  8 d -0.0071
+  canada-elections-2026            n=  7 d -0.0060
+  german-elections-2026            n=  5 d -0.0275
+
+=== robustness: drop the k best rows for state facts (sibling rows)
+  drop  1: d -0.0099
+  drop  3: d -0.0069
+  drop  5: d -0.0048
+  drop 10: d -0.0016
+
+=== descriptive: earlier non-midterm state-facts rows + sibling rows pooled (events repeat across sets)
+  pooled                                   n=526 cl=208  0.13593 vs 0.14287  d -0.0069 event-CI [-0.0110,-0.0028] 100% | family-CI [-0.0103,-0.0027] 100%
+  pooled political                         n=463 cl=186  0.12763 vs 0.13511  d -0.0075 event-CI [-0.0116,-0.0033] 100% | family-CI [-0.0107,-0.0032] 100%

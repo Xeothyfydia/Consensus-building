@@ -1,0 +1,88 @@
+
+=== combo_2_3_4 / test: 150 rows, 121 families
+slice                     n          crowd          plattlong_background        experts           item
+overall             150/121        0.15344        0.15150        0.15231        0.15191        0.14764
+political             94/65        0.15781        0.15521        0.15515        0.15720        0.15641
+nonpolitical          56/56        0.14611        0.14528        0.14756        0.14302        0.13292
+family_weighted                    0.15146        0.15035        0.15226        0.14917        0.14570
+  overall         item-crowd: -0.0058 [-0.0133,+0.0010] 95% | item-platt: -0.0039 [-0.0132,+0.0043] 82% | item-long_background: -0.0047 [-0.0132,+0.0025] 90%
+  political       item-crowd: -0.0014 [-0.0074,+0.0056] 66% | item-platt: +0.0012 [-0.0072,+0.0105] 40% | item-long_background: +0.0013 [-0.0054,+0.0079] 35%
+  nonpolitical    item-crowd: -0.0132 [-0.0306,-0.0001] 98% | item-platt: -0.0124 [-0.0317,+0.0028] 94% | item-long_background: -0.0146 [-0.0322,+0.0008] 97%
+  family_weighted item-crowd: -0.0058 [-0.0147,+0.0019] 92% | item-platt: -0.0046 [-0.0153,+0.0047] 83% | item-long_background: -0.0066 [-0.0160,+0.0019] 94%
+  centred long_background acc 0.520 vs 0.476 skill +0.044 CI [-0.026,+0.105]; mean|shift| 0.0195
+  centred experts        acc 0.667 vs 0.634 skill +0.033 CI [-0.070,+0.135]; mean|shift| 0.0138
+  centred item           acc 0.662 vs 0.595 skill +0.067 CI [-0.011,+0.142]; mean|shift| 0.0283
+
+=== combo_2_3_4 / test, rows with item data: 150 rows, 121 families
+slice                     n          crowd          plattlong_background        experts           item
+overall             150/121        0.15344        0.15150        0.15231        0.15191        0.14764
+political             94/65        0.15781        0.15521        0.15515        0.15720        0.15641
+nonpolitical          56/56        0.14611        0.14528        0.14756        0.14302        0.13292
+family_weighted                    0.15146        0.15035        0.15226        0.14917        0.14570
+  overall         item-crowd: -0.0058 [-0.0133,+0.0010] 95% | item-platt: -0.0039 [-0.0132,+0.0043] 82% | item-long_background: -0.0047 [-0.0132,+0.0025] 90%
+  political       item-crowd: -0.0014 [-0.0074,+0.0056] 66% | item-platt: +0.0012 [-0.0072,+0.0105] 40% | item-long_background: +0.0013 [-0.0054,+0.0079] 35%
+  nonpolitical    item-crowd: -0.0132 [-0.0306,-0.0001] 98% | item-platt: -0.0124 [-0.0317,+0.0028] 94% | item-long_background: -0.0146 [-0.0322,+0.0008] 97%
+  family_weighted item-crowd: -0.0058 [-0.0147,+0.0019] 92% | item-platt: -0.0046 [-0.0153,+0.0047] 83% | item-long_background: -0.0066 [-0.0160,+0.0019] 94%
+  centred long_background acc 0.520 vs 0.476 skill +0.044 CI [-0.026,+0.105]; mean|shift| 0.0195
+  centred experts        acc 0.667 vs 0.634 skill +0.033 CI [-0.070,+0.135]; mean|shift| 0.0138
+  centred item           acc 0.662 vs 0.595 skill +0.067 CI [-0.011,+0.142]; mean|shift| 0.0283
+
+=== combo_2_3_4 / validation: 100 rows, 34 families
+slice                     n          crowd          plattlong_background        experts           item
+overall              100/34        0.15784        0.15930        0.15354        0.15534        0.15618
+political              72/6        0.19584        0.19923        0.18992        0.19237        0.19369
+nonpolitical          28/28        0.06013        0.05661        0.06001        0.06013        0.05975
+family_weighted                    0.07885        0.07776        0.07580        0.07582        0.07504
+  overall         item-crowd: -0.0017 [-0.0073,+0.0025] 77% | item-platt: -0.0031 [-0.0096,+0.0044] 80% | item-long_background: +0.0026 [-0.0029,+0.0060] 15%
+  political       item-crowd: -0.0022 [-0.0326,+0.0034] 79% | item-platt: -0.0055 [-0.0485,+0.0020] 92% | item-long_background: +0.0038 [-0.0077,+0.0081] 10%
+  nonpolitical    item-crowd: -0.0004 [-0.0051,+0.0040] 56% | item-platt: +0.0031 [-0.0056,+0.0116] 24% | item-long_background: -0.0003 [-0.0049,+0.0040] 54%
+  family_weighted item-crowd: -0.0038 [-0.0110,+0.0019] 88% | item-platt: -0.0027 [-0.0145,+0.0075] 67% | item-long_background: -0.0008 [-0.0047,+0.0030] 64%
+  centred long_background acc 0.510 vs 0.424 skill +0.086 CI [+0.033,+0.130]; mean|shift| 0.0163
+  centred experts        acc 0.657 vs 0.558 skill +0.099 CI [-0.084,+0.302]; mean|shift| 0.0149
+  centred item           acc 0.732 vs 0.664 skill +0.068 CI [-0.036,+0.166]; mean|shift| 0.0209
+
+=== combo_2_3_4 / validation, rows with item data: 100 rows, 34 families
+slice                     n          crowd          plattlong_background        experts           item
+overall              100/34        0.15784        0.15930        0.15354        0.15534        0.15618
+political              72/6        0.19584        0.19923        0.18992        0.19237        0.19369
+nonpolitical          28/28        0.06013        0.05661        0.06001        0.06013        0.05975
+family_weighted                    0.07885        0.07776        0.07580        0.07582        0.07504
+  overall         item-crowd: -0.0017 [-0.0073,+0.0025] 77% | item-platt: -0.0031 [-0.0096,+0.0044] 80% | item-long_background: +0.0026 [-0.0029,+0.0060] 15%
+  political       item-crowd: -0.0022 [-0.0326,+0.0034] 79% | item-platt: -0.0055 [-0.0485,+0.0020] 92% | item-long_background: +0.0038 [-0.0077,+0.0081] 10%
+  nonpolitical    item-crowd: -0.0004 [-0.0051,+0.0040] 56% | item-platt: +0.0031 [-0.0056,+0.0116] 24% | item-long_background: -0.0003 [-0.0049,+0.0040] 54%
+  family_weighted item-crowd: -0.0038 [-0.0110,+0.0019] 88% | item-platt: -0.0027 [-0.0145,+0.0075] 67% | item-long_background: -0.0008 [-0.0047,+0.0030] 64%
+  centred long_background acc 0.510 vs 0.424 skill +0.086 CI [+0.033,+0.130]; mean|shift| 0.0163
+  centred experts        acc 0.657 vs 0.558 skill +0.099 CI [-0.084,+0.302]; mean|shift| 0.0149
+  centred item           acc 0.732 vs 0.664 skill +0.068 CI [-0.036,+0.166]; mean|shift| 0.0209
+
+=== combo_2_3_4 / combined: 250 rows, 155 families
+slice                     n          crowd          plattlong_background        experts           item
+overall             250/155        0.15520        0.15462        0.15281        0.15328        0.15106
+political            166/71        0.17431        0.17430        0.17023        0.17245        0.17258
+nonpolitical          84/84        0.11745        0.11572        0.11837        0.11539        0.10853
+family_weighted                    0.13553        0.13442        0.13549        0.13308        0.13020
+  overall         item-crowd: -0.0041 [-0.0095,+0.0002] 97% | item-platt: -0.0036 [-0.0097,+0.0023] 89% | item-long_background: -0.0017 [-0.0079,+0.0028] 75%
+  political       item-crowd: -0.0017 [-0.0065,+0.0029] 78% | item-platt: -0.0017 [-0.0075,+0.0054] 71% | item-long_background: +0.0024 [-0.0029,+0.0065] 17%
+  nonpolitical    item-crowd: -0.0089 [-0.0209,+0.0002] 97% | item-platt: -0.0072 [-0.0209,+0.0036] 89% | item-long_background: -0.0098 [-0.0221,+0.0006] 97%
+  family_weighted item-crowd: -0.0053 [-0.0123,+0.0006] 96% | item-platt: -0.0042 [-0.0127,+0.0034] 85% | item-long_background: -0.0053 [-0.0125,+0.0014] 94%
+  centred long_background acc 0.516 vs 0.462 skill +0.054 CI [+0.005,+0.093]; mean|shift| 0.0182
+  centred experts        acc 0.662 vs 0.598 skill +0.064 CI [-0.045,+0.177]; mean|shift| 0.0142
+  centred item           acc 0.691 vs 0.624 skill +0.068 CI [+0.004,+0.128]; mean|shift| 0.0253
+
+=== combo_2_3_4 / combined, rows with item data: 250 rows, 155 families
+slice                     n          crowd          plattlong_background        experts           item
+overall             250/155        0.15520        0.15462        0.15281        0.15328        0.15106
+political            166/71        0.17431        0.17430        0.17023        0.17245        0.17258
+nonpolitical          84/84        0.11745        0.11572        0.11837        0.11539        0.10853
+family_weighted                    0.13553        0.13442        0.13549        0.13308        0.13020
+  overall         item-crowd: -0.0041 [-0.0095,+0.0002] 97% | item-platt: -0.0036 [-0.0097,+0.0023] 89% | item-long_background: -0.0017 [-0.0079,+0.0028] 75%
+  political       item-crowd: -0.0017 [-0.0065,+0.0029] 78% | item-platt: -0.0017 [-0.0075,+0.0054] 71% | item-long_background: +0.0024 [-0.0029,+0.0065] 17%
+  nonpolitical    item-crowd: -0.0089 [-0.0209,+0.0002] 97% | item-platt: -0.0072 [-0.0209,+0.0036] 89% | item-long_background: -0.0098 [-0.0221,+0.0006] 97%
+  family_weighted item-crowd: -0.0053 [-0.0123,+0.0006] 96% | item-platt: -0.0042 [-0.0127,+0.0034] 85% | item-long_background: -0.0053 [-0.0125,+0.0014] 94%
+  centred long_background acc 0.516 vs 0.462 skill +0.054 CI [+0.005,+0.093]; mean|shift| 0.0182
+  centred experts        acc 0.662 vs 0.598 skill +0.064 CI [-0.045,+0.177]; mean|shift| 0.0142
+  centred item           acc 0.691 vs 0.624 skill +0.068 CI [+0.004,+0.128]; mean|shift| 0.0253
+
+by date (test): {'test_before_sep': {'n': 67, 'diff': -0.013249251136669278, 'ci95': [-0.02747160701528866, -0.0031128201472799735], 'share_better': 0.9979}, 'test_from_sep': {'n': 83, 'diff': 0.00021411445783132792, 'ci95': [-0.007366198100255425, 0.007778477107558136], 'share_better': 0.475}}
+reasons: {"all": {"n": 345, "hit_rate": 0.617, "crowd_implied": 0.568, "excess": 0.05, "ci95": [-0.008, 0.101]}, "test": {"n": 201, "hit_rate": 0.557, "crowd_implied": 0.536, "excess": 0.021, "ci95": [-0.035, 0.073]}, "strength_weak": {"n": 236, "hit_rate": 0.534, "crowd_implied": 0.513, "excess": 0.02, "ci95": [-0.058, 0.091]}, "strength_moderate": {"n": 96, "hit_rate": 0.771, "crowd_implied": 0.669, "excess": 0.102, "ci95": [0.044, 0.155]}, "strength_strong": {"n": 13, "hit_rate": 1.0, "crowd_implied": 0.804, "excess": 0.196, "ci95": [0.087, 0.322]}}
+behaviour: {'kept_at_crowd': 121, 'moved_up': 37, 'moved_down': 92, 'mean_abs_shift': 0.0253, 'rows_with_item': 250, 'recognised': 0}

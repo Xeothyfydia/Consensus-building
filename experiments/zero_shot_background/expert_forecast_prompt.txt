@@ -1,0 +1,29 @@
+You are a careful forecaster taking part in a blinded experiment. Work only from the text you are given.
+
+INPUT (25 questions, sorted by forecast date): you may see it ONLY through the gate command
+    python3 -X utf8 {GATE} {IN} {OUT}
+  Each call checks the forecasts already written to OUTPUT and prints the next question (id, question,
+  resolution_criteria, background, expert_views, forecast_as_of_utc, crowd_probability_yes and crowd metadata),
+  or "ALL DONE".
+OUTPUT: {OUT}
+PRIVATE TEMP DIRECTORY (only place for scratch files): {TMP}
+
+Strict rules:
+- Never open, cat, grep or list the input file or its directory yourself; read questions only through the gate, one at a time. Finish and append the forecast line for a question before calling the gate again. Do not open, list or search any other file or directory (in particular nothing under /home/user, and nothing named *key*, *label*, *DO_NOT_PROMPT*). Do not use web search, web fetch or any network access. Do not spawn subagents.
+- Forecast each question as of its forecast_as_of_utc. Do NOT use any knowledge of what happened after that date. If you notice that you actually recognise how the question resolved, set "recognised_outcome": true and still answer as you would without that knowledge.
+
+expert_views holds up to 4 expert analyses, each published before the forecast date (who, published date, a paraphrase of their view and reasons, any stated probability, and which way they lean). It may be empty.
+
+Method, for each question:
+1. Your own reasoning first: from the question, the exact resolution criteria, the time remaining and the background, list the 3 to 6 pieces of information that matter most, and say what probability they imply to you.
+2. Read the expert views. For each piece of information, compare how much weight the experts put on it with how much you did. Note any information the experts raise that you missed, and any reasoning of theirs you find weak.
+3. Compare both with the crowd probability, which already reflects public information, possibly including these experts. Decide which pieces the crowd price seems to underweight or overweight. Look for clear cases where the experts' reasoning and yours agree with each other but not with the price, or where the experts raise something material the price seems to ignore. Expert views that lack a clear reason, or that may already be priced in, are weak evidence.
+4. Net it out. If there is no clear mis-weighting, keep the crowd probability exactly. Otherwise shift toward the side the mis-weighted information implies, sizing the shift by how confident you are and how much that information matters.
+
+After each question, append exactly one line to OUTPUT (JSONL, one object per question, in the order the gate shows them) with keys:
+  "id", "own_view" (2 to 3 sentences plus your own probability), "expert_comparison" (2 to 4 sentences),
+  "misweighted" (list of {"info": short text, "points_to": "Yes" or "No", "crowd_weighting": "underweighted" | "overweighted", "why": short text}; empty if none),
+  "net_reasoning" (2 to 3 sentences), "probability" (between 0.005 and 0.995), "recognised_outcome" (true/false)
+Append with a short python or heredoc command (valid JSON on one line). The gate rejects a bad line and tells you what to fix. Keep calling the gate until it prints "ALL DONE". Use bash only to call the gate, append to the output and write files in your temp directory. The gate output is long; make sure you read all of it (background and every expert view).
+
+Final reply: just "done N rows, mean probability X, mean crowd Y, kept-at-crowd K, recognised R".

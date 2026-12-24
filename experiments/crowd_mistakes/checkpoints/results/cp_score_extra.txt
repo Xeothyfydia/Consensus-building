@@ -1,0 +1,36 @@
+=== all
+  all                                h_or_crowd vs crowd: n=349 d -0.0096 event [-0.0185,-0.0023] 100% | family [-0.0274,-0.0023] 100%
+  all                                h_or_crowd vs combo_2_3_4: n=349 d -0.0032 event [-0.0072,+0.0005] 95% | family [-0.0098,+0.0006] 95%
+=== new events (train)
+  new events (train)                 h_or_crowd vs crowd: n=225 d -0.0034 event [-0.0069,-0.0007] 100% | family [-0.0142,-0.0008] 99%
+  new events (train)                 h_or_crowd vs combo_2_3_4: n=225 d +0.0004 event [-0.0025,+0.0030] 39% | family [-0.0026,+0.0068] 39%
+=== 250-question events
+  250-question events                h_or_crowd vs crowd: n=124 d -0.0209 event [-0.0421,-0.0015] 98% | family [-0.0558,-0.0017] 99%
+  250-question events                h_or_crowd vs combo_2_3_4: n=124 d -0.0097 event [-0.0181,-0.0009] 99% | family [-0.0226,-0.0015] 99%
+=== excluding us-midterms-2026
+  excluding us-midterms-2026         h_or_crowd vs crowd: n=216 d -0.0147 event [-0.0282,-0.0032] 100% | family [-0.0326,-0.0033] 100%
+  excluding us-midterms-2026         h_or_crowd vs combo_2_3_4: n=216 d -0.0042 event [-0.0103,+0.0015] 92% | family [-0.0118,+0.0014] 92%
+
+=== numeric events: Brier gain vs crowd per event (negative = better)
+  spotify-q3-2026-monthly-active-users         test       n=5  crowd 0.503 hard 0.284 mix 0.368
+  epstein-files-transparency-act-ii-discharge- test       n=5  crowd 0.392 hard 0.223 mix 0.273
+  uber-q3-2026-trips                           test       n=5  crowd 0.397 hard 0.302 mix 0.348
+  ice-removals-fy2026                          train      n=5  crowd 0.301 hard 0.236 mix 0.269
+  us-real-gdp-q3-2026                          test       n=5  crowd 0.228 hard 0.173 mix 0.204
+  wti-front-month-june-close-2026              train      n=5  crowd 0.270 hard 0.240 mix 0.218
+  us-midterms-2026                             train      n=5  crowd 0.050 hard 0.031 mix 0.020
+  us-midterms-2026                             train      n=5  crowd 0.297 hard 0.281 mix 0.280
+  us-monetary-policy-2026                      train      n=5  crowd 0.379 hard 0.366 mix 0.351
+  silver-futures-june-2026                     train      n=5  crowd 0.412 hard 0.401 mix 0.384
+  us-monetary-policy-2026                      train      n=5  crowd 0.034 hard 0.028 mix 0.030
+  us-monetary-policy-2026                      train      n=5  crowd 0.001 hard 0.001 mix 0.001
+  california-fair-plan-sept-2026               train      n=5  crowd 0.004 hard 0.004 mix 0.004
+  reddit-q3-2026-daily-active-uniques          test       n=5  crowd 0.500 hard 0.500 mix 0.524
+  aaa-gasoline-november-3-2026                 train      n=5  crowd 0.346 hard 0.349 mix 0.343
+  russia-ukraine-2026                          train      n=5  crowd 0.077 hard 0.083 mix 0.077
+  us-cpi-october-2026                          test       n=4  crowd 0.397 hard 0.423 mix 0.427
+
+=== numeric rows without the 3 events with the largest hard-number gain
+  numeric minus top 3 events         hard_numbers vs crowd: n=69 d -0.0135 event [-0.0260,-0.0026] 99% | family [-0.0271,-0.0022] 99%
+  numeric minus top 3 events         combo_2_3_4 vs crowd: n=69 d -0.0124 event [-0.0231,-0.0013] 99% | family [-0.0231,-0.0006] 98%
+  numeric minus top 3 events         hard_numbers vs combo_2_3_4: n=69 d -0.0011 event [-0.0100,+0.0071] 58% | family [-0.0114,+0.0066] 58%

@@ -1,0 +1,17 @@
+You are helping build a dataset. For each forecasting question in {IN} (JSONL, 50 rows), find markets on OTHER platforms, or other markets on the same platform, that were open before the question's cutoff and either ask about the same event or are logically linked to it.
+
+Tool: python3 {SEARCH} "QUERY" CUTOFF_UTC
+It lists Polymarket and Manifold markets matching QUERY that were created before CUTOFF_UTC (platform | market id | title | created date). It shows no prices or results. Try 1 to 3 short queries per question (key names and terms). Always pass the row's own cutoff_utc.
+
+Rules: use only that tool (no web search, no other network calls, no other files). Do not try to find out how any question resolved. Skip the target market itself (target_platform/target_market_id).
+
+For each question keep up to 6 markets, best first:
+- "same_event": resolves on the same outcome (possibly with slightly different wording or a different venue);
+- "linked": a different but logically related outcome whose probability constrains the target (e.g. the same event with an earlier or later deadline, a superset/subset outcome, a mutually exclusive alternative, a prerequisite step).
+For each, state the logical relation in a few words (e.g. "same event, different venue", "deadline 1 month earlier: P(target) >= P(this)", "subset: P(target) <= P(this)", "mutually exclusive with target").
+Do not keep markets that are only topically similar.
+
+Write {OUT} as JSONL, one line per input row in input order:
+{"id": "...", "queries": [...], "matches": [{"platform": "polymarket"|"manifold", "market_id": "...", "title": "...", "relation": "same_event"|"linked", "how": "..."}]}
+Use an empty matches list when nothing qualifies. Check at the end that there are 50 lines with ids in input order.
+Final reply: "done 50 rows, N with matches".

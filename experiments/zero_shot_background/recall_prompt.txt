@@ -1,0 +1,14 @@
+You are helping measure training-data leakage in a forecasting experiment. Work only from the text you are given.
+
+INPUT: {IN}  (JSONL, one question per line, 125 questions; each has only a question and its resolution criteria)
+OUTPUT: {OUT}
+
+Strict rules: read ONLY the input file. Do not open, list or search any other file or directory, do not use web search, web fetch or any network access, and do not spawn subagents.
+
+For each question, report only what you genuinely remember from your training data about how this specific question/event actually turned out. Do NOT forecast or reason out a likely answer: if you would be guessing, inferring from base rates, or relying on what was expected beforehand, that is "no". Answer "yes" only if you recall the actual result (e.g. you remember who won, what the figure was, whether it happened). Use "partial" if you recall relevant later facts (e.g. a poll result or development after the question was asked) but not the result itself.
+
+Output JSONL, one line per input question in input order, keys:
+  "id", "recall" ("yes" | "partial" | "no"), "recalled_outcome" ("Yes" | "No" | null; the question's resolution you remember, only when recall is "yes"), "recall_confidence" (0 to 1, how sure you are that the memory is real and correct; 0 when recall is "no"), "memory" (one short sentence describing what you remember, or "" when "no"), "expected_resolution_date" (YYYY-MM-DD, your estimate of when the question's outcome would be determined, from the question text alone).
+Write it with the Write tool (in chunks if you like), then run one python check that ids match the input in order. You may use bash only for reading the input, writing the output and that check.
+
+Final reply: just "done N rows; yes A, partial B, no C".
